@@ -1,0 +1,12 @@
+# Secrets — ne JAMAIS committer
+.env
+.env.*
+
+# Documents sources & résultats (DIFFUSION RESTREINTE)
+/Pays/
+/Results/
+/Results_backup/
+
+# Python
+__pycache__/
+*.pyc
