@@ -1,8 +1,45 @@
 # extract_gdp
 
+## Formats pris en charge
+
+Le script regroupe maintenant les documents d'un meme port avant de produire
+un JSON unique. Les formats acceptes sont :
+
+- PDF texte ou scanne ;
+- Word `.doc` et `.docx` ;
+- PowerPoint `.ppt`, `.pptx` et `.pps` ;
+- images `.png`, `.jpg`, `.jpeg`, `.gif` et `.bmp`.
+
+Les PDF texte, DOCX et PPTX sont lus localement. Les anciens formats Office
+(`.doc`, `.ppt`, `.pps`) sont lus via Word/PowerPoint installes sur la machine
+(COM, dependance `pywin32`) car l'API OCR Mistral ne les accepte pas (503) ;
+s'ils contiennent surtout des scans, ils sont convertis en PDF puis envoyes a
+l'OCR. Les images et les PDF scannes passent par l'OCR Mistral.
+
+Par defaut, seuls les ports sans JSON dans `Results/` sont traites :
+
+```powershell
+# Controle sans appel API
+py script.py --dry-run
+
+# Un port ou un pays seulement
+py script.py --port "detroits turcs"
+
+# Inclure les JSON deja existants
+py script.py --overwrite
+
+# Copier/renommer uniquement les photos (pas d'extraction de guide)
+py script.py --photos-only
+
+# Mettre a jour uniquement la cle 'passages' des JSON existants (sans appel API)
+py script.py --passages-only
+```
+
 Extraction automatique des **Guides Particuliers de Port (GDP)** au format PDF vers une base de **fichiers JSON structurés**, prêts à alimenter l'application **ESCALE**.
 
-Le script parcourt une arborescence de PDF (un par port), extrait le texte de chaque guide, puis interroge l'**API Mistral** pour structurer les informations selon un schéma normalisé : un bloc d'identité `port` + un bloc `guide_port` plat de 28 champs et 2 tableaux.
+Le script parcourt une arborescence de PDF (un par port), extrait le texte de chaque guide, puis interroge l'**API Mistral** pour structurer les informations selon un schéma normalisé : un bloc d'identité `port` + une liste `quais` (8 champs ESCALE par quai) + une liste `photos` + un bloc `guide_port` plat de 28 champs et 2 tableaux.
+
+Les photos du port sont copiées dans `Results/<pays>/<port>/photos/` avec un **nom normé généré par le modèle vision Mistral** (ex. `IMG_0216.JPG` → `vue-aerienne-canal-suez.jpg`), pour pouvoir être affichées dans les fiches ESCALE. Les images **embarquées dans les PowerPoint** (`.ppt`, `.pptx`, `.pps`) sont extraites en pleine qualité et suivent le même circuit : les `.pptx` sont lus directement (archive ZIP, dossier `ppt/media/`), les vieux `.ppt`/`.pps` passent par une conversion `.pptx` temporaire via PowerPoint (COM). Les doublons exacts (même contenu) ne sont copiés qu'une fois par port.
 
 ---
 
@@ -76,8 +113,11 @@ Le nom du fichier JSON et le nom du port proviennent du **dossier parent** du PD
 Installer les dépendances :
 
 ```powershell
-py -m pip install pdfplumber requests python-dotenv
+py -m pip install pdfplumber requests python-dotenv pywin32
 ```
+
+> `pywin32` sert a lire les anciens formats Office (`.doc`, `.ppt`, `.pps`)
+> via Word/PowerPoint, qui doivent etre installes sur la machine.
 
 ---
 
@@ -103,8 +143,9 @@ py script.py
 
 Le script :
 1. recense tous les PDF sous `Pays/`,
-2. les traite en parallèle (3 à la fois par défaut),
-3. écrit un JSON par port dans `Results/`, en respectant l'arborescence.
+2. traite les ports un par un, avec au moins `REQUEST_DELAY` secondes entre chaque appel API (rate-limit Mistral),
+3. écrit un JSON par port dans `Results/`, en respectant l'arborescence,
+4. liste à la fin les ports en échec — il suffit de relancer `py script.py` pour les reprendre.
 
 > ⚠️ Chaque exécution **écrase** les JSON existants (pas de sauvegarde automatique). Faites une copie de `Results/` au préalable si besoin.
 
@@ -112,7 +153,7 @@ Le script :
 
 ## Format de sortie
 
-Chaque port produit un fichier JSON à deux blocs :
+Chaque port produit un fichier JSON à quatre blocs :
 
 ```json
 {
@@ -123,6 +164,23 @@ Chaque port produit un fichier JSON à deux blocs :
     "lat": 32.8189,
     "lon": 34.9896
   },
+  "quais": [
+    {
+      "nom": "Quai Ouest",
+      "axe": "045°",
+      "type": "creux",
+      "longueur": "200 m",
+      "hauteur": "TE 8 m",
+      "bollards": "",
+      "defenses": "Pneumatiques",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    ["BSAM SEINE", "Août 2025"],
+    ["TAAPE", "Octobre 2005"]
+  ],
+  "photos": ["photos/vue-aerienne-port.jpg", "photos/carte-approche.png"],
   "guide_port": {
     "port_coords": "32.8189, 34.9896",
     "port_apercu": "Haïfa est…",
@@ -161,6 +219,9 @@ Chaque port produit un fichier JSON à deux blocs :
 ```
 
 - **`port`** — bloc d'identité pour la création/mise à jour dans ESCALE.
+- **`quais`** — une entrée par quai/poste d'accostage décrit dans les sources, avec les 8 champs du formulaire quai d'ESCALE (`nom`, `axe`, `type`, `longueur`, `hauteur`, `bollards`, `defenses`, `coupee`). Liste vide si aucun quai n'est décrit. Le `type` est validé par le script : seules les valeurs `creux` et `plein` sont acceptées, toute autre valeur est remplacée par `""`.
+- **`passages`** — liste des derniers bâtiments ayant fait escale, sous forme de paires `[nom, date]` (date en texte libre : `"Octobre 2005"`, `"Juin/Juillet 2008"`). Extraite par **parsing déterministe** (sans appel API) du bloc « Derniers bâtiments ayant fait escale dans ce port » du guide, et **ordonnée du plus récent au plus ancien** (les guides les listent dans l'ordre inverse). Liste vide `[]` si le bloc est absent.
+- **`photos`** — chemins relatifs des images copiées dans `photos/` à côté du JSON, renommées d'après leur contenu (analyse vision). Le dossier `photos/` existant est réutilisé tel quel (pas de nouveaux appels API) sauf `--overwrite`.
 - **`guide_port`** — objet *plat* calquant exactement le modèle (28 champs + les 2 tableaux `veille_radio` et `telephones`). Les tableaux suivent le format `[[col1, col2, col3], ...]`.
 
 Un champ absent du PDF est laissé **vide** (`""` ou `[]`) — le script n'invente jamais de données.
@@ -186,12 +247,13 @@ Réglables en haut de `script.py` :
 
 | Paramètre | Défaut | Rôle |
 |---|---|---|
-| `MAX_WORKERS` | `3` | Nombre de PDF traités en parallèle |
-| `REQUEST_DELAY` | `1` | Délai (s) entre les requêtes |
+| `MAX_WORKERS` | `1` | Nombre de ports traités en parallèle (1 = fiable vis-à-vis du rate-limit) |
+| `REQUEST_DELAY` | `5` | Délai mini (s) entre deux appels API, tous threads confondus |
 | `REQUEST_TIMEOUT` | `120` | Timeout (s) par appel API |
-| `MAX_RETRIES` | `2` | Tentatives en cas de timeout/erreur réseau |
+| `MAX_RETRIES` | `5` | Tentatives en cas de timeout/erreur réseau/429/5xx |
+| `RATE_LIMIT_DELAY` | `20` | Attente (s) × tentative après un 429 ou une erreur 5xx |
 | `model` | `mistral-medium` | Modèle Mistral utilisé |
-| `max_tokens` | `4096` | Taille max de la réponse (évite la troncature JSON) |
+| `max_tokens` | `8192` | Taille max de la réponse (évite la troncature JSON) |
 
 ---
 
@@ -203,5 +265,7 @@ Réglables en haut de `script.py` :
 | `Read timed out` | Gros PDF / réseau lent | Augmenter `REQUEST_TIMEOUT`, baisser `MAX_WORKERS` |
 | JSON tronqué (`Unterminated string`) | Réponse coupée | Augmenter `max_tokens` |
 | `Aucun texte extrait` | PDF scanné (image) | OCR requis (non géré par le script) |
+| `503 Service Unavailable` sur `/v1/ocr` | Fichier `.doc`/`.ppt` envoyé à l'OCR (format non supporté) | Géré : lecture locale via Word/PowerPoint (`pywin32`) |
+| `Erreur Office/COM` | Word/PowerPoint absent ou fichier corrompu | Installer Office, ou vérifier que le fichier s'ouvre à la main |
 | `zone … non reconnue` | Mistral a renvoyé un code hors liste | Normal : la zone est mise à `""`, à compléter à la main |
 | Utilisation API affichée à `0 %` | Arrondi / latence du dashboard | Consommation réelle visible dans **Billing/Invoices**, pas dans le % de quota |
