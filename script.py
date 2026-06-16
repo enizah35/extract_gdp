@@ -4,6 +4,7 @@ import re
 import argparse
 import base64
 import hashlib
+import io
 import mimetypes
 import pdfplumber
 import requests
@@ -28,6 +29,10 @@ MISTRAL_OCR_URL = "https://api.mistral.ai/v1/ocr"
 MISTRAL_MODEL = os.getenv("MISTRAL_MODEL", "mistral-medium-2508")
 MISTRAL_OCR_MODEL = os.getenv("MISTRAL_OCR_MODEL", "mistral-ocr-latest")
 MISTRAL_VISION_MODEL = os.getenv("MISTRAL_VISION_MODEL", "mistral-medium-2508")
+MISTRAL_HEADERS = {
+    "Authorization": f"Bearer {MISTRAL_API_KEY}",
+    "Content-Type": "application/json",
+}
 
 # Chemins relatifs au dossier extract_gdp/
 INPUT_DIR = Path("pays")    # Dossier contenant les PDFs
@@ -84,6 +89,14 @@ SUPPORTED_EXTENSIONS = {
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".gif", ".bmp"}
 PPT_EXTENSIONS = {".ppt", ".pptx", ".pps"}
 LEGACY_OFFICE_EXTENSIONS = {".doc", ".ppt", ".pps"}
+# Documents susceptibles de contenir des images embarquees (photos, cartes).
+EMBEDDED_IMAGE_EXTENSIONS = {".pdf", ".doc", ".docx"} | PPT_EXTENSIONS
+
+# Filtre anti-icones : on ne garde que les images "photo/carte", pas les logos,
+# puces, filets et autres elements decoratifs embarques en masse dans les docs.
+MIN_PHOTO_SIDE = 250          # plus grand cote, en pixels
+MIN_PHOTO_PIXELS = 250 * 150  # surface mini (ecarte les bandeaux/filets fins)
+MAX_PHOTO_RATIO = 6           # ratio cote long/court au-dela duquel c'est un filet
 GUIDE_FIELDS = [
     "port_coords", "port_apercu", "att_carac", "att_senin", "veille_radio",
     "ep_salut", "ep_pilotage_oblig", "ep_pilotage_contact", "ep_pilotage_obs",
@@ -100,6 +113,10 @@ QUAI_FIELDS = [
     "nom", "axe", "type", "longueur", "hauteur",
     "bollards", "defenses", "coupee",
 ]
+
+# Champs guide_port attendus comme tableaux [[col1, col2, col3], ...] ; les
+# autres champs guide_port sont des scalaires (normalises en chaines).
+TABLE_FIELDS = {"veille_radio", "telephones"}
 
 ZONES_VALIDES = {
     "MEDOC", "MEDCENT", "MEDOR", "MERNOIRE",       # Bassin méditerranéen
@@ -257,6 +274,27 @@ def throttle_api():
             time.sleep(wait)
         _LAST_REQUEST_AT[0] = time.monotonic()
 
+def mistral_post(url, payload, label):
+    """POST throttlé + retries vers l'API Mistral.
+
+    Renvoie le JSON de la réponse, ou lève la dernière erreur après MAX_RETRIES.
+    Respecte le rythme global (throttle_api) et l'en-tête Retry-After (retry_delay).
+    """
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            throttle_api()
+            response = requests.post(
+                url, headers=MISTRAL_HEADERS, json=payload, timeout=REQUEST_TIMEOUT
+            )
+            response.raise_for_status()
+            return response.json()
+        except Exception as e:
+            print(f"Erreur {label} (tentative {attempt}/{MAX_RETRIES}): {e}")
+            if attempt < MAX_RETRIES:
+                time.sleep(retry_delay(e, attempt))
+            else:
+                raise
+
 def encode_data_uri(document_path):
     """Encoder un fichier local en data-URI base64 pour les API Mistral."""
     mime_type = mimetypes.guess_type(document_path.name)[0] or "application/octet-stream"
@@ -280,31 +318,12 @@ def extract_text_with_mistral_ocr(document_path):
         "include_image_base64": False,
     }
 
-    last_error = None
-    for attempt in range(1, MAX_RETRIES + 1):
-        try:
-            throttle_api()
-            response = requests.post(
-                MISTRAL_OCR_URL,
-                headers={
-                    "Authorization": f"Bearer {MISTRAL_API_KEY}",
-                    "Content-Type": "application/json",
-                },
-                json=payload,
-                timeout=REQUEST_TIMEOUT,
-            )
-            response.raise_for_status()
-            pages = response.json().get("pages", [])
-            return clean_text("\n\n".join(page.get("markdown", "") for page in pages))
-        except Exception as e:
-            last_error = e
-            print(
-                f"Erreur OCR pour {document_path} "
-                f"(tentative {attempt}/{MAX_RETRIES}): {e}"
-            )
-            if attempt < MAX_RETRIES:
-                time.sleep(retry_delay(e, attempt))
-    return ""
+    try:
+        data = mistral_post(MISTRAL_OCR_URL, payload, f"OCR pour {document_path}")
+    except Exception:
+        return ""
+    pages = data.get("pages", [])
+    return clean_text("\n\n".join(page.get("markdown", "") for page in pages))
 
 def _open_word():
     """Demarrer une instance Word invisible (COM)."""
@@ -475,73 +494,147 @@ def generate_photo_title(image_path, port_name):
         "temperature": 0.1,
         "max_tokens": 50,
     }
-    for attempt in range(1, MAX_RETRIES + 1):
-        try:
-            throttle_api()
-            response = requests.post(
-                MISTRAL_API_URL,
-                headers={
-                    "Authorization": f"Bearer {MISTRAL_API_KEY}",
-                    "Content-Type": "application/json",
-                },
-                json=payload,
-                timeout=REQUEST_TIMEOUT,
-            )
-            response.raise_for_status()
-            content = response.json()["choices"][0]["message"]["content"].strip()
-            return content.splitlines()[0] if content else ""
-        except Exception as e:
-            print(
-                f"Erreur titre photo pour {image_path.name} "
-                f"(tentative {attempt}/{MAX_RETRIES}): {e}"
-            )
-            if attempt < MAX_RETRIES:
-                time.sleep(retry_delay(e, attempt))
-    return ""
+    try:
+        data = mistral_post(MISTRAL_API_URL, payload, f"titre photo pour {image_path.name}")
+    except Exception:
+        return ""
+    content = data["choices"][0]["message"]["content"].strip()
+    return content.splitlines()[0] if content else ""
+
+def iter_port_files(port_path):
+    """Itérer les fichiers d'un port (un seul niveau si guide direct, sinon récursif)."""
+    candidates = port_path.glob("*") if port_path.parent == INPUT_DIR else port_path.rglob("*")
+    return (
+        path for path in candidates
+        if path.is_file() and not path.name.startswith("~$")
+    )
+
+def list_port_files(port_path, extensions):
+    """Lister, triés, les fichiers d'un port dont l'extension est dans `extensions`."""
+    return sorted(p for p in iter_port_files(port_path) if p.suffix.lower() in extensions)
 
 def list_port_photos(port_path):
     """List image files belonging to one port (Photos folders included)."""
-    candidates = port_path.glob("*") if port_path.parent == INPUT_DIR else port_path.rglob("*")
-    return sorted(
-        path for path in candidates
-        if path.is_file()
-        and not path.name.startswith("~$")
-        and path.suffix.lower() in IMAGE_EXTENSIONS
-    )
+    return list_port_files(port_path, IMAGE_EXTENSIONS)
 
 def list_port_ppts(port_path):
     """List PowerPoint files belonging to one port (embedded photos)."""
-    candidates = port_path.glob("*") if port_path.parent == INPUT_DIR else port_path.rglob("*")
-    return sorted(
-        path for path in candidates
-        if path.is_file()
-        and not path.name.startswith("~$")
-        and path.suffix.lower() in PPT_EXTENSIONS
-    )
+    return list_port_files(port_path, PPT_EXTENSIONS)
 
-def extract_images_from_ooxml(pptx_path, target_dir, name_stem=None):
-    """Extraire les images embarquees (ppt/media/*) d'un .pptx vers target_dir.
+def list_port_embedded_docs(port_path):
+    """List documents (PDF, Word, PowerPoint) susceptibles de contenir des images."""
+    return list_port_files(port_path, EMBEDDED_IMAGE_EXTENSIONS)
+
+def is_real_photo(image_bytes):
+    """Vraie photo/carte plutot qu'icone/puce/filet/logo (heuristique taille)."""
+    try:
+        from PIL import Image
+        with Image.open(io.BytesIO(image_bytes)) as img:
+            width, height = img.size
+    except Exception:
+        return False
+    if max(width, height) < MIN_PHOTO_SIDE or width * height < MIN_PHOTO_PIXELS:
+        return False
+    long_side, short_side = max(width, height), min(width, height)
+    if short_side == 0 or long_side / short_side > MAX_PHOTO_RATIO:
+        return False
+    return True
+
+# Dossiers media des archives OOXML : PowerPoint (ppt) et Word (word).
+OOXML_MEDIA_PREFIXES = ("ppt/media/", "word/media/")
+
+def extract_images_from_ooxml(archive_path, target_dir, name_stem=None):
+    """Extraire les images embarquees (ppt/media/* ou word/media/*) d'un .pptx
+    ou .docx vers target_dir.
 
     Les images sont stockees telles quelles dans le ZIP OOXML : extraction en
-    pleine qualite, sans dependance. Les formats vectoriels (.emf/.wmf) sont
-    ignores. Retourne la liste des fichiers extraits.
+    pleine qualite, sans dependance. Les formats vectoriels (.emf/.wmf) et les
+    petites images (icones, puces, filets) sont ignores. Retourne la liste des
+    fichiers extraits.
     """
-    stem = name_stem or pptx_path.stem
+    stem = name_stem or archive_path.stem
     extracted = []
     try:
-        with zipfile.ZipFile(pptx_path) as archive:
+        with zipfile.ZipFile(archive_path) as archive:
             media_names = sorted(
                 name for name in archive.namelist()
-                if name.startswith("ppt/media/")
+                if name.startswith(OOXML_MEDIA_PREFIXES)
                 and Path(name).suffix.lower() in IMAGE_EXTENSIONS
             )
             for name in media_names:
+                image_bytes = archive.read(name)
+                if not is_real_photo(image_bytes):
+                    continue
                 target = Path(target_dir) / f"{stem}-{Path(name).name}"
-                target.write_bytes(archive.read(name))
+                target.write_bytes(image_bytes)
                 extracted.append(target)
     except (OSError, zipfile.BadZipFile) as e:
-        print(f"Erreur extraction images pour {pptx_path}: {e}")
+        print(f"Erreur extraction images pour {archive_path}: {e}")
     return extracted
+
+def extract_images_from_pdf(pdf_path, target_dir, name_stem=None):
+    """Extraire les images embarquees d'un PDF vers target_dir (PyMuPDF).
+
+    Recupere les octets bruts de chaque image referencee dans les pages (pleine
+    qualite). Les petites images (icones, puces, filets) et les xref deja vus
+    (images repetees d'une page a l'autre) sont ecartes. Renvoie [] si PyMuPDF
+    est absent ou en cas d'echec (le port n'echoue pas pour autant).
+    """
+    try:
+        import fitz  # PyMuPDF
+    except ImportError:
+        print("PyMuPDF absent: images PDF non extraites (py -m pip install pymupdf)")
+        return []
+    stem = name_stem or pdf_path.stem
+    extracted = []
+    seen_xrefs = set()
+    try:
+        with fitz.open(pdf_path) as doc:
+            for page in doc:
+                for img in page.get_images(full=True):
+                    xref = img[0]
+                    if xref in seen_xrefs:
+                        continue
+                    seen_xrefs.add(xref)
+                    try:
+                        info = doc.extract_image(xref)
+                    except Exception:
+                        continue
+                    image_bytes = info.get("image")
+                    ext = (info.get("ext") or "png").lower()
+                    if not image_bytes or f".{ext}" not in IMAGE_EXTENSIONS:
+                        continue
+                    if not is_real_photo(image_bytes):
+                        continue
+                    target = Path(target_dir) / f"{stem}-img{xref}.{ext}"
+                    target.write_bytes(image_bytes)
+                    extracted.append(target)
+    except Exception as e:
+        print(f"Erreur extraction images PDF pour {pdf_path}: {e}")
+    return extracted
+
+def extract_images_from_doc(document_path, target_dir):
+    """Images d'un vieux .doc : conversion PDF via Word (COM) puis extraction."""
+    pdf_path = convert_office_to_pdf(document_path)
+    if pdf_path is None:
+        return []
+    try:
+        return extract_images_from_pdf(pdf_path, target_dir, name_stem=document_path.stem)
+    finally:
+        pdf_path.unlink(missing_ok=True)
+
+def extract_embedded_images(document_path, target_dir):
+    """Extraire les images embarquees d'un document (PDF, Word, PowerPoint)."""
+    extension = document_path.suffix.lower()
+    if extension == ".pdf":
+        return extract_images_from_pdf(document_path, target_dir)
+    if extension == ".docx":
+        return extract_images_from_ooxml(document_path, target_dir)
+    if extension == ".doc":
+        return extract_images_from_doc(document_path, target_dir)
+    if extension in PPT_EXTENSIONS:
+        return extract_images_from_ppt(document_path, target_dir)
+    return []
 
 def extract_images_from_ppt(document_path, target_dir):
     """Extraire les images d'un PowerPoint vers target_dir.
@@ -595,11 +688,13 @@ def collect_photos(port_path, output_path, overwrite=False):
     """Copier les photos du port vers Results/<...>/photos/ avec un nom norme.
 
     Sources : les images en vrac du port, plus les images embarquees dans les
-    PowerPoint (.ppt/.pptx/.pps). Chaque image est titree par le modele vision
-    (fallback: nom d'origine slugifie) ; les doublons exacts (meme contenu) ne
-    sont copies qu'une fois. Si le dossier photos/ existe deja et n'est pas
-    vide, il est reutilise tel quel (pas de nouveaux appels API) sauf si
-    overwrite=True. Retourne la liste des chemins relatifs au dossier du JSON.
+    documents (PDF, Word .doc/.docx, PowerPoint .ppt/.pptx/.pps). Les petites
+    images decoratives (icones, puces, filets) sont ecartees (is_real_photo).
+    Chaque image est titree par le modele vision (fallback: nom d'origine
+    slugifie) ; les doublons exacts (meme contenu) ne sont copies qu'une fois.
+    Si le dossier photos/ existe deja et n'est pas vide, il est reutilise tel
+    quel (pas de nouveaux appels API) sauf si overwrite=True. Retourne la liste
+    des chemins relatifs au dossier du JSON.
     """
     photos_dir = output_path.parent / "photos"
     if photos_dir.is_dir():
@@ -614,14 +709,21 @@ def collect_photos(port_path, output_path, overwrite=False):
     port_name = get_port_name(port_path)
     for image_path in list_port_photos(port_path):
         _add_photo(image_path, photos_dir, port_name, photos, seen_hashes)
-    for ppt_path in list_port_ppts(port_path):
+    for doc_path in list_port_embedded_docs(port_path):
         with tempfile.TemporaryDirectory() as tmp_dir:
-            extracted = extract_images_from_ppt(ppt_path, Path(tmp_dir))
+            extracted = extract_embedded_images(doc_path, Path(tmp_dir))
             if extracted:
-                print(f"  {ppt_path.name}: {len(extracted)} image(s) embarquee(s)")
+                print(f"  {doc_path.name}: {len(extracted)} image(s) embarquee(s)")
             for image_path in extracted:
                 _add_photo(image_path, photos_dir, port_name, photos, seen_hashes)
     return sorted(photos)
+
+def direct_guides(folder):
+    """Guides Word (.doc/.docx) posés directement dans `folder` (sans récursion)."""
+    return [
+        path for path in folder.iterdir()
+        if path.is_file() and path.suffix.lower() in {".doc", ".docx"}
+    ]
 
 def get_port_name(port_path):
     """Extraire le nom du port depuis le chemin du fichier.
@@ -632,18 +734,15 @@ def get_port_name(port_path):
     privilégie donc systématiquement.
     """
     if port_path.parent == INPUT_DIR:
-        direct_guides = [
-            path for path in port_path.iterdir()
-            if path.is_file() and path.suffix.lower() in {".doc", ".docx"}
-        ]
+        guides = direct_guides(port_path)
         matching = [
-            path for path in direct_guides
+            path for path in guides
             if path.stem.casefold() == port_path.name.casefold()
         ]
         if matching:
             return matching[0].stem
-        if direct_guides:
-            return min(direct_guides, key=lambda path: len(path.stem)).stem
+        if guides:
+            return min(guides, key=lambda path: len(path.stem)).stem
     return port_path.name
 
 def parse_coords(coords_str):
@@ -698,18 +797,285 @@ def parse_passages(text):
     passages.reverse()  # ESCALE attend le plus récent en premier
     return passages
 
-def build_output(flat_result, port_path, photos=None, passages=None):
-    """Construire la structure finale : `port` (identité) + `quais` + `photos` + `guide_port`.
+# --- FIABILITE : grounding (la valeur apparait-elle dans la source ?) --------
+# Helpers partages avec audit.py (qui les importe) : verifier qu'une valeur
+# factuelle atomique extraite figure bien dans le texte source local.
+def is_filled(value):
+    """Un champ est rempli s'il porte une valeur exploitable."""
+    if value is None:
+        return False
+    if isinstance(value, str):
+        return bool(value.strip())
+    if isinstance(value, (list, dict)):
+        return len(value) > 0
+    return True  # int/float : presence = rempli
+
+def normalize_source(text):
+    """Texte source minuscule, espaces compactes (pour recherche de tokens)."""
+    return re.sub(r"\s+", " ", (text or "").lower())
+
+def digits_only(text):
+    return re.sub(r"\D", "", text or "")
+
+def number_in_text(num_str, source_norm):
+    """Le nombre apparait-il en tant que token (pas au milieu d'un autre) ?"""
+    pattern = r"(?<!\d)" + re.escape(num_str) + r"(?!\d)"
+    return re.search(pattern, source_norm) is not None
+
+def phone_in_text(phone, source_digits):
+    """Numero de telephone present (comparaison chiffres seuls, formats varies)."""
+    digits = digits_only(phone)
+    if len(digits) < 6:
+        return True  # trop court pour etre distinctif : on ne juge pas
+    if digits in source_digits:
+        return True
+    return digits[-6:] in source_digits  # tolere un prefixe (indicatif) en plus
+
+def port_fill(data):
+    """Retourne (champs_remplis:dict champ->bool, score:float) sur guide_port."""
+    gp = data.get("guide_port", {})
+    filled = {f: is_filled(gp.get(f)) for f in GUIDE_FIELDS}
+    score = sum(filled.values()) / len(GUIDE_FIELDS) if GUIDE_FIELDS else 0.0
+    return filled, score
+
+def grounding_check(data, source_text):
+    """Flags 'la valeur n'apparait pas dans la source'. [] si source absente."""
+    if not source_text:
+        return []
+    source_norm = normalize_source(source_text)
+    source_digits = digits_only(source_text)
+    flags = []
+    gp = data.get("guide_port", {})
+
+    # Telephones (col 1), med_ssp, med_hopitaux : numeros distinctifs.
+    phones = []
+    for row in gp.get("telephones", []) or []:
+        if isinstance(row, list) and len(row) > 1:
+            phones.append((row[0] or "telephone", row[1]))
+    if isinstance(gp.get("med_ssp"), str) and gp["med_ssp"].strip():
+        phones.append(("med_ssp", gp["med_ssp"]))
+    hop = gp.get("med_hopitaux")
+    for h in (hop if isinstance(hop, list) else [hop] if isinstance(hop, str) else []):
+        if h:
+            phones.append(("med_hopitaux", h))
+    for label, value in phones:
+        if not phone_in_text(str(value), source_digits):
+            flags.append({"champ": "telephones", "valeur": f"{label}: {value}",
+                          "severite": "possible_hallucination"})
+
+    # Frequences VHF (col 1 de veille_radio) : decimales distinctives.
+    for row in gp.get("veille_radio", []) or []:
+        if isinstance(row, list) and len(row) > 1 and row[1]:
+            for freq in re.findall(r"\d+[.,]\d+", str(row[1])):
+                variants = {freq, freq.replace(",", "."), freq.replace(".", ",")}
+                if not any(v.lower() in source_norm for v in variants):
+                    flags.append({"champ": "veille_radio", "valeur": f"freq {freq}",
+                                  "severite": "possible_hallucination"})
+
+    # Longueur / hauteur des quais : tokens numeriques.
+    for i, quai in enumerate(data.get("quais", []) or []):
+        if not isinstance(quai, dict):
+            continue
+        for field in ("longueur", "hauteur"):
+            raw = str(quai.get(field, "") or "")
+            for num in re.findall(r"\d+(?:[.,]\d+)?", raw):
+                if not number_in_text(num.replace(",", "."), source_norm) and \
+                   not number_in_text(num, source_norm):
+                    flags.append({"champ": f"quais[{i}].{field}",
+                                  "valeur": f"{quai.get('nom', '')}: {num}",
+                                  "severite": "info"})
+
+    # Passages : re-parsing deterministe vs JSON.
+    expected = parse_passages(source_text)
+    got = data.get("passages", []) or []
+    exp_set = {tuple(p) for p in expected}
+    got_set = {tuple(p) for p in got if isinstance(p, list)}
+    if exp_set != got_set:
+        only_json = got_set - exp_set
+        only_src = exp_set - got_set
+        detail = []
+        if only_json:
+            detail.append(f"dans JSON mais pas re-parse: {sorted(only_json)}")
+        if only_src:
+            detail.append(f"re-parse mais absent du JSON: {sorted(only_src)}")
+        flags.append({"champ": "passages", "valeur": " ; ".join(detail),
+                      "severite": "warning"})
+
+    return flags
+
+
+# --- TYPE DE QUAI : heuristique + 2e passe LLM ------------------------------
+# Le type de construction (creux = ouvrage ouvert sur pieux ; plein = ouvrage
+# massif) est rarement enonce explicitement dans les guides : on le deduit.
+# Termes qui DESIGNENT directement le type de construction (faible risque
+# d'erreur) ; les mots ambigus (digue, duc d'albe...) sont volontairement exclus
+# pour ne pas attribuer un type incertain.
+QUAI_TYPE_HINTS_CREUX = (
+    "appontement", "sur pieux", "sur pilotis", "ponton", "estacade",
+    "jetee sur pieux", "plateforme sur pieux", "wharf",
+)
+QUAI_TYPE_HINTS_PLEIN = (
+    "quai-poids", "quai poids", "caisson", "remblai",
+    "mur de quai", "musoir plein", "enrochement",
+)
+
+def guess_quai_type(quai):
+    """Deduire creux/plein des mots-cles de description. (type, "deduit") ou (None, None)."""
+    haystack = " ".join(
+        str(quai.get(f, "") or "")
+        for f in ("nom", "type", "defenses", "coupee")
+    )
+    haystack = (unicodedata.normalize("NFKD", haystack)
+                .encode("ascii", "ignore").decode("ascii").lower())
+    if any(hint in haystack for hint in QUAI_TYPE_HINTS_CREUX):
+        return "creux", "deduit"
+    if any(hint in haystack for hint in QUAI_TYPE_HINTS_PLEIN):
+        return "plein", "deduit"
+    return None, None
+
+QUAI_TYPE_PROMPT = """Tu es un expert en infrastructures portuaires.
+Pour chaque quai/poste liste ci-dessous, determine son TYPE DE CONSTRUCTION :
+- "creux" : ouvrage ouvert sur pieux/pilotis (appontement, estacade, ponton, wharf) ; l'eau circule dessous.
+- "plein" : ouvrage massif/plein (quai-poids, caissons, blocs, remblai, mur de quai) ; pas d'eau dessous.
+Appuie-toi STRICTEMENT sur le TEXTE SOURCE.
+- Si le texte l'enonce clairement -> source "explicite", confiance "haute".
+- Si tu le deduis d'indices serieux (mots, geometrie, usage) -> source "deduit", confiance "haute".
+- Si tu hesites ou que les indices sont faibles -> NE TRANCHE PAS : type "" et source "absent".
+- Si rien ne permet de trancher -> type "" et source "absent".
+REGLE D'OR : en cas de doute, laisse type "" (mieux vaut RIEN que se tromper). Ne devine JAMAIS au hasard.
+
+Reponds UNIQUEMENT par un objet JSON, en conservant l'ordre et les noms exacts des quais :
+{{"quais": [{{"nom": "...", "type": "creux|plein|", "source": "explicite|deduit|absent", "confiance": "haute|faible"}}]}}
+
+TEXTE SOURCE :
+---
+{source}
+---
+
+QUAIS A CLASSER :
+{quais}
+"""
+
+def deduce_quai_types(quais, source_text, port_name):
+    """2e passe Mistral pour deduire le type (creux/plein) des quais sans type explicite.
+
+    Renvoie une liste de (type, source) alignee sur `quais`. ("", "absent") par
+    defaut (pas de source, pas de cle API, ou echec de l'appel)."""
+    default = [("", "absent")] * len(quais)
+    if not quais or not source_text or not MISTRAL_API_KEY:
+        return default
+    listing = "\n".join(
+        f"- {quai.get('nom') or f'quai {i + 1}'}"
+        + (f" (description: {quai['type']})" if quai.get("type") else "")
+        for i, quai in enumerate(quais)
+    )
+    payload = {
+        "model": MISTRAL_MODEL,
+        "messages": [{"role": "user", "content": QUAI_TYPE_PROMPT.format(
+            source=source_text[:120_000], quais=listing)}],
+        "temperature": 0.1,
+        "max_tokens": 2048,
+        "response_format": {"type": "json_object"},
+    }
+    try:
+        data = mistral_post(MISTRAL_API_URL, payload, f"type de quai pour {port_name}")
+        rows = json.loads(data["choices"][0]["message"]["content"]).get("quais", [])
+    except Exception as e:
+        print(f"Erreur deduction type de quai pour {port_name}: {e}")
+        return default
+    result = []
+    for i in range(len(quais)):
+        row = rows[i] if i < len(rows) and isinstance(rows[i], dict) else {}
+        qtype = str(row.get("type", "")).strip().lower()
+        src = str(row.get("source", "")).strip().lower()
+        conf = str(row.get("confiance", "")).strip().lower()
+        if qtype not in {"creux", "plein"}:
+            result.append(("", "absent"))
+        elif src == "explicite":
+            result.append((qtype, "explicite"))  # enonce dans le guide : toujours garde
+        elif conf == "haute":
+            result.append((qtype, "deduit"))      # deduction sure
+        else:
+            # Deduction incertaine (confiance faible/absente) : on prefere ne
+            # rien mettre plutot que de risquer une erreur.
+            result.append(("", "absent"))
+    return result
+
+def resolve_quai_types(quais, source_text, port_name):
+    """Renseigner quais[i]['type'] (creux/plein) et renvoyer la liste des origines.
+
+    Ordre : valeur explicite du guide -> heuristique mots-cles -> 2e passe LLM.
+    Origines: "explicite" | "deduit" | "absent" (alignees sur `quais`)."""
+    type_sources = [None] * len(quais)
+    pending = []
+    for i, quai in enumerate(quais):
+        explicit = quai["type"].lower()
+        if explicit in {"creux", "plein"}:
+            quai["type"] = explicit
+            type_sources[i] = "explicite"
+            continue
+        guessed, _ = guess_quai_type(quai)
+        if guessed:
+            quai["type"] = guessed
+            type_sources[i] = "deduit"
+        else:
+            pending.append(i)  # type libre ou vide : a trancher en 2e passe
+    if pending:
+        deduced = deduce_quai_types([quais[i] for i in pending], source_text, port_name)
+        for i, (qtype, src) in zip(pending, deduced):
+            quais[i]["type"] = qtype if qtype in {"creux", "plein"} else ""
+            type_sources[i] = src if quais[i]["type"] else "absent"
+    return type_sources
+
+def normalize_guide_field(value):
+    """Normaliser un champ scalaire guide_port en chaine (listes jointes par « ; »)."""
+    if isinstance(value, list):
+        return "; ".join(str(v).strip() for v in value if str(v).strip())
+    if value is None:
+        return ""
+    return str(value).strip()
+
+def compute_fiabilite(output, source_text, type_sources):
+    """Bloc fiabilite : score de remplissage, champs absents, champs incertains."""
+    gp = output.get("guide_port", {})
+    _, score = port_fill(output)
+    champs_absents = [f for f in GUIDE_FIELDS if not is_filled(gp.get(f))]
+    port = output.get("port", {})
+    for field in ("zone", "lat", "lon"):
+        if not is_filled(port.get(field)):
+            champs_absents.append(f"port.{field}")
+    incertains = []
+    for i, src in enumerate(type_sources):
+        if src == "absent":
+            champs_absents.append(f"quais[{i}].type")
+        elif src == "deduit":
+            incertains.append({"champ": f"quais[{i}].type", "severite": "deduit",
+                               "raison": "type deduit (non explicite dans le guide)"})
+    for flag in grounding_check(output, source_text):
+        incertains.append({"champ": flag["champ"], "severite": flag["severite"],
+                           "raison": f"non retrouve dans la source ({flag['valeur']})"})
+    return {
+        "score_global": round(score, 3),
+        "champs_absents": champs_absents,
+        "champs_incertains": incertains,
+    }
+
+def build_output(flat_result, port_path, photos=None, passages=None, source_text=""):
+    """Construire la structure finale : `port` + `quais` + `passages` + `photos`
+    + `guide_port` + `fiabilite`.
 
     - nom / pays : déduits du chemin (pays/<pays>/<port>/fichier.pdf), fiables.
     - lat / lon  : parsés en floats depuis guide_port.port_coords.
-    - zone       : laissée vide, à compléter manuellement.
-    - quais      : liste d'objets aux 8 champs ESCALE (QUAI_FIELDS), assainie.
+    - zone       : déduite par Mistral, validée contre la liste ESCALE.
+    - quais      : liste d'objets aux 8 champs ESCALE (QUAI_FIELDS), assainie ;
+                   le `type` (creux/plein) est résolu (explicite/déduit/absent).
     - photos     : chemins relatifs des images copiées (collect_photos).
+    - fiabilite  : champs absents + champs incertains + score de remplissage.
     """
     parts = port_path.relative_to(INPUT_DIR).parts
     pays_dossier = parts[0] if parts else ""
     pays = PAYS_NORMALISATION.get(pays_dossier, pays_dossier.title())
+    port_name = get_port_name(port_path)
     lat, lon = parse_coords(flat_result.get("port_coords", ""))
     # `zone` est déduite par Mistral : on l'extrait du résultat plat pour la
     # placer dans le bloc `port`, afin que `guide_port` reste strictement les
@@ -727,18 +1093,21 @@ def build_output(flat_result, port_path, photos=None, passages=None):
         if isinstance(entry, dict)
     ]
     quais = [quai for quai in quais if any(quai.values())]
-    # `type` n'accepte que "creux" ou "plein" (formulaire ESCALE) : toute
-    # autre valeur produite par Mistral est remplacée par "".
-    for quai in quais:
-        quai_type = quai["type"].lower()
-        quai["type"] = quai_type if quai_type in {"creux", "plein"} else ""
-    guide_port = {
-        field: flat_result.get(field, [] if field in {"veille_radio", "telephones"} else "")
-        for field in GUIDE_FIELDS
-    }
-    return {
+    # `type` (creux/plein) : explicite -> heuristique -> 2e passe LLM ; on garde
+    # l'origine de chaque valeur pour le bloc fiabilite.
+    type_sources = resolve_quai_types(quais, source_text, port_name)
+    # guide_port : tableaux conserves comme listes, scalaires normalises en
+    # chaines (evite les types incoherents entre ports, fiabilise l'import DB).
+    guide_port = {}
+    for field in GUIDE_FIELDS:
+        value = flat_result.get(field)
+        if field in TABLE_FIELDS:
+            guide_port[field] = value if isinstance(value, list) else []
+        else:
+            guide_port[field] = normalize_guide_field(value)
+    output = {
         "port": {
-            "nom": get_port_name(port_path),
+            "nom": port_name,
             "pays": pays,
             "zone": zone,
             "lat": lat,
@@ -749,13 +1118,11 @@ def build_output(flat_result, port_path, photos=None, passages=None):
         "photos": photos or [],
         "guide_port": guide_port,
     }
+    output["fiabilite"] = compute_fiabilite(output, source_text, type_sources)
+    return output
 
 def call_mistral_api(text, port_name):
     """Appeler l'API Mistral pour extraire les données."""
-    headers = {
-        "Authorization": f"Bearer {MISTRAL_API_KEY}",
-        "Content-Type": "application/json"
-    }
     payload = {
         "model": MISTRAL_MODEL,
         "messages": [{"role": "user", "content": EXTRACTION_PROMPT.format(text=text, port_name=port_name)}],
@@ -763,87 +1130,27 @@ def call_mistral_api(text, port_name):
         "max_tokens": 12288,            # Schéma large (28 champs + 2 tableaux + quais) : éviter la troncature
         "response_format": {"type": "json_object"}  # Force une sortie JSON valide
     }
+    try:
+        choice = mistral_post(MISTRAL_API_URL, payload, f"Mistral pour {port_name}")["choices"][0]
+        if choice.get("finish_reason") == "length":
+            print(f"Reponse tronquee (max_tokens) pour {port_name}: augmenter max_tokens")
+        content = choice["message"]["content"]
 
-    last_error = None
-    for attempt in range(1, MAX_RETRIES + 1):
+        # Nettoyer la réponse pour extraire le JSON
+        if "```json" in content:
+            content = content.split("```json")[1].split("```")[0].strip()
+        elif "```" in content:
+            content = content.split("```")[1].split("```")[0].strip()
+
+        # Parser le JSON
         try:
-            throttle_api()
-            response = requests.post(MISTRAL_API_URL, headers=headers, json=payload, timeout=REQUEST_TIMEOUT)
-            response.raise_for_status()
-            choice = response.json()["choices"][0]
-            if choice.get("finish_reason") == "length":
-                print(f"Reponse tronquee (max_tokens) pour {port_name}: augmenter max_tokens")
-            content = choice["message"]["content"]
-
-            # Nettoyer la réponse pour extraire le JSON
-            if "```json" in content:
-                content = content.split("```json")[1].split("```")[0].strip()
-            elif "```" in content:
-                content = content.split("```")[1].split("```")[0].strip()
-
-            # Parser le JSON
-            try:
-                return json.loads(content)
-            except json.JSONDecodeError:
-                print(f"Réponse non-JSON pour {port_name}. Tentative de correction...")
-                content = content.replace("’", "'").replace("“", '"').replace("”", '"')
-                return json.loads(content)
-        except Exception as e:
-            last_error = e
-            print(f"Erreur avec Mistral pour {port_name} (tentative {attempt}/{MAX_RETRIES}): {e}")
-            if attempt < MAX_RETRIES:
-                time.sleep(retry_delay(e, attempt))
-
-    return {"error": str(last_error), "port": port_name}
-
-def save_result(result, pdf_path, output_dir):
-    """Sauvegarder le résultat dans un fichier JSON."""
-    port_name = get_port_name(pdf_path)
-    relative_path = pdf_path.relative_to(INPUT_DIR)
-    output_path = output_dir / relative_path.parent / f"{port_name}.json"
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(result, f, indent=2, ensure_ascii=False)
-    print(f"Résultat sauvegardé: {output_path}")
-
-def process_pdf(pdf_path):
-    """Traiter un seul PDF."""
-    port_name = get_port_name(pdf_path)
-    print(f"Traitement de {port_name} ({pdf_path})...")
-
-    text = extract_text_from_pdf(pdf_path)
-    if not text:
-        print(f"Aucun texte extrait pour {port_name}")
-        return None
-
-    result = call_mistral_api(text, port_name)
-    if "error" in result:
-        print(f"Erreur API pour {port_name}: {result['error']}")
-        return None
-
-    output = build_output(result, pdf_path, passages=parse_passages(text))
-    save_result(output, pdf_path, OUTPUT_DIR)
-    return output
-
-def process_all_pdfs():
-    """Traiter tous les PDFs dans l'arborescence."""
-    pdf_paths = list(INPUT_DIR.rglob("*.pdf"))
-    print(f"{len(pdf_paths)} PDFs trouvés dans {INPUT_DIR}")
-
-    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-        futures = []
-        for pdf_path in pdf_paths:
-            time.sleep(REQUEST_DELAY)
-            futures.append(executor.submit(process_pdf, pdf_path))
-
-        for future in as_completed(futures):
-            try:
-                future.result()
-            except Exception as e:
-                print(f"Erreur dans le traitement: {e}")
-
-    print("Tous les PDFs ont été traités !")
+            return json.loads(content)
+        except json.JSONDecodeError:
+            print(f"Réponse non-JSON pour {port_name}. Tentative de correction...")
+            content = content.replace("’", "'").replace("“", '"').replace("”", '"')
+            return json.loads(content)
+    except Exception as e:
+        return {"error": str(e), "port": port_name}
 
 # --- EXÉCUTION ---
 def get_output_path(port_path, output_dir=OUTPUT_DIR):
@@ -863,13 +1170,7 @@ def save_port_result(result, port_path, output_dir):
 
 def list_port_documents(port_path):
     """List port sources, prioritizing guides over archives and photo folders."""
-    candidates = port_path.glob("*") if port_path.parent == INPUT_DIR else port_path.rglob("*")
-    documents = [
-        path for path in candidates
-        if path.is_file()
-        and not path.name.startswith("~$")
-        and path.suffix.lower() in SUPPORTED_EXTENSIONS
-    ]
+    documents = list_port_files(port_path, SUPPORTED_EXTENSIONS)
 
     def priority(path):
         relative = path.relative_to(port_path)
@@ -917,7 +1218,8 @@ def process_port(port_path, overwrite=False):
         return None
 
     photos = collect_photos(port_path, get_output_path(port_path), overwrite=overwrite)
-    output = build_output(result, port_path, photos=photos, passages=parse_passages(text))
+    output = build_output(result, port_path, photos=photos,
+                          passages=parse_passages(text), source_text=text)
     save_port_result(output, port_path, OUTPUT_DIR)
     return output
 
@@ -925,11 +1227,7 @@ def discover_ports():
     """A port is an immediate child directory of a country directory."""
     ports = []
     for country_path in sorted(path for path in INPUT_DIR.iterdir() if path.is_dir()):
-        direct_guides = [
-            path for path in country_path.iterdir()
-            if path.is_file() and path.suffix.lower() in {".doc", ".docx"}
-        ]
-        if direct_guides:
+        if direct_guides(country_path):
             ports.append(country_path)
         for port_path in sorted(path for path in country_path.iterdir() if path.is_dir()):
             if port_path.name.casefold() in {
@@ -941,12 +1239,16 @@ def discover_ports():
                 ports.append(port_path)
     return ports
 
+def filter_ports(port_paths, port_filter):
+    """Restreindre la liste des ports à ceux dont le chemin contient `port_filter`."""
+    if not port_filter:
+        return port_paths
+    needle = port_filter.casefold()
+    return [path for path in port_paths if needle in str(path).casefold()]
+
 def process_all_ports(overwrite=False, port_filter=None, dry_run=False):
     """Process missing ports by default."""
-    port_paths = discover_ports()
-    if port_filter:
-        needle = port_filter.casefold()
-        port_paths = [path for path in port_paths if needle in str(path).casefold()]
+    port_paths = filter_ports(discover_ports(), port_filter)
     if not overwrite:
         port_paths = [path for path in port_paths if not get_output_path(path).exists()]
 
@@ -978,6 +1280,14 @@ def process_all_ports(overwrite=False, port_filter=None, dry_run=False):
     else:
         print("Tous les ports ont ete traites !")
 
+def update_json_key(output_path, key, value):
+    """Mettre à jour une seule clé d'un JSON existant, en laissant le reste intact."""
+    with open(output_path, encoding="utf-8") as f:
+        data = json.load(f)
+    data[key] = value
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
 def process_photos_only(port_filter=None, overwrite=False):
     """Copier/renommer les photos et completer la cle `photos` des JSON existants.
 
@@ -985,13 +1295,10 @@ def process_photos_only(port_filter=None, overwrite=False):
     sont effectues, et uniquement pour les ports dont le dossier photos/
     n'existe pas encore (sauf --overwrite).
     """
-    port_paths = discover_ports()
-    if port_filter:
-        needle = port_filter.casefold()
-        port_paths = [path for path in port_paths if needle in str(path).casefold()]
+    port_paths = filter_ports(discover_ports(), port_filter)
 
     for port_path in port_paths:
-        if not list_port_photos(port_path) and not list_port_ppts(port_path):
+        if not list_port_photos(port_path) and not list_port_embedded_docs(port_path):
             continue
         output_path = get_output_path(port_path)
         print(f"Photos de {port_path.relative_to(INPUT_DIR)}...")
@@ -999,11 +1306,7 @@ def process_photos_only(port_filter=None, overwrite=False):
         if not output_path.exists():
             print(f"  JSON absent ({output_path}): cle 'photos' ajoutee lors de l'extraction")
             continue
-        with open(output_path, encoding="utf-8") as f:
-            data = json.load(f)
-        data["photos"] = photos
-        with open(output_path, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+        update_json_key(output_path, "photos", photos)
         print(f"  JSON mis a jour: {output_path} ({len(photos)} photos)")
 
     print("Photos traitees !")
@@ -1014,10 +1317,7 @@ def process_passages_only(port_filter=None):
     Aucune extraction de guide via l'API : on relit le texte des sources en
     local (pas d'OCR) et on n'ecrit que la cle 'passages'. Les autres cles du
     JSON sont laissees intactes."""
-    port_paths = discover_ports()
-    if port_filter:
-        needle = port_filter.casefold()
-        port_paths = [path for path in port_paths if needle in str(path).casefold()]
+    port_paths = filter_ports(discover_ports(), port_filter)
 
     updated = 0
     for port_path in port_paths:
@@ -1027,11 +1327,7 @@ def process_passages_only(port_filter=None):
             continue
         text = build_port_text(port_path, extractor=extract_text_local)
         passages = parse_passages(text)
-        with open(output_path, encoding="utf-8") as f:
-            data = json.load(f)
-        data["passages"] = passages
-        with open(output_path, "w", encoding="utf-8") as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
+        update_json_key(output_path, "passages", passages)
         print(f"  {output_path.relative_to(OUTPUT_DIR)}: {len(passages)} passage(s)")
         updated += 1
 
