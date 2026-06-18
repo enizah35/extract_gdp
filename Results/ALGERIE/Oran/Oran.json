@@ -1,0 +1,181 @@
+{
+  "port": {
+    "nom": "Oran",
+    "pays": "Algérie",
+    "zone": "MEDOC",
+    "lat": 35.7167,
+    "lon": -0.6333
+  },
+  "quais": [
+    {
+      "nom": "Quai Cadix",
+      "axe": "083°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "Nombre suffisant",
+      "defenses": "Défenses creuses et cylindriques en caoutchouc.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Casablanca",
+      "axe": "172°",
+      "type": "plein",
+      "longueur": "230",
+      "hauteur": "",
+      "bollards": "Bollards",
+      "defenses": "Défenses cylindriques creuses, espacées de 20m.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "GUEPRATTE",
+      "Avril 2015"
+    ],
+    [
+      "LA FAYETTE",
+      "Avril 2011"
+    ],
+    [
+      "GERMINAL",
+      "Mars 2010"
+    ],
+    [
+      "GUEPRATTE",
+      "Février 2009"
+    ],
+    [
+      "CDT BIROT",
+      "Janvier 2008"
+    ],
+    [
+      "CDT BOUAN",
+      "Novembre 2006"
+    ]
+  ],
+  "photos": [
+    "photos/bateaux-et-usine-port-oran.jpeg",
+    "photos/batiments-portaires-navires-oran-vue-large.jpeg",
+    "photos/batiments-portaires-oran-vue-mer.jpeg",
+    "photos/batiments-portuaire-quai-oran-bateaux.jpeg",
+    "photos/carte-nautique-port-oran-consignes-alfan.png",
+    "photos/entretien-tuyauteries-quai-oran.jpeg",
+    "photos/fort-santa-cruz-oran-vue-loin.jpeg",
+    "photos/oran-port-brumeux-bateaux-ville.jpeg",
+    "photos/phare-entree-port-oran-ville.jpeg",
+    "photos/quai-surveillance-port-oran-personnel.jpeg",
+    "photos/remorqueur-port-oran-bateaux-conteneurs.jpeg",
+    "photos/remorqueur-port-oran-en-mer.jpeg",
+    "photos/remorqueur-port-oran-jetee-ouest.jpeg",
+    "photos/tour-urbaine-oran-crepuscule.jpeg",
+    "photos/vue-aerienne-port-oran-santa-cruz.jpg",
+    "photos/vue-port-mur-djebel-oran.jpeg",
+    "photos/vue-port-oran-bateaux-quais.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "35.7167, -0.6333",
+    "port_apercu": "Oran, deuxième ville d'Algérie, est un port civil actif situé en Méditerranée occidentale. La ville compte environ 1,7 million d'habitants et est un centre commercial important. Le port est protégé par une longue jetée et dispose de plusieurs quais pour l'accostage des navires.",
+    "att_carac": "Les torchères d'Arzew servent d'amers de nuit, visibles de loin. La jetée est souvent submergée par les paquets de mer par fort vent d'Ouest. L'atterrissage peut être difficile malgré la présence d'amers visibles. Un décalage de 190 mètres a été observé avec le système SENIN.",
+    "att_senin": "Décalage de 190 mètres vers le SW observé avec le système SENIN.",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Veille"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "Aucun salut n'est attendu, les autorités locales ne peuvent le rendre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16, dégagement canal 14.",
+    "ep_pilotage_obs": "Les pilotes parlent français et sont compétents. Ils peuvent être embarqués à 1 ou 2 nautiques au nord de la jetée du large.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont puissants mais peuvent avoir des difficultés à tirer lentement. Il est conseillé de demander un 'minimum à tirer' pour éviter les dommages.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement par barges.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Ravitaillement par camions citernes.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "CNAN : 39.39.31 ou 39.39.32. Ambulance : 39.25.18 ou 39.30.26.",
+    "med_hopitaux": "Hôpital Militaire Régional Universitaire d'Oran (très moderne, soins gratuits).",
+    "telephones": [
+      [
+        "Direction du port autonome d'Oran",
+        "33.53.52",
+        ""
+      ],
+      [
+        "Consulat Général de France",
+        "33.55.75",
+        ""
+      ],
+      [
+        "Consul Général adjoint",
+        "33.54.96",
+        ""
+      ],
+      [
+        "Vice-Consul",
+        "33.37.98",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "21 69 42 93",
+        ""
+      ],
+      [
+        "Commandant de la base navale de Mers-El-Kébir",
+        "33.22.99 ou 39.74.44",
+        ""
+      ],
+      [
+        "CNAN",
+        "39.39.31 ou 39.39.32",
+        ""
+      ],
+      [
+        "Ambulance",
+        "39.25.18 ou 39.30.26",
+        ""
+      ]
+    ],
+    "cp_autorites": "Direction du port autonome d'Oran : 33.53.52. Commandant de la base navale de Mers-El-Kébir : 33.22.99 ou 39.74.44.",
+    "cp_circulation": "La circulation sur le quai est restreinte au personnel autorisé en raison des mesures de sécurité.",
+    "cp_locales": "Pas de permissionnaires en raison des risques d'attentats. Les visites sont organisées et encadrées par les services de sécurité algériens.",
+    "cp_incendie": "Bureau de prévention et antenne d'intervention incendie dans l'enceinte du port. Pompiers de la ville en renfort. Chaque quai possède 2 bouches incendie de 100 mm de diamètre.",
+    "cp_douane": "Direction Régionale des Douanes gare maritime Port d'Oran : 39.31.73 - 31.33.73. Sûreté nationale : Château Neuf : 34.88.23.",
+    "cp_autorisations": "Plongées sous coque quotidiennes effectuées en commun avec des plongeurs algériens. Autorisations nécessaires pour les plongées et la mise à l'eau des embarcations.",
+    "cultes_lieux": "Église St. Eugène, Église méthodiste, 2, Bd. Abane Ramdane.",
+    "cultes_cimetiere": "Cimetières militaires français d'Oran (le 'Petit Lac') et de Mers-El-Kébir, entretenus par des jardiniers appointés par le Ministère des Anciens Combattants."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "rav_elec_spec",
+      "rav_elec_obs"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      }
+    ]
+  }
+}

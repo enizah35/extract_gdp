@@ -1,0 +1,201 @@
+{
+  "port": {
+    "nom": "kavala",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 40.9389,
+    "lon": 24.4097
+  },
+  "quais": [
+    {
+      "nom": "Quai Vassileos Pavlou",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Aucune défense",
+      "coupee": ""
+    },
+    {
+      "nom": "Jetée Sud",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Est",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Jetée Nord-Ouest",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT DE PIMODAN",
+      "Octobre 1984"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "40.9389, 24.4097",
+    "port_apercu": "Kavala est une ville grecque de 60 000 habitants, située en amphithéâtre ouvert à l'Est. Son économie repose sur la pêche, la culture du tabac, les industries chimiques et l'exploitation pétrolière. La ville possède une forteresse byzantine et un ancien quartier musulman.",
+    "att_carac": "Le port de commerce est formé par la jetée Sud et le quai Est. Une petite darse abrite le port de pêche au Nord-Est. Un quai de plaisance et un embarcadère pour ferries se trouvent au Nord. Une jetée avec un club nautique est située à l'Ouest.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "Embarcation blanche et verte",
+    "ep_pilotage_obs": "Le pilote embarque juste avant de franchir les passes.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Le port dispose d'un remorqueur de 1000 CV environ.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Nombreuses bouches à eau sur le quai Vassileos Pavlou, mais problèmes de mise en œuvre, rouille et eaux boueuses. Tarif doublé en heures non ouvrables.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "AMERIKANIKU - 113 Erethrou Stavrou, Tel: 228 517 à 519 - 228 688",
+    "telephones": [
+      [
+        "Urgence",
+        "100",
+        ""
+      ],
+      [
+        "Police du port",
+        "223 - 716",
+        ""
+      ],
+      [
+        "Renseignements",
+        "222 - 905",
+        "Heures ouvrables seulement"
+      ],
+      [
+        "Ambassade de France en Grèce",
+        "(00 30 210) 339 10 00",
+        "Depuis la France"
+      ],
+      [
+        "Attaché de Défense à Athènes",
+        "(00 30 210) 724 02 57",
+        ""
+      ],
+      [
+        "Secrétaire",
+        "724 44 68",
+        ""
+      ],
+      [
+        "SAKIS STAVROPOULOS - Budget licence",
+        "(051) 228 785",
+        ""
+      ],
+      [
+        "FTINLI agora S.A SUPER MARKETS",
+        "(051) 224 841",
+        ""
+      ],
+      [
+        "TOSCA BEACH",
+        "224 866",
+        ""
+      ],
+      [
+        "GALAXY",
+        "225 521",
+        ""
+      ],
+      [
+        "OCEANIS",
+        "221 080",
+        ""
+      ],
+      [
+        "OLYMPION",
+        "222 037",
+        ""
+      ],
+      [
+        "Office Hellénique du tourisme",
+        "222 425",
+        ""
+      ],
+      [
+        "BLUE CITY TOURS",
+        "832 866",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine de corvette, commandant du port de Kavala. Bureaux de la capitainerie au premier étage du bâtiment de l'O.T.E., avenue VASSILEOS PAVLOU. Tel: 223 716.",
+    "cp_circulation": "Aucune restriction imposée par les autorités.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Urgence: 100. Police du port: 223 - 716. Renseignements (heures ouvrables seulement): 222 - 905.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Cathédrale orthodoxe - Place OKTOVRIOU, Eglise catholique - Place OKTOVRIOU.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.531,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_qualite",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "cp_locales",
+      "cp_incendie",
+      "cp_autorisations",
+      "cultes_cimetiere",
+      "quais[2].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

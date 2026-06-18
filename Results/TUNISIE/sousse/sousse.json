@@ -1,0 +1,221 @@
+{
+  "port": {
+    "nom": "sousse",
+    "pays": "Tunisie",
+    "zone": "MEDCENT",
+    "lat": 36.01,
+    "lon": 10.52
+  },
+  "quais": [
+    {
+      "nom": "Quai du commerce",
+      "axe": "",
+      "type": "plein",
+      "longueur": "322",
+      "hauteur": "9",
+      "bollards": "Tous les 15 mètres",
+      "defenses": "Défenses cylindriques de caoutchouc enchaînées sur le tombant du quai",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des Alfas",
+      "axe": "",
+      "type": "plein",
+      "longueur": "170",
+      "hauteur": "8",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle perpendiculaire",
+      "axe": "",
+      "type": "plein",
+      "longueur": "130",
+      "hauteur": "8 (côté Est), 4 (côté Ouest)",
+      "bollards": "",
+      "defenses": "Défenses cylindriques de caoutchouc enchaînées sur le tombant du quai",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste à quai côté Sud",
+      "axe": "",
+      "type": "",
+      "longueur": "70",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Perré continu",
+      "axe": "",
+      "type": "plein",
+      "longueur": "560",
+      "hauteur": "8 (devant l'épi Sud), 4 (devant la digue Sud)",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste sur ducs d'Albe",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "8",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste à quai côté Sud",
+      "axe": "",
+      "type": "",
+      "longueur": "100",
+      "hauteur": "8",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "MONTCALM",
+      "Juin 2009"
+    ],
+    [
+      "MONTCALM",
+      "Mai 2005"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2004"
+    ],
+    [
+      "JEAN BART",
+      "Mai 2004"
+    ]
+  ],
+  "photos": [
+    "photos/vue-aerienne-port-sousse-amers-jetee.jpeg",
+    "photos/vue-aerienne-port-sousse-installations-cotieres.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.0100, 10.5200",
+    "port_apercu": "Sousse, troisième ville de Tunisie, est un port historique bien abrité avec un chenal balisé. La région est touristique, avec des plages et un climat modéré. Le port est principalement commercial, sans installations navales dédiées.",
+    "att_carac": "Le port est accessible par un chenal dragué à 8,5 m et orienté Est-Ouest. Les marques latérales sur les moles des épis nord et sud facilitent l'identification de l'entrée. Le coffre indiqué sur les cartes n'existe plus.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact avec le port"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF chenal 16, dégagement chenal 14",
+    "ep_pilotage_obs": "Pilotage obligatoire pour les navires de plus de 100 tonneaux. La qualité du pilotage est aléatoire mais les pilotes parlent français.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Le port dispose d'un remorqueur de 1200 CV. Son action est douce et efficace, mais il ne fournit pas de remorque.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole par camions citernes de 33 m3. Débit d'environ 40 m3/h. Qualité correcte mais coûts prohibitifs.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Branchement en eau douce sur le quai avec raccord Guillemin DN45. Pression correcte mais vanne d'alimentation en mauvais état.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "60A à 380V",
+    "rav_elec_obs": "Branchement possible mais limité.",
+    "med_ssp": "SAMU : 190",
+    "med_hopitaux": "CHU Farhat Hached (Av. Farhat Hached : 03.21.411), Hôpital Sahloul, Clinique Les Oliviers (2 km au nord de Sousse).",
+    "telephones": [
+      [
+        "SAMU",
+        "190",
+        "Urgences médicales"
+      ],
+      [
+        "Capitainerie du Port",
+        "27755 ou 24401",
+        "Incendie"
+      ],
+      [
+        "Police des frontières",
+        "27285",
+        "Bureau dans l'enceinte du port"
+      ],
+      [
+        "Douane",
+        "24191",
+        "Bureau à la sortie du port"
+      ],
+      [
+        "Commissariat de Police",
+        "25566",
+        "Av. H. Bourguiba"
+      ],
+      [
+        "Gouverneur de Sousse",
+        "31800",
+        "Boulevard Aboul Kalem Echabbi"
+      ],
+      [
+        "Garnison de Sousse",
+        "32730 - 32611",
+        "Route de Kala-Srira"
+      ],
+      [
+        "Président de la Municipalité de Sousse",
+        "36058, 25010, 25211, 26058",
+        "Avenue Mohamed V"
+      ]
+    ],
+    "cp_autorites": "Direction du port de Sousse (civile, dépend de l'OPNT).",
+    "cp_circulation": "Accès au port sans difficulté pour le personnel en civil muni de sa carte d'identité.",
+    "cp_locales": "Interdit de photographier les enceintes militaires et la ville depuis le phare de Casbah.",
+    "cp_incendie": "Contacter la Capitainerie du Port : 27755 ou 24401.",
+    "cp_douane": "Bureau de la douane situé à la sortie du port. Bureau de la police des frontières dans l'enceinte du port.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Église St Félix (devant la gare routière, tel: 73 224 596). Culte catholique tous les jours à 18h15 et le dimanche à 09h30. Culte protestant le dimanche à 11h00.",
+    "cultes_cimetiere": "Cimetière français rue du Kairouanet."
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "cp_autorisations",
+      "quais[3].type",
+      "quais[6].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (med_hopitaux: CHU Farhat Hached (Av. Farhat Hached : 03.21.411), Hôpital Sahloul, Clinique Les Oliviers (2 km au nord de Sousse).)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

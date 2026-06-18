@@ -1,0 +1,77 @@
+{
+  "port": {
+    "nom": "Mytilene",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 39.1069,
+    "lon": 26.5573
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "",
+      "longueur": "120",
+      "hauteur": "",
+      "bollards": "Espacés environ tous les 20 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "39.1069, 26.5573",
+    "port_apercu": "Mytilène, ou Lesbos, est la troisième plus grande île grecque, située face à la Turquie. Elle est montagneuse et compte de nombreux petits ports et plages. La ville principale, Mytilène, est une bourgade plaisante située au sud-est de l'île.",
+    "att_carac": "Aucune caractéristique particulière mentionnée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "VHF"
+      ],
+      [
+        "12",
+        "156.600",
+        "VHF"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Uniquement pour les ferrys.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Services non appréciés par le Pluton.",
+    "rav_comb_dispo": "Partiel",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole par camion.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Branchement possible sur le quai, raccord d'eau fourni par la Marine Grecque.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Aucun service médical d'urgence ni ambulance.",
+    "med_hopitaux": "Hôpital général à Mytilène : tous services représentés. Personnel renforcé par du personnel militaire.",
+    "telephones": [],
+    "cp_autorites": "Commandant du Port : Mr APOSTOLAKIS Christos",
+    "cp_circulation": "Aucune restriction imposée par les autorités.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Interdiction de plonger dans le port.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "ARAGO",
+      "Novembre 2008"
+    ],
+    [
+      "PLUTON",
+      "Juin 1995"
+    ]
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "port": {
+    "nom": "la spezzia",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 44.1067,
+    "lon": 9.8439
+  },
+  "quais": [
+    {
+      "nom": "Quai Scali",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Les bâtiments peuvent culer jusqu'à 3 à 4 m du quai et mettre une coupée à terre."
+    },
+    {
+      "nom": "Quai Giovannini",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Môles Varicella",
+      "axe": "",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "",
+      "bollards": "14 grosses défenses cylindriques disposées tous les 15 m. A chaque défense est associé un bollard.",
+      "defenses": "14 grosses défenses cylindriques disposées tous les 15 m.",
+      "coupee": "Les bâtiments d’un T.E < 5m peuvent être accostés le long de ce quai. Ceux d’un T.E de 5 à 10m doivent utiliser des ras débordoirs."
+    },
+    {
+      "nom": "Quai San Vito",
+      "axe": "085",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Calata Païta",
+      "axe": "",
+      "type": "plein",
+      "longueur": "530",
+      "hauteur": "",
+      "bollards": "Bien gréé en bollards et défenses disposés à intervalles de 20 mètres.",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo Lagora",
+      "axe": "126",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/bateaux-militaires-quai-la-spezzia.jpeg",
+    "photos/batiment-militaire-quai-la-spezzia.jpeg",
+    "photos/batiments-militaires-port-la-spezzia.jpeg",
+    "photos/bouees-ravitaillement-eau-douce-la-spezia.jpeg",
+    "photos/chateau-medieval-vue-cotiere-spezzia.jpeg",
+    "photos/chateau-rocheux-vue-mer-la-spezia.jpeg",
+    "photos/entree-port-la-spezia-vue-mer-2.jpeg",
+    "photos/entree-port-la-spezia-vue-mer.jpeg",
+    "photos/entree-port-militaire-la-spezzia.jpeg",
+    "photos/evacuation-eaux-quai-spezzia.jpeg",
+    "photos/fort-mer-signalisation-la-spezia.jpeg",
+    "photos/fregate-maestrale-quai-la-spezia.jpeg",
+    "photos/monument-colline-vue-lointaine-spezzia.jpeg",
+    "photos/paysage-cotier-la-spezia-baie.jpeg",
+    "photos/paysage-cotier-la-spezia-bateau.jpeg",
+    "photos/paysage-cotier-port-la-spezzia.jpeg",
+    "photos/paysage-industriel-port-la-spezzia.jpeg",
+    "photos/paysage-lointain-monte-rocchetta-la-spezia.jpeg",
+    "photos/phare-colline-spezia-vue-lointaine.jpeg",
+    "photos/phare-cotier-golfe-la-spezzia.jpeg",
+    "photos/pilote-port-spezia-en-navigation.jpeg",
+    "photos/port-la-spezia-cheminee-blanche-montagnes.jpeg",
+    "photos/prises-electriques-port-spezia.jpeg",
+    "photos/remorqueur-port-avec-oiseaux-mer.jpeg",
+    "photos/remorqueur-port-venise-bouees-mouillage.jpeg",
+    "photos/vue-port-la-spezia-quais-arrivees.jpeg",
+    "photos/vue-port-quais-la-spezia.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "44.1067, 9.8439",
+    "port_apercu": "Le port de La Spezia est situé au fond du golfe naturel, à l'extrémité orientale de la côte de Ligurie, sur la ligne Pise-Gênes. C'est un port bien abrité, presque entièrement reconstruit après les bombardements de la dernière guerre. Il est à la fois un centre industriel actif et un port militaire important.",
+    "att_carac": "L'atterrissage en venant de l'Ouest ne pose aucun problème. La vitesse à l'intérieur de la première rade est limitée à 6 nœuds. Les amers remarquables incluent un ensemble de 4 cheminées et un pylône sur le Mont Rochetta. Les courants du golfe de La Spezia portent au Sud le long de la côte Ouest et au Nord le long de la côte Est.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "14",
+        "156.7 MHz",
+        "Contact avec la pilotine"
+      ],
+      [
+        "68",
+        "156.4 MHz",
+        "Canal d’approche"
+      ]
+    ],
+    "ep_salut": "Salut à la terre (21 coups) puis salut en retour par la batterie italienne. Ensuite salut (de 15 coups) à la marque de l'amiral.",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF 14",
+    "ep_pilotage_obs": "Un pilote civil embarque sur demande par pilotine civile dans l'avant-port.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "12",
+    "ep_remor_obs": "Douze remorqueurs (jusqu'à 1 350 CV) sont stationnés à La Spezia. Cinq d'entre eux sont équipés de moyens de lutte contre l'incendie.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement possible par barge de 15 t, débit de 40 m³/h. Aux môles \"Varicella\", ravitaillements par bouche à quai, raccords OTAN.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Approvisionnements par bouches sur le quai. 1 bouche pour 3 bâtiments. La pression est faible.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "440 V 60 Hz, 380 V 50 Hz, 115/220 V",
+    "rav_elec_obs": "Intensité max : 1 000 A. Ces armoires sont prévues pour permettre le branchement de câbles à l'extrémité nue.",
+    "med_ssp": "Infirmerie de l'arsenal : Tél. 2069 ou 7213/200. Un tour de garde médicale est assuré chaque jour à bord de l’une des frégates italiennes présentes dans l’arsenal.",
+    "med_hopitaux": "{'nom': 'Hôpital militaire', 'coordonnées': 'Tél. 2460 ou 2679'}; {'nom': 'Hôpital civil ST ANDREA', 'coordonnées': 'via Mario Arso - Tél. 736184 ou 533443'}",
+    "telephones": [
+      [
+        "Permanence Ambassade de France à Rome",
+        "06.68.60.11",
+        ""
+      ],
+      [
+        "Consulat Général de Naples",
+        "081.598.07.11",
+        "Répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence"
+      ],
+      [
+        "Consulat Général de Turin",
+        "011.573.23.11",
+        "Répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence"
+      ],
+      [
+        "Consulat Général de Milan",
+        "02.65.59.141",
+        "Répondeur HNO"
+      ],
+      [
+        "Mission Militaire",
+        "06.687.16.23 – 06.687.15.43",
+        "Fax"
+      ],
+      [
+        "Attaché Naval",
+        "06 684 032 24",
+        "Portable 0335.630.84.57"
+      ],
+      [
+        "Adjoint Attaché Naval",
+        "06 684 032 20",
+        ""
+      ],
+      [
+        "Pompiers - arsenal",
+        "2222",
+        ""
+      ],
+      [
+        "Pompiers - ville",
+        "(0) 2022",
+        ""
+      ],
+      [
+        "Police",
+        "0187 73 44 18",
+        ""
+      ],
+      [
+        "Carabiniers",
+        "0187 50 65 66",
+        ""
+      ],
+      [
+        "Capitainerie du port",
+        "0187 77 80 15",
+        ""
+      ],
+      [
+        "Centre Hiperbare",
+        "0187 77 41 11",
+        "Via Liberta 1"
+      ],
+      [
+        "Infirmerie de l'arsenal",
+        "2069 ou 7213/200",
+        ""
+      ],
+      [
+        "Hôpital militaire",
+        "2460 ou 2679",
+        ""
+      ],
+      [
+        "Hôpital civil ST ANDREA",
+        "736184 ou 533443",
+        ""
+      ],
+      [
+        "Dentiste (hôpital militaire)",
+        "46.295",
+        ""
+      ],
+      [
+        "Caisson de décompression (COMSUBIN, base de VARIGNANO)",
+        "42.333",
+        ""
+      ],
+      [
+        "ALL TIME SERVICE CTR Manager – Edy P. Belotto",
+        "39 (0187) 53 31 16 / 59 94 12",
+        "Fax : 39 (0187) 51 34 13 Portable : 39 (335) 83 28 333"
+      ]
+    ],
+    "cp_autorites": "Directeur du port - capitaine, commandant le port. Directeur du port militaire - un ingénieur général de l'armement.",
+    "cp_circulation": "Aucune permanence n'est exigée aux portes de l'arsenal. L'officier de liaison fournit au personnel des badges autorisant l'entrée dans le port militaire. Les voitures louées n'ont pas eu besoin d'une autorisation, seul le badge individuel suffisait.",
+    "cp_locales": "",
+    "cp_incendie": "Le port dispose d'une caserne de marins pompiers (repère 6) disposant de : 2 bateaux pompes (+ 1 en réparation), 5 remorqueurs équipés de moyens de lutte anti-incendie, 4 camions d'intervention, 3 camions citernes, 1 camion à nacelle élévatrice. Numéros de téléphone pompiers - arsenal 2222 - ville (0) 2022.",
+    "cp_douane": "Des douaniers sont présents à la porte de l’arsenal. Le débarquement d’alcool et de cigarettes est interdit.",
+    "cp_autorisations": "L’autorisation de plonger est demandée dans le LOGREQ. Le premier jour d’escale, elle est confirmée à l’officier de liaison qui précise alors la procédure à suivre.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "cp_locales",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[3].type",
+      "quais[5].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.4)"
+      }
+    ]
+  }
+}

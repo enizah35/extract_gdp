@@ -1,0 +1,124 @@
+{
+  "port": {
+    "nom": "Preveza",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 38.9561,
+    "lon": 20.7506
+  },
+  "quais": [
+    {
+      "nom": "Quai du vieux port",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "0.70 mètres",
+      "bollards": "Tous les 25 mètres",
+      "defenses": "Aucune défense",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "38.9561, 20.7506",
+    "port_apercu": "Le port de Préveza est situé à l’extrémité sud-ouest de l’Épire, en Grèce, face au site d’Aktion. Il commande l’entrée du golfe d’Amvrakikos et est entouré d’un arrière-pays verdoyant et de plages bordant la mer Ionienne. La ville, fondée vers 300 av. J.-C., a une histoire riche influencée par diverses civilisations. L’économie locale repose sur la pêche, l’agriculture et l’élevage.",
+    "att_carac": "Le chenal d'accès est étroit et bien balisé par 4 paires de bouées lumineuses, peu visibles par forte houle. L’alignement d’entrée est bien visible de nuit, mais l’amer postérieur est caché par des arbres de jour. Un courant traversier peut atteindre 4.5 nœuds.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "156.6 MHz",
+        "Contact pilote"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 12",
+    "ep_pilotage_obs": "Le pilote parle un anglais moyen avec un fort accent. C’est un capitaine au long cours en retraite.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Pas de remorqueurs disponibles.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76, GO, MDO",
+    "rav_comb_obs": "Ravitaillement par camion citerne. Prévoir raccord anglo-saxon.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "3 bouches espacées de 100 mètres sur le quai. Débit de 50 l/mn à 2.5 bar.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Courant fourni par le bord. Pas de borne à quai.",
+    "med_ssp": "Pompiers (tél: 199, ne parlent que grec).",
+    "med_hopitaux": "Hôpital de Préveza (tél: 22 871), 150 lits, 2 chirurgiens, 4 spécialistes.",
+    "telephones": [
+      [
+        "Poste",
+        "22993",
+        "Bureau de poste"
+      ],
+      [
+        "Compagnie téléphonique",
+        "31399",
+        ""
+      ],
+      [
+        "Bureau des télégraphes (OTE)",
+        "",
+        "Ouvert de 07h00 à 23h00"
+      ],
+      [
+        "Coach services Preveza - Athènes",
+        "22 213",
+        ""
+      ],
+      [
+        "Coach services Preveza - Ionnina",
+        "22 246",
+        ""
+      ],
+      [
+        "Inter-rent",
+        "22 037 - 27 657",
+        "Location de voitures"
+      ],
+      [
+        "Rent A Car Papalexandratos & CO",
+        "28137",
+        "Location de voitures"
+      ],
+      [
+        "Hôtel Kléopatra",
+        "51 297 - 51 298",
+        "Location de scooters"
+      ],
+      [
+        "Commandant du port",
+        "22226",
+        ""
+      ],
+      [
+        "Hôtel Preveza Beach",
+        "51481",
+        ""
+      ],
+      [
+        "Hôtel Aktaeon",
+        "22 258",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du port (officier de marine détaché, parle anglais). Capitainerie. Deux vedettes du Coast Guard.",
+    "cp_circulation": "Aucune restriction, libre circulation.",
+    "cp_locales": "",
+    "cp_incendie": "Pompiers (tél: 199, ne parlent que grec). Caserne: 39 personnes, capacité d’intervention sur les bâtiments. Adresse: rue Spiliadou.",
+    "cp_douane": "Douane peu active, installée dans une ancienne construction à l’entrée sud de la ville. Souvent fermée, s’adresser à la capitainerie.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Églises orthodoxes. Mosquée en ruines.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "LA BOUDEUSE",
+      "Septembre 1991"
+    ]
+  ]
+}

@@ -1,0 +1,183 @@
+### SOURCE: acc sebastopol 210407.doc
+DATE / HEURE		Samedi 20 avril 07, à 09H00 C
+				
+
+LIEU				Sébastopol
+ 
+
+TYPE DE MANŒUVRE	Accostage tribord à quai, quai des passagers, poste 143
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent S 20 nds dans la baie du sud, pas de houle
+
+ENVIRONNEMENT
+
+Quai des passagers, axé au 179/359, longueur 220 m, quai plein.
+
+Quai à 2,5 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des tubes en caoutchouc maintenus par des chaînes (bon état). Il est utile de positionner nos défenses à fleur d’eau.
+
+Les bittes d’amarrage sont espacées de 25 m environ. Voir schéma de positionnement.
+
+Aucun bâtiment accosté le long du quai des passagers, des bâtiments de guerre sont accostés cul à quai dans le sud du quai des passagers. Dans le nord, on trouve le ponton de la gare maritime avec des bacs qui font les liaisons dans la baie du Sud / Nord. 
+
+MOYENS PORTUAIRES
+1 pilote anglophone mais assez directif et un officier de la marine ukrainienne, 1 remorqueur et 1 pousseur.
+
+IDEE DE MANŒUVRE	
+
+Accostage
+A partir de l’alignement au 094°, venir sur un axe au 202° en visant le milieu du quai 143 pour se présenter avec 20° de pointe par rapport à l’axe du quai. Arrondir en final.
+Passer une garde plage avant et un traversier plage AR et s’appuyer dessus. Coller l’arrière du bateau. Si nécessaire, utiliser le remorqueur pour nous coller. Passer rapidement une pointe avant.
+
+
+
+ROLES 	Accostage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MT Gigon
+Asp Morel 
+MP Chollet
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+
+MANŒUVRE d’accostage : 
+
+Atterrissage et approche effectuées sans encombre. Des bâtiments militaires sont mouillés dans la zone d’attente au nord. Le dispositif de séparation de trafic est bien respecté par les bâtiments en sortie. 
+
+Le pilote monte à bord sur l’axe au 094° à 2 nq de l’entrée de la baie du Nord. On le contact sur VHF16 ‘Sebastopol Pilot’, comme le port ‘Sebastopol port control’.
+Le franchissement des passes (250m de large) se fait sans problème malgré un fort vent traversier. Le pilote surestime la dérive du bâtiment et a tendance à vouloir faire venir très droite de la route. Il faut prévoir un danning pour estimer l’écart, l’alignement d’entrée n’était pas franchement visible.
+
+Chenalage de la baie du Nord : des bacs traversiers font des liaisons. Le pilote n’a pas de contact avec ces bacs et nous affirme qu’il ne faut pas s’en soucier. Ils ne nous ont pas perturbé.
+
+Présentation : Le bâtiment est amené plus tôt pour entrer dans la baie du Sud, pour anticiper une dérive gauche dans la giration et pour se présenter avec peu de pointe. Le vent est fort dans le milieu de la baie Sud (effet venturi) faible le long des quais. Le bâtiment a du mal à se maintenir face au vent AV0 et il tombe d’un bord, puis de l’autre. Pour contrecarrer cette tendance, il faut alors stopper le bord au vent, monter AV1 sur un bord et mettre 30° de barre pour ramener le nez dans le vent (20nds). En final le bâtiment se trouve parallèle au quai à 10 mètres en latérale. En complément de la différenciation des machines, les pousseurs sont utilisés pour coller au quai.
+
+Image approximative représentant la traçe ENC sur fond de carte papier. Il n’existe pas de carte ARCS détaillée pour l’accostage à Sébastopol.
+
+
+Il est probable qu’une présentation avec un peu plus d’erre, AV1 sur les deux bords le plus longtemps possible, aurait permis d’éviter les « zigzags » en présentation sur le quai des passagers.
+
+La garde avant et le traversier arrière sont passés. Les lamaneurs, qui sont des cadets de la Marine sont très réactifs.
+Le bâtiment est doucement appuyé sur la garde AV (Td Pas +2/+1 ; Bd pas +1), puis passage des autres aussières. Attention à ne pas trop coller le nez dans la phase d’amarrage au risque d’avoir le bâtiment en équilibre sur une seule défense. La coupée est disposée plage arrière.
+
+Amarrage final : 
+
+
+OBSERVATIONS DU CDT
+
+Surpris par la force du vent dans la baie Sud (20 nds dans l’axe, 10 nds annoncé par le pilote). J’ai un peu trop serré la bouée cardinale car finalement le bâtiment a peu dérivé vers le nord dans la giration.
+Franchissant vers la droite le lit du vent avec une faible erre, réduite par la giration, le nez est venu très brutalement vers la droite. Reprise par de l’angle de barre, 15° puis 25° et AV1 sur tribord, sans difficulté mais lentement. En finale, arrivée avec peu de pointe comme voulu, mais sans pouvoir trop lancer le nez sur tribord en raison du risque de partir fort le vent décollant l’avant.
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: app sebastopol 250407.doc
+DATE / HEURE		Mercredi 25 avril 07, à 09H00 C
+				
+
+LIEU				Sébastopol
+ 
+
+TYPE DE MANŒUVRE	Appareillage tribord à quai, quai des passagers, poste 143
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent nul, pas de houle
+
+ENVIRONNEMENT
+
+Quai des passagers, axé au 179/359, longueur 220 m, quai plein.
+
+Quai à 2,5 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des tubes en caoutchouc maintenus par des chaînes (bon état). Il est utile de positionner nos défenses à fleur d’eau.
+
+Les bittes d’amarrage sont espacées de 25 m environ. Voir schéma de positionnement.
+
+Aucun bâtiment accosté le long du quai des passagers, des bâtiments sont accostés cul à quai dans le sud du quai des passagers. Dans le nord, on trouve les pontons de la gare maritime avec des bacs qui font les liaisons dans la baie du Sud / Nord. 
+
+MOYENS PORTUAIRES
+1 pilote anglophone différent de l’accostage, 1 remorqueur et 1 pousseur.
+
+IDEE DE MANŒUVRE	
+
+Appareillage
+S’appuyer sur la garde AV en différenciant légèrement (Bd pas+2/+3, Td pas +1/0) pour prendre 20 ° de pointe (route au 200°). Culer Td AR 0, la barre à gauche et observer la tendance.
+Si l’arrière revient dans le vent, différencier sur Bd pour prendre plus de pointe. 
+Culer jusque l’axe de sortie au 274° en s’évitant par la droite.
+Mettre un pousseur sur Td arrière pour se protéger d’une retombée sur les bacs et l’autre sur bâbord avant.
+
+
+
+ROLES 	Appareillage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MP Chollet
+MT Cadour 
+LV St Loubert Bié
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+
+MANŒUVRE d’appareillage : 
+Le bâtiment semble stable Td pas +1, Bd pas +1.
+Le bâtiment prend 20° de pointe sans forcer sur la garde AV (différencier légèrement Bd pas+2/+3, Td pas +1/0). Lorsque le bâtiment est axé au 200°, l’arrière est alors bien dégagé des bacs de la gare maritime.
+On cule Td AR 0, la barre à gauche.
+Des à-coups Bd AV0 sont donnés pour accentuer la pointe.
+Une fois bien dégagé Td AR1/ Bd AV0 pour s’éviter par la droite.
+Arrivé dans la baie du Nord en étant bien dégagé de la cardinale Nord, l’erre est cassée Bd AV1 / Td AR0 en continuant la giration pour venir sur l’axe de sortie.
+Les moyens n’ont pas été utilisés.
+
+Image approximative représentant la traçe ENC sur fond de carte papier. Il n’existe pas de carte ARCS détaillée pour l’accostage à Sébastopol.
+
+Le débarquement du pilote (visiblement pressé) s’est fait sans contact VHF avec la pilotine. Celle-ci s’est présentée sans autorisation alors que le bâtiment était encore à 8 nds avant un changement de route.
+
+OBSERVATIONS DU CDT
+
+Déroulement conforme à ce qui était prévu. Manœuvre facilitée par l’absence de vent. Le bâtiment n’est manœuvrable en marche arrière qu’avec les machines, en différenciant, à condition d’avoir une erre limitée ce qui réduit l’effet « safran » du dôme sonar.
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE

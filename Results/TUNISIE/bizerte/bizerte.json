@@ -1,0 +1,289 @@
+{
+  "port": {
+    "nom": "bizerte",
+    "pays": "Tunisie",
+    "zone": "MEDCENT",
+    "lat": 37.2744,
+    "lon": 9.8739
+  },
+  "quais": [
+    {
+      "nom": "Quai MELASSE",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai du sport nautique",
+      "axe": "",
+      "type": "creux",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "petites bites d’amarrage de 30 cm de haut, espacées de 6m",
+      "defenses": "petites défenses peu efficaces",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Transatlantique",
+      "axe": "",
+      "type": "plein",
+      "longueur": "500",
+      "hauteur": "",
+      "bollards": "bittes d’amarrage tous les vingt cinq mètres",
+      "defenses": "grosses défenses espacées de 10m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°1 « CP » ou « Centre de plongée »",
+      "axe": "",
+      "type": "",
+      "longueur": "60",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai d'honneur de la base navale de Bizerte",
+      "axe": "",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "4 bittes d'amarrage régulièrement espacées",
+      "defenses": "défenses fixes en caoutchouc noir tous les 10 mètres",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "PLUTON",
+      "Août 2025"
+    ],
+    [
+      "PLUTON",
+      "Avril 2012"
+    ],
+    [
+      "CDT DUCUING",
+      "Novembre 2009"
+    ],
+    [
+      "CDT BOUAN-PLUTON",
+      "Juin/Juillet 2008"
+    ],
+    [
+      "CDT BIROT",
+      "Août/Septembre 2007"
+    ],
+    [
+      "LOIRE",
+      "Septembre 2006"
+    ],
+    [
+      "EV JACOUBET",
+      "Mai 2006"
+    ],
+    [
+      "CDT DUCUING",
+      "Septembre/Octobre 2005"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2004"
+    ],
+    [
+      "ORAGE",
+      "Décembre 2003"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-navire-quai-bizerte.jpeg",
+    "photos/amarrage-quai-bizerte-clef-taud.png",
+    "photos/baril-flottant-quai-port-bizerte.jpeg",
+    "photos/bateau-amarre-jetee-port-bizerte.jpeg",
+    "photos/batiments-militaires-port-bizerte-quai.jpeg",
+    "photos/bouee-rouge-jetee-bizerte.jpeg",
+    "photos/cables-uses-quai-port-bizerte.png",
+    "photos/carte-nautique-port-bizerte-amers.jpeg",
+    "photos/carte-nautique-port-bizerte-anciens-marques.png",
+    "photos/carte-navigation-chenal-port-bizerte.png",
+    "photos/corrosion-remorquage-port-bizerte.jpeg",
+    "photos/corrosion-remorque-port-bizerte.jpeg",
+    "photos/jetee-acces-port-bizerte-2.jpeg",
+    "photos/jetee-acces-port-bizerte.jpeg",
+    "photos/marin-accostage-jetee-port-bizerte.jpeg",
+    "photos/mollage-use-jetee-bizerte.jpeg",
+    "photos/mouillage-use-jetee-port-bizerte.jpeg",
+    "photos/navire-accoste-port-bizerte.jpeg",
+    "photos/navire-accoste-quai-bizerte.jpeg",
+    "photos/pilote-bateau-port-bizerte-monument.jpeg",
+    "photos/pilotine-bizerte-bateau-assistance-portuaire.jpeg",
+    "photos/plan-amarrage-avant-port-bizerte.jpeg",
+    "photos/plan-amarrage-quai-32-plongee.jpeg",
+    "photos/plan-amarrage-quai-32-pluton.jpeg",
+    "photos/pompage-carburant-quai-bizerte.jpeg",
+    "photos/pompe-carburant-quai-bizerte.jpeg",
+    "photos/pont-levant-bizerte-coucher-soleil.jpeg",
+    "photos/pont-levant-port-bizerte-coucher.jpeg",
+    "photos/quai-industriel-port-bizerte-travaux.jpeg",
+    "photos/quai-militaire-port-bizerte-cote-bateau.jpeg",
+    "photos/quai-reparation-navale-port-bizerte.jpeg",
+    "photos/remorqueur-port-bizerte-accostage.jpeg",
+    "photos/station-alimentation-navale-port.jpeg",
+    "photos/station-carburant-quai-bizerte.jpeg",
+    "photos/vue-jetee-militaire-port-bizerte.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "37.2744, 9.8739",
+    "port_apercu": "Bizerte, située à l'extrême nord de la Tunisie, est une ville historique avec un port stratégique. Elle est séparée en plusieurs quartiers distincts, dont la casbah près du vieux port et la ville arabe à flanc de colline. La ville est connue pour son pont mobile barrant le goulet d'accès au lac de Bizerte. La langue officielle est l'arabe, mais le français est largement parlé.",
+    "att_carac": "Le port de Bizerte comprend plusieurs plans d'eau, dont un port pétrolier dragué à 12 mètres et un port-canal aboutissant sur la baie de Sebra. Les courants dans le goulet sont irréguliers et forts, atteignant 3 à 4 nœuds. Les îles Cani, à 12 nautiques au nord-est, offrent une excellente référence pour la navigation.",
+    "att_senin": "Un décalage d'environ 200m a été constaté avec les cartes ENC. Les cartes ARCS fonctionnent bien avec la correction automatique de SENIN.",
+    "veille_radio": [
+      [
+        "VHF16",
+        "156.8 MHz",
+        "Appel général et urgence"
+      ],
+      [
+        "VHF14",
+        "156.7 MHz",
+        "Communication avec le port"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16 puis 14, indicatif 'BIZERTE PORT'",
+    "ep_pilotage_obs": "Les pilotes sont parfois peu sereins et trop directifs. Il est conseillé de contacter le port deux heures à l'avance.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs 'Raf Raf' et 'Joumine' sont habitués aux bâtiments de commerce. Leur manœuvre peut être brutale en position de pousseur non attelé.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Fuel, gazole, mazout",
+    "rav_comb_obs": "Le ravitaillement se fait par camion citerne. Les compagnies pétrolières comme AGIP, MOBIL OIL et ESSO assurent le ravitaillement.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est fournie sans restriction par le port de Bizerte. Le débit n'est pas toujours constant.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V / 32, 63 ou 125 A / 50 Hz",
+    "rav_elec_obs": "Plusieurs bornes de raccordement sont installées autour du quai d'honneur dans la base navale de La Pêcherie.",
+    "med_ssp": "Hôpital HABIB BOGUET (tél. 431422)",
+    "med_hopitaux": "Hôpital HABIB BOGUET - rue SAUSSIER, Clinique JEANNE D'ARC, Clinique TAOUFIK, Hôpital militaire de Tunis",
+    "telephones": [
+      [
+        "Directeur du port de BIZERTE",
+        "431139 - 431412",
+        ""
+      ],
+      [
+        "Commandant du port",
+        "(00 216) 72 431 741 / (00 216) 98 466 522",
+        ""
+      ],
+      [
+        "Accorage et manutention",
+        "432627",
+        ""
+      ],
+      [
+        "Pompiers",
+        "198",
+        ""
+      ],
+      [
+        "Poste de sauvetage",
+        "3168",
+        ""
+      ],
+      [
+        "Commissariat central de la police",
+        "431065 - 431200",
+        ""
+      ],
+      [
+        "Commissariat du port de commerce",
+        "431717",
+        ""
+      ],
+      [
+        "Bureau de garnison",
+        "432950 - 432204 - 432340 - 432304",
+        ""
+      ],
+      [
+        "Receveur des douanes",
+        "431060",
+        ""
+      ],
+      [
+        "Brigade des douanes",
+        "431050",
+        ""
+      ],
+      [
+        "Officier sécurité des frontières du port",
+        "431717",
+        ""
+      ],
+      [
+        "Ambassadeur de France",
+        "74.60.61 - 74.05.61",
+        ""
+      ],
+      [
+        "Ambassade de France à TUNIS",
+        "71 105 111",
+        ""
+      ],
+      [
+        "Consul général de France à TUNIS",
+        "253866 - 333027 - 333866 - 333916",
+        ""
+      ],
+      [
+        "Consul honoraire à Bizerte",
+        "Non spécifié",
+        "Mme EL MABROUK- médecin - 22 rue d’Algérie - Bizerte"
+      ],
+      [
+        "Attaché de défense",
+        "(00 216) 71 105 105 / (00 216) 24 625 000",
+        ""
+      ],
+      [
+        "Assistant de l’attaché de défense adjoint",
+        "(00 216) 71 105 108 / (00 216) 21 936 668",
+        ""
+      ]
+    ],
+    "cp_autorites": "Directeur du port de BIZERTE, Commandant du port, Accorage et manutention",
+    "cp_circulation": "Dans la base navale, les permissionnaires sont escortés par des militaires jusqu’à la sortie de l’arsenal. Une liste du personnel présent à bord est exigée pour le pointage systématique.",
+    "cp_locales": "Aucune consigne locale spécifique.",
+    "cp_incendie": "Pompiers : 198, Poste de sauvetage : 3168",
+    "cp_douane": "Tout débarquement de matériel ou de véhicule doit s'opérer avec accord de la douane. Poste de douane du port le long du canal.",
+    "cp_autorisations": "Les plongées sont autorisées avec ou sans plongeur de la marine tunisienne dès lors qu’il s’agit de plongée sous coque.",
+    "cultes_lieux": "Chapelle de l’institution Sainte Marie, Nouvelle mosquée de BIZERTE, Lieu de culte orthodoxe : rue de Russie, Église réformée, Synagogue",
+    "cultes_cimetiere": "Cimetière français et européen situé à l'ouest de la ville, à côté de l'école des sous-officiers de l'armée de terre."
+  },
+  "fiabilite": {
+    "score_global": 1.0,
+    "champs_absents": [
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "port": {
+    "nom": "catane",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 37.4833,
+    "lon": 15.0833
+  },
+  "quais": [
+    {
+      "nom": "Quai F. CRISPI",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 12",
+      "axe": "333°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 15 mètres",
+      "defenses": "Défenses cylindriques tous les 15 mètres",
+      "coupee": "Nécessite une pointe en belle à l’avant"
+    },
+    {
+      "nom": "Poste 13",
+      "axe": "333°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 15 mètres",
+      "defenses": "Défenses cylindriques tous les 15 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 24",
+      "axe": "354°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Défenses cylindriques tous les 20 mètres",
+      "coupee": "Nécessite une pointe en belle à l’avant"
+    },
+    {
+      "nom": "Quai n°14",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 13 mètres",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°12",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°24",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo sporgente sud est",
+      "axe": "154°",
+      "type": "plein",
+      "longueur": "180",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "EV JACOUBET",
+      "Avril 2016"
+    ],
+    [
+      "EV JACOUBET",
+      "Mars 2016"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-anneau-poste-12-ducuing.jpeg",
+    "photos/amers-jetee-sud-est-poste-13.jpeg",
+    "photos/amers-poste-12-molo-sud-catane.jpeg",
+    "photos/amers-poste-sporgente-nord-catane.jpeg",
+    "photos/batiment-militaire-quai-catane.jpeg",
+    "photos/batiments-cotiers-plage-catane-vue-mer.jpeg",
+    "photos/batiments-militaires-poste-13-languedoc.jpeg",
+    "photos/berth-poste-14-silos-port-catane.jpeg",
+    "photos/bouee-amarre-concrete-port-catane.jpeg",
+    "photos/cruisiere-quai-ville-catane.jpeg",
+    "photos/defenses-mollos-sud-levante-postes-25-a-27.jpeg",
+    "photos/degats-quai-poste-13-languedoc.jpeg",
+    "photos/digue-endommage-brise-lame-catane.jpeg",
+    "photos/domes-catane-arriere-port-panorama-urbain.jpeg",
+    "photos/fortin-entree-port-carte-maritime.jpeg",
+    "photos/fuites-hydrants-mur-port-catane.jpeg",
+    "photos/itinaire-maritime-acces-port-catane.png",
+    "photos/mole-mezzogiorno-postures-273deg-300m.jpeg",
+    "photos/navire-militaire-poste-12-ducuing-septembre-2017.jpeg",
+    "photos/panorama-urbain-cathedrale-catane-loin.jpeg",
+    "photos/phare-port-catane-vue-mer.jpeg",
+    "photos/pilote-maritime-port-catane.jpeg",
+    "photos/pilote-port-catane-mars-2018.jpeg",
+    "photos/plan-amarrage-navire-064-catane.jpeg",
+    "photos/plan-amarrage-submersible-catane-amers.jpeg",
+    "photos/plan-amarrage-submersibles-port-catane.jpeg",
+    "photos/plan-entree-port-catane.jpeg",
+    "photos/plan-manoeuvre-apparaux-port-catane.png",
+    "photos/plan-port-catane-detail-amarrages.png",
+    "photos/plan-port-catane-mars-2018-zones-numerotees.jpeg",
+    "photos/plan-travaux-port-languedoc-mars-2018.jpeg",
+    "photos/poste-amarrage-molo-levante-nord.jpeg",
+    "photos/poste-amarrage-quai-sporgente-centrale-13.jpeg",
+    "photos/poste-quai-molo-levante-ducuing-octobre.jpeg",
+    "photos/poste-refugies-nord-levante-catane.jpeg",
+    "photos/ravitaillement-carburant-camion-catane.jpeg",
+    "photos/ravitaillement-carburant-camion-port-catane.jpeg",
+    "photos/remorqueur-citta-di-siracusa-2010.jpeg",
+    "photos/remorqueur-port-catane-marina-ville.jpeg",
+    "photos/remorqueur-port-catane-sicile.jpeg",
+    "photos/remorqueur-torre-avolos-jean-de-vienne.jpeg",
+    "photos/remorqueurs-port-languedoc-mars-2018.jpeg",
+    "photos/schema-manuvre-accostage-port-catane.png",
+    "photos/telecom-amers-entree-port-catane.jpeg",
+    "photos/trajectoire-navale-acces-port-catane.png",
+    "photos/vue-eloignee-port-catane-minaret.jpeg",
+    "photos/vue-eloignee-port-catane-tour.jpeg",
+    "photos/vue-port-catane-silos-bateaux.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "37.4833, 15.0833",
+    "port_apercu": "Catane, située sur la côte Est de la Sicile, est une ville industrielle et historique, souvent appelée la 'Milan du sud'. Nichée au pied de l'Etna, elle offre un mélange contrasté de patrimoine baroque et de modernité. La ville, reconstruite après un tremblement de terre en 1693, est un centre urbain dynamique avec une population de 727 000 habitants.",
+    "att_carac": "L'atterrissage se fait sur des amers remarquables comme le réservoir blanc au sud de la baie, le dôme de l'église des bénédictins, et les phares de Capo Molini et de la jetée Est. La cheminée à l'Est du port est peu visible, mais une autre située dans son 058° est plus repérable. Une forte houle d'Est peut rendre le franchissement des passes délicat.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Appel de la capitainerie"
+      ],
+      [
+        "12",
+        "156.600",
+        "Dégagement"
+      ],
+      [
+        "10",
+        "156.500",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "Pas de salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12 ou 10",
+    "ep_pilotage_obs": "Le pilote se prend à 1500m dans l'est-sud-est de la jetée par beau temps. Trois pilotes se partagent les mouvements annuels.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Le port dispose de deux remorqueurs (2000 cv). Un remorqueur supplémentaire peut être rallié d'Augusta avec 24 heures de préavis. Le remorqueur St Angelo est récent et de taille conséquente.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "GO",
+    "rav_comb_obs": "Ravitaillement en combustible par camions. Débit de 30M3/h. Pas de ravitaillement possible le dimanche.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Approvisionnement en eau par motopompe ou camion citerne. Qualité de l'eau conforme après analyse bord.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas d'alimentation électrique disponible sur les quais.",
+    "med_ssp": "Urgences, ambulances : 532123, 531921, 497777. Permanence médicale : 7262600 ou 7262601.",
+    "med_hopitaux": "U.S.L. 34 TEL 7591111 toutes disciplines 18 via Paolo Giafimi Catania; U.S.L. 35 TEL 325342 toutes disciplines; U.S.L. 36 TEL 7262111 toutes disciplines; Hôpital civil ARNAS Garibaldi (095) 759-4440-4043. Situé Padiglione 17, Piazza Santa Maria di Gesu, 5, 95123 Catane; Hôpital civil « OSPEDALE CANIZZARO », situé au 829 Via Messina, téléphone : 0957261111; US Naval hospital SIGONELLA SP 69ii 96016 Lentini: Switchboard 0039095861111",
+    "telephones": [
+      [
+        "Capitaine de vaisseau commandant les garde-côtes à Catane",
+        "",
+        ""
+      ],
+      [
+        "Capitainerie du port",
+        "",
+        ""
+      ],
+      [
+        "Vice-Consulat de France à SYRACUSE",
+        "0931 463 909 ou 337 954 405",
+        ""
+      ],
+      [
+        "Consulat général de France à Catane",
+        "",
+        ""
+      ],
+      [
+        "Consulat général de France à Naples",
+        "081-598-07-11",
+        ""
+      ],
+      [
+        "Permanence Ambassade de France",
+        "06 68 60 11",
+        ""
+      ],
+      [
+        "Mission Militaire",
+        "06 68 40 32 20",
+        ""
+      ],
+      [
+        "Portable Permanence",
+        "335 75 69 727",
+        ""
+      ],
+      [
+        "Attaché Naval",
+        "0039 335 630 84 57",
+        ""
+      ],
+      [
+        "Assistant Attaché Défense",
+        "0039 335 81 40 431",
+        ""
+      ],
+      [
+        "Pompiers",
+        "115",
+        ""
+      ],
+      [
+        "Patient administration Department",
+        "+39-095-56-4842 ou +39-335-762-5469",
+        "H24"
+      ],
+      [
+        "MEDEVAC office",
+        "0039 335 578 8151, ou 0039 335762 5469",
+        ""
+      ],
+      [
+        "Policlinico Universitario IstAnest Rianim E Ter Iper-U.O.Med Iperbarica",
+        "+39090-3932-07 OU +39090-3932-47",
+        ""
+      ],
+      [
+        "Centro Analisi Catanese",
+        "",
+        "Entre 7h et 12h"
+      ],
+      [
+        "GO-ETNA - POWERED BY GOINSICILY",
+        "+39 095 8998743, +39 095 8997717, +39 331 38 50 888",
+        "Excursions, Transfers & Rent-a-car"
+      ],
+      [
+        "Cathédrale Ste Agathe",
+        "",
+        "Messe quotidienne à 07h30, 10h00 et 18h00. Messe dominicale à 08h00, 09h30, 11h00, 18h00"
+      ]
+    ],
+    "cp_autorites": "Capitaine de vaisseau commandant les garde-côtes à Catane, Capitainerie du port",
+    "cp_circulation": "Le personnel circule librement. Les douaniers aux portes du port n'effectuent aucun contrôle. Il est possible de rentrer avec des véhicules de location.",
+    "cp_locales": "Le port n'autorise pas la dépose de containers à ordures sur le quai. Les poubelles sont collectées par camion-poubelle.",
+    "cp_incendie": "N° de téléphone des pompiers: 115. Un détachement de pompiers assure une permanence dans le port. Leurs moyens sont limités.",
+    "cp_douane": "Le port de Catane ne respecte pas manifestement les normes ISPS. Aucun contrôle n’est effectué à l’entrée du port et la circulation à pied est libre dans l’enceinte portuaire.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Cathédrale Ste Agathe: Messe quotidienne à 07h30, 10h00 et 18h00. Messe dominicale à 08h00, 09h30, 11h00, 18h00.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "cp_autorisations",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.500)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "port": {
+    "nom": "messine",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 38.1944,
+    "lon": 15.5556
+  },
+  "quais": [
+    {
+      "nom": "Banchina dei vespri",
+      "axe": "",
+      "type": "",
+      "longueur": "102",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Colapesce",
+      "axe": "",
+      "type": "plein",
+      "longueur": "295",
+      "hauteur": "9 à 13 mètres",
+      "bollards": "disposés tous les 20 m environ",
+      "defenses": "Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina 1er septembre 1847",
+      "axe": "",
+      "type": "plein",
+      "longueur": "224",
+      "hauteur": "9 à 10,8 mètres",
+      "bollards": "disposés tous les 20 m environ",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina G. Marconi",
+      "axe": "",
+      "type": "",
+      "longueur": "183",
+      "hauteur": "10 à 14 mètres",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Pelore",
+      "axe": "",
+      "type": "plein",
+      "longueur": "151",
+      "hauteur": "8,6 à 13,5 mètres",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Rizzo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "4,8  sup. 10.5 mètres",
+      "bollards": "disposés tous les 20 m environ",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CAPRICORNE",
+      "Mars 2016"
+    ],
+    [
+      "TAAPE",
+      "Janvier 2016"
+    ],
+    [
+      "ORION",
+      "Avril/Mai 2007"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Novembre 2006"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-pilot-messine-port-soir.jpeg",
+    "photos/batiment-logistique-port-messine-a758.jpeg",
+    "photos/batiment-militaire-quai-port-messine.jpeg",
+    "photos/batiments-quai-rive-fleuve-ensoleille.jpeg",
+    "photos/bittes-amarrage-quai-messine.jpeg",
+    "photos/carte-nautique-port-messine-details.jpg",
+    "photos/patrouille-maritime-guardia-costiera-messine.jpeg",
+    "photos/remorqueur-port-messine-batiments-quai.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.1944, 15.5556",
+    "port_apercu": "Messine est une ville animée située en Sicile, au pied des monts Peloritani. Chef-lieu de province, elle est un port de transit actif et un marché commercial important. La ville a été ravagée par des tremblements de terre et des bombardements, mais reste un point d'accès principal à la Sicile.",
+    "att_carac": "Le détroit de Messine est soumis à des courants pouvant atteindre 4 nœuds. Un tourbillon, le 'CAROFALI', peut se produire devant le phare San Raineri. Les abords sont très sains et l'atterrissage ne présente pas de difficultés majeures.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Appel initial"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Contact avec COMPAMARE MESSINA"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Contact avec MESSINA PILOT"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 16, 12",
+    "ep_pilotage_obs": "Le pilote embarque dans le 045 / SAN SALVATORE / 1 Nq. La pilotine est une vedette à coque noire et superstructures blanches, portant l’inscription PILOTA.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Le port dispose de trois remorqueurs de 800 CV (Macistone, Milae et Muletto). Les remorqueurs doivent être demandés à la capitainerie du port.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement par camion citerne (débit moyen : 20 m3 / heure). Fournisseur : Marina Militare Sezione di Commissario. Un agent local doit être désigné pour les formalités administratives.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Raccordement sans difficulté dans le port de guerre et civil.",
+    "rav_elec_dispo": "Partiel",
+    "rav_elec_spec": "440 V/60 Hz",
+    "rav_elec_obs": "Port civil : pas de raccordement possible. Port militaire : pas de problème de raccordement.",
+    "med_ssp": "Appeler sur la ligne marine 456 pour demander une ambulance militaire. Pour une ambulance d’urgence, appeler également le 113 sur une ligne marine.",
+    "med_hopitaux": "Hôpital militaire MARINA MILITARE - PRESSO MARIDIST (51 904). Hôpital civil OSPEDALE PIEMONTE. Clinique ORTOPEDICA CRISTO DE VIA CIRCONVALLAZIONE.",
+    "telephones": [
+      [
+        "Permanence de l’Ambassade de France à Rome",
+        "06 68 60 11",
+        ""
+      ],
+      [
+        "Consulat général à Naples",
+        "081 598 07 11",
+        "Répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence"
+      ],
+      [
+        "Consulat général à Turin",
+        "011 573 23 11",
+        "Répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence"
+      ],
+      [
+        "Consulat général à Milan",
+        "02 65 59 141",
+        "Répondeur HNO"
+      ],
+      [
+        "Mission militaire",
+        "06.687.16.23",
+        ""
+      ]
+    ],
+    "cp_autorites": "La capitainerie du port est située à l’entrée du port en face de la pointe S.SALVADORE. Le commandant du port est un capitaine de Vaisseau.",
+    "cp_circulation": "Aucune restriction n’est imposée pour la circulation du personnel et l’accès à bord des invités. Des barrières sont généralement mises en place sur le quai. Seule la porte Sud reste ouverte après 19H00 locales.",
+    "cp_locales": "Ramassage des poubelles assuré par un camion qui passe une ou deux fois par jour.",
+    "cp_incendie": "Prévenir la capitainerie du port (tel 55 430) et les pompiers marins (tel 332 marine).",
+    "cp_douane": "Le bâtiment de la douane se trouve quai PELORO. Il existe un commissariat de police pour étrangers VIA PLACIDA.",
+    "cp_autorisations": "La mise à l’eau de plongeurs pour visite de la coque ou du mouillage est soumise à l’autorisation de la capitainerie du port.",
+    "cultes_lieux": "La cathédrale, les messes du dimanche sont à 07h00, 08h00, 09h00, 10h00, 11h00 et 12h45.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[5].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

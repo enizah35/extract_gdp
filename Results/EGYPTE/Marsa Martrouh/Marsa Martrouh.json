@@ -1,0 +1,104 @@
+{
+  "port": {
+    "nom": "Marsa Martrouh",
+    "pays": "Égypte",
+    "zone": "MEDOR",
+    "lat": 31.35,
+    "lon": 27.23
+  },
+  "quais": [
+    {
+      "nom": "Grand quai",
+      "axe": "",
+      "type": "plein",
+      "longueur": "1000",
+      "hauteur": "2",
+      "bollards": "Tous les 30 m",
+      "defenses": "Liston en bois de 30 x 30 à 50 cm du niveau de l'eau",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "GARIGLIANO",
+      "Juin 1987"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "31.35, 27.23",
+    "port_apercu": "Marsa Matrouh est un port égyptien situé au nord-ouest du pays, près de la frontière libyenne. Anciennement utilisé par les Soviétiques, il est aujourd'hui une station balnéaire moderne. La ville, construite près d'une lagune, offre de belles plages et des sites historiques comme les bains de Cléopâtre.",
+    "att_carac": "L'entrée du port est peu visible au radar et les instructions nautiques ne sont pas entièrement conformes. Les alignements et les points remarquables sont difficiles à identifier. L'entrée du chenal se fait entre deux perches.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "Aucun salut à effectuer.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Le radar de la capitainerie n'est pas toujours en fonction. Le pilote arrive sur une vedette militaire.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Pas de remorqueur disponible.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement possible par camion avec un préavis de 24 heures. Essence très bon marché.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non vérifiée",
+    "rav_eau_obs": "Eau apportée par camion citerne depuis Alexandrie. Grande exactitude des livraisons.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de borne électrique à quai.",
+    "med_ssp": "Service d'urgence et de transport d'urgence assuré par les services de santé militaire égyptien. Deux ambulances médicalisées avec des moyens de réanimation.",
+    "med_hopitaux": "Hôpital militaire de la base (50 lits, chirurgie, radiologie), Hôpital civil (150 lits, pathologie infectieuse), Clinique privée (peu d'intérêt pour les personnels étrangers).",
+    "telephones": [
+      [
+        "Consulat général de France à Alexandrie",
+        "(20) (2) 572 01 63",
+        ""
+      ],
+      [
+        "Attaché naval",
+        "(002) 012.390.45 90",
+        "Portable"
+      ],
+      [
+        "Hôtel Beausite",
+        "03.94.33.19",
+        ""
+      ],
+      [
+        "Hôtel Beausite (réservation depuis la France)",
+        "25.39.480",
+        ""
+      ],
+      [
+        "Hôtel Negresco",
+        "03.94.44.92",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le port est sous l'autorité de l'Amiral, commandant la Marine de Marsa-Matrouh.",
+    "cp_circulation": "Une voiture de police surveille les alentours du port. Les mouvements de personnel sont surveillés. Laissez-passer obligatoires pour se rendre dans l'ouest de la ville.",
+    "cp_locales": "Aucune consigne spécifique.",
+    "cp_incendie": "Deux casernes de pompiers en ville, dont une à environ 1 km du bord. Services de santé militaire égyptien dispose de deux ambulances médicalisées.",
+    "cp_douane": "Pas de présence de douaniers. Omniprésence de la police.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Deux églises catholiques en ville. Nombreuses mosquées, dont la plus belle est celle d'El Awan sur le front maritime.",
+    "cultes_cimetiere": "Néant"
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "rav_elec_spec",
+      "cp_autorisations"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Grand quai: 1000)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "port": {
+    "nom": "Annaba",
+    "pays": "Algérie",
+    "zone": "MEDOC",
+    "lat": 36.8989,
+    "lon": 7.7664
+  },
+  "quais": [
+    {
+      "nom": "Môle Cigogne",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "80 cm au-dessus du niveau de l'eau",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "DUPLEIX",
+      "Octobre 1986"
+    ],
+    [
+      "QM ANQUETIL",
+      "Mai 1984"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "36.8989, 7.7664",
+    "port_apercu": "Annaba, située en Algérie, est un port méditerranéen abrité des vents dominants. Ville industrielle majeure, elle abrite un complexe sidérurgique important. Son port, construit par les Français, reste le troisième du pays. La ville, riche en histoire, compte près d'un million d'habitants et fait face à des défis de logement et de pollution.",
+    "att_carac": "L'atterrissage radar est possible jusqu'à 30 milles des côtes. Les feux des caps de Fer, Toukouch et Axin portent respectivement à 25, 20 et 13 milles. La rade d'Annaba offre un excellent mouillage par vents d'Ouest.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "Aucun salut à la terre n'est effectué, le port ne disposant pas de batterie pour y répondre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Le pilote embarque à 1 mille au Nord-Est des jetées. Quatre pilotes disponibles, tous francophones.",
+    "ep_remor_oblig": "Oui pour les bâtiments de plus de 1500 Tx",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Trois remorqueurs disponibles : MAZAFRAN 4 (3500 CV), CHELIFF 3 (1500 CV), SEYBOUSE 1 (800 CV).",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Fuel, gazole marine",
+    "rav_comb_obs": "Délivré par citerne flottante ou bouches de quai.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Eau douce disponible par bouches de quai et manches de 45 mm. Qualité douteuse, nécessitant une javellisation renforcée.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V triphasé",
+    "rav_elec_obs": "Pas de 440 V disponible.",
+    "med_ssp": "",
+    "med_hopitaux": "Quatre hôpitaux à Annaba, dont deux surplombent le port à l'Ouest. Conditions d'hygiène médiocres.",
+    "telephones": [
+      [
+        "Consul Général de France",
+        "82.62.91",
+        ""
+      ],
+      [
+        "Ambassade de France en Algérie",
+        "(00 213) 21 69 24 88",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "21 69 42 93",
+        ""
+      ],
+      [
+        "Sous-préfecture",
+        "82 38 01",
+        ""
+      ],
+      [
+        "Hôtel de Ville",
+        "82 31 87",
+        ""
+      ],
+      [
+        "Standard Marine",
+        "82 46 93",
+        ""
+      ],
+      [
+        "Hôtel SEYBOUSE",
+        "82.01.59",
+        ""
+      ],
+      [
+        "Hôtel EL MOUNTABAH",
+        "82.86.82",
+        ""
+      ],
+      [
+        "Restaurant LE TINDOUF",
+        "82.05.26",
+        ""
+      ],
+      [
+        "Restaurant LA POTINIERE",
+        "70.61.41",
+        ""
+      ]
+    ],
+    "cp_autorites": "La capitainerie est située sur le môle Cigogne, bâtiment de trois étages avec un abri vitré pour la surveillance du port.",
+    "cp_circulation": "La circulation est strictement contrôlée dans le port. Carte d'identité militaire obligatoire. Accès refusé aux invités privés après 17 heures.",
+    "cp_locales": "Interdiction de photographier les bâtiments officiels. Éviter les quartiers de l'ancien hôpital militaire et de la casbah.",
+    "cp_incendie": "Pompiers joignables au 14. Caserne de pompiers située à 100 mètres de la capitainerie.",
+    "cp_douane": "Brigade des douanes située à l'immeuble CNAN - quai Nord. Téléphone : 82.42.30.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Seule la basilique St Augustin reste ouverte au culte catholique. Offices célébrés le vendredi et le dimanche matin à 9h30.",
+    "cultes_cimetiere": "Cimetière catholique immense (14 ha), fermé en permanence mais accessible sur demande au gardien."
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "med_ssp",
+      "cp_autorisations"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (Consul Général de France: 82.62.91)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (Sous-préfecture: 82 38 01)"
+      }
+    ]
+  }
+}

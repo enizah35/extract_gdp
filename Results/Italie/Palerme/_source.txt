@@ -1,0 +1,920 @@
+### SOURCE: Palerme.doc
+
+Guide particulier du port de Palerme
+(Italie)
+
+Edition :1990  
+                                                 
+Dernière correction :                                       
+Octobre 2015
+
+Derniers bâtiments ayant fait escale dans ce port :
+VERSEAU :				           Août 2004
+LA MOTTE PICQUET :			           Mars 2005
+BEAUTEMPS BEAUPRE:                                       Juin 2007
+PM L’HER :				       Février 2009
+MONTCALM :				       Février 2009
+ACONIT :				  Décembre 2009
+CDT BOUAN :				            Mai 2010
+CDT BOUAN :				            Mai 2013
+COURBET			 	      Octobre 2015
+LANGUEDOC                                                     Février 2020
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Arrachée voici environ 6 millions d'années au continent italien à la suite de violentes secousses sismiques, la Sicile, avec une superficie de 25460 km², est l'île la plus étendue de la Méditerranée. De nombreuses petites îles avoisinantes, telles les Eoliennes, Ustica, les Egades et les Pélagies.
+La Sicile se présente comme un triangle. Ses côtés correspondent à trois types de régions, chacune tournée vers une mer (Mer Méditerranée, mer Ionienne, mer Tyrrhénienne). La côte Nord est bordée de montagnes- culminant à 2000 m. La côte est, comprend 2 grandes formations volcaniques : les Monts IBLEI et l'Etna, le célèbre volcan qui culmine à 3226 m. La côte Sud ressemble à l'Afrique avec ses collines calcaires et ses plateaux semi- désertiques. Cette région acquiert une importance capitale avec ses- productions de soufre, d'asphalte et de pétrole. Sur le plan économique, le pays peut être schématisé par le contraste opposant l'est, riche et- industriel, à l'ouest, agricole et moins évolué. Un sol de tuf recouvert d'une mince couche de terre fertile rouge compose les rares plaines, ce qui explique le fait que la Sicile ne soit plus le grenier à blé de Rome, ni la région la plus prospère de l'Italie. Même si la prospérité fait défaut aujourd'hui, l'île montre que ses vestiges somptueux datant de l'antiquité, la richesse de son passé.
+Au 8ème siècle avant J.C., l'île est colonisée par les Grecs et la ville de Syracuse qui verra naître Platon et Archimède, est fondée. Celle-ci va étendre son emprise sur l'île et ainsi devenir rivale d'Athènes, avant de se trouver aux prises avec Carthage. Ce conflit tournera au profit d'une 3ème cité : Rome.
+De cette période, reste de splendides ensembles monumentaux en- particulier à Agrigente, Solunte, Segeste, Selinonte et Syracuse.
+Rome domine l'île du 3ème siècle avant J.C. au 5ème siècle après J.C. La Sicile est alors administrée par des prêteurs parmi lesquels le célèbre Verres dont Cicéron dénonça la cupidité. Dominée par les Byzantins au 6ème siècle, l'île est conquise par les Arabes en 902. C'est alors l'âge d'or pour la Sicile qui connaîtra son apogée après la reconquête de l'île par les Normands à la demande du Pape. Ceux-ci, qui la domineront jusqu'au 13ème siècle, décident de vivre à l'orientale. Gouvernant avec tolérance, ils donnent à la Sicile un essor matériel culturel et artistique prodigieux, ce dont témoignent encore de nombreux édifices (la cathédrale et la chapelle palatine à Palerme, la cathédrale et son cloître à Monréale).
+En 1250, le pape investit Charles d'Anjou, frère de St Louis comme roi de Sicile. Il s'ensuit une domination française de courte durée. Les Siciliens se soulèvent en 1282 lors de la fameuse révolte "des vêpres siciliennes" partie de Palerme.
+Pierre d'Aragon en profite pour débarquer à Trapani et se fait proclamer roi de Sicile. L'île passe alors dans l'orbite de l'Espagne, avant d'échouer en 1712 entre les mains de la Maison de Savoie qui l'échange aux Bourbons de Naples en 1738 contre la Sardaigne.
+En 1860, l'expédition des mille, menée par Garibaldi, conduit au rattachement de l'île au nouveau royaume d'Italie. En 1943 l'île voit le débarquement allié dont Palerme sortira meurtrie et en 1946 reçoit un statut d'autonomie régionale et le premier parlement sicilien est élu en 1947.
+Neuf provinces divisent la Sicile : Agrigente, Caltanissetta, Catane, Enna, Messine, Palerme, Raguse, Syracuse et Trapani.
+L'île compte 5 millions d'habitants, soit 185 au km², densité la plus forte de toute l'Italie. Le Sicilien est d'apparence réservée et pudique mais capable d'une violence redoutable. Mélancolique et triste, il semble porter le fardeau de son histoire. Il est très fataliste, mais peut se révolter avec violence. La société sicilienne se caractérise par la famille, où l'homme est le roi. La femme sicilienne est élevée dans le respect de l'homme et son éducation est une préparation à la "dignité matrimoniale". L'homme est perpétuellement en jeu.
+La personnalité des Siciliens diffère un peu de celle des italiens, le caractère insulaire de la Sicile jouant certainement un grand rôle dans cette différence. CICERON définissait les siciliens comme "des gens intelligents et méfiants nés pour la contreverse" ; mais sous cet aspect austère et discret se cache un peuple accueillant, chaleureux, ne manquant pas d'humour et qui a toujours une "brezelletta" (histoire drôle) à raconter.
+La religion est toujours très présente en Sicile et les siciliens, supersticieux, attachent une grande importance aux saints qu'ils appellent à la rescousse au moindre coup de sirocco. Les supperstitions ne sont pas toutes d'ordre religieux, aussi peut-on voir, dans certains villages de l'intérieur de l'île, des façades de maisons portant des paires de ciseaux retournées incrustées dans le mur : elles sont destinées à éloigner le mauvais sort et à mettre en garde l'ennemi.
+La mort fait partie intégrante de la vie des siciliens, les affiches de décès placardées sur les murs y font constamment référence. Les gens se signent au passage d'un corbillard, la fête des morts, le 2 novembre, est l'occasion de recevoir des cadeaux offerts par les morts.
+Une autre institution a une place prépondérante ; la Mafia dont Palerme est le fief. L’origine de la Mafia remonte à l’arrivée des Normands qui marqua le retour de la féodalité et ainsi le début des conflits. Il se créa alors une organisation dont les règles consistent surtout à instaurer une résistance basée sur la loi du silence et de la non-dénonciation pour assurer la sécurité des paysans face aux autorités. Mais à force d’user de la violence puis du chantage elle va peu à peu se transformer en une dangereuse société secrète. La Mafia agit maintenant parallèlement à l’Etat. On estime aujourd’hui que  « l’honorable société » serait la vingtième puissance financière du monde.
+Palerme est la capitale de la Sicile et siège du gouvernement régional. Elle compte 1 000 000 d'habitants et est admirablement située au fond d'une baie limitée par le cap ZAFFERANO et le mont Pellegrino (606 m). Construite pour les délices des souverains, elle passait jadis pour une citée de rêves, splendeur que le temps a bien atténuée. Si elle conserve de nombreux et magnifiques témoignages des civilisations qui défilèrent en Sicile, elle fut très endommagée en 1943. De plus elle souffre d'un manque d'entretien navrant, qui se conjugue à une certaine insalubrité.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Cartes FRA n° 7528.
+Carte italienne n° 255 (très utile pour la manœuvre). Carte anglaise n°963
+IN série D vol. 3.
+Ouvrage numérique LB
+Ouvrages numériques ADLL6 et ADRS6 zone 4
+Février 2020 - Languedoc :
+Cartes ENC IT400256 et IT300016 pour l’approche et carte IT500255 pour le port.
+
+2.2. Caractéristiques particulières
+Palerme est un port artificiel bien abrité, construit dans la partie Ouest d'une vaste baie ouverte au Nord-Ouest.     
+L'arche, qui marque l'entrée des jardins de la Villa Giulia (cf IN D3 p. 891), se distingue de jour à 4 N du port et peut servir en finale d'axe de présentation pour entrer dans le port. Elle est portée sur la carte GB 963. Par contre elle n’apparaît pas sur la carte 7528. Les approches du port étant saines, plusieurs axes de présentation sont possibles .
+L'immeuble décrit dans les IN et portant l'inscription INA constitue un amer remarquable même si l’inscription n’est pas très visible. Cependant il n’apparaît pas non plus sur la carte 7528, étant masqué par le cartouche. En mars 2000, le QM ANQUETIL s’est présenté au 271 sur cet amer.
+En revanche , le théâtre Massimo, cité par les IN, se voit très mal.
+La digue extérieure est orientée au 310, un feu vert à éclat (5 s) est implanté à son extrémité. Ce feu, trop petit, n’est visible qu’au dernier moment.
+Le feu du coude de la jetée, constitue d’une tour grise surmontée d’un chapeau blanc est bien visible.
+L’ancien sémaphore du monte Pellegrino n’est pas visible. 
+Les antennes situées sur le Monte Pellegrino sont très nombreuses et seule la plus massive de toutes est exploitable. C’est l’antenne la plus Nord sur la carte GB 963.
+Caché par le Monte Pellegrino, l’hôtel Castello Utveggio est invisible en arrivant par le Nord. Il est cependant remarquable lorsqu’on arrive par l’ouest.
+La tour rouge de la pointe de Arenella est bien visible.
+La tour "pilote" en face du feu 4 éclats a disparu . Le bureau des pilotes est installé dans la gare maritime.
+L’ancien sémaphore situé sur le monte Gallo est bien visible. Il constitue un excellent amer.
+Le phare du cap Gallo est un bâtiment blanc au pied du monte Gallo. Ce phare constitue également un amer remarquable.
+-         Atterrissage de nuit
+De nuit en venant du NW, on atterrit optique/radar a 15 N du cap Gallo, par bonne visibilité sur les feux de l’ile Ustica ( 30 N au NNW de Palerme). Le feu du cap st Vito, 30N à l’ouest du cap Gallo, se voit de très loin. Les deux feux aéro ( carte 3731 ) offrent également de bons amers. 
+-         Atterrissage de jour
+L’atterrissage de jour peut se faire à l’aide du sémaphore du monte Gallo ( plus visible de loin que le phare), de la tourelle de l’isola delle femmine ainsi que de la tour de contrôle de punta Raisi, qui se détache bien à l’extrémité d’une avance de terre.
+
+Février 2009 – PM L’HER : dans le golfe de Palerme, la navigation optique a été assurée grâce aux amers suivants:
+- le chateau "castello Utveggio"
+- le feu de bout de jetée du port industriel
+- le feu de bout de jetée du port de commerce
+Il est à noter que de nombreux amers ne figurent pas sur la carte 7528 et certains amers figurant sur cette carte (ex: les pylones situés sur le mont Pellegrino) sont difficilement exploitables.
+
+Le PM L’Her s’est présenté dans le DST entrant sur une route au 220° en relèvement constant sur le monument à dôme rouge indiqué sur la carte 7528 (position : 38°06,819’N-013°22,693’E) bien visible à trois nautiques. Cet amer a également été utilisé en sortie (relèvement constant sur l’arrière au 058°). 
+
+
+
+Le port de Palerme est un port de commerce important avec un fort trafic de ferries, notamment en période estivale. De nombreux bâtiments rapides a hydrofoil rentrent et sortent du port pour desservir les îles à proximité de Palerme. Ils naviguent à vitesse élevée dans la baie.
+CDT BOUAN Mai 2013 : L’entrée et la sortie du port ne peuvent se faire que un navire après l’autre. L’appareillage de BOU a pour cela été retardé de 40’ malgré la confirmation par le bord la veille et le matin même auprès de « PALERMO VTS » de notre heure d’appareillage
+Février 2020 - Languedoc :
+L’atterrissage est possible grâce aux traits de côtes bien marqués. De plus de nombreux amers sont visibles. (Voir slide amer)
+De plus, lors de l’arrivée, il n’est pas impossible de croiser les gardes côtes qui permettent de faire la police sur le plan d’eau afin que les petites embarcations ne restent pas à proximité de l’entrée du port et empêche la libre fluctuation des entrées/sortie jusqu’au DST.
+
+
+2.3. Mouillages extérieurs
+Pas de zone réglementée. Les fonds de 20 à 50 mètres à moins d'un nautique de l'entrée du port permettent un mouillage de bonne tenue.
+
+Février 2020 - Languedoc :
+Plusieurs points de mouillage pour des navires supérieurs à 100m sont disponibles devant le port de Palerme. 
+(points portés sur Sénin). Les autres étant destinés soit pour des navires inférieurs à 100m, soit pour les navires citernes en attente d’autorisation pour entrer au port. Il est formellement  interdit de mouiller dans le DST et à l’intérieur du port.
+
+
+2.4. Heure en service
+Le changement d'heure à Palerme à lieu en même temps qu'en France (fuseaux A et B).
+L’heure d’été (UT + 2) est en usage entre le dernier dimanche de mars et dans la nuit du samedi au dimanche avant le dernier dimanche d’octobre.
+
+2.5. Veille radio
+Palermo port control :  contact sur VHF 16 puis dégagement sur VHF 11 une heure et demie avant l’HPA. Celui-ci demande de contacter le pilote une heure avant l’HPA.
+ Palermo pilot : Contact sur VHF 16 puis dégagement sur VHF 12.
+CDT BOUAN Mai 2013 : La station de pilotage, contactée une heure et demie avant l’HPA demande d’être rappelée 3 Nq avant la grande jetée. 
+Février 2020 - Languedoc :
+Prise de contact avec « Palermo port control » sur VHF 16 dégagement 11, 1h30 avant l’heure prévu d’accostage afin de confirmer notre heure d’arrivée. 
+1h avant l’accostage, prise de contact avec « Palermo pilot » sur VHF 16 puis 12 afin de confirmer les moyens ainsi que les équipes de quai demandées. 
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de batterie de salut.
+
+3.2. Pilotage
+Le bureau des pilotes est installé dans la gare maritime.  On le contacte sur VHF 12. Les pilotes parlent italien et anglais, voire français. Il sont généralement compétents et manœuvre avec prudence. Ils ne sont généralement pas habitués à manœuvrer des bâtiments de guerre.
+Juin 2007 : le pilote a embarqué sur le « Beautemps-Beaupré » à un nautique de la jetée pour de notre arrivée et débarqué dans les passes lors de notre départ (photo de pilotine jointe)
+
+
+
+Février 2020 - Languedoc :
+Au moment de la prise de contact 1h avant l’HPA, le pilote donne le bord à préparer pour son embarquement. De nombreux retard sont constatés à l’arrivée et au départ du port suite au trafic important et du fait que les navires ne peuvent pas se croiser à l’intérieur. Le pilote a embarqué pour notre arrivée et pour notre départ avec 20min de retard. Néanmoins, les pilotes sont professionnels et donnent de bons conseils.
+La prise de pilote est conforme à la cartographie. 
+Pour l’appareillage, le pilote débarque avant la sortie du port.
+
+3.3. Remorquage
+Deux pilotines coque noire et superstructures blanches sont amarrées au fond du bassin n° 2.
+Le port de Palerme possède quatre gros remorqueurs de 2500cv environ. Le Paul, Laziale, Orso et Refola. Ils sont amarrés le long de la jetée Ouest d’entrée de port abrités à l’intérieur. 
+Très puissants, leurs manoeuvres sont parfois brutales. . Les remorqueurs travaillent en flèche ou en pousseur mais jamais en pousseurs tireurs. Une embarcation sert  à amener les traversiers jusqu’au quai. Il faut ensuite y virer pour s’accoster..
+Février 2009 : le PM L’HER a utilisé un des remorqueurs en pousseur, celui-ci répondait parfaitement aux sollicitations du pilote qui avait été sensibilisé au faible déplacement d’un aviso.
+CDT BOUAN Mai 2013 : Remorqueurs pris en fléchards. BOU a fourni les remorques. Les remorqueurs classiques ne manœuvrent pas bien. Accosté sur le même quai qu’un ferry, BOU a tiré FLA pour se coller à quai, les remorqueurs ne pouvant se repositionner en pousseurs
+
+Février 2020 - Languedoc :
+Les deux remorqueurs ont été pris en fléchard mais non utilisés. Nous avons fourni la remorque pour celui de l’avant (30m filés). Les remorqueurs n’ont globalement pas gêné la manœuvre sauf sur la fin où nous voulions coller le nez mais que la remorque tendue nous en empêchait (action non ordonnée par le pilote).
+
+
+3.4. Conditions d'accostage
+Le plan d'eau compte plusieurs zones spécialisées :
+- Au nord, la zone industrielle (constructions et réparations navales, avec une cale sèche (1980) pour navire de 400 000 tjb. Deux docks flottants- pour navires de 160 000 tjb et d'autres pour navires de 36 000 tjb prolongée par des cales de construction à l'extérieur de l'enracinement du môle Nord, et la zone de trafic des charbons, bois, matériaux de- construction et pondéreux ; jusqu'au môle FERROVIARIO (impraticable),
+- Au centre, les darses formées par les trois môles Santa Lucia, Piave et Vittoria Veneto, ce dernier portant la gare maritime. Cette zone est essentiellement consacrée au trafic des passagers ; c'est là que sont accostés les bâtiments de guerre de passage et les car-ferries,
+- Au sud : le môle trapézoïdal, affecté au trafic des marchandises diverses et des agrumes, et enfin le port de pêche, sorte de "vieux port" assez vaste de forme allongée.
+La carte italienne, comme la française, indiquent des travaux en cours dans le prolongement des digues. En 1990 (mars), ils ne gênent pas le passage des grands bâtiments.
+- Février 2009 : lors de l’appareillage du PM L’HER du quai Vittorio Venetto, les lamaneurs ne répondaient qu’aux ordres du pilote. Il convient donc de bien briefer ce dernier pour l’ordre de largage et/ou de passage des aussières.
+
+« Novembre 2015 : Le Courbet était accosté bâbord à quai, les défenses Klébert conviennent pour l’accostage d’une FLF »
+				       
+
+Février 2020 - Languedoc :
+Bâtiment  accosté Quai Piave Nord bâbord à quai. La manœuvre briefée est restée conforme avec un vent nul au moment de l’accostage. Pas de présence de courant dans le port.
+
+
+3.5. Amarrage
+Les bâtiments de guerre étrangers sont en général amarrés dans la darse comprise entre les môles Santa Lucia et Piave, cap à l'Est, soit tribord au quai Nord du môle Piave ou Puntone, soit l'arrière au quai du fond de la darse.
+- Pontille Vittorio Veneto
+lato Nord: m 326 dragué à m 11-12
+lato Est: m  65 dragué à m 12
+lato Sud: m 326 dragué à m 7,75-11
+- Banchina Crispi 1: m 115 dragué à m 11,50-12
+- Banchina Crispi 2: m 110 dragué à m 11-12
+- Banchina Crispi 3: m 115 dragué à m 8-9
+- Banchina Sammuzzo: m 350 dragué à m 8-9
+- Molo trapezoïdale
+lato Est: m 304 dragué à m 9
+lato Sud: m 200 dragué à m 4-5
+- Banchina Cala e Lupa: m 600 dragué à m 4-6
+- Molo CT Bersaglière: m 530 dragué à m 4-7
+- Diga Acquasanta: m 1200 dragué à m
+  (in fase di completamento)
+- Bacino in muratera lato est: m 390 dragué à m 12
+- Lato settentrionale Molo Nord: m 360 dragué à m
+- Diga Foranea (en extension): m 983
+- Molo Martello: m 215 dragué à m 28
+- Molo Nord: m 550 dragué à m 7-9
+- Pontile Cantieri n° 1
+lato Nord: m 100 dragué à m 8-9
+lato Sud: m 100 dragué à m 8-9
+  . lato Ouest: m 16 dragué à m 8-9
+- Pontille Cantieri n° 2
+lato Nord: m 150 dragué à m 8-9
+lato Sud: m 150 dragué à m 8-9
+lato Ouest: m 16 dragué à m 8-9
+- Banchina Allestimento
+O cantieri: m 370 dragué à m 8-9
+- Banchina Quattroventi: m 235 dragué à m 8-9
+- Banchina Puntone:m 400 dragué à m 13
+- Pontile S. Lucia
+lato Nord: m 200
+  (in concessione a sociéta privata)
+lato Est: m 50 dragué à m 11,50-12 
+lato Sud: m 270 dragué à m 11,50-12
+- Pontille Plave
+lato Nord: m 326 dragué à m 11,50-12
+lato Est: m 86 dragué à m 12
+lato Sud: m 326 dragué à m 11-12
+Le quai “ Molo trapezoïdale ” appelé “ SAMUZZO TESTATA ”, est le quai oblique au sud du quai “ VENETO ”. On accoste dans la partie est du quai. Sur la partie ouest du quai, les ferries se succédes.
+Au quai Vittori Veneto SE, un petit transrade (25m) effectuent fréquemment des liaisons avec d’autres ports, il vient s’accoster dans l’Est du quai. 
+Le quai de 65 m est moyennement défendu.
+Juin 2007 : le « Beautemps Beaupré » était accosté bâbord à quai au Pontile Piave Est .
+
+
+Février 2020 - Languedoc :
+Bâtiment accosté Quai Piave Nord Bâbord à quai.
+
+
+
+3.6. Equipement des postes d'amarrage
+Tous les postes à quai sont équipés de défense type GIBRALTAR, ou en bois. Les feux verticaux des quatre extrémités de quai, portés sur la carte n° 4265, sont supprimés (novembre 1991).
+Les bittes d'amarrage sont nombreuses et bien réparties.
+Les postes à quai comportent des prises d'eau, en principe potable. En période de sécheresse, leur approvisionnement n'est plus assuré. 
+Le quai Vittorio Veneto est équipé de grosses défenses type Gibraltar (certaines défenses à fleur d’eau peuvent présenter un risque pour les bâtiments stabilisés (safaris)); il possède quinze bollards espacés de 21 m, le premier étant à 1 m de l'extrémité (2009). 
+
+	
+QUAI VITTORIO VENETTO (266°/086°)
+
+Un porte-avions y accoste sans ras débordoirs. Toutefois, la partie nord-est de ce quai ne possède pas de défense. (1997)
+Un portique sur rail est situé dans la partie Est, à 80 mètres de l’extrémité du quai.
+Le quai "Branchina Quattroventi" est équipé de défenses "Gibraltar" neuves.
+Le quai SAMUZZO TESTATA est équipé de défenses Gibraltar ; il possède une vingtaine de bollards espacés de 20 mètres. L’espacement permet un amarrage sûr.
+Un portique sur rail est situé dans la partie est, à 30 mètres de l’extrémité du quai.
+Aucun poste d'amarrage n'est équipé d'alimentation électrique.
+Juin 2007 : le quai Piave EST est correctement équipé : 2 défenses et 4 bollards.
+
+Février 2020 - Languedoc :
+Le bâtiment est accosté quai Piave Nord. Ce quai mesure 321m. Il possède 16 bollards disposés tous les 20m. Des défenses de 1m de diamètre sont disposées au niveau de chaque bollard. Une demande du bord afin de disposer de 2 défenses type « Yokohamas » avait été émise. La profondeur au niveau du quai est de 10m.
+
+
+3.7. Escales de SNA
+Les autorités portuaires ne sont pas hostiles à l'escale de SNA. (1990)
+Il n'y a aucune possibilité d'alimentation électrique par le quai.
+
+3.8. Escales de TCD/BPC
+Pas d’information
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie du port :
+Bâtiment à droite de la sortie du môle VITTORIA VENETO
+12 via FRANCESCO CRISPI ( : 58.20.16 - 33.40.51
+Radio : VHF 16 - dégagement 11
+Commandant du port :
+Contre-Amiral du corps des directions de ports : 58.29.44
+
+4.2. Circulation du personnel
+Aucune restriction à la circulation des permissionnaires (et des invités). Ils doivent cependant être en possession de leur carte d'identité militaire et civile.
+Sur les trois portes de sortie du port, une seule reste en service après 20H00. C'est habituellement celle du môle Vittorio Veneto.
+Les voitures de location ont accès aux quais.
+Février 2020 - Languedoc :
+LGC accosté au quai Piave, côté N. Circulation à pied autorisée dans le port. Deux portes à 200m du bâtiment (Varco Amari entrata passageri, ouverte de 06h00 à 21h00, et Varco Santa Lucia, ouverte 24h/24). Accès avec carte d’identité militaire.
+
+4.3. Horaire des permissionnaires
+Les horaires des permissionnaires sont à la convenance du bord.
+
+4.4. Tenue des permissionnaires
+La tenue peut être civile ou militaire. En 2009, l’’équipage du PM l’Her est sorti en tenue, sans que cela ne provoque aucun comportement hostile. Dans les établissements publics, les marins en tenue sont accueillis avec respect et bienveillance
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés. En 2009, deux marins du PM L’Her, rentrant à bord, se sont « égarés » dans la partie industrielle privée du port (chantier naval) : ils ont été ramenés par la police qui a demandé des copies des pièces d’identité en vue d’infliger une amende.
+Février 2020 - Languedoc : tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Pas de patrouille demandée par la police locale.
+Aucune zone n'est à déconseiller ou à interdire. Il est recommandé toutefois de se promener sans porte-documents, sacs et de prendre garde au matériel photographique, en raison des vols à l'arraché.
+
+4.6. Consignes locales
+En 1990, un individu, se faisant passer pour médecin américain voulant inviter des gens du bord, a disparu sans payer ce qu'il devait à la coopérative. Il semble bien connaître la vie courante et l'organisation des bâtiments militaires. En 1992,  le même individu, se faisant passer pour une médecin américain, s'est présenté à bord mais a été reconduit.
+Un camion poubelle passe autant de fois qu'on le désire, dans la journée. Ce service dépend de la capitainerie.
+
+4.7. Incendie
+Pompiers du port
+6, via Cavour: 61.111.55
+
+4.8. Douane – Police
+Les véhicules sortant et rentrant dans le port peuvent se faire contrôler par la douane.
+Police du port ( : 58.36.64  )
+Police (33.34.33
+Questura, Piazza Vittoria ( : 235 660
+Vigili Urbani, Piazzi Prétoria ( :  405 482
+Urgence( : 113
+Direction( : 21.01.11
+Hudeo Polizzio Turistica - gare maritime - môle Vittorio Veneto.
+Douane
+Commandement de la zone Sicile
+Piazza don Luigi Struzzo( : 216 267
+Commandement local
+2 via Cavour( : 587 322
+Carabiniers
+Commandement des Carabiniers
+475, Corso Vittorio Emmanuele ( : 588 333
+Commandement local( : 581 144
+Police des touristes (Nucléo Polizzio Turistica)
+Place du St Sépulcre( 23.03.61
+Polizzia Stradale  42.25.24.
+Février 2020 - Languedoc :
+CARABINIERI 
+112 (EMERGENCY) 
+
+EMERGENCY MEDICAL CENTER 
+118 
+
+FIREMEN EMERGENCY NUMBER 
+115 
+
+FIREMEN PORT STATION 
++39-091-6376665 
+
+HARBOUR MASTER OFFICE 
++39-091-6043111 
+1530 (EMERGENCY) 
+
+MARITIME HEALTH AUTHORITY 
++39-091-580460 
+
+PALERMO CUSTOMS HOUSE 
++39-091-7653899 
+
+POLICE HEADQUARTERS 
++39-091-210111 
+113 (EMERGENCY) 
+
+POLICE PORT OFFICE 
++39-091-6056411 
+
+POLLUTION PREVENTION SERVICE 
++39-091-6375843 
++39-337-893558 
+
+PORT AUTHORITY 
++39-091-6277111 
+
+
+
+4.9. Autorisations diverses
+Plongée :
+Les plongées sous coque sont autorisées par la capitainerie par l'intermédiaire de l'officier de liaison. Les heures de début et fin de plongée sont à communiquer à la capitainerie avant chaque plongée ( 091 743 111 ou 091 743 11)
+La disponibilité d’un caisson est assurée par l’hôpital.
+
+Novembre 2015 : Les plongeurs du « Courbet » ont réalisé des plongées sous coque après avoir  obtenu l’autorisation par la capitainerie via l'intermédiaire de l'officier de liaison. 
+Contacter Palermo Harbour Master office sur VHF 16 avec l’indicatif « Palermo VTS » pour demander l’autorisation de plongée. Et contacter Palermo VTS une fois la plongée achevée.
+En cas de problème, le POC est le Palermo Harbour Master Liaison Officer : Capt. Indelicato Antonino (39-0916043107). La disponibilité du caisson hyperbare est toujours assuré par l’hôpital Universitaire, passer par la Capitainerie sur VHF 16. ( 0039 091 666 5104).
+Février 2020 - Languedoc : Plongées sous coque organisées après autorisation des autorités portuaires. Contact sur VHF 11 (Palermo Port Control) au début et à la fin de chaque plongée.
+Le caisson hyperbare le plus proche est : 
+ARNAS Ospedale Civico Di Cristina Benfratelli 
+Piazza Nicola Leotta, 4 
+90127 - PALERMO 
+Téléphone : +39-0916661111
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Juin 2007 : M. Franco Salerno-Cardillo, notaire de profession, est le consul honoraire de France à Palerme. Il est assisté dans sa tâche par une secrétaire : Mme Irène Colletto.
+Adresse : Via Principe di Belmonte, 101 – 90139 Palermo (PA)
+Tél : 091.58.34.05 - Fax: 091.611.02.09 – Courriel : ag.cons.france@virgilio
+Palermo fait partie de la circonscription du consul de France à Naples. 
+(: 00 39 081/761.22.75 ou 081/76.20.65
+Si la lettre d’escale est bien à adresser à MILFRANCE ROME, les cartons d’invitation sont à adresser directement au consul honoraire.
+b) Militaire
+Attaché naval en poste à ROME (c'est par lui que transitent les demandes et lettres d'escale).
+c) Personnalités françaises diverses
+M. Jacques Pêcheur, directeur du centre culturel français 
+5 via Enrico Parisi: 58.62.72
+
+5.2. Autorités locales
+a) Autorités civiles :
+- Président de la région sicilienne (( 58.85.44),
+- Président de l'Assemblée régionale,
+- Préfet de Palerme,
+- Maire de Palerme ( 23.70.56).
+b) Autorités militaires :
+- Commandant la région militaire sud de l’Italie : Général de Corps d'Armée. Cette réorganisation    
+   de l’organigramme militaire italien est entrée en vigueur le 1er juillet 2007. Palerme n’était jusque  
+   là que le siège de l’état-major de la région militaire Sicile
+- Président du tribunal militaire,
+- Commandant la 9ème brigade de Carabiniers (Général de Brigade),
+- Vice-Commandant de la région militaire (Général de Brigade),
+- Commandant de la capitainerie (Contre-Amiral),
+- Commandant de la 7ème zone de la Guardia de Finanza (Général de Brigade),
+- Commandant du port (Capitaine de vaisseau).
+
+5.3. Visites
+Les visites officielles (tenue 22 ou 24 B) sont organisées par le consul honoraire chez :
+- le commandant de la capitainerie du port,
+- le commandant de la région militaire,
+- le maire.
+Elles sont rendues.
+Il est souhaitable de ne pas programmer le cocktail avant 19H00.
+Lors des cocktails et réceptions donnés à bord, il est recommandé de servir des fromages français, dont la société palermitaine est très friande.
+Les visites du bord par la population sont à régler avec les carabiniers (( 21.25.61).
+La diffusion de l'information est assurée par le consulat.
+En 2002, 
+- visites officielles au commandant de la région militaire et au commandant du port
+- déjeuner officiel avec le commandant du port, le consul honoraire et la directrice du centre culturel français
+2007 : les visites officielles du commandant ont été faites au préfet de Palerme, au commandant de la région militaire et au commandant du port. Le déjeuner officiel a réuni le commandant de la région militaire (représenté par son chef d’état-major, général de brigade), le commandant du port (représenté par son adjoint, capitaine de vaisseau), le consul honoraire et le directeur du centre culturel français. Il n’y a pas eu de cocktail le soir.
+Pas de visite du bord.
+
+5.4. Presse et information
+Quotidiens :
+- "GIORNALE di Sicilia" : Via Lincoln 21 - (616.53.55) ; en juin 1996 un article sur l’escale du CASSARD a été adressé à ce journal avec l’aide du centre culturel français, qui a assuré la traduction et servi d’intermédiaire avec la rédaction).
+- "L'ORA" : journal du soir - (604.71.11) (communiste),
+- "La Sicilia" : Via Enrico Amari 8 - (58.96.08).
+Mensuels :
+- "SALA D'ERCOLE",
+- "SICILIA TEMPO".
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’Euro.
+
+6.2. Postes – Courrier
+Bureau principal
+320 via Roma.
+08H15 - 19H00 du lundi au vendredi.
+8H15 - 13H30 le samedi.
+Bureau de nuit au bureau principal.
+Une autorisation, délivrée par le consulat, est nécessaire pour retirer le courrier à la poste centrale.
+Le départ de courrier n'a lieu que le matin.
+Il est fortement déconseillé d’envoyer et de constituer des dépêches postales à Palerme.Les relations sont difficiles entre les autorités portuaires, la poste centrale  malgré la possession de la lettre d’autorisation du consulat.
+Juin 2007 : le consul honoraire a amené à bord une dépêche arrivée dès l’accostage. Il a récupéré une dépêche départ à l’appareillage
+
+6.3. Téléphone
+- Indicatif de la ville : 091
+- Palerme vers FRANCE : 00 33 + n° région sans le 0. 
+- FRANCE vers Palerme : 00 39 91.. ..
+La fréquence de taxation est de 50 Khz.
+En 2002, une ligne internationale a été mise en place. Un annuaire a été fourni. Pas de connexion internet.
+Juin 2007 : 2 téléphones cellulaires ont été fournis par la représentante du shipchandler « Buzzota », un pour le commandant, l’autre pour l’officier de garde.
+Février 2020 - Languedoc : Téléphones portables (français) du bord utilisés pendant l’escale.
+
+6.4. Transports locaux
+Communications ferroviaires :
+Un réseau ferroviaire, desservi surtout par des autorails, relie les- principales villes de Sicile.
+La liaison avec l'Italie continentale est assurée par ferry-boat à travers le détroit de Messine.
+Gares :
+N° de téléphone pour renseignements : 30.8.06
+Gare centrale : Piazza Guilio Cesare.
+Station secondaire pour les trains à destination de Trapani : Piazza Lolli.
+Principales lignes :
+Palerme - Messine - Naples - Rome - Milan - Turin
+Palerme - Caltanissetta - Enna - Syracuse
+Palerme - Agrigente
+Palerme - Syracuse (via Messine)
+Palerme - Syracuse (via Licata - Vittoria - Ragusa)
+Palerme - Segeste - Castervetrano - Sciacca
+Marsala - Trapani
+Communication routière :
+Un réseau autoroutier relie les grands centres. Les routes nationales sont en bon état. Sur l’autoroute, la limitation de vitesse est de 100km/h, ce qui est surprenant compte-tenu de la taille des voies ; sur route nationale, c’est 80km/h.
+Il existe un réseau d'autobus URBAINS qui dessert PALERME et sa région (Mondello, Monreale...).
+Location de voitures :
+Il existe de nombreuses agences de location de voitures. Prendre une assurance tous risques.
+L'agence EURODOLLAR HOLYDAY CAR RENTAL  fourni d'excellentes prestations en personnel parlant français.
+Les excursions (minimum 35 personnes) proposées par cette agence (ETNA, tour de Sicile) sont en revanche très chères.
+Location de voitures chez Holyday Car Rental, Via Emerico 83 – 85 / A – 90139 Palermo
+Tél : (091) 32 51 55 PBX – Fax : (091) 32 96 63.
+
+Location de voitures chez AVIS Car Rental (via Emerico Amari, moins de 100m à partir de la sortie du port, sur la droite). Voitures en très bon état, relativement récentes.
+
+Février 2020 - Languedoc : Métro à éviter (nombreux travaux, lignes peu pratiques pour circuler au centre-ville). Privilégier le bus ou la circulation à pied. Agences de location de voitures à la sortie du port.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement en gazole marine par barge. La société  de delivrance est COMMISSIONARI PETROLI (POC Sara Juliano, tel 39 091 6688 310). Le raccord est fourni par la société. La société insiste sur la nécessité de prendre la totalité du gazole commandé lors de la confirmation. Le gazole est de bonne qualité .
+Février 2009 : le ravitaillement du PM L’Her en a été assuré par l’entreprise Eni S.p.A
+Divisione Refining & Marketing (POC: Mme Rita Buzzota, U.S husbanding agent, GSM: 0039 349 23 26 019)
+Le raccord a été fourni par l’entreprise et a du être adapté sur bride plate. Le ravitaillement s’est fait par camion citerne de 25 tonnes (les camions étant toujours au plein, la quantité est difficile à ajuster). Un pompier extérieur au bord ainsi qu’un barrage flottant anti-pollution ont été imposés par la direction du port durant toute la durée du ravitaillement. Le bulletin d’analyse est très succinct.
+CDT BOUAN Mai 2013 : la société ENI a livré par camion le gasoil. Les citernes étaient plombées,  nous n'avons donc pas pû voir le carburant. Qui plus  la citerne n’était pas équipée de compteur. Il a été nécessaire d’être très attentif lors des différents sondages. 
+
+7.2. Eau
+Alimentation en eau douce par l’installation du quai (compteur et raccord OTAN). Le raccord est fourni par le port et adapté sur une manche de diamètre 45. Alimentation continue, débit de 3 à 4 m³/h, pression faible 0.3 bars, ne permettant pas d’alimenter le bord en direct. Eau  traitée à l’embarquement par le bord.
+Juin 2007 : le « Beautemps Beaupré » n’a rencontré aucun problème pour se raccorder à l’alimentation en eau douce au quai Piave EST 
+
+Février 2009 : le PM l’Her s’est branché sans difficulté (mise en place d’un raccord OTAN).	
+
+Février 2020 - Languedoc : Mise en place d’un compteur.  Certificat de potabilité fourni une semaine avant l’escale.
+
+7.3. Electricité
+Il n'y a pas d'installation de distribution électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Marché de grande importance : San Dominico, place Caracciolo.
+Fournisseur :
+Shipchandler "General Marine Suppliers"
+Via Ruggero Loria, 14-90142 Palermo    
+Tel : 54.63.11 - 52.36.31 - 50.14.62.
+En 2000, ravitaillement en vivres frais et en pain par la société “ Général Marine Suppliers ” qui n’avait pas été prévenue de notre arrivée. Un simple appel téléphonique (tel : 091/54.63.11 – 52.36.31 – 50.14.62) a permis de passer commande 30 minutes plus tard. Bonne qualité des vivres même pour le pain.
+Juin 2007 : le « Beautemps Beaupré » s’est ravitaillé auprès de la société « Buzzota A. & C. ». Prestation de qualité mais onéreuse.
+Tél : 091.58.66.26 - Courriel : info@buzzotta.com
+Location de voitures : agence EUROPCAR,  tel : (+39) 091 8694 765. 
+
+7.5. Fournitures diverses
+Blanchisserie :
+Société "Carlo Paolizzo" 1, Largo Mussomeli.
+Tél. : 22.15.48 / 673.19.77
+1 jour de délai et majoration pour transport ou urgence.
+Attention : Prestations de qualité très moyennes et incapacité du prestataire à établir des factures distinctes suivant les carrés. Surfacturation (frais de transport et douanes), non restitution de tous les articles à la facturation.  
+En 2000, enlèvement des ordures : une société a enlevé les poubelles deux fois par jour ; le tri sélectif des déchets n’est pas exigé.
+Eaux usées/noires : la vidange des caisses à eaux noires s’est effectuée dans une barge restée à couple durant toute l’escale. Cependant, les vidanges ne peuvent s’effectuer qu’en la présence du personnel de la société sur la barge. Leurs horaires sont aléatoires.
+
+REPARATIONS
+Chantier Naval : "Cantierei Navali Riuniti".
+- Plusieurs types de docks :
+. dock fixe : bâtiment dont le tonnage est inférieur à 20000 tonnes,
+. dock flottant : bâtiment dont le tonnage est inférieur à 36000 tonnes. Equipés de grues de 15 tonnes. 193 x 30,18 x 7,83 m. Bâtiment dont le tonnage est inférieur à 160000 tonnes. 285 x 46,2 x 7,6 m,
+. super dock : Equipé de 2 grues de 120 tonnes et de 2 grues de 20 tonnes. Accueille des bâtiments jusqu'à 400000 tonnes.
+- Trois Slipway :
+. 2 petits,
+. 1 superslip de 15000 tonnes. Pente 4 %.
+Moyens de levage :
+Toutes possibilités pour les containers :
+. porte containers jusqu'à 60 tonnes,
+. chariots élévateurs jusqu'à 36 tonnes.
+Grues :
+TYPE
+NOMBRE
+CHARGE
+PORTEE
+QUAI
+OBSERVATIONS
+
+Ponton flottant
+1
+150t
+  
+  
+Sur demande
+
+Ponton flottant
+1
+25t
+  
+  
+Sur demande
+
+Ponton flottant
+1
+20t
+  
+  
+Sur demande
+
+Ponton flottant
+1
+5t
+  
+  
+Sur demande
+
+Auto-rails
+2
+15t
+25 m / h :25 m
+Sammuzzo
+Electrique
+
+Auto-rails
+4
+15t
+  
+Pontille Piava
+  
+
+Mobiles
+2
+13t
+  
+  
+  
+
+Mobiles
+1
+60t
+  
+  
+  
+
+Mobiles
+1
+30t
+  
+  
+  
+
+En 2002, suite à des problèmes de propulsion par pollution des circuits d’huile des moteurs principaux, le bord s’est approvisionné en huile auprès de la société AGIP PETROLI. L’huile fournie présente des caractéristiques proches de la MC 30, son utilisation étant agréée par la SECLF. Pour des raisons de stock, deux types d’huile ont été livrées :
+- 500 L de SIGMA GDF SAE 40
+- 1000 L de SIGMA Diesel S 40
+La livraison fut rapide et effectuée sous quelques heures.
+Le shipchandler a également approvisionné dans les plus brefs délais ( » 30’ ) le bord en chiffons ( 25 kg ).   
+La récupération des huiles usagées ( » 4 m³ )  s’est faite par une barge à couple de la société GMB COSTRUZIONI S.R.L.
+
+Février 2009 : le PM L’Her a pu faire réparer le démarreur de l’EDO par l’entreprise Nautica LO CASCIO (tél : 0039 349 7395993). Excellente réactivité et disponibilité de l’entreprise qui a réalisé l’expertise et la réparation juste après l’accostage
+
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Difficulté d'approvisionnement en eau en période de sécheresse.
+L'eau n'est pas toujours très bonne à consommer : la chlorer.
+Eviter les crudités et les fruits de mer.
+
+9.2. Règlement de santé
+La déclaration maritime de santé n'est pas obligatoire pour les bâtiments militaires.
+Aucune vaccination obligatoire.
+
+9.3. Service sanitaire du port : urgences, ambulances
+En cas de besoin d'assistance médicale, appeler la sécurité publique au (. 113.
+Si vous rencontrez des difficultés, passer par la capitainerie au 58.29.44.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital militaire -  404 CORSO CATALAFINE
+( : 42.26.48/42.27.54/42.27.42
+Bonne réputation. Pas de service de réanimation. Pas de chirurgien de garde la nuit. Pas de Service d'Accueil des Urgences. Peu de possibilités chirurgicales.
+Le seul médecin de garde la nuit a les fonctions d'officier de garde de l'hopital.
+Pas de formalité d'admission particulière. Cet hôpital dispose moyens d’examen par échographie.
+Il est indispensable de prendre contact auparavant avec l'officier de liaison ou l'officier de permanence à la capitainerie du port : tél. : 58.2016.
+Polyclinique - 39 via FILICUIZZA
+(. 65.144.44
+Réanimation : 65.140.59
+Service de garde en médecine et chirurgie. De nombreux services chirurgicaux. Pas toujours propre.
+En 2000, trois consultations médicales (dont une avec ambulance le dimanche) ont été demandées et honorées sans aucune difficulté auprès de l’hôpital militaire (deux le samedi) et de l’hôpital civil (une le dimanche car l’hôpital militaire est fermé ce jour). Aucune formalité administrative n’a été demandée à cette occasion. Il faut toutefois faire la demande par l’intermédiaire de l’officier de liaison ou par le PC de la capitainerie “ COMPAMARE ” sur VHF 16 ou  : 0916043111.
+Juin 2007 : un marin du « Beautemps Beaupré » a nécessité des soins dentaires durant l’escale. Un rendez-vous dans un cabinet de chirurgien dentiste privé a été entièrement géré par l’agent maritime « Buzzota ». Aucune formalité administrative n’a été demandée à cette occasion par le dentiste. 
+Adresse: Dr Antonino Albanese, 2 via Franco Faccio –Tel:091 6818 828 – Palermo
+Février 2009, escale du PM L’HER : l’hôpital Buccheri, à proximité du port, est à éviter car c'est une petite structure qui ne possède pas de scanner et est plutôt orientée chirurgie.
+En cas d'urgence, il faut se diriger vers l’hôpital civil nommé "polyclinique". L'hôpital militaire, lui, seraiten voie de fermeture selon l'officier de liaison.
+Quoi qu'il en soit, si une consultation aux urgences ou une hospitalisation s'avère nécessaire, il faut systématiquement contacter l'officier de liaison; précieux pour sa connaissance du système médical de la ville et l’interprétariat (obligatoire, peu de personnes parlant le français ou l'anglais...)
+En cas de problèmes dentaires, un dentiste civil peut être contacté : Dr Spurio au 091 52 42 20.
+
+9.5. Drogue
+Les liens entre la mafia et le trafic de drogue sont devenus étroits. La circulation de la drogue est, d'après les autorités locales, assez répandue.
+
+DISTRACTIONS
+
+10.1. Sport
+Station Somulale, via del Fante (football - tennis).
+Cercle du Molo Trapezoïdale (canotage - voile).
+MEDITERRANEO CLUB (tennis)
+La marine ou l'armée de terre ainsi que des clubs civils locaux peuvent proposer des rencontres de football. L'équipe italienne peut être d'un niveau semi-professionnel.
+Une équipe amateur de rugby, « Amatori Palermo », propose également des rencontres. 
+
+10.2. Clubs officiers - Foyers du marin
+Cercle militaire del Presidio - PIAZZA SANT-OLIVA
+CIRCOLO ARTISTICO
+(Président : un Lieutenant-Colonel de l'armée de l'air).
+Foyer du marin
+CIRCOLO SOTTUFFICIALI DEL PRESIDIO
+37 PIAZZA SAN FRANCESCO DI PAOLO
+CASA DEL SOLDATO - Caserne "RUGGERO SETTIMO"
+PIAZZA SAN FRANCESCO DI PAOLO
+
+10.3. Excursions
+Les différents destinations sont:
+La cathédrale d'origine arabo-normande, elle présente un conglomérat assez étonnant de styles, chaque envahisseur ayant voulu y laisser sa "patte". La façade est restée essentiellement ce qu'elle était à l'origine. Deux grands arcs ogivaux la rattachent au curieux cloché construit de l'autre côté de la rue. A l'intérieur se trouve la chasse d'argent de Sainte-Rosalie, patronne de la cité, ainsi que les sarcophages des rois normands et des empereurs de la famille de Hohenstanfen qui leur succédèrent. Via Vittoria Emmanuelle.
+Eglises de grand intérêt artistique
+Chapelle Palatine au Palazzo dei Normani, Piazza Bonanno.
+Cathédrale de Monreale à 12 km du centre.Eglise de la Martorana (rite grec - catholique) Piazza Bellini.
+Le palais royal ou des normands et chapelle Palatine (IXème siècle)
+(c'est Roger II le normand qui fit construire le palais mais il fut tellement remanié qu'il ne reste de son époque que la tour de Sante Ninfa. A l'intérieur, il faut absolument visiter la chapelle Palatine. Elle représente un chef d'œuvre de l'art arabo-normand, le tout avec un mélange de styles étonnants : voûtes romanes, colonnes de style antique au plafond arabe en bois. Il faut aussi voir la salle du roi Roger dans les appartements royaux.
+Actuellement, le palais est le siège du parlement sicilien et ne se visite pas les jours de réunion. Piazza Vittoria.)
+Les catacombes du couvent des Cappuccins
+Ces catacombes recèlent quelques huit mille momies d'adultes et d'enfants morts aux siècles précédents et jusqu'en 1920. L'intérêt c'est que les cadavres sont vêtus, des habits qu'ils portaient à l'époque. Deux momies à ne pas manquer : le géant, sur le mur droit du couloir des hommes, et la "baby Girl" parfaitement conservée dans la chapelle. Via Cappuccini (bus n° 5 ou 27).
+Le Marché Vucciria
+C'est le plus vieux marché de Palerme. Il commence à la Piazza San Domenica et se prolonge jusqu'au port. C'est un endroit très typique. 
+Mondello
+Ancien village de pêcheurs, Mondello est devenue la station chic de Palerme. La plage est (belle ) sale avec des ordures s'amoncelant en bordure de l'allée de palmiers. (et les allées bordées de palmiers). La mer est agréable et claire cependant. Les liaisons avec Palerme sont assurées par des services de cars ou d'autobus (bus 14 de la piazza Castelnuevo ou bus 7 depuis la gare).
+Le Mondello Palace Hôtel est situé face à la plage et parait très agréable (grand salon-bar, parc avec possibilités de déjeuner en terrasse). De plus face à l'hôtel se trouve un restaurant monté sur pilotis, le Charleston (Mondello 091/450171) avec ses spécialités locales et son sommelier.
+Sferracavallo (13 km de Palerme)
+Village de pêcheurs, c'est une station balnéaire très fréquentée. Emprunter la route nationale 55 113.
+Monreale (8 km de Palerme)
+Centre touristique renommé pour sa situation en terrasse sur la conca d'oro et surtout pour son ensemble monumental arabo-normand (cathédrale, cloître, vestige du château normand du XIIe siècle). A voir, les mosaïques qui rappellent le style Byzantin et qui représentent des épisodes de l'ancien testament. Le cloître est un peu décevant par rapport à la cathédrale proprement dite
+Des bus assurent la liaison avec Palerme à partir de la Piazza Independenza.
+San Martino Delle Scale (11 km de Palerme)
+Située en altitude, station très riante, c'est une des mieux équipées de Sicile. On y voit une importante et vieille abbaye, l'élégant cloître de l'église de XVIe siècle, des villes et des jardins au milieu des pins et des genêts. On y va par Monreale.
+Monte Pellegrino (15 km de Palerme)
+La vue sur Palerme et sa baie y est superbe. C'est là haut que repose la patronne de la ville. Accès par autobus (n° 12). 
+Segeste
+Site archéologique. Très beau temple grec dans l'un des plus beaux styles  doriques. Théâtre à 40 mn à pied avec un splendide panorama sur la vallée. Très beau site au milieu d'une nature vierge. Accès par autoroute.
+Selinunte
+Ensemble archéologique très important. De nombreuses ruines de temples grecs, dont un reconstitué en partie. Accès par autoroute.
+Taormina
+Sur la côte Est, au pied de l'Etna. On tombe sous le charme de cette ville médiévale noyée dans les fleurs et offrant un des plus beaux panoramas de Sicile. Une partie du "Grand Bleu" a été tournée à Taormina. A noter les quelques 263 km séparant Palerme de Taormina.
+L'Etna
+On peut y accéder à partir de Catagne ou de Taormina. Le téléphérique est à nouveau en fonction, il vous amène à 2 600 m. Il faut pour s'y rendre prendre la direction de Belpasso, puis suivre les différents panneaux ETNA.
+
+Février 2009 : Football : des membres de l’équipage de PM L’HER ont assisté à une rencontre Palerme – Naples. Il n’est pas possible d’obtenir des prix pour les groupes, seules les places individuelles sont en vente sur place. Prix : de 30 à 220 euros. A noter cependant la présence de hooligans.
+
+10.4. Spectacles
+Activités musicales
+- Palazzo Galati - Via Ruggero Settimo, 5/a - (: 325920
+- Teatro Golden - Via Terrasanta, 60 -  : 300609
+- Teatro Metropolitan - Viale Strasburgo, 356 - ( : 521063
+- Teatro politeama Garibaldi - Piazza Ruggero Settimo -  : 584334
+- Il labirinto - Via Imperatore Federico, 106.
+Théâtres
+- Teatro Biondo - Via Roma - ( 588755
+- Teatro Dante - Piazza lolli -  581222
+- Teatro Metropolitan - Viale Strasburgo, 356 -  : 521063
+- Teatro Zappala - Via le Galatea, 1 -  : 6840391
+Théâtres de marionnettes (opera dei pupi)
+- Museo delle Marionnette via Butera, 1 -  : 328063
+  Spectacle le samedi à 17H30
+  Visite les jours de la semaine
+- Piccolo teatro - VP Calvi, 5 -  : 334211
+
+10.5. Hôtels Restaurants
+Hôtels
+Les piscines des hotels sont fermées en dehors de la haute saison soit  dès la mi-septembre
+ * * * * *
+Villa Igea Grand Hotel - via Belmonte, 43 -  : 543744
+(cet hôtel qui a reçu les plus grands, constitue un véritable musée).
+* * * *
+- Grande Albergo et delle Palme - Via Roma, 396 -  : 583933
+(hôtel de style "Belle époque", c'est dans cet hôtel que Wagner termina Parsifal).
+- Excelsior Palace - Via Marchese Ugo, 3 -  6256176
+- Jolly Hotel del Foro Italico - Foro Italico, 22 -  : 6165090
+* * *
+- Hôtel Europa - Via Agrigento, 3 -  : 6256323
+- Hôtel Mediterraneo - Via Rosolino Pilo, 43 -  : 581133
+- Motel Agip Viale della Regione Siciliana, 2620 -  : 552033
+- Hotel San Paolo Palace Hotel via Messina Marine, 91 - ( : 6211112
+* *
+- Hotel moderno - Via Roma, 276 -  : 588683
+- Hotel Sausele - Via Vincenzo Errante, 12 -  : 6161308
+(hôtel parfaitement tenu, à recommander dans cette catégorie)
+- Hotel Wagner Via Ammiraglio Gravina, 88 -  : 585311
+- Hotel Posta Via A. Gagini, 77 -  : 587338
+*
+- Albergo Sicilia - Via Divisi, 99 -  : 6168460
+(très propre et accueil sympathique)
+- Albergo Orientale - Via Maqueda, 26 -  : 6165727
+(situé dans la cour d'un palais renaissance)
+- Locanda "Sabatino" via Maqueda -  6175410
+- Firenza via Candelai, 68 -  580869
+Restaurants
+IL GHIOTTONE RAFFINATO. Via Salvatore Vigo 3 – (ang. Via P.pe di Belmonte)
+Tél : 0039 091 25 14 744 –  335 742 8556 – 348 6893955 www.ilghiottoneraffinato.it 
+Cuisine italienne moderne. Beau cadre. Prix modérés. Patron francophile.
+Ristorante pizzeria Bellini - Piazza Bellini, 6 - ( 230413
+(situé à côté des quattro canti. Très beau cadre. Prix modérés. Recommandé par des Palermitains).
+Taverna di John - Via Sperlinga, 57 - ( 334678
+(comme son nom ne l'indique pas, excellente cuisine sicilienne à des prix raisonnables).
+Antica Focacceria San Francesco - Piazza San Francesco (bon marché).
+Al Buco - Via Graratelli, 33 -  : 323661
+(cadre assez chic. Bonne cuisine. Spécialité : bucatini al buco).
+Da Gaspare - Via Onorato, 6 - ( : 585034 (spécialité : cuisine sicilienne).
+Le Shangaï - Vicolo Mezzani, 34 -  : 589702 (situé en plein dans le marché Vuccira).
+La Capricciosa - Via Sampolo, 218 -  : 30682 (spécialités de poissons)
+La Binco Via Emerico Amari, 104 -  286261 (bon marché)
+A cuccagna - Via P. Granatelli, 21 A - . : 587267 (un classique de Palerme)
+Il Cotto e il Crudo - Piazza Marina, 45 -  : 286261
+Ristorante Pizzeria Bellini (très beau cadre - qualité moyenne).
+Trattoria Centro Citta, via Paolo Paternostro, 3234 -  : 611 14 93
+Trattoria del Golfo, via Piano Galla, Mondello -  45 35 82
+Night Clubs :
+Il cherchio - Viale Strasburgo, 312 - Tel : 523206
+Cirano - Via lazio, 51 - Tel : 513621
+Mirage, orchestre et attractions - Via E. Amari, 148 - Tel : 581131
+Tartagura - Via Scinti, 85 - Tel : 269309
+El Gorki
+ - Luna Matata - Via dell’ Universita’, disco pub proche des quatro canti, bar à cocktails, fermé le mercredi, soirée étudiante le lundi
+- Gatto Nero - Via Formaggi ( 100 m après la via dell’ Universita’ ) – bar très fréquenté même un début de semaine de novembre, concert de jazz                 Tel : 091 331418
+- B-Side - 56 via Ammiraglio Gravina, proche du port, boite récente 
+Discothèques :
+Flashy sound - via Tosseli, 34
+Pub Village - via Imperator Federico, 153
+Speak Easy Viale Strasburgo, 34
+Pare choc, via Belgio
+
+10.6. Cérémonies et fêtes locales
+Pas d'information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - horaire
+Culte catholique
+Paroisse du port : Sant Pietro et Paolo Via Bentroegua
+Principale église du Centre San Domenico - Piazza San Domenico
+Etant donné l'abondance extrême des églises catholiques, des services religieux ont lieu à toutes les heures de la matinée.
+Culte protestant
+Eglise Evangélique Vaudoise del Pastore, Via Spezio
+Eglise Evangélique - Méthodiste, Via Rosolino Pilo 22
+Les deux églises protestantes célèbrent l'une et l'autre le culte chaque dimanche.
+b) Cimetière français
+Un monument à la mémoire des 50 disparus du dirigeable "DIXMUDE", (22 décembre 1923) commandé par le LV Jean DU PLESSIS dont le corps a été repêché quatre jours après le drame, est érigé dans le cimetière de SCIACCA à 130 km de Palerme (près d'AGRIGENTE)
+.
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: Fevrier 2020_LGC_Amers Palerme.ppt
+Amers
+Briefing navres Palerme
+Pilotine
+Antenne du Mont Pellegrino
+Château Utveggio
+Théatre Massimo
+Tour de l’Arenella

@@ -1,0 +1,199 @@
+{
+  "port": {
+    "nom": "Patras",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 38.2456,
+    "lon": 21.7344
+  },
+  "quais": [
+    {
+      "nom": "Quai A",
+      "axe": "",
+      "type": "",
+      "longueur": "210",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "type tampon, regroupées par quatre sur vingt mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai B",
+      "axe": "",
+      "type": "",
+      "longueur": "210",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "type tampon, regroupées par quatre sur vingt mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai C",
+      "axe": "",
+      "type": "",
+      "longueur": "210",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "type tampon, regroupées par quatre sur vingt mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai D",
+      "axe": "",
+      "type": "",
+      "longueur": "180",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "type tampon, regroupées par quatre sur vingt mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai E",
+      "axe": "",
+      "type": "",
+      "longueur": "160",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "type tampon, regroupées par quatre sur vingt mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle Saint-Nicolas",
+      "axe": "136",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "espacées de 25 mètres",
+      "defenses": "type pneu de tracteur espacées de 30 mètres environ et de quelques rares défenses type Gibraltar",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "38.2456, 21.7344",
+    "port_apercu": "Patras, capitale du Péloponnèse, est la troisième ville de Grèce avec 140 000 habitants. Située près du canal de Corinthe, elle est un centre de communications majeur en Grèce occidentale. Son activité maritime repose sur le commerce, la pêche et le tourisme, avec de nombreux car-ferries en provenance d'Italie.",
+    "att_carac": "Le port de Patras est à contre-jour le matin, rendant les amers visibles seulement à 3 nautiques de la côte. Le dôme de l'église Saint-André et un phare cylindrique sont des amers remarquables. Le chenal sud, dragué à 8 m, est généralement emprunté par les bâtiments.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Contact port"
+      ],
+      [
+        "18",
+        "VHF",
+        "Contact port"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF canal 12",
+    "ep_pilotage_obs": "Les pilotes sont de qualité inégale. Les petits bâtiments peuvent manœuvrer sans pilote.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "4",
+    "ep_remor_obs": "Les remorqueurs sont en bon état et prennent des remorques longues. Le bord fournit les remorques.",
+    "rav_comb_dispo": "Partiel",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le ravitaillement en gazole peut se faire par camions citernes ou barge automotrice. Le gazole peut être hors limite des tolérances acceptables.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "La délivrance de l'eau douce se fait par des bouches disposées environ tous les 80 m dans l'ancien port et par des bouches enterrées avec un raccord OTAN dans le nouveau port.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "110V DC, 220V DC",
+    "rav_elec_obs": "Le môle Saint-Nicolas dispose d'un tableau électrique. Le nouveau port ne dispose d'aucune installation de raccordement électrique.",
+    "med_ssp": "166 - 22 38 12 - 99 94 13 - 99 91 66",
+    "med_hopitaux": "Hôpital général AGIOS ANDREAS (avenue Klauss) - Tél: 223.173, Hôpital militaire situé au-dessus de l'hôpital général",
+    "telephones": [
+      [
+        "POLICE",
+        "100",
+        ""
+      ],
+      [
+        "POMPIERS",
+        "199",
+        ""
+      ],
+      [
+        "SERVICE DES URGENCES",
+        "166",
+        ""
+      ],
+      [
+        "HOPITAL DE PATRAS",
+        "227 111",
+        ""
+      ],
+      [
+        "HOPITAL ST ANDRE",
+        "223.173",
+        ""
+      ],
+      [
+        "BASE MILITAIRE D’ARAXOS",
+        "069 35.13.34",
+        ""
+      ],
+      [
+        "STANDARD RADIO TAXI",
+        "426 674",
+        ""
+      ],
+      [
+        "QUARTIER GENERAL DE LA MARINE IONIENNE",
+        "271 944",
+        ""
+      ],
+      [
+        "ARMEE DE TERRE",
+        "278 947",
+        ""
+      ],
+      [
+        "ARMEE DE L'AIR",
+        "271 347",
+        ""
+      ],
+      [
+        "GARDES COTES/AUTORITE DU PORT",
+        "341 002",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du port (capitaine de frégate des garde-côtes): 27.19.44 (108), Service du port : 32.91.37, Capitainerie du port – Pilotage : 28 21 08 23 53",
+    "cp_circulation": "Ancien port : Aucune restriction. Nouveau port : Il est interdit de stationner dans l’enceinte du port.",
+    "cp_locales": "Eaux usées : leur vidange se fait par refoulement bord dans un camion. Il est recommandé d’éviter de répliquer à d’éventuelles provocations.",
+    "cp_incendie": "La caserne des pompiers est située à côté du môle Kalavrita. Tél : 199.",
+    "cp_douane": "La douane surveille les accès aux quais. Ses bureaux se trouvent dans le même immeuble que la capitainerie du port.",
+    "cp_autorisations": "Plongée : autorisation de plonger sous coque après contact sur VHF chenal 12.",
+    "cultes_lieux": "Saint-André, seule église catholique, à l'intersection de MEZONOS (n° 83) et KOLOKOTRONI.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "LYRE",
+      "Mars \t2023"
+    ],
+    [
+      "BELIER",
+      "Avril \t2013"
+    ],
+    [
+      "CAPRICORNE",
+      "Mai \t2009"
+    ],
+    [
+      "CAPRICORNE",
+      "Octobre 2007"
+    ],
+    [
+      "JEAN BART",
+      "Juillet \t2001"
+    ],
+    [
+      "L’AIGLE",
+      "Mars \t2000"
+    ]
+  ]
+}

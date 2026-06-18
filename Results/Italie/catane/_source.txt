@@ -1,0 +1,581 @@
+### SOURCE: Catane.doc
+
+Guide particulier du port de  Catane 
+(Sicile Italie)
+
+Edition : 2001                                                  
+
+Dernière correction :                                      
+Septembre 2018
+
+Derniers bâtiments ayant fait escale dans ce port :
+EV JACOUBET           Mars 2016
+EV JACOUBET           Avril 2016
+EV JACOUBET           Oct 2016
+CDT L HERMINIER    Nov 2016
+CDT BIROT                 Déc 2016
+CDT DUCUING          Jan/fév 2017
+CDT BOUAN              Fév 2017
+L’ADROIT				                   Juin/juil 2017
+CDT DUCUING          Sept/Oct 2017
+LANGUEDOC	             Mars 2018
+L’ADROIT				                   Juin 2018
+CDT BOUAN              Sept 2018
+
+                                         
+
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC.
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Consignes locales. 
+4.3. – Incendie.
+4.4. – Douane – Police.
+4.5. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES
+6.1. –  Téléphones.
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+9.1. Liens internet vers les sites utiles : sport, clubs officiers, foyers du marin, excursions, spectacles, hôtels, restaurants.
+9.2. Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Catania, appelée aussi la Milan du sud de par l'esprit d'initiative de ses habitants et pour ses quartiers industriels, s'élève dans la merveilleuse plaine des agrumes sur la côte Est de la Sicile, au sud de l'Etna.  
+La ville de Catane est au centre d'une zone urbaine de 727 000 habitants.
+Colonisée par les Grecs, développée par les Romains, elle fut détruite plusieurs fois par les éruptions volcaniques et les tremblements de terre, comme celui de 1693 qui la rasa totalement. La ville fut reconstruite par Vaccarine sur un plan régulier et s'étendit ensuite en damier au nord et au sud, grâce à son formidable développement industriel.
+Catane est appelée à devenir dans un futur proche le "centre de la Sicile orientale civile" (vote récent de lois en ce sens). 
+Catane et sa région laissent une impression contrastée opposant les témoignages d’un passé flamboyant (notamment baroques) et ceux d’une modernité assez désordonnée. Nichée au pied de l’ETNA, la ville de Catane offre à la vue des visiteurs des façades souvent délabrées et sales et la circulation anarchique incite peu à la promenade. Pourtant, le soir, lorsque l’excitation de la journée est retombée, il est agréable de déambuler parmi les badauds rassemblés dans les rues et de s’asseoir aux terrasses des cafés pour commander un de ces cappuccinos dont seuls les italiens ont le secret.
+La Sicile n'a pas seulement était colonisée par les Grecs et développée par les Romains. En 1060, le comte normand Roger de Hauteville conquiert la ville de Messine avec une poignée de soldat de cavalerie. Et son fils est couronné roi de Sicile en 1130.Les sicilien gardent la mémoire d'un gouvernement normand caractérisé par son très haut niveau d'efficacité et par son esprit d'adaptation aux traditions arabes, grecques et latines qui existaient déjà sur l'île. De plus à cette époque le royaume de Sicile était probablement le plus riche d'Europe et sa cour à Palerme la plus brillante.
+
+ ATTERRISSAGE
+
+2.1 Caractéristiques particulières
+L'atterrissage se fait sur les amers remarquables suivants :
+De jour :
+- Le réservoir dans le sud de la baie de Catane en 37°15,0 N et 015°13,0 E de couleur blanche ressort bien du paysage.
+- Dôme en 37°33,3 N - 015° 04,8 E de l’église des bénédictins à ne pas confondre avec le dôme de la cathédrale en 37°32,30 N 15°05,37E
+- Jetée Est 
+- Phare de Capo Molini;
+- Feu vert de la jetée Est avec le pylône de mât radar.
+- Phare de Capo Molini;
+- La casa miramare 
+- Feu rouge à l’EST de la jetée.
+- Antenne (37°31.8’N ; 015°04.3’E).
+
+De nuit :
+- Feu vert de la jetée Est 
+- Phare de Capo Molini;
+- Phare du Sud-Ouest du port.
+
+Le dôme de la cathédrale est bas mais bien visible à ne pas confondre avec de l’église des bénédictins.
+Les vieux silos à grains sont aussi utilisables pour l’entrée dans le port  
+La cheminée en 37°29’,47N - 015°06’,74E est peu visible par contre celle située dans son 058° pour 200 yds l’est nettement plus (non portée comme telle sur la carte 5331).
+On distingue nettement les silos du vieux port ainsi qu'une cheminée d'usine située à quelques centaines de mètres des quais.
+Au radar, la jetée sort nettement tout comme la cote vers Capo Molini et Capo Campolato.
+Une forte houle d’Est peut toutefois rendre le franchissement des passes délicat.
+Par temps gris, le feu SCIARA BISCARI est difficile à repérer parmi les constructions. En revanche, la cheminée qui se trouve dans le 052 de ce phare pour 0,22 Nq est bien repérable et bien positionnée sur la carte. La privilégier pour un relèvement constant. Le dôme de la CHIESA BENEDETTINI est bien repérable et correctement positionné sur la carte. Il en va de même pour l’immeuble en 37° 30,32’N / 015° 04,82’E. Il est de couleur ocre, son sommet est blanc. La CASA FERRAROTTO est noyée dans les autres maisons et non repérable.
+Il y a de très nombreuses embarcations de plaisance aux abords du port ainsi que des avirons en entraînement dans les passes et dans le port à toute heure de la journée.
+
+- L’hotel Miramar (φ : 37°28’36N – G : 015°05’05E )
+
+
+- La cheminée à l’Est du port (φ : 37°29’47N – G : 015°05’34E )
+
+
+- Sciara Biscari (φ : 37°29’41N – G : 015°05’18E )
+
+
+- Feu vert + Radar
+
+
+- Feu rouge à l’EST de la jetée
+
+
+-Dôme de la cathédrale
+
+
+-Extrémité sud du môle (extension récente)
+
+
+-Dôme de l’église des bénédictins
+
+
+ -Phare capo Molini  au nord de la baie de Catane
+
+
+JEAN DE VIENNE 2015 : « Le relèvement d’entrée sur la « Casa del sol » au 277 est non reconnaissable. »
+
+2.2. Veille radio
+Appel de la capitainerie sur VHF 16 : "CATANIA PILOTE STATION" 
+Dégagement sur VHF 12 ou 10.
+
+Mars 2018 – Languedoc :
+Contact uniquement sur canal 12, pas de veille sur 16. En raison de l’arrivée de nombreux bâtiments militaires pour l’exercice « Dynamic Manta 18 », le Languedoc a attendu 1h à la bouée de pilote sans aucun préavis ni délai annoncé. Le pilotage avait pourtant été prévenu 1h30 avant notre arrivée sur VHF sans annoncer un risque de retard. Seul le pilote parle anglais et lorsqu’il est pris sur une autre manœuvre, il a été impossible de joindre en Anglais une autre autorité.
+
+Juin 2018 – L’Adroit :
+Contact établi 1h avant accostage pour validation, accordé par « Catania Port Control ».
+
+Septembre 2018  - Commandant Bouan :
+Contact établi 1h30 avant l’accostage par téléphone puis confirmation sur VHF canal 12 30 min avant la prise de pilote avec l’indicatif « Piloti Catania ».
+
+ ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Le pilote se prend à 1500m dans l'est-sud-est de la jetée par beau temps, après la passe par mauvais temps. Pilotine à coque noire et superstructures blanches.
+Trois pilotes se partagent les 120 à 130 mouvements annuels. 
+
+Mars 2018 – Languedoc :
+Le pilote n’est pas du tout intervenu durant la manœuvre se contentant de vérifier les ordres donnés par le commandant. Il a suivi les souhaits du bord concernant l’attelage du remorqueur et a confirmé qu’il n’y a habituellement que 3 pilotes à Catane dont un se partage entre Catane et Augusta.
+
+
+3.3. Remorquage
+Le port dispose de deux remorqueurs (2000 cv). Néanmoins, les autorités portuaires peuvent faire rallier un deuxième remorqueur provenant d’Augusta. Cette demande nécessite 24 heures de préavis.
+Depuis début 2017, le port a acquis un remorqueur nouvelle génération de taille conséquente : 
+Le St Angelo.
+
+Le MONTCALM a fourni les remorques. Pour l’arrivée de l’EUROMARFOR, un remorqueur type VOIGHT (4 000 cv) venant d’Augusta était disponible. Les remorqueurs sont capelés 800m avant les passes.
+
+JEAN DE VIENNE 2010 : deux remorqueurs :
+1 de Catane: le TORRE AVOLOS
+
+
+1 de Augusta: le CITTA DI SIRACUSA.
+
+
+Le Jean de Vienne a dû fournir ses remorques : à noter que les remorqueurs ont fortement sollicité les remorques. Elles doivent être tournées aux bites avant d’être passées aux remorqueurs, en les prévoyant les plus longues possible. Confirmer cet élément avec le pilote avant de prendre les remorqueurs, en fonction de la manœuvre envisagée et des conditions météorologiques.
+
+JEAN DE VIENNE 2013 :
+En plus du CITTA DI SIRACUSA, le JEAN DE VIENNE a profité cette année des services du remorqueur DURO. 
+Il est à noter que s’il a fallu fournir une remorque au DURO, pris en flèche à l’avant, le CITTA DI SIRACUSA a quant à lui fourni la sienne.
+
+MEUSE 2013 : 
+Le PR Meuse s’est retourné dans l’avant-port avant d’accoster. Les remorqueurs sur les ordres du pilote n’ont pas laissé le temps au bâtiment de manœuvrer : les remorques (flèche avant et arrière) ont été « outrageusement » utilisées. Celle de l’avant était fournie par le bord (DURO) : elle est à jeter. Celle de l’arrière était fournie par le remorqueur (CIITA DI SIRACUSA).
+
+FLF COURBET – OCTOBRE 2015 :
+Le COURBET n'a croché les remorqueurs qu'à l'appareillage. Le COURBET a dû fournir sa remorque (45m) au CITTA DI SIRACUSA à l'avant. A l'arrière, le CAPO PASSERO lui à fourni une remorque. Compte tenu de sa propulsion classique, la manœuvre du CITTA DI SIRACUSA n'est pas aisée, pour autant, la manœuvre s'est bien passée, les remorqueurs obéissant au pilote et tirant raisonnablement sur les remorques.
+
+L’ADROIT – JUIN 2017 :
+Le récent remorqueur St Angelo a été utilisé à l’accostage et Torre Avolos à l’appareillage. Les manœuvres ont été sures et les ordres des pilotes sont suivis.
+Contrairement à ce qui avait été annoncé par le port, ce dernier dispose donc bien de deux remorqueurs permanents.
+
+Mars 2018 – Languedoc :
+Le St Angelo a été croché en fléchard arrière en remorque molle. Il n’a pas été utilisé et n’a pas gêné la manœuvre. Il a fourni sa remorque (aussière) et a été croché à 6Nds. Lors de l’appareillage, il a parfaitement obéi aux consignes du pilote.
+
+
+Juin 2018 – L’Adroit :
+Le remorqueur Finlandia a été utilisé en voltigeur à l’accostage. Il n’a pas été utilisé et n’a pas gêné la manœuvre. Lors de l’appareillage, il a été croché en fléchard avant en remorque molle (fourni sa remorque) et a obéi aux consignes du pilote.
+
+Septembre Octobre 2018 :
+Les remorqueurs ont été pris à plusieurs reprises, ils fournissent leurs remorques qui sont flottantes. La compétence et l’amabilité des pilotes est variable, certains sont très bon et pédagogues d’autres ne maitrisent que moyennement les remorqueurs. Les lamaneurs ne sont pas très énergiques mais se mettent bien aux ordres des plages.
+
+3.4. Conditions d'accostage
+
+
+
+Un chenal d’accès au quai F. CRISPI et à la partie ouest du môle central a été dragué à 12m.
+
+Vue SENIN du port de Catane
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Septembre 2015 – JEAN DE VIENNE : « Le quai numéro 25 « mollo di levante » est dragué à 9 mètres.
+
+
+Septembre 2017 - Le PHM « Commandant Ducuing » a accosté bâbord à quai aux postes 12 et 13 du molo Sporgente central. Il s’agit du poste utilisé généralement par les bâtiments en mission SOPHIA. Les manœuvres avec deux remorqueurs, pris en fléchards à l’avant et à l’arrière, se sont effectuées en douceur avec l’assistance du pilote.
+
+
+Concernant le poste 12, l’amarrage est conforme à l’arrière mais nécessite de mettre en place une pointe en belle à l’avant compte-tenu de la longueur de quai utilisable.
+
+
+
+A ces postes, les bollards et les défenses cylindriques sont repartis tous les quinze mètres. Les quais sont orientés au 333° pour le poste 13 et au 243° pour le poste 12.
+
+
+
+Octobre 2017 - Le PHM « Commandant Ducuing » a accosté tribord à quai au poste 24 du molo di Levante. Il s’agit du poste utilisé généralement par les ONG pour le débarquement des cas SOLAS. La manœuvre avec deux remorqueurs, pris en fléchards à l’avant et à l’arrière, s’est effectuée en douceur avec l’assistance du pilote. Attention, à ce poste, les fonds sont d’environ huit mètres.
+
+
+
+L’amarrage est conforme à l’arrière mais nécessite de mettre en place une pointe en belle à l’avant compte-tenu de la nécessité de placer la coupée à proximité du dispositif de recueil.
+Les bollards et les défenses cylindriques sont repartis tous les quinze mètres. Le quai est orienté au 354°.
+
+Mars 2018 – Languedoc :
+Les deux défenses de type Yokohama demandées étaient parfaitement positionnées.
+Une tente tombée à l’eau a été découverte lors de la visite de coque des plongeurs au 2/3 du poste 13. Cette tente remontait à 7m60 soit tout juste le tirant d’eau du bâtiment et se trouvait à moins de 2m du propulseur. A aucun moment cette tente n’a été mentionnée par le pilote.
+
+
+
+Juin 2018 – L’Adroit :
+Positionnement sur le poste 13 du Molo di Levante au Sud d’un Ro-Ro (un aller-retour quotidien pendant l’escale) avec suffisamment d’espace pour effectuer la manœuvre dans de bonnes conditions.
+Septembre Octobre 2018 : Commandant Bouan : 
+Quai n°14 : bien défendu, amarrage dans le sud du quai car des travaux sont en cours à l’extrémité nord. Quai bien défendu, bollards tous les 13m à la verticale des défenses.
+Quai n°12 : Quai bien défendu, bollard tous les 20m ; quelques fers à béton dépassent tout de même ;
+Quai n°24 : Quai bien défendu, bollard tous les 20m
+
+3.5. Amarrage
+A tous les postes d’amarrage:
+- Quai en béton bien défendus par des défenses cylindriques en caoutchouc tous les 20m environ (à chaque bollard), à l’exception du poste 11 où se trouvent des défenses Gibraltar.
+- Nombreux bollards. Un tous les 20m. Non numérotés.
+- hauteur moyenne des quais : 2,50 m
+- Attention aux rats.
+Le Môle du Midi est correctement éclairé par des lampadaires. 
+Les lamaneurs sont équipés de chatte pour récupérer les lances amarres trop court.
+Les quais servent de parking aux nombreuses remorques et véhicules en attente d’embarquement sur les roro.
+
+
+
+3.6. Equipement des postes d'amarrage
+Nombreuses bouches incendie espacées d’environ 30m au Molo di Levante mais d’apparence douteuse pour certaines.
+
+
+3.7. Escales de SNA
+Pas d'information.
+
+3.8. Escales de BPC
+Pas d'information.
+
+ CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Capitaine de vaisseau commandant les garde-côtes à Catane
+- Capitainerie du port
+
+Mars 2018 – Languedoc :
+Agent maritime : socièté GDL, très réactif et disponible.
+
+Juin 2018 – L’Adroit :
+Agent maritime : société « All Time Supply and Services », ship très réactif et disponible.
+
+4.2. Consignes locales
+Le personnel circule librement. Les douaniers aux portes du port n'effectuent aucun contrôle. Il est même possible de rentrer avec des véhicules de location.
+La porte Nord située à l’Est du bâtiment des douanes était ouverte en permanence. La porte Sud située proche du Môle du Midi était fermée à partir de 19h00.
+JEAN DE VIENNE 2010 :
+Quai Molo di Levante (poste 27) : l’éloignement du bâtiment  par rapport à l’entrée du port ne nécessite pas de mise en place de navettes pour les permissionnaires. La circulation à pied dans l’enceinte du port est autorisée.
+
+Mars 2018 – Languedoc :
+Le port n'autorise pas la dépose de containers à ordures sur le quai. Les poubelles sont donc collectées par camion-poubelle à la fréquence arrêtée avec l'agent maritime.
+
+4.3. Incendie
+N° de téléphone des pompiers: 115
+Un détachement de pompiers assure une permanence dans le port. Leurs moyens (1 seul camion citerne) sont limités.
+
+4.4. Douane – Police
+JEAN DE VIENNE 2013 :
+Le port de Catane ne respecte pas manifestement les normes ISPS. Le quai n’est pas éclairé et il est mal défendu contre d’éventuelles intrusions. Aucun contrôle n’est effectué à l’entrée du port et la circulation à pied est libre dans l’enceinte portuaire.
+
+Mars 2018 – Languedoc :
+Informations de 2013 toujours en vigueur.
+
+Juin 2018 – L’Adroit :
+Un bris de glace suivi du vol d’objets laissés dans une voiture louée par des membres de l’équipage a nécessité une déposition chez les Carabiniers de Catane (vol subi à Syracuse).
+
+4.5. Autorisations diverses.
+Néant
+
+Mars 2018 – Languedoc :
+La consigne donnée par le ship en cas d’accident de plongée est de prendre contact avec  « port control » sur VHF 16. Cependant le port control ne parle pas anglais et la seule manière de se faire comprendre est de prendre contact avec le pilote sur VHF 12 qui se charge (s’il n’est pas pris sur un pilotage) de relayer vers « port control » en italien. La demande n’est qu’une formalité et aucune information n’est demandée.
+
+ 5. RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Vice-Consulat de France à SYRACUSE
+Monsieur CONIGLIARO (Nov 2001)
+ : 0931 463 909 ou 337 954 405.
+- Consulat général de France à Catane
+Monsieur Ferdinan Testoni Blasco (Consul Honoraire – février 2010) 
+M. Antonio Laurenti (adjoint du consul honoraire – février 2010)
+- Consulat général de France à Naples
+Via F. Crispi 86 - 80 121 NAPLES 
+      : 081-598-07-11. 
+Fax    : 081-598-07-30 
+E mail : cogefrna@tin.it 
+- PERMANENCE AMBASSADE DE FRANCE : 06 68 60 11- MISSION MILITAIRE : 06 68 40 32 20- PORTABLE PERMANENCE : 335 75 69 727- ATTACHE NAVAL : 0039 335 630 84 57- ASSISTANT ATTACHE DEFENSE / 0039 335 81 40 431
+
+b) Militaire
+La base aérienne de SIGONELLA, située à 15 kilomètres au sud de CATANE, reçoit occasionnellement un détachement français de patrouille maritime. Possibilité d’accès à la base (PX) si contact préalable (fournir la liste du personnel).
+
+c) Personnalités françaises diverses
+Il reste une alliance française et quelques expatriés travaillant pour des entreprises françaises (S.G.S THOMSON, AIR LIQUIDE, AUCHAN).
+
+5.2. Autorités locales
+Capitaine de vaisseau commandant les garde-côtes à Catane et directeur du port.
+
+5.3. Visites
+- Novembre 2001 – D’ENTRECASTEAUX - Visite officielle :
+         - Directeur du port CV VENUTI
+         - Vice-préfet Mme Carmela FLORENO
+         - Député-maire Umberto SCAPAGNINI
+Le député maire est la personnalité locale la plus importante et bénéficie, à ce titre, de deux gardes du corps dont l’un était présent à bord lors du repas officiel. Il est député européen.
+
+JEAN DE VIENNE 2010 :
+Visites officielles effectuées auprès de : 
+- M. santo Castiglione (Président de l’autorité portuaire)
+- Amiral Dominico de Michele (commandant de la capitainerie du port de Catane)
+- M. le sénateur Raffaele Stancanelli  -maire de Catane 
+
+- La crise n’a pas affecté l’activité portuaire de Catane : +7% d’activité en 2009 tandis que les autres ports de la région ont vu leur activité baisser de 20%.
+
+ TELEPHONES UTILES
+
+Mars 2018 – Languedoc :
+Locations de 4 téléphones pour l’escale. Le réseau téléphonique a fonctionné nominalement. Compte tenu de l’évolution de la législation du coût des appels téléphoniques au sein de l’union européenne (coût identique aux appels nationaux), il n’est plus utile de louer des téléphones portables si le nombre détenus à bord est suffisant.
+
+ RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement en combustible par camions.
+
+JEAN DE VIENNE 2010 :
+Evacuation par camion-citerne de 3m3 d’huile usagée.
+
+
+
+Le THETIS a effectué un ravitaillement en combustible par camion. Le plein de gazole pour un bâtiment « oblige » la mise en place d’un barrage flottant, facturé sur la longueur du barrage et le personnel pour la mise en œuvre (2 pax pour nous).
+BIROT 2015 : Ravitaillement en GO par camion – débit 30M3/h – Impossibilité de ravitailler le matin, ravitaillement de 17h à 21h30.
+Vidange de 5000l d’eau mazoutée dans un camion sur le quai. Disposé sur le quai dès accostage et vidange avec la pompe d’assèchement du bord.
+CDT DUCUING 2017 : Ravitaillement en GO par camion – débit 30M3/h
+
+Septembre/ Octobre 2018 – CDT Bouan :
+Le bâtiment a effectué 3 ravitaillements en gazole durant son déploiement en SOPHIA. Bon contact avec le ravitailleur. Branchement et débranchement rapide. Raccordement des camions entre eux permettant d’éviter les interruptions de pompage. Pas de ravitaillement possible le dimanche.
+
+7.2. Eau
+Approvisionnement aléatoire en eau par motopompe. 
+
+JEAN DE VIENNE 2010 :
+Quai Molo di Levante (poste 27) : aucune alimentation en eau sur le quai. Livraison quotidienne par camion citerne (15 M3) deux fois par jour, prestation assurée par l’agent maritime (société TLS). Les horaires et les demandes de livraison demandés ont été respectés (40m3/30m3/15m3). 
+Ce camion n’a pas de compteur mais seulement une monture à niveau, il dispose d’une pompe de refoulement eau douce, délivrant une pression d’environ 3,5 bars. Plusieurs jeux de raccord sont disponibles avec la possibilité d’être alimenté en diamètre 45 ou 70. Le Jean de Vienne a utilisé un raccord 45 Otan (2 ergots tournés, emboîtés).
+
+
+JEAN DE VIENNE 2013 : 56 m3 d’eau fraîche par le quai avec une bouche sur le quai.
+MEUSE – 2013 : Eau douce du quai conforme à la réglementation, toutefois la faible débit a nécessité la mise en place d’une motopompe.
+BIROT 2015 : Branchement sur le quai - pas de pression. Alimentation via motopompe fournie par le port pour remplissage des soutes. Bonne qualité après analyse bord.
+CDT DUCUING 2017 : Branchement sur le quai - pas de pression. Alimentation via motopompe fournie par le port pour remplissage des soutes.
+
+Mars 2018 – Languedoc :
+Le port ne dispose que d’une seule pompe. Ravitaillement le lendemain de notre arrivée sans difficulté. Possibilité de ravitaillement par camion de 15m3 pour150€.
+
+Juin 2018 – L’Adroit :
+L’eau douce a été approvisionnée par le quai pour une durée arrêtée à 14h00 locale par les autorités portuaires sans explications (sans doute à cause du fait qu’il s’agissait de vendredi).
+
+Septembre/ Octobre 2018 – CDT Bouan :
+L’eau douce a été approvisionnée par camion uniquement. Eau de bonne qualité.
+
+7.3. Electricité
+- Pas d’alimentation électrique disponible.
+
+JEAN DE VIENNE 2010 :
+Quai Molo di Levante (poste 27) : aucune alimentation électrique disponible sur le quai.
+JEAN DE VIENNE - 2013 :
+Amarré quai Sporgente centrale (poste 12) : pas d’alimentation électrique possible. Faible éclairage par lampadaire sur le quai ayant nécessité la mise en place d’un projecteur à la coupée. 
+Mars 2018 – Languedoc :
+Le Languedoc est resté sur courant bord durant l’escale.
+
+7.4. Ravitaillement en eau distillée
+- Octobre 2018. Le CDT Bouan a ravitaillé en eau distillée. Livraison par « bac de 1000 l» déposés sur le quai. Le pompage est à la charge du bord, effectué avec une électro pompe. La commande a été passée via le shipchandler.
+7.5. Ravitaillement en huile pour MPX
+- Octobre 2018. Le CDT Bouan a ravitaillé en  huile.  Livraison par « fûts de 200 l » déposés sur le quai. Le pompage est à la charge du bord effectué avec pompe pneumatique. La commande a été passée via l’EMO-M. Demande d’enlèvement des fûts vides effectuée auprès du shipchandler.
+
+8. INFRASTRUCTURES MEDICALES
+
+8.1. Service sanitaire du port : urgences, ambulances
+Urgences, ambulances.
+En plus du 532123, le téléphone des "vigili del fuoco" pour obtenir une ambulance est 531921. Autre solution le SAMU local " pronto scorcoso" tél. 497777.
+Permanence médicale : 7262600  ou  7262601
+- Septembre 2011 - LV Lavallée :
+En cas d’urgence médicale à bord deux solutions : soit prendre contact avec le port control VHF 16 qui dépêchera une ambulance, soit passer par l’hôpital militaire de Sigonella, solution plus fiable. Point de contact : Patient administration Department : +39-095-56-4842 ou +39-335-762-5469 (H24).
+
+8.2. Hôpitaux et formalités d'admission
+U.S.L. 34 TEL 7591111 toutes disciplines  18 via Paolo Giafimi  Catania         
+U.S.L. 35 TEL 325342   toutes disciplines
+U.S.L. 36 TEL 7262111 toutes disciplines
+
+Hôpital civil ARNAS Garibaldi (095) 759-4440-4043. Situé Padiglione 17, Piazza Santa Maria di Gesu, 5,95123 Catane à 15min du port. Dispose d’un service d’urgence, surchargé, avec un TDM et un chirurgien de garde : s’armer de patience... L’hôpital possède par ailleurs toutes les spécialités en dehors des grands brûlés. 
+En neurologie, pas de possibilité de bénéficier d’un EMG sans être hospitalisé.
+
+Hôpital civil « OSPEDALE CANIZZARO », situé au 829 Via Messina, téléphone : 0957261111. 
+Autrement il est possible de se tourner vers l’hôpital militaire américain de Sigonella : 
+A 10 min au nord de l’aéroport de Sigonella. De Catane, prendre la S417 en direction de Caltagirone. MEDEVAC office : 0039 335 578 8151, ou 0039 335762 5469. Après contact téléphonique, leur envoyer un mail de régulation au flt-liaison@med.navy.mil . Environ une quinzaine de médecins, dont 2 chirurgiens (général + maxillo-facial, parfois orthopédie). Un service d’acceuil des urgences bien gréé, imagerie TDM (voire IRM). Possibilité de leur demander une ambulance avec paramedics vers le port ou l’aéroport.
+
+Mars 2018 – Languedoc :
+Le Languedoc n'a pas eu recours aux infrastructures médicales locales. L'hôpital CANIZZARO dispose d'un caisson hyperbare (hôpital de référence communiqué par le shipchandler). Autre hôpital de référence : US Naval hospital SIGONELLA SP 69ii 96016 Lentini:
+USNH civ phone: Switchboard 0039095861111 (& options);
+ED: 0039095863844,
+Quarterdeck: 0039095863842,
+Ward: 0039095864732,
+Fleet Liaison: 0039095864086  &  FLT-Liaison@Med.Navy.Mil,
+Septembre 2018 – Commandant Bouan :
+MEDEVAC office : Tél : 0039 335 578 8151, ou 0039 335762 5469.Après contact téléphonique, leur envoyer un mail de régulation au flt-liaison@med.navy.mil  . Environ une quinzaine de médecins, dont deux chirurgiens (général + maxillo-facial, parfois orthopédie). Un service d’accueil des urgences bien gréé, imagerie TDM (voire IRM). Possibilité de leur demander une ambulance avec paramedics vers le port ou l’aéroport.
+8.3 Caisson hyperbare :
+Policlinico Universitario IstAnest Rianim E Ter Iper-U.O.Med Iperbarica via consolare Valeria Gazzi di Messina Tel+39090-3932-07 OU +39090-3932-47.
+8.4 Bilan Sanguins :
+Centro Analisi Catanese Viale xx Settembre,79 95128 Catania. Entre 7h et 12h.
+9 DISTRACTIONS
+
+Fournis par MMF
+
+Mars 2018 – Languedoc :
+Accès impossible au NEX pour les unités ne participant pas à une mission/exercice OTAN. En cas de participation, se procurer un « NATO travel order » auprès de l’état-major OTAN organisant la mission/exercice.
+
+Deux excursions proposées par 	GO-ETNA - 	POWERED BY GOINSICILY
+Adresse: 	Sicily Action S.r.l.
+	Excursions, Transfers & Rent-a-car
+	Via Roma 114
+	95037, San G. La Punta (CT) - Italy
+Tel. +39 095 8998743
+Tel. +39 095 8997717
+Mob. +39 331 38 50 888
+Fax: +39 095 8880193
+
+1ère excursion : Tour Etna 4x4 demi-journée
+Pickup/drop-off: Port de Catane
+Prix: € 340,00 pour 5 personnes (€ 68,00 p.p.) Les prix indiqués sont TTC et assurance compris.
+
+Départ: (vers) 09:00 h.
+Pendant l'excursion seront visités des endroits magnifiques comme la Vallée du Bœuf (“Valle del Bove”): la grande caldeira du volcan. On y arrive, avec nos véhicules 4×4, par les anciennes coulées de laves pour une randonnée (environ 15 à 20 minutes de marche) pour jouir de la perspective des cratères sommitaux (Sud-Est et Nord-Est) et de la vallée. On continue l'excursion en voiture (4x4) pour aller explorer une grotte d’écoulement lavique (nous seront équipés de casques, corde et des lampes torche). Après cette expérience fascinante, nous ferons une randonnée d’environ 1 heure (facile) sur le cratère éteint d'une “boutonnière”, un système volcanique de huit bouches situées à environ 2000 m. d'altitude. Puis, à travers les laves du 2002 et 2003, qui ont détruit la station de ski de “Piano Provenzana”, on arrive au refuge de montagne pour faire une pause dans le snack-bar. Retour vers votre logement (vers) 14:30 h. 
+
+2ème excursion : Tour Etna 4x4 Journée complète, inclus déjeuner et Alcantara
+Pickup/drop-off: Port de Catane
+Prix: €475,00 pour 5 personnes (€95,00 p.p. ) Les prix indiqués sont TTC et assurance compris.
+
+Départ: (vers) 09:00 h.
+Pendant l'excursion seront visités des endroits magnifiques comme la Vallée du Bœuf (“Valle del Bove”): la grande caldeira du volcan. On y arrive, avec nos véhicules 4×4, par les anciennes coulées de laves pour une randonnée (environ 15 à 20 minutes de marche) pour jouir de la perspective  des cratères sommitaux (Sud-Est et Nord-Est) et de la vallée. On continue l’excursion en voiture (4x4) pour aller explorer une grotte d’écoulement lavique (nous seront équipés de casques, corde et des lampes torche). Après cette expérience fascinante, nous ferons une randonnée d’environ 1 heure (facile) sur le cratère éteint d'une “boutonnière”, un système volcanique de huit bouches situées à environ 2000 m. d'altitude.
+Puis, à travers les laves du 2002 et 2003, qui ont détruit la station de ski de “Piano Provenzana”, on arrive au refuge de montagne ou nous aurons notre délicieux repas typique sicilien  (menu: entrée, plat principal, dessert, café, eau, vin Etna AOC)
+Dans l'après-midi, la visite aux Gorges de l'Alcantara en passant par le village médiéval de Castiglione di Sicilia, dans la région de production viticole de l'Etna. Il sera possible de se baigner dans la rivière bien que l'eau est un peu froide ! Retour vers votre logement (vers) 18:30 h.
+
+Juin 2018 – L’Adroit :
+La location d’une voiture est réellement nécessaire pour visiter les environs (Etna, villes de Cefalù, Syracuse, Taormina…). Un loueur Avis est disponible dès la sortie du port (galerie à gauche en sortant du port), bien moins cher que ce que propose le Shipchandleur.
+
+10 CULTES – CIMETIERES
+
+Cimetière français éventuellement
+Pas d’information.
+
+Mars 2018 – Languedoc :
+Cathédrale Ste Agathe :
+Messe quotidienne à 07h30, 10h00 et 18h00
+Messe dominicale à 08h00, 09h30, 11h00 (solennelle), 18h00
+Adoration quotidienne de 08h00 à 12h00
+Confession en semaine  de 09h30 à 11h00 (le dimanche, demander à la sacristie).
+
+### SOURCE: 20110910_NP_LVL_CATANE-SICILE.pdf
+LV LAVALLEE Fiche manœuvre
+CATANE – SICILE (ITALIE)
+ACCOSTAGE : 6 SEPTEMBRE 2011
+APPAREILLAGE : 10 SEPTEMBRE 2011
+ACCOSTAGE
+Marees / Coeff : Vent: nul Nebu: 2 Soleil : /
+négligeable Courant: nul Mer : 2 Visi: bonne
+Lieu: Heure : Quai : Moyens :
+CATANE 08H30B Sporgente Centrale Sud 1 pilote - 2
+remorqueurs
+CDQ : EV THISSE Manœuvre : CC BRAVIN
+Moyens : 2 pousseurs et 1 pilote embarqués 1 Nq avant le passage des passes.
+Bon dialogue avec le pilote, manœuvre très douce et maîtrisée des moyens pour nous coller au quai.
+Pas de prise des moyens.
+Utilisation des remorqueurs en « Push » pour venir nous coller au quai.
+L’espace de manœuvre avec une météo très clémente peut permettre à l’aviso d’évoluer en
+autonomie.
+Deux remorqueurs ont été demandés pour notre arrivée. Le pilote a annoncé un seul moyen la veille
+de notre arrivée (téléphone). Un deuxième remorqueur venu d’Augusta était finalement présent le jour
+de notre arrivée.
+Le quai Sporgente centrale sud est correctement défendu avec des bollards espacés tous les 20 m.
+Amarrage du LV Lavallée au quai Sporgente centrale sud..
+Idée de manœuvre :
+Chenaler sans les moyens (en soutien sur l’arrière tribord du bâtiment) jusqu’au milieu du port, puis
+prendre à l’ouest pour se retourner en différentiant et venir chercher avec 20 ° de pointe le milieu du
+quai. Chercher en final une position parallèle au quai pour environ 20 m, afin de venir ensuite coller le
+bâtiment à l’aide des aussières, traversier avant et arrière en priorité, coordination par l’officier de
+manœuvre pour se rapprocher parallèlement au quai. Utilisation des pousseurs pour aider la
+manœuvre au besoin.
+Exécution :
+Très bavard, le pilote a été très compréhensif et professionnel. Un ferry (cf photo ci-dessus) venait
+dépasser de 10 m le quai à l’ouest, compromettant un peu l’idée de manœuvre. Les moyens n’ont pas
+été pris, nous sommes venus nous retourner dans le milieu du port. L’espace de manœuvre restant
+beaucoup plus restreint qu’envisagé, au vue des nombreux bâtiments accostés tout le long des quais.
+Les 2 équipes de lamaneurs (2 à l’avant et 2 à l’arrière) étaient à l’écoute du pilote et des chefs de
+plage, et disposaient de chatte pour récupérer les lances amarre trop courts.
+Les pousseurs sont venus doucement nous coller au quai.
+Le réglage des machines (les deux bords en réglages entre pas +3 et pas -1 pour permettre de nous
+stabiliser en position) n’a pas posé trop de difficulté pour cette manœuvre (problème de réglage des
+pas d’hélice sur le LV Lavallée).
+APPAREILLAGE
+Marees / Coeff : Vent: NE 5 nds Nebu: 1 Soleil : /
+négligeable Courant: nul Mer : / Visi: bonne
+Lieu: Heure : Quai : Moyens :
+CATANE 11H00B Sporgente Centrale Sud 1 pilote - 2
+remorqueurs
+CDQ : MT ESTELA Manœuvre : MT DERRIEN
+Idée de manœuvre initiale :
+- Mettre du pas pour maintenir la garde avant raide et contrer le pas résiduel en arrière.
+- Au paré à manœuvrer, conserver garde avant, et traversier arrière. Choqué le traversier arrière
+à la demande.
+- Mettre pas + 2 sur LA Td pour prendre 15° de pointe – Défenses à l’avant.
+- Battre des deux bords en arrière AR0, barre à 0.
+- Au point d’évitage, Bd AV1 Td STOP pour casser l’erre et prendre une route au 100 puis
+arrondir franchement pour chercher l’axe de sortie au 276.
+Exécution :
+DEFENSES A MAIN
+Pas d’utilisation des moyens pour nous aider dans la manœuvre.
+L’exécution est restée conforme à l’idée de manœuvre. Les défenses à main ont été utilisées pour
+l’appareillage afin d’éviter de toucher le béton du quai avec la coque. L’utilisation de la barre a permis
+de culer droit.
+Capitaine de corvette Nicolas Bravin LV Fabrice TRINQUANT
+Commandant l’aviso LV Lavallée Officier de manœuvre
+Signé : Nicolas Bravin Signé : Fabrice Trinquant
+
+### SOURCE: Molo sporgente sud est (NXPowerLite).ppt
+Molo sporgente sud est  axe 154° / 180m / défenses-bollards 20m

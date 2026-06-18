@@ -1,0 +1,1591 @@
+### SOURCE: Guide particulier du port de BIZERTE - MODIFIE.doc
+
+Guide particulier du port de BIZERTE
+(Tunisie)
+
+Edition : 1980  
+                                              
+Dernière correction :                     
+Avril 2012
+
+Derniers Bâtiments ayant fait escale dans ce port:
+ORAGE:                                                             Décembre 2003
+PLUTON:                                                                  Juillet 2004
+CDT DUCUING:                                 Septembre/Octobre 2005
+EV JACOUBET :                                                         Mai 2006
+LOIRE :                                                             Septembre 2006
+CDT BIROT                                             Août/Septembre 2007
+CDT BOUAN-PLUTON :                                Juin/Juillet 2008
+CDT DUCUING :                                              Novembre 2009
+PLUTON :                                                                  Avril 2012
+PLUTON :                                                                   Août 2025
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manœuvre 
+PLUTON : Avril 2012 : Briefing NAVRES d’entrée du mercredi 11 avril 2012
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+         Ancien comptoir HYPPO DARITUS, BIZERTE fut gouvernée vers 306 par AGATHOCLE, ancien roi de SYRACUSE, qui fit creuser le canal et le vieux port qui subsistent aujourd'hui encore. Par la suite et avec tout le reste de la TUNISIE, BIZERTE fut intégrée à l'Empire romain. 
+          A la fin du Moyen-Age, une colonie mauresque chassée d'Espagne rebaptise la cité BANZART. Occupée par les Espagnols de Charles QUINT, bombardée par les escadres françaises et vénitiennes, la ville connut le même destin que l'ensemble du pays. En 1881, la TUNISIE est placée sous protectorat français et c'est en 1884 que les Français aménagent le goulet d'accès au lac de BIZERTE (100 mètres de large, un pont transbordeur reliant les deux rives) afin d'y installer une base militaire de première importance pour la flotte de Méditerranée. En 1942, BIZERTE se rend aux Allemands, puis redevient une ville alliée en 1943, libérée par les Américains.
+          La TUNISIE acquiert son indépendance en 1956 mais c'est seulement en 1963, après de longues négociations que la base navale de la Pêcherie est évacuée par les Français.
+Bien que la langue officielle demeure l'arabe, le français est parlé par 90% de la population et la quasi-totalité des documents est rédigée dans les deux langues.
+          Située à l'extrême nord du pays, à quelques 60 kilomètres de TUNIS, BIZERTE est la quatrième ville de la TUNISIE. Chef lieu d'un gouvernorat de quelque 240 000 habitants, BIZERTE en compte 95 000 à elle seule. La côte au Nord de la ville est bordée d’hôtels, tandis que la plage d'EL RAMEL s'étend au Sud. Le pont mobile barrant le goulet d'accès au lac est la curiosité de la ville. Cette dernière est séparée en différents quartiers typiques : la casbah près du vieux port; la ville arabe à flanc de colline; la nouvelle ville bâtie le long de la berge Nord du canal; les installations militaires constituant une extension au Sud-ouest au milieu desquelles se tient la très visible cimenterie de BIZERTE, la deuxième d'Afrique; enfin, sur la rive Sud du goulet, le quartier Zargouna et les communes de MERZEL et MENZEL ABDERRAHMAN davantage isolés, sont séparés de la zone industrielle lourde et de son terminal pétrolier par la route menant à TUNIS.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Cartes marines n° 4198, 5791 et 5281
+Attention : La navigation SENIN sur carte ENC n’est pas possible (pas de correspondance géodésique), un décalage d’environ 200m a été constaté. Les cartes ARCS fonctionnent très bien (SENIN applique la correction nécessaire automatiquement), la navigation sur cartes papiers reste prioritaire.
+
+PLUTON – Mai 2025 : Les cartes citées ci-dessus ne sont plus utilisées, il faut dorénavant commander les cartes TN 1510 et TN 2510 auprès du SHOM (s’y prendre plusieurs mois à l’avance). La navigation SENIN sur carte ENC n’a posé aucun problème.
+
+2.2. Caractéristiques particulières
+Le port de BIZERTE comprend plusieurs plans d'eau : 
+- le vieux port réservé aux barques de pêche locales;
+- le port pétrolier dans l'avant port, dragué à 12 mètres;
+- le nouveau port de pêche;
+- le port-canal qui aboutit sur la baie de SEBRA, puis la base navale de la pêcherie à laquelle on accède par un chenal dragué à 12 mètres.
+L'avant-port est délimité par 2 jetées et un brise-lame (passe Nord : 350 m.; passe Sud : 650 m.). A l'extrémité de chacun est construite une grosse tourelle.
+Le port pétrolier est installé sur la jetée Sud-est.
+Le port de pêche datant de 1985, est contigu à la jetée Est. Il est dragué à 4,5 mètres, sauf sur le côté appontement où il l'est seulement à 3 mètres. Sa surface de 12,5 hectares lui permet d'accueillir une flotte de 100 chalutiers et lamparos, ainsi que 200 barques. Un portique de 250 tonnes permet d'assurer la manutention des chalutiers tandis qu'une grue électrique fixe de 40 tonnes est utilisée pour celle des barques.
+Le port canal est large de 200 mètres et de 74 mètres au resserrement du pont mobile. C'est dans les 350 premiers mètres que s'amarrent les bâtiments les plus importants car la profondeur au droit des quais avoisine 11 mètres; elle se réduit à 9 mètres par la suite. A l'extrémité Sud de la rive Ouest du canal sont situés la cimenterie et les silos céréaliers avec leurs terminaux d'embarquement respectifs.
+L'atterrissage proprement dit est simple dans la mesure où un relief important domine les côtes relativement accores (les sommets sont visibles à 30 nautiques par beau temps). 
+Sémaphore
+De plus, les îles CANI, 12 nautiques au Nord-est de BIZERTE, offrent une excellente référence pour la navigation.
+En hiver, les vents dominants viennent du Nord-ouest. Les courants dans le goulet sont influencés par la proximité du lac de BIZERTE qui les rend irréguliers et forts (3 à 4 nœuds).
+- le feu n°81360 du LDF DD de la jetée Sud est visible de très loin, mais il peut être confondu avec une cheminée.
+- la torchère remarquable à la position 37°15'16,5 N - 009°52'55" E peut servir d'axe de présentation pour un mouillage d’attente. Elle est visible à 10 nq.
+- l’accès au port se fait de préférence par la passe Sud-Est.
+- la fumée de la cimenterie de la pointe Sebra, et surtout celle dégagée par la déchèterie qui se trouve entre la cimenterie et la pointe, réduit un peu la visibilité au niveau de l’amer d’entrée dans le Goulet du lac.
+Attention, la nuit certains feux ne fonctionnent pas.
+Courants
+Un grand décalage a été observé avec les courants calculés conformément aux IN. En effet, il s'agit essentiellement d'un courant de marée que génère le Lac de Bizerte, très influencé par les différents Oued qui s'y jettent. A titre d’exemple, le courant de jusant peut être observé pendant plusieurs jours en fonction des vents et des pluies.
+Dans le canal, le courant est le plus fort au passage sous le pont levant (jusqu’à 4 à 5 nds). Il faut donc le passer avec une vitesse suffisante pour rester manœuvrant.
+Pour l’observer, le pilote se place au niveau des piles du pont. L'expérience lui permet d'apprécier sa force. (Lors des 10 passages, ces renseignements se sont avérés exacts et précieux).
+Les pilotes disent que seule l’observation fait foi et que le calcul du courant est très incertain. Il est donc préférable d’appeler le port pour se faire confirmer la direction et force du courant.
+
+CDT DUCING : Novembre 2009 : Lors du contact VHF avec le port, celui-ci nous a communiqué le sens du courant, confirmé par la suite par le pilote.
+PLUTON, Avril 2012 : Arrivé au coucher du soleil, l’atterrissage s’est révélé difficile en raison de la faible portée des feux, certains étaient éteints. La navigation radar est préconisée en raison du manque de définition de la cartographie ENC, inutilisable aux abords de Bizerte. 
+2 patrouilleurs tunisiens type 143B ont effectués une reconnaissance du Pluton au mouillage à 500 yards sans interrogation VHF.
+Une nouvelle marina de luxe est en construction à l’entrée du port à droite.
+
+2.3. Mouillages extérieurs
+Plusieurs sites sont proposés dans les Instructions Nautiques para.5.3.3.2. 
+- De nombreux bâtiments de commerce pratiquent le mouillage dans la baie de BIZERTE, à proximité de l'avant-port.
+- Il est possible de mouiller de nuit dans le 090° pour 0,8 nq de la partie Sud du brise lame. De nuit, le repérage des feux est rendu difficile par la présence des feux de côté, de plus la zone de mouillage d'attente est souvent occupée par les bâtiments de commerce qui gênent la présentation. 
+Le fond est de bonne tenu mais le mouillage n'est pas abrité des vents et houles de secteur Nord Ouest à Est.
+En septembre 2007, le CDT BIROT a mouillé dans le 117 pour 1,1 nq du feu Est de la digue. Malgré un régime de Nord Ouest depuis une semaine, une longue houle de Nord Est y a été observée, rendant les mouvements d’embarcations délicats le long du bord.
+PLUTON, Avril 2012 : le Pluton a mouillé par 35m de fonds dans le 081° pour 1,56 nq du feu vert de la digue brise lames, mouillage de nuit. La météo observée était un vent du SE pour 12nds. La demande d’entrée dans les eaux territoriales et celle de mouillage ont été faite par VHF et doublée par téléphone à la capitainerie 2 heures avant l’arrivée à la position de prise de pilote. Le point de mouillage donné par Bizerte port est celui de l’icône mouillage. L’entrée au port était prévue le lendemain.
+Le Pluton s’est présenté sur un axe au 171° sur un amer intitulé « Voyant » sur la carte 5791. L’amer n’était pas éclairé la nuit rendant difficile la présentation, l’option radar est à préconiser. Un bâtiment de commerce se trouvait au mouillage et n’avait pas été annoncé par la capitainerie lors de l’accord du mouillage.
+Le mouillage était de tenue médiocre, faisant chasser de 30m le Pluton avec un vent variable en secteur (SE à NW) et en intensité (8 à 30 nds en rafale).
+
+2.4. Heure en service
+Depuis 2009, seule l’heure « A » est en vigueur durant toute l’année.
+
+2.5. Veille radio
+Le port assure la veille sur VHF16 et VHF14 avec l’appellation « BIZERTE PORT CONTROL »
+
+En hiver, le vent dominant vient du Nord-ouest. La passe Sud, plus large, est vivement conseillée. Le pont basculant se trouve à l'emplacement du 2ème bac et admet un tirant d'air de 13 mètres. Le courant déjà important dans le chenal large de 80 mètres est accru à l'étranglement du pont-levant.
+La demande d'ouverture du pont doit se faire directement auprès de la vigie du port sur VHF 14 ou 16 deux heures avant le passage. En pratique, l'ouverture est demandée par le pilote. Un bac est toujours en attente pour pallier une avarie du pont. Le pont ne s’ouvre que si il y a du monde, de nuit, il est possible de demander son ouverture
+L’entrée au port est fonction des heures d’ouverture du pont :
+05h45 à 06h15 - 15h15 à 15h45 – à partir de 19h15 le soir en fonction de l’activité et a priori à partir du mois de septembre.
+Elle se fait par les passes sud. La sortie se fait par les passes nord quand la passe sud est engagée.
+Pour un bâtiment peu manœuvrant ; il est déconseillé de s'engager dans les passes, tant que l'ouverture du pont n'est pas franche. Ce dernier datant de 1978, les autorités limitent ses mouvements. Aussi pour le passage d'un bâtiment a grand tirant d’air, il est nécessaire de préciser que l'on désire l'ouverture maximale, qui correspond au vertical. Il est préférable de demander le concours d’un pilote
+
+CDT DUCUING : Novembre 2009 : Un message de MILFRANCE TUNIS avec les horaires d’ouverture du pont nous a été envoyé avant notre arrivée. « Bizerte Port Control » nous a confirmé l’heure de passage du pont lors du contact VFH 2h avant la prise de pilote.
+PLUTON : Avril 2012 : Un message de MILFRANCE TUNIS précisant les horaires d’ouverture du pont  a été envoyé avant notre arrivée. Le pilote nous a demandé d’attendre l’ouverture du pont  pour commencer à chenaler par la passe Sud.
+
+
+
+3.1. Salut et honneurs
+Exécuter le salut au canon devant le musoir extérieur.
+La batterie de salut est située près du feu vert d'entrée du chenal et répond coup pour coup.
+Depuis 1995, aucun salut ni honneur n’a été rendu.
+
+PLUTON : Avril 2012 : Pas de salut.
+
+3.2. Pilotage
+Le pilotage est obligatoire. Le pilote est pris à l'extérieur de la passe Sud, voire parfois à l'intérieur. La pilotine est de couleur bleue à superstructure blanche.
+Il faut prévenir le port de BIZERTE deux heures à l'avance par VHF canal 16 dégagement sur canal 14, indicatif « BIZERTE PORT ». (Les chenaux sont souvent saturés et encombrés)
+En cas de difficulté de contact avec le port de Bizerte, il est possible de contacter “ BIZERTE RADIO ” sur VHF 16/24.
+
+CDT DUCING : Novembre 2009 : Contact en Français avec « Bizerte Port Control » 2h avant la prise de pilote sur canal VHF16 puis 14. Prise de pilote avancée de 30min et 1 nautique plus au Nord de la prise de pilote indiquée sur la carte.
+Pilote très directif, tenu par le respect des horaires d’ouverture du pont.
+Lors de la présentation finale, le pilote ne connaissait pas exactement le poste dédié au cdt Ducuing ce qui a conduit à une légère confusion.
+PLUTON : Avril 2012 : Contact en Français avec « Bizerte Port Control » 2h avant la prise de pilote sur canal VHF16 puis 14. Contact avec la station de pilote sur VHF 14 en anglais à la bouée prise de pilote. Embarquement du pilote à 0,5 nq de la digue brise lames et contact en français.
+Qualité médiocre des pilotes qui se montrent peu sereins et trop directifs pendant le chenalage. 
+A l’arrivée, lors de la présentation finale dans la base navale, le pilote ne connaissait pas le quai et a pris contact à maintes reprises avec la marine tunisienne (appellation Marine Nationale sur canal 14). La pilotine s’est présentée au quai d’accostage avant notre arrivée.
+A l’appareillage, le pilote s’est présenté avec 30 minutes de retard puis montré directif envers les lamaneurs, les manœuvriers du bord puis lors des différentes phases de l’appareillage puis du chenalage. Il a donné des ordres de barre importants en fin de présentation sous le pont, que l’OCDQ a dû modérer pour éviter un changement de cap trop brusque. 
+Les deux pilotes étaient des capitaines de frégate de la marine tunisienne, placés en détachement auprès des autorités portuaires de Bizerte. Ils se montrent particulièrement directif et doivent impérativement être modérés par le commandement.
+PLUTON – Mai 2025 : 
+
+3.3. Remorquage
+Le port possède deux remorqueurs “ Raf Raf ” et “ Joumine ” de 3 500 CV. Ceux-ci sont habitués à manœuvrer des bâtiments de commerce de tonnage important. Il est préférable de les utiliser soit attelés, soit en flèche. Les remorques fournies par le bord sont souvent larguées sous tension.
+En position de pousseur non attelé, leur manœuvre peut être brutale. Ils sont peu manœuvrant et longs à se positionner, mais la manœuvre se fait en douceur.
+
+PLUTON : Avril 2012 : Manœuvre effectuée sans moyens, la pilotine était en attente par le travers, pour accostage et appareillage. La demande de remorqueur n’ayant manifestement pas été relayée. Le pilote n’ayant lui aussi pas été averti de la demande. 
+
+3.4. Conditions d'accostage
+Plusieurs sites d'accostage sont possibles. L'accostage peut être perturbé par le courant et par le vent qui sont souvent violents.
+Le courant dans le canal est influencé par le lac de Bizerte. Il peut atteindre 04 nds.
+Baie de SEBRA.
+Le chenal est dragué à 12 mètres. La sonde au droit du quai est approximativement de 9 mètres. Les fonds du chenal sont stables. Pour embouquer le chenal, il vaut mieux serrer à droite où les fonds sont plus sains; on s'évite dans la baie de SEBRA pour revenir s'amarrer la proue vers le large. Le bord d'accostage préféré par le pilote est fonction du vent et du courant. Habituellement, les bâtiments de commerce accostent bâbord à quai par courant de flot et tribord à quai dans tous autres cas.
+
+Quai MELASSE.
+C'est le quai situé à la sortie du chenal, après le feu isophase. Pour y accoster face au large, il est conseillé de choisir le début de courant de flot. Il faut dépasser les appontements MELASSE en serrant à gauche, puis s'éviter rondement par la droite dès l'entrée en baie de SEBRA. Sitôt rendu au cap d'accostage, diminuer la machine et contrôler la dérive qui facilite la manœuvre d'approche.
+A l'appareillage, le courant de flot est préférable. On peut laisser culer juste avant les appontements des chalutiers; en gardant la poupe à 10 mètres du quai, on dispose de plus de 7 mètres d'eau. Ensuite, on met en avant rondement avec juste assez de barre pour éviter l'arrière de l'éventuel cargo amarré au quai du commerce (voir croquis en annexe).
+Baie de SETTE MERIEM, base de la Pêcherie.
+Les appontements de la base navale de la Pêcherie sont situés en face d'une très large zone d'évitage (650 x 500 mètres). Le vent est le principal handicap dans la manœuvre d'accostage ou d'appareillage. Une partie des quais est perpendiculaire à l'axe du chenal.
+Il existe un slip au coin Ouest du quai Sud du quai d’honneur.
+Caractéristiques du Slip : long : 10m - larg : 9m - profondeur à l’aplomb : 1.40m
+
+Quai du sport nautique.
+C’est le quai situé au début du chenal, après le feu vert. Les remorqueurs RafRaf et Joumine sont amarrés à couple sur ce quai. Pour y accoster face au large, il est préférable d’avoir le courant de flot. Une fois la pilotine dépassée, il faut s’éviter rondemant par la droite (la zone d’évitage a une largeur de 80m environ), puis ralentir et venir accoster en prenant garde aux remorqueurs.
+
+Quai Transatlantique
+Ce quai est situé juste après le pont levant. Il est préférable de s’accoster bâbord à quai afin de faciliter l’appareillage. Le retournement peut se faire dans la partie sud du canal entre la baie de Sebra et la baie de la Pépinière, où l’espace est suffisant pour s’éviter (300 mètres). Un appareillage dans la partie nord du quai est plus délicat, du fait de la proximité du pont levant et des courants qui peuvent y être assez forts. 
+
+CDT DUCING : Novembre 2009 : Accostage Tribord à quai au poste n° 3 Transatlantique, environ 260m après le pont. L’accostage s’est fait face au courant (jusant pour environ 2 nd). La manœuvre est délicate due à la proximité du pont qui oblige à venir rondement vers le quai avec un courant dans le nez.
+PLUTON : Avril 2012 Accostage Tribord à quai n°1 « CP » ou « Centre de plongée » de la base navale de Bizerte sans trop de vent. A l’appareillage, le vent collant soufflant parfois en bourrasque peut engendrer un report de l’appareillage. Le quai étant le plus au sud de la base navale, il est très peu protégé par les infrastructures et le relief. Une bouée est mouillée à une cinquantaine de mètres par le travers du quai, la faible qualité des relevés hydrographiques amène à une grande vigilance. Un accostage sur le bord situé au nord serait impossible en raison de la présence d’une épave signalée par une petite bouée.
+	
+Les lamaneurs de la société de Lamanage de Bizerte sont très professionnels.
+
+
+Quai n°1 « CP » ou « Centre de plongée » de la base navale de Bizerte
+PLUTON : Avril 2012 : Accostage Tribord à quai cap au 320° au poste n°1 « CP » devant le centre de plongée de la base navale principale de Bizerte (BNP).
+Le quai se situe à l’extrémité gauche de la base navale, d’une longueur de 60m.
+L’accostage s’est fait avec un courant traversier et un vent du 250° pour 9nd.
+
+
+
+
+Les lamaneurs étaient des marins tunisiens.
+
+
+PLUTON – Mai 2025 : Quatre nouvelles bouées non référencées sur les cartes ENC dans le chenal, sur la dernière route menant à la base navale de Bizerte ; il s’agit de 2 bouées vertes (Positions : 37°15,181’N-009°51,310’E & 37°15,143’N-009°51,263’E) et 2 bouées rouges (Positions : 37°15,094’N-009°51,391’E & 37°15,075’N-009°51,352’E).
+
+
+
+3.5. Amarrage
+Au port pétrolier.
+- Appontement Sud : épi de 27 mètres d'une longueur accostable de 130 mètres et de 12 mètres de tirant d'eau.
+- Appontement Nord : épi de 15 mètres d'une longueur accostable de 130 mètres et de 9 mètres de tirant d'eau.
+Au port-canal. (Quai Transatlantique).
+Le quai est long de 500 mètres, profond de 11 mètres sur ses 350 mètres les plus au Nord, puis de seulement 9 mètres sur les 150 mètres restant. Le quai est bitumé, bien aménagé et à proximité immédiate de la ville.
+Le quai est défendu par des grosses défenses espacées de 10m. Les bittes d’amarrages sont situées tous les vingt cinq mètres. Un repère numérique (marques noires sur fond blanc) indique la distance par rapport au début du quai (à proximité du pont) de zéro à 270m et matérialise les postes 1 et 2.
+Le quai est aménagé et alimenté en eau. Il y a également des prises électriques alimentés en 380V.
+Le sud du quai reçoit les égouts de la ville.  L’odeur par jusant est incommodante.  
+L’été, des bâtiments de croisière viennent régulièrement s’accoster. En septembre 2007, le CDT BIROT a dû avancer de 120 m pour libérer le quai pour un bateau de croisière.
+
+CDT DUCUING : Novembre 2009 : Quai très bien défendu par de nombreuses défenses cylindriques, la zone de quai attribué au bâtiment est matérialisée par des palettes de billes de bois.
+Au quai n°1 « CP » de la BNP.
+PLUTON Avril 2012 : l’amarrage est délicat du fait du peu de bitte d’amarrage, de leur espacement et en raison des défenses de quai mal réparties.
+PLUTON – Mai 2025 : Accosté sur le quai le plus à l’ouest de la base navale (en face de l’école de plongée). Quai récent, d’une longueur de 70m (longueur du quai erronée sur SENIN), bien défendu par des défenses cylindriques, bittes tous les 10m. Présence d’un tableau électrique au milieu du quai, 400V – 50 Hz, et de 2 BI de part et d’autre du tableau électrique. Positionner le cul du bâtiment à l’ouest du quai si besoin de faire les pleins ou vidange de cales (les camions ne peuvent pas monter sur le quai).
+
+3.6. Equipement des postes d'amarrage
+Au quai MELASSE.
+Le quai est situé rive droite du canal au débouché en baie de SEBRA, dans l'enceinte du port de commerce. Il comporte deux pontons débordoirs de 12 mètres sur 5, perpendiculaires au quai et espacés de 20 mètres; le plus Sud est installé devant le feu vert isophase. Ces pontons servent également de passerelle articulée; l'extrémité accostée est posée sur des tonnes flottantes à 1,70 mètres au-dessus de l'eau. Ils sont embossés solidement au quai et en bon état malgré un curieux fléchissement central. Ils ne sont pas praticables aux véhicules. Il est conseillé de prévoir une bonne protection de la coque au moment de l'accostage bien qu'il n'y ait pas d'arête vive. Les aussières sont passées sur les cinq bittes. Le quai lui-même est en terre battue, défoncé, étroit (environ 5 mètres) et limité par un mur sur sa longueur (voir le croquis en annexe).
+A la Pêcherie (marine tunisienne).
+Le quai d'honneur de la base navale (pointe de la direction du port) est en dur et est long d'environ 150 mètres (partie Sud). La profondeur le long du quai est de 5,50 mètres. Sur la longueur du quai, on trouve 4 bittes d'amarrage régulièrement espacées. Le quai est pourvu de défenses fixes en caoutchouc noir tous les 10 mètres
+Quai du sport nautique
+Ce quai mesure 140m de long et 18m de large. Il est composé d’une dalle de 1m de haut reposant sur pilotis. Il est équipé de petites bites d’amarrage de 30 cm de haut, il y en a une tous les 6m, la 2ème et la 4ème manquent en août 1997. Quelques échelles rouillées et très abîmées bordent ce quai, ainsi que de petites défenses peu efficaces. La profondeur le long du quai est de 7m. Ce quai est surélevé par rapport à la route qui y mène, l’accès par véhicule est possible par un plan très incliné situé à la limite Ouest du quai. La présence de rats a été constatée sur ce quai. Pendant la journée, de nombreux jeunes viennent se baigner sur ce quai. La présence policière est forte
+
+Quai n°1 « CP » de la base navale de Bizerte.
+PLUTON : Avril 2012 : le quai n° 1« CP » est mal défendu sur l’avant. 
+Des défenses supplémentaires ont été demandées, sans réponse.
+
+
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.7. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port de BIZERTE : 431139 - 431412
+Commandant du port :                fixe (00 216) 72 431 741/ portable (00 216) 98 466 522
+                                                    Fax  (00 216) 72 420 547
+
+Accorage et manutention :           432627
+
+4.2. Circulation du personnel
+Il n’y a pas de restrictions particulières concernant la circulation du personnel. Néanmoins, dans la base navale les permissionnaires sont escortées par des militaires jusqu’à la sortie de l’arsenal. De plus, les autorités locales exigent une liste en trois exemplaires comportant les grades, noms et prénoms de l’ensemble du personnel présent à bord afin de pouvoir effectuer un pointage systématique des permissionnaires, à l’entrée comme à la sortie de la base navale. La grille d’accès au Sport nautique a une largeur de 4m. Cette grille est ouverte jour et nuit.
+La carte d’identité militaire a suffi pour circuler en Tunisie. IL n’y avait pas de limitation horaire pour l’entrée dans le port.
+
+4.3. Horaire des permissionnaires
+Aucune contrainte n'est imposée par les autorités tunisiennes.
+
+4.4. Tenue des permissionnaires
+Pas de consigne de la part des tunisiens, ni de l'Ambassade, mais la tenue civile paraît plus appropriée dans la mesure où la ville est sale et les provocations à l'encontre des Français possibles.
+La tenue militaire en vigueur est celle portée à Toulon à la même époque.
+
+4.5. Patrouilles - Lieux interdits
+Aucune spécification n'est donnée en ce domaine. Il n'y a pas de quartier interdit.
+Attention : la répression tunisienne est très sévère notamment à l'encontre de la prostitution (3 mois de prison et une amende pour le client).
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pompiers               : 198
+Poste de sauvetage : 3168
+
+4.8. Douane – Police
+La police est omniprésente à BIZERTE (et dans toute la Tunisie). Il n'est pas rare de trouver un policier en uniforme à chaque carrefour en ville. Il existe aussi une police en civil.
+PLUTON Avril 2012 : Depuis la révolution de 2011, la police semble moins présente. Aucun policier n’a été aperçu à Bizerte en 2012.
+Commissariat central de la police à Bizerte : 431065 - 431200
+Commissariat du port de commerce à Bizerte : 431717
+Bureau de garnison : 432950 - 432204 - 432340 - 432304
+Tout débarquement de matériel ou de véhicule doit s'opérer avec accord de la douane.
+Le poste de douane du port se situe le long du canal.
+Receveur des douanes      : 431060
+Brigade des douanes        : 431050
+La sécurité des frontières détient un bureau dans la base navale.
+Officier sécurité des frontières du port  : 431717
+
+4.9. Autorisations diverses
+Les plongées sont autorisées avec ou sans plongeur de la marine tunisienne dès lors qu’il s’agit de plongée sous coque.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Ambassadeur : son Excellence M. Yves Aubin de la Messuyiere
+Domicile : Résidence de l'Ambassade de France - Avenue Habib Bourguiba - 2070 LA MARSA
+Tél. : 74.60.61 - 74.05.61.
+Ambassade de France à TUNIS - 1 Place de l'Indépendance - 1001 - TUNIS 
+Central                 : 71 105 111
+Consul général de France à TUNIS : M. Christian Bernard 
+1 rue de Hollande
+Tél. : 253866 - 333027 - 333866 - 333916
+Consul honoraire à Bizerte : Mme EL MABROUK- médecin - 22 rue d’Algérie - Bizerte
+b) Militaire.
+Attaché de défense (colonel Michel RAVET)
+Fixe : (00 216) 71 105 105
+Portable : (00 216) 24 625 000
+
+Assistant de l’attaché de défense adjoint (major (Terre) Thierry GERMAIN).
+Fixe : (00 216) 71 105 108
+Portable (00 216)  21 936 668
+
+Centre d'instruction naval (capitaine de corvette)
+Officier de la coopération
+c) Personnalités françaises diverses / société française
+De très nombreux coopérants résident à TUNIS ou dans les environs (professeurs, techniciens, ingénieurs, notamment dans le domaine du textile).
+
+5.2. Autorités locales
+a) Civiles.
+Gouverneur de BIZERTE (M. Habib Brahem)
+Secrétaire général du gouvernement.
+Président de la municipalité (M. Moncef Ben Gharbia)
+Premier délégué de BIZERTE.
+Directeur du port (M. Sahben Ben Fadhl)
+PDG de la SOCOMENA.
+Chef du secteur de police.
+Chef du secteur de la garde nationale.
+b) Navales.
+Chef d'état-major de la marine (contre-amiral) : 262175 ou 31700 (BIZERTE).
+Commandant de la base de LA GOULETTE (capitaine de corvette).
+Commandant du centre d'instruction naval (capitaine de frégate).
+Commandant de la base navale de Bizerte (capitaine de vaisseau SLAHEDDINE CHERIF en 2012)
+c) Militaires.
+Chef d'état-major de l'armée de l'air (colonel).
+Commandant de l'artillerie (commandant).
+Commandant de l'artillerie CIA (commandant).
+Commandant des blindés CIA (commandant).
+Commandant des forces spéciales (lieutenant-colonel).
+d) Religieuses.
+Les autorités musulmanes ne participent pas aux cérémonies officielles.
+
+5.3. Visites
+Les visites officielles sont traditionnellement rendues aux autorités suivantes :
+- Chef d’état major (ou sous-chef d’état major) de la marine,
+- Commandant de la base navale de Bizerte,
+- Président de la municipalité de Bizerte,
+- Consul honoraire de Bizerte,
+- Directeur du port de Bizerte,
+- Gouverneur de Bizerte,
+- Maire de Bizerte.
+
+5.4. Presse et information
+On trouve à BIZERTE des journaux tunisiens en langue française (LA PRESSE, L'ACTION, LE TEMPS). On trouve aussi tous les journaux français, quotidiens et hebdomadaires, avec deux jours de décalage.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie tunisienne est le dinar.
+1 dinar = 0,515 euros (taux du 16/04/2011 valable en avril 2012)
+Les seuls organismes de change accrédités sont :
+- la banque centrale de Tunisie , quai Tarek Ziad (Tél. : 431056)
+- la banque nationale de Tunisie, place de la municipalité;
+- la banque du sud, non loin de la RNT.
+Il faut se méfier des horaires changeant, spécialement en période de Ramadan. Dans les faits, il est possible de changer des euros contre devises.
+
+6.2. Postes – Courrier
+La poste est située rue d'Algérie, près de la place de la municipalité. Elle est ouverte de 07 heures à 19 heures en semaine et est fermée entre le samedi midi et le lundi à 08 heures. Les horaires peuvent devenir très fluctuants, spécialement pendant le Ramadan.
+Le courrier international  est distribué quotidiennement; il transite par TUNIS.
+La poste centrale est ouverte en semaine (sauf le dimanche) de 08h00 à 18h00. Le tarif d’une lettre ou d’ une carte postale est de 600 millimes.
+
+6.3. Téléphone
+Le central téléphonique de BIZERTE est installé rue du 1er mai (à côté de la poste); mais on a accès à des lignes internationales depuis tous les hôtels de tourisme.
+L'accès aux lignes internationales se fait également à partir de taxiphones, disséminées dans la ville et fermant a 22 heures au plus tard. Les batiments disposent tous d'au moins une ligne  téléphonique et de téléphones portables crédités de 10 unités, les deux permettant d'accéder au réseau international.
+La connexion Internet n'est possible que par inmarsat.
+Les bâtiments à quai à l'intérieur de l'arsenal de la Pêcherie sont reliés au réseau de la base dont le numéro d'appel du standard est le 431700.
+
+6.4. Transports locaux
+a) Chemin de fer.
+La gare ferroviaire est située près du quai de la Transat. Pour obtenir des renseignements sur les trains et leurs horaires, il suffit de s'adresser à la société des chemins de fer tunisiens située rue de Bône (tél. 431071).
+La ligne reliant BIZERTE à TUNIS est bien desservie quotidiennement. Le trajet est d'environ 105 minutes et les horaires de départ sont : 
+- BIZERTE - TUNIS :    05h45 - 07h30 - 13h30 - 18h05
+- TUNIS - BIZERTE :    06h00 - 14h30 - 17h40 - 18h30
+b) Route.
+L’autoroute Bizerte-Tunis est de bonne qualité et permet de rejoindre Tunis en 45 min. Des bus font la liaison plusieurs fois par jour ainsi qu’avec l’aéroport de Tunis. La gare routière est situé à 300m du pont sur la rive droite du canal.Le réseau routier est très mal entretenu; les nids de poule et les dos d'âne abondent. De plus, la circulation est très désordonnée, spécialement en ville où les piétons évoluent en tout sens et les cyclistes et motocyclistes zigzaguent afin d'éviter les ornières, le tout de nuit et sans lumière. Enfin, la conduite des Tunisiens est pour le moins fantaisiste, toute empreinte de fatalisme. Ainsi, il n'est pas rare, sur la route reliant BIZERTE à TUNIS, de voir des dépassements provoquant le croisement de trois véhicules sur les deux seules voies de la chaussée.
+Un véhicule est mis à disposition du Commandant par l'officier de liaison. Parfois, un bus militaire est proposé pour les excursions. 
+De nombreux taxis sillonnent la ville. Ils acceptent jusqu'à quatre passagers et sont équipés de compteurs; le forfait initial coûte quelques centaines de millimes et la course se chiffre en dinars (1,950 dinars pour parcourir BIZERTE - La Pêcherie en 1993). 
+Il est aussi possible  de louer des voitures en ville sur simple présentation du permis civil français.
+- HERTZ, place de martyrs (tél. : 433679) : les prix pratiqués sont exorbitants car enflés de multiples taxes n'apparaissant pas dans le devis initial dont le montant se trouve multiplié par deux ou trois.
+- AVIS, sortie du port de commerce.
+- TOURAFRIQUE, boulevard Bourguiba.
+- TRANSTOUR, près de la gare routière.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pour des raisons de sécurité, il est impossible de se ravitailler au port marchand de BIZERTE. Néanmoins, sur ordre des autorités compétentes, une autorisation spéciale pourra être délivrée.
+Pour les bâtiments militaires, le ravitaillement s'effectuera en principe à quai, au port militaire de la Pêcherie, au moyen de camions citernes.
+Le ravitaillement en combustibles et  lubrifiants est assuré par les soins des grandes compagnies pétrolières comme l'AGIP, la MOBIL OIL, ESSO. La gamme des produits offerts est apparemment illimitée. Au cas où un combustible ou un lubrifiant viendrait à manquer, on le ferait parvenir de TUNIS. Néanmoins, en raison de l'existence d'importantes raffineries à BIZERTE, les possibilités de ravitaillement pour des produits simples tels que le fuel, le gazole et le mazout, sembleraient déjà suffisantes. Il n'y a pas de limitation sur la quantité demandée, sauf si le ministre des finances s'y oppose. Il n'existe pas de citerne flottante au port de BIZERTE le ravitaillement se fait par camion.. Pour obtenir les caractéristiques du produit embarqué, la demande doit être exprimée en même temps que la confirmation de la quantité de produit demandée.
+- Octobre 2005 - le CDT DUCUING s’est approvisionné en essence par l’intermédiaire du Shipchandler. Livrée par bidons, l’essence est ensuite transférée dans les jerricans du bord. 
+- septembre 2007 – le CDT BIROT avait prévu un ravitaillement par camion par l’intermédiaire d’une filiale de TOLAL TUNISIE. Ce ravitaillement a été annulé compte tenu de la non conformité du gazole proposé. Le point éclair s’élevait à 56°C au lieu des 60°C réglementaire.
+Quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : Pas de ravitaillement en gazoil effectué mais celui-ci semble possible par camion citerne (sans accès sur le quai). 
+
+7.2. Eau
+Elle est fournie sans restriction par le port de BIZERTE. Le débit n'est pas toujours constant. 
+Au port de commerce, il faut s'adresser au commandant du port pour régler tous les détails concernant le ravitaillement. Ce dernier établit le contact avec les services compétents.
+A l'intérieur de la base navale de La Pêcherie, sur le quai d'honneur, des bornes cylindriques rayées de rouge et blanc, assurent la délivrance d'eau douce. Elles sont espacées d'environ 80 mètres et ne sont pas munies de compteurs. Deux branchements sont possibles sur un "Y" avec raccord Guillemin de diamètre 45 mm. La pression demeure correcte toute la journée et l'eau est de bonne qualité et suffisamment javellisée.
+La vidange des eaux usées est quotidienne et est assurée par un camion. La vidange se fait directement dans la citerne.
+- Octobre 2005  Le shipchandler contacte lui-même la direction du port pour qu’ils mettent en place le compteur.
+- septembre 2007 – escale de l’aviso CDT BIROT / idem 2005. le débit observé était suffisant (compteur fourni par les moyens logistiques du port).
+Quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : raccordement au réseau eau douce de la base navale sans compteur. Le raccord a été fourni par la marine tunisienne.
+
+
+
+7.3. Electricité
+Le port de commerce de BIZERTE ne fournit pas d'électricité. Il faut s'adresser à la Société Tunisienne d'Electricité et de Gaz (STEG) dont une succursale existe sur place, et qui se charge de toute l'opération. Le voltage proposé peut aller jusqu'à 380 volts.
+Dans la base navale de La Pêcherie, plusieurs bornes de raccordement sont installées autour du quai d'honneur. Elles sont de deux types : 
+- alimentation 440 V / 250 A / 60 Hz sur une prise ronde unique de type "KHEOPS" munie de quatre broches femelles;
+- alimentation 380 V / 32, 63 ou 125 A / 50 Hz délivrée sur trois prises de type "KHEOPS" munies de quatre broches femelles de grosseurs différentes en fonction de l'ampérage.
+Il n'y a pas d'adaptation possible entre les prises "KHEOPS"  et les prises "HAZEMEYER". La centrale électrique de la base navale possède les caractéristiques suivantes :
+- arrivée en 10 000 V (bientôt 30 000 V) distribuée vers les sous-stations;
+- deux groupes électrogènes fonctionnant en permanence pour délivrer 440 V et 380 V;
+- deux groupes de secours en 220 V;
+- deux groupes d'apparence neuve, non câblés et non opérationnels.
+- septembre 2007, escale aviso CDT BIROT pas de fourniture d’électricité – alimentation par le bord.
+Au quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : Le raccordement électrique a été réalisé par des marins de la marine tunisienne. Kiosque sur le quai d’accostage.
+
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+a) Fournisseurs.
+On peut s'approvisionner directement au marché de gros situé derrière le vieux port, près du cimetière, le matin entre 05 et 07 heures. Plus classiquement, les shipchandler sont disponibles :
+- KZADRI DRISS, 14 rue de Russie : très correct, ponctuel, pratiquant des prix honnêtes et pourvu de produits de bonne qualité;
+- HASSEN OUALI, Général Ship, 38 rue d'Algérie : honnête et  fourni en marchandises de bonne qualité à des prix corrects.
+PLUTON Avril 2012 : Des achats de vivres ont été réalisés via le shipchandler désigné par l’ambassade : M. Sofiane OUALI, correspondant à Bizerte de l’entreprise « Abbas Bros and Sons SARL ». Le point de contact est M. Mondher ABBAS (00 216 98 36 16 699 – monotn@yahoo.fr). Excellente prestation. 
+
+b) Prix.
+Pour le marché de gros, il faut ajouter à la facture totale 20% de frais. Pour la livraison le long du bord par les shipchandlers, on paie le transport.
+c) Marchandises.
+Les fruits et légumes proviennent de la région; ils sont de bonne qualité et frais. Il y a peu de viande. Le poisson et les fruits de mer sont extrêmement frais pour des prix modestes). Le pain est d'une qualité comparable à celle que l'on peut trouver en France. Il peut être utile de préciser au shipchandler de se fournir auprès de la boulangerie « La Bizertine »
+
+7.5. Fournitures diverses
+Il existe plusieurs blanchisseries situées sur l'avenue Bourguiba. La grande spécialité de BIZERTE est la ferronnerie dont plusieurs ateliers sont installés aux alentours de la ville arabe et près de la mosquée. Près du vieux port sont regroupés les antiquaires et les joailliers (nombreux argentiers). Les amateurs de souvenirs locaux trouveront satisfaction à la maison de l'artisanat située près du vieux port également. C'est l'organisme officiellement accrédité pour exposer et vendre les articles faits dans la région. Les prix y sont plus élevés (mais guère plus) que dans les souks, mais la qualité y est plus sure.
+A la demande les collectes d'ordures sont organisées en fonction des besoins , quotidiennement, deux fois par jour, une fois tous les deux jours.
+La marine tunisienne peut mettre à disposition un mini-bus pour assurer les rotations entre la base navale et le centre ville de Bizerte. Cela a notamment été le cas lors de l’escale du Pluton en avril 2012 (1 minibus + 1 voiture CDT avec chauffeurs).
+Ordures ménagères
+septembre 2007, escale aviso CDT BIROT, enlèvement quotidien par camion (prestation gérée par le ship)
+avril 2012 : collecte le jour d’accostage et le jour de l’appareillage (prestation gérée par le shipchandler).
+Eaux usées
+- septembre 2007, escale aviso CDT BIROT, enlèvement par citerne (prestation gérée par le ship)
+
+REPARATIONS
+
+L'outillage du port comprend :
+- deux grues de quai de 3 tonnes sur rails dites MARION 1 et 2 (diesel)(longueur 87 à 247m);
+- une grue de quai de 10 tonnes sur rails de type CLYDE (diesel);
+- deux grues automotrices de 6 et 3 tonnes sur pneus de type KRANE KAP;
+- un ponton grue de 30 tonnes de type KORBOUS;
+- un élévateur de 7 tonnes;
+- deux élévateurs de 3,5 tonnes;
+- deux tracteurs avec remorques à bennes basculantes;
+- quatre bassins de la SOCOMENA;
+- une cale de halage de 64 mètres de long appartenant à l'office des pêches (prévue pour le carénage des chalutiers).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+a) Prostitution.
+Théoriquement interdite en ce pays musulman où l'adultère est passible d'une peine allant jusqu'à un an de prison, la prostitution existe en pratique dans plusieurs maisons closes (dont une à BIZERTE) où les prostituées seraient régulièrement contrôlées. 
+Le risque infectieux existe (gonococcie, syphilis). Le SIDA apparaît (plusieurs centaines de séropositifs en Tunisie) et sa propagation est prévisible.
+Il est conseillé aux marins de ne pas s'aventurer seuls dans les lieux isolés (plages) et de ne pas aborder de femme tunisienne (sauf à l'intérieur des grands hôtels).
+b) Cuisine.
+Eviter de manger des fruits ou des légumes crus sans lavage préalable soigneux (troubles digestifs, maladies "des mains sales").
+Ne pas abuser de la pâtisserie tunisienne grasse et sucrée qui peut occasionner des troubles digestifs.
+Prendre garde aux glaces et aux crèmes glacées (risques d'intoxication à staphylocoques).
+c) Baignades.
+On signale épisodiquement des piqûres de vives sur les plages. Certaines plages seraient bordées par des zones où les tourbillons peuvent entraîner des noyades (près de l'hôtel  JALTA par exemple).
+d) Salubrité générale.
+- Octobre 2005 : Confirmation de la nette amélioration de la propreté générale de la ville.
+
+9.2. Règlement de santé
+Patente de santé et certificats de dératisation ne sont pas exigés à l'entrée dans le port.
+
+9.3. Service sanitaire du port : urgences, ambulances
+En cas de nécessité d'hospitalisation urgente, l'hôpital HABIB BOGUET de BIZERTE (tél. 431422) représente la solution locale; toutefois, si la situation du malade le permet, il est préférable de s'adresser à l'hôpital militaire de TUNIS (tél. 22 734 167). Prévenir l'Ambassade et la Défense tunisienne.
+
+9.4. Hôpitaux et formalités d'admission
+Il est indispensable de toujours aviser l'Ambassade de France et la Défense nationale tunisienne de toutes les entrées à l'hôpital.
+a) Hôpitaux.
+Il existe un hôpital civil à BIZERTE :
+Hôpital HABIB BOGUET - rue SAUSSIER
+Tél. : 431422 - 431397 - 431775
+La plupart des spécialités y sont exercées : ORL, stomato, chirurgie, médecine, gynéco-obstétrique, pédiatrie-radiologie. Le Français est la langue utilisée sur le plan médical. Cet hôpital est sous-équipé et la permanence médicale irrégulière.
+Dans la mesure du possible, éviter l'hospitalisation à BIZERTE. Il est préférable d'évacuer les blessés ou malades vers TUNIS où deux cliniques sont agréées par l'Ambassade :
+- la clinique JEANNE D'ARC (tél. 280831);
+- la clinique TAOUFIK.
+- hôpital militaire de Tunis (tél 22 734 167) 
+
+b) Soins dentaires.
+Le docteur Fathi BACCOUCHE (tél. 432424) 
+33 avenue TAIELS MEHIRI – BIZERTE
+
+c) Accidents de plongée.
+Il existe au centre de plongée de BIZERTE situé dans la base navale de la Pêcherie, un caisson thérapeutique multiplace monosas récent, bien équipé (quatre inhalateurs - déverseurs dans la chambre, deux dans le sas). Il peut accueillir deux patients couchés.
+Le médecin militaire spécialiste (docteur SCHIRI) a suivi la formation française mais ne pratique pas la plongée. En cas de problème de plongée, les deux nageurs de combat français de la mission militaire à BIZERTE seront de précieux auxiliaires. On peut joindre le médecin en demandant le poste 444 dans la base navale (tél. 431700).
+
+9.5. Drogue
+Les autorités déclarent l'absence de circulation de drogue à BIZERTE. L'omniprésence de la police et la pauvreté de la population font que la drogue demeure un phénomène marginal et limité.
+Cependant, la répression dans ce domaine est très sévère pour les consommateurs. 1g de drogue équivaut à un an de prison.
+
+DISTRACTIONS
+
+10.1. Sport
+Il existe une association sportive à BIZERTE qui regroupe la plupart des disciplines sportives.
+On trouve en ville stades, piscines, terrains de sport et plages, ainsi qu'un club de voile ouvert pendant l'été.
+Dans la base navale, un terrain de football est utilisable. Sa réservation s'effectue par l'officier de liaison. L'accord est donné très facilement.
+Pour aller courir, la base navale étant relativement petite, il est préférable de le faire à l'extérieur. En allant vers la gauche à la sortie de la base, un trajet aller retour vers le rond point en construction permet un circuit de 30 min environ. En poursuivant sur la gauche après le rond point, un circuit d'une heure est faisable ( trafic de voiture important ).
+Le cyclotourisme ne présente pas de risque particulier.
+Le tour du lac de Bizerte, plat, fait 65 km environ. Les routes sont en bon état et en cours d'élargissement.
+Il est intéressant de pratiquer le front de mer vers le cap blanc avec retour par des collines boisées. Laisser le sémaphore sur la droite. Une rampe de 2 km permet d'accéder sur les hauteurs de Bizerte et offre par conséquent de belles vues sur la ville. Le parcours fait 25 km.
+
+10.2. Clubs officiers - Foyers du marin
+Un carré officier et un foyer du marin sont situés dans la base navale de la Pêcherie et à sa sortie (standard base : 431700). Sur le boulevard du front de mer, au pied de l'OTLM, le seul immeuble de dix étages de BIZERTE, on trouve le cercle interarmées (tél. 431218).
+
+10.3. Excursions
+La ville de BIZERTE ne recèle pas de particularité intéressante; toutefois, on peut s'attarder dans les souks, la mosquée, le vieux port ou la casbah. Par contre, plusieurs sites remarquables peuvent faire l'objet d'une excursion à partir de BIZERTE :
+- Cap Négro (15 kilomètres);
+- Cap Blanc (8 kilomètres);
+- Cap Nador (70 kilomètres);
+- Raf-Raf (38 kilomètres);
+- Ile de Galite (100 kilomètres);
+- Tunis (64 kilomètres) , le musée du Bardo, les souks, Carthage, Sidi Bou Saïd.
+- Mines d'Utique (30 kilomètres);
+- Tabarka (138 kilomètres).
+Pour obtenir davantage de détails, s'adresser au syndicat d'initiative ou à l'office du tourisme :
+- Syndicat d'initiative
+6 avenue BOURGUIBA
+Tél. : 432558
+- Office du tourisme
+Avenue TALU MEHINI, près du canal.
+L'attaché de défense nous met en relation avec la société Europe tour, qui propose des circuits de 1 à 2 journées, avec un départ entre 05 et 08 heures du matin et un retour vers 20 heures.
+Des excursions sont proposées par le Shipchandler, mais elles sont particulièrement chères.
+
+10.4. Spectacles
+Plusieurs adresses possibles :
+- Le Colisée, rue du 1er mai (tél. 431216);
+- Casino Satpec, rue Ahmed Thili (tél. 431121);
+- Le Majestic, rue de Tunis (tél. 431498);
+- Le Paris, avenue Habib Bourguiba (tél. 431408)
+
+10.5. Hôtels Restaurants
+a) Hôtels.
+Le Corniche Palace et le Nador sont très corrects mais assez chers aussi.
+b) Restaurants.
+Quelques adresses :
+- Belle Plage, route de la Corniche (tél. 431417);
+- Richelieu, avenue Habib Bourguiba (tél. 431536);
+- Univers, avenue Thaalbi;
+- Chantilly, avenue Habib Thameur;
+- Le Bonheur, avenue Habib Bourguiba (3 salles distinctes) ;
+- De la liberté, rue d'Espagne (tél. 431471);
+- Sport nautique, avenue Arak Ibn Ziad (tél. 432262);
+- Le Pacha, vieux port (tél. 431425);
+- Le Petit mousse, corniche (tél. 432185), cuisine française remarquable;
+- Corniche Palace, corniche (tél. 431844);
+- La table du Roy, club nautique (tél. 432262).
+Dans certains établissements, on ne sert pas de boisson alcoolisée aux militaires en uniforme. De plus, beaucoup d'établissements sont fermés pendant le Ramadan.
+Cela ne concerne pas les hôtels de tourisme.
+c) Cabarets.
+Il est possible de danser au Corniche Palace et à l'hôtel Nador (tél. 431846 - 431847 - 431848) ainsi qu'au club nautique. On trouve dans chacun de ces établissements des orchestres pendant l'été et une discothèque pendant l'hiver dans les deux premiers.
+
+10.6. Cérémonies et fêtes locales
+Fêtes nationales tunisiennes :
+- Fête de la Révolution                                 18 janvier;
+- Fête du travail                                            1er mars;
+- Fête de l'Indépendance                               20 mars;
+- Fête de la Jeunesse                                     21 mars;
+- Fête des Martyrs                                        9 avril;
+- Fête de la victoire                                      1er juin;
+- Jour de l'an (Hégire)                                  12 juin;
+- Anniversaire de la République                  25 juillet;
+- Anniversaire du Président                         3 août;
+- Jour de la Femme                                      13 août;
+- Fête Nationale                                           18 août;
+- Fête de l'évacuation (défilé)                      15 octobre;
+- L'Aid (fin du Ramadan)                             (2 jours; 14 au 16 mars 1994);
+- Fête du mouton
+- Anniversaire de l'ère nouvelle                    7 novembre.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+On reçoit les émissions radiophoniques de la RAI, de RMC et de France Inter.
+Les chaînes de télévision reçues sont une chaîne tunisienne, France 2, M 6, la RAI. Seuls les journaux télévisés sont remplacés par des informations locales dans les programmes des chaînes étrangères.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires.
+Une messe (culte catholique romain) est célébrée 
+Chapelle de l’institution Sainte Marie, avenue Habib Bourguiba
+Dimanche : 10 heures.
+La nouvelle mosquée de BIZERTE est située au centre ville, non loin du vieux port. De plus, la ville compte des petites mosquées de quartier.
+Lieu de culte orthodoxe : rue de Russie.
+Une église réformée se trouve près de la nouvelle mosquée.
+Il existe une synagogue à BIZERTE.
+b) Cimetière français.
+Un cimetière français et européen est situé à l'ouest de la ville, à côté de l'école des sous-officiers de l'armée de terre. Les tombes sont en mauvais état car aucun entretien ne semble être effectué. La communauté locale s’en est inquiété auprès de l’ambassade.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III – Fiche Manoeuvre
+
+### SOURCE: Guide particulier du port de BIZERTE - mis à jour 2024.pdf
+Guide particulier du port de BIZERTE
+(Tunisie)
+Edition : 1980
+Dernière correction :
+JUIN 2024
+Derniers Bâtiments ayant fait escale dans ce port:
+ORAGE: Décembre 2003
+PLUTON: Juillet 2004
+CDT DUCUING: Septembre/Octobre 2005
+EV JACOUBET : Mai 2006
+LOIRE : Septembre 2006
+CDT BIROT Août/Septembre 2007
+CDT BOUAN-PLUTON : Juin/Juillet 2008
+CDT DUCUING : Novembre 2009
+PLUTON : Avril 2012
+PLUTON : Juin 2024
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+a) Diplomatique et consulaire.
+b) Militaire.
+c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+8. REPARATION
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la
+réception, langues utilisées).
+11. CULTES – CIMETIERES
+ANNEXES
+I - Biographies
+II - Cartes – Plans
+III – Fiches de manœuvre
+PLUTON : Avril 2012 : Briefing NAVRES d’entrée du mercredi 11 avril 2012
+III.I. – PA
+III.II. – FAA – FLM
+III.III. – FASM
+III.IV. – TCD
+III.V. – BCR – PR
+III.VI. – FLF
+III.VII. – A69
+III.VIII. – FS
+III.IX. – CMT
+III.X. – PSP – P 400
+III.XI. – Bâtiments hydrographiques / océanographiques
+III.XII. – BATRAL
+III.XIII. – Bâtiments plongeurs
+III.XIV. – EDIC – CDIC
+III.XV. – Remorqueurs
+III.XVI. – SNA
+III.XVII. – Autres
+APERÇU GENERAL
+Généralités historiques et géographiques
+Ancien comptoir HYPPO DARITUS, BIZERTE fut gouvernée vers 306 par AGATHOCLE,
+ancien roi de SYRACUSE, qui fit creuser le canal et le vieux port qui subsistent aujourd'hui encore.
+Par la suite et avec tout le reste de la TUNISIE, BIZERTE fut intégrée à l'Empire romain.
+A la fin du Moyen-Age, une colonie mauresque chassée d'Espagne rebaptise la cité
+BANZART. Occupée par les Espagnols de Charles QUINT, bombardée par les escadres françaises
+et vénitiennes, la ville connut le même destin que l'ensemble du pays. En 1881, la TUNISIE est
+placée sous protectorat français et c'est en 1884 que les Français aménagent le goulet d'accès au lac
+de BIZERTE (100 mètres de large, un pont transbordeur reliant les deux rives) afin d'y installer une
+base militaire de première importance pour la flotte de Méditerranée. En 1942, BIZERTE se rend
+aux Allemands, puis redevient une ville alliée en 1943, libérée par les Américains.
+La TUNISIE acquiert son indépendance en 1956 mais c'est seulement en 1963, après de
+longues négociations que la base navale de la Pêcherie est évacuée par les Français.
+Bien que la langue officielle demeure l'arabe, le français est parlé par 90% de la population et la
+quasi-totalité des documents est rédigée dans les deux langues.
+Située à l'extrême nord du pays, à quelques 60 kilomètres de TUNIS, BIZERTE est la
+quatrième ville de la TUNISIE. Chef lieu d'un gouvernorat de quelque 240 000 habitants, BIZERTE
+en compte 95 000 à elle seule. La côte au Nord de la ville est bordée d’hôtels, tandis que la plage
+d'EL RAMEL s'étend au Sud. Le pont mobile barrant le goulet d'accès au lac est la curiosité de la
+ville. Cette dernière est séparée en différents quartiers typiques : la casbah près du vieux port; la
+ville arabe à flanc de colline; la nouvelle ville bâtie le long de la berge Nord du canal; les
+installations militaires constituant une extension au Sud-ouest au milieu desquelles se tient la très
+visible cimenterie de BIZERTE, la deuxième d'Afrique; enfin, sur la rive Sud du goulet, le quartier
+Zargouna et les communes de MERZEL et MENZEL ABDERRAHMAN davantage isolés, sont
+séparés de la zone industrielle lourde et de son terminal pétrolier par la route menant à TUNIS.
+ATTERRISSAGE
+2.1. Documentation à utiliser
+Cartes marines n° 4198, 5791 et 5281
+Attention : La navigation SENIN sur carte ENC n’est pas possible (pas de correspondance
+géodésique), un décalage d’environ 200m a été constaté. Les cartes ARCS fonctionnent très bien
+(SENIN applique la correction nécessaire automatiquement), la navigation sur cartes papiers reste
+prioritaire.
+La navigation SENIN sur carte ENC a été possible sur la cellule : TN511510. En revanche la
+navigation sur carte ne l’a pas été car la carte 1510 est interdite à la navigation mais, elle s’est
+avérée très utile pour la préparation de la Navres. (Voir avec le SHOM pour se la procurer)
+2.2. Caractéristiques particulières
+Le port de BIZERTE comprend plusieurs plans d'eau :
+- le vieux port réservé aux barques de pêche locales;
+- le port pétrolier dans l'avant port, dragué à 12 mètres;
+- le nouveau port de pêche;
+- le port-canal qui aboutit sur la baie de SEBRA, puis la base navale de la pêcherie à laquelle on
+accède par un chenal dragué à 12 mètres.
+L'avant-port est délimité par 2 jetées et un brise-lame (passe Nord : 350 m.; passe Sud : 650 m.). A
+l'extrémité de chacun est construite une grosse tourelle.
+Le port pétrolier est installé sur la jetée Sud-est.
+Le port de pêche datant de 1985, est contigu à la jetée Est. Il est dragué à 4,5 mètres, sauf sur le côté
+appontement où il l'est seulement à 3 mètres. Sa surface de 12,5 hectares lui permet d'accueillir une
+flotte de 100 chalutiers et lamparos, ainsi que 200 barques. Un portique de 250 tonnes permet
+d'assurer la manutention des chalutiers tandis qu'une grue électrique fixe de 40 tonnes est utilisée
+pour celle des barques.
+Le port canal est large de 200 mètres et de 74 mètres au resserrement du pont mobile. C'est dans les
+350 premiers mètres que s'amarrent les bâtiments les plus importants car la profondeur au droit des
+quais avoisine 11 mètres; elle se réduit à 9 mètres par la suite. A l'extrémité Sud de la rive Ouest du
+canal sont situés la cimenterie et les silos céréaliers avec leurs terminaux d'embarquement
+respectifs.
+L'atterrissage proprement dit est simple dans la mesure où un relief important domine les côtes
+relativement accores (les sommets sont visibles à 30 nautiques par beau temps).
+Sémaphore
+De plus, les îles CANI, 12 nautiques au Nord-est de BIZERTE, offrent une excellente référence
+pour la navigation.
+En hiver, les vents dominants viennent du Nord-ouest. Les courants dans le goulet sont influencés
+par la proximité du lac de BIZERTE qui les rend irréguliers et forts (3 à 4 nœuds).
+- le feu n°81360 du LDF DD de la jetée Sud est visible de très loin, mais il peut être confondu avec
+une cheminée.
+- la torchère remarquable à la position 37°15'16,5 N - 009°52'55" E peut servir d'axe de présentation
+pour un mouillage d’attente. Elle est visible à 10 nq .
+- l’accès au port se fait de préférence par la passe Sud-Est.
+- la fumée de la cimenterie de la pointe Sebra, et surtout celle dégagée par la déchèterie qui se
+trouve entre la cimenterie et la pointe, réduit un peu la visibilité au niveau de l’amer d’entrée dans
+le Goulet du lac.
+Attention, la nuit certains feux ne fonctionnent pas.
+Courants
+Un grand décalage a été observé avec les courants calculés conformément aux IN. En effet, il s'agit
+essentiellement d'un courant de marée que génère le Lac de Bizerte, très influencé par les différents
+Oued qui s'y jettent. A titre d’exemple, le courant de jusant peut être observé pendant plusieurs
+jours en fonction des vents et des pluies.
+Dans le canal, le courant est le plus fort au passage sous le pont levant (jusqu’à 4 à 5 nds). Il faut
+donc le passer avec une vitesse suffisante pour rester manœuvrant.
+Pour l'observer, le pilote se place au niveau des piles du pont. L'expérience lui permet d'apprécier sa
+force. (Lors des 10 passages, ces renseignements se sont avérés exacts et précieux).
+Les pilotes disent que seule l’observation fait foi et que le calcul du courant est très incertain. Il est
+donc préférable d’appeler le port pour se faire confirmer la direction et force du courant.
+CDT DUCING : Novembre 2009 : Lors du contact VHF avec le port, celui-ci nous a communiqué
+le sens du courant, confirmé par la suite par le pilote.
+PLUTON, Avril 2012 : Arrivé au coucher du soleil, l’atterrissage s’est révélé difficile en raison de
+la faible portée des feux, certains étaient éteints. La navigation radar est préconisée en raison du
+manque de définition de la cartographie ENC, inutilisable aux abords de Bizerte.
+2 patrouilleurs tunisiens type 143B ont effectués une reconnaissance du Pluton au mouillage à 500
+yards sans interrogation VHF.
+Une marina de luxe est construite à l’entrée du port à droite (constat observé par Pluton 2024).
+PLUTON 2024 : le pilote confirme que le courant est difficilement calculable et qu’il faut se fier à
+l’observation. Il recommande de serrer à droite en entrant dans le chenal et de serrer à gauche en
+sortie. A l’entrée dans le canal du Port nous faisions route au 234°, le pilote nous a fait naviguer à
+droite de notre route pour le passage du pont.
+2.3. Mouillages extérieurs
+Plusieurs sites sont proposés dans les Instructions Nautiques para.5.3.3.2.
+- De nombreux bâtiments de commerce pratiquent le mouillage dans la baie de BIZERTE, à
+proximité de l'avant-port.
+- Il est possible de mouiller de nuit dans le 090° pour 0,8 nq de la partie Sud du brise lame. De nuit,
+le repérage des feux est rendu difficile par la présence des feux de côté, de plus la zone de
+mouillage d'attente est souvent occupée par les bâtiments de commerce qui gênent la présentation.
+Le fond est de bonne tenu mais le mouillage n'est pas abrité des vents et houles de secteur Nord-
+Ouest à Est.
+En septembre 2007, le CDT BIROT a mouillé dans le 117 pour 1,1 nq du feu Est de la digue.
+Malgré un régime de Nord Ouest depuis une semaine, une longue houle de Nord Est y a été
+observée, rendant les mouvements d’embarcations délicats le long du bord.
+PLUTON, Avril 2012 : le Pluton a mouillé par 35m de fonds dans le 081° pour 1,56 nq du feu vert
+de la digue brise lames, mouillage de nuit. La météo observée était un vent du SE pour 12nds. La
+demande d’entrée dans les eaux territoriales et celle de mouillage ont été faite par VHF et doublée
+par téléphone à la capitainerie 2 heures avant l’arrivée à la position de prise de pilote. Le point de
+mouillage donné par Bizerte port est celui de l’icône mouillage. L’entrée au port était prévue le
+lendemain.
+Le Pluton s’est présenté sur un axe au 171° sur un amer intitulé « Voyant » sur la carte 5791.
+L’amer n’était pas éclairé la nuit rendant difficile la présentation, l’option radar est à préconiser. Un
+bâtiment de commerce se trouvait au mouillage et n’avait pas été annoncé par la capitainerie lors de
+l’accord du mouillage.
+Le mouillage était de tenue médiocre, faisant chasser de 30m le Pluton avec un vent variable en
+secteur (SE à NW) et en intensité (8 à 30 nds en rafale).
+2.4. Heure en service
+Depuis 2009, seule l’heure « A » est en vigueur durant toute l’année.
+2.5. Veille radio
+Le port assure la veille sur VHF16 et VHF14 avec l’appellation « BIZERTE PORT CONTROL »
+En hiver, le vent dominant vient du Nord-ouest. La passe Sud, plus large, est vivement conseillée.
+Le pont basculant se trouve à l'emplacement du 2ème bac et admet un tirant d'air de 13 mètres. Le
+courant déjà important dans le chenal large de 80 mètres est accru à l'étranglement du pont-levant.
+La demande d'ouverture du pont doit se faire directement auprès de la vigie du port sur VHF 14 ou
+16 deux heures avant le passage. En pratique, l'ouverture est demandée par le pilote. Un bac est
+toujours en attente pour pallier une avarie du pont. Le pont ne s’ouvre que s’il y a du monde, de
+nuit, il est possible de demander son ouverture
+2.5. Entrée dans le port
+L’entrée au port est fonction des heures d’ouverture du pont :
+05h45 à 06h15 - 15h15 à 15h45 – à partir de 19h15 le soir en fonction de l’activité et a priori à
+partir du mois de septembre.
+En 2024, le pont n’avait possibilité d’ouvrir qu’entre 22h00 et 05h00 heure locale. Le Pluton a donc
+dû accoster et appareiller à Bizerte de nuit. Un nouveau pont plus en amont est en construction afin
+de laisser les bateaux circuler librement. Pas de date de mise en service connue.
+L’entrée se fait par les passes sud. La sortie se fait par les passes nord quand la passe sud est
+engagée.
+Pour un bâtiment peu manœuvrant ; il est déconseillé de s'engager dans les passes, tant que
+l'ouverture du pont n'est pas franche. Ce dernier datant de 1978, les autorités limitent ses
+mouvements. Aussi pour le passage d'un bâtiment a grand tirant d’air, il est nécessaire de préciser
+que l'on désire l'ouverture maximale, qui correspond à la verticale. Il est préférable de demander le
+concours d’un pilote.
+CDT DUCUING : Novembre 2009 : Un message de MILFRANCE TUNIS avec les horaires
+d’ouverture du pont nous a été envoyé avant notre arrivée. « Bizerte Port Control » nous a confirmé
+l’heure de passage du pont lors du contact VFH 2h avant la prise de pilote.
+PLUTON : Avril 2012 : Un message de MILFRANCE TUNIS précisant les horaires d’ouverture du
+pont a été envoyé avant notre arrivée. Le pilote nous a demandé d’attendre l’ouverture du pont pour
+commencer à chenaler par la passe Sud.
+3.1. Salut et honneurs
+Exécuter le salut au canon devant le musoir extérieur.
+La batterie de salut est située près du feu vert d'entrée du chenal et répond coup pour coup.
+Depuis 1995, aucun salut ni honneur n’a été rendu.
+PLUTON : Avril 2012 : Pas de salut.
+PLUTON : Juin 2024 : Pas de salut.
+3.2. Pilotage
+Le pilotage est obligatoire. Le pilote est pris à l'extérieur de la passe Sud, voire parfois à l'intérieur.
+La pilotine est de couleur bleue à superstructure blanche.
+Il faut prévenir le port de BIZERTE deux heures à l'avance par VHF canal 16 dégagement sur canal
+14, indicatif « BIZERTE PORT ». (Les chenaux sont souvent saturés et encombrés)
+En cas de difficulté de contact avec le port de Bizerte, il est possible de contacter “ BIZERTE
+RADIO ” sur VHF 16/24.
+CDT DUCING : Novembre 2009 : Contact en Français avec « Bizerte Port Control » 2h avant la
+prise de pilote sur canal VHF16 puis 14. Prise de pilote avancée de 30min et 1 nautique plus au
+Nord de la prise de pilote indiquée sur la carte.
+Pilote très directif, tenu par le respect des horaires d’ouverture du pont.
+Lors de la présentation finale, le pilote ne connaissait pas exactement le poste dédié au cdt Ducuing
+ce qui a conduit à une légère confusion.
+PLUTON : Avril 2012 : Contact en Français avec « Bizerte Port Control » 2h avant la prise de
+pilote sur canal VHF16 puis 14. Contact avec la station de pilote sur VHF 14 en anglais à la bouée
+prise de pilote. Embarquement du pilote à 0,5 nq de la digue brise lames et contact en français.
+Qualité médiocre des pilotes qui se montrent peu sereins et trop directifs pendant le chenalage.
+A l’arrivée, lors de la présentation finale dans la base navale, le pilote ne connaissait pas le quai et a
+pris contact à maintes reprises avec la marine tunisienne (appellation Marine Nationale sur canal
+14). La pilotine s’est présentée au quai d’accostage avant notre arrivée.
+A l’appareillage, le pilote s’est présenté avec 30 minutes de retard puis montré directif envers les
+lamaneurs, les manœuvriers du bord puis lors des différentes phases de l’appareillage puis du
+chenalage. Il a donné des ordres de barre importants en fin de présentation sous le pont, que
+l’OCDQ a dû modérer pour éviter un changement de cap trop brusque.
+Les deux pilotes étaient des capitaines de frégate de la marine tunisienne, placés en détachement
+auprès des autorités portuaires de Bizerte. Ils se montrent particulièrement directif et doivent
+impérativement être modérés par le commandement.
+PLUTON : JUIN 2024 Contact en français par le patrouilleur d’escorte 2 heures avant la prise de
+pilote sur 16 avec dégagement 14.
+3.3. Remorquage
+Le port possède deux remorqueurs “ Raf Raf ” et “ Joumine ” de 3 500 CV. Ceux-ci sont habitués à
+manœuvrer des bâtiments de commerce de tonnage important. Il est préférable de les utiliser soit
+attelés, soit en flèche. Les remorques fournies par le bord sont souvent larguées sous tension.
+En position de pousseur non attelé, leur manœuvre peut être brutale. Ils sont peu manœuvrant et
+longs à se positionner, mais la manœuvre se fait en douceur.
+PLUTON : Avril 2012 : Manœuvre effectuée sans moyens, la pilotine était en attente par le travers,
+pour accostage et appareillage. La demande de remorqueur n’ayant manifestement pas été relayée.
+Le pilote n’ayant lui aussi pas été averti de la demande.
+PLUTON : Juin 2024 : Manœuvre effectuée de nuit avec pilote mais sans moyen.
+3.4. Conditions d'accostage
+Plusieurs sites d'accostage sont possibles. L'accostage peut être perturbé par le courant et par le
+vent qui sont souvent violents.
+Le courant dans le canal est influencé par le lac de Bizerte. Il peut atteindre 04 nds.
+Baie de SEBRA.
+Le chenal est dragué à 12 mètres. La sonde au droit du quai est approximativement de 9 mètres. Les
+fonds du chenal sont stables. Pour embouquer le chenal, il vaut mieux serrer à droite où les fonds
+sont plus sains; on s'évite dans la baie de SEBRA pour revenir s'amarrer la proue vers le large. Le
+bord d'accostage préféré par le pilote est fonction du vent et du courant. Habituellement, les
+bâtiments de commerce accostent bâbord à quai par courant de flot et tribord à quai dans tous autres
+cas.
+Quai MELASSE.
+C'est le quai situé à la sortie du chenal, après le feu isophase. Pour y accoster face au large, il est
+conseillé de choisir le début de courant de flot. Il faut dépasser les appontements MELASSE en
+serrant à gauche, puis s'éviter rondement par la droite dès l'entrée en baie de SEBRA. Sitôt rendu au
+cap d'accostage, diminuer la machine et contrôler la dérive qui facilite la manœuvre d'approche.
+A l'appareillage, le courant de flot est préférable. On peut laisser culer juste avant les appontements
+des chalutiers; en gardant la poupe à 10 mètres du quai, on dispose de plus de 7 mètres d'eau.
+Ensuite, on met en avant rondement avec juste assez de barre pour éviter l'arrière de l'éventuel cargo
+amarré au quai du commerce (voir croquis en annexe).
+Baie de SETTE MERIEM, base de la Pêcherie.
+Les appontements de la base navale de la Pêcherie sont situés en face d'une très large zone d'évitage
+(650 x 500 mètres). Le vent est le principal handicap dans la manœuvre d'accostage ou
+d'appareillage. Une partie des quais est perpendiculaire à l'axe du chenal.
+Il existe un slip au coin Ouest du quai Sud du quai d’honneur.
+Caractéristiques du Slip : long : 10m - larg : 9m - profondeur à l’aplomb : 1.40m
+Quai du sport nautique.
+C’est le quai situé au début du chenal ,après le feu vert. Les remorqueurs RafRaf et Joumine sont
+amarrés à couple sur ce quai. Pour y accoster face au large, il est préférable d’avoir le courant de
+flot. Une fois la pilotine dépassée, il faut s’éviter rondemant par la droite (la zone d’évitage a une
+largeur de 80m environ), puis ralentir et venir accoster en prenant garde aux remorqueurs.
+Quai Transatlantique
+Ce quai est situé juste après le pont levant. Il est préférable de s’accoster bâbord à quai afin de
+faciliter l’appareillage. Le retournement peut se faire dans la partie sud du canal entre la baie de
+Sebra et la baie de la Pépinière, où l’espace est suffisant pour s’éviter (300 mètres). Un appareillage
+dans la partie nord du quai est plus délicat, du fait de la proximité du pont levant et des courants qui
+peuvent y être assez forts.
+CDT DUCING : Novembre 2009 : Accostage Tribord à quai au poste n° 3 Transatlantique, environ
+260m après le pont. L’accostage s’est fait face au courant (jusant pour environ 2 nd). La manœuvre
+est délicate due à la proximité du pont qui oblige à venir rondement vers le quai avec un courant
+dans le nez.
+PLUTON : Avril 2012 Accostage Tribord à quai n°1 « CP » ou « Centre de plongée » de la base
+navale de Bizerte sans trop de vent. A l’appareillage, le vent collant soufflant parfois en bourrasque
+peut engendrer un report de l’appareillage. Le quai étant le plus au sud de la base navale, il est très
+peu protéger par les infrastructures et le relief. Une bouée est mouillée à une cinquantaine de mètres
+par le travers du quai, la faible qualité des relevés hydrographiques amène à une grande vigilance.
+Un accostage sur le bord situé au nord serait impossible en raison de la présence d’une épave
+signalée par une petite bouée.
+Les lamaneurs de la société de Lamanage de Bizerte sont très professionnels.
+Quai n°1 « CP » ou « Centre de plongée » de la base navale de Bizerte
+PLUTON : Avril 2012 : Accostage Tribord à quai cap au 320° au poste n°1 « CP » devant le centre
+de plongée de la base navale principale de Bizerte (BNP).
+Le quai se situe à l’extrémité gauche de la base navale, d’une longueur de 60m.
+L’accostage s’est fait avec un courant traversier et un vent du 250° pour 9nd.
+Les lamaneurs étaient des marins tunisiens.
+PLUTON JUIN 2024 : Accostage au quai d’honneur de la base navale de Bizerte bd à quai. Heure
+locale 05h00A. Pendant la présentation, un courant traversier a été observé. Le quai était bien
+défendu.
+29 m d’espace
+entre 2 bollards
+3.5. Amarrage
+Au port pétrolier.
+- Appontement Sud : épi de 27 mètres d'une longueur accostable de 130 mètres et de 12 mètres de
+tirant d'eau.
+- Appontement Nord : épi de 15 mètres d'une longueur accostable de 130 mètres et de 9 mètres de
+tirant d'eau.
+Au port-canal. (Quai Transatlantique).
+Le quai est long de 500 mètres, profond de 11 mètres sur ses 350 mètres les plus au Nord, puis de
+seulement 9 mètres sur les 150 mètres restant. Le quai est bitumé, bien aménagé et à proximité
+immédiate de la ville.
+Le quai est défendu par des grosses défenses espacées de 10m. Les bittes d’amarrages sont situées
+tous les vingt cinq mètres. Un repère numérique (marques noires sur fond blanc) indique la distance
+par rapport au début du quai (à proximité du pont) de zéro à 270m et matérialise les postes 1 et 2.
+Le quai est aménagé et alimenté en eau. Il y a également des prises électriques alimentés en 380V.
+Le sud du quai reçoit les égouts de la ville. L’odeur par jusant est incommodante.
+L’été, des bâtiments de croisière viennent régulièrement s’accoster. En septembre 2007, le CDT
+BIROT a dû avancer de 120 m pour libérer le quai pour un bateau de croisière.
+CDT DUCUING : Novembre 2009 : Quai très bien défendu par de nombreuses défenses
+cylindriques, la zone de quai attribué au bâtiment est matérialisée par des palettes de billes de bois.
+Au quai n°1 « CP » de la BNP.
+PLUTON Avril 2012 : l’amarrage est délicat du fait du peu de bitte d’amarrage, de leur espacement
+et en raison des défenses de quai mal réparties.
+PLUTON Juin 20224 : Quai d’honneur de 150m. Bien défendu. Lamanage assuré par des marins
+tunisiens.
+- Espacement des bollards : 29m
+- Espacement des défenses : 14.5m
+- Diamètre des défenses : 80cm
+- Hauteur du quai : 90cm
+3.6. Equipement des postes d'amarrage
+Au quai MELASSE.
+Le quai est situé rive droite du canal au débouché en baie de SEBRA, dans l'enceinte du port de
+commerce. Il comporte deux pontons débordoirs de 12 mètres sur 5, perpendiculaires au quai et
+espacés de 20 mètres; le plus Sud est installé devant le feu vert isophase. Ces pontons servent
+également de passerelle articulée; l'extrémité accostée est posée sur des tonnes flottantes à 1,70
+mètres au-dessus de l'eau. Ils sont embossés solidement au quai et en bon état malgré un curieux
+fléchissement central. Ils ne sont pas praticables aux véhicules. Il est conseillé de prévoir une bonne
+protection de la coque au moment de l'accostage bien qu'il n'y ait pas d'arête vive. Les aussières sont
+passées sur les cinq bittes. Le quai lui-même est en terre battue, défoncé, étroit (environ 5 mètres) et
+limité par un mur sur sa longueur (voir le croquis en annexe).
+A la Pêcherie (marine tunisienne).
+Le quai d'honneur de la base navale (pointe de la direction du port) est en dur et est long d'environ
+150 mètres (partie Sud). La profondeur le long du quai est de 5,50 mètres. Sur la longueur du quai,
+on trouve 4 bittes d'amarrage régulièrement espacées. Le quai est pourvu de défenses fixes en
+caoutchouc noir tous les 10 mètres
+Quai du sport nautique
+Ce quai mesure 140m de long et 18m de large. Il est composé d’une dalle de 1m de haut reposant
+sur pilotis. Il est équipé de petites bites d’amarrage de 30 cm de haut, il y en a une tous les 6m, la
+2ème et la 4ème manquent en août 1997. Quelques échelles rouillées et très abîmées bordent ce
+quai, ainsi que de petites défenses peu efficaces. La profondeur le long du quai est de 7m. Ce quai
+est surélevé par rapport à la route qui y mène, l’accès par véhicule est possible par un plan très
+incliné situé à la limite Ouest du quai. La présence de rats a été constatée sur ce quai. Pendant la
+journée, de nombreux jeunes viennent se baigner sur ce quai. La présence policière est forte
+Quai n°1 « CP » de la base navale de Bizerte.
+PLUTON : Avril 2012 : le quai n° 1« CP » est mal défendu sur l’avant.
+Des défenses supplémentaires ont été demandées, sans réponse.
+3.7. Escales de SNA
+Pas d’information.
+3.7. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+4.1. Autorités du port
+Directeur du port de BIZERTE : 431139 - 431412
+Commandant du port : fixe (00 216) 72 431 741/ portable (00 216) 98 466 522
+Fax (00 216) 72 420 547
+Accorage et manutention : 432627
+4.2. Circulation du personnel
+Il n’y a pas de restrictions particulières concernant la circulation du personnel. Néanmoins, dans la
+base navale les permissionnaires sont escortées par des militaires jusqu’à la sortie de l’arsenal. De
+plus, les autorités locales exigent une liste en trois exemplaires comportant les grades, noms et
+prénoms de l’ensemble du personnel présent à bord afin de pouvoir effectuer un pointage
+systématique des permissionnaires, à l’entrée comme à la sortie de la base navale. La grille d’accès
+au Sport nautique a une largeur de 4m. Cette grille est ouverte jour et nuit.
+La carte d’identité militaire a suffi pour circuler en Tunisie. IL n’y avait pas de limitation horaire
+pour l’entrée dans le port.
+4.3. Horaire des permissionnaires
+Aucune contrainte n'est imposée par les autorités tunisiennes.
+4.4. Tenue des permissionnaires
+Pas de consigne de la part des tunisiens, ni de l'Ambassade, mais la tenue civile paraît plus
+appropriée dans la mesure où la ville est sale et les provocations à l'encontre des Français possibles.
+La tenue militaire en vigueur est celle portée à Toulon à la même époque.
+4.5. Patrouilles - Lieux interdits
+Aucune spécification n'est donnée en ce domaine. Il n'y a pas de quartier interdit.
+Attention : la répression tunisienne est très sévère notamment à l'encontre de la prostitution (3 mois
+de prison et une amende pour le client).
+4.6. Consignes locales
+Pas d’information.
+4.7. Incendie
+Pompiers : 198
+Poste de sauvetage : 3168
+4.8. Douane – Police
+La police est omniprésente à BIZERTE (et dans toute la Tunisie). Il n'est pas rare de trouver un
+policier en uniforme à chaque carrefour en ville. Il existe aussi une police en civil.
+PLUTON Avril 2012 : Depuis la révolution de 2011, la police semble moins présente. Aucun
+policier n’a été aperçu à Bizerte en 2012.
+Commissariat central de la police à Bizerte : 431065 - 431200
+Commissariat du port de commerce à Bizerte : 431717
+Bureau de garnison : 432950 - 432204 - 432340 - 432304
+Tout débarquement de matériel ou de véhicule doit s'opérer avec accord de la douane.
+Le poste de douane du port se situe le long du canal.
+Receveur des douanes : 431060
+Brigade des douanes : 431050
+La sécurité des frontières détient un bureau dans la base navale.
+Officier sécurité des frontières du port : 431717
+4.9. Autorisations diverses
+Les plongées sont autorisées avec ou sans plongeur de la marine tunisienne dès lors qu’il s’agit de
+plongée sous coque.
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Ambassadeur : son Excellence M. Yves Aubin de la Messuyiere
+Domicile : Résidence de l'Ambassade de France - Avenue Habib Bourguiba - 2070 LA MARSA
+Tél. : 74.60.61 - 74.05.61.
+Ambassade de France à TUNIS - 1 Place de l'Indépendance - 1001 - TUNIS
+Central : 71 105 111
+Consul général de France à TUNIS : M. Christian Bernard
+1 rue de Hollande
+Tél. : 253866 - 333027 - 333866 - 333916
+Consul honoraire à Bizerte : Mme EL MABROUK- médecin - 22 rue d’Algérie - Bizerte
+b) Militaire.
+Attaché de défense (colonel Jean-Bapstiste Vouilloux)
+Fixe : (00 216) 71 105 105
+Portable : (00 216) 24 625 000
+Assistant de l’attaché de défense adjoint (major (Terre) Thierry GERMAIN).
+Fixe : (00 216) 71 105 108
+Portable (00 216) 21 936 668
+Centre d'instruction naval (capitaine de corvette)
+Officier de la coopération
+c) Personnalités françaises diverses / société française
+De très nombreux coopérants résident à TUNIS ou dans les environs (professeurs, techniciens,
+ingénieurs, notamment dans le domaine du textile).
+5.2. Autorités locales
+a) Civiles.
+Gouverneur de BIZERTE (M. Habib Brahem)
+Secrétaire général du gouvernement.
+Président de la municipalité (M. Moncef Ben Gharbia)
+Premier délégué de BIZERTE.
+Directeur du port (M. Sahben Ben Fadhl)
+PDG de la SOCOMENA.
+Chef du secteur de police.
+Chef du secteur de la garde nationale.
+b) Navales.
+Chef d'état-major de la marine (contre-amiral) : 262175 ou 31700 (BIZERTE).
+Commandant de la base de LA GOULETTE (capitaine de corvette).
+Commandant du centre d'instruction naval (capitaine de frégate).
+Commandant de la base navale de Bizerte (capitaine de vaisseau SLAHEDDINE CHERIF
+en 2012)
+c) Militaires.
+Chef d'état-major de l'armée de l'air (colonel).
+Commandant de l'artillerie (commandant).
+Commandant de l'artillerie CIA (commandant).
+Commandant des blindés CIA (commandant).
+Commandant des forces spéciales (lieutenant-colonel).
+d) Religieuses.
+Les autorités musulmanes ne participent pas aux cérémonies officielles.
+5.3. Visites
+Les visites officielles sont traditionnellement rendues aux autorités suivantes :
+- Chef d’état major (ou sous-chef d’état major) de la marine,
+- Commandant de la base navale de Bizerte,
+- Président de la municipalité de Bizerte,
+- Consul honoraire de Bizerte,
+- Directeur du port de Bizerte,
+- Gouverneur de Bizerte,
+- Maire de Bizerte.
+5.4. Presse et information
+On trouve à BIZERTE des journaux tunisiens en langue française (LA PRESSE, L'ACTION, LE
+TEMPS). On trouve aussi tous les journaux français, quotidiens et hebdomadaires, avec deux jours
+de décalage.
+RENSEIGNEMENTS PRATIQUES
+6.1. Monnaie
+La monnaie tunisienne est le dinar.
+3.3 dinars = 1 euros (taux du 01/06/2024)
+Les seuls organismes de change accrédités sont :
+- la banque centrale de Tunisie , quai Tarek Ziad (Tél. : 431056)
+- la banque nationale de Tunisie, place de la municipalité;
+- la banque du sud, non loin de la RNT.
+Il faut se méfier des horaires changeant, spécialement en période de Ramadan. Dans les faits, il est
+possible de changer des euros contre devises. Néanmoins des frais + ou – important en fonction des
+banques sont à prévoir.
+6.2. Postes – Courrier
+La poste est située rue d'Algérie, près de la place de la municipalité. Elle est ouverte de 07 heures à
+19 heures en semaine et est fermée entre le samedi midi et le lundi à 08 heures. Les horaires
+peuvent devenir très fluctuants, spécialement pendant le Ramadan.
+Le courrier international est distribué quotidiennement; il transite par TUNIS.
+La poste centrale est ouverte en semaine (sauf le dimanche) de 08h00 à 18h00. Le tarif d’une lettre
+ou d’ une carte postale est de 600 millimes.
+6.3. Téléphone
+Le central téléphonique de BIZERTE est installé rue du 1er mai (à côté de la poste); mais on a accès
+à des lignes internationales depuis tous les hôtels de tourisme.
+L'accès aux lignes internationales se fait également à partir de taxiphones, disséminées dans la ville
+et fermant a 22 heures au plus tard. Les batiments disposent tous d'au moins une ligne téléphonique
+et de téléphones portables crédités de 10 unités, les deux permettant d'accéder au réseau
+international.
+La connexion Internet n'est possible que par inmarsat.
+Les bâtiments à quai à l'intérieur de l'arsenal de la Pêcherie sont reliés au réseau de la base dont le
+numéro d'appel du standard est le 431700.
+6.4. Transports locaux
+a) Chemin de fer.
+La gare ferroviaire est située près du quai de la Transat. Pour obtenir des renseignements sur les
+trains et leurs horaires, il suffit de s'adresser à la société des chemins de fer tunisiens située rue de
+Bône (tél. 431071).
+La ligne reliant BIZERTE à TUNIS est bien desservie quotidiennement. Le trajet est d'environ 105
+minutes et les horaires de départ sont :
+- BIZERTE - TUNIS : 05h45 - 07h30 - 13h30 - 18h05
+- TUNIS - BIZERTE : 06h00 - 14h30 - 17h40 - 18h30
+b) Route.
+L’autoroute Bizerte-Tunis est de bonne qualité et permet de rejoindre Tunis en 45 min. Des bus font
+la liaison plusieurs fois par jour ainsi qu’avec l’aéroport de Tunis. La gare routière est situé à 300m
+du pont sur la rive droite du canal.Le réseau routier est très mal entretenu; les nids de poule et les
+dos d'âne abondent. De plus, la circulation est très désordonnée, spécialement en ville où les piétons
+évoluent en tout sens et les cyclistes et motocyclistes zigzaguent afin d'éviter les ornières, le tout de
+nuit et sans lumière. Enfin, la conduite des Tunisiens est pour le moins fantaisiste, toute empreinte
+de fatalisme. Ainsi, il n'est pas rare, sur la route reliant BIZERTE à TUNIS, de voir des
+dépassements provoquant le croisement de trois véhicules sur les deux seules voies de la chaussée.
+Un véhicule est mis à disposition du Commandant par l'officier de liaison. Parfois, un bus militaire
+est proposé pour les excursions.
+De nombreux taxis sillonnent la ville. Ils acceptent jusqu'à quatre passagers et sont équipés de
+compteurs; le forfait initial coûte quelques centaines de millimes et la course se chiffre en dinars
+(1,950 dinars pour parcourir BIZERTE - La Pêcherie en 1993).
+Il est aussi possible de louer des voitures en ville sur simple présentation du permis civil français.
+- HERTZ, place de martyrs (tél. : 433679) : les prix pratiqués sont exorbitants car enflés de
+multiples taxes n'apparaissant pas dans le devis initial dont le montant se trouve multiplié par deux
+ou trois.
+- AVIS, sortie du port de commerce.
+- TOURAFRIQUE, boulevard Bourguiba.
+- TRANSTOUR, près de la gare routière.
+RAVITAILLEMENT
+7.1. Combustible
+Pour des raisons de sécurité, il est impossible de se ravitailler au port marchand de BIZERTE.
+Néanmoins, sur ordre des autorités compétentes, une autorisation spéciale pourra être délivrée.
+Pour les bâtiments militaires, le ravitaillement s'effectuera en principe à quai, au port militaire de la
+Pêcherie, au moyen de camions citernes.
+Le ravitaillement en combustibles et lubrifiants est assuré par les soins des grandes compagnies
+pétrolières comme l'AGIP, la MOBIL OIL, ESSO. La gamme des produits offerts est apparemment
+illimitée. Au cas où un combustible ou un lubrifiant viendrait à manquer, on le ferait parvenir de
+TUNIS. Néanmoins, en raison de l'existence d'importantes raffineries à BIZERTE, les possibilités
+de ravitaillement pour des produits simples tels que le fuel, le gazole et le mazout, sembleraient déjà
+suffisantes. Il n'y a pas de limitation sur la quantité demandée, sauf si le ministre des finances s'y
+oppose. Il n'existe pas de citerne flottante au port de BIZERTE le ravitaillement se fait par camion..
+Pour obtenir les caractéristiques du produit embarqué, la demande doit être exprimée en même
+temps que la confirmation de la quantité de produit demandée.
+- Octobre 2005 - le CDT DUCUING s’est approvisionné en essence par l’intermédiaire du
+Shipchandler. Livrée par bidons, l’essence est ensuite transférée dans les jerricans du bord.
+- septembre 2007 – le CDT BIROT avait prévu un ravitaillement par camion par l’intermédiaire
+d’une filiale de TOLAL TUNISIE. Ce ravitaillement a été annulé compte tenu de la non conformité
+du gazole proposé. Le point éclair s’élevait à 56°C au lieu des 60°C réglementaire.
+Quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : Pas de ravitaillement en gazoil effectué mais celui-ci semble possible par
+camion citerne (sans accès sur le quai).
+PLUTON : JUIN 2024 : Ravitaillement gasoil (AGIL) par camion réalisé au quai d’honneur.
+7.2. Eau
+Elle est fournie sans restriction par le port de BIZERTE. Le débit n'est pas toujours constant.
+Au port de commerce, il faut s'adresser au commandant du port pour régler tous les détails
+concernant le ravitaillement. Ce dernier établit le contact avec les services compétents.
+A l'intérieur de la base navale de La Pêcherie, sur le quai d'honneur, des bornes cylindriques rayées
+de rouge et blanc, assurent la délivrance d'eau douce. Elles sont espacées d'environ 80 mètres et ne
+sont pas munies de compteurs. Deux branchements sont possibles sur un "Y" avec raccord
+Guillemin de diamètre 45 mm. La pression demeure correcte toute la journée et l'eau est de bonne
+qualité et suffisamment javellisée.
+La vidange des eaux usées est quotidienne et est assurée par un camion. La vidange se fait
+directement dans la citerne.
+- Octobre 2005 Le shipchandler contacte lui-même la direction du port pour qu’ils mettent en place
+le compteur.
+- septembre 2007 – escale de l’aviso CDT BIROT / idem 2005. le débit observé était suffisant
+(compteur fourni par les moyens logistiques du port).
+Quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : raccordement au réseau eau douce de la base navale sans compteur. Le
+raccord a été fourni par la marine tunisienne.
+7.3. Electricité
+Le port de commerce de BIZERTE ne fournit pas d'électricité. Il faut s'adresser à la Société
+Tunisienne d'Electricité et de Gaz (STEG) dont une succursale existe sur place, et qui se charge de
+toute l'opération. Le voltage proposé peut aller jusqu'à 380 volts.
+Dans la base navale de La Pêcherie, plusieurs bornes de raccordement sont installées autour du quai
+d'honneur. Elles sont de deux types :
+- alimentation 440 V / 250 A / 60 Hz sur une prise ronde unique de type "KHEOPS" munie de
+quatre broches femelles;
+- alimentation 380 V / 32, 63 ou 125 A / 50 Hz délivrée sur trois prises de type "KHEOPS" munies
+de quatre broches femelles de grosseurs différentes en fonction de l'ampérage.
+Il n'y a pas d'adaptation possible entre les prises "KHEOPS" et les prises "HAZEMEYER". La
+centrale électrique de la base navale possède les caractéristiques suivantes :
+- arrivée en 10 000 V (bientôt 30 000 V) distribuée vers les sous-stations;
+- deux groupes électrogènes fonctionnant en permanence pour délivrer 440 V et 380 V;
+- deux groupes de secours en 220 V;
+- deux groupes d'apparence neuve, non câblés et non opérationnels.
+- septembre 2007, escale aviso CDT BIROT pas de fourniture d’électricité – alimentation par le
+bord.
+Au quai n°1 « CP » de la base navale de Bizerte
+PLUTON : Avril 2012 : Le raccordement électrique a été réalisé par des marins de la marine
+tunisienne. Kiosque sur le quai d’accostage.
+PLUTON 2024 : Le quai d’honneur est bien électrifié. Malheureusement la tension de 440V, trop
+élevée pour BBPD, a rendu le branchement impossible.
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+a) Fournisseurs.
+On peut s'approvisionner directement au marché de gros situé derrière le vieux port, près du
+cimetière, le matin entre 05 et 07 heures. Plus classiquement, les shipchandler sont disponibles :
+- KZADRI DRISS, 14 rue de Russie : très correct, ponctuel, pratiquant des prix honnêtes et pourvu
+de produits de bonne qualité;
+- HASSEN OUALI, Général Ship, 38 rue d'Algérie : honnête et fourni en marchandises de bonne
+qualité à des prix corrects.
+PLUTON Avril 2012 : Des achats de vivres ont été réalisés via le shipchandler désigné par
+l’ambassade : M. Sofiane OUALI, correspondant à Bizerte de l’entreprise « Abbas Bros and Sons
+SARL ». Le point de contact est M. Mondher ABBAS (00 216 98 36 16 699 – monotn@yahoo.fr).
+Excellente prestation.
+b) Prix.
+Pour le marché de gros, il faut ajouter à la facture totale 20% de frais. Pour la livraison le long du
+bord par les shipchandlers, on paie le transport.
+c) Marchandises.
+Les fruits et légumes proviennent de la région; ils sont de bonne qualité et frais. Il y a peu de
+viande. Le poisson et les fruits de mer sont extrêmement frais pour des prix modestes). Le pain est
+d'une qualité comparable à celle que l'on peut trouver en France. Il peut être utile de préciser au
+shipchandler de se fournir auprès de la boulangerie « La Bizertine »
+7.5. Fournitures diverses
+Il existe plusieurs blanchisseries situées sur l'avenue Bourguiba. La grande spécialité de BIZERTE
+est la ferronnerie dont plusieurs ateliers sont installés aux alentours de la ville arabe et près de la
+mosquée. Près du vieux port sont regroupés les antiquaires et les joailliers (nombreux argentiers).
+Les amateurs de souvenirs locaux trouveront satisfaction à la maison de l'artisanat située près du
+vieux port également. C'est l'organisme officiellement accrédité pour exposer et vendre les articles
+faits dans la région. Les prix y sont plus élevés (mais guère plus) que dans les souks, mais la qualité
+y est plus sure.
+A la demande les collectes d'ordures sont organisées en fonction des besoins , quotidiennement,
+deux fois par jour, une fois tous les deux jours.
+La marine tunisienne peut mettre à disposition un mini-bus pour assurer les rotations entre la base
+navale et le centre ville de Bizerte. Cela a notamment été le cas lors de l’escale du Pluton en avril
+2012 (1 minibus + 1 voiture CDT avec chauffeurs).
+Ordures ménagères
+- septembre 2007, escale aviso CDT BIROT, enlèvement quotidien par camion (prestation
+gérée par le ship)
+- avril 2012 : collecte le jour d’accostage et le jour de l’appareillage (prestation gérée par le
+shipchandler).
+Eaux usées
+- septembre 2007, escale aviso CDT BIROT, enlèvement par citerne (prestation gérée par le ship)
+REPARATIONS
+L'outillage du port comprend :
+- deux grues de quai de 3 tonnes sur rails dites MARION 1 et 2 (diesel)(longueur 87 à 247m);
+- une grue de quai de 10 tonnes sur rails de type CLYDE (diesel);
+- deux grues automotrices de 6 et 3 tonnes sur pneus de type KRANE KAP;
+- un ponton grue de 30 tonnes de type KORBOUS;
+- un élévateur de 7 tonnes;
+- deux élévateurs de 3,5 tonnes;
+- deux tracteurs avec remorques à bennes basculantes;
+- quatre bassins de la SOCOMENA;
+- une cale de halage de 64 mètres de long appartenant à l'office des pêches (prévue pour le carénage
+des chalutiers).
+POSSIBILITES MEDICALES
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+a) Prostitution.
+Théoriquement interdite en ce pays musulman où l'adultère est passible d'une peine allant jusqu'à un
+an de prison, la prostitution existe en pratique dans plusieurs maisons closes (dont une à BIZERTE)
+où les prostituées seraient régulièrement contrôlées.
+Le risque infectieux existe (gonococcie, syphilis). Le SIDA apparaît (plusieurs centaines de
+séropositifs en Tunisie) et sa propagation est prévisible.
+Il est conseillé aux marins de ne pas s'aventurer seuls dans les lieux isolés (plages) et de ne pas
+aborder de femme tunisienne (sauf à l'intérieur des grands hôtels).
+b) Cuisine.
+Eviter de manger des fruits ou des légumes crus sans lavage préalable soigneux (troubles digestifs,
+maladies "des mains sales").
+Ne pas abuser de la pâtisserie tunisienne grasse et sucrée qui peut occasionner des troubles digestifs.
+Prendre garde aux glaces et aux crèmes glacées (risques d'intoxication à staphylocoques).
+c) Baignades.
+On signale épisodiquement des piqûres de vives sur les plages. Certaines plages seraient bordées
+par des zones où les tourbillons peuvent entraîner des noyades (près de l'hôtel JALTA par
+exemple).
+d) Salubrité générale.
+- Octobre 2005 : Confirmation de la nette amélioration de la propreté générale de la ville.
+9.2. Règlement de santé
+Patente de santé et certificats de dératisation ne sont pas exigés à l'entrée dans le port.
+9.3. Service sanitaire du port : urgences, ambulances
+En cas de nécessité d'hospitalisation urgente, l'hôpital HABIB BOGUET de BIZERTE (tél. 431422)
+représente la solution locale; toutefois, si la situation du malade le permet, il est préférable de
+s'adresser à l'hôpital militaire de TUNIS (tél. 22 734 167). Prévenir l'Ambassade et la Défense
+tunisienne.
+9.4. Hôpitaux et formalités d'admission
+Il est indispensable de toujours aviser l'Ambassade de France et la Défense nationale tunisienne de
+toutes les entrées à l'hôpital.
+a) Hôpitaux.
+Il existe un hôpital civil à BIZERTE :
+Hôpital HABIB BOGUET - rue SAUSSIER
+Tél. : 431422 - 431397 - 431775
+La plupart des spécialités y sont exercées : ORL, stomato, chirurgie, médecine, gynéco-obstétrique,
+pédiatrie-radiologie. Le Français est la langue utilisée sur le plan médical. Cet hôpital est sous-
+équipé et la permanence médicale irrégulière.
+Dans la mesure du possible, éviter l'hospitalisation à BIZERTE. Il est préférable d'évacuer les
+blessés ou malades vers TUNIS où deux cliniques sont agréées par l'Ambassade :
+- la clinique JEANNE D'ARC (tél. 280831);
+- la clinique TAOUFIK.
+- hôpital militaire de Tunis (tél 22 734 167)
+b) Soins dentaires.
+Le docteur Fathi BACCOUCHE (tél. 432424)
+33 avenue TAIELS MEHIRI – BIZERTE
+c) Accidents de plongée.
+Il existe au centre de plongée de BIZERTE situé dans la base navale de la Pêcherie, un caisson
+thérapeutique multiplace monosas récent, bien équipé (quatre inhalateurs - déverseurs dans la
+chambre, deux dans le sas). Il peut accueillir deux patients couchés.
+Le médecin militaire spécialiste (docteur SCHIRI) a suivi la formation française mais ne pratique
+pas la plongée. En cas de problème de plongée, les deux nageurs de combat français de la mission
+militaire à BIZERTE seront de précieux auxiliaires. On peut joindre le médecin en demandant le
+poste 444 dans la base navale (tél. 431700).
+9.5. Drogue
+Les autorités déclarent l'absence de circulation de drogue à BIZERTE. L'omniprésence de la police
+et la pauvreté de la population font que la drogue demeure un phénomène marginal et limité.
+Cependant, la répression dans ce domaine est très sévère pour les consommateurs. 1g de drogue
+équivaut à un an de prison.
+DISTRACTIONS
+10.1. Sport
+Il existe une association sportive à BIZERTE qui regroupe la plupart des disciplines sportives.
+On trouve en ville stades, piscines, terrains de sport et plages, ainsi qu'un club de voile ouvert
+pendant l'été.
+Dans la base navale, un terrain de football est utilisable. Sa réservation s'effectue par l'officier de
+liaison. L'accord est donné très facilement.
+Pour aller courir, la base navale étant relativement petite, il est préférable de le faire à l'extérieur. En
+allant vers la gauche à la sortie de la base, un trajet aller retour vers le rond point en construction
+permet un circuit de 30 min environ. En poursuivant sur la gauche après le rond point, un circuit
+d'une heure est faisable ( trafic de voiture important ).
+Le cyclotourisme ne présente pas de risque particulier.
+Le tour du lac de Bizerte, plat, fait 65 km environ. Les routes sont en bon état et en cours
+d'élargissement.
+Il est intéressant de pratiquer le front de mer vers le cap blanc avec retour par des collines boisées.
+Laisser le sémaphore sur la droite. Une rampe de 2 km permet d'accéder sur les hauteurs de Bizerte
+et offre par conséquent de belles vues sur la ville. Le parcours fait 25 km.
+10.2. Clubs officiers - Foyers du marin
+Un carré officier et un foyer du marin sont situés dans la base navale de la Pêcherie et à sa sortie
+(standard base : 431700). Sur le boulevard du front de mer, au pied de l'OTLM, le seul immeuble de
+dix étages de BIZERTE, on trouve le cercle interarmées (tél. 431218).
+10.3. Excursions
+La ville de BIZERTE ne recèle pas de particularité intéressante; toutefois, on peut s'attarder dans les
+souks, la mosquée, le vieux port ou la casbah. Par contre, plusieurs sites remarquables peuvent faire
+l'objet d'une excursion à partir de BIZERTE :
+- Cap Négro (15 kilomètres);
+- Cap Blanc (8 kilomètres);
+- Cap Nador (70 kilomètres);
+- Raf-Raf (38 kilomètres);
+- Ile de Galite (100 kilomètres);
+- Tunis (64 kilomètres) , le musée du Bardo, les souks, Carthage, Sidi Bou Saïd.
+- Mines d'Utique (30 kilomètres);
+- Tabarka (138 kilomètres).
+Pour obtenir davantage de détails, s'adresser au syndicat d'initiative ou à l'office du tourisme :
+- Syndicat d'initiative
+6 avenue BOURGUIBA
+Tél. : 432558
+- Office du tourisme
+Avenue TALU MEHINI, près du canal.
+L'attaché de défense nous met en relation avec la société Europe tour, qui propose des circuits de 1
+à 2 journées, avec un départ entre 05 et 08 heures du matin et un retour vers 20 heures.
+Des excursions sont proposées par le Shipchandler, mais elles sont particulièrement chères.
+10.4. Spectacles
+Plusieurs adresses possibles :
+- Le Colisée, rue du 1er mai (tél. 431216);
+- Casino Satpec, rue Ahmed Thili (tél. 431121);
+- Le Majestic, rue de Tunis (tél. 431498);
+- Le Paris, avenue Habib Bourguiba (tél. 431408)
+10.5. Hôtels Restaurants
+a) Hôtels.
+Le Corniche Palace et le Nador sont très corrects mais assez chers aussi.
+b) Restaurants.
+Quelques adresses :
+- Belle Plage, route de la Corniche (tél. 431417);
+- Richelieu, avenue Habib Bourguiba (tél. 431536);
+- Univers, avenue Thaalbi;
+- Chantilly, avenue Habib Thameur;
+- Le Bonheur, avenue Habib Bourguiba (3 salles distinctes) ;
+- De la liberté, rue d'Espagne (tél. 431471);
+- Sport nautique, avenue Arak Ibn Ziad (tél. 432262);
+- Le Pacha, vieux port (tél. 431425);
+- Le Petit mousse, corniche (tél. 432185), cuisine française remarquable;
+- Corniche Palace, corniche (tél. 431844);
+- La table du Roy, club nautique (tél. 432262).
+Dans certains établissements, on ne sert pas de boisson alcoolisée aux militaires en uniforme. De
+plus, beaucoup d'établissements sont fermés pendant le Ramadan.
+Cela ne concerne pas les hôtels de tourisme.
+c) Cabarets.
+Il est possible de danser au Corniche Palace et à l'hôtel Nador (tél. 431846 - 431847 - 431848) ainsi
+qu'au club nautique. On trouve dans chacun de ces établissements des orchestres pendant l'été et une
+discothèque pendant l'hiver dans les deux premiers.
+10.6. Cérémonies et fêtes locales
+Fêtes nationales tunisiennes :
+- Fête de la Révolution 18 janvier;
+- Fête du travail 1er mars;
+- Fête de l'Indépendance 20 mars;
+- Fête de la Jeunesse 21 mars;
+- Fête des Martyrs 9 avril;
+- Fête de la victoire 1er juin;
+- Jour de l'an (Hégire) 12 juin;
+- Anniversaire de la République 25 juillet;
+- Anniversaire du Président 3 août;
+- Jour de la Femme 13 août;
+- Fête Nationale 18 août;
+- Fête de l'évacuation (défilé) 15 octobre;
+- L'Aid (fin du Ramadan) (2 jours; 14 au 16 mars 1994);
+- Fête du mouton
+- Anniversaire de l'ère nouvelle 7 novembre.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception,
+langues utilisées)
+On reçoit les émissions radiophoniques de la RAI, de RMC et de France Inter.
+Les chaînes de télévision reçues sont une chaîne tunisienne, France 2, M 6, la RAI. Seuls les
+journaux télévisés sont remplacés par des informations locales dans les programmes des chaînes
+étrangères.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires.
+Une messe (culte catholique romain) est célébrée
+Chapelle de l’institution Sainte Marie, avenue Habib Bourguiba
+Dimanche : 10 heures.
+La nouvelle mosquée de BIZERTE est située au centre ville, non loin du vieux port. De plus, la
+ville compte des petites mosquées de quartier.
+Lieu de culte orthodoxe : rue de Russie.
+Une église réformée se trouve près de la nouvelle mosquée.
+Il existe une synagogue à BIZERTE.
+b) Cimetière français.
+Un cimetière français et européen est situé à l'ouest de la ville, à côté de l'école des sous-officiers de
+l'armée de terre. Les tombes sont en mauvais état car aucun entretien ne semble être effectué. La
+communauté locale s’en est inquiété auprès de l’ambassade.
+Annexe – I –
+Biographies
+Pas d’information
+Annexe – II –
+Cartes
+Pas d’information
+Annexe – III – Fiche Manoeuvre
+
+### SOURCE: Fiche Manoeuvre 2012-DCG.docx
+Fiches de manœuvres PLUTON : Avril 2012 : Briefing NAVRES d’entrée du mercredi 11 avril 2012 234 214 231 262 325 Chemin é es de la cimenterie 0 ,39 Nq 0 ,06 Nq 0 ,07 Nq 0 ,09 Nq 234 214 231 262 325 Chemin é es de la cimenterie 0 ,39 Nq 0 ,06 Nq 0 ,07 Nq 0 ,09 Nq Feux de la passe Sud. Ref A sur le plan. Feu vert de la passe Nord. Ref C sur le plan. Building et la nouvelle marina de luxe  en construction. Ref D et E sur le plan. Pont levant. Ref F sur le plan. Mosquée à gauche du pont en entrant. Ref G sur le plan. Phare à secteur de la pointe de Sebra (feu vert sur la route au 234°/054°). Cimenterie sur la pointe de Sebra . Bouées du chenal à la sortie du canal en direction du lac de Bizerte. Amirauté de la marine tunisienne. Pilotine et remorqueurs.
+
+### SOURCE: quai (NXPowerLite).ppt
+Quai transatlantique
+
+### SOURCE: AMERS (NXPowerLite).ppt
+Sémaphore
+C
+A
+B
+E
+D
+F
+G
+Feu de musoir SE de la digue détachée
+A
+B
+Feu de la jetée EST
+C
+CLUB NAUTIQUE
+D
+E
+Immeuble remarquable en bordure de l’avant port
+Pont levant de Bizerte
+F
+Minaret Marabout 
+G
+H
+Phare de la pointe de SABRA
+H

@@ -1,0 +1,372 @@
+{
+  "port": {
+    "nom": "port mahon",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 39.8833,
+    "lon": 4.2833
+  },
+  "quais": [
+    {
+      "nom": "Muelle commercial",
+      "axe": "",
+      "type": "plein",
+      "longueur": "530",
+      "hauteur": "",
+      "bollards": "Nombreux",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai de la Base Navale",
+      "axe": "278° - 100°",
+      "type": "plein",
+      "longueur": "260",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Très bien défendu par des défenses (plaques en caoutchouc rectangulaires amorties) disposées tous les 20 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Cos Nou",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle pasajeros levante",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "11 bollards numérotés de 9 à 19, espacés de 15m",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Épis de la base navale",
+      "axe": "",
+      "type": "",
+      "longueur": "100",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "GUEPRATTE",
+      "Septembre 2016"
+    ],
+    [
+      "GUEPRATTE",
+      "Juin 2014"
+    ],
+    [
+      "ACHERON",
+      "Juin 2013"
+    ],
+    [
+      "CAPRICORNE",
+      "Janvier 2010"
+    ],
+    [
+      "BELIER",
+      "Mai 2008"
+    ],
+    [
+      "CDT BIROT",
+      "Mars 2008"
+    ],
+    [
+      "BISON",
+      "Juin 2007"
+    ],
+    [
+      "CAPRICORNE",
+      "Mai 2007"
+    ],
+    [
+      "CHEVREUIL",
+      "Avril 2006"
+    ],
+    [
+      "GREBE",
+      "Septembre 2005"
+    ],
+    [
+      "ARAGO",
+      "Août 2005"
+    ],
+    [
+      "SABRE",
+      "Juin 2005"
+    ],
+    [
+      "CHEVREUIL",
+      "Septembre 2005"
+    ],
+    [
+      "SABRE",
+      "Juillet 2003"
+    ],
+    [
+      "LA MOTTE-PICQUET",
+      "Mai 2002"
+    ]
+  ],
+  "photos": [
+    "photos/antenne-hill-mahon-batiment-vert.jpeg",
+    "photos/bateau-amarre-quai-port-mahon.jpeg",
+    "photos/bateau-garde-cotier-port-mahon.jpeg",
+    "photos/bateau-militaire-quai-port-mahon.jpeg",
+    "photos/batiment-cotier-bouee-port-minorque.jpeg",
+    "photos/batiment-militaire-quai-port-mahon-2.jpeg",
+    "photos/batiment-militaire-quai-port-mahon.jpeg",
+    "photos/batiments-cotiers-port-mahon-eau.jpeg",
+    "photos/batiments-cotiers-port-mahon.jpeg",
+    "photos/batiments-historiques-vue-mer-port-mahon.jpeg",
+    "photos/batiments-portaires-quai-port-mahon.jpeg",
+    "photos/carte-nautique-port-mahon-balisage.png",
+    "photos/carte-nautique-port-mahon-detaillee.png",
+    "photos/falaise-entree-port-mahon.jpeg",
+    "photos/feu-cote-entree-port-minorque.jpeg",
+    "photos/fortifications-cote-port-mahon.jpeg",
+    "photos/monument-minorque-hommages-port-mahon.jpeg",
+    "photos/panorama-port-mahon-bateaux-ville.jpeg",
+    "photos/panorama-port-mahon-entree-maritime.jpeg",
+    "photos/patrouille-maritime-port-mahon.jpeg",
+    "photos/paysage-cotier-port-mahon-lointain.jpeg",
+    "photos/paysage-industriel-port-mahon-batiments.jpeg",
+    "photos/phare-entree-port-mahon-mer.jpeg",
+    "photos/phare-entree-port-minorque-brumeux.jpeg",
+    "photos/plan-port-mahon-balisage-details.png",
+    "photos/quai-carburant-port-mahon-reservoirs.jpeg",
+    "photos/remorqueur-orange-port-mahon.jpeg",
+    "photos/rue-interdite-port-mahon.jpeg",
+    "photos/usine-et-cranes-port-mahon.jpeg",
+    "photos/vue-eloignee-port-mahon-entree.jpeg",
+    "photos/vue-eloignee-port-mahon-forteresse.jpeg",
+    "photos/vue-eloignee-port-mahon-lighthouse.jpeg",
+    "photos/vue-eloignee-villa-port-mahon.jpeg",
+    "photos/vue-generale-port-mahon-marina.jpeg",
+    "photos/vue-lointaine-port-mahon-phare.jpeg",
+    "photos/vue-lointaine-port-mahon.jpeg",
+    "photos/vue-port-ile-rey-minorque.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "39.8833, 4.2833",
+    "port_apercu": "Port Mahon est situé au fond d'une calanque de 3 milles nautiques de long, sur l'île de Minorque, dans l'archipel des Baléares. Le climat est méditerranéen, avec des vents dominants de tramontane au nord et de mitjorn au sud. L'île est connue pour son patrimoine historique et ses paysages variés.",
+    "att_carac": "Le chenal d'accès au port est profond et bien balisé, mais sa largeur ne dépasse pas 150 mètres par endroits. Les courants dans le chenal sont influencés par les vents régnant au large. Par vents de secteur Nord à Nord-Est, un courant portant au Sud-Ouest est observé.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Appel et urgence"
+      ],
+      [
+        "12",
+        "156.6",
+        "Communication portuaire"
+      ],
+      [
+        "14",
+        "156.7",
+        "Contact pilote"
+      ],
+      [
+        "20",
+        "157.0",
+        "Communication inter-navires"
+      ],
+      [
+        "27",
+        "157.35",
+        "Communication portuaire"
+      ]
+    ],
+    "ep_salut": "La marine espagnole peut disposer une garde sur l'île de la Pinta pour rendre les honneurs lors des arrivées/départs des bâtiments.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 ou téléphone : 971 354520 (fixe) ou 669 896364 (mobile)",
+    "ep_pilotage_obs": "Les pilotes sont ponctuels et compétents. Ils conseillent d'emprunter la passe Nord de l'Isla del Rey. Les pilotes parlent anglais et certains parlent français.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Un remorqueur de 1500 CV est disponible sur demande. Un second remorqueur peut être obtenu avec préavis. La marine espagnole dispose d'une embarcation puissante susceptible d'aider à l'évitage.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "TCF 1.01",
+    "rav_comb_obs": "Le ravitaillement en combustible est possible par camion aussi bien à la base navale qu'au port de commerce. S'adresser à la société CAMPSA ou REPSOL.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau du quai peut être impropre à la consommation. Des restrictions d'eau peuvent être imposées en fonction de la saison. Le ravitaillement est assuré par des camions citernes en cas de restrictions.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/50Hz/150A",
+    "rav_elec_obs": "Des bornes électriques sont disposées sur les trois épis orientés au nord de la base navale. Pas de raccordement possible au quai « Muelle pasajeros levante ».",
+    "med_ssp": "Ambulances : 061, Urgences : 112, Pompiers : 971 351011",
+    "med_hopitaux": "Résidencia Sanitaria (36 35 00), Hôpital Militar (36 02 00), Hopital Mateu Orfila (971 487000), Polyclinique privée Virgen de Gracia (971 351115)",
+    "telephones": [
+      [
+        "Capitainerie",
+        "971 364107",
+        ""
+      ],
+      [
+        "Pilote",
+        "971 354520",
+        "Fixe"
+      ],
+      [
+        "Pilote",
+        "669 896364",
+        "Mobile"
+      ],
+      [
+        "Standard Base Navale",
+        "971 157500",
+        ""
+      ],
+      [
+        "Vice-consul honoraire",
+        "354387",
+        "Agence"
+      ],
+      [
+        "Vice-consul honoraire",
+        "367862",
+        "Particulier"
+      ],
+      [
+        "Vice-consul honoraire",
+        "680169460",
+        "Mobile"
+      ],
+      [
+        "Ambassade de France en Espagne",
+        "91 423 89 00",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "91 388 12 05",
+        "Domicile"
+      ],
+      [
+        "VIAJES PONS SANS",
+        "35 08 85",
+        ""
+      ],
+      [
+        "VIAJES PONS SANS",
+        "36 96 96",
+        ""
+      ],
+      [
+        "AVIS",
+        "",
+        "Sur le port"
+      ],
+      [
+        "CAMPSA",
+        "30 10 50",
+        ""
+      ],
+      [
+        "MLS",
+        "971 363223",
+        "Bureau"
+      ],
+      [
+        "MLS",
+        "971 360325",
+        "Fax"
+      ],
+      [
+        "Douanes",
+        "971 362218",
+        ""
+      ],
+      [
+        "Taxi",
+        "36 71 11",
+        ""
+      ],
+      [
+        "Fire department",
+        "971 35 10 11",
+        ""
+      ],
+      [
+        "Police locale",
+        "091/092",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine de Frégate, Commandant la Station Navale",
+    "cp_circulation": "Aucune restriction imposée par les autorités. Les voitures de location peuvent circuler sans problème dans la Base Navale.",
+    "cp_locales": "En temps normal, aucune consigne particulière. La population locale est opposée à la présence de l'OTAN. Il est demandé d'appliquer un tri sélectif strict aux différents bâtiments de la force.",
+    "cp_incendie": "Fire department : 971 35 10 11",
+    "cp_douane": "Des patrouilles fréquentes sont effectuées par la guardia civil et la police municipale. La police du port est installée dans le bâtiment le long du quai commercial.",
+    "cp_autorisations": "Les plongées sous coque peuvent être réalisées au port de commerce après autorisation des autorités du port. Un caisson hyperbare se trouve à l’hôpital civil de Mahon.",
+    "cultes_lieux": "Église Santa Maria (messes le samedi à 19h30 et le dimanche à 8h00, 10h30 et 19h00)",
+    "cultes_cimetiere": "Au cimetière de Mahon, s’élève un mausolée français érigé vers 1930 par les autorités consulaires françaises. Il regroupe les restes des soldats du XVIIIe siècle morts lors de la guerre contre les Anglais et la conquête de l’Algérie."
+  },
+  "fiabilite": {
+    "score_global": 0.969,
+    "champs_absents": [
+      "att_senin",
+      "quais[4].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 157.0)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 157.35)"
+      },
+      {
+        "champ": "quais[0].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Muelle commercial: 530)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1255 @@
+### SOURCE: Split.doc
+
+Guide particulier du port de SPLIT
+(Croatie)
+
+Edition : 1994                                                   
+
+Dernière correction :                                       
+Avril 2015
+
+Derniers bâtiments ayant fait escale dans ce port :
+CAPRICORNE				          Octobre 2013
+MARNE				          Février 2015
+CDT BIROT :				          Avril 2015
+RUBIS					          Novembre 2016
+TAAPE                                                                    Février 2018
+PROVENCE				          Octobre 2022
+LYRE						Mars 2023
+CDT BOUAN				         Novembre 2024
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+- Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Géographie :
+L' ex-Yougoslavie : régions âpres et montagneuses dans le Sud et l'Ouest, molles collines dans le Nord et l'Est, des montagnes abruptes (la montagne occupe les 2/3 du pays), le corridor de la SAVE et du DANUBE, une mer chaude et poissonneuse délimitant 900 îles, le chaos lunaire des rochers monténégrins, une côte isolée de l'intérieur et qui lui tourne le dos : tout laissait pressentir dans cette diversité de paysages, malgré l'absence presque totale de frontières naturelles, l'explosion de cette république fédérative.
+La Croatie est un pays tout en longueur dont la largeur n'excède jamais les 100 km. Sa superficie est de 56 538 km2 pour une population de 4 760 000 habitants.
+La partie nord du territoire s'étend entre SAVE et DANUBE et la partie sud entre l'Adriatique et la crête des Alpes dinariques.
+Split (Spalato) : c'est le plus important des ports de la côte dalmate. Ville de 220 000 habitants aux rues extrêmement anguleuses et étroites, elle est dominée par le clocher de sa cathédrale.
+Histoire :
+La Yougoslavie : en novembre 1945, la monarchie est abolie et la République fédérative populaire de Yougoslavie est proclamée. La Constitution fait de la Yougoslavie un Etat fédéral composé de 6 Républiques (Serbie, Croatie, Slovénie, Bosnie-Herzégovine, Macédoine et Monténégro) et de 2 provinces autonomes (Kosovo Metohija et Vojvodine).
+Ce pays composé de 23 millions d'habitants était un des plus complexes d'Europe :
+- 2 alphabets (cyrillique et latin);
+- 3 religions (orthodoxe, catholique et musulmane);
+- 4 langues;
+- 6 républiques;
+- 5 nationalités (serbe, croate, slovène, macédonienne et monténégrine) et une dizaine de minorités nationales.
+La Croatie proclame son indépendance le 25 juin 1991, le même jour que la Slovénie. L’armée Fédérale Yougoslave engage aussitôt une véritable guerre contre les Croates, au nom du droit des minorités serbes de refuser d’appartenir à une Croatie indépendante. Les principaux combats se déroulent en Slavonie orientale ( siège et destruction de Vukovar par l’armée fédérale), à l’Est et au Sud de Zagreb, en Dalmatie (autour du pont de Maslenica, proche de Zadar), dans la région de Dubrovnik.
+Reconnue par l’Allemagne le 23 décembre 1991 et par les autres membres de la Communauté européenne le 15 janvier suivant, la Croatie est admise à l’ONU en mai 1992. Le mois précédent, des forces de l’ONU avaient pris position dans toutes les zones serbes de Croatie. Les combats, pour l’essentiel, s’interrompent en Croatie (sauf aux abords du pont de Maslenica), mais dès le mois de mars la guerre éclate en Bosnie-Herzégovine. En août 1992, Franco Tudjman est réélu président de la République. En juin 1993, les Serbes de la Krajina, dans un référendum qu ‘ils avaient organisé, réaffirment leur désir d’union avec les autres Serbes.
+Les tensions qui en ont résultées, les serbes de Croatie créant des enclaves en territoire croate et le gouvernement soutenant les bosniaques, ont pris fin avec les accords de DAYTON en 1995 restaurant l’entière souveraineté de l’Etat aux frontières actuelles de la Croatie.
+La Croatie rentre dans l’Union Européenne au 1er juillet 2013.
+
+SPLIT : 
+l'empereur DIOCLETIEN se fit construire près de la capitale de Salona, un palais au bord de l'eau dans lequel il se retira après son abdication et où il vécu jusqu'à sa mort en 313. Au début du VIIème siècle, les barbares ayant détruit Salona, ses habitants se réfugièrent dans l'enceinte du palais impérial, donnant ainsi naissance à la ville de Split. Split suivit le sort des villes autonomes de Dalmatie, c'est-à-dire qu'elle appartint tour à tour à Byzance, à la Hongrie (1102 d'abord, 1358 ensuite), à Venise (de 1420 à 1797) puis aux Français et enfin à l'Autriche. A la fin de la 1ère guerre mondiale, elle fût incorporée à la Yougoslavie.
+Le palais de DIOCLETIEN : c'est un quadrilatère de 216 m. sur 175. Construit comme un camp fortifié romain, il était entouré de seize tours. Quatre entrées y donnaient accès : au Sud, Porta AENEA; au Nord, Porta AUREA; à l'Est, Porta ARGENTEA et à l'Ouest, Porta FERREA. Malgré l'enchevêtrement de ruelles et les centaines de maisons qui ont été aménagées à l'intérieur de son enceinte, les restes qu'il en garde sont assez importants pour en faire un des vestiges les plus précieux de l'Antiquité romaine.
+Donnant sur le quai, on trouve le Cryptoportique, colonnade engagée dans les murs entre les fenêtres des maisons, qui couronnait la façade Sud du palais, dont la partie inférieure baignait dans l'eau. Si l'on emprunte la Porta AENEA percée sur cette façade, en traversant les sous-sols du palais, et notamment le vestibule monumental des appartements impériaux, on arrive au Péristyle, partie la mieux conservée, admirable colonnade à chapiteaux corinthiens.
+A l'Est du Péristyle, un bel escalier à droite duquel se trouve un sphinx égyptien du XIVème siècle avant J.C mène au mausolée de DIOCLETIEN, converti en cathédrale catholique au VIIIème siècle par Jean de Ravenne, évêque de Split. Les portes de bois sont à 2 vantaux, sculptés de 28 scènes de la vie de Jésus, oeuvre d'André Buvina, artiste local du XIIIème siècle.
+An Nord de la place du Péristyle, s'élèvent deux palais de style gothique vénitien : le palais Ivelio et le palais Katalinié (XVème siècle). La rue qui les sépare mène à la Porta AUREA, entrée principale du palais, autrefois flanquée de tours et s'ouvrant sur un jardin public. Près de l'entrée orientale ou Porta ARGENTEA se tient le marché.
+Par la petite rue dite KRALJ SVETI IVANA ULICA, on se rend du Péristyle au temple de Jupiter ou d'Esculape, chapelle palatine de DIOCLETIEN, un des plus beaux monuments antiques que l'on trouve en Europe. Il sert de baptistère. La décoration de l'entrée et de l'intérieur est admirable; on y voit le tombeau de Jean de Ravenne et des fonts baptismaux en marbre, ornés d'un bas-relief représentant probablement un roi croate (XIème siècle).
+La Porta FERREA donne sur la place centrale NARODNI TRG (plainte du promeneur le soir) sur le côté Nord de laquelle se trouve le palais communal, de style gothique, construit en 1433 et qui abrite actuellement le musée ethnographique.
+A proximité de la place se dressent la tour de HRVOJE (XVème siècle) et la statue de MARULIE, poète du XVème siècle, sculptée par Mestrovic (1925). Au Sud se situent les quais TITOVA OBALA (rive de TITO). A l'Ouest, on découvre une fontaine. Tout à côté se trouve le couvent franciscain, dans la petite église duquel on voit les pierres tombales de l'archidiacre Thomas, chroniqueur de Spalato au XIIIème siècle, et de Marko Marulié (1450 - 1524). En prenant la Marmontova Ulica (rue Marmont) dont le nom rappelle l'occupation française et où l'on trouve une bibliothèque française, on passe devant le théâtre et en continuant par la Zrinjsko Frankopanska Ulica, on aboutit au musée archéologique. Ce dernier contient de belles collections d'objets préhistoriques, antiques et médiévaux se rapportant à l'histoire de la Dalmatie.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques : D 4, chapitre 10.8
+- Cartes d'atterrissage : cartes anglaises n° 2712 (porte de Split) et 269 ou carte croate HR47
+   ENC :HR50047E, HR3C0026, HR5C021A
+-  Il existe une très bonne carte de détail de Split éditée par le service hydrographique croate, la carte n° 536.
+
+Cependant, les levés hydrographiques de la base navale (Lora) ne sont pas précis, même sur les cartes ENC croates. La seule carte disponible est jointe à ce guide du port et a été difficilement obtenue par le « Jean de Vienne » (2013) après de nombreuses demandes auprès des autorités croates par l’attaché de défense et uniquement parce que le commandant a menacé de ne pas accoster le jour même si ces données n’étaient pas fournies. Les ENC fournies sur SENIN ne fournissent aucune donnée sur ce port.
+
+CDT BOUAN – Novembre 2024 :
+- La documentation à utiliser est la suivante :
+	- GB 2710 – BG 269
+	- ADLL
+	- NP 47
+
+- La carte de la base navale nous a été transmise par les autorités croates. Les données hydrographiques n’apparaissent sur aucune carte. Aussi bien sur les ENC que sur carte papier.
+
+2.2. Caractéristiques particulières
+L’effet des vents locaux (Bora et Sirocco) se fait particulièrement sentir dans le chenalage (voir description à la fin du paragraphe).
+Approches du large :
+. Canal de SOLTA :
+Se présenter sur l'alignement à 048 du mont RUDINE (218 m.), point culminant de l'île CIOVO, (feu ile Ciovo)(feu Marjan)par la tombée NW de STIPANSKA (île ACCORE). Puis faire route au 022 sur le côté droit de l'île KRKNAS pour éviter d'être déporté par le courant vers le haut fond couvert de 6 mètres d'eau, situé au S.E. de l'île MACAKNAR pratiquement au milieu du canal. Enfin, serrer la côte de SOLTA pour parer la roche MLIN, presque à fleur d'eau, marquée par une balise métallique rouge et noire surmontée d'une sphère ajourée.
+Lorsque souffle la BORA ou le SIROCCO, le passage par le canal de SOLTA est déconseillé. En effet, ce canal est exposé à la BORA dans toute sa violence et le SIROCCO y souffle en travers. Ces vents, outre la mer qu'ils soulèvent, provoquent d'importants remous.
+. Porte de Split (Splitska Vrata) :
+Ce passage entre les îles SOLTA et BRAC offre la route la plus courte et la plus fréquentée par les navires venant du Sud à destination de Split et des ports de la baie de KASTEL.
+Sa largeur minimale, à l'Est du phare de la pointe LIVKA, extrémité S.E de SOLTA, est de 0,4 nq.
+Le courant normal le plus fort et le plus durable est le courant de JUSANT portant au Sud dans l’axe du chenal.
+En venant du Sud, faire route au 56 sur le feu Razanj, puis route au Nord de manière à passer au milieu. Enfin faire route au 009 sur le feu Ouest de la jetée de Lukobran.
+Les amers remarquables sont :
+sur le côté OUEST :
+- le phare de la pointe de LIVKA; tour rouge haute de 10 m.
+sur le côté EST, qui est le plus élevé (80 m.) :
+- le phare de la pointe SPEO; tour carrée haute de 14 m. adossée à une maison;
+- l'îlot SMERDULJA qui porte un pylône blanc lumineux haut de 6 m.
+Décembre 1999 – BOUGAINVILLE : à l’arrivée, le BOUGAINVILLE a emprunté respectivement « Drvenicki kanal » « splitski canal » pour aller dans la « kastelanski zaljev ».
+Le chenalage s’est fait de nuit jusqu’à mi parcours dans le « Splitski canal », à vitesse moyenne de 8 nœuds, par fort vent de NE force 7/8) – bora. Les routes ont été successivement :
+- Route au 065 relèvement constant sur le phare Otocic.Murvica
+- Route au 083 relèvement constant sur le phare Otocic Galera
+- Puis route au 092 relèvement sur l’arrière sur le phare Otocic Murvica
+- Puis route au 045 relèvement constant sur le feu d’entrée vert du port sud de Split.
+Les routes initialement tracées dans la « Kastelanski zaljev » ont été conformes aux instructions nautiques.
+Il a été constaté :
+Difficulté d’identifier le phare Otocic Galera ;
+L’effet  BORA(40 à 50 nds) s’est fait ressentir particulièrement au niveau de l’ile Otok Drevnic Veli phénomène de venturi dans le canal Trogirski zaliv….puis dans la Kastelanski zaliv ;
+Initialement prévu au port nord ; en raison de la bora, le pilote propose de faire route au 057 relèvement constant sur le phare Grmovac au lieu des routes prévues par les instructions nautiques, pour traverser la Kastelanski zaljev. ;
+Finalement en raison de la violence de la bora, il a été décidé de mouiller devant le port sud, le bâtiment a fait demi-tour de l’îlot Hrid Skoljic.
+Par la suite, le bâtiment a accosté au port sud.
+Par bora, le port sud (30 à 35 nds) est plus protégé que le port nord (40 à 50 nds)
+Au départ, le BOUGAINVILLE est passé par la porte de Split sans difficulté particulière. Ce passage est donné par les Croates comme étant sûr quel que soit le vent.
+- Bord Ouest du canal : 10 m. de fonds jusqu'à 0,15 m. du bord.
+- Bord Est du canal : 10 m. de fonds jusqu'à 0,1 m. du bord.
+Décembre 2006 : la Jeanne d’Arc et le Georges Leygues ont empruntés ce passage, de jour, à l’arrivée comme au départ sans rencontrer de difficultés.
+
+Mars 2009 le commandant birot a emprunté « solta kanal » pour aller dans la « kastelanski zaljev ».
+Le chenalage s’est fait de jour, à vitesse moyenne de 11 nœuds, par vent de SE force 3/4) – YUGO. Les routes ont été successivement :
+Franchissement du cannal de solta
+- Route au 063 relèvement constant sur le phare Rt Razanj
+- Route au 023 relèvement constant sur le phare Otocic Mrduja
+Entrée dans kastelenski zaliv
+- Puis route au 318 relèvement constant sur le feu de Rt Marjan
+- Puis route au 091 relèvement constant sur le feu d’entrée de la base naval luka lora au nord de split.
+
+Météo :
+Les vents sont souvent variables en direction et assez faibles. Toutefois, il existe deux types de vent caractéristiques :
+- La BORA, vent violent venant de N.E., froid car descendant des chaînes montagneuses yougoslaves.
+Février 2015 – La Marne a subit un coup de Bora, montant en rafales jusqu’à plus de 60 nd le jour prévu de son appareillage et a du retarder son appareillage d’une journée. D’après le pilote, cela faisait 10 ans que la Bora n’avait pas soufflé aussi violemment.
+
+- Le SIROCCO, soufflant dans l'axe de l'Adriatique, vent chaud en provenance des régions désertiques de l'Afrique du Nord.
+- Le YUGO qui souffle du Sud-Ouest généralement annonciateur de pluie.
+Marées - Courants :
+En période de vives eaux, le marnage atteint 50 cm. Le courant est très irrégulier et dépend du vent.
+- CDT Birot – Avril 2015 :
+
+Le « soltanski kanal » est emprunté à la vitesse de 16 nd pour aller dans la « Kastelanski Zaljev ».
+Route au 049° sur Stipanska, amer visible tardivement.
+Route au 024° sur le centre de l’île Krknjas. Contrairement à ce qui figure sur la carte ENC, cette île ne comporte pas de point remarquable en son centre, il faut privilégier le tombant est.
+Très peu de trafic jusqu’à l’arrivée au point de prise d
+e pilote.
+Pour la route au NW d’entrée dans Kastelanski Zaljev, ne pas naviguer sur l’antenne 43°31.6’N – 016°16.1’ E qui n’est pas un amer remarquable. En revanche, le sommet de la colline 43°31.6’ N – 016°12.5’ E se distingue bien et peut être utilisé comme relèvement constant.
+
+SNA Rubis – novembre 2016 :
+En novembre 2016, les autorités croates ont jugé que le trafic commercial important dans Splitska Vrata présentait des risques pour l’antenne linéaire remorquée. Le « Rubis » est donc entré dans Splitski Kanal par Soltanski Kanal. Hormis une sonde à 6.5m (43°24.5’N 016°08.8’E), ce chenalage ne présente que très peu de dangers. Le trafic y est peu dense et principalement constitué de navires de pêches et de petits caboteurs.
+Les bouées suivantes (présentes sur cellules ENC et sur carte) n’existent plus. :
+43°27.9’N – 016°17.8’E ;
+43°31.3’N – 016°22.8’E.
+
+FREMM Provence-octobre 2022 La Provence a emprunté « solta kanal » pour aller dans la « kastelanski zaljev ».
+Le chenalage s’est fait au lever du jour, à vitesse moyenne de 12 nœuds, sans difficultés.
+
+CMT LYRE Mars 2023: L’appareillage du la BN de Lora a été retardé de 48h en raison d’un fort Bora. Alors que les prévisions météo ne prévoyaient un vent de maximum 20nd avec des rafales à 25 nd pendant quelques heures, 35nd avec des rafales à 50 ont été observés pendant 48h. Les autorités portuaires ont pris la décision de fermer le port. 
+
+2.3. Mouillages extérieurs
+Mouillages extérieurs :
+Les navires mouillent par 40 à 45 mètres d'eau, fond de vase de bonne tenue, entre 0,2 et 0,6 nq. au Sud du brise-lames Est.
+Une attention toute particulière est à porter aux câbles sous-marins (voir carte anglaise n°269).
+Mouillages intérieurs :
+Mouillage interdit dans la partie Sud-est. Mouillage autorisé dans la partie Nord-ouest pour de petits bâtiments (voir cartes yougoslaves n°207 et 21); la carte n° 322 ne serait plus entretenue
+
+2.4. Heure en service
+L'heure en service est l'heure ALFA en hiver et l'heure BRAVO en été. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Pour contacter les pilotes de Split, utiliser le canal 16 VHF puis 12 (ou 23), indicatif « SPLIT PILOT SATION ».
+Le canal pour contacter « split port control » est le canal VHF 9.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+L'emplacement de la batterie de salut est l'enracinement de la jetée OUEST du cap SUSTIPAN. La batterie est constituée de trois petites pièces d'artillerie assez bruyantes. Le salut est rendu très rapidement.
+Juin 2010 Achéron, pas de salut effectué par le bord
+
+3.2. Pilotage
+En octobre 2005, le pilote a embarque a bord du capricorne dans le sud / port sud / 0,5 nq. Le remorqueur mis à notre disposition n'a rejoint le bord que pendant le transit. Le pilote s'est plie sans problème aux besoins du bord, le remorqueur n'agissait que sur ordre du pilote.
+Juin 2010, Achéron : Le pilote a embarqué au sud du port de commerce. Pas de pilote pour l’appareillage.
+Mars 2013, Jean de Vienne : le pilote a été embarqué au sud du port de commerce. Il s’est montré réceptif à l’idée de manœuvre du bord, et avait avec lui une carte montrant les sondes du port militaire. A l’accostage, cette carte était annoncée (par la mission militaire et les croates) comme confidentielle, sans possibilité de la copier. Les moyens ont été pris en flèche mais n’ont pas été utilisés. A l’appareillage, le pilote l’a laissée au bord, ce qui constitue de précieuses données nautiques (carte scannée jointe). Excellent pilotage tout en finesse et en bon dosage des moyens à la sortie du port. 
+Octobre 2013, Capricorne : Le Capricorne a été escorté par un garde côte de la marine Croate juste avant les deux îles de . Prise d’un pilote civil devant le port de commerce, il s’est montré compétent et directif.
+
+
+Carte de relevés du port Luka Lora, transmise par le pilote en mars 2013, au Jean de Vienne.
+
+Avril 2015, CDT Birot :
+
+Accostage : Le pilote embarque dans le sud / port sud / 0,5 nq. Il n’intervient pas dans la manoeuvre. Malgré la demande de lamaneurs faite à la prise de contact, ces derniers ne sont pas présents à l’accostage. En effet, les lamaneurs sont militaires et aucune interaction n’a lieu entre le service de pilotage civil et les marins du port militaire. L’officier de liaison embarquant en même temps que le pilote, il faut donc faire tête sur lui pour s’assurer de la présence des lamaneurs. Le ship et son assistant, présents à l’accostage du bâtiment, sont employés comme lamaneurs malgré eux.
+
+Appareillage : Le pilote civil est très compétent, même s’il s’est présenté sans radio. Les lamaneurs militaires sont appelés par l’officier de liaison. Par trente nœuds de vent, les remorqueurs à propulsion classique sont pilotés avec dextérité pour faire sortir le bâtiment en marche arrière par la passe étroite. Cependant la manœuvre reste plus sûre avec un retournement dans la rade.
+
+SNA Rubis – novembre 2016 :
+Accostage : pilote embarqué à 1nq au sud ouest de la pointe de Cioja, après la manœuvre de remontée manuelle de l’ALR. La pilotine a éprouvé de grandes difficultés à réaliser le transfert du pilote à bord. Le pilote n’applique pas la manœuvre briefée et emploi ses remorqueurs à mauvais escient. Par ailleurs, l’équipe de lamanage, composée de militaires, s’est montrée réactive. 
+Appareillage : pilote différent de celui de l’accostage. Il gère ses remorqueurs calmement et manœuvre sans difficulté. Débarquement à 1nq de la sortie des passes du port militaire compte tenu de l’état de mer dans Splitski Kanal. Le pilote utilise la carte des relevés du port de Luka Lora présentée dans le guide. 
+
+Taape Février 2018 :
+Le Taape a été escorté par un garde côte de la marine Croate depuis Dubrovnik. Accostage : Le pilote embarque dans le sud / port sud / 0,5 nq. Il n’intervient pas dans la manœuvre. Présence de lamaneurs militaires sur le quai.
+	
+
+
+
+
+Octobre 2022 FREMM PROVENCE
+Une Vedette de Police a accompagné la Provence depuis le sud du détroit de SOLTA jusqu’au port de LORA. Le pilote embarque au point de prise de pilote indiqué sur la carte. Pilote et remorqueurs compétents. La Provence s’est présentée dans le port en marche arrière pour un accostage tribord au quai Lora. Le pilote manœuvre ses remorqueurs avec précision (vent variable faible).
+Le détail de la Navres et de la manœuvre est disponible sur WIKIFREMM
+
+Mars 2023 CMT LYRE : Une vedette des gardes côtes croate a accompagné la Lyre depuis le canal de Visky jusqu’au port de Split. Le pilote a embarqué au point de prise pilote sur la carte. Il n’avait visiblement pas eu le bon horaire de prise de pilote alors que ce dernier avait été confirmé aux autorités portuaires 30 minutes avant. Les conditions étant clémentes, aucun moyen n’a été utilisé. Le pilote n’a été d’aucune aide pour cette manœuvre. 
+Lors de l’appareillage, les conditions étant difficiles, le pilote a affirmé ne pouvant être d’aucune utilité. Il ne souhaitait pas utiliser ses moyens car trop peu manœuvrants et trop puissants pour un CMT. Le pilote n’a donc pas été pris pour l’appareillage.
+La Lyre a été accompagnée par une vedette des garde-côtes jusqu’au sud de l’île de Hvar. Un officier de liaison était présent jusqu’au départ des garde-côtes.  
+
+CDT BOUAN Novembre 2024 :
+Le pilote a été pris au niveau de la bouée de prise de pilote. La pilotine n’a pas attendu le « vert présentation » pour se présenter, alors que nous étions en train d’évoluer.
+Lors de notre appareillage, le pilote est arrivé en retard, très bruyant en passerelle n’est pas de très bon conseils. Les remorqueurs n’étaient pas professionnels et leurs manœuvres au niveau de la prise des remorques étaient dangereuses pour le personnel plage avant. Nous avons fourni 2 remorques (PL AV – PL AR) qui ont cassé. Les remorqueurs tiraient alors que nous n’étions même pas largués partout.
+
+3.3. Remorquage
+Les remorqueurs sont amarrés au port Sud. Ils sont assez anciens mais entretenus. Leur puissance varie entre 1000 CV et 1200 CV La propulsion est classique mais sans tuyère. Un remorqueur plus récent de 40 tonnes de traction et de type voith shneider est utilisé lors des manœuvres des grands bâtiments.
+3 remorqueurs sont disponibles dans le vieux port (Gradska Luka) : « Argus », « Rigel » et « Kastor ». Ils sont à propulsion classique, sont très bien entretenus et manœuvrent avec compétence. Ils exécutent fidèlement les ordres du pilote et anticipent sur les demandes en fonction de la position du bâtiment. Ils larguent les remorques rapidement, dès que le pilote en a donné l’ordre, souvent avant que l’ordre de la passerelle ne soit parvenu aux plages.
+2 autres sont mentionnés dans la documentation fournie par MILFRANCE ZAGREB : « Delta » et « Antarès ». Mais ils n’ont pas été vus dans le vieux port.
+ils n’ont pas été vus dans le vieux port.
+Caractéristiques : 
+Argus : 
+Mise en service : 1980 
+Longueur : 29,3 m
+Largeur : 8,3 m
+Tirant d’eau : 3,20 m
+Déplacement : 319 t
+Traction : 14 tonnes au point fixe
+Puissance : 1200 cv
+Rigel, Kastor :
+Mise en service : 1989 
+Dimensions identiques à l’Argus
+Déplacement : 360 t
+Traction : 20 tonnes au point fixe
+Puissance : 1600 cv 
+
+	Remorqueur type voith shneider					 
+de 40 tonnes de traction utilisé 
+par le BCR Marne (février 2015). 
+							  		 
+
+Pilotine									
+
+Mars 2013, Jean de Vienne : Les deux remorqueurs (Argus et Rigel), occupés par l’accostage d’un bâtiment de commerce civil, ont été attendus pendant plus de 30 minutes à l’entrée du port militaire, bâtiment stoppé. Ils se sont par la suite montrés efficaces. Les remorques ont été fournies par le bord.
+Lors de la sortie du port militaire, les remorqueurs se sont montrés très performants, permettant une manœuvre sereine.
+
+Avril 2015, CDT Birot : Les deux remorqueurs (Argus et Rigel), participent à la manœuvre d’appareillage. Avec des conditions de vent difficiles (20 nds établis / 30 nds en rafales), ils se montrent très efficace. Les remorques sont fournies par le bord. Même si ces remorqueurs à propulsion classique manoeuvrent parfaitement pour sortir le bâtiment des passes en marche arrière, il aurait été probablement plus sûr pour le bord d’effectuer le retournement dans la darse. 
+
+		
+
+                       Remorqueur AR à remonter le cul                                    Remorqueur AV tracté en travers
+
+SNA Rubis – novembre 2016 : Les deux remorqueurs (Argus et Rigel) était présents aux manœuvres d’accostage et d’appareillage. Ils respectent les ordres du pilote mais ont parfois tendance à avoir une action (aussière tendue), quand ça ne leur est pas demandé. Ils fournissent les remorques qui sont tournées sur les bittes du bord (œil sur le remorqueur, longueur réglée par le bord). 
+
+3.4. Conditions d'accostage
+Lorsque la Bora souffle, le vent s’accélère dans Sjeverna Luka pouvant rendre impossible les manœuvres dans le port Nord, sans toutefois soulever une mer forte. Une Bora de 35 nœuds devant le port Sud peut signifier des rafales à 60 nœuds au niveau du port Nord.
+Octobre 2005, le capricorne a accoste au port nord (base navale croate) par des conditions très difficiles (50 nds de vent de N.E qui s'est levé brutalement et de manière  imprévisible en 40 mn: le boura). Le remorqueur, doté d'une propulsion classique, avait été mis en attente sous le vent et n'a évolué que sous les ordres du pilote. Au final le capricorne s'est accoste en arrière du poste prévu car l'axe du quai était plus proche du lit du vent ce qui a permis la manoeuvre effectuée sans l'aide du remorqueur. Le quai est bien défendu et les bollards régulièrement espacés (environ 25 m). Ce quai en forme de digue n'offre aucune protection vis a vis du boura mais en revanche casse la mer qui peut déferler par dessus la digue au delà de 40 nds de vent. Ce quai est en  mesure d'accueillir des bâtiments de type frégate (2 frégates allemandes à couple dont la Sachsen)
+Décembre 2006 – GEAOM : La Jeanne d’Arc a accosté au poste 27 de la jetée sud est (Lukobran). Compte tenu de la longueur du bâtiment et de l’espace de manœuvre nécessaire pour les ferries appareillant ou accostant au poste 26, le pilote a fait accoster le bâtiment à environ 30 mètres du décrochement des quais 26/27. La poupe du PH dépassait de 45 mètres sur le poste 28.
+En mars 2009, l’aviso commandant Birot s’est accosté babord à quai au port militaire de Lora. Manœuvre d’accostage et d’appareillage sans difficulté notable. La manœuvre d’appareillage s’est effectuée avec les remorqueurs pris en flèche. Le pilote a été très compétent et dirigeait correctement les moyens dans la phase de retournement.  
+
+SNA Rubis – novembre 2016 : Accosté bâbord à couple du bâtiment support (RCVS « Bison ») compte tenu de la taille insuffisante des Yokohamas mises à disposition par le port. 
+
+SNA Rubis à couple du RCVS Bison au poste n°3.
+Taape Février 2018 :
+Le Taape était accosté tribord à quai au même positionnement que le Rubis en 2016. Manœuvre par fort « Bora » (NE ~30 nd) à l’accostage comme à l’appareillage.
+
+3.5. Amarrage
+Les postes à quai sont les suivants :
+- môle PROLETERSKI BRIGADA (port Sud côté NE) : longueur 160 m au Sud, dont 120 m avec 7 à 9 m de profondeur. Poste 8 à 11
+- môle DUJE (port Sud côté Est) : longueur 200 m au Nord, 160 m au Sud avec une profondeur de 6 à 9 m. Poste 18 à 20.
+- quai LUKOBRAN (port Sud, jetée Sud) : il est divisé en 3 parties, en escalier d'Ouest en Est
+133 m pour les chalutiers équipé de défenses en caoutchouc espacées d’environ 25 m. et de bollards tous les 20 à 25m. Le fond est de 10 mètres sur toute la longueur.
+170 m d'une profondeur de 8 à 10 m. avec 2 blocs de pierre, l'un à 8 m au Nord du quai et  à 13 m de décrochement Ouest, recouvert de 5,5 m d'eau, l’autre à 5 m. au Nord du quai et à 30 m. du décrochement, recouvert de 6 m. d'eau;
+100 m pour les ferries.
+poste 18. Le quai est très bien défendu par des défenses type 'roues de camions' disposées tous les 25 mètres. A chaque défense correspond un bollard. Le quai est bas et les bollards susceptibles d’appuyer sur la coque si l’on prend trop de pointe.
+Le tableau arrière était au niveau du bout du quai (des ferries s'accostent à l'autre extrémité du quai).
+Poste 7 du quai BAZEN VRANJIC (port Sud) (poste RoRo), dans le port de commerce. Le quai est protégé par des défenses faites de pneus espacés de 20 mètres et placés sous les bittes d'amarrage.
+Décembre 2006 – Jeanne d’Arc : Poste 27 du quai Lukobran . Le quai est en bon état et bien défendu par des défenses cylindriques horizontales composées de pneus.
+Mars 2009 : L’aviso Commandant Birot s’est accosté dans le port militaire. Le quai est en bon état mais n’est pas toujours très bien défendu (les défenses sont des pneus superposés plus ou moins abîmés). 
+Juillet 2010 : L’Orion s’est accosté dans le port militaire de Lora sur deux quai différents (voir fiche manœuvre)
+Mars 2013, Jean de Vienne : bâtiment accosté bâbord à quai dans le port militaire, quai n°2 (jetée NW). Quai défendu par deux Yokohamas demandées à la mission militaire, en plus des défenses faites de pneus superposés tous les dix mètres environ. Pas de difficultés rencontrées lors de l’accostage. 
+Février 2015, la Marne a accosté avec le SNMG2 (6 autres bâtiments) dans le port militaire, bâbord à couple d’un bâtiment américain. Par la suite la Marne a accueilli sur son tribord le bâtiment canadien, au premier poste de la jetée nord ouest. Les autres bâtiments étant sur la même jetée au fond du port militaire à couple deux par deux. Des grandes barges ont été placées pour accueillir les bâtiments contre le quai. Le port avait prévu deux Yokohama entre chaque bâtiment à couple. En cas d’accostage dans ce port et sans la présence de pontons flottants, il est indispensable de disposer au moins de deux défenses type yokohama pour se tenir écarté des hauts fonds le long du quai.
+Compte tenu de l’étroitesse des passes (80mètres), il est indispensable de bien vérifier les conditions météorologiques prévues lors de l’appareillage afin d’éviter de se faire piéger dans ce port ou de bonnes conditions météorologiques sont indispensables pour effectuer les manœuvres de rentrée et de sortie.
+Avril 2015, CDT Birot : bâtiment accosté bâbord à quai dans le port militaire, quai n°2 (jetée NW). Mise en place des trois défenses Gibraltar du bord avant l’accostage. Coupée disposée plage AR. 
+Compte tenu de l’étroitesse des passes (80mètres), il est indispensable de bien vérifier les conditions météorologiques prévues lors de l’appareillage afin d’éviter de se faire piéger dans ce port où de bonnes conditions météorologiques sont indispensables pour effectuer les manœuvres d’entrée et de sortie.
+
+Octobre 2022, FREMM Provence A : il est à signaler que le quai Lora est très étroit (environ 5,50 mètres de largeur), ce qui n'a pas permis d’utiliser la coupée du bâtiment ou une coupéeindustrielle depuis la plate-forme hélicoptères. Il a ainsi fallu mettre en place une petite coupée depuis une porte de bordée afin d’assurer la circulation du personnel. Une piste pour un bâtiment de 1er rang pourrait être de demander un ras-débordoir pour s’éloigner du quai.
+3.6. Equipement des postes d'amarrage
+- Branchement téléphonique possible (Pluton disposant d’une seule ligne commune avec un bâtiment de la marine Slovène).
+
+En 2010, l’Orion a disposé de 2 lignes téléphoniques (1 pour le CDT ; 1 pour le bord)
+- Tableau électrique neuf sur le quai (Aucun raccordement n’y a été effectué – Utilisation du DA).
+- Eau douce sur le quai avec compteur (raccord OTAN). 
+Taape Février 2018 :
+Quai correctement défendu par des défenses dont l’état est moyen espacées régulièrement tous les ~20m. Idem pour les bollards.
+
+3.7. Escales de SNA
+SNA Rubis – novembre 2016 :
+Port fournissant des prestations logistiques très convenables. 
+La quasi-intégralité des besoins a été honorée. 
+Le Rubis a été escorté par un patrouilleur de type Mima des gardes côtes croate qui s’est montré très réactif.
+La remontée de l’ALR ne pose pas de difficulté. Une zone préférentielle a été proposée et acceptée par les autorités croates :
+43°28.5’N 016°21.4’E ;
+43°28.5’N 016°22.8’E ;
+43°27.5’N 016°22.8’E ;
+43°27.5’N 016°21.4’E.
+Cette zone est bien dégagée du trafic commercial et reste favorable aux manœuvres d’antenne même par vent fort.
+Seul un semi-rigide armé par des plongeurs de la marine croate était présent à l’occasion de la manœuvre de mise à l’eau. Celle-ci a donc été conduite avec le RCVS Bison et l’embarcation croate a été utilisée en sécurité en cas d’homme à la mer.
+
+Semi-rigide croate
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port : c'est un fonctionnaire civil qui ne dépend pas de l'état-major de la marine. Ses services se tiennent à la Capitainerie du port.
+Tél. : 48488
+
+4.2. Circulation du personnel
+SNA Rubis – novembre 2016 : La carte d’identité « Rubis » faisait office de pièce d’identité. Les contrôles étaient réalisés par des marins croates à la fois à l’entrée de la base et à l’entrée du quai. Le bord n’a pas fourni de factionnaire à ces endroits. Les mouvements des véhicules attribués au bord lors de l’escale n’ont posé aucun souci. 
+
+4.3. Horaire des permissionnaires
+Pas de restriction imposée par les autorités.
+
+4.4. Tenue des permissionnaires
+Généralement, tenue 22 pour tout le personnel jusqu’au grade de Maître inclus le premier jour jusqu’à 18h00. Aucune demande, de quelque ordre que ce soit, de la part de la municipalité ou des autorités militaires.
+CDT BIROT -Mars 2009 : Tous les permissionnaires étaient en tenue civile.
+ACHERON juin 2010 : tenue civile toute la durée de l’escale
+ORION – juillet 2010 : Tous les permissionnaires étaient en tenue civile. Le port du short ou  bermuda est interdit pour les hommes dans la base navale.
+JEAN DE VIENNE – mars 2013 : Tous les permissionnaires étaient en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille demandée.
+
+4.6. Consignes locales
+Pas de consigne particulière dans le port civil.
+
+ORION – juillet 2010 : Les permissionnaires étaient tenus de respecter un chemin établi par les autorités locales pour sortir de la base navale.
+
+4.7. Incendie
+Pompiers : tel. 93
+Port Sud : Sur chaque quai du port civil, il y a une cabine fermée par une porte vitrée sur laquelle il est inscrit  "OPREMA ZA GAZENSE POZANA". Dans cette cabine, on trouve des casques de pompiers, des lances et des manches à incendie, et des extincteurs. S'y trouve également une bouche à incendie.
+Il y a dans le port une permanence marins-pompiers et en ville une permanence incendie. Tous les remorqueurs sont équipés de canons à eau. Les marins pompiers disposent de deux vedettes incendie.
+Le port Nord n’est pas équipé en moyens de lutte incendie.
+
+4.8. Douane – Police
+Milice : tél. 92
+N° police militaire : 354904
+
+4.9. Autorisations diverses
+Aucune restriction de plongée ou de mise à l’eau de la drome dans le port militaire une fois l’accord donné par l’officier de liaison.
+Mars 2013, Jean de Vienne : Plongée autorisée avec plongeurs militaires Croates uniquement. Toutes plongées calées le jour de l’arrivée. Une plongée réalisée à l’extérieur du port en coopération avec les Croates (embarcation Croate).
+Octobre 2013, Capricorne : Plongée autorisée sans accompagnateur local mais seulement sous la coque. Possibilité de mettre une embarcation à l'eau pour la sécurité. Malgré la demande il n’a pas été possible d’effectuer de plongée éloignée du Capricorne.
+Février 2015, la Marne n’a pas pu effectuer de plongée car les plongeurs croates étaient indisponibles durant le weekend.
+Avril 2015, BIROT : Plongée autorisée avec plongeurs militaires croates uniquement. Toutes plongées calées le jour de l’arrivée. Visi 5m, eau propre, fond de 13 à 16m.
+
+SNA Rubis – novembre 2016 : plongées autorisées en prévenant au préalable l’officier de liaison. Possibilité de regonfler les blocs en HO en semaine gratuitement.
+
+Octobre 2022, FREMM Provence : plongée sous coque autorisée avec plongeurs militaires Croates. 11 mètres de hauteur d’eau au niveau du quai nord.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassadeur de France à ZAGREB : Mme Michèle Boccoz
+- Ambassade de France à ZAGREB :
+Schosserove Stube 5
+10000 Zagreb
+Croatie
+(  : (00 385) 1 1 45 57 769
+Fax :(00 385) 1 45 57 765
+b) Militaire
+Octobre 2022, FREMM Provence :
+PERSONNELS DE LA MISSION DE DEFENSE
+LCL Amar Ouali - Attaché de défense :	Tél. :  +385 1 489 3639
+Mobile :  +385 98 45 6264 
+Mail : amar.ouali@diplomatie.gouv.fr
+
+ADC Yan Kreitzer - Assistant attaché de défense :	Tel : +385 148 936 09
+Mobile : +385 953 542 296
+yan.kreitzer@diplomatie.gouv.fr
+mdd.zagreb-amba@diplomatie.gouv.fr 
+
+c) Personnalités françaises diverses
+- Association franco - yougoslave dirigée par le chargé des relations publiques de la municipalité de SPLIT, M. Stéphane LAPENDA.
+- L’Alliance Française est présidée par : Monsieur DENEGRI, chargé du protocole à la Mairie de Split. francophone, monsieur DENEGRI est, par sa culture et sa connaissance des problèmes des Balkans, une personnalité très intéressante à rencontrer.
+
+5.2. Autorités locales
+- Maire de SPLIT : M. Kerum
+- Vice-Amiral d'Escadre, chef d'état-major de la marine croate : VA KARDUM ;
+- Préfet de région ("Jupan") : M. Ante Sanader.
+- Directeur du port : M. FRANICEVIC
+
+5.3. Visites
+Jeanne d’Arc - Décembre 2006.
+Le commandant du GEAOM a rendu une visite officielle dès l’accostage :
+au chef d’état major de la marine de guerre Croate : VAE KARDUM
+A l’adjoint du préfet de région : M. JOUPAN
+Au maire de Split : M. PULJIC
+Une réception à bord de la Jeanne d’Arc a rassemblé 340 invités, parmi lesquels de nombreuses personnalités croates, civils et militaires, ainsi que des représentants diplomatiques et militaires étrangers, notamment l’ambassadeur de Roumanie et la première conseillère de Belgique.
+Le 16 Décembre, un déjeuner officiel offert par l’ambassadeur a rassemblé le ministre de la défense, M. RONCEVIC, le VAE KARDUM (CEMM), les commandants du GEAOM, ainsi que quelques autorités croates et des ressortissants français.
+Mars 2013 Jean de Vienne, le commandant a rendu visite (le troisième jour de l’escale) au commandant de la flottille de la marine croate. Un coquetèle avec 159 invités a été organisé le premier jour de l’escale sur la plate-forme hélicoptère ; ce dernier a été présidé par Mme Michèle Boccoz, Ambassadeur de France en Croatie. A noter, la présence du ministre de l’intérieur croate M. Ranko Ostojic.
+Octobre 2013 Capricorne, Un coquetel a été organisé avec 50 invités, dont : Mme Clélia Chevrier première conseillère auprès de l’ambassade de France à Zagreb et le commodore Pedrag STIPANOVIC adjoint au commandant de la marine croate. Organisation et mise en place d’une tente par l’attacher de défense.
+Taape Février 2018 :
+Visite officielle au maire de Split et au chef de la « Flotte » croate (équivalent ALFAN).
+Octobre 2022, FREMM Provence :
+Le 26 octobre jour d’accostage, le commandant a rendu une visite de courtoisie au Komodor Damir Dojkic, major-général de la marine croate à son quartier-général.
+Un mange-debout a ensuite été organisé à bord de la FREMM Provence avec la réception de Madame le Premier conseiller de l’Ambassade de France, Madame Lilas Bernheim, et du Komodor Damir Dojkic, accompagné d’un groupe d’officiers d’Etat-major, ainsi que des personnalités de l’Alliance française de Split.
+Trois officiers croates ont par ailleurs embarqué à bord durant l’exercice du 31 octobre, tandis que deux marins français embarquaient sur les patrouilleurs croates.
+MARS 2023 CMT Lyre : 
+Le jour de l’accostage, une visite de courtoisie a été organisée dans les bureaux de l’état-major de la marine croate (situé dans la base navale). Le Commandant ainsi qu’un officier de la Lyre ont été accueillis par le second de l’état-major de guerre des mines croates, le second des plongeurs démineurs croate ainsi qu’un plongeur démineur. Ces officiers ont ensuite été reçu à bord de la Lyre pour un repas officiel. 
+Un officier de liaison a embarqué lors de l’appareillage jusqu’à la fin des navigations en eaux resserrées.  
+
+5.4. Presse et information
+Février 2001 :
+- interview du commandant à quai par des journalistes militaires croates de l’hebdomadaire « obrana » (défense)
+- couverture du PASSEX (effectué après l’appareillage) par ces mêmes journalistes. Leur sujet était orienté sur le travail de l'équipage et la prise de photos de personnel en situation.
+Décembre 2006 : Excellente couverture médiatique grâce à la forte implication de l’attaché de presse de l’ambassade . Conférence de presse qui a réuni 26 journalistes . 6 journalistes ont assurés la couverture médiatique de la venue à bord du ministre de la défense.Un reportage télévisé a également été diffusé à trois reprises sur la chaîne nationale.
+Octobre 2022, FREMM Provence :
+
+une interview du commandant par une chaîne de télévision nationale (NOVA TV) a été conduite à bord, sans difficulté particulière.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Le KUNA. 1 KUNA = 0.132 euros en mars 2015
+Les coupures les plus courantes sont les billets de 500,100, 50, 20, 10
+L’euro est accepté par les commerces et les restaurants
+La monnaie est l’euro depuis janvier 2023.
+
+6.2. Postes – Courrier
+Poste croate : le bureau de poste est ouvert sans interruption de 7h00 à 20h00. La poste a une annexe pour les communications téléphoniques ouverte 24h/24.
+Les communications avec la France sont fiables et bonnes (environ 3,50 kn/min).
+La prise en charge des dépêches courrier départ et arrivée a été entièrement prise en charge par l'AD Zagreb. 
+De nombreux kiosques à journaux dans le centre ville permettent de pouvoir acheter des timbres locaux facilement.
+
+6.3. Téléphone
+Décembre 1999 : le BOUGAINVILLE a reçu deux lignes téléphoniques internationales, l’une entrante et sortante, et l’autre entrante uniquement. Pour obtenir la France, il faut composer le préfixe 00 33 suivi du numéro à 9 chiffres.
+Pour obtenir SPLIT de la France, il faut composer le 00 385 21 suivi des 6 chiffres.
+Téléphones portables : deux réseaux GSM de bonne qualité.
+Présence de nombreuses cabines téléphoniques en ville ; possibilité d’acheter des cartes téléphoniques d’une valeur de 100 unités à la poste.
+
+Mars 2009 : Ont été fourni au CDT Birot :
+- 1 TELEPHONE PORTABLE AVEC CARTE PREPAYEE.
+- 2 LIGNES FIXES AVEC ACCES AU RESEAU TELECOM NATIONAL.
+- 2 LIGNES FIXES MILITAIRES AVEC ACCES RESTREINT A LA BASE NAVALE (PC
+  OPS ET PORTE PRINCIPALE).
+
+Juin 2010 / ACHERON : 2 lignes fixes dont une internationale.
+
+6.4. Transports locaux
+Transport en commun :
+La ville de Split possède un réseau d'autobus de 12 lignes. La fréquence de passage est d'environ 10 mn entre 5h00 et 23h00. De nuit, les bus sont plus rares.
+Ce moyen de transport est très utilisé et bon marché, mais peu confortable. Il n'y a pas de plan aux arrêts des bus, ce qui les rend inutilisables pour le néophyte.
+A partir du port Nord, il existe deux lignes, la 9 et la 14, pour se rendre dans le centre ville. L’arrêt  de bus se trouve à 500 m de l’entrée du port.
+CDT BIROT - La ligne 3 était utilisé pour se rendre en ville , confortable au prix de 10 Kn
+Pour les plus longs trajets, la gare routière se trouve à l’est de Gradska Luka. Le trajet (par la route côtière, en attendant la construction de l’autoroute) jusqu’à Dubrovnik dure environ 6 heures, contre 4 en voiture. A noter qu’il faut obligatoirement passer en Bosnie, ce qui ne pose pas de problème pour les ressortissants européens.
+
+Taxis :
+Les taxis pratiquent des tarifs semblables aux tarifs français. Ils sont essentiellement disponibles près du centre ville et du marché. Ils sont quasiment absents du port Nord. tél. 343962.
+Voiture de location :
+Location de voitures par l’intermédiaire de l’agence ITR RENT A CAR (présente à l’arrivée des bâtiments).
+Pour louer un véhicule, il faut avoir 23 ans et 3 ans de permis de conduire. La société se charge de l’édition d’un laisser passer dans le port militaire. Le mieux, pour éviter d’attendre est de leur téléphoner 24 heures avant et de réserver la voiture.
+
+Il faut porter une attention toute particulière aux signalisations indiquant une interdiction de stationner. En effet, la fourrière (TURSKA KULA) est extrêmement rapide et efficace. La somme demandée pour la récupération du véhicule est de 250 Kunas. Il faut également faire attention à l’alcool au volant. Les contrôles de police sont fréquents surtout aux abords des discothèques.
+Agence de location :
+ITR RENT A CAR
+HR-21000 SPLIT
+( :385(0)21343070
+portable: 099426887
+Mars 2013, Jean de Vienne : location de véhicule par la société DOLLAR THRIFTY, recommandée par le shipchandler. Véhicule fourni directement à la porte de la base navale de Lora (puis nécessité de ramener l’agent). Accès à la base autorisé sans demande particulière. Agence de location située en centre ville :
+DOLLAR THRIFTY Car Rental
+Trumbiceva obala 17.
+HR-21000 SPLIT
++ 385 (0)21 399 000
+
+Octobre 2022, FREMM Provence A :
+Il y a une grande présence de taxis en ville, et l’application UBER fonctionne de manière rapide et peu onéreuse.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le port de Split ne peut délivrer de gazole Marine .
+Mars 2009 – CDT BIROT : suite à l’impossibilité pour le fournisseur de garantir la qualité du gazole (point éclair non garanti), le bord a annulé sa commande.
+Mars 2013, Jean de Vienne : pas de combustible demandé.
+Octobre 2022, FREMM Provence A : pas de combustible demandé.
+Mars 2023 : La Lyre a pu ravitailler à quai par camion sans soucis.
+
+7.2. Eau
+Mars 2009 : Ravitaillement par le quai avec des raccords OTAN à oreilles et installation d’un compteur par le port. La pression est faible, le bord est resté sur hydrophore. La qualité de l’eau est bonne. 
+Aucune difficulté pour l’approvisionnement  en eau sur le quai du port sud. Les raccords  sont du type DN 40 à vis. La pression est de 6 bars. Au port nord, approvisionnement  par raccord OTAN,  pas de compteur, pression d'environ 2,5 bars.
+Juin 2010 : Achéron : branchement sur le quai avec compteur (un peu optimiste).
+Mars 2013, Jean de Vienne : branchement sur le quai avec compteur. Problème de turbidité de l’eau délivrée dans la base navale : les analyses faites par le bord révèlent une eau trouble mais par ailleurs satisfaisante (analyses bactériologiques réalisées par les autorités militaires sur le quai, peu avant notre arrivée). L’eau n’a pas été utilisée pour l’alimentation.
+Octobre 2013, Capricorne : Eau douce. Compteur sur le quai avec raccord OTAN et manche fournie par le port également en raccord OTAN. Il n’a pas été possible d’alimenter directement le bord car la pression était trop faible (0.4 bar). Pour les Eaux noire : Vidange quotidienne par camion à 10 h, très ponctuel.
+Février 2015, Marne : Compteur sur le quai avec raccord OTAN. Pas d’embarquement d’eau douce en raison de la turbidité trop élevée (>10).
+SNA Rubis – novembre 2016 : Raccordement en eau douce sur le quai. Compteur sur le quai avec raccord OTAN. La qualité de l’eau n’était pas satisfaisante lors du raccordement – turbidité élevée – probablement dû à la position du poste en bout de quai. Suite à de multiples rinçages, les analyses d’eau se sont révélées conformes avec un taux de chlore faible.
+Fourniture de deux cuves d’un mètre cube d’eau déminéralisée de qualité contrôlée conforme (465 kOhm.cm ; 0,02 mg/L de chlore) par le chimiste du bord mais sans pompe de transfert. L’embarquement d’eau technique à bord n’a donc pas été possible.
+Octobre 2022, FREMM Provence A : raccordement au quai sans compteur. La turbidité au premier échantillon était non conforme, mais après avoir fait purger la buse sur le quai quelques instants, le deuxième échantillon a été conforme. Analyses conformes avec un taux de chlore faible.
+
+7.3. Electricité
+Juin 2010 : Achéron : branchement sur le quai, 120 A.
+Mars 2013, Jean de Vienne, accosté bâbord au quai n°2, port militaire de Luka Lora : pas de raccordement électrique demandé. Eclairage correct du quai par lampadaires.
+Octobre 2013, Capricorne : Mise en place d’un groupe électrogène sur le quai dans le port militaire de Luka Lora.
+
+SNA Rubis – novembre 2016 : Deux groupes électrogènes 440V/60Hz (un normal de 550 KVA et un secours de 325 KVA) sont mis à disposition du bord dès l’accostage. Le SNA est raccordé au GE via une armoire électrique. Celle-ci permet la sélection du GE et le démarrage automatique du GE de secours en cas de défaut du GE normal. Cette sécurité a été testée avant la prise de la M1. Les câbles de raccordement des GE au bord ne sont pas fournis par la société fournissant les GE ce qui nécessite l’emport des deux jeux de trois câbles d’escale cosses/Hazemeyer ainsi que de la masse de type cosses/cosses. Le couplage sur ces GE est interdit par la société fournissant les GE ce qui empêche la prise de la configuration M2. La reprise des dépenses batterie pendant l’escale n’est donc pas possible et la mise bas les feux ainsi que la divergence et l’allumage ont été réalisés avec le SP alimenté par les GCF et Db1 et 2 ouverts. Le ravitaillement en GO des GE est effectué tous les matins par la société fournissant les GE. La consommation estimée est de 80 litres de GO par heure. L’alimentation électrique n’a souffert d’aucune coupure durant les six jours d’escale.
+
+Diesel de quai et diesel de quai de secours
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Fournisseur : ADRIA DUBROVNIK D.O.O.
+Obala Pape Ivana Pavla II 1
+20000 DUBROVNIK
+Tél : +38520419059
+Tous les produits sont d’excellente qualité, les prix très intéressants. Les températures des produits frais et surgelées livrés montrent que la chaîne du froid est bien respectée.
+Les horaires de livraison sont respectés. 
+Les factures peuvent être réglées en Kunas.
+Mars 2009 : Livraisons auprès du ship de Tankerkomerc, Ivan Reic. Bonne qualité des produits mais les prix sont un peu excessifs. Le ship a fait preuve d’une très faible disponibilité et n’était pas joignable par téléphone. A déconseiller.
+TANKERKOMERC d.d
+BRANCH OFFICE SPLIT
+KOPILICA 62
+21000 SPLIT
+Tel:+00 385 (0)21 / 338 – 337
+	           021 / 339 – 079
+Fax:+00 385 (0)21 / 339 – 080
+E-mail:
+ivan.reic@tankerkomerc.hr
+WWW:
+www.tankerkomerc.hr
+Juillet 2010 :
+La société ADRIA DUBROVNIK a semble-t-il fermé (information de l’agent maritime).
+Approvisionnement auprès de la société AMEC, M. Domagoj PETAK (envoyé par l’agent maritime). 
+Livraison de congelés douteux, sans traçabilité et congelés artisanalement. Pas de camion frigorifique. Peu de réactivité. Par ailleurs, malgré l’annulation avec 24h de délai d’une commande de produits congelés due à une avarie sur la frigo-vivres négative, le ship a exigé le paiement des produits concernés (mais ne l’a pas obtenu du bord). A déconseiller. 
+
+SNA Rubis – novembre 2016 : Prestations convenables de la part du shipchandler. Sa maitrise de l’anglais, perfectible, ne facilite pas les contacts. Certains produits livrés ne répondent pas à la demande formulée.
+
+7.5. Fournitures diverses
+- En semaine : la plupart des magasins sont ouverts de 8h00 à 12h00 et de 17h00 à 19h00 et les magasins d’alimentation toute la journée de 8h00 à 19h00,
+- Le samedi : la plupart des magasins sont ouverts de 8h00 à 14h00 et les magasins d’alimentation toute la journée de 8h00 à 19h00. De nombreux grands magasins sont situés en banlieue. 
+Le PRIMIA (grande surface en centre ville) est ouvert tous les jours (sauf le dimanche) de 9h00 à 20h00.
+* Eau usées :
+Mars 2009 : vidange des caisses à eaux usées par camion tous les jours en milieu d ‘après midi. Refoulement des pompes du bord et mise en place de la manche dans la cuve par la trappe d’accès supérieure.  
+La vidange des caisses à eaux usées se fait chaque matin, la manche du bord refoulant dans un camion-citerne. En 2006 la Jeanne d’Arc a vidangé ses eaux usées tous les 2 jours par barge.
+Le contrat est passé avec le shipchandler à l’arrivée à quai.
+Mars 2009 : Le bord a fait appel a l’agent maritime (Monsieur Benevoli de l’agence JADROGENT) pour une intervention sur un photocopieur et pour l’achat de pièces pour l’EDO. Malgré plusieurs relances l’agent n’a pas été en mesure de fournir de facture avant notre appareillage.
+Concessionnaire VOLVO-PENTA à SPLIT :
+Sté MATADURA / matadura1@inet.hr / tel : +385 (0)21 398 561
+
+REPARATIONS
+Il existe un chantier naval à proximité du port Nord. Ce dernier s’occupe aussi bien de construction de bâtiments civils que militaires.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Split est une ville européenne moderne, propre et apparemment bien équipée.
+Elle a été très peu touchée par la guerre.
+Les infrastructures médicales semblent globalement intactes.
+
+9.2. Règlement de santé
+Pas de contrôle sanitaire effectué. Les règlements en vigueur ne présentent pas de différence avec les règlements internationaux.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Urgences médicales (régulation téléphonique) : 112
+Ambulance militaire (à l’entrée du port militaire, de 7h à 18h) :  00385 21 354 317
+Ambulance civile : 194
+
+9.4. Hôpitaux et formalités d'admission
+La liste des hôpitaux est la suivante :
+- klinicka bolnica krizine:
+Soltanska 1, Split
+00385 21 557 111
+Cet hôpital possède un centre de médecine hyperbare au sein de l’institut de médecine navale pour le traitement éventuel d’un accident de plongée (tel : 00385 21 354 511 ou 00385 21 381 702
+ ou 00385 21 353 739)
+
+- klinicka bolnica Firule
+Spinciceva 1, Split
+00385 21 556 111
+
+9.5. Drogue
+Pas d’information.
+DISTRACTIONS
+
+10.1. Sport
+Les Croates acceptent des rencontres sportives pour les disciplines qu'ils pratiquent, c'est-à-dire exclusivement le football et le basket-ball.
+Les délais d'organisation sont longs (48h00).
+Le tennis peut se pratiquer dans les grands hôtels (hôtel LAV) et au club de tennis de Split, à condition de s'y faire introduire.
+Février 2001 : le CDT BIROT a participé à une rencontre de football avec la Marine croate en présence de journalistes.
+Décembre 2006 : lors de l’escale du GEAOM, six officiers élèves ont participé aux régates de Noël qui se sont déroulées sur deux jours. Ces régates étaient organisées par la marine croate.
+Mars 2009 : « Commandant BIROT » - Les marins du commandant Birot ont participé à une rencontre de football avec la Marine croate. 
+ORION – juillet 2010 : 2 places offertes pour assister au tournoi de la Coupe Davis (Croatie -Serbie).
+Mars 2013 –  Utilisation des terrains de sports de la base navale interdite par les Croates. Parc arboré à l’ouest de la base navale, interdit aux voitures et bien aménagé pour la pratique de la course à pied. Piscine à proximité de l’aubette de la base navale, ouverte au public de 11h00 à 13h00 et de 17h30 à 19h00 en semaine (bonnet de bain obligatoire). 
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+Décembre 2006 :
+  Visite avec des membres de l’OSCE (organisation pour la sécurité et la coopération européenne)   d’un village serbe évacué en 1995 pendant l’opération « Tempête » et dont seulement quelques maisons ont été reconstruites. 
+Excursion dans l’arrière-pays de Split du côté de la ville de Knin avec les représentants locaux du haut commissariat aux réfugiés des Nations Unies (UNHCR). 
+Mars 2009 – « Commandant BIROT » - Excursion avec l’agence Jadroagent (présente à l’accostage). Visite des grottes de Krka ‘située dans le plus grand parc national du pays) et de Sibenik. Cette agence est bien rodée et s’adapte très rapidement aux demandes. Les prix reste élevés.
+Mars 2013 : « Jean de Vienne » Excursion avec l’agence Jadroagent (split@jadroagent.hr). 3 excursions ont été organisées (Krka et Sibenik, Parc de Plitvice, Split Salona et Trogir). Les excursions sont assez chères mais les prestations sont bonnes, seule l’excursion à Plitvice n’a pu se dérouler de manière nominale suite aux mauvaises conditions météorologiques mais l’agence à diminué le coût des excursions pour compenser. Les guides sont francophones et les restaurants proposés de qualité. Plitvice est situé à plus de trois heures de bus de Split, le trajet est donc plus long qu’annoncé, d’autant plus que toute l’excursion ne peut être réalisée à cause de la neige (éviter la saison hivernale).
+
+10.4. Spectacles
+Discothèques : 
+Le METROPOLIS (Matice hrvatske), MASTER'S (Osjecka bb), LE VANILLA (à côté du stade de football : 30 minutes à pied du port des ferries). Cette discothèque est fréquentée par les étudiants. 
+Le HOLLYWOOD (Poljudsko Setaliste 5).
+LE HEMINGWAY (10 minutes à pied du stade de football). Cette discothèque organise des défilées de mode.
+Juin 2010 : Il semble que cette discothèque soit passé de mode, très peu de monde
+Evénements :
+Mars 2009 – COMMANDANT BIROT – Sur le port de Split était organisé le « Boat show ». Présence de grands voiliers et de yachts avec possibilité de les visiter. 
+10.5. Hôtels Restaurants
+Hôtels :
+- Hôtel MARJAN :
+Adresse : Obala Kneza Branimira 8
+ 342866
+- Hôtel Bellevue
+Adresse :Bana J.Jolacica 2
+ 341675
+- Hôtel SPLIT
+Adresse :Put Trstenika 15
+ 303111
+- Hôtel PARK
+Adresse :Hatzeov perivoj 3
+  515411
+- Hôtel Central
+Adresse :Nantrg 1
+ 48242
+
+- Hôtel CONSUL
+Adresse : Trscanska 34
+- Hôtel SLAVIJA
+Adresse : Buvinova 2 
+
+Les hôtels sont classés par catégorie (A à C). Pour une chambre de catégorie A (les meilleures prestations) avec le petit déjeuner, il faut compter 375 à 450 Kunas. A noter que le petit déjeuner est en général copieux.
+Restaurants :
+Nombreux et assez bon marché, ils n'offrent pas tout ce qui est présenté par la carte.
+- Restaurant MACK (dans la galerie KOTEK, à côté de la forteresse) semble être le meilleur de la ville, mais il faut réserver sa table en week end, la veille ou l'avant veille.
+(: 523 - 645.
+- Restaurant OPATIJA :
+Adresse : POULA PAPE
+(: 552 - 900.
+- Restaurant ERO (à côté de l'institut français)
+Adresse : MARMOUHEVA 3
+(: 46 - 161.
+- Restaurant PLAVA PEKA
+Adresse : POLJUDSKO SETALISTE
+(: 361499
+Les plats sont cuits sous la cendre (PEKA de poissons ou de viandes). Il faut réserver son plat trois heures avant. Les prix sont plutôt élevés).
+- Restaurant CETINA     (spécialités Dalmatiques)
+Adresse : RADUCINA
+(: 583257
+- Restaurant KUM (spécialités Dalmatiques)
+Adresse : DUBROVACKA 32
+(:510043
+- Restaurant DARDIN  (spécialités de viande)
+Adresse : CULICA DVORI BB
+(: 365654
+- Restaurant REALKA (spécialités de viande)
+Adresse : NAD USJEKOM BB
+Les vins rouges et blancs de DALMATIE (POSTUP, KASTELET...) sont bons mais titrent un assez fort degré d'alcool (14°).
+- pizzeria GUST (Pour 50 kuna, 1 pizza énorme et ½ litre de bière)
+Adresse : SLAVICEVA 1
+(: 362241
+- PONOCNO SUNCE
+- Le SARAJEVO 
+Adresse : Domaldova 6 
+excellente adresse. Convivial et très bon
+- LE FIFE (à coté de la cathédrale). Ce restaurant ne paye pas de mine au départ mais s’avère être d’un bon rapport qualité prix. 
+
+SNA Rubis – novembre 2016 : Equipage logé au Radisson Blue hôtel. Hôtel fournissant des prestations très satisfaisantes (SPA, bar, restaurant, piscine, service de location de voiture à proximité). 
+
+10.6. Cérémonies et fêtes locales
+* Fêtes Catholiques Romaines
+- Saint Nicolas : 6 décembre
+- Les fêtés de  Noël durent deux jours (25 et 26)
+Le patron de la ville est Saint Damien
+* Fin juin - début juillet : festival international de la musique devant le palais de DIOCLETIEN.
+* Juillet - Août : SPLITSKO LETO (l'été à Split) : manifestations artistiques, folkloriques et sportives.
+* 26 octobre : anniversaire de la libération de Split.
+* 14 novembre : anniversaire du premier bombardement de Split par les Serbes. La journée n’est pas chômée.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires.
+Cathédrale (centre ville dans l'enceinte du palais DIOCLETIEN) :
+Dimanche et jours de fêtes, messes à 7h00, 8h00, 9h00, 10h00, 12h00 et 19h00.
+Des messes sont également célébrées dans d'autres églises :
+- Hrvojeva. 
+Messe le dimanche à 11H 
+- Eglise Saint Francis. Horaire des messes :
+Semaine : 07h30 & 19h00
+Dimanche : 07h30 ; 09h30 ; 11h00 ; 12h00 ; 19h00
+Du 1er juillet au 1er septembre messe le soir à 20h00. Le dimanche pas de messe à 12h00.
+- Gospa Fatimska
+Adresse : Blatine 8
+Tél : 371192
+- Gospa Od Milosrda
+Adresse : Sv Jovre 3 Zujan
+Tel : 320340
+Eglises Orthodoxes :
+- Pravoslavna crkva sv .Sava
+Adresse : Obrov 6
+Tél : 4567
+Les autorités ecclésiastiques parlent français et sont heureuses de rencontrer des aumôniers de passage et leur offrent toutes possibilités pour célébrer et adresser la parole en langue française.
+b) Cimetière français.
+Néant.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+
+Annexe – III – VII
+
+CDT Birot
+
+Annexe – III – IX
+
+Orion (x2)
+
+### SOURCE: Lora-Split Bd à quai aviso CDT Birot Mars 2009.doc
+Date :
+Accostage le 27 mars 2009
+Appareillage le 31 mars 2009
+Port de :
+Lora
+Quai :
+nord
+
+
+DESCRIPTION ACCOSTAGE
+( Plan détaillé de la manoeuvre )
+
+
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 063°
+Vent : 120/12Kt
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2000CV
+
+Idée de Manœuvre pour l’accostage : 
+Ne pas prendre les moyens ;
+S’axer au 053° avec 10° de pointe
+
+Le vent collant et l’inertie du bateau lors de la giration à gauche nous ont fait accoster 150 m trop tôt. Le bâtiment a avancé en autonome jusqu’à son poste à quai.
+Prévoir une route plus sud à l’entrée des passes pour prendre du champ. Anticiper l’inertie du bâtiment à faible allure.
+
+DESCRIPTION APPAREILLAGE
+( Plan détaillé de la manoeuvre )
+
+ 
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 063
+Vent : 120/15Kt
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2000CV
+
+Idée de Manœuvre pour l’appareillage : 
+Prendre les remorqueurs en flèche (BRT fournit remorque) ;
+Se faire déhaler dans le milieu de rade, larguer fléchard AR ;
+S’éviter aux machines et avec le flèchard AV ;
+Larguer le remorqueur pour sortir en autonome.
+
+Le pilote est les remorqueurs sont apparus comme très professionnels (idée de manœuvre comprise, remorques laissées raides, pas de largage sous tension …). Les fléchards ont été conservés pour tout l’évitement. Le BRT a terminé en autonome au sud de l’axe de sortie.
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Bollards tous les 20m
+Quai à 2m au-dessus de l’eau
+Quai bien défendu
+coupée passe bâbord.
+
+
+
+
+
+
+
+OBSERVATIONS
+( danger, courant, vent, pilotage, moyens portuaires ... )
+
+Noter que l’axe des passes est étroit : 200m. Prendre du champ pour franchir les passes perpendiculairement à l’axe.
+
+
+	L’Officier de manoeuvre									Le Commandant
+	CC PETITJEAN										CC POITOU
+
+### SOURCE: Revue d amers (NXPowerLite).ppt
+***CROATIE***
+SPLIT
+présentation
+1
+2 à 7
+8 à 21
+***L’archipel***
+1
+2
+3
+4
+5
+6
+7
+1 mat radio
+2 les passes
+Otok solta
+Otok brac
+o.mrduja
+3 phare
+4 feu
+5 île
+feu
+6 feu
+7 église
+***Split***
+9
+8
+10
+11
+12
+13,14
+15
+16
+17
+18
+19
+20
+21
+8 clochet
+9 feu
+Vue du feu en sortant de la baie
+Vue du feu en entrant dans la baie
+10 feu
+L’institut océanographique et son quai
+11 mat de pavillon
+12 vigie
+13 bout de jetée,capitainerie       et     clochets
+capitainerie
+14 bout de jetée et clochet
+15 tour horloge et clochet
+16 lora luka
+17 lateral bd hrid galija
+18 danger isolé greben galija
+19 cardinal N plicina galija
+20 latéral tb hrid skoljie
+21 églises
+On trouve de nombreuses églises sur la côte, toutes ne sont pas reportées
+
+### SOURCE: Revue d amers 2 (NXPowerLite).ppt
+1 mat radio
+2 les passes
+Otok solta
+Otok brac
+o.mrduja
+3 phare
+4 feu
+5 île
+feu
+6 feu
+7 église
+8 clochet
+9 feu
+Vue du feu en sortant de la baie
+Vue du feu en entrant dans la baie
+10 feu
+L’institut océanographique et son quai
+11 mat de pavillon
+12 vigie
+13 bout de jetée,capitainerie       et     clochets
+capitainerie
+14 bout de jetée et clochet
+16 LUKA LORA
+17 lateral bd hrid galija
+18 danger isolé greben galija
+19 cardinal N plicina galija
+20 latéral tb hrid skoljie
+
+### SOURCE: Fiches de manoeuvres ORION avril 07 (NXPowerLite).ppt
+Croatie / Split
+Du 18 au 23 avril 07
+Éléments géopolitiques
+Candidature à l’UE et à l’OTAN depuis février 2003.
+Réformes des organisations de défense au format OTAN
+Budget en 2004 : 1,8% du PIB (en constante diminution)
+La marine croate
+Missions : 
+Défense côtière et eaux territoriales
+LAN et lutte anti mines
+opérations amphibies
+Mouillage de mines (défensif ou offensif)
+2500 hommes
+Système de surveillance côtier axé au sud. 
+Batteries côtières : 20 sites avec RBS-15 possibles
+Programmes navals
+Un 2ème chasseur de mines
+Des bâtiments lance missiles/2 sous marins
+Développement du système surveillance côtier
+Se doter d’une composante nageur de combat
+Directives renseignement
+Réactions face aux réformes des armées
+Priorités retenues pour le nouveau format de la marine
+Projet de bâtiment de faible tonnage multi-missions?
+Arrivée à SplitMercredi 18 avril 2007
+APPAREILLAGE le 20/03/07 du P 213
+CRENEAU HORAIRE  : 09h00B dans la Base Navale de Split « Loka Luka »
+METEO  : A renseigner  
+PARTICIPANTS  : ORION 
+DISPOSITIONS PROPULSION  : GA/PE sur TAG 1  
+DISPOSITION ELECTRIQUE  : BORD sur DA – TAG 2  en secours
+SITUATION ETANCHEITE  : 3 SD
+RESTRICTION DE CIRCULATION  : Sur les aires de manœuvres
+PILOTE ET MOYENS  : Selon besoins
+SDS : 5m plan de sonde non fourni.
+MANŒUVRE  : CDT
+OCDQ  : MP Fink 
+RENFORT TABLE  : O4
+OFFICIER DE MANOEUVRE  : MP Fink 
+SURVEILLANT BORD OPPOSE : Timonier
+RESPONSABLES AIRE MANŒUVRE  : PL AV O4  –  PL AR O3
+TENUE PERSONNEL  : T28  – chaussures Sécu et gants 
+LIAISONS  : Plage/Abri P53 chenal 15   -   Diffusion générale et TAG réseau man
+                      VHF Guerre Canal 04 pour embarcation
+
+IDEES DE MANŒUVRE SELON SCHEMA SUIVANT :
+
+Physionomie générale de l’arrivée à Split
+De Splitski Kanal à Kastelanski Kanal
+012°
+Prise du Pilote
+280°
+014°
+068°
+086°
+Navres Paré
+Physionomie générale des Navres dans Splitska
+063°
+De la route au 100° se placer sur un ZC
+Au 063° sur le feux de Ratjan.
+
+Quand on relève en distance la pointe Kobila
+À 1400yds venir se placer sur une route au 010°
+en ZC sur le feux de l’île de Omurdja.
+
+Quand on relève le feux de le pointe de Livka
+au   venir au nord jusqu’à sortir des Navres
+
+Largeur de la passe 600m de la ligne des 10m
+
+Sonde de sécurité : 20m
+
+Distance et Z de garde sur la carte
+023°
+000°
+1400 yds
+295°
+Prise du pilote
+012°
+280°
+014°
+068°
+086°
+Physionomie général du chenalage de Split
+068°
+086°
+060°
+marque eaux saines
+Plicina
+Musoir Td
+086°
+060°
+Musoir Td
+Base Naval Luka Lora
+062°
+242°
+285°
+105°
+Passage entre Pte de Marjan et Pte de Ciova au 280°
+Marjan
+Ciova
+Luka Lora
+Plicina ZC 068°
+Hrid Galija forme de
+Sous marin
+Stadium
+Fabrique de ciment
+Hrid Skoljic
+Luka Lora
+Musoirs
+060° Franchissement des passes
+062°
+242°
+105°
+285°
+Postes à quai
+087°
+267°
+Le quai
+PARTICULARITES de la manoeuvre
+
+Largeur de la passe 80 m, longueur des différents quais : au NW 300 m, au Nord 100 m, au NE 400 m, les point d’amarrages sont espacés de 25m et les quais sont bien défendus
+
+Pilotage obligatoire.Prise de pilote au Sud du port de commerce de Split – contact VHF 16 puis 12 « Split Pilot »- échelle de pilote sous le vent et accompagnement du pilote vers la passerelle.
+
+Toutes les amers sont en place conformément à la carte GB 269
+
+Il y a des remorqueurs de 1000CV et 1200CV à propulsion classique et sans tuyère. 
+
+Le Capricorne à effectué un accostage au port Luka Lora par fort vent de NE (Bora) qui est plutôt imprévisible, le choix d’accoster le cul dans le vent a été retenu car l’axe du quai est proche du lit du vent ce qui permet de se passer des moyens portuaires pas très manœuvrant. Les digues abrite de la mer du vent mais pas de la dérive surface (déferlement de la mer au dessus de la digue observé par Capricorne – eh ben il devait faire beau ce jour là!!!!!)
+DEPART de SplitLundi 23 avril 2007
+APPAREILLAGE le 20/03/07 du P 213
+CRENEAU HORAIRE  : 10h00A du P213 cap à l’Est
+METEO  : vent de direction NW 15 nds établi rafales à 25 nds le matin  devant tourner au nord dans l’après-midi – Ciel peu nuageux  
+PARTICIPANTS  : ORION 
+DISPOSITIONS PROPULSION  : GA/PE sur TAG 1 – puis passage sur MP 
+DISPOSITION ELECTRIQUE  : BORD sur DA – TAG 2  en secours
+SITUATION ETANCHEITE  : 3 SD
+RESTRICTION DE CIRCULATION  : Sur les aires de manœuvres
+PILOTE ET MOYENS  : Néant – équipe de quai fournie par Basenav
+SDS : 6m au abords du quai – puis 8m du triangle jusqu’au passes et 10m après.
+MANŒUVRE  : CDT
+OCDQ  : MP Fink après le PDMG
+RENFORT TABLE  : MTS Bouteillon
+OFFICIER DE MANOEUVRE  : MP Fink 
+SURVEILLANT BORD OPPOSE : Timonier
+RESPONSABLES AIRE MANŒUVRE  : PL AV O4  –  PL AR O3
+TENUE PERSONNEL  : TPB avec blouson – chaussures Sécu et gants 
+LIAISONS  : Plage/Abri P53 chenal 15   -   Diffusion générale et TAG réseau man
+                      VHF Guerre Canal 04 pour embarcation
+
+IDEES DE MANŒUVRE SELON SCHEMA SUIVANT :
+
+PARTICULARITES de la manoeuvre
+
+Le bassin est dragué à 12m sur sa partie sud et le pilote nous indique une sonde à 7,30m au poste 8 bis. Des travaux d’aménagement ont eu lieu au fond du bassin, le trait de côte est modifié par un enrochement et le quai nord a été prolongé d’environ 170m
+
+Pilotage obligatoire. Prise du pilote à quai et jusqu’à proximité de la bouée d’atterrissage – contact VHF 16 puis 8 « Koper Port Control »- échelle de pilote sous le vent et accompagnement du pilote vers la plage arrière.
+
+Toutes les bouées sont en places conformément à la cartes GB 1426
+
+Il y a des remorqueurs de 2000CV et 4000CV 
+
+Le demi- tour des bâtiment se fait avant les marques latérales dans le bassin. La largeur du bassin est de 150m pour un CMT le retournement est possible aux abords des quai.  Au niveau du poste 8 bis la largeur résiduelle est de 70m
+Date et Heure  : Vendredi 06 avril 2007 à 09h10B
+Météo : Vent nul sans impact sur la manœuvre
+Lieu et Quai  : Port de KOPER  Bassin n°2 poste 8 bis (voir carte GB n°1426)
+Orientation du quai  : 089°/269°
+Moyens  : Pilote 
+Intentions de manœuvre : 
+Qui : CDT
+Comment : Se présenter parallèlement au quai, stabiliser le bâtiment et translater 
+Déroulement de la manœuvre :
+		Le pilote nous demande d’arrondir le franchissement des bouées latérales marquant 	l’entrée du bassin n°2 pour se placer sur une route au 089° en ZC sur un pylône 	Télécom situé sur un promontoire dans le prolongement du bassin.La route et l’axe du 	quai sont confondues, en finale prendre un peu d’angle et corriger l’inertie et l’abattée.
+Observations de l’officier de manœuvre :
+		Cette manœuvre n’a pas été préparé car le poste à quai ne correspondait pas à nos 	informations. La reconfiguration n’a pas posé de problèmes, les abords du port sont 	clairs et les accès bien balisés. 
+		Pas de difficultés particulière pour la manœuvre, l’axe du quai est le même que l’axe 	de présentation, vent et dérive nuls. Quai bien défendu avec des « néoprènes » un 	bollard tous les 8m. La longueur est juste de 40m, la plage avant déborde de 10m 	sur une petite darse qui n’est pas utilisée pour un amarrage de barge. La pointe est 	envoyé loin sur l’avant et n’est pas doublée. Garde descendante  et traversier montant. 	A l’arrière amarrage sur traversier par axial, une garde montante et une pointe embelle.   
+Observations du commandant :
+                 
+Date et Heure  : dimanche 15 avril 2007 à 09h00B
+Météo : Vent nul sans impact sur la manœuvre
+Lieu et Quai  : Port de KOPER  Bassin n°2 poste 8 bis (voir carte GB n°1426)
+Orientation du quai  : 089°/269°
+Moyens  : Pilote 
+Intentions de manœuvre : 
+Qui : CDT
+Comment : Translater pour décoller le Poste 8bis et culer puis se retourner par la droite quand la 	 raquette sera suffisante au niveau des silos au nord du bassin
+Déroulement de la manœuvre :
+		Le pilote est présent et d’accord avec la manœuvre de retournement proposé par le 	commandant. Après avoir largué les aussières, GA AG70 AR2 et PE Bd 2/4. Quand 	l’arrière est décollé, barre à Zéro et culer de 200m  dans la raquette de retournement 	puis viens en grand par la droite PE Td 4/4 et GA AD70 puis AD 50 puis zéro la barre 	et PE stop pour venir sur la route au 269° sortie de bassin n°2  
+		
+Observations de l’officier de manœuvre :
+		Manœuvre conforme a ce qui a été décidé au briefing. Météo sans impact sur la 	navigation, pas de difficulté particulière   
+
+Observations du commandant :
+
+### SOURCE: Split 2010 (NXPowerLite).ppt
+Arrivée dans la base navale de Split
+Vendredi 9 juillet 2010
+Accostage à Split9 juillet 2010
+HPA  : 09h00B
+Météo  : NW 08/12 Nd
+Bâtiment  : ORION 
+Propulsion  : MP pour Navres 08h30B
+Dispositions électriques  :  TAG 3 sur le bord – TAG 1 en secours
+Pilote : La prise du pilote est obligatoire dans le Sud du port de commerce – contact sur VHF 16, puis 12:  « Split Pilot »
+SDS : 8 m. 
+OCDQ  : MT CHIGHINE
+RENFORT TABLE  : EV HOCQUET
+OFFICIER DE MANOEUVRE  : CC RUSTERUCCI
+NAVRES et LOCAL BARRE : Rappel Renfort à 08h15B – ½ bordée C étant de quart
+RESPONSABLES AIRE MANŒUVRE  : PL AV  BOSCO
+TENUE PERSONNEL  : TPB avec coiffe– chaussures Sécu et gants 
+LIAISONS  : Plage avant/Abri - SNTI et TAG réseau man
+SNR : PGPS
+          
+
+315
+287
+000
+068
+070
+Antenne aéroport
+Iso R. 2s 97m12M
+Point de prise de pilote
+NAVRES parées
+Rt Ciova
+Rt Marjan
+068
+070
+Marque latérale Bd
+Fl. R 2s 7m 3M
+Passage entre Pte de Marjan et Pte de Ciova au 280°
+Marjan
+Ciova
+RETOUR CARTE
+RETOUR CARTE
+EGLISE PEU VISIBLE
+RETOUR CARTE
+Luka Lora
+Plicina ZC 068°
+Hrid Galija 
+Submarine shape
+Stadium
+Cement factory
+Hrid Skoljic
+RETOUR CARTE
+Luka Lora
+Musoirs
+070°  pour le franchissement des passes
+RETOUR CARTE
+RETOUR CARTE
+Axe du quai au 063°
+Axe du quai au 087°
+RETOUR CARTE
+RETOUR CARTE
+RETOUR CARTE
+RETOUR CARTE
+
+### SOURCE: QUAI (NXPowerLite).ppt
+QUAI 27
+Raccordement électrique

@@ -1,0 +1,331 @@
+{
+  "port": {
+    "nom": "Heraklion",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 35.3387,
+    "lon": 25.1442
+  },
+  "quais": [
+    {
+      "nom": "Quai de la capitainerie",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Quelques gros pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai A",
+      "axe": "",
+      "type": "",
+      "longueur": "440",
+      "hauteur": "-7,7 m de profondeur à l'Ouest - 5,5 m à l'Est",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 1",
+      "axe": "",
+      "type": "",
+      "longueur": "155 mètres de long (partie Est) - 145 mètres (partie Ouest) - 75 mètres (partie Nord)",
+      "hauteur": "8,5",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quais 2, 3, 4, 5",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai III",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Terminé et équipé de cinq grues pour la manutention des marchandises"
+    },
+    {
+      "nom": "Môle n°4",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Les travaux de comblement et de construction des quais sont achevés; les postes 17 (axe: 165, longueur 300m) à 19 sont bien défendus, et le poste 18 (axe: 073, longueur 290m) peut accueillir de très grosses unités"
+    },
+    {
+      "nom": "Bassin n°2",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Le poste 7, en travaux, n’est pas accostable; de gros blocs de bétons y reposent"
+    },
+    {
+      "nom": "Quai 4",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Très bien défendu et Yokohama à poste",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle IV-V",
+      "axe": "",
+      "type": "plein",
+      "longueur": "250",
+      "hauteur": "10",
+      "bollards": "Tous les 23 m",
+      "defenses": "Tous les 20 m",
+      "coupee": "Quai en très bon état et la mise en place de la coupée a été très confortable"
+    },
+    {
+      "nom": "South Quay Reefer",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Bien équipé"
+    },
+    {
+      "nom": "Quai de la douane",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Une partie du quai est effondrée (dans son extrémité Est). Bien que de la passerelle le quai soit visiblement accore, il existe des piles qui débordent du quai endroit d'environ 40 à 50 cm"
+    }
+  ],
+  "passages": [
+    [
+      "DUPUY DE LÔME",
+      "Mai 2019"
+    ],
+    [
+      "ALIZE",
+      "Novembre 2012"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Février  2012"
+    ],
+    [
+      "LE MALIN",
+      "Septembre 2011"
+    ],
+    [
+      "CDT BIROT",
+      "Mai 2011"
+    ],
+    [
+      "BELIER",
+      "Novembre 2010"
+    ],
+    [
+      "CAPRICORNE",
+      "Octobre 2010"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Février 2010"
+    ],
+    [
+      "CASSARD",
+      "Décembre 2009"
+    ],
+    [
+      "ALIZE",
+      "Novembre 2009"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Août 2009"
+    ],
+    [
+      "ARAGO",
+      "Décembre 2008"
+    ],
+    [
+      "LA FAYETTE",
+      "Mai 2008"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Janvier 2008"
+    ]
+  ],
+  "photos": [
+    "photos/acces-maritime-pilotes-remorqueurs-heraklion.jpeg",
+    "photos/amers-sortie-port-heraklion-est.jpeg",
+    "photos/camion-citerne-debarquement-port-heraklion.jpeg",
+    "photos/chargement-fret-port-heraklion-camion.jpeg",
+    "photos/defenses-jetee-port-heraklion.jpeg",
+    "photos/duo-marins-bollard-quai-heraklion.jpeg",
+    "photos/panorama-visuels-reperes-port-heraklion.jpeg",
+    "photos/pilote-maritime-heraklion-en-action.jpeg",
+    "photos/remorqueur-port-heraklion-arriere-plan.jpeg",
+    "photos/remorqueurs-activite-port-heraklion.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "35.3387, 25.1442",
+    "port_apercu": "Héraklion, capitale de la Crète, est un port en plein essor situé à 350 km du Pirée. La ville moderne s'étend en dehors des murailles vénitiennes du XVIème siècle. Le port connaît un trafic intense et est bien équipé pour les escales.",
+    "att_carac": "Les approches du port sont facilitées par plusieurs amers, dont l'île de Nisis Dia et son phare. Fort courant portant à l'est entre l'île Dacia et la côte. La grande digue est bien visible au radar. Les églises et chapelles près de l'aéroport sont difficiles à identifier.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Capitainerie du port (non-permanente)"
+      ],
+      [
+        "12",
+        "",
+        "Capitainerie du port (non-permanente)"
+      ],
+      [
+        "12",
+        "",
+        "Pilotage (IRAKLION PILOT STATION)"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 12",
+    "ep_pilotage_obs": "Pilote embarque 0,5 nautique avant l'entrée des passes. Par clapot important, le pilote monte à bord à l'intérieur du port. Préavis de 24 heures recommandé.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Se méfier des intentions du remorqueur qui réagit parfois brusquement dans la manœuvre. Les remorqueurs Minotavros sont de 28 m de long, pour 175t, développant respectivement 2.070 ch. (à gauche) et 960 ch. (à droite).",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "GO",
+    "rav_comb_obs": "Ravitaillement par camion citerne. Prévoir environ 1h pour 30 m3. Les camions doivent passer par la douane, un retard est donc à prévoir. Le GO fourni par la Crète est noir, cela est dû à un colorant mis par les autorités pour éviter le trafic illicite de carburant.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Demande adressée à la Capitainerie du port avec un préavis de 1 heure (chenal 12). Le quai sud est équipé de bouches de quai; l’installation est munie d’un compteur. La pression est faible.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Téléphoner à la capitainerie du port ou à l'hôpital civil, qui enverront une ambulance sur place. Si problème urgent, prendre un taxi.",
+    "med_hopitaux": "{'nom': 'Hôpital Général VENIZELEIO', 'coordonnées': 'Sur route de KNOSSOS, Tél. 23.59.21 ou 23.59.44'}; {'nom': 'Hôpital universitaire', 'coordonnées': 'Situé à 6 km de la ville'}",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "24.49.12",
+        ""
+      ],
+      [
+        "Officier de Sécurité - Télécommunications et Inspection des bâtiments",
+        "28.20.02",
+        ""
+      ],
+      [
+        "Officier de Sécurité - Télécommunications et Inspection des bâtiments",
+        "22.42.07",
+        ""
+      ],
+      [
+        "Officier de Sécurité - Télécommunications et Inspection des bâtiments",
+        "28.25.29",
+        "Permanence à la Capitainerie"
+      ],
+      [
+        "Police",
+        "100",
+        "Comportement très discret et plein de tact"
+      ],
+      [
+        "Police de sécurité",
+        "28.23.16",
+        "Pour les cas délicats"
+      ],
+      [
+        "Agence consulaire de France",
+        "+30 28 10 28 56 18",
+        ""
+      ],
+      [
+        "Agence consulaire de France",
+        "+30 69 37 28 49 65",
+        "Mobile"
+      ],
+      [
+        "Attaché de défense près l'ambassade de France en Grèce",
+        "+30 210 72 40 257",
+        "Bureau"
+      ],
+      [
+        "Attaché de défense près l'ambassade de France en Grèce",
+        "+30 693 70 543 08",
+        "Mobile"
+      ],
+      [
+        "Assistant de l'attaché de défense",
+        "+30 21 03 39 12 53",
+        "Bureau"
+      ],
+      [
+        "Assistant de l'attaché de défense",
+        "+30 693 219 41 36",
+        "Mobile"
+      ]
+    ],
+    "cp_autorites": "Commandant du port : Capitaine de Vaisseau, Chef des Garde-Côtes. Officier de Sécurité - Télécommunications et Inspection des bâtiments.",
+    "cp_circulation": "Le port est intégralement clôturé mais aucune restriction de circulation. L’accès y est contrôlé par un vigile à la porte la plus proche du quai.",
+    "cp_locales": "Les pavillons et drapeaux grecs sont en berne le vendredi Saint toute la journée, et le samedi Saint jusqu'à midi. Les gardes-rats sont très vivement recommandés.",
+    "cp_incendie": "Contacter la capitainerie IRAKLION PORT CONTROL +30 2813406911 ou le 108 (emergency). Le port dispose d’une vedette incendie accostée entre les môles 2 et 3.",
+    "cp_douane": "Ne s'intéresse pas en principe aux bâtiments de guerre étrangers.",
+    "cp_autorisations": "Plongées autorisées sur accord des autorités du port.",
+    "cultes_lieux": "{'nom': 'Eglise catholique (Saint Jean-Baptiste)', 'adresse': \"près de l'avenue du 25 août\"}; {'nom': 'Catholic church', 'adresse': 'rue R. Antiniou (au-dessus du port)'}",
+    "cultes_cimetiere": "Pas de cimetière français, sinon la tombe du Général de Beaufort, Commandant le corps expéditionnaire français envoyé au secours des Grecs. Cette tombe se trouve au musée archéologique."
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "quais[0].type",
+      "quais[1].type",
+      "quais[2].type",
+      "quais[3].type",
+      "quais[6].type",
+      "quais[7].type",
+      "quais[9].type",
+      "quais[10].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (med_hopitaux: {'nom': 'Hôpital Général VENIZELEIO', 'coordonnées': 'Sur route de KNOSSOS, Tél. 23.59.21 ou 23.59.44'}; {'nom': 'Hôpital universitaire', 'coordonnées': 'Situé à 6 km de la ville'})"
+      }
+    ]
+  }
+}

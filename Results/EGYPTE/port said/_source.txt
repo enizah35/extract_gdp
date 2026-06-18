@@ -1,0 +1,579 @@
+### SOURCE: Port Said.doc
+
+Guide particulier du port de Port Saïd
+
+Edition : 2000                                               
+Dernière correction :   
+Février 2002                                                             
+                                 
+Derniers bâtiments ayant fait escale dans ce port :
+BISON. :                                                                 Janvier 2000
+SM LE BIHAN :                                                     Février 2002
+GAZELLE :				             Janvier 2005
+TAAPE :				             Janvier 2008
+ARAGO :				   	    Mai 2009
+CDT BOUAN :			        Décembre 2010
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Port Saïd est situé à l'embouchure méditerranéenne du canal de Suez et son histoire est étroitement liée à celle du canal.
+La ville s'est édifiée pendant les travaux de creusement de ce dernier entre 1859 et 1869, et elle a joué un rôle important dans son exploitation jusqu'en 1967.
+Située sur la ligne de front israélo-égyptienne, la ville de Port Saïd a été vidée de ses habitants et a constitué un point d'appui militaire de 1967 à 1974 pendant toute la période de fermeture du canal.
+Depuis 1975, la population civile s'est progressivement réinstallée et le statut de zone franche a été concédé à Port Saïd en 1979 afin d'accélérer la reprise économique.
+Cette facilité ne valant que pour un nombre limité d'articles et de denrées, c'est encore de nos jours le service du canal et les ateliers de construction et de réparation de Port Fouad qui constituent le moteur de l'activité.
+La ville de Port Saïd est isolée du reste de l'Egypte par un cordon douanier exerçant un contrôle étroit des entrées et des sorties. Elle est le siège d'un gouvernorat dont les limites administratives s'étendent jusqu'aux abords d'El Kantara au Sud et s'arrêtent à 26 kilomètres de Damiette à l'Ouest. Sa population est estimée à 470 000 habitants en 1990.
+Port Saïd est essentiellement le point de regroupement et de constitution des convois s'apprêtant à transiter dans le canal, mais c'est aussi une escale de courte durée pour les paquebots de croisière navigant en Méditerranée orientale, et un port d'importation de céréales et de farine doté depuis peu d'un terminal pour conteneurs de capacité excédentaire.
+La traversée du canal de SUEZ s’étend sur 194 kms; elle s’effectue à la vitesse moyenne de 8 nœuds, avec quelques pointes à 12 nœuds.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Cartes du SHOM : 7333 (atterrissage) - 7367 (carte de détail de Port Saïd).
+- Instructions nautiques : D6.
+- Livre des feux : DE.
+
+2.2. Caractéristiques particulières
+Les conditions d'environnement (côtes basses, visibilité médiocre par vent de terre, absence d'amers remarquables, amers mal positionnés sur les cartes) rendent l'atterrissage difficile et en général tardif. Le seul amer vraiment exploitable est le grand phare de PORT-SAID.
+Il ne faut pas compter se recaler avec précision à plus de cinq nautiques de la jetée Ouest, dont l'extrémité Nord n'est détectable qu'à 4 nautiques. De plus le bout immergé n’est pas clairement défini.
+Les bâtiments au mouillage en zone d’attente offrent une bonne indication pour l’atterrissage. A 6 nq de la côte, les bouées d’accès du chenal Est et du chenal oblique sont bien visibles au radar. Il convient alors de parfaire l’atterrissage conformément aux indications des instructions nautiques.
+De jour comme de nuit le seul amer remarquable est le grand phare. Il n'est pas recommandé d'utiliser les pylônes radio-électriques pour se positionner ; on les confond facilement et leurs positions sont douteuses.
+Le positionnement GPS, sans faire foi, se révèle d’une grande utilité; le calque d’entrée, préparé par le C.O à l’avance, permet de trouver plus facilement le point de mouillage.
+- Février 2002 : De nuit la tourelle El Buhar est difficilement exploitable.
+Approches de Port Saïd
+Le trafic dans les approches est parfois dense. Il est constitué par les bâtiments qui rallient ou qui quittent la zone de mouillage située dans le Nord-Ouest de la jetée, par les navires du convoi montant, et par un grand nombre d'embarcations de pêche et de servitude.
+La partie immergée de la jetée Ouest constitue le principal danger. Elle est balisée par des espars surmontés de petits cônes noirs qui ne sont visibles que par mer calme.
+
+2.3. Mouillages extérieurs
+La zone de mouillage est conforme à celle délimitée sur la carte de Port Saïd (n° 7367).
+"PORT SAID PORT CONTROL" attribue à sa diligence un poste de mouillage, les 10 postes du Nord étant réservés aux gros navires. Le mouillage est de bonne tenue (vase).
+
+2.4. Heure en service
+Le changement d'heure en Egypte à lieu du dernier jeudi d’avril au dernier jeudi de septembre. Heure « B » TU+2 en hiver et heure « C » TU+3 en été.
+
+2.5. Veille radio
+- VHF : Chenal 12 : liaison entre autorité du canal et bâtiments (très encombré) ; Chenal 16 : contact avec la pilotine ; Chenal 11 : liaison entre pilotines ; Chenal 71 : réservé aux dragues.
+- HF : 2182 kHz A3 : liaison entre autorité du canal et bâtiments, indicatif "PORT SAID ONE".
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas d’information.
+
+3.2. Pilotage
+La prise de pilote est obligatoire.
+Le pilote embarque à hauteur de la bouée "FAIRWAY".
+Prendre contact sur 16 "PORT SAID PORT CONTROL" pour signaler l'HPA une heure avant l'arrivée à la bouée "FAIRWAY"; il faut être prêt à transmettre les caractéristiques du bâtiment. 
+- Février 1999 – COURBET - Le pilote a été contacté deux heures avant pour confirmer son arrivée à bord au niveau de la Fairway. Après nous avoir contacté sur VHF pour signifier un retard de un quart d’heure, il a eu en fait 46 minutes de retard. Le pilote parlait bien anglais et était compétent. La pilotine est une embarcation coque noire, oeuvres vives en blanc; l’inscription PILOT figure sur les côtés.
+Valeur des pilotes : il est conseillé de ne leur accorder qu'une confiance limitée pour les manœuvres anti-collision et les manœuvres portuaires. Les ordres aux remorqueurs donnés en arabe, ne permettent pas de suivre l'évolution de la manœuvre. A l’accostage le pilote ne dispose pas toujours d’une VHF portable ; dans ce cas il emprunte celle du bord. IL faut également se méfier de certains pilotes qui, en opposition avec les termes du document "Rules of Navigation " édition 1995 éditée par la SCA, veulent se substituer au commandant et expriment parfois violemment leur opposition au contrôle de la manœuvre et des ordres par le commandant.
+Comportement des pilotes : il est nécessaire de préparer un tabouret surélevé pour le pilote (qui se verrait très bien, quant à lui, sur le fauteuil du Commandant) et d’une bannette pour le temps du mouillage au lac AMER.
+Langue parlée : généralement l'anglais et quelques mots en français.
+
+3.3. Remorquage
+L'autorité du canal entretient une flottille de remorqueurs dont plusieurs unités basées à Port Saïd pourvoient aux besoins du port (cinq navires de 3 200 CV - trois de 6 400 CV).
+Deux remorqueurs sont en permanence disponibles, dont l’un en attente à l’entrée du port.
+Seuls les bâtiments de plus de 1000 tonnes ne disposant que d’une ancre seront accompagnés d’un remorqueur.
+Les patrons sont rompus à toutes sortes de manœuvres et ne respectent pas toujours les ordres du pilote. Ils manœuvrent sans douceur, mais savent adopter toutes configurations nécessaires pour favoriser les évolutions. En particulier on peut les prendre à couple et les utiliser en pousseur.
+
+3.4. Conditions d'accostage
+Les bâtiments de guerre prennent les postes suivants :
+- quai de la Suez Canal Authority (devant l'ancien immeuble à coupoles de la compagnie du canal) - quai de la base navale (entre le bassin de l'arsenal et le bassin Shirif) ;
+- poste d'embossage de part et d'autre du chenal et en particulier le poste 6R.
+- le mardi et le vendredi, jours de passage des paquebots, il n’y a plus de poste à quai (les paquebots sont prioritaires).
+- Janvier  2000 - BISON - A accosté au quai R1. Ce quai relativement récent n’est pas porté sur les cartes. Il ne dispose pas d’un réseau d’alimentation électrique 380 V 50H. Il n’y a pas eu d’embarquement d’eau douce. Le bâtiment  ne s’est pas raccordé au réseau téléphonique égyptien mais a bénéficié du prêt d’un téléphone cellulaire. Le quai orienté dans l’axe longitudinal du canal (030/210) est constitué d’une partie centrale d’une longueur d’environ 50 m, de deux ducs d’Albe distant d’environ 10m de la partie principale et reliés à celle-ci par une passerelle. Il est équipé en bollards et défenses. Le quai R2 identique à celui-ci est distant d’environ 200m au sud.
+- Février 2002 - Très bonnes conditions d’accostage au quai R2. Plots moulés en caoutchouc, fixés comme défenses. Ne figure pas sur la carte. Le plan fait par le pilote est faux.
+
+3.5. Amarrage
+Compte tenu d'importants déports de masses d'eau vers les rives lors du passage des grands navires dans le canal, il faut éviter d'établir des fils d'acier pour l'amarrage des bâtiments. Les aussières en polyamide frappées sur les coffres sont le plus souvent passées en double ou en triple.
+
+3.6. Equipement des postes d'amarrage
+Chaque poste d’embossage est équipé d’un ponton flottant qui vient accoster le bâtiment une fois la manœuvre terminée. Le quai de la Suez Port Authority est très bien équipé en bollards (tous les 10 m).
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Il y a trois autorités portuaires :
+- L'organisme de contrôle du canal : SUEZ CANAL AUTHORITY (responsable du trafic)
+Adresse - El Gomhoria Street
+Directeur du transit        tél. : 221744
+Harbour Master             tél. : 224843
+Port control                   tél. : 226667
+- L'autorité du port (responsable des quais et infrastructures)
+Adresse - rue Mostafa Kamel
+Président               tél. : 224613
+Vice-président       tél. : 223783
+Standard               tél. : 223892
+- La Base Navale de Port Saïd
+Adresse - Admiral of Port Saïd naval base
+Amiral                  tél. : 223983
+Chef d'état-major  tél. : 239688
+Standard               tél. : 220747 ou 223795
+
+4.2. Circulation du personnel
+Compte tenu du statut de zone franche la circulation du personnel est limitée aux agglomérations de Port Saïd et de Port Fouad (celle-ci est accessible par bacs effectuant la navette à proximité de l'immeuble de la SCA).
+Une liste du personnel doit être établie et remise à l'officier de liaison en plusieurs exemplaires à l'arrivée au mouillage.
+Si le bâtiment accoste le long du quai de la base navale, la marine égyptienne délivre des badges à présenter à l'aubette ainsi qu'à la porte de l'enceinte portuaire. Se munir d'une photocopie de sa carte d'identité militaire.
+La police se présente à bord, vérifie tous les passeport et délivre des laisser passer temporaire : short leave pass. Un contrôle sérieux à lieu à la sortie du port : passeport+laisser passer+fouille des sacs ( argument pour fouiller les pilotes ?). Certains permissionnaires ont été suivi sans discrétion par des policiers. 
+Eviter de présenter des passeports, qui étant démunis de visa d'entrée attireront l'attention des fonctionnaires sourcilleux et peu avertis des dispositions relatives à la circulation des marins en escale.
+La circulation des permissionnaires en dehors de Port Saïd peut s'effectuer sans formalités dans le cadre d'excursions organisées par les tour-opérateurs égyptiens.
+Les mouvements individuels (embarquement, débarquement) doivent être connus de l'immigration et donnent lieu à l'établissement de visas à titre onéreux. Prévoir leur organisation par les soins du consul, quel que soit le mode de transport (bâtiment en zone d'attente ou avion depuis LE CAIRE).
+Le quai de la Suez Canal Authority est à privilégier pour la protection défense en raison d’un filtrage à l’entrée par la police locale (les militaires doivent être munis de leur carte SMA et d’un papier photocopié donnant l’autorisation d’entrer dans l’enceinte de la SCA. Ce laissez-passer est délivré par le service de l’immigration).
+- Février 1999 - COURBET - contrôle stricte mais très courtois des « shore leave pass » visés par l’immigration et des cartes d’identité bord.
+- Février 2002 - Contrôle des short leave pass et des passeport à l’entrée du port.
+
+4.3. Horaire des permissionnaires
+Aucune contrainte n'a été imposée par les autorités égyptiennes. Les permissionnaires ont été autorisés de 14 à 24 heures en semaine et de 9 heures à 24 heures les samedis et dimanches (sur décision du bord).
+4.4. Tenue des permissionnaires
+La tenue adoptée a été la tenue civile (port du short interdit).
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille n'a été demandée. Il n'y a pas eu de lieux interdits, il est recommandé au personnel de sortir en groupe (3 ou 4 personnes).
+
+4.6. Consignes locales
+Une fois au mouillage d’attente, il faut contacter le port pour préciser : jauge brut Suez - tirant d’eau maximal - confirmer le petit projecteur - éventuellement prendre contact avec l’agent consulaire (sur VHF 72 ‘’Worms Shipping’’).
+Un inspecteur de Suez Canal Authority embarque à bord pour vérifier la conformité du certificat de jauge Suez et faire remplir les différents formulaires signés du Commandant. En même temps, les inspecteurs du service sanitaire contrôlent les documents.
+
+4.7. Incendie
+Adresses : - rue Safiya Zaghlul - rue Salah Salem
+Commandant : tél. : 224716 - Standard : 180.
+
+4.8. Douane – Police
+Douane :
+Adresse : rue Mostafa Kamel
+- Directeur général: tél. : 222608
+- Gare maritime     : tél. : 221687
+Bureau des investigations (police de sûreté de l'état)
+Adresse : rue du 23 juillet
+Le responsable des étrangers; tél. : 222895 - Standard; tél. : 220658 - 220659
+Bureau de l'immigration du port 
+Adresse : rue Palestine
+- Directeur; tél. : 221601 - Sous-directeur; tél. : 237225 - Standard; tél. : 230693
+Bureau des passeports
+Adresse : dans l'immeuble du gouvernorat
+- Directeur; tél. : 226720 - Standard; tél. : 13
+Pour tout problème concernant les passeports et les visas il est nécessaire de passer par les services du consul.
+
+4.9. Autorisations diverses
+Vols d'hélicoptères : il n'est pas envisageable d'effectuer des vols d'hélicoptères.
+Plongée : les autorisations sont délivrées par les autorités de la Base Navale. Les horaires sont fixés par entente entre le bord et celles-ci. Un plongeur égyptien accompagne les plongeurs à chaque plongée.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassade
+29, Avenue Taha Hussein Guizeh - LE CAIRE
+Tél. : 570.39.16 à 20 - 728.649 - 729.568.      
+Fax  : 728.508     
+- Consulat Le Caire :
+Tél. (02) 3934316 - 3934534 - 3934403 - 3934645
+Secrétariat : 3920669 - 
+Télécopieur : 3934922
+Télex : 21806.
+- Consulat Port Saïd :
+Tél. (066) 234335 - 234236 - 234337 - 238947
+Consul honoraire - tél. domicile : 226066
+Télécopieur : 235870
+Télex : 63170 - 63509.
+b) Militaires
+- Attaché de Défense : un Lieutenant-Colonel (Air)
+- Attaché Naval au Caire : un Capitaine de Frégate.
+  Tél. 351 9447
+c) Personnalités françaises diverses
+Pas d’information.
+
+5.2. Autorités locales
+Civiles :
+- Préfet-gouverneur du gouvernorat de Port Saïd ;
+- Président de l'autorité du canal.
+Militaires :
+- Général de l'Armée de Terre, commandant la zone de défense de Port Saïd ;
+- Commodore (assimilé C.A.), commandant la base navale de Port Saïd ;
+- Colonel, chef des services de sécurité.
+
+5.3. Visites
+La visite de courtoisie aux autorités locales est préparée par l'attaché naval. Elle peut ne pas inclure toutes les autorités énumérées ci-dessus.
+- Juin 1997 – CENTAURE - Repas officiel à bord avec l’attaché naval, Commodore Alla Nada - Commandant en second de la base navale, Lieutenant Commander Aored - Officier de liaison.
+
+5.4. Presse et information
+Deux journaux égyptiens sont édités en langue française : le "PROGRES EGYPTIEN" (dépendant de l’état) et le "JOURNAL D'EGYPTE" (privé).
+Deux kiosques (rue El Gombouria) vendent des quotidiens et des hebdomadaires français.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La livre égyptienne divisée en 100 piastres.
+Billets de 20, 10, 5 et 1 livres.
+Billets de 50 et 25 piastres.
+
+6.2. Postes – Courrier
+La seule voie sûre est la valise diplomatique expédiée et reçue au Caire. Les délais d'acheminement en métropole sont importants (de l'ordre de 10 jours).
+La poste se situe El-Gomhoria Street.
+
+6.3. Téléphone
+Les bâtiments ne peuvent disposer que d'une seule ligne téléphonique reliée au réseau privé de la SCA. Possibilité de recevoir les appels de France et d'appeler sur Port Saïd seulement.
+En ville, téléphoner depuis le Central Telephon, Palestine Street ouvert en permanence.
+On peut choisir d’acheter une carte téléphonique (30 livres égyptiennes) ou de passer par le centre des télécoms avec standardiste et régler ensuite (le temps minimum facturé est de 3 minutes dans ce cas).
+Les communications internationales sont facturées à raison de 6 livres par minute.
+
+6.4. Transports locaux
+- Courses en ville par minibus, taxis ou calèche.
+- Les taxis sont nombreux et leurs tarifs sont dérisoires.
+- Pas d'agence de location de voiture sur Port Saïd. Compte tenu des conditions de circulation anarchiques il est conseillé de prendre une voiture avec chauffeur ; s'adresser au consul.
+- La circulation de nuit en voiture est plus que déconseillée par l’Ambassade.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+SUEZ / PORT SAID
+En principe, toute délivrance est possible.
+- mazout :
+. par barge,
+. par collecteur depuis le quai (selon lieu d'amarrage).
+- gazole marine :
+. par barge,
+. par collecteur depuis le quai (selon lieu d'amarrage).
+- carburant aviation :
+. par camion citerne.
+PORT SAID 
+- carburant aviation :
+préavis de deux jours (intermédiaire consulat); le TR5 est livré par camions citerne venant du CAIRE.
+Selon informations recueillies auprès de la marine égyptienne, tout type de carburant aviation est disponible, mais aucune confirmation précise n'a été donnée pour le TR5...
+- Décembre 1995 - Le MONTCALM - A ravitaillé en gazole par barge de la Sté ESSO.
+Débit effectif : 70m3/h,
+gazole : couleur très foncée, pas d’eau détectée, dépôt brun au fond des bouteilles de prélèvement après 24h de repos.
+Qualité du gazole : faible présence d’eau, dépôts importants.
+
+7.2. Eau
+SUEZ / PORT SAID
+- Délivrance par barge de 50 ou 100 tonnes ;
+- Préavis de 24 heures.
+Quelle que soit la quantité délivrée, la barge complète est facturée.
+Qualité :
+En été, l'office de la santé effectue une analyse bactériologique journalière. Selon le médecin chef de la compagnie du canal, il vaut mieux la chlorer en cette saison et ne la réserver qu'au lavage.
+BASE NAVALE DE PORT SAID 
+Branchement sur le quai par raccord britannique type 3 inch fire hose, raccord intermédiaire franco-britannique fourni par le bord.
+Débit faible, coupures fréquentes nécessitant l'emploi permanent des hydrophores.
+Eau distillée 
+La "LOIRE" a embarqué 1 tonne d'eau distillée fournie en fûts de 50 et 60 litres par le shipchandler agréé par le consulat.
+
+7.3. Electricité
+En cas de nécessité, un branchement est envisageable : 
+courant alternatif 50 périodes : 110-220 volts.
+En règle générale, les bâtiments assurent leurs propres besoins électriques.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Pas d’information.
+
+7.5. Fournitures diverses
+Pas d’information.
+
+REPARATIONS
+La compagnie du canal possède des moyens non négligeables pouvant assurer tout type de réparations classiques ainsi que des réparations sous-marines.
+PORT SAID
+Docks flottants (trois) : 25 000 t - 1 000 t et 5 000 t.
+Caractéristiques du dock flottant 25 OOO t :
+- capacité de soulèvement                             : 25 000 t
+- longueur maximum                                     : 230 m
+- longueur maximum de la ligne de tins           : 210 m
+- largeur maximum                                        : 35 m
+- hauteur de la muraille                                : 17,4 m
+- hauteur du seuil (au-dessus ligne de tins)     : 9,7 m
+- tirant d'eau maximum du bâtiment              : 8,4 m
+- 2 grues de 7,5  et 12 t.
+Slip de 1 000 tonnes
+Moyens de levage puissants
+- 2 grues flottantes de 500 tonnes
+- 1 grue flottante de 125 tonnes
+- 1 grue flottante de 100 tonnes
+- 1 grue flottante de  25 tonnes.
+Ateliers polyvalents pour divers travaux d'entretien et de réparation
+a) Carénage de coque, lessivage, sablage et peinture.
+b) réparation au bassin :  - visite vannes de coque ;
+                                     - contrôle et réparation de gouvernail ;
+                                     - contrôle et réparation ligne d'arbre et hélice.
+c) Travaux de charpentage (bois et acier), tôlerie et chaudronnerie.
+d) Nettoyage de cuves et réfection.
+e) Travaux de réparation mécanique :
+                                      - visite de moteurs diesel et essence ;
+                                      - nettoyage et test de chaudière à vapeur ;
+                                      - retubage de chaudières.
+f) Travaux électriques : rebobinage de moteurs
+ADRESSES :
+- Compagnie du canal de Suez - rue Ahmed (pour les gros navires)
+- Deux plus petites compagnies dépendent de la première :
+- Port Saïd Ingenering Works
+- Canal Naval Construction.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Veiller à une hygiène stricte, tout particulièrement sur le plan alimentaire. Le choléra est présent à l'état endémique les bilharzioses urinaires et digestives prennent une importance extrême, il faut donc proscrire toute consommation d'eau douce non filtrée et non javellisée. La transmission du paludisme existe surtout dans les abords du Nil. La prise de la nivaquine est nécessaire.
+
+9.2. Règlement de santé
+Le certificat de dératisation ou d'exemption de dératisation et la déclaration maritime n'ont pas été demandés.
+Les vaccinations habituelles (diphtérie, tétanos, polio, typhoïde, fièvre jaune et méningite) sont recommandées.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Infirmerie de la base navale de PORT SAID
+Un médecin responsable mais rarement présent et un dentiste appelé résidant sur place. Les locaux ne sont pas entretenus et sont très sales, le matériel médical n'est pas fiable. L'utilisation du matériel dentaire est vivement déconseillée, les règles d'hygiène n'étant pas respectées.
+Pour toute hospitalisation s'adresser à l'hôpital Notre Dame de la Délivrance à Port Saïd.
+
+9.4. Hôpitaux et formalités d'admission
+HOPITAL NOTRE DAME DE LA DELIVRANCE : 
+Tél. : 223663 - 225 395
+C'est le meilleur établissement hospitalier de Port Saïd. Hôpital confessionnel à prédominance chirurgicale.
+Directeur et chirurgien : docteur Raymond TAWIL.
+Très accueillant, parlant couramment le français, il peut être joint à son domicile (225821).
+Plusieurs médecins attachés pour assurer les autres spécialités médicales.
+L'activité principale est chirurgicale (viscérale et obstétrique).
+Le Dr. TAWIL assure les endoscopies (fibroscope récent).
+Le personnel infirmier
+Il se compose d'infirmières diplômées égyptiennes et de religieuses, elles sont secondées par des aides-soignantes égyptiennes.
+Les locaux
+L'hôpital est aménagé dans une partie du couvent, dans un bâtiment de deux étages, vétuste mais bien entretenu, dont la propreté tranche avec les autres bâtiments de la ville. Le sous-sol est aménagé en ensembles de consultations et soins externes tandis que l'hospitalisation se situe dans les étages. Les chambres sont propres, la plupart à 3 lits, il y a trois chambres individuelles. Il existe une chambre de réanimation. 
+Sur le plan chirurgical, il existe deux salles d'opération dont une septique, leur équipement est sommaire. La salle principale est vaste, équipée d'un appareil de radiographie ancien.
+Il semble qu'il soit possible de pratiquer la plupart des interventions d'urgence de chirurgie viscérale, l'orthopédie sous toutes réserves.
+Le niveau des soins
+Le niveau des soins infirmiers est tout à fait valable, malgré les faibles moyens et la vétusté des locaux et du matériel.
+NASR HOSPITAL
+En périphérie de la ville, règles d'hygiène non respectées.
+Il n'est pas question pour un étranger de pouvoir bénéficier d'une admission en urgence.
+Des autorisations doivent être demandées avant toute admission, délai important.
+EL TADAMON HOSPITAL
+Il existerait un service de neurologie situé à Port Fouad, s'adresser au Dr  Mohamed RAGUIY - 23, Gali Street - Tél. 221711.
+En pratique, pour les escales ne compter que sur les moyens faibles fournis par La Délivrance.
+Les EVASAN vers Le Caire demandent un délai minimum de 3 heures, vers la métropole de 7 heures.
+
+9.5. Drogue
+La drogue est très facile à trouver notamment le haschich, proposé en ville sous forme de plaquettes de résine.
+
+DISTRACTIONS
+
+10.1. Sport
+Sur la base navale :
+- piste 200 m, terrain de tennis ;
+- terrains de football, de volley ;
+- salle de musculation et table de ping pong.
+Nombreuses possibilité de rencontres avec équipe égyptienne.
+Le foyer paroissial Ste Eugénie peut mettre à la disposition des bâtiments en escale un terrain de volley et un billard.
+
+10.2. Clubs officiers - Foyers du marin
+Il existe un club des cadres de la SCA où l'on peut se faire servir boisson et repas.
+Aucune autre distraction.
+
+10.3. Excursions
+AGENCE MAGI TOURS :
+Caira Garden City
+8, Rostom Street
+Tél. : 355.70.45 - 354.48.52.
+Joindre Monsieur Magdy S OSMAN ou Monsieur Asharaf Ibrahia.
+L'agence propose des excursions sur :
+- LE CAIRE (1 ou 2 journées) ;
+- ISMAILIA (1 journée) ;
+- ALEXANDRIE (2 journées).
+La "LOIRE" a organisé deux excursions au Caire et à Ismaïlia.
+Le Caire : citadelle - musée archéologique - institut du papyrus - pyramide de Giseh - souk de Kan El Khabili - palais des parfums - spectacle sons et lumière.
+Excursion intéressante et personnel satisfait. Attention à ne pas se laisser influencer par le guide directement intéressé à la vente dans les échoppes où le car s'arrête.
+Ismaïlia : visite de la ville et des jardins - traversée du canal par bac - repas et après-midi de détente à l'hôtel ETAP (plage, piscine, planche à voile, pédalo).
+Excursion en période de Ramadan :  Attention !!! les fermetures des musées ou sites sont avancées (Musée du Caire 14h00 - Pyramide 17h00). Compte tenu de la distance Port Saïd- le Caire et de l’obligation d’être accompagné par la police, les horaires subissent un retard important. Il faut donc demander expressément au guide d’aller directement sur les lieux à visiter sans passer par les boutiques de souvenirs.
+
+10.4. Spectacles
+Spectacle avec danse à l'hôtel HELNAN à partir de 22H00.
+
+10.5. Hôtels Restaurants
+- HELNAN PORT SAID HOTEL - bonne cuisine internationale.
+- ABDU KUFTA - New Corniche Street - Cadre agréable, son kebâb est renommé dans toute l'Egypte.
+- KASTEN - New Corniche Street - Spécialités de poissons (ni carte, ni prix affichés : on marchande le tarif du repas).
+- MAXIM - vue sur le canal, très bon fish kebâb.
+- HOLIDAY
+- POPEYE
+- PIZZERIA PINO.
+
+10.6. Cérémonies et fêtes locales
+Grand pavois pour la fête nationale du             23 juillet.
+Fêtes laïques :
+- Fête du Sinaï                                                 : 25 avril
+- Fête du travail                                               : 1er mai
+- Yom El Galaa (jour de l'évacuation)            : 18 juin
+- Fête nationale (anniversaire révolution 52) : 23 juillet
+- Fête des armées                                            : 25 septembre
+- Fête nationale (anniversaire Victoire 1973) : 6 octobre
+- Fête de la Marine                                          : 21 octobre.
+- Fête de Suez                                                  : 24 octobre
+- Fête de Port Saïd                                           : 23 décembre.
+Fêtes religieuses :
+- Ramadan                                : du 11 février - 12 mars 1994 (avancé de 11 jours par an environ).
+- Petit Baïram (fin ramadan)      : 3 jours chômés (14 mars).
+- Grand Baïram                         : chômé (21 mai).
+- Jour de l'Hégire                    : chômé (19 août) (naissance du Prophète)
+- Cham El Nessim                      : célèbre l'arrivée du printemps
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Radio : "LA VOIX DU PEUPLE" émet un programme en langue française sur toute l'Egypte.
+Flash info : 08H00 - 14H00 - 21H00 : 95,4 MHz FM - 588 onde moyenne.
+TV : les informations sont présentées en français chaque jour à 17H00.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+La population chrétienne autochtone est évaluée à 40 000 personnes. Outre sept églises de rite oriental (essentiellement coptes et orthodoxes), la ville est dotée de quatre églises catholiques, desservies par trois prêtes (dont un français) et de trois églises protestantes.
+Culte catholique 
+Les Catholiques, presque tous francophones, se retrouvent soit à la paroisse Sainte Eugénie soit à l'ancienne cathédrale.
+- Paroisse Sainte Eugénie
+rue Ahmed Chawki Al Manchia - tél. 222161 près de la porte du port.
+Messes le dimanche à 08H00 et 17H30 (l'été à 18H30).
+- Ancienne cathédrale Ste Marie
+rue du 23 juillet - tél. : 229460 près du front de mer
+messe le dimanche à 17 heures.
+Pour toute urgence, s'adresser à l'ancien évêché où réside un prêtre : 
+30, rue Ibrahim, derrière la cathédrale.
+Il existe également quatre communautés religieuses féminines francophones (soit environ 25 religieuses) :
+- deux de ces congrégations travaillent en milieu hospitalier (notamment les soeurs de Notre-Dame de la Délivrance qui possèdent leur propre clinique privée) ;
+- les deux autres congrégations dirigent chacune une importante école de jeunes filles.
+Culte protestant 
+La principale église protestante est située rue Ibrahim, à quelques dizaines de mètres de l'ancien évêché catholique. Un pasteur anglophone en est chargé.
+b) Cimetières
+Port Saïd possède deux cimetières militaires renfermant 437 tombes de combattants de la première guerre mondiale. Ils sont contigus, situés à l'extrémité de l'avenue du 23 juillet, à la limite occidentale de la ville, sur le front de mer entre le stade et le poste de douane.
+- Cimetière militaire commémoratif français 
+Il dépend de l'administration des "nécropoles militaires françaises en République Arabe-Unie". C'est un cimetière franco-britannique où l'on trouve 341 tombes françaises (dont 44 sépultures de marins). Un monument central en forme de sarcophage est utilisé pour les cérémonies commémoratives annuelles. A l'entrée de ce cimetière se trouvent trois registres récapitulatifs sur les militaires enterrés dans cette nécropole. Bénéficiant d'un entretien régulier, ce cimetière est particulièrement soigné.
+- Carré militaire du cimetière civil 
+Il est situé dans un cimetière appelé "cimetière chrétien" parce que les occidentaux y sont enterrés, il jouxte la précédente nécropole. On le trouve au 3/4 de l'allée centrale.
+Composé d'un rectangle en terre battue d'environ 30 m sur 10, il est entouré d'une petite bordure de pierre. Les 96 tombes (dont trois tombes de marins) sont divisées en deux carrés de 48 stèles séparées, au centre par un mât de pavillon récemment remis en état. A l'extrémité orientale de ce rectangle se dresse une obélisque portant une inscription commémorative.
+Pour ce second cimetière, le consulat déclare se charger d'un entretien qui semble toutefois épisodique et sommaire.
+Un dépôt de gerbes à lieu le 11 novembre dans les deux cimetières militaires.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

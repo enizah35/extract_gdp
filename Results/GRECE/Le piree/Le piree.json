@@ -1,0 +1,403 @@
+{
+  "port": {
+    "nom": "Le piree",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.9422,
+    "lon": 23.6464
+  },
+  "quais": [
+    {
+      "nom": "Quai des Minerais",
+      "axe": "",
+      "type": "",
+      "longueur": "750",
+      "hauteur": "30-33 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai du silo",
+      "axe": "",
+      "type": "",
+      "longueur": "114",
+      "hauteur": "30-33 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai HETONIAN",
+      "axe": "",
+      "type": "",
+      "longueur": "801",
+      "hauteur": "30-33 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai du port ALON",
+      "axe": "",
+      "type": "",
+      "longueur": "1170",
+      "hauteur": "25 à 30 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Jetée KARAISKAKI",
+      "axe": "",
+      "type": "",
+      "longueur": "877",
+      "hauteur": "20 à 25 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai municipal",
+      "axe": "",
+      "type": "",
+      "longueur": "403",
+      "hauteur": "19 à 20 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Jetée VASSILEOS KONSTADINOU",
+      "axe": "",
+      "type": "",
+      "longueur": "472,40",
+      "hauteur": "25 à 38 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des douanes et quai AGIOS NIKOLAOS",
+      "axe": "",
+      "type": "",
+      "longueur": "457",
+      "hauteur": "30 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai ATKI XAVERIOU",
+      "axe": "",
+      "type": "",
+      "longueur": "1500",
+      "hauteur": "30 à 33 pieds",
+      "bollards": "",
+      "defenses": "fort utiles",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai aux bois",
+      "axe": "",
+      "type": "",
+      "longueur": "650",
+      "hauteur": "8 à 12 pieds",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Thémistocle",
+      "axe": "028°",
+      "type": "plein",
+      "longueur": "195",
+      "hauteur": "",
+      "bollards": "espacés de 25m",
+      "defenses": "type Yokohama",
+      "coupee": ""
+    },
+    {
+      "nom": "Dock 11",
+      "axe": "078/258",
+      "type": "plein",
+      "longueur": "220",
+      "hauteur": "1,5 m au-dessus de l’eau",
+      "bollards": "espacés de 25m",
+      "defenses": "cylindriques en bon état",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/bateau-commercial-jetee-le-piree.jpeg",
+    "photos/bateaux-brume-jetee-piree-matins.jpeg",
+    "photos/bateaux-pilotage-quai-le-piree.jpeg",
+    "photos/batiment-militaire-quai-le-piree-2.jpeg",
+    "photos/batiment-militaire-quai-le-piree.jpeg",
+    "photos/batiment-portuaire-quai-le-piree-ville.jpeg",
+    "photos/batiments-industriels-quai-le-piree.jpeg",
+    "photos/brouillard-batiments-port-piree-loin.jpeg",
+    "photos/brouillard-navires-port-le-piree.jpeg",
+    "photos/cargo-conteneurs-piree-petit-bateau-devant.jpeg",
+    "photos/carte-nautique-port-piree-1926.jpeg",
+    "photos/carte-nautique-port-piree-1988.jpeg",
+    "photos/defenses-caoutchouc-quai-piree.jpeg",
+    "photos/eglise-cotiere-fond-piree.jpeg",
+    "photos/ferries-port-le-piree-brumeux.jpeg",
+    "photos/ferry-port-le-piree-ville-fond.jpeg",
+    "photos/paysage-brumeux-port-piree-lointain-2.jpeg",
+    "photos/paysage-brumeux-port-piree-lointain.jpeg",
+    "photos/paysage-cotier-piree-lointain-montagne.jpeg",
+    "photos/plan-detaille-gares-port-piree.jpeg",
+    "photos/remorqueur-leon-port-piree.jpeg",
+    "photos/remorqueur-navigant-port-le-piree.jpeg",
+    "photos/ruines-antiques-parthenon-athenes.jpeg",
+    "photos/scalier-acces-navire-piree.jpeg",
+    "photos/tour-radar-port-le-piree.png",
+    "photos/tours-navigation-brume-port-piree.jpeg",
+    "photos/water-tower-piree-batiments-urbains.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "37.9422, 23.6464",
+    "port_apercu": "Le Pirée est un port naturel situé à 12 km d'Athènes, formant une seule agglomération avec la capitale grecque. C'est le principal port de Grèce, avec 70 % du trafic maritime national. Il dispose de 20 km de quais et peut accueillir des navires avec un tirant d'eau jusqu'à 13 mètres. Le port est divisé en plusieurs zones, dont le port de Tourko Limano réservé aux yachts, le port de Passa Limani pour les yachts et les petits navires, et le port principal du Pirée.",
+    "att_carac": "L'atterrissage au Pirée est généralement simple grâce à de nombreux amers visibles, comme l'Acropole et les feux de l'île Psyttaleia. Cependant, la présence de nombreux navires au mouillage et la brume matinale peuvent compliquer l'approche. Les courants et les vents locaux doivent être pris en compte, surtout en hiver.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Contact avec les pilotes"
+      ],
+      [
+        "13",
+        "VHF",
+        "Contact avec la capitainerie"
+      ],
+      [
+        "16",
+        "VHF",
+        "Contact avec le contrôle du port"
+      ],
+      [
+        "6",
+        "VHF",
+        "Manœuvre des remorqueurs"
+      ],
+      [
+        "9",
+        "VHF",
+        "Manœuvre des remorqueurs"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Les pilotes sont généralement compétents et parlent anglais. Ils sont obligatoires pour les bâtiments de plus de 800 tonnes.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3 compagnies civiles principales avec environ 70 remorqueurs de différentes puissances",
+    "ep_remor_obs": "Les remorqueurs sont à propulsion classique et peuvent être utilisés en fléchard ou en poussée. Les patrons des remorqueurs sont disciplinés mais peuvent manquer de réactivité.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, gas oil",
+    "rav_comb_obs": "Le gazole local contient un colorant noir, ce qui peut poser problème pour les turbines à gaz. La teneur en soufre peut être élevée.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est chlorée et de bonne qualité. Raccordement possible sur le quai avec un diamètre nominal de 50 mm.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "L'électricité n'est fournie que dans les bassins de réparation.",
+    "med_ssp": "Urgence ambulance : 166, Urgences intra-hospitalières : 108",
+    "med_hopitaux": [
+      "Hôpital Naval Akti Miaouli 721, Le Pirée - 110 lits - Cardio - Neuro - Physiothérapie - Radiologie - Caisson de recompression multiplaces. Tél : 451.24.66",
+      "Hôpital Général de l'Etat, rue Agiou Anarcyrou et Thevou Le Pirée - 225 lits - Gynéco - Chirurgie - Yeux - Nez - Oreilles - Larynx - Radiologie - Microbiologie - Pathologie - Dentistes - Maladies vénériennes.",
+      "Hôpital Municipal de Tzaniou - rue Zani et Afoutouli - Le Pirée - 264 lits - Pathologie - Chirurgie - Gynéco - Microbiologie. Tél : 0030 210 4592000",
+      "Hôpital Naval d'Athènes - rue DYNOKRATOUS (près de l'ambassade des USA - Avenue SOPHIAS). Tél : 724 53.11/15 - 721 64.51/56 - 721.64.51 - 724.13.11"
+    ],
+    "telephones": [
+      [
+        "Autorité militaire",
+        "451-11-29",
+        "Commandant militaire du port du Pirée"
+      ],
+      [
+        "Capitainerie du port",
+        "45-111-29",
+        ""
+      ],
+      [
+        "Direction du port",
+        "417-41-89",
+        ""
+      ],
+      [
+        "Officier de permanence",
+        "45-31-805",
+        ""
+      ],
+      [
+        "Port police",
+        "45-11-311",
+        ""
+      ],
+      [
+        "Douanes",
+        "451-10-31",
+        "Direction du Pirée"
+      ],
+      [
+        "Police du port",
+        "452-45-01",
+        ""
+      ],
+      [
+        "Police du port",
+        "453-18-01",
+        ""
+      ],
+      [
+        "Service de Sécurité",
+        "417-78-34",
+        ""
+      ],
+      [
+        "Brigade des Pompiers",
+        "417-64-82",
+        "34, Tsamadou et Notara"
+      ],
+      [
+        "Brigade des Pompiers",
+        "411-67-17",
+        "34, Tsamadou et Notara"
+      ],
+      [
+        "Station de pompiers du port",
+        "451-73-73",
+        "Niodochi"
+      ],
+      [
+        "Station de pompiers du port",
+        "451-75-94",
+        "Niodochi"
+      ],
+      [
+        "Station de pompiers",
+        "417-41-61",
+        "34, rue SYNTAGMATOS"
+      ],
+      [
+        "Station de pompiers",
+        "417-76-73",
+        "34, rue SYNTAGMATOS"
+      ],
+      [
+        "Station de pompiers",
+        "417-94-12",
+        "31, rue FILONOS"
+      ],
+      [
+        "Station de pompiers",
+        "417-77-12",
+        "31, rue FILONOS"
+      ],
+      [
+        "Station de pompiers",
+        "461-21-48",
+        "quai VASSILIADI"
+      ],
+      [
+        "Station de pompiers",
+        "411-67-17",
+        "rue VAS - GEORGIOU IKONIO"
+      ]
+    ],
+    "cp_autorites": "Commandant militaire du port du Pirée : Capitaine de Vaisseau. Adresse : AGIOS GEORGIOS, KERATSINI. Téléphone : 451-11-29.",
+    "cp_circulation": "Il est conseillé au personnel permissionnaire de se munir de sa carte d'identité militaire. La porte d'accès au quai des douanes était ouverte 24h/24, aucune restriction de circulation, pas de fouilles.",
+    "cp_locales": "Les plongées doivent être prévenues avec un préavis d'au moins une heure via l'officier de liaison. Pas de plongée de nuit.",
+    "cp_incendie": "N° de téléphone en cas d'alarme : 199 (numéro d’urgence) - 45 12 701 (officier de garde du port). Brigade des Pompiers : 34, Tsamadou et Notara - 417-64-82 / 411-67-17.",
+    "cp_douane": "Douanes : Direction du Pirée - square VAS AMALIAS - 451-10-31. Police - Police du port : 452-45-01 et 453-18-01. Service de Sécurité : 417-78-34.",
+    "cp_autorisations": "Les vols d'hélicoptères sont autorisés avec des restrictions plus ou moins grandes suivant les escales.",
+    "cultes_lieux": "Église Saint Paul, 23 rue Filonos (Le Pirée). Cathédrale St Denis, avenue Panepistimiou (Athènes).",
+    "cultes_cimetiere": "Cimetière franco-britannique du vieux Phalère."
+  },
+  "passages": [
+    [
+      "DIXMUDE",
+      "Février 2020"
+    ],
+    [
+      "LANGUEDOC",
+      "Avril 2019"
+    ],
+    [
+      "LATOUCHE-TREVILLE",
+      "Mars 2019"
+    ],
+    [
+      "CASSARD",
+      "Avril 2014"
+    ],
+    [
+      "DUPLEIX",
+      "Avril 2014"
+    ],
+    [
+      "VAR",
+      "Décembre 2013"
+    ],
+    [
+      "COURBET",
+      "Juillet 2012"
+    ],
+    [
+      "ARAGO",
+      "Juin 2010"
+    ],
+    [
+      "JEAN BART",
+      "Décembre 2009"
+    ],
+    [
+      "ARAGO",
+      "Juin 2009"
+    ],
+    [
+      "GAZELLE",
+      "Avril 2009"
+    ],
+    [
+      "ARAGO",
+      "Novembre 2008"
+    ],
+    [
+      "ACONIT",
+      "Octobre 2008"
+    ],
+    [
+      "ACONIT",
+      "Septembre 2007"
+    ],
+    [
+      "CDT BOUAN",
+      "Mai 2007"
+    ],
+    [
+      "JEAN BART",
+      "Mars 2007"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Février 2006"
+    ],
+    [
+      "DUPLEIX",
+      "Octobre 2005"
+    ],
+    [
+      "SOMME",
+      "Avril 2005"
+    ],
+    [
+      "JEANNE D’ARC",
+      "Avril 2005"
+    ]
+  ]
+}

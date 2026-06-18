@@ -1,0 +1,271 @@
+{
+  "port": {
+    "nom": "ibiza",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 38.9083,
+    "lon": 1.4333
+  },
+  "quais": [
+    {
+      "nom": "Quai RORO PONIENTE",
+      "axe": "026°/206°",
+      "type": "plein",
+      "longueur": "230",
+      "hauteur": "6.5",
+      "bollards": "Tous les 18 m",
+      "defenses": "Défenses type « bumpers » (L=1,5m, H=2m)",
+      "coupee": ""
+    },
+    {
+      "nom": "Dique Botafoc",
+      "axe": "",
+      "type": "plein",
+      "longueur": "414",
+      "hauteur": "",
+      "bollards": "Espacés de 23 m",
+      "defenses": "Défenses type « bumpers » (L=1,5m, H=2m)",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle Botafoc",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 7",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1.7",
+      "bollards": "13, espacés de 18 m",
+      "defenses": "Grandes défenses plates à contour métallique",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BBPD PLUTON",
+      "Juillet 2016"
+    ],
+    [
+      "CDT BOUAN",
+      "Juin 2014"
+    ]
+  ],
+  "photos": [
+    "photos/acces-ferry-port-ibiza-ouest.jpeg",
+    "photos/acces-jetee-port-ibiza-ouest.jpeg",
+    "photos/amers-jetee-port-ibiza.jpeg",
+    "photos/bateau-gris-quai-port-ibiza-2.jpeg",
+    "photos/bateau-gris-quai-port-ibiza.jpeg",
+    "photos/bateau-militaire-quai-ibiza-port-2.jpeg",
+    "photos/bateau-militaire-quai-ibiza-port.jpeg",
+    "photos/bateau-militaire-quai-port-ibiza.jpeg",
+    "photos/bateau-rocheux-cote-ibiza-ville.jpg",
+    "photos/bateaux-passagers-cote-ibiza-port.jpeg",
+    "photos/bateaux-quai-port-ibiza-jour.jpeg",
+    "photos/batiment-militaire-quai-ibiza-port.jpeg",
+    "photos/batiment-militaire-quai-port-ibiza.jpeg",
+    "photos/carte-amers-approche-port-ibiza.jpeg",
+    "photos/defense-en-beton-jetee-ibiza.jpeg",
+    "photos/defense-port-ibiza-poste-6.jpeg",
+    "photos/degradation-quai-port-ibiza.jpeg",
+    "photos/entree-port-ibiza-cote-ouest.jpeg",
+    "photos/fender-pilier-quai-ibiza-close.jpg",
+    "photos/fender-quai-port-ibiza-deteriore.jpeg",
+    "photos/fenders-jetee-port-ibiza-inspection.jpeg",
+    "photos/ferries-entrant-port-ibiza-ville.jpeg",
+    "photos/ferries-entrant-port-ibiza.jpeg",
+    "photos/ferries-quai-port-ibiza.jpeg",
+    "photos/ferry-trasmapi-port-ibiza-arrivee.jpeg",
+    "photos/fortification-historique-ibiza-dalt-vila.jpg",
+    "photos/jetee-port-ibiza-cote-ouest.jpeg",
+    "photos/limites-vitesse-entree-port-ibiza.jpeg",
+    "photos/panneau-limitation-vitesse-jetee-ibiza.jpg",
+    "photos/paysage-cotier-urbanise-ibiza-rochers.jpeg",
+    "photos/phare-cotier-roche-ibiza-mer.jpg",
+    "photos/phare-cotier-rocheux-ibiza.jpeg",
+    "photos/phare-entree-port-ibiza-mer.jpeg",
+    "photos/phare-entree-port-ibiza-paysage.jpg",
+    "photos/phare-et-batiments-port-ibiza.jpg",
+    "photos/phare-et-limite-vitesse-port-ibiza.jpeg",
+    "photos/phare-et-marina-ibiza-vitesse.jpg",
+    "photos/phare-loins-cote-ibiza-mer.jpeg",
+    "photos/phare-port-ibiza-fond-urbain.jpeg",
+    "photos/phare-port-ibiza-industrie-montagne.jpg",
+    "photos/phare-rocher-ibiza-vue-mer.jpg",
+    "photos/phare-rocheux-entree-ibiza.jpeg",
+    "photos/pilote-port-ibiza-en-mer.jpeg",
+    "photos/pilote-port-ibiza-isla-grossa.jpg",
+    "photos/pilote-port-ibiza-navigation.jpeg",
+    "photos/pilote-port-ibiza-navigation.jpg",
+    "photos/plan-amarrage-port-ibiza-details-navigations.jpeg",
+    "photos/plan-general-port-ibiza-amarrages.jpeg",
+    "photos/plan-ordonnancement-docks-botafoc-ibiza.png",
+    "photos/pluton-quai-port-ibiza-acces.jpeg",
+    "photos/port-ibiza-vue-entree-maritime.jpeg",
+    "photos/port-ibiza-vue-mer-batiments.jpeg",
+    "photos/port-ibiza-vue-mer-jetee.jpeg",
+    "photos/prise-eau-amarrage-jetee-ibiza.jpeg",
+    "photos/robinets-alimentation-eau-quai-ibiza.jpeg",
+    "photos/tourelle-navigational-rocher-ibiza.jpg",
+    "photos/vue-aerienne-port-croisieres-ibiza.jpeg",
+    "photos/vue-aerienne-port-ibiza-installations-maritimes.png",
+    "photos/vue-aerienne-port-ibiza-marina-2.png",
+    "photos/vue-aerienne-port-ibiza-marina.png",
+    "photos/vue-aerienne-port-ibiza-marinas-amarrage.png",
+    "photos/vue-aerienne-port-ibiza-marinas.jpeg",
+    "photos/vue-port-ibiza-marina-lighthouse.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.9083, 1.4333",
+    "port_apercu": "Ibiza est une île de l'archipel des Baléares en Méditerranée, située près de l'entrée du golfe de Valence. Elle est accessible depuis Palma de Majorque, Valence ou Barcelone. Connue pour son climat méditerranéen et ses rivages, Ibiza est une destination touristique prisée. La ville principale, également nommée Ibiza, a été fondée par les Carthaginois en 654 av. J.-C. et possède un riche patrimoine historique et culturel.",
+    "att_carac": "La baie est ouverte au sud entre la pointe Marloca à l'ouest et l'île Botafoch à l'est, offrant un bon abri par vents forts de NE et NW. Deux îlots, le Grand Dado et le Petit Dado, sont situés au sud. Les fonds sont de sable et algues à l'ouest d'une ligne joignant le feu du musoir de la digue-abri au phare de Botafoch.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact avec la station de pilotage"
+      ],
+      [
+        "13",
+        "156.65",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16, indicatif « IBIZA PRACTICOS »",
+    "ep_pilotage_obs": "Le pilote embarque à un demi-nautique de la digue abri. Certains pilotes parlent français.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Les remorqueurs sont de faible puissance. Le délai d'obtention du concours est d'une heure.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole par camion citerne. La commande est à formuler en unité de volume et non de masse.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau délivrée par les bouches situées sur le quai est non potable. Le ravitaillement en eau potable est assuré par des camions citernes de la société \"JUAN BUFI\" d'une capacité de 11 m3.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucun branchement électrique n'est possible.",
+    "med_ssp": "Officier de suppléance du Commandement militaire - Tel: 30 23 12 et 30 23 16 ou au Commandant de la Marine d'IBIZA - Tel: 31 12 62",
+    "med_hopitaux": "Hôpital civil - Tel: 39 70 00, adresse: CAN MISES",
+    "telephones": [
+      [
+        "Consul honoraire de France",
+        "0034 971312 031",
+        "CLAUDIO TORRES DEL MORAL"
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        "CV Suard"
+      ],
+      [
+        "Boucher français",
+        "31 46 52",
+        "Monsieur DOMINGO"
+      ],
+      [
+        "Boulanger français",
+        "31.76.65",
+        "Croissant Show"
+      ],
+      [
+        "Ship TRANSCOMA",
+        "31 36 13",
+        "Fournisseur de vivres"
+      ],
+      [
+        "Sécurité Incendie",
+        "30.25.02",
+        ""
+      ],
+      [
+        "Comisaria de policia",
+        "",
+        "Avenida de la paz"
+      ],
+      [
+        "Douane",
+        "31 52 02",
+        "Rue Auda BARTOLOME ROSELLO 21"
+      ],
+      [
+        "Commandant de la Marine",
+        "31 12 62",
+        ""
+      ],
+      [
+        "Vice-consul britannique",
+        "30.18.18",
+        "Avenida Isidoro macabich, 45"
+      ],
+      [
+        "Vice-consul hollandais",
+        "30.04.50",
+        "Via Punica, 2 B"
+      ],
+      [
+        "Vice-consul italien",
+        "30.13.49",
+        "Avenida de Espagna, 63"
+      ],
+      [
+        "Vice-consul de RFA",
+        "31.57.63",
+        "Pasage Antoni Jaune 2"
+      ]
+    ],
+    "cp_autorites": "",
+    "cp_circulation": "Le port n'est pas fermé. Accès libre pour les personnes et les véhicules.",
+    "cp_locales": "Éviter le quartier de la PENYA (drogue).",
+    "cp_incendie": "Sécurité Incendie - Tel: 30.25.02. Pas de moyens sur les quais.",
+    "cp_douane": "Comisaria de policia - Avenida de la paz. Douane : Rue Auda BARTOLOME ROSELLO 21 - Tel: 31 52 02",
+    "cp_autorisations": "L'autorisation de plonger dans le port est obtenue sans difficulté par le consulat auprès du commandant de la Marine.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.781,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_elec_spec",
+      "cp_autorites",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.65)"
+      },
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai RORO PONIENTE: 6.5)"
+      },
+      {
+        "champ": "quais[3].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 7: 1.7)"
+      }
+    ]
+  }
+}

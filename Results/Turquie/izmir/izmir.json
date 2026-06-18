@@ -1,0 +1,158 @@
+{
+  "port": {
+    "nom": "izmir",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 38.4237,
+    "lon": 27.1428
+  },
+  "quais": [
+    {
+      "nom": "Quai Cakabay",
+      "axe": "304° / 124°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "50 cm",
+      "bollards": "Bollards espacés tous les 10 mètres",
+      "defenses": "Défenses disposées par le bord",
+      "coupee": "Plate-forme pour y reposer la coupée"
+    }
+  ],
+  "photos": [
+    "photos/bateau-portuaire-quai-izmir-fond-urbain.jpeg",
+    "photos/bateaux-quai-centre-ville-izmir.jpeg",
+    "photos/batiments-port-izmir-quai-urbain.jpeg",
+    "photos/ceremonie-militaire-port-izmir.jpeg",
+    "photos/remorqueur-port-izmir-bateau-commerce.jpeg",
+    "photos/remorqueur-port-izmir-bateaux-urbains.jpeg",
+    "photos/remorqueur-port-izmir-en-mer.jpeg",
+    "photos/remorqueur-port-izmir-jetee-arriere.jpeg",
+    "photos/remorqueur-quai-port-izmir.jpeg",
+    "photos/tour-port-izmir-montagne-fond.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.4237, 27.1428",
+    "port_apercu": "Izmir, située en Turquie, est le deuxième port du pays après Istanbul. Ville moderne, elle possède des vestiges historiques et est un centre commercial majeur. Son port est stratégique, abritant une base navale et des infrastructures modernes.",
+    "att_carac": "La ville d'Izmir est en pleine expansion avec de nombreux immeubles non répertoriés sur les cartes. Les amers sont difficiles à repérer en raison des constructions non signalées. Les dannings sont à privilégier pour l'approche.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact pilote"
+      ],
+      [
+        "12",
+        "156.6",
+        "Dégagement"
+      ],
+      [
+        "68",
+        "156.4",
+        "Dégagement"
+      ],
+      [
+        "69",
+        "156.45",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "Salut à la terre uniquement lors d'escales officielles ou avec un amiral à bord, après autorisation de l'État-Major à Ankara.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Les pilotes parlent anglais et parfois français. Ils travaillent 2 jours sur 4. La prise de contact se fait en anglais.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Un pousseur de la marine turque peut être mis à disposition. Les remorqueurs ont des coques noires avec superstructure blanche et trait jaune, ou rouge avec superstructure blanche et rouge.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Livraison effectuée par camion de 20 tonnes, raccordement à bord par raccord union et serflex sur manche à hydrocarbure souple.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Fourniture de l’eau par camion citerne de 20 m3. Qualité de l’eau correcte (raccordement par manche de 45 souple et serflex).",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucun branchement possible sur le quai du port militaire.",
+    "med_ssp": "Brigade des pompiers (naval fire brigade) : tél. 631600/290. Il est possible de contacter la brigade des pompiers également directement par le 110.",
+    "med_hopitaux": "IZMIR possède actuellement 7 hôpitaux dont les principaux sont : clinique privée DOKUZ EYLÛL (tel : 259.59.59), hôpital militaire (tel : 285.96.50), hôpital d'état (tel :243.43.43), faculté de médecine du 9 septembre, clinique américaine d’Izmir (tel : 484.53.60), faculté de médecine de l'Egée (tel : 418 19 20).",
+    "telephones": [
+      [
+        "Ambassadeur de France",
+        "0 312 455 4545",
+        ""
+      ],
+      [
+        "Consul général de France à Istanbul",
+        "0 212 292 4810",
+        ""
+      ],
+      [
+        "Responsable de l’antenne consulaire d’Izmir",
+        "0 232 421 9052",
+        ""
+      ],
+      [
+        "Responsable de l’antenne consulaire d’Izmir (portable)",
+        "0 532 245 6557",
+        ""
+      ],
+      [
+        "AD en poste à ANKARA",
+        "0 533 438 86 94",
+        ""
+      ],
+      [
+        "Secrétariat AD Marine",
+        "0312 438 22 09",
+        ""
+      ],
+      [
+        "Fax AD Marine",
+        "0312 441 12 44",
+        ""
+      ],
+      [
+        "Police",
+        "155",
+        ""
+      ],
+      [
+        "Chef de la police",
+        "0232 482 13 12",
+        ""
+      ],
+      [
+        "Brigade des pompiers",
+        "631600/290",
+        ""
+      ],
+      [
+        "Pompiers",
+        "110",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le commandant du port est un capitaine de vaisseau qui est par ailleurs chargé de toutes les infrastructures sises dans la zone.",
+    "cp_circulation": "Les marins français peuvent circuler librement mais il leur est recommandé de ne se livrer à aucun acte qui pourrait être mal interprété vis-à-vis des effigies, emblèmes officiels et nationaux.",
+    "cp_locales": "Les ordures sont ramassées par le shipchandler. Les rejets sont interdits dans le port. La peinture de coque est également interdite.",
+    "cp_incendie": "En cas d'incendie, appeler IZMIR RADIO sur VHF 16 afin que les autorités soient alertées.",
+    "cp_douane": "Toutes les administrations sont tenues au courant des escales mais ni la police ni la douane n'interviennent auprès des bâtiments de guerre.",
+    "cp_autorisations": "L'autorisation de plonger sous coque peut être obtenue, mais les autorités locales exigent que les plongeurs soient accompagnés d'un plongeur turc.",
+    "cultes_lieux": "Eglise Saint Polycarpe - Gazi Osmanpacha Bulvari (messe en français à 11H30 en été). Cathédrale Saint Jean (messe à 09h00). Temple protestant à Izmir.",
+    "cultes_cimetiere": "Au cimetière catholique d'Izmir (sortie de la ville sur la route d'EPHESE) se trouve un monument élevé à la mémoire des marins français décédés en mer Egée."
+  },
+  "passages": [
+    [
+      "CDT DUCUING",
+      "Novembre 2005"
+    ],
+    [
+      "ORION",
+      "Mai 2004"
+    ],
+    [
+      "EV JACOUBET",
+      "Novembre 2003"
+    ]
+  ]
+}

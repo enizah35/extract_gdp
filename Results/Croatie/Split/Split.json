@@ -1,0 +1,284 @@
+{
+  "port": {
+    "nom": "split",
+    "pays": "Croatie",
+    "zone": "MEDOR",
+    "lat": 43.5081,
+    "lon": 16.4403
+  },
+  "quais": [
+    {
+      "nom": "Môle PROLETERSKI BRIGADA",
+      "axe": "063°",
+      "type": "plein",
+      "longueur": "160",
+      "hauteur": "7 à 9",
+      "bollards": "Tous les 25m",
+      "defenses": "Défenses type 'roues de camions' disposées tous les 25 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle DUJE",
+      "axe": "063°",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "6 à 9",
+      "bollards": "Tous les 25m",
+      "defenses": "Défenses type 'roues de camions' disposées tous les 25 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai LUKOBRAN",
+      "axe": "087°",
+      "type": "plein",
+      "longueur": "133",
+      "hauteur": "10",
+      "bollards": "Tous les 20 à 25m",
+      "defenses": "Défenses en caoutchouc espacées d’environ 25 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai BAZEN VRANJIC",
+      "axe": "087°",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "8 à 10",
+      "bollards": "Tous les 20 à 25m",
+      "defenses": "Défenses faites de pneus espacés de 20 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°2 (jetée NW)",
+      "axe": "063°",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "",
+      "bollards": "Tous les 25m",
+      "defenses": "Défenses faites de pneus superposés tous les dix mètres environ",
+      "coupee": "Coupée disposée plage AR"
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Novembre 2024"
+    ],
+    [
+      "LYRE",
+      "Mars 2023"
+    ],
+    [
+      "PROVENCE",
+      "Octobre 2022"
+    ],
+    [
+      "TAAPE",
+      "Février 2018"
+    ],
+    [
+      "RUBIS",
+      "Novembre 2016"
+    ],
+    [
+      "CDT BIROT",
+      "Avril 2015"
+    ],
+    [
+      "MARNE",
+      "Février 2015"
+    ],
+    [
+      "CAPRICORNE",
+      "Octobre 2013"
+    ]
+  ],
+  "photos": [
+    "photos/acces-cotier-port-split-jetee.jpeg",
+    "photos/amarrage-jetee-port-split-mooring.jpeg",
+    "photos/balise-meteorologique-cote-split.jpeg",
+    "photos/bateaux-militaires-quai-port-split.jpeg",
+    "photos/batiment-cotier-port-split-paysage-marin.jpeg",
+    "photos/batiment-militaire-jetee-port-split.jpeg",
+    "photos/boitier-electrique-quai-endommage-split.jpeg",
+    "photos/boitier-electrique-quai-split-cablage.jpeg",
+    "photos/bouee-amarrage-mur-port-split.jpeg",
+    "photos/bouee-avant-port-ville-split.jpeg",
+    "photos/bouee-isolee-cote-split-ville.jpeg",
+    "photos/branchement-electrique-quai-port-split.jpeg",
+    "photos/camion-dechet-jetee-port-split.jpeg",
+    "photos/cap-naturel-entree-port-split.jpeg",
+    "photos/carte-marine-split-vrata-otok-solta.png",
+    "photos/carte-maritime-amers-approche-port-split.jpeg",
+    "photos/carte-maritime-approche-split.png",
+    "photos/carte-nautique-port-split-amarrage-securite.png",
+    "photos/carte-nautique-port-split-amarrages-2.png",
+    "photos/carte-nautique-port-split-amarrages-acces.png",
+    "photos/carte-nautique-port-split-amarrages-chenaux.jpeg",
+    "photos/carte-nautique-port-split-amarrages.png",
+    "photos/carte-nautique-port-split-amers-2.png",
+    "photos/carte-nautique-port-split-amers-chenaux-2.png",
+    "photos/carte-nautique-port-split-amers-chenaux.png",
+    "photos/carte-nautique-port-split-amers-marina.png",
+    "photos/carte-nautique-port-split-amers.png",
+    "photos/carte-nautique-port-split-baies-cotes.png",
+    "photos/carte-nautique-port-split-ciovo.png",
+    "photos/carte-nautique-port-split-kanals.png",
+    "photos/carte-nautique-port-split-otok-solta.png",
+    "photos/carte-nautique-port-splitamarrage.png",
+    "photos/carte-nautique-split-kanals-amarrage.png",
+    "photos/carte-nautique-split-kanals-amarrages-2.png",
+    "photos/carte-nautique-split-kanals-amarrages.png",
+    "photos/debarquement-torons-port-split-jetee.jpeg",
+    "photos/drapeau-colline-port-split-croatie.jpeg",
+    "photos/ferry-port-split-ville-arriere-plan.jpeg",
+    "photos/ferry-ville-port-split-panorama.jpeg",
+    "photos/ilette-entree-port-split.jpeg",
+    "photos/jetee-forestiere-split-bouees-maritime.jpeg",
+    "photos/jetee-port-split-montagne-eau.jpeg",
+    "photos/jetee-port-split-montagne-fond.jpeg",
+    "photos/jetee-port-split-paysage-cotier.jpeg",
+    "photos/jetee-port-split-paysage-montagneux.jpeg",
+    "photos/lifeboats-quai-port-split-verification.jpeg",
+    "photos/maisons-cotieres-rocheuses-split-2010.jpeg",
+    "photos/monument-industriel-cote-ville-split.jpeg",
+    "photos/navigateurs-pont-entree-port-split.jpeg",
+    "photos/panorama-cotier-port-split-montagnes-2.jpeg",
+    "photos/panorama-cotier-port-split-montagnes.jpeg",
+    "photos/panorama-cotier-split-collines-mer.jpeg",
+    "photos/panorama-cotier-split-foret-ville.jpeg",
+    "photos/panorama-cotier-ville-split-2.jpeg",
+    "photos/panorama-cotier-ville-split.jpeg",
+    "photos/panorama-urbain-port-split-rochers.jpeg",
+    "photos/paysage-cotier-colline-split-marjan.jpeg",
+    "photos/paysage-cotier-depuis-bateau-split.jpeg",
+    "photos/paysage-cotier-lighthouse-split.jpeg",
+    "photos/paysage-cotier-port-split-lointain.jpeg",
+    "photos/paysage-maritime-montagnard-split.jpeg",
+    "photos/paysage-montagneux-jetee-port-split.jpeg",
+    "photos/paysage-port-split-montagnes-arriere-plan.jpeg",
+    "photos/paysage-port-split-montagnes-brume.jpeg",
+    "photos/paysage-port-split-montagnes-cranes.jpeg",
+    "photos/paysage-port-split-montagnes-jetee.jpeg",
+    "photos/pecheurs-sur-jetee-port-split.jpeg",
+    "photos/phare-ancien-entree-port-split.jpeg",
+    "photos/phare-cotier-pres-split.jpeg",
+    "photos/phare-cotier-split-roche-mer.jpeg",
+    "photos/plan-topographique-port-split-lora.jpeg",
+    "photos/port-split-mats-forest-quai.jpeg",
+    "photos/quai-port-split-bateaux-fenders-batiment.jpeg",
+    "photos/remorqueur-accompagnant-bateau-port-split.jpeg",
+    "photos/remorqueur-port-split-croatie-navigation.jpeg",
+    "photos/remorqueur-port-split-croatie.jpeg",
+    "photos/sousmarin-pres-usine-port-split.jpeg",
+    "photos/sousmarin-quai-port-split-vue-large.jpeg",
+    "photos/tableau-electrique-port-split-400v.jpeg",
+    "photos/tracteur-sur-jetee-port-split.jpeg",
+    "photos/ville-split-cote-montagneuse.jpeg",
+    "photos/ville-split-vue-montagne-port.jpeg",
+    "photos/vue-aerienne-port-split-amarrage-marina.jpeg",
+    "photos/vue-aerienne-port-split-amers.jpeg",
+    "photos/vue-aerienne-port-split-installations-maritimes.png",
+    "photos/vue-aerienne-port-split-jetees-urbaines.jpeg",
+    "photos/vue-cotiere-ville-split-bouee.jpeg",
+    "photos/vue-eloignee-ville-split-port.jpeg",
+    "photos/vue-mer-avant-port-split.jpeg",
+    "photos/vue-mer-depuis-proue-split.jpeg",
+    "photos/zones-reglementees-port-split-carte-nautique.png"
+  ],
+  "guide_port": {
+    "port_coords": "43.5081, 16.4403",
+    "port_apercu": "Split est le plus important port de la côte dalmate en Croatie, situé dans une région montagneuse et côtière. La ville, peuplée de 220 000 habitants, est marquée par son histoire romaine et médiévale, notamment avec le palais de Dioclétien. Le climat méditerranéen et les vents locaux comme la Bora et le Sirocco influencent les conditions portuaires.",
+    "att_carac": "Le port est soumis à des vents violents comme la Bora (vent froid du NE) et le Sirocco (vent chaud du Sud), qui peuvent rendre les manœuvres difficiles. Les approches par le canal de Solta sont déconseillées par mauvais temps. Les courants sont irréguliers et dépendent des vents.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial pilotes"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Contact pilotes"
+      ],
+      [
+        "9",
+        "156.45 MHz",
+        "Contact port control"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16 puis 12",
+    "ep_pilotage_obs": "Les pilotes sont généralement compétents mais peuvent manquer de réactivité. La communication peut être difficile en raison de la langue.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "5",
+    "ep_remor_obs": "Les remorqueurs sont anciens mais bien entretenus. Leur puissance varie entre 1000 et 1600 CV. Certains sont équipés de propulsion Voith Schneider.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Le port ne peut pas délivrer de gazole marine. La qualité du gazole n'est pas garantie.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "La pression est faible, nécessitant parfois l'utilisation d'un hydrophore. La turbidité peut être élevée, nécessitant des rinçages avant utilisation.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V/50Hz",
+    "rav_elec_obs": "Des groupes électrogènes de 440V/60Hz sont disponibles. Le couplage sur ces groupes est interdit, empêchant la reprise des dépenses batterie.",
+    "med_ssp": "Urgences médicales : 112, Ambulance militaire : 00385 21 354 317, Ambulance civile : 194",
+    "med_hopitaux": "Klinicka bolnica krizine: Soltanska 1, Split, 00385 21 557 111; Klinicka bolnica Firule: Spinciceva 1, Split, 00385 21 556 111",
+    "telephones": [
+      [
+        "Directeur du port",
+        "48488",
+        ""
+      ],
+      [
+        "Pompiers",
+        "93",
+        ""
+      ],
+      [
+        "Milice",
+        "92",
+        ""
+      ],
+      [
+        "Police militaire",
+        "354904",
+        ""
+      ]
+    ],
+    "cp_autorites": "Directeur du port : fonctionnaire civil. Tél. : 48488",
+    "cp_circulation": "Les permissionnaires peuvent circuler librement en tenue civile. Les véhicules attribués au bord n'ont posé aucun souci.",
+    "cp_locales": "Aucune consigne particulière dans le port civil. Les permissionnaires étaient tenus de respecter un chemin établi par les autorités locales pour sortir de la base navale.",
+    "cp_incendie": "Sur chaque quai du port civil, il y a une cabine équipée de matériel de lutte contre l'incendie. Tous les remorqueurs sont équipés de canons à eau.",
+    "cp_douane": "Milice : tél. 92, Police militaire : 354904",
+    "cp_autorisations": "Plongée autorisée avec plongeurs militaires croates uniquement. Toutes plongées calées le jour de l’arrivée.",
+    "cultes_lieux": "Cathédrale (centre ville dans l'enceinte du palais Dioclétien); Hrvojeva; Eglise Saint Francis; Gospa Fatimska; Gospa Od Milosrda; Pravoslavna crkva sv. Sava",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_types",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.45)"
+      }
+    ]
+  }
+}

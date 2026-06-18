@@ -1,0 +1,467 @@
+### SOURCE: GDP Nauplie.doc
+
+Guide particulier du port de Nauplie
+(Grèce - Crète)
+
+Edition : 1985                                                
+
+Dernière correction :                                     
+Février 2003
+Avril 2025
+
+Derniers bâtiments ayant fait escale dans ce port :
+CHEVREUIL:                                               Février 2003
+SEINE :				Avril 2025
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+L’Argolide, doigt le plus Est du Péloponnèse après l’Attique, la région de Grèce la plus intéressante à visiter. C’est le bureau du mythe et de la magie, berceau des Atrides et lieu de pèlerinage pour les fervents de la culture classique.
+En grec “ NAFPLION ” - ce qui signifie station navale - nichée au fond du golfe de l’Argolide. La légende veut que Nauplie ait été fondée par NAUPLIOS, fils de POSEIDON; le cinquième descendant du fondateur, qui s’appelait également NAUPLIOS, prit part à l’expédition des Argonautes. Son fils, PALAMEDE, à l’esprit inventif mourut pendant la guerre de Troie. D’abord cité indépendante, la ville tomba vers 628 avant J.C. au pouvoir d’Argos qui en fit son port et son arsenal. Puis elle fut, semble-t-il abandonnée avant d’échoir aux Byzantins en 395 après J.C.
+Les Francs, lors de la 4ème croisade, s’en emparèrent et c’est ainsi que NAUPLIE devint un fief d’Othon de la Roche. En 1377, elle fut placée par ses derniers seigneurs francs sous la protection des Vénitiens, qui l’appelèrent “ NAPOLI DE ROMANI ” et la fortifièrent soigneusement si bien que même les Turcs ne purent l’occuper ni en 1500 ni en 1537 lors des guerres de conquête. Finalement, la ville fut cependant cédée aux Turcs en 1540 lors de la signature du traité de paix entre le sultan ottoman et Venise.
+Au XVIème et XVIIème siècles NAUPLIE fut la capitale de la Morée (ou Achaïe) sous la domination turque. Le doge vénitien Morosini la leur enleva en 1686 et la garnison vénitienne s’y maintint jusqu’en 1715, date de la conquête généralisée du Péloponnèse par les Turcs.
+Dès le début de la guerre d’indépendance (1821-1831) les insurgés grecs parvinrent à reprendre NAUPLIE aux Turcs. Leurs succès furent consolidés par le soutien de la “ Triple Alliance ” (Angleterre, France et Russie) dont les escadres détruisirent la flotte turque à NAVARIN. En 1829, NAUPLIE devint capitale de la Grèce libérée et c’est en l’église d’Aghies Georgies que Gap d’Istria, premier gouverneur de Grèce fut assassiné et que le premier roi de Grèce Othon de Bavière prêta serment le 5 février 1833, avant de transférer son trône à Athènes en 1834.
+Dans un site admirable, au pied d’un éperon rocheux couronné par l’impressionnante citadelle vénitienne de Palamède, NAUPLIE est aujourd’hui une plaisante petite ville de 10500 habitants, douce et paisible qui ne semble avoir été créée que pour la joie des vacances. Nauplie est ainsi un lieu de villégiature très prisé des athéniens le week-end ou pendant les vacances.
+Le port de NAUPLIE peut accueillir un bâtiment de taille inférieure ou égale à un aviso.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques - D5
+- Instructions nautiques américaines Pub132bk EASTERN MEDITERRANEAN (p.200)
+- Carte 7284
+- Carte GB1683
+Il existe une carte grecque du port de NAUPLIE n° 414/1 (à jour correction n° 145/90). Cette carte est à une échelle suffisante.
+
+2.2. Caractéristiques particulières
+- L’atterrissage ne pose pas de difficultés particulières, NAUPLIE se trouvant au fond du golfe.
+- Le découpage des côtes du golfe au radar est excellent.
+
+2.3. Mouillages extérieurs
+MOUILLAGE D’HYDRA :
+Avec l’autorisation du Commandant du port, il est possible d’accoster pour la nuit de 21H00 à 08H00 (absence de Ferry).
+Il est également possible de s’embosser à l’extérieur de la darse pour toute la durée du séjour en mouillant à l’extérieur de la darse et en amarrant l’arrière du bâtiment sur les bittes situées au pied du feu vert de la jetée.
+Commandant du port d’HYDRA :
+Lieutenant de Vaisseau (LT)
+Hellenic Coast-Guard
+LIMENARCHEION - HYDRA
+Bureau : Tel : 0298 52279
+Novembre 1996 - B.C.R. “ VAR ” - A mouillé deux maillons et demi. Le mouillage sur fond vaseux est de très bonne tenue. Pendant le mouillage, il a été observé des coups de vent de secteur Ouest soufflant jusqu’à 40 nœuds (50 nœuds par rafales), d’une durée allant jusqu’à tris heures. Ces coups de vent forment une petite houle et un clapot qui rendent les mouvements d’embarcation très difficiles avec la terre.
+
+2.4. Heure en service
+- Bravo en hiver - Charlie en été (à partir du 1er avril)
+
+2.5. Veille radio
+La Capitainerie du port effectue une veille VHF chenal 12 et 16 (généralement jusqu’à 23H00)
+
+2.6. Amers
+Quelques amers remarquables apparaissent sur les cartes et ENC, mais beaucoup n’y apparaissent pas.
+Ceux qui apparaissent :
+
+Entrée du port
+
+Forteresse Bourdzi
+
+
+Feu de chenal tribord
+
+
+Feu Arvanitia
+
+
+Horloge
+
+
+Bouée de chenal bâbord
+
+
+.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Il n’y a pas à NAUPLIE de batterie capable de répondre au salut à la terre.
+
+3.2. Pilotage
+Le pilotage n’est pas obligatoire; on prend le pilote à l’arrivée mais on peut s’en passer à l’appareillage si la météo est favorable.
+Le pilote embarque à 1 nautique des passes. Il se présente à bord d’une petite embarcation de transport de passagers ne portant aucune marque distinctive. Il n’y a qu’un seul pilote (privé).
+
+Embarcation de transport de passager servant de pilotine
+
+3.3. Remorquage
+Le port ne possède pas de remorqueur. Il est possible d’en faire venir du Pirée si nécessaire, moyennant un préavis de 4 jours ouvrés. 
+
+3.4. Conditions d'accostage
+Profondeur de 8 à 9 mètres au quai central. Dans l’angle Sud-Est du quai, il a été relevé des fonds à 6m seulement sur une trentaine de mètres vers le Nord.
+
+3.5. Amarrage
+Le quai central est défendu par des pneus et possède seulement trois bites, de plus, de petits arceaux marquant la bordure du quai au véhicules peuvent gêner le passage des aussières ou de la coupée.
+Tous les quais sont attenants à des parkings goudronnés de 80 à 100 places maximum. Le port ne possède pas de moyens de levage fixe. Les navires civils sont déchargés à l’aide de grues routières. 
+Le quai Est est défendu par des pneus sur toute sa moitié Sud (environ 200m) et par des défenses actives sur sa partie Nord. Les pneus sont de faible diamètre et ne suffiraient pas pour des bâtiments avec dévers. Les boudins de pneus sont espacés d’environ 7m. Le quai possède des bollards espacés de 20m sur toute sa longueur. 
+
+
+3.6. Equipement des postes d'amarrage
+Trois bollards sur un quai de 80m. Le Bollard ouest est formé de 2 bites dont une seule est utilisable (avis des lamaneurs). Le quai est bien défendu par des défenses Panama
+Quai Est : Des bollards tous les 20m. Quai défendu par des pneus d’environ 60cm de diamètre.Ces défenses sont suffisantes pour un BSAM. 
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le Capitaine du Port (Harbour Master) est un militaire appartenant au corps de direction des ports (mélange de nos affaires maritimes et de la coast-guard).
+La capitainerie du port (port office) se trouve dans KOTSONOPOULOU (rue perpendiculaire au quai Est adresse : 21100 GRECE)
+Avril 2002: le capitaine de corvette NICOLAS ALEVIZOS assure les fonctions de commandant de port.
+
+4.2. Circulation du personnel
+Aucune restriction
+Le portail pour sortir du port se trouve à une vingtaine de mètres de l’angle entre les quais Est et Sud. Entrées et sorties du personnel surveillées par un binôme de gardes côtes helléniques. Le quai donne immédiatement sur la ville et est à cinq minutes à pied du centre-ville.
+
+4.3. Horaire des permissionnaires
+Pas de consignes particulières.
+L’activité nocturne de la ville cesse vers 02H00.
+
+4.4. Tenue des permissionnaires
+Pas de consignes particulières.
+
+4.5. Patrouilles - Lieux interdits
+Avril 2002 SM LE BIHAN : un camp de gitans est installé à proximité du site archéologique de Tirynthe (environ 5 km du centre ville). Ce quartier est à déconseiller en raison de vols à la tire possibles.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Un bureau de douane se trouve sur le port. En cas de problème, on peut faire appel à la police par l’intermédiaire de la capitainerie du port (VHF chenal 12 ou en s’y rendant à pied (5 minutes).
+
+4.9. Autorisations diverses
+Pas d’information.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Madame Catherine Tzannetoulakou
+39, rue d’Argos et Aegiou
+NAUPLIE (21100)
+tel : 0752  28390 - 28551
+Avril 2025 SEINE : Madame Tzannetoulakou prend à cœur son rôle de consule honoraire. Elle se rend disponible et propose de faire découvrir la ville de Nauplie. Elle est avocate à la cour de cassation. 
+b) Militaire
+Les problèmes concernant les escales se traitent avec l’attaché de Défense à ATHENES.
+tel : +30 210 239 1059 / +30 693 705 4308
+c) Personnalités françaises diverses
+Avril 2025 – SEINE : M Dimitri Xylinas, conseiller du commerce extérieur de la République Française. M Xylinas travaille pour le groupe Bolloré et habite Nauplie. 
+
+5.2. Autorités locales
+Les autorités locales sont dans l’ordre de préséance :
+- le vice-président du conseil régional d’Argolide (avril 2025 : M Vassilis Sideris) (élu)
+(Fusion du préfet (fonctionnaire) et du vice-président du conseil régional, élu. Il occupe un poste équivalent à celui d’un président de conseil départemental en France, et est adjoint du président de la région Péloponnèse.)
+- Le Maire de NAUPLIE (avril 2002 : M Dimitrio Orfanos) (élu)
+- Le Colonel, commandant le Centre d’Instruction du Génie (avril 2002 : colonel Antonopoulos)
+adresse : KENTRO MHCANIKOU – NAUPLIOU - 21100 - GREECE
+- Le Commandant de la police de NAUPLIE et de l’Argolide (poste tenu par un colonel de gendarmerie).
+La gendarmerie est supprimée en 1985 et les gendarmes versés dans la police.
+ASTUNOMIKH DIEUQUNSH ARGOLIDAS – NAUPLIOU - 21100 - GREECE
+Avril 2002 : préfet de police : colonel Foutsis
+- Le Capitaine du Port (poste tenu par un capitaine de corvette. Avril 2002 : capitaine de corvette Alevizos)
+LIMENARCIO – NAUPLIOU - 21100 – GREECE
+
+5.3. Visites
+Avril 2025 SEINE : Le Commandant n’a rendu visite à aucune autorité. 
+
+Avril 2002 SM LE BIHAN : le commandant a rendu visite aux personnalités suivantes :
+- Préfet du département d’Argolide
+- Maire de Nauplie
+- Commandant du génie militaire
+- Préfet de police
+- Commandant du port
+Un repas officiel à bord a réuni ces mêmes personnes. Un coquetel à bord a rassemblé 200 personnes.
+
+5.4. Presse et information
+Avril 2025 SEINE : Une équipe de la télévision locale s’est rendue à bord à l’occasion de l’ouverture du bâtiment aux visites. Plusieurs équipes de journalistes ont couvert le dépôt de gerbes au monument des Philhellènes français. 
+
+Avril 2002 SM LE BIHAN : une équipe de la télévision locale s’est rendue à bord à l’occasion du repas officiel et du coquetel
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie locale est l’euro.
+
+6.2. Postes – Courrier
+Le bureau de poste se trouve à proximité de la rue Konstadinou et des stations d’autobus et de taxis (à 10mn du port) ouvert de 07H40 à 16H00.
+Les dépêches “ départ ” doivent être déposées avant 09H00.
+
+6.3. Téléphone
+Avril 2025 SEINE : les téléphones portables français fonctionnent partout en Grèce. 
+
+6.4. Transports locaux
+Station de taxis et d’autocars Place NIKETARA.
+Les autocars assurent la liaison avec les villes voisines (à l’usage de la population locale), sans halte aux sites archéologiques.
+Voitures de location :
+Avril 2025 SEINE : plusieurs agences de location de voitures se trouvent à proximité immédiate du port. L’application « Uber » renvoi vers des taxis. 
+
+Agence STAIKOS RENT A CAR sur le port.
+Conditions : 23 ans - permis 24 mois.
+Liaisons maritimes :
+Voir agence de voyages, 2 rue Bouboulinas
+Des liaisons maritimes rapides avec le PIREE et les îles d’HYDRA et POROS existent.
+Possibilité de louer des mobylettes (50 cm3 type VESPA) pour la durée de l’escale à des prix intéressants.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+- Ravitaillement en gazole possible par camions citernes en provenance d’Athènes.
+- Demande par lettre d’escale.
+Avril 2002 - SM LE BIHAN - Pas de ravitaillement possible selon LOGCOMB DIRCOMIS PARIS.
+
+7.2. Eau
+Eau distillée
+Disponible aux mêmes conditions que le gazole.
+
+Eau douce
+- disponible toute la journée sur le quai
+- branchement en adaptant une manche souple de 45 du bord, sans raccord, sur une manche souple de 45 à l’aide de serflex.
+- Compteur au poste de distribution.
+Le ravitaillement en eau douce au quai central se fait par un branchement sur le quai avec un tuyau d’arrosage (débit 1 m3/heure).
+Mars 2002 - SM LE BIHAN- Branchement en eau douce sur le quai par raccord OTAN. Compteur en ligne.
+Avril 2025 – SEINE : Branchement par raccord OTAN type « Storz », compteur en ligne. Adaptateur Storz/DSP nécessaire. Pression de 8b dans le circuit.
+
+Eaux usées : 
+Pas d’information
+Avril 2025 – SEINE : camion de collecte des eaux noires sur le quai équipé d’une pompe d’aspiration ; le bord a préféré vidanger avec sa propre pompe. 
+
+7.3. Electricité
+Aucune installation.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Fournisseurs :
+Avril 2025 SEINE : la société Gelasakis a été mandatée par l’ambassade. Cette société, habituée des bâtiments de la marine nationale, donne entière satisfaction. 
+
+7.5. Fournitures diverses
+- Blanchisserie - teinturerie : 36 rue STOIKOPOYLOY
+- Cordonnerie : 26 rue STOIKOPOYLOY
+La bijouterie Gold Corner (tel : (0752) 25003) consent des réductions aux Français (15 à 20%) à condition de payer en espèces .
+
+REPARATIONS
+Pas d’information.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Bonne.
+
+9.2. Règlement de santé
+Dispositions classiques.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Inexistant.
+
+9.4. Hôpitaux et formalités d'admission
+Une seule polyclinique : 55 lits.
+NAFPLION HOSPITAL (sur la route d’Epidaure)
+ASKLIPIOU AVENUE
+tel : 0752 27309
+Possibilités chirurgicales : à l’hôpital général d’Argos tel : 0751 27330
+Il n’existe pas de banque de sang. Au cas où une transfusion serait nécessaire, il appartiendrait au port d’approvisionner l’hôpital.
+Août 1995 - BSR CHAMOIS : un membre de l’équipage a reçu une consultation et subi une opération chirurgicale dans le service orthopédique de l’hôpital d’ARGOS pour réduction d’une luxation de l’épaule. Soins de très bonne qualité.
+Octobre 1995 : un marin de l’ANQUETIL a bénéficié de soins dentaires chez :
+Michalis E. KALLIANOS
+Théséos 6 - NAUPLIE
+tél. (0752) 22715
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Tous les sports peuvent être pratiqués à titre privé. Plages.
+Plage très agréable à TOLON, petite station balnéaire à 11 km au sud-est de NAUPLIE.
+
+10.2. Clubs officiers - Foyers du marin
+Il existe un club d’officiers rue IPSILANDROU.
+
+10.3. Excursions
+Archéologiques :
+- Epidaure (30 km)
+- Corinthe (65 km)
+- Mycènes (25 km)
+- Tyrinthe (5 km)
+- Athènes (146 km)
+Promenades à NAUPLIE :
+- au site de Palamède ou au château de Bourtzi.
+- au pied dans la ville haute.
+- Musée d’archéologie et musée folklorique (costumes)
+- Transports par cars (146 km) ou par hydroglisseur (1h 50mn) pour Athènes.
+La forteresse Vénitienne mérite une visite, escalier de 842 marches, prévoir de bonnes chaussures pour explorer tous les recoins.   
+
+10.4. Spectacles
+A Epidaure, de juillet à la mi-août, se déroule un festival de théâtre antique.
+Les pièces jouées en grec ancien restent captivantes par l’expression des acteurs.
+
+10.5. Hôtels Restaurants
+Très nombreux hôtels toutes catégories.
+Hôtel de luxe :
+XENIA Palace Hôtel
+Acronauplie
+Hôtel Agaemnon - correct et deux fois moins cher que le Xenia.
+Hôtel Dioscouri - tenu par un grec marié à une française. Peu cher et recommandé par représentant ambassade.
+tel : (0752) 285.50 - 286.44
+Hôtel « King Othon » rue farmakopoulou recommandé par un français résidant à Nauplie.
+Hôtel Amfitrion - tel : (0752) 273667
+Nombreuses boîtes de nuit, discothèques (rue Sigrou)
+Restaurants de poissons nombreux et de qualité.
+Savouras Taverne
+Rue Bonboulinos
+Restaurant FLATOS (en face du quai Est), conseillé par le guide du routard, offre d’excellents repas (spécialités, à des prix très raisonnables) et son patron parle le français.
+
+10.6. Cérémonies et fêtes locales
+Avril 2025 SEINE : Dépôt de gerbes au monument des Philhellènes français en présence de la consule honoraire de France à Nauplie, du vice-président du conseil régional d’Argolide, du maire de Nauplie, de l’attaché de défense et d’autres officiels. La fanfare municipale a joué les hymnes nationaux. 
+
+Occasionnellement, un dépôt de gerbe au monument des philhellènes ( voir para.suivant) a  lieu en présence de l’ambassadeur de France à Athènes.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Eglise catholique romaine, rue FOTOMARA. Messes le dimanche à 10H00 et 19H00.
+Il existe 7 églises orthodoxes.
+Agia Georgios
+Place Georgion
+Le culte est célébré le samedi et dimanche à 9H, 11H, 17H et 19H; en semaine à 17H et 18H.
+b) Cimetières français 
+Il n’existe pas de cimetière français à NAUPLIE mais un monument aux Français est érigé à la mémoire du maréchal Maison, du général Fabvier, de l’Amiral de Rigny et des marins et soldats français morts pour l’indépendance hellénique.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

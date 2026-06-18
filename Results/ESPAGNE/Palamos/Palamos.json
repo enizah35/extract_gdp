@@ -1,0 +1,181 @@
+{
+  "port": {
+    "nom": "Palamos",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 41.8489,
+    "lon": 3.1256
+  },
+  "quais": [
+    {
+      "nom": "ANTIC MOLL COMERCIAL",
+      "axe": "170",
+      "type": "plein",
+      "longueur": "160",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses Gibraltar espacées de 10 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Digue de Abrigo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BELLE POULE",
+      "Juillet 2007"
+    ],
+    [
+      "TIANEE",
+      "Février 1998"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "41.8489, 3.1256",
+    "port_apercu": "Palamos est située sur la Costa Brava, entre Barcelone et Rosas, à 60 km de la frontière française. La ville s'est développée autour de son port, protégé des vents sauf ceux du sud-ouest. Le tourisme et la pêche sont les principales activités économiques.",
+    "att_carac": "L'atterrissage s'effectue avec le feu du cap San Sebastian comme amer principal. Les amers incluent la tour Valentina, le feu de la pointe de Palamos, et l'église de Palamos. Les mouillages extérieurs sont possibles par 20m de fond.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "09",
+        "",
+        "Contact avec la station de pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 09",
+    "ep_pilotage_obs": "Le pilote parle anglais.",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Le ravitaillement en combustible n’est possible que par camion.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Douce",
+    "rav_eau_obs": "Branchement avec compteur.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital : Camarcal de Palamos, rue de l’hôpital - Tél: 60 01 60, Ambulatori Seguritat Social – Tél: 31 60 75",
+    "telephones": [
+      [
+        "Police-secours",
+        "092",
+        ""
+      ],
+      [
+        "Guardia Civil",
+        "31 41 87",
+        ""
+      ],
+      [
+        "Douane",
+        "31 44 38",
+        ""
+      ],
+      [
+        "Consul honoraire de France à Giron",
+        "972 22 74 24",
+        ""
+      ],
+      [
+        "Ambassade de France en Espagne",
+        "91 423 89 00",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        ""
+      ],
+      [
+        "Bureau de poste",
+        "314821",
+        ""
+      ],
+      [
+        "SARFA (Bus)",
+        "60 02 50",
+        ""
+      ],
+      [
+        "Crurisa Circuit Urba (Bus)",
+        "31 64 84 ou 31 85 85",
+        ""
+      ],
+      [
+        "Taxis",
+        "31 50 25",
+        "Parada taxis : rue Lopez Puigcerver"
+      ],
+      [
+        "Taxis",
+        "31 47 17",
+        "Parada taxis : rue Pompeu Fabra"
+      ],
+      [
+        "Office du tourisme",
+        "60 05 50",
+        ""
+      ],
+      [
+        "Complexe sportif municipal",
+        "31 84 16",
+        ""
+      ],
+      [
+        "Club nautique",
+        "31 58 71",
+        ""
+      ]
+    ],
+    "cp_autorites": "M Josep MARSAT, capitaine maritime du port.",
+    "cp_circulation": "Aucune restriction de la part des autorités.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "La douane est située dans la zone du port.",
+    "cp_autorisations": "Plongée : Plongées sous coque autorisées. Contacter la capitainerie par VHF.",
+    "cultes_lieux": "Eglise paroissiale Santa Maria del Mar.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_oblig",
+      "ep_remor_obs",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "cp_locales",
+      "cp_incendie",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

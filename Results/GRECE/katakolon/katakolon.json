@@ -1,0 +1,112 @@
+{
+  "port": {
+    "nom": "katakolon",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.6667,
+    "lon": 21.3167
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 m",
+      "defenses": "Tous les 25 m",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "PLUTON",
+      "Juin 1995"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "37.6667, 21.3167",
+    "port_apercu": "Katakolon est un port grec situé sur la côte ouest du Péloponnèse. Il est protégé par le cap Akra Katakolon et est principalement connu pour l'exportation de raisins de Corinthe. Le port peut accueillir des navires avec un tirant d'eau de 7 mètres.",
+    "att_carac": "Le port de Katakolon est identifiable par le feu d'Akra Katakolon lorsqu'on arrive du nord. Il offre un abri sûr pour les navires.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Appel et urgence"
+      ],
+      [
+        "12",
+        "156.6",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "Partiel",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Possibilités par chalands en petites quantités.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Délivrance d’eau douce par bouches disposées sur le quai. Pression de 2 à 3 bars.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "Aucune restriction de la part des autorités.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.344,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_pilotage_oblig",
+      "ep_pilotage_contact",
+      "ep_pilotage_obs",
+      "ep_remor_oblig",
+      "ep_remor_nb",
+      "ep_remor_obs",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_autorites",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

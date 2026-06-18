@@ -1,0 +1,1640 @@
+### SOURCE: Larnaca mod OSPH.doc
+
+Guide particulier du port de Larnaca
+(Chypre)
+
+Edition : 2020                                                   
+
+Dernière correction :                                        
+
+MARS 2021
+						      
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA FAYETTE			 	Janvier / Février / Mars 2015
+CDT DUCUING 			Janvier 2015
+L’ADROIT				Mars 2015
+LA FAYETTE                                              Novembre 2015
+MONTCALM				Février 2017
+DUPUY DE LOME			Juin 2018
+AUVERGNE				Octobre 2018
+LANGUEDOC				Mars 2019
+LA FAYETTE 				Novembre 2019
+FREMM AUVERGNE			Février / Mars 2021
+
+Sommaire
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1 Services sanitaires du port : urgence, ambulances
+8.2 Hôpitaux et formalités d’admission
+
+9. DISTRACTIONS 
+9.1 Liens internet vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+11. CULTES – CIMETIERES
+Cimetières français uniquement
+APERÇU GÉNÉRAL
+Généralités historiques et géographiques
+L'île de Chypre est la troisième île de la Méditerranée avec une superficie de 9 251 km2. Elle a une longueur maximum de 240 kilomètres d'est en ouest et une largeur maximum de 95 kilomètres du nord au sud. Sa côte rocheuse de 700 km de long est découpée et son relief très accidenté ; deux chaînes montagneuses s'élèvent l'une au nord du pays, l'autre au centre, elles culminent au mont Olympe à 1 952 mètres. C'est entre ces deux chaînes de montagne que l'on trouve la partie la plus fertile du pays.
+La population de l'île est actuellement (2012) de 1 120 500 habitants dont 285 000 dans la partie Nord (estimation) ; elle est composée majoritairement de chypriotes grecs pour plus de 80% et de chypriotes turcs.
+En 1960, Chypre a obtenu son indépendance et est devenue une république parlementaire membre du Commonwealth.
+En 1974, la Turquie s'est emparée du nord de l'île, occupant 37 % de sa superficie ; fin 1983, était proclamée la République Turque de Chypre du Nord, reconnue par la seule Turquie.
+La Force des Nations Unies à Chypre (UNIFICYP, environ 1500 hommes) est stationnée le long de la ligne de démarcation (ligne ATTILA).
+LARNACA (ou LARNAKA) est la troisième ville de Chypre (environ 66400 habitants) après NICOSIE, LIMASSOL. 
+Ses principales activités sont le tourisme et l'exploitation du port, qui peut recevoir des navires de 15 000 tonnes.
+Son aéroport international est desservi par des vols directs de Paris CDG. L’autre aéroport international de l’ile est à PAPHOS où sont régulièrement déployés des aéronefs militaires français. Les anglais ont deux bases militaitres sur l’ile dont une base aérienne à AKKROTERI (à proximité de Limassol). La seconde emprise britannique est à Dekelia à une trentaine de kilomètres de Larnaca.
+ATTERRISSAGE
+Caractéristiques particulières
+L'approche du large est bien décrite dans les I.N. aux paragraphes 10.3.
+Les amers les plus remarquables sont du sud au nord :
+le minaret de JAMI KEBIR,
+la jetée du large du port principal, et son feu rouge,
+la cheminée carrée en briques rouges, située à 270 degrés du feu rouge 0,47 m,
+la torchère la plus haute, en général allumée dans le 340 du feu rouge 0,83 m.
+Le dôme blanc de l’église Santa Maria, cité dans les I.N. n’est plus visible en raison de la construction de nouveaux bâtiments aux abords du port.
+Ces amers sont parfois difficiles à identifier de loin, particulièrement en cas de brumes matinales.
+La nuit, les amers les plus caractéristiques sont:
+la torchère, quand elle est allumée, et l'extrémité de la jetée Nord du port, bien visible grâce à un éclairage orange remarquable ;
+la tannerie indiquée sur la carte française, non visible, ne peut pas servir de relèvement constant pour la présentation dans les passes ;
+une petite bouée rouge au sud de la jetée nord donne la position de la base de l’enrochement. D’après le pilote, le fond y est de 12 mètres.
+Éléments de météorologie: 
+En été, les conditions météorologiques à proximité de LARNACA sont très régulières :
+au lever du jour, le taux d'humidité important provoque parfois des bouchons de brume s'étendant à 2 ou 3 nautiques au large. Le vent est généralement nul, deux à trois heures plus tard, le vent se lève rapidement du nord, et atteint 10 à 15 nœuds ;
+dans la journée, le vent tourne régulièrement par l'est, jusqu'à atteindre son maximum dans le milieu de l'après-midi, soufflant entre 15 et 25 nœuds du S.W. ;
+deux heures avant le coucher du soleil, le vent tombe rapidement et tourne à l'ouest. Il reste faible pendant la nuit.
+Des bouchons de brume au lever du jour avec vent nul ont été observés en mars/avril. Une brise thermique se lève dès le milieu de la matinée ; par phénomène de convection l’ennuagement progressif du ciel s’effectue jusqu’à la mi-journée. Les nuages de type cumuliforme peuvent prendre un caractère orageux. La brise thermique cesse en fin d’après-midi, annule la convection et ceci le retour à un temps calme en soirée et la nuit.
+En octobre la visibilité peut être assez mauvaise pour l’atterrissage (brume côtière) et le vent assez soutenu tombe dès la fin d’après-midi. Le feu vert de jetée est alors visible tardivement.
+Il y a peu d’amers utilisables pour l’atterrissage. Les jetées des deux ports sont les principaux amers, mais elles sont facilement identifiables. 
+L’approche de Larnaca est facilitée par la simplicité de sa côte et la régularité de la remontée des fonds. 
+Il n’y a qu’une seule marque latérale tribord qui matérialise le chenal d’accès aux passes.
+
+Approches du port de Larnaca
+
+Vue des passes du port de Larnaca
+
+Mars 2018 – Jean Bart :
+L’atterrissage se fait facilement en utilisant le sommet de Koryfí Stavrovoúni (688 m) [34° 53,2' N — 33° 26,2' E], le groupe de cheminées au Nord de la baie de Larnaca [34° 58.78’N – 033° 44.81E] et une distance radar.
+
+
+Koryfí Stavrovoúni
+
+
+Groupe de cheminées [34° 58.78’N – 033° 44.81E]
+
+L’approche s’est effectuée sur un axe au 290° sur la haute torchère puis sur l’axe au 240° vers l’entrée du port. Aucune difficulté rencontrée pendant la navigation. Les éléments radar et optiques sont cohérents avec le GPS visualisé sur la carte ENC. La bouée latérale Td est correctement positionnée et une bouée jaune marque toujours l’extrémité Sud-Est de la jetée Td.
+
+
+La haute torchère
+
+Novembre 2019 – La Fayette :
+
+Au nord de l’accès au port, à l’est des coffres reportés sur les cartes (SENIN et papier), un coffre de couleur jaune a été observé, ce dernier n’apparaissant pas sur les cartes. De même, une bouée située au sud du brise-lames Nord au niveau des passes, qui n’apparaît pas non plus sur les cartes (SENIN et papier), a été observée.
+
+ 			    Position du coffre et de la bouée supplémentaire
+
+FREMM Auvergne – Mars 2021 : Une dérive importante peut être observée à l’entrée du port. Etant réglé « AV0 » sur la route d’entrée au port, nous avons pris jusqu’à 15° de dérive droite. Il est préférable d’être « AV1 » pour limiter ce phénomène.
+
+2.2. – Veille radio.
+
+Mars 2018 – Jean Bart :
+La prise de contact avec le port sur VHF 14 n’a réussi que 30 minutes avant l’arrivée du pilote.
+
+FREMM Auvergne – Février 2021 : Idem Jean Bart.
+
+ENTRÉE AU PORT
+Salut et honneurs
+Il n'est pas prévu d'installation susceptible de rendre un salut à la terre.
+Pilotage
+Le contact avec les pilotes se fait sur VHF canal 14.
+Les 4 pilotes (capitaines au long cours) paraissent tous très sûrs. Ils ont acquis une bonne pratique des bâtiments de guerre français, dont ils connaissent les caractéristiques. Il peut arriver qu’ils soient deux à bord, ce qui peut créer une certaine confusion (RETEX 2014)
+Ils sont particulièrement sensibilisés aux effets du vent. Ils n'autoriseraient sans doute jamais un bâtiment à manœuvrer dans le port sans pilote à bord, mais savent rester très discrets et n'interviennent qu'au moment opportun.
+Ils parlent anglais, mais peuvent donner une partie de leurs ordres en français.
+Le pilote est en liaison radio avec les remorqueurs et le chef de l'équipe de lamanage ; ce dernier fournit en permanence au pilote les informations de distance du quai et des bâtiments voisins. Les lamaneurs sont très efficaces.
+Les mouvements des pilotes s'effectuent généralement à proximité de la bouée d'atterrissage à 1 000 yards des passes ; il existe deux pilotines : une vedette de plaisance récente de couleur blanche le (KERKOUROS) et une autre embarcation de couleur bleue beaucoup plus ancienne.
+
+Pilotine (octobre 2018)
+
+Il est préférable de faire mouvement (accostage ou appareillage) dès 6 heures du matin, avant que le vent ne se lève.
+Les bâtiments sortant manœuvrent toujours les premiers, les bâtiments civils manœuvrent généralement avant les bâtiments militaires.
+Les postes à quai sont attribués chaque jour à 11H00 pour le lendemain, au cours d'une réunion à la Direction du Port. Les mouvements de la journée sont inscrits au tableau du bureau des pilotes (entrée "CUSTOMS", 2ème étage, au fond du couloir et au-dessus du bureau des autorités portuaires).
+En cours d'escale, les bâtiments peuvent être amenés à appareiller et mouiller devant LARNACA afin de libérer les postes à quai pour les cargos, en particulier pendant la saison des pommes de terre et primeurs d'avril à juin, et celle des agrumes en septembre et octobre. Une réunion quotidienne se tient à 11h00 le matin pour décider des mouvements du lendemain. Il est souhaitable de faire une visite au directeur du port pour négocier la place à quai.
+Les heures d'ouverture de la capitainerie du port (heures locales) sont :
+de 06H00 à 14H00 du lundi au vendredi,
+de 06H00 à 13H00 le samedi.
+
+Délais d'appareillage inopiné :
+Pendant les heures ouvrables, on peut disposer d'un pilote et d'un remorqueur sans délais.
+En dehors des heures ouvrables ces mêmes services nécessitent en principe deux heures de préavis. Il faut contacter soit le Consul, soit les vigiles de l'entrée de la zone portuaire, pour toucher le directeur du Port.
+
+Mars 2018 – Jean Bart :
+Le pilote est arrivé avec 30 minutes en retard. Assez directif, il laisse néanmoins manœuvrer. Il dirige plutôt bien ses remorqueurs (de façon énergique mais sans danger toutefois). Pour l’appareillage, le pilote n’a pas suffisamment pris en compte l’inertie d’un bâtiment à hélices à pales fixes. La manœuvre s’est déroulée en sécurité.
+
+Octobre 2018 – Auvergne :
+Le pilote est arrivé à l’heure. Il guide ses remorqueurs aussi bien en grec qu’en anglais, les équipages des deux remorqueurs n’étant pas de même nationalité. A l’accostage il s’est montré très directif dans la manœuvre, mais de bon conseil. Il n’est pas intervenu dans la manœuvre d’appareillage.
+
+Mars 2019- Languedoc :
+La prise de contact avec le port sur VHF 14 n’a réussi que 30 minutes avant l’arrivée du pilote. Néanmoins, le pilote a embarqué avec 10min d’avance. Pilote ayant déjà effectué une manœuvre sur FREMM Il s’est conformé à l’idée de manœuvre du LGC pour l’accostage, est resté attentif au cours de la manœuvre et n’a pas hésité à conseiller le commandant. Il a fait agir les remorqueurs sur ordre LGC.
+
+Novembre 2019 – La Fayette
+Prise de contact avec « Larnaca Port Control » (Ch14) 1h avant l’arrivée du pilote. Pilote à l’écoute de notre idée de manœuvre, n’ayant agi que sur ordre LFY en fin de manœuvre pour coller le bâtiment. 
+
+FREMM Auvergne – Février 2021 : Le contact avec le pilote n’a été effectif que 30 minuts avant la prise de pilote soit à 08h00B pour une prise de pilote à 08h30B et un accostage à 09h00B. Pas de retard constaté. Le pilote est professionnel malgré un dialogue difficile pour la phase de positionnement final car il a demandé successivement plusieurs repositionnements en arrière afin de permettre l’accostage des remorqueurs entre l’étrave et le quai des patrouilleurs.
+Par ailleurs, une escorte est possible dès lors que l’on se rapproche du port.
+
+Remorquage
+Il existe trois remorqueurs, un de 650 CV (ZENON), un de 1500 CV (ONISILOS) et un VOIGHT de 3500 CV (MARION).
+Les remorqueurs sont de couleur bleue avec superstructures blanches.
+Le bord fournit les remorques pour les remorqueurs de petite taille. Le MARION, fournit un spring tensionné sur tambour.
+Les remorqueurs sont très efficaces. Les pilotes imposent parfois la prise de remorqueurs, quitte à les laisser en remorque molle.
+Jusqu’en 2014, les manœuvres des remorqueurs étaient parfois trop énergiques et ont amené à des réactions des bords (notamment PE pour éviter rapprochement trop rapide du quai). Depuis 2017 les remorques utilisées sont des remorques flottantes et les manœuvres se déroulent de manière nominale.
+
+
+Remorqueur « marion »
+
+Remorqueur Marion (centre) et petits remorqueurs
+
+Novembre 2019 – La Fayette :
+Deux remorqueurs de type VOGHT étaient présents pour la manœuvre d’accostage du LFY : remorqueur type Voight « Marion » pris en fléchard à l’arrière et remorqueur type Voight « EDT Pitheas » pris sur bosse sur l’avant Bd.
+Lors de l’appareillage, le « Pitheas » a rallié la manœuvre avec 5 min de retard obligeant le bâtiment à appareiller qu’avec un seul moyen : Voight « Marion » pris en fléchard à l’arrière. Sans difficulté particulière.
+
+Remorqueur « Marion » et « EDT Pitheas »
+
+FREMM Auvergne – Février 2021 : Lors de nos accostages, un remorqueur a été pris en fléchard à l’avant et le second en tireur pousseur à l‘arrière. Les remorques sont restées molles pendant toute la manœuvre. Pour nos appareillages, les remorqueurs ont été pris en fléchard avant et arrière. Un nouveau remorqueur a été livré au port (photo de droite ci-dessous
+
+Conditions d'accostage
+Le port principal de LARNACA, port artificiel en eaux profondes draguées à 12 mètres est compris en deux brise-lame courbés ; l'accès se fait par un chenal de 107 mètres de large orienté à 241 degrés. Un marnage maximal de 40 cm a été observé.
+Il comporte : 
+sur la face interne du brise-lames Nord, un quai de 326 m, orienté à 288 degrés ;
+une jetée flottante de 200 m partant de la rive ouest ;
+sur la face interne du brise-lames sud, un quai de 340 m, orienté à 249 degrés et comportant à son extrémité ouest une rampe pour navire roulier.
+3.4.1.	Quai Nord 
+
+Vue aérienne du quai Nord
+
+Vue du quai Nord depuis les passes d’entrée du port
+
+Le quai nord se compose du poste N°1, à l’est, et du poste n°2, à l’ouest.
+La muraille du quai immergée est droite jusqu'au fond. Celui-ci varie de 8,50 m (2ème bollard au nord du quai) à 10 m. Il est muni de défenses immergées (prévues).
+
+Mars 2014 – Cassard :
+L'accostage au quai nord, poste ouest, tribord à quai, ne pose pas de problème si l'on dispose d'un remorqueur pour aider à virer à droite dès l'entrée du port. Le remorqueur agit alors en pousseur.
+
+
+Accostage quai N, tribord à quai (2014)
+Juin 2018 – Dupuy de Lôme :
+
+Dupuy de Lôme accosté au Quai Nord, poste 1
+
+
+Appareillage du quai N, tribord à quai, avec évitement dans la darse (2018)
+
+L'appareillage s'effectue à l'aide de deux remorqueurs pris en flèche, l'évitage étant assuré par le seul remorqueur de l'arrière.
+La coupe du quai (voir ci-dessous) autorisant une certaine pointe (10 degrés au moins) pour un bâtiment équipé de sonar de coque, cette manœuvre serait réalisable à l'aide d'un seul remorqueur.
+
+Octobre 2018 – Auvergne :
+L’accostage au poste n°1 requière une vigilance vis-à-vis du ponton flottant, mal dessiné sur SENIN.
+Le ravitaillement en gasoil requière de s’accoster tribord à quai pour une FREMM, de façon à avoir les raccords en face de la PLH.
+
+La manœuvre d’accostage tribord à quai au poste n°1 nécessite de virer franchement (sur demande du pilote) dès le franchissement des passes puis de venir se placer parallèle au quai avant de translater vers le poste. Le positionnement final place le tableau arrière à environ 8m des vedettes accostées au ponton flottant.
+
+Manœuvre d’accostage préconisée par le pilote au quai nord, poste 1
+
+Avec un vent de secteur NW, l’appareillage nécessite de s’écarter du quai et de venir se placer dans l’ouest à hauteur du poste n°2, de façon à avoir de la place pour culer et effectuer la manœuvre d’évitement dans le cercle prévu, sans crainte de s’approcher du ponton flottant.
+
+Mars 2019- Languedoc :
+Le quai est axé au 287°/107° et mesure 326m. Il comprend 18 bollards espacés de 20m. La hauteur du quai est de 1,70m.
+
+Novembre 2019 – La Fayette :
+Accostage Td à quai au quai Nord poste n°1 (partie Est) entre les bollards n°09 et 16. En final, le vent n’a eu aucune influence puisque le hangar au toit bleu abritait la manœuvre.
+Digue Nord : la carte électronique est peu fidèle à la réalité puisque la digue est surreprésentée (enrochement immergé apparaissant comme une digue standard). Le tableau arrière passe au minimum à 43m du ponton flottant (mesure effectuée au télémètre laser).
+
+ Manœuvre d’accostage « La Fayette »
+
+3.4.2.	Ponton flottant
+
+Vues du ponton flottant
+L'accostage au ponton flottant ne pose aucun problème.
+À l'appareillage, il est plus simple et plus rapide pour un aviso de sortir en marche arrière jusqu'aux passes que de s'éviter dans le port.
+Ce ponton est amarré par quatre chaînes qui n'engagent pas les manœuvres.
+
+3.4.3.	Quai sud
+Le quai sud présente sur toute sa longueur et jusqu'au fond une parfaite régularité ; à 30 cm sous le niveau moyen de la mer, il présente un retrait de 80 cm par rapport à sa muraille visible, puis descend en plan incliné pour rejoindre au fond (9 m) la verticale de cette muraille. A 5 mètres de profondeur, ce retrait est de l'ordre de 40 cm, ce qui permet aux bâtiments possédant un bulbe sonar de prendre par rapport à ce quai, une pointe supérieure à celle que permettrait un quai droit.
+Le quai est suffisamment défendu (défenses cylindriques, hauteur 1m20, diamètre 0.7m, espacées de 20m).
+Grâce à ce retrait et à la hauteur du quai, une frégate F70 n'est pas limitée en pointe.
+Pour les bâtiments de guerre français, l'accostage au quai sud s'effectue le plus souvent dans sa partie Est pour laisser libre le quai des ferries. Le bâtiment peut alors dépasser de moitié.
+L'accostage sur bâbord cap au 249 est rapide et sans difficulté ; cependant, lors des présentations sur la partie est, il faut particulièrement veiller à ne pas dépasser le cap du quai (249), car le bâtiment viendrait s'appuyer sur le coin, mal défendu, et surtout sur des blocs immergés qui prolongent le quai de quelques mètres.
+L'appareillage est délicat sans remorqueur, en raison d'un phénomène d'aspiration de l'arrière dans le bassin qui borde l'extrémité de la jetée sud et dont les fonds ne sont pas sains.
+Deux manœuvres d'appareillage sont possibles :
+sortir le bateau en marche arrière (casser l'erre en arrière avant de larguer la remorque pour ne pas la mettre dans les hélices) ; 
+s’éviter à l'intérieur du port.
+Les pilotes préfèrent la deuxième manœuvre, qu'ils exécutent très bien à l'aide d'un remorqueur à l'arrière.
+L'accostage sur tribord à quai au quai sud est plus délicat et nécessite un évitage complet. Cette manœuvre s'effectue par la droite dans le cercle d'évitage du port ou à l'extérieur, avec un ou deux remorqueurs en flèche. Compte tenu de la présence du remorqueur et de peu de place disponible, la manœuvre est conduite par le pilote et ne laisse qu'une faible marge d'action pour le Commandant.
+Cette position à quai permet, d'une part, un amarrage plus confortable lorsqu'une partie du bâtiment doit dépasser du quai ; d'autre part, l'appareillage est plus simple et du plus rapide, l'étrave se trouvant tournée vers la sortie et peut s'effectuer sans remorqueur.
+La grue doit potentiellement être déplacée sur l’arrière pour la mise en place de la coupée et pour ne pas masquer la réception Syracuse ou TVSAT pour une FLF.
+
+
+La partie Nord-Est du quai est prolongée, sous la surface, par des blocs en béton d’environ 2m de haut, formant des marches jusqu’au fond et cela, sur environ 20m.
+
+
+
+
+Concrètement, les hélices du Jean Bart se situaient au niveau d’un bloc de béton à 6m de profondeur.
+
+De plus, dans la partie « alcove », le long de la digue Sud, il y a un 1er palier à environ 8m, puis, 6m puis 3m. Fond de sable, posidonie. Un enclos métallique s’y trouve également en surface. 
+
+3.4.4.	Quai nord
+Le quai Nord mesure 327m de long. Son orientation est 287°/107°. La profondeur au niveau du quai est de 11,5m. La hauteur du quai est de 2m. Le quai possède 18 bollards espacés de 20m.
+Une demande de défenses de type « Yokohamas » est nécessaire pour des bâtiments à fort dévers de coque.
+Un ponton flottant est situé à l’est de ce quai et peu gêner à la manœuvre.
+
+Amarrage
+Les quais nord et sud, hauts de 1,90 m environ, sont très bien équipés en bollards (tous les 20m au quai sud, idem au quai nord). Des boudins en caoutchouc de 30 à 70 cm de large, disposés tout le long des quais, constituent de bonnes défenses. Le seul danger important à l'accostage se situe à l'extrémité est du quai sud, dont le coin est mal défendu et qui est prolongé sur quelques mètres par des blocs immergés qui ne dépassent cependant pas l'axe du quai. Lorsqu'une partie du bâtiment dépasse du quai à l'est, des aussières sont passées sur les bollards de la jetée du large, distants d'au moins 80 mètres.
+Le quai Sud est un quai céréalier, il est donc important de disposer des gardes rats lors d’un accostage quai sud.
+
+Équipement des postes d'amarrage
+MARS 2018 – JEAN BART :
+LE QUAI NORD EST EQUIPE DE DEFENSES PNEU DE 60CM D’EPAISSEUR QUI PEUVENT S’AVERER INSUFFISANTES. LES BOLLARDS, ESPACES TOUS LES 20 METRES SONT EN BON ETAT.
+
+
+DEFENSES PNEU ET YOKOHAMA
+
+
+Octobre 2018 – Auvergne :
+Les Yokohama fournies sont de dimensions suffisantes pour les FREMM (2m de diamètre).
+Une coupée est fournie et mise en place par grue.
+
+
+Novembre 2019 – La Fayette :
+Quai Nord équipé de défenses en pneus. 2 Yokohama demandées et présentes pour contrer le fort dévers de coque de la FLF. Les bollards du quai Nord s’étendent du n° 01 au n°18, d’Ouest en Est et sont espacés de 20m entre chaque bollard.
+ 
+
+
+FREMM Auvergne – Février 2021 :
+Accostage de l’Auvergne Quai Nord – partie Est.
+
+Escales de SNA
+
+Escales de SNA
+Seul le quai Nord semble susceptible de recevoir des SNA (à couple d’un bâtiment français).
+CONSIGNES DU PORT
+Autorités du port
+Il est bon de rendre visite le premier jour au directeur du port pour se présenter, et chaque jour à la capitainerie (action réalisée par le consul honoraire)  pour se renseigner sur les mouvements du port, qui sont fournis sans problème sur demande a 11h00.
+« Cassard » mars 2014 : Les relations avec les autorités du port se font via le consul honoraire de France à Larnaca. Il peut relayer les demandes de plongées et les demandes de mise à l’eau des embarcations. Les autorités peuvent néanmoins être jointes sur VHF 16 ou VHF 14.
+
+CYPRUS PORTS AUTHORITY  -  Port of Larnaka
+ Tel
+Mobile 
+Fax 
+
+e-mail
+LARNACA.PORT@cpa.gov.cy
+ 
+ 
+ 
+
+Cyprus Ports Authority - Port of Larnaka
+24-81 52 25
+ 
+24-63 56 30
+
+Georgia
+MALLIAPPI
+ 
+Téléphoniste
+poste: 0
+ 
+ 
+
+Georgios
+MOUSOULIOTIS
+Capt.
+Directeur
+poste: 126
+ 
+ 
+
+Georgia
+PANTELI
+ 
+Secrétaire
+poste: 127
+ 
+ 
+
+Theodoros
+PAPADOPOULOS
+ 
+Sécurité
+poste: 120
+99-33 00 79
+ 
+
+Entrée du port
+ 
+ 
+Tel: 24-63 64 66
+poste: 132
+ 
+ 
+
+Numéros de téléphone des autorités portuaires chypriotes
+Circulation du personnel
+La porte d'accès à la zone portuaire est constamment ouverte aux piétons mais est surveillée par des vigiles. Les taxis peuvent pénétrer jusqu'à minuit dans l'enceinte du port ; l’accès des véhicules de location est autorisé lorsque les gardiens de la porte possèdent le numéro d’immatriculation des voitures. Un exemplaire du laisser-passer est remis au poste de contrôle à l'entrée du port, l'autre étant conservé par le conducteur du véhicule.
+Une photocopie de bonne qualité de la carte d'identité (civile ou militaire) peut suffire.
+Le poste de garde doit être prévenu à l'avance de la venue d'invités civils.
+Le quai sud est situé environ 40 minutes à pied du centre-ville. Il est préférable de mettre en place une liaison par bus pour les permissionnaires.
+Consignes locales
+Les bâtiments au mouillage ne sont autorisés à faire accoster leurs embarcations que dans l'enceinte du port de commerce.
+Enlèvement des ordures (compris dans les taxes portuaires). À quai une benne de couleur bleue est disposée et vidée toutes les 24 heures. Au mouillage, une barge vient tous les jours.
+Incendie
+POMPIERS : TEL : 24 80 42 80/81
+Douane – Police
+POLICE MARITIME : NEOPHYTOS NEOPHYTOU 24 817 982
+POLICE CENTRALE : 24 80 40 40
+Service d'ordre chypriote à LARNACA : Tél. 199.
+Autorisations diverses
+Vols d'hélicoptères:
+Les vols sont possibles à partir du bâtiment à quai ou au mouillage. Un message de survol doit être adressé à l'Ambassade avec un préavis d'une semaine. Il est également possible de faire des points fixes avec l’autorisation du port.
+Plongées:
+Les plongées sous coque sont possibles au mouillage comme à quai. La procédure est la suivante : 
+1) la veille de chaque plongée, les bâtiments doivent prendre contact avec le « Cyprus Joint Rescue Co-ordination Centre » CJRCC afin de lui donne les horaires et le nombre des plongeurs.
+TEL  : 24 643 005
+FAX : 24 643 254.
+2) le CJRCC regarde la disponibilité des caissons de décompression, se charge de prévenir la police  et met en alerte son équipe locale (Larnaca et Limassol). 
+3) Avant chaque plongée, les bâtiments doivent également contacter les autorités portuaires (VHF14 « Larnaca VTS » ou VHF 18 « Larnaca Port Authorities) afin de leur donne les horaires et le nombre des plongeurs (idem que pour JRCC).
+Les  autorités portuaires doivent être également informées lorsque les plongées sont terminées.
+4) En cas d'accident il faut appeler le JRCC qui se charge de déclencher les secours.
+
+JOINT RESCUE CO-ORDINATION CENTER (J.R.C.C.) LARNACA  
+
+
+TELEPHONE :
+SATELLITE PHONE: 
++357 24643005
++870 772545696
+AFTN:
+LCLKYCYX
+
+FAX:
++357 24643254
+INMARSAT-C:
+421099999
+
+EMAIL: 
+jrcc_cyp@cytanet.com.cy
+rescuecy@gmail.com
+ 
+ 
+
+WEBSITE:
+http://www.mod.gov.cy/jrcc
+
+ADDRESS:
+50 Spyrou Kyprianou, IRIDA BLD No3, 11th floor, 6057 Larnaca, Cyprus
+
+Deux caissons hyperbares sont présents à Chypre. L’un d’eux est à l’hôpital de Larnaca (10 minutes en voiture depuis le port).
+
+FREMM Auvergne – Février 2021 :
+Les autorisations de plongée et de mise en œuvre d’embarcation sont à demander avant l’escale au COC de la marine chypriote (cyprusnavy@cytanet.com.cy).
+Pendant la plongée le contact doit être permanent avec la police maritime (Marine Police, canal 16). Il est à noter que ceux-ci ne répondent pas toujours à la VHF.
+FREMM Languedoc – août 2024 :
+Consignes du responsable du port de Larnaca (Cpt. Demosthenous Charalambos) : 
+les plongées s’effectuent seulement de jour ;
+le canal VHF pour obtenir les autorisations de plongée est VHF 18 ;
+pour plonger sur le ZENOBIA, envoyer une demande aux adresses suivantes :
+MicKefalonitis@cpa.gov.cy (Michalis Kefalonitis)
+stastavrou@cpa.goc.cy (Stavros Stavrou)
+IacManoli@cpa.gov.cy (Iacovos Manoli)
+lapilots@cpa.gov.cy (Larnaca pilots)
+laport@cpa.gov.cy (Larnaca port)
+Se faire confirmer ces adresses par la MDD. 
+RELATIONS EXTERIEURES
+Représentation françaises
+Diplomatique et consulaire
+Bien que l’attaché de défense accrédité auprès de la république de Chypre soit résident à Damas, un attaché des forces terrestres et un secrétaire militaire sont en poste auprès de l’ambassade de France à Nicosie. En conséquence, il est indispensable que les documents préparatoires aux escales (lettres d’escale, cartons d’invitation,...) soient adressés à la mission militaire de Nicosie, chargée de la préparation des escales, et non à la mission militaire de Damas.
+
+Ambassade
+Monsieur l'ambassadeur René Troccaz
+Tél : 00 357 22 58 53 00
+
+Consulat
+Consul honoraire de France à Larnaca :  Sozos-Christos THEODOULOU     
+Tel: +357 24656318
+Fax: +357 24623215
+Mob. : + 357 99 440 691
+sctheodoulou@gmail.com
+
+
+
+AD
+Lieutenant-colonel (Air) Robert Hazemann
+tel bureau (00.357) 22.58.55.57 
+tel mob (00 357) 96 32 63 52 
+robert.hazemann@diplomatie.gouv.fr
+
+AAD
+Maître principal Samuel Dussaussois
+Assistant de l’attaché de Défense
+Près l’ambassade de France en République de Chypre
+Tel : + 357 22 58 55 56
+Mob : +357 99 42 12 65
+Fax : +357 22 58 55 50
+mmfrance@cytanet.com.cy
+samuel.dussaussois@diplomatie.gouv.fr
+
+
+Autorités locales
+Préfet de LARNACA : M. KYPROS
+Direction portuaire : n° 24.81.52.25 - Portable : 99 53 71 99
+Direction douanière : n° 24.80.14.08
+Poste centrale : 24.80.24.50 ou 24.80.24.01 
+Aviation civile : 24.30.47.99
+Station Centrale de Police Larnaka	 : 00 357 24 804 040
+Police Maritime Larnaka : Quartier général de la Pol. Mar. à Limassol, tel : 00 357 25 805 377
+Sapeurs-pompiers :   00 357 24 804 280
+Visites
+Le commandant a rendu visite :
+au major général KYRIMIS, commandant de la première division 
+au captain VALVIS, commandant de la marine chypriote
+à M. Andreas MOYSEOS, maire de LARNACA
+Ces personnes étaient également présentes au déjeuner officiel présidé par l'ambassadeur de France à Chypre M. DEPAIGNE
+TÉLÉPHONES UTILES
+Vers la France composer le 0033 puis les 9 derniers chiffres.
+Les numéros de téléphone ont 6 chiffres, précédés d’un indicatif si l’on appelle d’un portable ou d’une autre ville de l’île (le 24 pour Larnaka).
+Pas de borne téléphonique au quai Sud, le bord achète une carte en ville pour activer le portable du bord sur le réseau GSM local.
+Pour appeler de France : 00 357 24 + 6 chiffres.
+N° carte France TELECOM : 800 900 33 (automatique).
+De nombreuses cabines à carte sont installées dans l’enceinte portuaire. Toutes ces cabines possèdent un numéro d’appel.
+Ces cartes sont en vente auprès de nombreux commerçants installés à proximité du port (kiosques à journaux, épiceries,…).
+Pour les fréquences radio, très peu des fréquences demandées ont été autorisées. Il faut, dans la mesure du possible, minimiser les demandes.
+Les fréquences accordées s’échelonnent de 6 à 22 MHZ.
+RAVITAILLEMENT
+Combustible
+Délivrance de quantités inférieures à 100 tonnes avec préavis de un jour ouvrable par camions citernes de 14 tonnes, débit de pompage de 20 tonnes/heure, plusieurs camions sont disponibles. Les stocks sont près du port.
+Janvier 2002 : SM LEBIHAN
+Livraison de 60 tonnes par navire (VERONICA).
+Formalités administratives avec NICOSIE prises en charge par l'agence de LARNACA.
+Horaires BRAVO :
+lundi de 06H00 à 15H30
+mardi de 06H00 à 20H30
+mercredi de 06H00 à 21H00
+jeudi de 06H00 à 21H00
+vendredi de 06H00 à 21H00
+samedi de 06H00 à 13H00
+Il n'est pas possible de se ravitailler en dehors de ces horaires.
+Quantité maximum pouvant être délivrée : 595m³ avec deux jours de préavis. Dépend du niveau des stocks. Si une régularité de ravitaillement s'établissait, les quantités raffinées seraient adaptées pour assurer la délivrance.
+Autorisation d'exportation obtenue par société livrancière.
+Possibilité d'embarquement à la bouée des pétroliers selon créneau laissé par trafic prioritaire du ravitaillement en but avec raccord 8 pouces à brides de 13,5 pouces 8 trous, débit à préciser.
+Compte tenu de l'imprécision des jauges des camions citernes et pour éviter tout litige sur la quantité délivrée, il est préférable de n'embarquer le combustible que par compartiments de camions entiers, seule unité de mesure dont on est à peu près sûr. La capacité max des camions est de 36m³.
+Le débit dépend fortement des moyens employés et varie de 60 m³/h (camion) à 180 m³/h (barge). La qualité du gasoil est dans la norme.
+
+Octobre 2018 – Auvergne :
+Gasoil : ravitaillement par pipeline sur le quai Nord, raccord et manches fournis par l’agent, débit observé 144m3/h, TCF mesurée très médiocre (3.48). Pas de compteur sur le point d’embarquement mais quantité facturée cohérente avec la quantité embarquée.
+
+
+F44 : embarquement par LOGTROM prépositionné à Chypre par le DLSEA et mis à disposition par le Ship. Nécessite l’embarquement d’un kit de pompage avant le départ du port base.
+ 
+Livraison de carburéacteur 
+Mars 2019- Languedoc : Embarquement de 201m3 de gazole par barge (TCF 1.38) à 120m3/h. Ravitailleur : ISLAND PETROLEUM, vérification systématique des soutes de la barge avant et après embarquement.
+
+Novembre 2019 – FLF La Fayette : Le ravitaillement s'est effectué par camion,  il a été rapide et aucun problème n'a été rencontré. Des raccords OTAN ont été utilisés. Les 4 camions sont arrivés en même temps 30 minutes après l’accostage.  Le branchement s'est fait rapidement. Le pompage a été très court pour un ravitaillement par camions (environ 80 cbm/h).   La comparaison avec la mesure du bord a révélé une légère différence en la faveur du La Fayette (environ +5 cbm).
+Eau
+Ravitaillement en eau par le quai (moyen principal) ou par navire citerne accosté à couple (secours). Le raccord avec le navire citerne est de type DN100 avec bride plate à 8 trous. Le débit est de 120m³/h.
+Par le quai, embarquement par manches de 3 pouces, raccordement par système quick release et raccord visse OTAN de 2 pouces.
+Pression d'eau à l'embarquement (environ 3 bars).
+Branchement sur le quai par le service des eaux. L’eau reste disponible pendant la durée de l’escale. En cas de coupure, contacter le service des eaux (par l’intermédiaire de Mme le Consul).
+Demande à effectuer dans le message de demande d'escale.
+Le relevé du compteur est effectué lors du branchement.
+La vidange des eaux noires est réalisée tous les jours le matin. Un camion d’une vingtaine de m³ se charge de la récupération.
+
+
+Octobre 2018 – Auvergne :
+Ravitaillement par le quai (Quai Nord). Certificat de potabilité fourni par le Ship avant l’accostage. Compteur sur le point de ravitaillement. Raccord OTAN.
+
+Mars 2019- Languedoc : Eau douce: Ravitaillement par le quai avec compteur. Certificat de potabilité Ok. Nombreux insectes et nuisibles sur le quai, préconisons de déposer de la poudre insecticide à proximité de la manche eau douce et des aussières
+Electricité
+Aucun courant disponible au port de LARNACA, mais il est possible de demander un DA sur le quai.
+INFRASTRUCTURES MEDICALES
+Urgences (police ou pompiers) : 199 ou 112
+Sauf urgences immédiate (déclenchement des secours puis CR aux autorités) ; toujours passer par la mission française (qui est en relation avec le consul honoraire) pour demandes médicales externes au bord (bilan aux urgences, rdv spécialisé etc..). 
+Mars 2019- Languedoc :
+En dehors d’une urgence immédiate, il faut privilégier le contact avec le consul honoraire de France à Larnaka, Mr Sozos-Christos THEODOULOU joignable au 00 357 24 62 32 15 ; ou Mr Andréas DIMITRIOU au 00 357 99 451 197 ; qui peuvent organiser les examens selon notre demande, ainsi que les transferts. Ils sont très disponibles et compétents.
+Service sanitaire du port : urgences, ambulances
+Pas d’information.
+Hôpitaux et formalités d'admission
+Hôpital de Larnaca : 
+Numéro Central :      00 357 24 800 500
+Services d’urgence : 00 357 24 304 322 / 00 357 24 800 368
+Hôpital : Larnaca General Hospital - Route de Nicosa à 4,5 km du port.
+Caisson hyperbare (Hôpital de Paralimni): 23-20 00 00 
+Remarques : 
+L’hôpital public de Larnaca est assez moderne mais vieillissant, offert par les USA à Chypre. Personnel compétent. Matériel de qualité. Services d’urgences avec des ambulances. Accueil courtois et efficace dans les services tant médicaux qu'administratifs. 
+Les démarches d'enregistrement ainsi que le raccourcissement du délai d'attente peuvent être facilités par la présence d’un officiel (consul). 
+Il est nécessaire de passer par le Service des Urgences pour l'inscription. Une consultation par un médecin urgentiste est requise avant toute consultation spécialisée.
+Le courrier et la consultation se font en Anglais. 
+Forfait à acquitter (d’une dizaine d’euros).
+Privé :
+PROGNOSIS (MRI Scan, CT Scan, Ultrasound) Privé
+2 Tefkrou Anthia, 6045 Larnaca
+Tel : 24-25 10 00
+Mars 2019- Languedoc : Bon centre de radiologie, bien équipé. RDV rapide en 24h pour un scanner et en moins de 3h pour une radiographie. Compte rendu Radio dans la demi-heure et compte rendu Scanner dans les 24h, avec le CD.
+Simos Kyriakides ; 40, Gr. AFXENTIOU ; 24-65 20 00
+Ayios Raphael Private Hospital ; 25 GORDIOU DESMOU; 6045 Lar. ; 24-84 08 40
+Synesio Medical Centre ; 15 Raphael Santi, 6052 Lar. ; 24-64 11 11
+Coordonnées du dentiste (parle anglais): Dr Georges VRAHAS 24 Filiou Zannetou Tel: 00 357 24 657 474 
+En 2015, une consultation dentiste en urgence au cours de l’escale a été demandée et obtenue dans l’heure auprès du spécialiste, le Dr. Thimoty PAVLOU. Le cabinet était d’une propreté exemplaire, l’aide de l’assistante dentaire admirable, et la qualité des soins et du diagnostic irréprochables. 
+Dr. Pavlou- Akamia center, flat 304 (opposite main Police station)- 24 620 670
+Opthalmologue - Photos Alexandrou
+Stratigou Timayia 68, Joanna Court 401
+Tel : 24-66 21 17
+Une consultation d’ophtalmologie le 26/02/2013 auprès du Dr. Photos Alexandrou (86, Spyros Kyprianou Avenue – Joanna Court Flat 401, 6052 Larnaca – Tél : 246 621 17 ; 996 345 80) Cabinet très bien équipé, personnel parlant anglais. Facturation adressée au consul.
+À Larnaca, les pharmacies de garde sont fermées à partir de minuit.
+DISTRACTIONS
+Lien internet vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants
+Footing le long des plages. Tennis, piscine et sauna dans les hôtels.
+Le terrain de football de l'AMERICAN ACADEMY peut être utilisé le dimanche, le prêt se fait à titre purement amical en contactant madame EFTERPI Business administrator LEOFOS GRIGORY AFXENTION.
+Une rencontre contre une équipe chypriote peut être organisée à l'ALEXANDER Bar-Restaurant, en demandant au propriétaire si son équipe désire jouer. Niveau assez bon, ambiance sympathique. ALEXANDER Front de mer - Tel 55544 Demander Demetris.
+Une rencontre de football a été organisée contre une équipe de la garde nationale chypriote (équipe de très bon niveau). Les Chypriotes ont fourni les moyens de transport.
+Plongée
+L’épave du ZENOBIA  (34°53,650N – 033°39,650E)  est située à 1,5 Nq du port de Larnaca. Reposant sur un fond de 43 mètres, elle est accessible aux PLB, la sonde la plus haute étant à 16 mètres. L’épave est facilement relocalisable en raison du nombre d’embarcations mouillées à l’aplomb (particuliers ou clubs de plongée). Pour des raisons de sécurité, il est recommandé de ne pas pénétrer à l’intérieur de la coque (8 accidents depuis son naufrage en 1980).
+
+Plongée sur l’épave du ZENOBIA dans les approches de Larnaca
+Le Viking Divers Club propose des baptêmes (45€) et deux plongées sur épave (80€). Des formations sur 2 à 4 jours (formation PADI) peuvent également être délivrées pour des tarifs entre 200€et 350€.
+Observations : Club de plongée très professionnel, les prestations ont été très bien réalisées.
+Le personnel très sympathique a fait preuve d'une attention et d'un encadrement qui ont permis des plongées en toute sécurité autant pour les baptêmes que pour les plongées sur épave.
+Coordonnées: Viking Divers Club
+2 Ithakis Street - Dhekelia Road
+PO Box 42589 - 6500 LARNACA
+Tel: 00 357 24 644 676
+Mobile: 00 357 99 682 765
+Web: www.viking-divers.com
+Mail: vdivers@spidernet.com.cy
+Sport
+Un match de foot entre le club amateur de Larnaca et l’équipe du bord a pu être organisé le dernier jour d’escale au Lidavia Futbol Club. Terrians synthétiques à l’extérieur (à l’origine terrains format « futsal » qui sont ouverts pour faire un terrain de foot à 11). 
+Une participation financière de 5€ par joueur est demandée par le propriétaire. Il est également possible de louer un arbitre pour 20 €. 
+Un tournoi de beach volley a également pu être organisé par le moniteur de sport du bord, les terrains étant disponibles à l’entrée de la Marina. 
+Clubs officiers - Foyers du marin
+Pas d’information.
+Excursions
+Agence ORPHAMIDES et MURAT.
+Kyprotour ; Mme Elena Vorka
+Mettre en garde le personnel lors des excursions à NICOSIE, lors des passages du Pila de ne pas pénétrer en territoire turc.
+En 2017, une excursion à Pafos sur une journée a été organisée par la société MANTOVANI PLOTIN. 
+TEL : 00 357 24 84 33 50 ou 00 357 24 84 33 33
+Mail : l.joergensen@mantovani.com.cy 
+Spectacles
+Un centre culturel français à NICOSIE - Demander à Mme MURAT de communiquer le programme trimestriel.
+Nombreuses discothèques dans la ville.
+Hôtels Restaurants
+Nombreux hôtels et restaurants le long du bord de mer et dans le centre. Par exemple :
+GOLDEN BAY (luxe) : 64.54.44.
+LORDOS BEACH (3 étoiles) : 64.74.44.
+RESTAURANT « LES PALMIERS » sur le front de mer (très bon accueil).
+Cérémonies et fêtes locales
+le 28 octobre est jour férié (fête des héros de la résistance) ;
+le 25 mars est un jour férié, équivalent de notre 14 juillet.
+CULTES – CIMETIERES
+Lieux de culte – Horaire
+Une messe catholique est célébrée en anglais à l’église Notre Dame des grâces, à Larnaca, en semaine et le samedi à 18h30, le dimanche à 09h30 et 18h30.
+Cimetière catholique :
+La tombe de deux soldats morts de la légion d'Orient pour la France se trouve au cimetière catholique de Larnaka. Un dépôt de gerbe a eu lieu en novembre 1997 en présence de l’ambassadeur de France et d’une délégation du MONTCALM.
+11 novembre 1998 : Dépôt de gerbe sur la tombe des soldats de la légion d'Orient par le commandant et l'ambassadeur avec la garde d'honneur. Prévoir un clairon ou éventuellement musique sur cassette audio.
+Allocution lue par le commandant : 
+« CÉRÉMONIE DU 11 NOVEMBRE À LA MÉMOIRE DES SOLDATS DE LA LÉGION D'ORIENT
+Nous sommes réunis aujourd'hui pour commémorer l'Armistice du 11 novembre 1918 qui mit fin à la première guerre mondiale. Nous honorerons la mémoire des morts de toutes les guerres et en particulier celle de deux soldats de la légion d'Orient morts pour la France.
+Créée en 1916, la légion d'Orient est essentiellement composée de volontaires arméniens et syriens voulant combattre la Turquie. Cantonnée à Chypre de 1916 à 1918, son encadrement est assuré par des officiers, sous-officiers et soldats français.
+Les compagnies syrienne et arménienne s'illustrent en Palestine en février 1918 et tout particulièrement en août 1918 dans l'attaque d'Arara au nord de Jérusalem.
+Le sergent Pierre BESSON, du 359ème RI décède le 12 novembre 1917 à MONARGA (Chypre) des suites de maladie contractée en service.
+Le soldat Georges GAGNERON du 175ème RI décède le 13 avril 1918 à l'ambulance de Chypre des suites de blessures de guerre.
+Ils reposent au cimetière de Larnaca.
+Messieurs, saluons la mémoire de nos camarades qui ont servi la patrie jusqu'au bout et méritent notre respect.
+Dépôt de gerbe - Bas les bonnets - Sonnerie aux morts suivie d'une minute de silence. »
+
+### SOURCE: Larnaca-PCE_2024.doc
+
+Guide particulier du port de Larnaca
+(Chypre)
+
+Edition : 2020                                                   
+
+Dernière correction :                                        
+
+MARS 2021
+FEVRIER 2024
+						      
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA FAYETTE			 	Janvier / Février / Mars 2015
+CDT DUCUING 			Janvier 2015
+L’ADROIT				Mars 2015
+LA FAYETTE                                              Novembre 2015
+MONTCALM				Février 2017
+DUPUY DE LOME			Juin 2018
+AUVERGNE				Octobre 2018
+LANGUEDOC				Mars 2019
+LA FAYETTE 				Novembre 2019
+FREMM AUVERGNE			Février / Mars 2021
+FREMM PROVENCE			Février 2024
+
+Sommaire
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1 Services sanitaires du port : urgence, ambulances
+8.2 Hôpitaux et formalités d’admission
+
+9. DISTRACTIONS 
+9.1 Liens internet vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+11. CULTES – CIMETIERES
+Cimetières français uniquement
+APERÇU GÉNÉRAL
+CONSIGNES DU PORT
+RELATIONS EXTERIEURES
+Représentation françaises
+S
+Provence 2024 : Chypre dispose d’une mission défense bien armée par un Attaché défense et un adjoint. Ils sont également renforcés par un officier ALD. 
+AD
+CF Arnaud PEYRONNET
+Mob : +357 96 32 63 62 Mail: aurnaud.peyronnet@diplomatie.gouv.fr
+
+Adj ADD
+MJR Virginie GILLET
+Mob : +357 99 42 12 65 Mail: virgine.gillet@diplomatie.gouv.fr 
+
+
+Le Consul honoraire : Sozos-Christos THEODOULOU est également le shipchandler, lui et ses agents portuaires rendent d’excellent services.
+Autorités locales
+Visites
+TÉLÉPHONES UTILES
+
+Provence 2024 :  Les forfaits de l’Union Européen sont valides à Chypre.
+RAVITAILLEMENT
+INFRASTRUCTURES MEDICALES
+	
+Privé :
+
+En février 2024, deux consultations dentaires en escale auprès du Dr Rania PAVLOU. Rendez-vous rapide, dentiste de très bon niveau ; cabinet dentaire très propre avec vue mer.
+Opthalmologue - Photos Alexandrou
+Stratigou Timayia 68, Joanna Court 401
+Tel : 24-66 21 17
+Une consultation d’ophtalmologie le 26/02/2013 auprès du Dr. Photos Alexandrou (86, Spyros Kyprianou Avenue – Joanna Court Flat 401, 6052 Larnaca – Tél : 246 621 17 ; 996 345 80) Cabinet très bien équipé, personnel parlant anglais. Facturation adressée au consul.
+À Larnaca, les pharmacies de garde sont fermées à partir de minuit.
+
+### SOURCE: Larnaca.doc
+
+Guide particulier du port de Larnaca
+(Chypre)
+
+Edition : 2020                                                   
+
+Dernière correction :                                        
+
+MARS 2021
+						      
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA FAYETTE			 	Janvier / Février / Mars 2015
+CDT DUCUING 			Janvier 2015
+L’ADROIT				Mars 2015
+LA FAYETTE                                              Novembre 2015
+MONTCALM				Février 2017
+DUPUY DE LOME			Juin 2018
+AUVERGNE				Octobre 2018
+LANGUEDOC				Mars 2019
+LA FAYETTE 				Novembre 2019
+FREMM AUVERGNE			Février / Mars 2021
+
+Sommaire
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1 Services sanitaires du port : urgence, ambulances
+8.2 Hôpitaux et formalités d’admission
+
+9. DISTRACTIONS 
+9.1 Liens internet vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+11. CULTES – CIMETIERES
+Cimetières français uniquement
+APERÇU GÉNÉRAL
+Généralités historiques et géographiques
+L'île de Chypre est la troisième île de la Méditerranée avec une superficie de 9 251 km2. Elle a une longueur maximum de 240 kilomètres d'est en ouest et une largeur maximum de 95 kilomètres du nord au sud. Sa côte rocheuse de 700 km de long est découpée et son relief très accidenté ; deux chaînes montagneuses s'élèvent l'une au nord du pays, l'autre au centre, elles culminent au mont Olympe à 1 952 mètres. C'est entre ces deux chaînes de montagne que l'on trouve la partie la plus fertile du pays.
+La population de l'île est actuellement (2012) de 1 120 500 habitants dont 285 000 dans la partie Nord (estimation) ; elle est composée majoritairement de chypriotes grecs pour plus de 80% et de chypriotes turcs.
+En 1960, Chypre a obtenu son indépendance et est devenue une république parlementaire membre du Commonwealth.
+En 1974, la Turquie s'est emparée du nord de l'île, occupant 37 % de sa superficie ; fin 1983, était proclamée la République Turque de Chypre du Nord, reconnue par la seule Turquie.
+La Force des Nations Unies à Chypre (UNIFICYP, environ 1500 hommes) est stationnée le long de la ligne de démarcation (ligne ATTILA).
+LARNACA (ou LARNAKA) est la troisième ville de Chypre (environ 66400 habitants) après NICOSIE, LIMASSOL. 
+Ses principales activités sont le tourisme et l'exploitation du port, qui peut recevoir des navires de 15 000 tonnes.
+Son aéroport international est desservi par des vols directs de Paris CDG. L’autre aéroport international de l’ile est à PAPHOS où sont régulièrement déployés des aéronefs militaires français. Les anglais ont deux bases militaitres sur l’ile dont une base aérienne à AKKROTERI (à proximité de Limassol). La seconde emprise britannique est à Dekelia à une trentaine de kilomètres de Larnaca.
+ATTERRISSAGE
+Caractéristiques particulières
+L'approche du large est bien décrite dans les I.N. aux paragraphes 10.3.
+Les amers les plus remarquables sont du sud au nord :
+le minaret de JAMI KEBIR,
+la jetée du large du port principal, et son feu rouge,
+la cheminée carrée en briques rouges, située à 270 degrés du feu rouge 0,47 m,
+la torchère la plus haute, en général allumée dans le 340 du feu rouge 0,83 m.
+Le dôme blanc de l’église Santa Maria, cité dans les I.N. n’est plus visible en raison de la construction de nouveaux bâtiments aux abords du port.
+Ces amers sont parfois difficiles à identifier de loin, particulièrement en cas de brumes matinales.
+La nuit, les amers les plus caractéristiques sont:
+la torchère, quand elle est allumée, et l'extrémité de la jetée Nord du port, bien visible grâce à un éclairage orange remarquable ;
+la tannerie indiquée sur la carte française, non visible, ne peut pas servir de relèvement constant pour la présentation dans les passes ;
+une petite bouée rouge au sud de la jetée nord donne la position de la base de l’enrochement. D’après le pilote, le fond y est de 12 mètres.
+Éléments de météorologie: 
+En été, les conditions météorologiques à proximité de LARNACA sont très régulières :
+au lever du jour, le taux d'humidité important provoque parfois des bouchons de brume s'étendant à 2 ou 3 nautiques au large. Le vent est généralement nul, deux à trois heures plus tard, le vent se lève rapidement du nord, et atteint 10 à 15 nœuds ;
+dans la journée, le vent tourne régulièrement par l'est, jusqu'à atteindre son maximum dans le milieu de l'après-midi, soufflant entre 15 et 25 nœuds du S.W. ;
+deux heures avant le coucher du soleil, le vent tombe rapidement et tourne à l'ouest. Il reste faible pendant la nuit.
+Des bouchons de brume au lever du jour avec vent nul ont été observés en mars/avril. Une brise thermique se lève dès le milieu de la matinée ; par phénomène de convection l’ennuagement progressif du ciel s’effectue jusqu’à la mi-journée. Les nuages de type cumuliforme peuvent prendre un caractère orageux. La brise thermique cesse en fin d’après-midi, annule la convection et ceci le retour à un temps calme en soirée et la nuit.
+En octobre la visibilité peut être assez mauvaise pour l’atterrissage (brume côtière) et le vent assez soutenu tombe dès la fin d’après-midi. Le feu vert de jetée est alors visible tardivement.
+Il y a peu d’amers utilisables pour l’atterrissage. Les jetées des deux ports sont les principaux amers, mais elles sont facilement identifiables. 
+L’approche de Larnaca est facilitée par la simplicité de sa côte et la régularité de la remontée des fonds. 
+Il n’y a qu’une seule marque latérale tribord qui matérialise le chenal d’accès aux passes.
+
+Approches du port de Larnaca
+
+Vue des passes du port de Larnaca
+
+Mars 2018 – Jean Bart :
+L’atterrissage se fait facilement en utilisant le sommet de Koryfí Stavrovoúni (688 m) [34° 53,2' N — 33° 26,2' E], le groupe de cheminées au Nord de la baie de Larnaca [34° 58.78’N – 033° 44.81E] et une distance radar.
+
+
+Koryfí Stavrovoúni
+
+
+Groupe de cheminées [34° 58.78’N – 033° 44.81E]
+
+L’approche s’est effectuée sur un axe au 290° sur la haute torchère puis sur l’axe au 240° vers l’entrée du port. Aucune difficulté rencontrée pendant la navigation. Les éléments radar et optiques sont cohérents avec le GPS visualisé sur la carte ENC. La bouée latérale Td est correctement positionnée et une bouée jaune marque toujours l’extrémité Sud-Est de la jetée Td.
+
+
+La haute torchère
+
+Novembre 2019 – La Fayette :
+
+Au nord de l’accès au port, à l’est des coffres reportés sur les cartes (SENIN et papier), un coffre de couleur jaune a été observé, ce dernier n’apparaissant pas sur les cartes. De même, une bouée située au sud du brise-lames Nord au niveau des passes, qui n’apparaît pas non plus sur les cartes (SENIN et papier), a été observée.
+
+ 			    Position du coffre et de la bouée supplémentaire
+
+FREMM Auvergne – Mars 2021 : Une dérive importante peut être observée à l’entrée du port. Etant réglé « AV0 » sur la route d’entrée au port, nous avons pris jusqu’à 15° de dérive droite. Il est préférable d’être « AV1 » pour limiter ce phénomène.
+
+2.2. – Veille radio.
+
+Mars 2018 – Jean Bart :
+La prise de contact avec le port sur VHF 14 n’a réussi que 30 minutes avant l’arrivée du pilote.
+
+FREMM Auvergne – Février 2021 : Idem Jean Bart.
+
+ENTRÉE AU PORT
+Salut et honneurs
+Il n'est pas prévu d'installation susceptible de rendre un salut à la terre.
+Pilotage
+Le contact avec les pilotes se fait sur VHF canal 14.
+Les 4 pilotes (capitaines au long cours) paraissent tous très sûrs. Ils ont acquis une bonne pratique des bâtiments de guerre français, dont ils connaissent les caractéristiques. Il peut arriver qu’ils soient deux à bord, ce qui peut créer une certaine confusion (RETEX 2014)
+Ils sont particulièrement sensibilisés aux effets du vent. Ils n'autoriseraient sans doute jamais un bâtiment à manœuvrer dans le port sans pilote à bord, mais savent rester très discrets et n'interviennent qu'au moment opportun.
+Ils parlent anglais, mais peuvent donner une partie de leurs ordres en français.
+Le pilote est en liaison radio avec les remorqueurs et le chef de l'équipe de lamanage ; ce dernier fournit en permanence au pilote les informations de distance du quai et des bâtiments voisins. Les lamaneurs sont très efficaces.
+Les mouvements des pilotes s'effectuent généralement à proximité de la bouée d'atterrissage à 1 000 yards des passes ; il existe deux pilotines : une vedette de plaisance récente de couleur blanche le (KERKOUROS) et une autre embarcation de couleur bleue beaucoup plus ancienne.
+
+Pilotine (octobre 2018)
+
+Il est préférable de faire mouvement (accostage ou appareillage) dès 6 heures du matin, avant que le vent ne se lève.
+Les bâtiments sortant manœuvrent toujours les premiers, les bâtiments civils manœuvrent généralement avant les bâtiments militaires.
+Les postes à quai sont attribués chaque jour à 11H00 pour le lendemain, au cours d'une réunion à la Direction du Port. Les mouvements de la journée sont inscrits au tableau du bureau des pilotes (entrée "CUSTOMS", 2ème étage, au fond du couloir et au-dessus du bureau des autorités portuaires).
+En cours d'escale, les bâtiments peuvent être amenés à appareiller et mouiller devant LARNACA afin de libérer les postes à quai pour les cargos, en particulier pendant la saison des pommes de terre et primeurs d'avril à juin, et celle des agrumes en septembre et octobre. Une réunion quotidienne se tient à 11h00 le matin pour décider des mouvements du lendemain. Il est souhaitable de faire une visite au directeur du port pour négocier la place à quai.
+Les heures d'ouverture de la capitainerie du port (heures locales) sont :
+de 06H00 à 14H00 du lundi au vendredi,
+de 06H00 à 13H00 le samedi.
+
+Délais d'appareillage inopiné :
+Pendant les heures ouvrables, on peut disposer d'un pilote et d'un remorqueur sans délais.
+En dehors des heures ouvrables ces mêmes services nécessitent en principe deux heures de préavis. Il faut contacter soit le Consul, soit les vigiles de l'entrée de la zone portuaire, pour toucher le directeur du Port.
+
+Mars 2018 – Jean Bart :
+Le pilote est arrivé avec 30 minutes en retard. Assez directif, il laisse néanmoins manœuvrer. Il dirige plutôt bien ses remorqueurs (de façon énergique mais sans danger toutefois). Pour l’appareillage, le pilote n’a pas suffisamment pris en compte l’inertie d’un bâtiment à hélices à pales fixes. La manœuvre s’est déroulée en sécurité.
+
+Octobre 2018 – Auvergne :
+Le pilote est arrivé à l’heure. Il guide ses remorqueurs aussi bien en grec qu’en anglais, les équipages des deux remorqueurs n’étant pas de même nationalité. A l’accostage il s’est montré très directif dans la manœuvre, mais de bon conseil. Il n’est pas intervenu dans la manœuvre d’appareillage.
+
+Mars 2019- Languedoc :
+La prise de contact avec le port sur VHF 14 n’a réussi que 30 minutes avant l’arrivée du pilote. Néanmoins, le pilote a embarqué avec 10min d’avance. Pilote ayant déjà effectué une manœuvre sur FREMM Il s’est conformé à l’idée de manœuvre du LGC pour l’accostage, est resté attentif au cours de la manœuvre et n’a pas hésité à conseiller le commandant. Il a fait agir les remorqueurs sur ordre LGC.
+
+Novembre 2019 – La Fayette
+Prise de contact avec « Larnaca Port Control » (Ch14) 1h avant l’arrivée du pilote. Pilote à l’écoute de notre idée de manœuvre, n’ayant agi que sur ordre LFY en fin de manœuvre pour coller le bâtiment. 
+
+FREMM Auvergne – Février 2021 : Le contact avec le pilote n’a été effectif que 30 minuts avant la prise de pilote soit à 08h00B pour une prise de pilote à 08h30B et un accostage à 09h00B. Pas de retard constaté. Le pilote est professionnel malgré un dialogue difficile pour la phase de positionnement final car il a demandé successivement plusieurs repositionnements en arrière afin de permettre l’accostage des remorqueurs entre l’étrave et le quai des patrouilleurs.
+Par ailleurs, une escorte est possible dès lors que l’on se rapproche du port.
+
+Remorquage
+Il existe trois remorqueurs, un de 650 CV (ZENON), un de 1500 CV (ONISILOS) et un VOIGHT de 3500 CV (MARION).
+Les remorqueurs sont de couleur bleue avec superstructures blanches.
+Le bord fournit les remorques pour les remorqueurs de petite taille. Le MARION, fournit un spring tensionné sur tambour.
+Les remorqueurs sont très efficaces. Les pilotes imposent parfois la prise de remorqueurs, quitte à les laisser en remorque molle.
+Jusqu’en 2014, les manœuvres des remorqueurs étaient parfois trop énergiques et ont amené à des réactions des bords (notamment PE pour éviter rapprochement trop rapide du quai). Depuis 2017 les remorques utilisées sont des remorques flottantes et les manœuvres se déroulent de manière nominale.
+
+
+Remorqueur « marion »
+
+Remorqueur Marion (centre) et petits remorqueurs
+
+Novembre 2019 – La Fayette :
+Deux remorqueurs de type VOGHT étaient présents pour la manœuvre d’accostage du LFY : remorqueur type Voight « Marion » pris en fléchard à l’arrière et remorqueur type Voight « EDT Pitheas » pris sur bosse sur l’avant Bd.
+Lors de l’appareillage, le « Pitheas » a rallié la manœuvre avec 5 min de retard obligeant le bâtiment à appareiller qu’avec un seul moyen : Voight « Marion » pris en fléchard à l’arrière. Sans difficulté particulière.
+
+Remorqueur « Marion » et « EDT Pitheas »
+
+FREMM Auvergne – Février 2021 : Lors de nos accostages, un remorqueur a été pris en fléchard à l’avant et le second en tireur pousseur à l‘arrière. Les remorques sont restées molles pendant toute la manœuvre. Pour nos appareillages, les remorqueurs ont été pris en fléchard avant et arrière. Un nouveau remorqueur a été livré au port (photo de droite ci-dessous
+
+Conditions d'accostage
+Le port principal de LARNACA, port artificiel en eaux profondes draguées à 12 mètres est compris en deux brise-lame courbés ; l'accès se fait par un chenal de 107 mètres de large orienté à 241 degrés. Un marnage maximal de 40 cm a été observé.
+Il comporte : 
+sur la face interne du brise-lames Nord, un quai de 326 m, orienté à 288 degrés ;
+une jetée flottante de 200 m partant de la rive ouest ;
+sur la face interne du brise-lames sud, un quai de 340 m, orienté à 249 degrés et comportant à son extrémité ouest une rampe pour navire roulier.
+3.4.1.	Quai Nord 
+
+Vue aérienne du quai Nord
+
+Vue du quai Nord depuis les passes d’entrée du port
+
+Le quai nord se compose du poste N°1, à l’est, et du poste n°2, à l’ouest.
+La muraille du quai immergée est droite jusqu'au fond. Celui-ci varie de 8,50 m (2ème bollard au nord du quai) à 10 m. Il est muni de défenses immergées (prévues).
+
+Mars 2014 – Cassard :
+L'accostage au quai nord, poste ouest, tribord à quai, ne pose pas de problème si l'on dispose d'un remorqueur pour aider à virer à droite dès l'entrée du port. Le remorqueur agit alors en pousseur.
+
+
+Accostage quai N, tribord à quai (2014)
+Juin 2018 – Dupuy de Lôme :
+
+Dupuy de Lôme accosté au Quai Nord, poste 1
+
+
+Appareillage du quai N, tribord à quai, avec évitement dans la darse (2018)
+
+L'appareillage s'effectue à l'aide de deux remorqueurs pris en flèche, l'évitage étant assuré par le seul remorqueur de l'arrière.
+La coupe du quai (voir ci-dessous) autorisant une certaine pointe (10 degrés au moins) pour un bâtiment équipé de sonar de coque, cette manœuvre serait réalisable à l'aide d'un seul remorqueur.
+
+Octobre 2018 – Auvergne :
+L’accostage au poste n°1 requière une vigilance vis-à-vis du ponton flottant, mal dessiné sur SENIN.
+Le ravitaillement en gasoil requière de s’accoster tribord à quai pour une FREMM, de façon à avoir les raccords en face de la PLH.
+
+La manœuvre d’accostage tribord à quai au poste n°1 nécessite de virer franchement (sur demande du pilote) dès le franchissement des passes puis de venir se placer parallèle au quai avant de translater vers le poste. Le positionnement final place le tableau arrière à environ 8m des vedettes accostées au ponton flottant.
+
+Manœuvre d’accostage préconisée par le pilote au quai nord, poste 1
+
+Avec un vent de secteur NW, l’appareillage nécessite de s’écarter du quai et de venir se placer dans l’ouest à hauteur du poste n°2, de façon à avoir de la place pour culer et effectuer la manœuvre d’évitement dans le cercle prévu, sans crainte de s’approcher du ponton flottant.
+
+Mars 2019- Languedoc :
+Le quai est axé au 287°/107° et mesure 326m. Il comprend 18 bollards espacés de 20m. La hauteur du quai est de 1,70m.
+
+Novembre 2019 – La Fayette :
+Accostage Td à quai au quai Nord poste n°1 (partie Est) entre les bollards n°09 et 16. En final, le vent n’a eu aucune influence puisque le hangar au toit bleu abritait la manœuvre.
+Digue Nord : la carte électronique est peu fidèle à la réalité puisque la digue est surreprésentée (enrochement immergé apparaissant comme une digue standard). Le tableau arrière passe au minimum à 43m du ponton flottant (mesure effectuée au télémètre laser).
+
+ Manœuvre d’accostage « La Fayette »
+
+3.4.2.	Ponton flottant
+
+Vues du ponton flottant
+L'accostage au ponton flottant ne pose aucun problème.
+À l'appareillage, il est plus simple et plus rapide pour un aviso de sortir en marche arrière jusqu'aux passes que de s'éviter dans le port.
+Ce ponton est amarré par quatre chaînes qui n'engagent pas les manœuvres.
+
+3.4.3.	Quai sud
+Le quai sud présente sur toute sa longueur et jusqu'au fond une parfaite régularité ; à 30 cm sous le niveau moyen de la mer, il présente un retrait de 80 cm par rapport à sa muraille visible, puis descend en plan incliné pour rejoindre au fond (9 m) la verticale de cette muraille. A 5 mètres de profondeur, ce retrait est de l'ordre de 40 cm, ce qui permet aux bâtiments possédant un bulbe sonar de prendre par rapport à ce quai, une pointe supérieure à celle que permettrait un quai droit.
+Le quai est suffisamment défendu (défenses cylindriques, hauteur 1m20, diamètre 0.7m, espacées de 20m).
+Grâce à ce retrait et à la hauteur du quai, une frégate F70 n'est pas limitée en pointe.
+Pour les bâtiments de guerre français, l'accostage au quai sud s'effectue le plus souvent dans sa partie Est pour laisser libre le quai des ferries. Le bâtiment peut alors dépasser de moitié.
+L'accostage sur bâbord cap au 249 est rapide et sans difficulté ; cependant, lors des présentations sur la partie est, il faut particulièrement veiller à ne pas dépasser le cap du quai (249), car le bâtiment viendrait s'appuyer sur le coin, mal défendu, et surtout sur des blocs immergés qui prolongent le quai de quelques mètres.
+L'appareillage est délicat sans remorqueur, en raison d'un phénomène d'aspiration de l'arrière dans le bassin qui borde l'extrémité de la jetée sud et dont les fonds ne sont pas sains.
+Deux manœuvres d'appareillage sont possibles :
+sortir le bateau en marche arrière (casser l'erre en arrière avant de larguer la remorque pour ne pas la mettre dans les hélices) ; 
+s’éviter à l'intérieur du port.
+Les pilotes préfèrent la deuxième manœuvre, qu'ils exécutent très bien à l'aide d'un remorqueur à l'arrière.
+L'accostage sur tribord à quai au quai sud est plus délicat et nécessite un évitage complet. Cette manœuvre s'effectue par la droite dans le cercle d'évitage du port ou à l'extérieur, avec un ou deux remorqueurs en flèche. Compte tenu de la présence du remorqueur et de peu de place disponible, la manœuvre est conduite par le pilote et ne laisse qu'une faible marge d'action pour le Commandant.
+Cette position à quai permet, d'une part, un amarrage plus confortable lorsqu'une partie du bâtiment doit dépasser du quai ; d'autre part, l'appareillage est plus simple et du plus rapide, l'étrave se trouvant tournée vers la sortie et peut s'effectuer sans remorqueur.
+La grue doit potentiellement être déplacée sur l’arrière pour la mise en place de la coupée et pour ne pas masquer la réception Syracuse ou TVSAT pour une FLF.
+
+
+La partie Nord-Est du quai est prolongée, sous la surface, par des blocs en béton d’environ 2m de haut, formant des marches jusqu’au fond et cela, sur environ 20m.
+
+
+
+
+Concrètement, les hélices du Jean Bart se situaient au niveau d’un bloc de béton à 6m de profondeur.
+
+De plus, dans la partie « alcove », le long de la digue Sud, il y a un 1er palier à environ 8m, puis, 6m puis 3m. Fond de sable, posidonie. Un enclos métallique s’y trouve également en surface. 
+
+3.4.4.	Quai nord
+Le quai Nord mesure 327m de long. Son orientation est 287°/107°. La profondeur au niveau du quai est de 11,5m. La hauteur du quai est de 2m. Le quai possède 18 bollards espacés de 20m.
+Une demande de défenses de type « Yokohamas » est nécessaire pour des bâtiments à fort dévers de coque.
+Un ponton flottant est situé à l’est de ce quai et peu gêner à la manœuvre.
+
+Amarrage
+Les quais nord et sud, hauts de 1,90 m environ, sont très bien équipés en bollards (tous les 20m au quai sud, idem au quai nord). Des boudins en caoutchouc de 30 à 70 cm de large, disposés tout le long des quais, constituent de bonnes défenses. Le seul danger important à l'accostage se situe à l'extrémité est du quai sud, dont le coin est mal défendu et qui est prolongé sur quelques mètres par des blocs immergés qui ne dépassent cependant pas l'axe du quai. Lorsqu'une partie du bâtiment dépasse du quai à l'est, des aussières sont passées sur les bollards de la jetée du large, distants d'au moins 80 mètres.
+Le quai Sud est un quai céréalier, il est donc important de disposer des gardes rats lors d’un accostage quai sud.
+
+Équipement des postes d'amarrage
+MARS 2018 – JEAN BART :
+LE QUAI NORD EST EQUIPE DE DEFENSES PNEU DE 60CM D’EPAISSEUR QUI PEUVENT S’AVERER INSUFFISANTES. LES BOLLARDS, ESPACES TOUS LES 20 METRES SONT EN BON ETAT.
+
+
+DEFENSES PNEU ET YOKOHAMA
+
+
+Octobre 2018 – Auvergne :
+Les Yokohama fournies sont de dimensions suffisantes pour les FREMM (2m de diamètre).
+Une coupée est fournie et mise en place par grue.
+
+
+Novembre 2019 – La Fayette :
+Quai Nord équipé de défenses en pneus. 2 Yokohama demandées et présentes pour contrer le fort dévers de coque de la FLF. Les bollards du quai Nord s’étendent du n° 01 au n°18, d’Ouest en Est et sont espacés de 20m entre chaque bollard.
+ 
+
+
+FREMM Auvergne – Février 2021 :
+Accostage de l’Auvergne Quai Nord – partie Est.
+
+Escales de SNA
+
+Escales de SNA
+Seul le quai Nord semble susceptible de recevoir des SNA (à couple d’un bâtiment français).
+CONSIGNES DU PORT
+Autorités du port
+Il est bon de rendre visite le premier jour au directeur du port pour se présenter, et chaque jour à la capitainerie (action réalisée par le consul honoraire)  pour se renseigner sur les mouvements du port, qui sont fournis sans problème sur demande a 11h00.
+« Cassard » mars 2014 : Les relations avec les autorités du port se font via le consul honoraire de France à Larnaca. Il peut relayer les demandes de plongées et les demandes de mise à l’eau des embarcations. Les autorités peuvent néanmoins être jointes sur VHF 16 ou VHF 14.
+
+CYPRUS PORTS AUTHORITY  -  Port of Larnaka
+ Tel
+Mobile 
+Fax 
+
+e-mail
+LARNACA.PORT@cpa.gov.cy
+ 
+ 
+ 
+
+Cyprus Ports Authority - Port of Larnaka
+24-81 52 25
+ 
+24-63 56 30
+
+Georgia
+MALLIAPPI
+ 
+Téléphoniste
+poste: 0
+ 
+ 
+
+Georgios
+MOUSOULIOTIS
+Capt.
+Directeur
+poste: 126
+ 
+ 
+
+Georgia
+PANTELI
+ 
+Secrétaire
+poste: 127
+ 
+ 
+
+Theodoros
+PAPADOPOULOS
+ 
+Sécurité
+poste: 120
+99-33 00 79
+ 
+
+Entrée du port
+ 
+ 
+Tel: 24-63 64 66
+poste: 132
+ 
+ 
+
+Numéros de téléphone des autorités portuaires chypriotes
+Circulation du personnel
+La porte d'accès à la zone portuaire est constamment ouverte aux piétons mais est surveillée par des vigiles. Les taxis peuvent pénétrer jusqu'à minuit dans l'enceinte du port ; l’accès des véhicules de location est autorisé lorsque les gardiens de la porte possèdent le numéro d’immatriculation des voitures. Un exemplaire du laisser-passer est remis au poste de contrôle à l'entrée du port, l'autre étant conservé par le conducteur du véhicule.
+Une photocopie de bonne qualité de la carte d'identité (civile ou militaire) peut suffire.
+Le poste de garde doit être prévenu à l'avance de la venue d'invités civils.
+Le quai sud est situé environ 40 minutes à pied du centre-ville. Il est préférable de mettre en place une liaison par bus pour les permissionnaires.
+Consignes locales
+Les bâtiments au mouillage ne sont autorisés à faire accoster leurs embarcations que dans l'enceinte du port de commerce.
+Enlèvement des ordures (compris dans les taxes portuaires). À quai une benne de couleur bleue est disposée et vidée toutes les 24 heures. Au mouillage, une barge vient tous les jours.
+Incendie
+POMPIERS : TEL : 24 80 42 80/81
+Douane – Police
+POLICE MARITIME : NEOPHYTOS NEOPHYTOU 24 817 982
+POLICE CENTRALE : 24 80 40 40
+Service d'ordre chypriote à LARNACA : Tél. 199.
+Autorisations diverses
+Vols d'hélicoptères:
+Les vols sont possibles à partir du bâtiment à quai ou au mouillage. Un message de survol doit être adressé à l'Ambassade avec un préavis d'une semaine. Il est également possible de faire des points fixes avec l’autorisation du port.
+Plongées:
+Les plongées sous coque sont possibles au mouillage comme à quai. La procédure est la suivante : 
+1) la veille de chaque plongée, les bâtiments doivent prendre contact avec le « Cyprus Joint Rescue Co-ordination Centre » CJRCC afin de lui donne les horaires et le nombre des plongeurs.
+TEL  : 24 643 005
+FAX : 24 643 254.
+2) le CJRCC regarde la disponibilité des caissons de décompression, se charge de prévenir la police  et met en alerte son équipe locale (Larnaca et Limassol). 
+3) Avant chaque plongée, les bâtiments doivent également contacter les autorités portuaires (VHF14) afin de leur donne les horaires et le nombre des plongeurs (idem que pour JRCC).
+Les  autorités portuaires doivent être également informées lorsque les plongées sont terminées.
+4) En cas d'accident il faut appeler le JRCC qui se charge de déclencher les secours.
+
+JOINT RESCUE CO-ORDINATION CENTER (J.R.C.C.) LARNACA  
+
+
+TELEPHONE :
+SATELLITE PHONE: 
++357 24643005
++870 772545696
+AFTN:
+LCLKYCYX
+
+FAX:
++357 24643254
+INMARSAT-C:
+421099999
+
+EMAIL: 
+jrcc_cyp@cytanet.com.cy
+rescuecy@gmail.com
+ 
+ 
+
+WEBSITE:
+http://www.mod.gov.cy/jrcc
+
+ADDRESS:
+50 Spyrou Kyprianou, IRIDA BLD No3, 11th floor, 6057 Larnaca, Cyprus
+
+Deux caissons hyperbares sont présents à Chypre. L’un d’eux est à l’hôpital de Larnaca (10 minutes en voiture depuis le port).
+
+FREMM Auvergne – Février 2021 :
+Les autorisations de plongée et de mise en œuvre d’embarcation sont à demander avant l’escale au COC de la marine chypriote (cyprusnavy@cytanet.com.cy).
+Pendant la plongée le contact doit être permanent avec la police maritime (Marine Police, canal 16). Il est à noter que ceux-ci ne répondent pas toujours à la VHF.
+
+RELATIONS EXTERIEURES
+Représentation françaises
+Diplomatique et consulaire
+Bien que l’attaché de défense accrédité auprès de la république de Chypre soit résident à Damas, un attaché des forces terrestres et un secrétaire militaire sont en poste auprès de l’ambassade de France à Nicosie. En conséquence, il est indispensable que les documents préparatoires aux escales (lettres d’escale, cartons d’invitation,...) soient adressés à la mission militaire de Nicosie, chargée de la préparation des escales, et non à la mission militaire de Damas.
+
+Ambassade
+Monsieur l'ambassadeur René Troccaz
+Tél : 00 357 22 58 53 00
+
+Consulat
+Consul honoraire de France à Larnaca :  Sozos-Christos THEODOULOU     
+Tel: +357 24656318
+Fax: +357 24623215
+Mob. : + 357 99 440 691
+sctheodoulou@gmail.com
+
+
+
+AD
+Lieutenant-colonel (Air) Robert Hazemann
+tel bureau (00.357) 22.58.55.57 
+tel mob (00 357) 96 32 63 52 
+robert.hazemann@diplomatie.gouv.fr
+
+AAD
+Maître principal Samuel Dussaussois
+Assistant de l’attaché de Défense
+Près l’ambassade de France en République de Chypre
+Tel : + 357 22 58 55 56
+Mob : +357 99 42 12 65
+Fax : +357 22 58 55 50
+mmfrance@cytanet.com.cy
+samuel.dussaussois@diplomatie.gouv.fr
+
+
+Autorités locales
+Préfet de LARNACA : M. KYPROS
+Direction portuaire : n° 24.81.52.25 - Portable : 99 53 71 99
+Direction douanière : n° 24.80.14.08
+Poste centrale : 24.80.24.50 ou 24.80.24.01 
+Aviation civile : 24.30.47.99
+Station Centrale de Police Larnaka	 : 00 357 24 804 040
+Police Maritime Larnaka : Quartier général de la Pol. Mar. à Limassol, tel : 00 357 25 805 377
+Sapeurs-pompiers :   00 357 24 804 280
+Visites
+Le commandant a rendu visite :
+au major général KYRIMIS, commandant de la première division 
+au captain VALVIS, commandant de la marine chypriote
+à M. Andreas MOYSEOS, maire de LARNACA
+Ces personnes étaient également présentes au déjeuner officiel présidé par l'ambassadeur de France à Chypre M. DEPAIGNE
+TÉLÉPHONES UTILES
+Vers la France composer le 0033 puis les 9 derniers chiffres.
+Les numéros de téléphone ont 6 chiffres, précédés d’un indicatif si l’on appelle d’un portable ou d’une autre ville de l’île (le 24 pour Larnaka).
+Pas de borne téléphonique au quai Sud, le bord achète une carte en ville pour activer le portable du bord sur le réseau GSM local.
+Pour appeler de France : 00 357 24 + 6 chiffres.
+N° carte France TELECOM : 800 900 33 (automatique).
+De nombreuses cabines à carte sont installées dans l’enceinte portuaire. Toutes ces cabines possèdent un numéro d’appel.
+Ces cartes sont en vente auprès de nombreux commerçants installés à proximité du port (kiosques à journaux, épiceries,…).
+Pour les fréquences radio, très peu des fréquences demandées ont été autorisées. Il faut, dans la mesure du possible, minimiser les demandes.
+Les fréquences accordées s’échelonnent de 6 à 22 MHZ.
+RAVITAILLEMENT
+Combustible
+Délivrance de quantités inférieures à 100 tonnes avec préavis de un jour ouvrable par camions citernes de 14 tonnes, débit de pompage de 20 tonnes/heure, plusieurs camions sont disponibles. Les stocks sont près du port.
+Janvier 2002 : SM LEBIHAN
+Livraison de 60 tonnes par navire (VERONICA).
+Formalités administratives avec NICOSIE prises en charge par l'agence de LARNACA.
+Horaires BRAVO :
+lundi de 06H00 à 15H30
+mardi de 06H00 à 20H30
+mercredi de 06H00 à 21H00
+jeudi de 06H00 à 21H00
+vendredi de 06H00 à 21H00
+samedi de 06H00 à 13H00
+Il n'est pas possible de se ravitailler en dehors de ces horaires.
+Quantité maximum pouvant être délivrée : 595m³ avec deux jours de préavis. Dépend du niveau des stocks. Si une régularité de ravitaillement s'établissait, les quantités raffinées seraient adaptées pour assurer la délivrance.
+Autorisation d'exportation obtenue par société livrancière.
+Possibilité d'embarquement à la bouée des pétroliers selon créneau laissé par trafic prioritaire du ravitaillement en but avec raccord 8 pouces à brides de 13,5 pouces 8 trous, débit à préciser.
+Compte tenu de l'imprécision des jauges des camions citernes et pour éviter tout litige sur la quantité délivrée, il est préférable de n'embarquer le combustible que par compartiments de camions entiers, seule unité de mesure dont on est à peu près sûr. La capacité max des camions est de 36m³.
+Le débit dépend fortement des moyens employés et varie de 60 m³/h (camion) à 180 m³/h (barge). La qualité du gasoil est dans la norme.
+
+Octobre 2018 – Auvergne :
+Gasoil : ravitaillement par pipeline sur le quai Nord, raccord et manches fournis par l’agent, débit observé 144m3/h, TCF mesurée très médiocre (3.48). Pas de compteur sur le point d’embarquement mais quantité facturée cohérente avec la quantité embarquée.
+
+
+F44 : embarquement par LOGTROM prépositionné à Chypre par le DLSEA et mis à disposition par le Ship. Nécessite l’embarquement d’un kit de pompage avant le départ du port base.
+ 
+Livraison de carburéacteur 
+Mars 2019- Languedoc : Embarquement de 201m3 de gazole par barge (TCF 1.38) à 120m3/h. Ravitailleur : ISLAND PETROLEUM, vérification systématique des soutes de la barge avant et après embarquement.
+
+Novembre 2019 – FLF La Fayette : Le ravitaillement s'est effectué par camion,  il a été rapide et aucun problème n'a été rencontré. Des raccords OTAN ont été utilisés. Les 4 camions sont arrivés en même temps 30 minutes après l’accostage.  Le branchement s'est fait rapidement. Le pompage a été très court pour un ravitaillement par camions (environ 80 cbm/h).   La comparaison avec la mesure du bord a révélé une légère différence en la faveur du La Fayette (environ +5 cbm).
+Eau
+Ravitaillement en eau par le quai (moyen principal) ou par navire citerne accosté à couple (secours). Le raccord avec le navire citerne est de type DN100 avec bride plate à 8 trous. Le débit est de 120m³/h.
+Par le quai, embarquement par manches de 3 pouces, raccordement par système quick release et raccord visse OTAN de 2 pouces.
+Pression d'eau à l'embarquement (environ 3 bars).
+Branchement sur le quai par le service des eaux. L’eau reste disponible pendant la durée de l’escale. En cas de coupure, contacter le service des eaux (par l’intermédiaire de Mme le Consul).
+Demande à effectuer dans le message de demande d'escale.
+Le relevé du compteur est effectué lors du branchement.
+La vidange des eaux noires est réalisée tous les jours le matin. Un camion d’une vingtaine de m³ se charge de la récupération.
+
+
+Octobre 2018 – Auvergne :
+Ravitaillement par le quai (Quai Nord). Certificat de potabilité fourni par le Ship avant l’accostage. Compteur sur le point de ravitaillement. Raccord OTAN.
+
+Mars 2019- Languedoc : Eau douce: Ravitaillement par le quai avec compteur. Certificat de potabilité Ok. Nombreux insectes et nuisibles sur le quai, préconisons de déposer de la poudre insecticide à proximité de la manche eau douce et des aussières
+Electricité
+Aucun courant disponible au port de LARNACA, mais il est possible de demander un DA sur le quai.
+INFRASTRUCTURES MEDICALES
+Urgences (police ou pompiers) : 199 ou 112
+Sauf urgences immédiate (déclenchement des secours puis CR aux autorités) ; toujours passer par la mission française (qui est en relation avec le consul honoraire) pour demandes médicales externes au bord (bilan aux urgences, rdv spécialisé etc..). 
+Mars 2019- Languedoc :
+En dehors d’une urgence immédiate, il faut privilégier le contact avec le consul honoraire de France à Larnaka, Mr Sozos-Christos THEODOULOU joignable au 00 357 24 62 32 15 ; ou Mr Andréas DIMITRIOU au 00 357 99 451 197 ; qui peuvent organiser les examens selon notre demande, ainsi que les transferts. Ils sont très disponibles et compétents.
+Service sanitaire du port : urgences, ambulances
+Pas d’information.
+Hôpitaux et formalités d'admission
+Hôpital de Larnaca : 
+Numéro Central :      00 357 24 800 500
+Services d’urgence : 00 357 24 304 322 / 00 357 24 800 368
+Hôpital : Larnaca General Hospital - Route de Nicosa à 4,5 km du port.
+Caisson hyperbare (Hôpital de Paralimni): 23-20 00 00 
+Remarques : 
+L’hôpital public de Larnaca est assez moderne mais vieillissant, offert par les USA à Chypre. Personnel compétent. Matériel de qualité. Services d’urgences avec des ambulances. Accueil courtois et efficace dans les services tant médicaux qu'administratifs. 
+Les démarches d'enregistrement ainsi que le raccourcissement du délai d'attente peuvent être facilités par la présence d’un officiel (consul). 
+Il est nécessaire de passer par le Service des Urgences pour l'inscription. Une consultation par un médecin urgentiste est requise avant toute consultation spécialisée.
+Le courrier et la consultation se font en Anglais. 
+Forfait à acquitter (d’une dizaine d’euros).
+Privé :
+PROGNOSIS (MRI Scan, CT Scan, Ultrasound) Privé
+2 Tefkrou Anthia, 6045 Larnaca
+Tel : 24-25 10 00
+Mars 2019- Languedoc : Bon centre de radiologie, bien équipé. RDV rapide en 24h pour un scanner et en moins de 3h pour une radiographie. Compte rendu Radio dans la demi-heure et compte rendu Scanner dans les 24h, avec le CD.
+Simos Kyriakides ; 40, Gr. AFXENTIOU ; 24-65 20 00
+Ayios Raphael Private Hospital ; 25 GORDIOU DESMOU; 6045 Lar. ; 24-84 08 40
+Synesio Medical Centre ; 15 Raphael Santi, 6052 Lar. ; 24-64 11 11
+Coordonnées du dentiste (parle anglais): Dr Georges VRAHAS 24 Filiou Zannetou Tel: 00 357 24 657 474 
+En 2015, une consultation dentiste en urgence au cours de l’escale a été demandée et obtenue dans l’heure auprès du spécialiste, le Dr. Thimoty PAVLOU. Le cabinet était d’une propreté exemplaire, l’aide de l’assistante dentaire admirable, et la qualité des soins et du diagnostic irréprochables. 
+Dr. Pavlou- Akamia center, flat 304 (opposite main Police station)- 24 620 670
+Opthalmologue - Photos Alexandrou
+Stratigou Timayia 68, Joanna Court 401
+Tel : 24-66 21 17
+Une consultation d’ophtalmologie le 26/02/2013 auprès du Dr. Photos Alexandrou (86, Spyros Kyprianou Avenue – Joanna Court Flat 401, 6052 Larnaca – Tél : 246 621 17 ; 996 345 80) Cabinet très bien équipé, personnel parlant anglais. Facturation adressée au consul.
+À Larnaca, les pharmacies de garde sont fermées à partir de minuit.
+DISTRACTIONS
+Lien internet vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants
+Footing le long des plages. Tennis, piscine et sauna dans les hôtels.
+Le terrain de football de l'AMERICAN ACADEMY peut être utilisé le dimanche, le prêt se fait à titre purement amical en contactant madame EFTERPI Business administrator LEOFOS GRIGORY AFXENTION.
+Une rencontre contre une équipe chypriote peut être organisée à l'ALEXANDER Bar-Restaurant, en demandant au propriétaire si son équipe désire jouer. Niveau assez bon, ambiance sympathique. ALEXANDER Front de mer - Tel 55544 Demander Demetris.
+Une rencontre de football a été organisée contre une équipe de la garde nationale chypriote (équipe de très bon niveau). Les Chypriotes ont fourni les moyens de transport.
+Plongée
+L’épave du ZENOBIA  (34°53,650N – 033°39,650E)  est située à 1,5 Nq du port de Larnaca. Reposant sur un fond de 43 mètres, elle est accessible aux PLB, la sonde la plus haute étant à 16 mètres. L’épave est facilement relocalisable en raison du nombre d’embarcations mouillées à l’aplomb (particuliers ou clubs de plongée). Pour des raisons de sécurité, il est recommandé de ne pas pénétrer à l’intérieur de la coque (8 accidents depuis son naufrage en 1980).
+
+Plongée sur l’épave du ZENOBIA dans les approches de Larnaca
+Le Viking Divers Club propose des baptêmes (45€) et deux plongées sur épave (80€). Des formations sur 2 à 4 jours (formation PADI) peuvent également être délivrées pour des tarifs entre 200€et 350€.
+Observations : Club de plongée très professionnel, les prestations ont été très bien réalisées.
+Le personnel très sympathique a fait preuve d'une attention et d'un encadrement qui ont permis des plongées en toute sécurité autant pour les baptêmes que pour les plongées sur épave.
+Coordonnées: Viking Divers Club
+2 Ithakis Street - Dhekelia Road
+PO Box 42589 - 6500 LARNACA
+Tel: 00 357 24 644 676
+Mobile: 00 357 99 682 765
+Web: www.viking-divers.com
+Mail: vdivers@spidernet.com.cy
+Sport
+Un match de foot entre le club amateur de Larnaca et l’équipe du bord a pu être organisé le dernier jour d’escale au Lidavia Futbol Club. Terrians synthétiques à l’extérieur (à l’origine terrains format « futsal » qui sont ouverts pour faire un terrain de foot à 11). 
+Une participation financière de 5€ par joueur est demandée par le propriétaire. Il est également possible de louer un arbitre pour 20 €. 
+Un tournoi de beach volley a également pu être organisé par le moniteur de sport du bord, les terrains étant disponibles à l’entrée de la Marina. 
+Clubs officiers - Foyers du marin
+Pas d’information.
+Excursions
+Agence ORPHAMIDES et MURAT.
+Kyprotour ; Mme Elena Vorka
+Mettre en garde le personnel lors des excursions à NICOSIE, lors des passages du Pila de ne pas pénétrer en territoire turc.
+En 2017, une excursion à Pafos sur une journée a été organisée par la société MANTOVANI PLOTIN. 
+TEL : 00 357 24 84 33 50 ou 00 357 24 84 33 33
+Mail : l.joergensen@mantovani.com.cy 
+Spectacles
+Un centre culturel français à NICOSIE - Demander à Mme MURAT de communiquer le programme trimestriel.
+Nombreuses discothèques dans la ville.
+Hôtels Restaurants
+Nombreux hôtels et restaurants le long du bord de mer et dans le centre. Par exemple :
+GOLDEN BAY (luxe) : 64.54.44.
+LORDOS BEACH (3 étoiles) : 64.74.44.
+RESTAURANT « LES PALMIERS » sur le front de mer (très bon accueil).
+Cérémonies et fêtes locales
+le 28 octobre est jour férié (fête des héros de la résistance) ;
+le 25 mars est un jour férié, équivalent de notre 14 juillet.
+CULTES – CIMETIERES
+Lieux de culte – Horaire
+Une messe catholique est célébrée en anglais à l’église Notre Dame des grâces, à Larnaca, en semaine et le samedi à 18h30, le dimanche à 09h30 et 18h30.
+Cimetière catholique :
+La tombe de deux soldats morts de la légion d'Orient pour la France se trouve au cimetière catholique de Larnaka. Un dépôt de gerbe a eu lieu en novembre 1997 en présence de l’ambassadeur de France et d’une délégation du MONTCALM.
+11 novembre 1998 : Dépôt de gerbe sur la tombe des soldats de la légion d'Orient par le commandant et l'ambassadeur avec la garde d'honneur. Prévoir un clairon ou éventuellement musique sur cassette audio.
+Allocution lue par le commandant : 
+« CÉRÉMONIE DU 11 NOVEMBRE À LA MÉMOIRE DES SOLDATS DE LA LÉGION D'ORIENT
+Nous sommes réunis aujourd'hui pour commémorer l'Armistice du 11 novembre 1918 qui mit fin à la première guerre mondiale. Nous honorerons la mémoire des morts de toutes les guerres et en particulier celle de deux soldats de la légion d'Orient morts pour la France.
+Créée en 1916, la légion d'Orient est essentiellement composée de volontaires arméniens et syriens voulant combattre la Turquie. Cantonnée à Chypre de 1916 à 1918, son encadrement est assuré par des officiers, sous-officiers et soldats français.
+Les compagnies syrienne et arménienne s'illustrent en Palestine en février 1918 et tout particulièrement en août 1918 dans l'attaque d'Arara au nord de Jérusalem.
+Le sergent Pierre BESSON, du 359ème RI décède le 12 novembre 1917 à MONARGA (Chypre) des suites de maladie contractée en service.
+Le soldat Georges GAGNERON du 175ème RI décède le 13 avril 1918 à l'ambulance de Chypre des suites de blessures de guerre.
+Ils reposent au cimetière de Larnaca.
+Messieurs, saluons la mémoire de nos camarades qui ont servi la patrie jusqu'au bout et méritent notre respect.
+Dépôt de gerbe - Bas les bonnets - Sonnerie aux morts suivie d'une minute de silence. »
+
+### SOURCE: Fiche Manoeuvre VAR - Accostage - Appareillage Larnaca.doc
+RETEX MANŒUVRE – LARNACA
+
+	
+ACCOSTAGE
+
+DATE ET HEURE
+Le mardi 15 avril 2014
+
+LIEU
+Quai sud tribord à quai
+
+METEO
+Vent au large E 10 nds – Vent E 10 nds dans le port
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+CDT
+
+PRESENTATION DU PORT
+
+
+
+Le port est un très bon abri des vents d’ouest, en été à partir de 13h00 la brise d’Est s’établit aux alentours de 20 nds pour mollir le soir à 20h00.  
+
+MANOEUVRE
+
+Pour accoster tribord à quai au « quai sud » le principe de manœuvre est le suivant pour un bâtiment d’un tonnage d’un BCR : 
+
+Prendre le pilote vitesse 4 nds (position de la prise de pilote)
+Briefing avec le pilote
+Prendre les moyens avant la bouée verte
+Franchir les passes avec une vitesse comprise entre 3 et 4 nds 
+Lancer une giration pour gagner le centre d’évitage 
+Battre en arrière (casser l’erre) 
+Bâtiment sans erre au centre de la zone d’évitage 
+Effectuer le retournement - utilisation des moyens 
+Déplacement latéral avec l’aide des moyens 
+Maintenir la position à quai avec les machines (contrer les effets des fléchards)
+Accoster
+Passer les gardes en premier 
+
+Commentaires officier de manœuvre :
+
+Lors des retournements sur place dans les endroits restreints la position du remorqueur en flèche augmente l’espace dont a besoin le bâtiment pour se retourner. Les remorqueurs balaient une zone supplémentaire dont il faut tenir compte dans le déroulement de la manœuvre. Pour une manœuvre de retournement dans le port de Larnaca, il est important de gagner le centre de la zone d’évitage même si le rapprochement des quais sur l’avant invite à casser l’erre plutôt. SENIN fournit une bonne information pour cela. 
+
+L’officier de manœuvre doit faire la synthèse de tous les éléments (plages et pilote) pour délivrer une information claire à l’OALM. 
+
+D’un tempérament affirmé et peu jovial l’unique pilote de Larnaca s’est montré très compétent.
+
+MOYENS 
+
+
+Commentaires officier de manœuvre :
+
+- A l’arrière : le remorqueur est pris en Push/pull il travaille à 90° de la ligne de foi 
+- A l’avant : le remorqueur est pris en fléchard. Il a tendance à faire accroître l’erre en avant. Cet élément doit pris en compte dans la manœuvre de retournement. Il faut battre plus fort que d’habitude pour culer avec l’attelage qui travaille.
+
+Nota : Les patrons de remorqueurs sont très compétents. 
+
+
+AMARRAGE – DEFENSES - COUPEE 
+
+Voir plan de quai. 
+
+
+
+APPAREILLAGE
+
+DATE ET HEURE
+Le vendredi 18 avril
+
+LIEU
+Larnaca – Chypre
+
+METEO
+Vent sud 5 nds 
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+CSD 
+
+MANŒUVRE D’APPAREILLAGE 
+
+
+Pour appareiller du quai sud, le principe de manœuvre est le suivant : 
+
+Prendre les moyens fléchard
+Larguer partout 
+Déhaler le bâtiment sur bâbord
+Mettre en route 
+Larguer les moyens 
+Monter en allure 
+
+Commentaires officier de manœuvre : 
+
+Toute manœuvre avec un remorqueur classique empêche la réalisation de deux mouvements combinés. En effet un remorqueur à propulsion classique ne peut pas tirer et se déplacer vers l’avant. Si l’OALM met en route, le remorqueur se retrouve rapidement en position de bardage et perd de son efficacité.  
+
+
+
+
+COMMENTAIRES CDT
+
+
+
+
+
+
+### SOURCE: 20220415_NP_ALS_MAN_REX_LARNACA _QUAI NORD_BABORD.pdf
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Accostage quai nord - Bâbord
+Date 15/05/2022 Heure 09h00A
+Pays CHYPRE Port LARNACA
+Quai Quai nord – poste Est axé 107/287
+Bâbord à quai, cap à l’est
+Première escale d’un bâtiment français depuis la privatisation du port de Larnaca le 1er avril 2022. Les
+services portuaires ont fourni une prestation remarquable.
+QUAI
+Quai 327 m Hauteur du quai 2 m
+Bollards Ecart 20 m Défenses 2 Yokohama 2 m / 3.5 m
+Coupée Industrielle
+PILOTE
+Blanche et verte avec un
+Pilotine
+« Larnaca Pilot » en entrant dans les léger portique (cf. photo)
+Contact Chenal
+TTW sur VHF 14.
+VHF
+Confirmation horaire de prise du
+Embarquement Porte de bordée
+pilote et des moyens nécessaires.
+Figure 1 - Pilotine
+Page 1
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Accostage quai nord - Bâbord
+Pilote de bonne composition mais avec une connaissance moins approfondie des FREMM que ce
+qu’il avait annoncé. Il s’est présenté avec 10 minutes de retard bien qu’il ait assuré être à l’heure lors
+des précédents appels. Il a donc embarqué alors que les remorqueurs se présentaient déjà et l’Alsace
+était au point d’ordre pour se présenter dans les passes. Ensuite, il a poussé à anticiper le point
+d’ordre ce qui a conduit à virer un peu trop court et donc arriver trop près du quai, laissant peu de
+place au fléchard avant. Pour cette raison, il a demandé à s’écarter du quai en culant, ce qui a fait
+perdre beaucoup de temps.
+Présence d’un pilote en formation à l’appareillage. Bonne gestion des moyens, même s’il a fallu
+insister pour être positionné exactement sur l’axe de sortie.
+REMORQUEURS
+Fléchard avant et
+Moyens sur bosse molle tribord arrière. Propulsions Voith
+Remorque fournie.
+Figure 2 - Voith NOA et PITHEAS en position d'attente devant les passes
+Page 2
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Accostage Quai nord
+ENVIRONNEMENT
+Nord pour 11 nd, rafales 14 nd
+Vent Mer 2
+Dévente en finale du quai
+Situation Jour Visibilité 10 nq
+MANŒUVRE BRIEFEE
+Objectif : conserver l’inertie du cul acquise lors de la giration pour garder de l’effet lors du crabe
+- Rester à droite toute, BD AV1 ou AV0,
+- Jouer sur l’ART pour :
+1/ s’éviter avec de la vitesse
+2/ casser l’erre (ART en garde ou à contre)
+3/ craber
+Réglage AV1/ART 60% ou AV0/ART 15% selon la force du vent
+Passage sur Bd : au nord des pontons
+Figure 3 - Idée de manœuvre
+Page 3
+MANŒUVRE REALISEE
+Manœuvre en autonomie avec un environnement de vent décollant 10/15 Nd.
+Bonne gestion des moyens par le pilote : ils ont accompagné la manœuvre sans agir. Une mauvaise
+appréhension de la part du pilote des capacités giratoires de la FREMM et de la puissance de l’ART a faussé
+la pertinence de ses conseils. Ainsi, sa demande d’anticiper le point d’ordre a conduit à terminer assez près
+des pontons Est.
+Il aurait été possible de poursuivre la manœuvre ainsi en pivotant sur place avec l’ART en garde avant mais
+le pilote, un peu fébrile, était inquiet du peu d’espace de manœuvre laissé au fléchard avant, pourtant
+suffisant. Il a donc demandé à culer. En augmentant l’ART 90%, l’Alsace est venue rapidement en arrière. En
+passant AV0 sans immédiatement diminuer l’ART, l’erre prise en arrière était trop importante et l’Alsace a
+terminé à 200m du quai, distance qu’il fallut regagner en crabant face au vent. Cela s’est fait sans difficulté
+malgré l’étroitesse de l’espace de manœuvre ; en revanche cela prend du temps (20 min) car il a fallu rester
+avec des réglages minimum pour limiter le risque de ne pas maitriser finement l’erre en avant et en arrière.
+Page 4
+Figure 4 - Impression des traces de la manoeuvre
+Page 5
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Accostage Quai nord
+Figure 5 – Détails du plan d’amarrage
+Remarque : aussière des
+Repère du poste : pupitre ailer on au niveau de l’échelle
+remorqueurs non passée dans
+l’oeil.
+Page 6
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Appareillage quai nord
+ENVIRONNEMENT
+Vent 190 pour 16 nd Mer 2
+Situation Jour Visibilité 10 nq
+MANŒUVRE BRIEFEE
+MANŒUVRE REALISEE
+Malgré le vent supérieur à 15 nd, la manœuvre briefée a été tentée, mais sans succès. En effet,
+même Td AV1, ART 180 50%, le nez venait trop près du quai (défendu seulement par les Yokohama,
+qui étaient trop en arrière lorsque le bâtiment a de la pointe) avant que le cul n’ait pu s’écarter. Les
+remorqueurs ont donc été sollicités pour tirer le bâtiment, parallèlement au quai puis avec de la pointe
+pour se présenter sur l’axe de sortie. Les réglages « barre à gauche toute, Td AV1, ART Td120-
+60% » ont été maintenus pour aider les remorqueurs et parer la rupture d’une remorque. Le fléchard
+avant a été largué avant les passes pour venir se positionner sous le vent. L’ART a été mis à profit
+pour terminer de se positionner sur l’axe, en insistant auprès du pilote pour gagner les 20 m restants.
+Le fléchard arrière a été conservé pour le franchissement des passes. La dérive, droite avant les
+passes, s’est inversée rapidement à gauche pour 5 degrés dès l’abri de la jetée Sud dépassé.
+Page 7
+RETEX manœuvre FREMM-DA ALSACE 15/04/2022
+CHYPRE - LARNACA – Appareillage quai nord
+Page 8
+
+### SOURCE: AMARRAGE (NXPowerLite).ppt
+Quai nord
+Quai nord
+Quai nord
+Quai SUD
+
+### SOURCE: MOYENS (NXPowerLite).ppt
+Classique : ONISILOS
+Pilotine : KERKOUROS
+Voight : MARION
+
+### SOURCE: ENVIRONNEMENT (NXPowerLite).ppt
+Vue générale du port
+BRISE LAME
+QUAI NORD
+QUAI SUD
+QUAI OUEST
+EPI
+EPI ET QUAI OUEST
+Camion grue pour coupée
+Jetée flottante

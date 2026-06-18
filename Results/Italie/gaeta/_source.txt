@@ -1,0 +1,422 @@
+### SOURCE: Gaeta.doc
+
+Guide particulier du port de Gaeta
+(Italie)
+
+Edition : 2002                                                   
+
+Dernière correction :                                       
+Mai 2002
+
+Derniers bâtiments ayant fait escale dans ce port :
+THETIS:                                                                        Mai 2002
+LA MOTTE PIQUET :		     Septembre/Octobre 2004
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Situation géographique de la ville
+Latitude 41°13N, longitude 013°35E, cette petite ville de 24000 habitants est située sur la côte ouest italienne, sur la route côtière reliant Rome à Naples.
+Historique
+L’histoire de cette ville du Latium est fort riche. Dès l’antiquité, Gaeta est un lieu prisé des aristocrates romains qui viennent se détendre sur ses plages. C’est au début du Moyen Age qu’elle prend son indépendance pour la perdre quelque temps plus tard, son importance stratégique acquise au fil du temps, en particulier au cours de la lutte contre les sarrasins, lui valant l’intérêt croissant de différents monarques. Successivement, angevins, aragonais, autrichiens et français assiègent la ville dont le rôle de place forte est sérieusement établi. La ville étant aux mains des Bourbons, sa reddition finale interviendra le 13 février 1861 alors que le mouvement qui va amener la création de l’Italie est à son apogée. Malgré ces différentes dominations, Gaeta parvient à conserver ses statuts et ses privilèges. Elle doit au mécénat de ses riches habitants la constitution d’un riche patrimoine artistique, ce qui lui vaut le surnom de « Venezia del Tirreno ». Deux légendes différentes sont liées à sa création : l’origine du nom de Gaeta proviendrait, selon Virgile (Eneide, VII), de la nourrice d’Enée, Caieta alors que, pour l’historien Strabone, il viendrait du mot grec Kaiattas, cavité. Aujourd’hui, son hospitalité traditionnelle et ses nombreux équipements en font l’un des sites touristiques majeurs de la région avec en particulier ses différentes plages, celle de Serapo et de Fontania, quasiment au cœur de la ville, sur le versant méridional de ce que l’on peut appeler l’isthme de Gaeta, mais également celle de Quaranta Remi, Ariana, Arenauta, San Vito et Santo Agostino.  
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 3
+Livre des Feux DD
+Cartes françaises n° 7362 et n° 1964
+
+2.2. Caractéristiques particulières
+L’ensemble de la côte de la baie de Gaeta donne une bonne image radar (notamment en venant de l’ouest ou du sud-ouest).
+Les principaux amers remarquables sont : 
+- Le phare du Monte Orlando
+- Le feu rouge de la pointe Dello Stendardo
+- Le clocher S.Maria la Noce au nord de Formia. C’est un excellent amer s’il n’est pas caché par les nuages.
+- La tour rectangulaire ressemblant à un clocher située en 41°12,75N-013°34,4E.
+Les 2 coffres A3 et A4 n’ont pas été aperçus. Un coffre est par contre situé à une trentaine de mètres au nord de la digue Sant’Antonio.
+La carte 1964 de la Baie de Gaeta est ancienne, mais est suffisante pour l’arrivée car les amers principaux y apparaissent. Cependant, pour les bâtiments ayant un tirant d’eau supérieur à 6 mètres, les sondages à l’intérieur du port ne semblent pas assez détaillés.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Bonne réception en HF la journée puis MF la nuit.
+Emission sur 8 Mhz la journée et 2 Mhz la nuit.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Néant.
+
+3.2. Pilotage
+Prendre contact 1 heure avant le prise de pilote sur VHF chenal 16, dégagement chenal 12.
+La pilotine est blanche à coque noire et porte l’inscription « PILOTI ». Elle vient de la ville de Formia.
+Le pilote embarque à la position 41°13,5N - 013°36 E, à l’heure.
+Les pilotes parlent anglais et français.
+
+3.3. Remorquage
+Un remorqueur civil est présent à l’arrivée et au départ. Il est utilisé en pousseur pour l'accostage mais n'est pas été utile pour l'appareillage. 
+
+3.4. Conditions d'accostage
+Mai 2002 - THETIS : Accostage au môle SANT' ANTONIO, en base OTAN, tribord à quai.(041°12,9 N-013°34,6 E)
+Une équipe de lamaneurs était présente sur le quai à l’arrivée et au départ.
+
+3.5. Amarrage
+Amarrage classique. Il est necessaire de mettre des protections pour les aussières car les bollards sont situés au-dessous du niveau du quai.
+
+3.6. Equipement des postes d'amarrage
+Aucune défense sur le quai. La hauteur du quai est environ de 2,50m. Les défenses Gibraltar du bord ont été mises en place. Les bollards sont espacés tous les 20 mètres à environ 80 cm sous le niveau du quai.
+Un barrière flottante anti-pollution a été mise en place autour du bâtiment dès l’accostage (prix : 691 euros).
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie du port -  : 0771 460100.
+Base OTAN : 0771 460 559
+
+4.2. Circulation du personnel
+Les permissionnaires sortent par la porte de l’arsenal située juste en face du bâtiment. Ils doivent juste être munis de la photocopie de leur carte d’identité (contrôle en entrée et en sortie). La base demande la présence d’une personne de quart à la porte. 
+En 2002, en raison de la taille du bâtiment, l’attaché de défense, présent à l’accostage, a obtenu qu’aucun factionnaire ne soit présent.
+
+4.3. Horaire des permissionnaires
+DAucune contrainte n’a été imposée par l’officier de liaison.
+
+4.4. Tenue des permissionnaires
+Tenue civile pour les permissionnaires, tenue 22 pour les activités officielles. La tenue 24 est portée à compter de début juin.
+
+4.5. Patrouilles - Lieux interdits
+Pas de lieux interdits. Pas de patrouille.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+ pompiers : 915
+
+4.8. Douane – Police
+Faction assurée par les militaires italiens à la porte de l'arsenal et les carabinieri.
+
+4.9. Autorisations diverses
+Plongée
+Autorisation de mise à l’eau des plongeurs avec un préavis préalable au responsable de la base OTAN et de la capitainerie du port.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France en Italie
+Piazza Farnese, 67 - 00186 ROME
+ : (00 39 06) 68 60 11 (depuis la France) - Fax : 68 60 13 60
+b) Militaire
+Attaché de Défense à Rome : Général (Terre) TRELAUN Michel
+ : 684 032 21 - 0335 75 69 726 (portable)
+Attaché Naval : CF JUBELIN Frédéric
+ : 684 032 24 - 0335 630 84 57 (portable)
+
+5.2. Autorités locales
+Civiles
+- Le Maire de Gaeta
+- L'adjoint au Maire de Gaeta
+Militaires
+- Commandant du port de Gaeta
+- Le responsable de la base OTAN de Gaeta
+- Le Commandant des carabiniers
+
+5.3. Visites
+Mai 2002  : Le commandant a rendu visite le jour de l’arrivée aux personnalités suivantes (un véhicule civil de la capitainerie du port avec conducteur civil était paré sur le quai ) : 
+- M. SILVIO D’AMANTE, maire de Gaeta.
+- Le CF FRANCESCO PESCATORI, Commandant du port de Gaeta.
+Un déjeuner officiel a été donné à bord en retour le même jour pour les invités suivants : 
+- Le CC ROCCO MESSIANO, responsable de la base OTAN de Gaeta.
+- Le capitaine VISIDORO TELLA, Commandant des carabiniers.
+- Le CV JUBELIN, attaché naval.
+- L'adjoint au Maire de Gaeta (le maire ne pouvant venir)
+Le soir du premier jour, une réception à bord a été offerte par le Commandant pour 90 personnes à 19h30, en présence du Général FAVRE, attaché militaire près de l'ambassade de France à Rome. Un après cocktail a été donné (13 personnes).
+
+5.4. Presse et information
+Mai 2002  - Thétis Un article concernant notre escale à Gaeta est paru dans l’un des journaux locaux le lendemain de notre arrivée.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Pas d’information.
+
+6.3. Téléphone
+Mise à de deux téléphones cellulaires avec accès à l’international.
+
+6.4. Transports locaux
+Taxis
+Une station de taxis est située sur la place de la mairie, à environ 500m de la porte de l’arsenal. Les prix sont sensiblement identiques à ceux pratiqués en France.
+Bus
+Une ligne de bus va de Gaeta à la petite ville de Formia d’où l’on peut prendre un train en partance pour Rome ou Naples 
+Train
+La gare la plus proche est située à Formia. La durée du trajet pour Rome varie de 01h10 à 01h45 en fonction des trains. Il existe un forfait journée comprenant l’aller-retour de Formia à Rome avec accès aux bus et métro. 
+Location de voitures
+Attention pour le personnel désirant louer un véhicule. Des contrôles fréquents sur les routes sont réalisés par la police et les carabiniers.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas d’information.
+
+7.2. Eau
+Eau douce : 
+- Bouche d'alimentation sur le quai (raccord OTAN à vis)
+- Adaptation manche Ø45 par colliers SERFLEX sur embout, raccord fourni par Marine italienne
+- Pression faible. Bord alimenté par hydrophore. Le complément de la caisse à eau douce est effectué tous les jours
+
+7.3. Electricité
+Branchement possible en 380V/60Hz triphasé uniquement. Intensité max. 300A avec rallonges OTAN.
+Présence d'une grosse barge flottante équipée de groupes électrogènes servant à alimenter le bâtiment américain USS LASALLE lors de ses passages à quai. Cette barge peut également être acheminée à couple d'un bâtiment au mouillage (caractéristiques de production électrique disponible inconnues).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+-TLS, TYRRHENIAN LOGISTIC SERVICES (société de services)
+ Tel : 39 081 552 4502
+ Fax : 39 081 552 4343 
+Mai 2002 - THETIS : A notre arrivée, était présent un agent maritime français (parlant l’italien) de la société de services T.L.S. Cette société nous a été très utile en l'absence de Consul à Gaeta et nous a notamment conseillé le shipchandler "Gaeta Ship Supply S.R.L".   
+Possibilité d’avoir du pain local ; le pain de campagne rond est très bon et se conserve bien. Le pain ne peut être directement livré à bord car le shipchandler n'a pas le droit d'accéder à l'enceinte militaire. Il a donc effectué la livraison à l’entrée de l’arsenal (soit à 150m du bord)
+Les fruits et légumes sont tributaires du marché. Les fournisseurs peuvent avoir des problèmes à trouver certains légumes (ex : endives, poireaux. Attention..
+Les prix sont respectés à la commande mais les quantités ne le sont pas car les produits sont vendus à la caisse entière, facturé au Kg.(poids caisse : 5 à 6 Kg). Il est difficile d’obtenir des petites quantités par le Shipchandler.
+Les livraisons et les quantités sont à vérifier. Présence de bons de livraison de la société GAETA SHIP SUPPLY.
+La taxe fiscale sur le non paiement de la TVA italienne en mai 2002 s’élève à 1,29 euro.
+Il y a possibilité de trouver des légumes et des fruits moins chers en ville, les marchands sont accueillants.
+Demander un véhicule pour aller dans les grandes surfaces telles que « Panorama » (direction autoroute de Rome) pour faire les courses.
+Shipchandler : 
+- Gaeta Ship Supply S.R.L
+ Fourniture Navali, General Shipchandler
+Lungomare Caboto, 210 - 04024  GAETA (LT)
+ : (0771) 470113 - Fax : 470306
+
+7.5. Fournitures diverses
+Le ramassage des ordures est effectué tous les matins, sauf le dimanche, par camion.(prix : 302 euros pour 4 ramassages).
+Vidange des caisses à eaux usées (hygiènes) par citerne flottante.
+
+REPARATIONS
+
+Présence de chantiers de constructions navales (petites unités de pêche et de plaisance)
+Logistique en général (réparation/approvisionnement) : 
+Compte tenu de la présence américaine, d'unités de la garde côtière et de la douane italienne, le secteur de Gaeta doit être capable d'assurer les petites réparations d'un bâtiment en escale.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Situation comparable à celle de la France.
+Pas de nécessité de mettre des pare-rats sur les aussières, le niveau d'infestation semble minime, voire nul dans le port militaire de l’OTAN.
+Chloration de l'eau de boisson : l'eau délivrée sur le quai est déjà chlorée (réseau ville).
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+URGENCES : On peut prendre contact avec l'infirmerie de la base militaire pendant les heures ouvrables. Sinon, contacter la Polyclinique de Gaeta. Il est plus facile dans la mesure du possible de leur amener le malade ou le blessé.
+AMBULANCES : Ambulance Lazio Soccorso à Formia -  : 0771 770 770 24H/24.
+
+9.4. Hôpitaux et formalités d'admission
+- Hôpital militaire
+Pas d'hôpital militaire, mais une infirmerie sur la base militaire ouverte pendant les heures ouvrables. Le médecin prend les gardes à la Polyclinique.
+- Hôpital civil
+hôpital AZIENDA USL LATINA
+Via APPIA LATO - NAPLES.
+ : 0771 7791.
+- Centre hyperbare 
+S.S PONTINA 148 - LATINA
+ : 0773 6511.
+CROIX ROUGE ITALIENNE -  : 624536
+CENTRE ANTI-VENIN : Polyclinique "A GEMELLI" -  : 06/3054343
+- Pharmacies
+Horaires d'hiver : 08H30 / 12H30  -  16H00 / 20H00
+Horaires d'été : 08H30 / 12H30  -  17H00 / 21H00
+Un tour d'astreinte de pharmacie de garde HNO 24H/24 est instauré; le numéro de la pharmacie de garde se trouve dans la journal, rubrique "AGENDA"(choisir le LATINA OGGI qui est le plus local)
+Centrale:Corso Cavour -  : 0771.460319
+Cipollini:Via Faustina, 14 -  : 0771.460650
+Falvo: Via Bologna, 24 -  : 0771.741049
+Giugliano: Piazza Mazzocolo, 19 -  : 0771.462386
+Gualtieri: Lungomare Caboto, 556 -  : 0771.460543
+
+9.5. Drogue
+Néant.
+
+DISTRACTIONS
+
+10.1. Sport
+Accès possible aux installations sportives de la base navale.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Gaeta
+Le quartier médiéval Santo Erasmo, situé à la pointe de Gaeta, et véritablement parsemé de monuments et d’édifices médiévaux. Ce centre historique se trouve au pied du château où s’entremêlent les parties angevines et aragonaises. On pourra visiter les églises de Santa Giovanni a Mare, datée du XIIème siècle, celle de Santa Lucia du IXème siècle ou bien celle de Santa Caterina(XIIIème) mais aussi dans un tout autre style, l’église néo-gothique San Francesco du XIXe. A voir également les vestiges du palais de roi Ladislao(XIVe).
+Excursion indispensable vers la Roche Fendue. En particulier pour la vue sublime sur la ville d’une part, et sur l’immense plage de sable. De nombreux vendeurs de pacotille, artisanat et art religieux en force. On peut poursuivre la visite avec la Grotta del Turco. Une partie de côte est assez plaisante en remontant vers le Nord. Pour les amoureux de soleil et de mer, de nombreuses grandes plages sont très fréquentées dès les premiers beaux jours. La route en corniche offre de beaux points de vue. Les villages retrouvent une physionomie corse, comme Sperlonga, ressemblant comme deux gouttes d’eau à Erbalunga.
+Rome
+La situation géographique de la ville de Gaeta, située sur la route côtière entre Rome et Naples constitue un atout non négligeable. La capitale, à moins de 2 heures de Gaeta (en comptant le bus et le train) est une halte à ne pas manquer. De nombreux monuments sont à visiter, entre autre : le Colisée, la Fontaine de Tréville, la Basilique Saint-Pierre…
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+Hôtels
+Hôtel le Rocce. Via Flacca, km 23, Gaeta. Tel : 0771/740985.
+54 chambres de standing élevé sur une petite crique charmante. Belles grandes chambres bien équipées. Plage privée et terrasse bien agréable.
+Restaurants
+Il Veliero di Zoe : restaurant pizzeria
+Via Independenza, 130-131, Gaeta -  : 0771.452415.
+Ce petit restaurant situé en plein milieu de la rue piétonne de Gaeta vous propose des spécialités de la mer, des pâtes et des pizzas dans un cadre très accueillant. La carte des vins propose également des vins locaux mais aussi français à bon prix.  
+Taverna "Lupo di Mare".
+Via Bausan, 6. Gaeta Medievale -  : 0771.46.55.59.(fermeture hebdomadaire le mercredi). Cet excellent restaurant situé en plein cœur de la cité médiévale vous propose de nombreuses spécialités de la mer et notamment des plats de moules (ex: moules au poivre). Le personnel parle français.
+La Taverna del Marinaio. Via Faustina 43, Gaeta -  : 0771/461342.
+Un classique toujours agréable, avec sa terrasse et ses bonnes spécialités de poissons.
+Antico Vico. Vico del Cavallo, 2, Gaeta -  : 0771/465116.
+Tout près, comme son nom l’indique, du vieux centre historique, de bons produits de la mer dans un cadre agréable.
+
+Bars
+California Pub. PERSIA Concetta M.Via Duomo, 9 -  : 0771/740317. Gaeta.
+L'ambiance y est très sympathique. Les tarifs sont les mêmes qu'en France.
+
+10.6. Cérémonies et fêtes locales
+Fin septembre : le jumelage avec la ville de Frontignan La Peyrade permet d'organiser des joutes nautiques entre les équipes des 2 villes.   
+                                                     
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+Pas d’information.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

@@ -1,0 +1,134 @@
+{
+  "port": {
+    "nom": "mykonos",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.4467,
+    "lon": 25.3289
+  },
+  "quais": [
+    {
+      "nom": "Quai Ouest de la jetée Nord",
+      "axe": "Est-Ouest",
+      "type": "plein",
+      "longueur": "180",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Est de la jetée Nord",
+      "axe": "Est-Ouest",
+      "type": "plein",
+      "longueur": "60",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai de plaisance",
+      "axe": "Sud-Est",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Jetée Sud",
+      "axe": "Nord-Sud",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "37.4467, 25.3289",
+    "port_apercu": "Mykonos est une île grecque des Cyclades, connue pour son tourisme et son architecture typique. Elle est située à environ 6 heures de navigation du Pirée et dispose d'un aéroport international. L'île est aride et exiguë, avec une population d'environ 3500 habitants. Elle est principalement tournée vers le tourisme, avec des plages et une vie nocturne animée.",
+    "att_carac": "Les eaux territoriales grecques s'étendent sur 6 milles nautiques. La navigation entre les îles est généralement sûre, avec des fonds sains et une vue constante sur la terre. Cependant, de nombreux ferries et caïques circulent entre les îles. Les amers incluent les chutes de terre franches, les moulins à vent et les chapelles.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF ch. 12",
+        "156.6 MHz",
+        "Contact avec le port"
+      ],
+      [
+        "VHF ch. 06",
+        "156.3 MHz",
+        "Contact avec le consul honoraire"
+      ]
+    ],
+    "ep_salut": "Aucun salut",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "Un pilote privé peut être contacté via la station de pilotage non armée.",
+    "ep_pilotage_obs": "",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Aucune possibilité de remorquage à Mykonos.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Combustible par camion citerne",
+    "rav_comb_obs": "Aucun moyen portuaire pour un bâtiment au mouillage en 1997.",
+    "rav_eau_dispo": "Non",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Aucun ravitaillement en eau possible, sauf en bouteille en faibles quantités.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de branchement possible.",
+    "med_ssp": "Centre de santé : 23 994 / 23 996 - Fax : 22 274",
+    "med_hopitaux": "Dispensaire local mal équipé. Cabinet privé associatif : Dr George G. TSEKOURAS, orthopédiste et traumatologiste : 27 407 / 27 464.",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "289 222 18",
+        ""
+      ],
+      [
+        "Consul honoraire de France",
+        "22 322 / 22 422",
+        ""
+      ],
+      [
+        "Ambassade de France en Grèce",
+        "339 10 00",
+        ""
+      ],
+      [
+        "Attaché de Défense à Athènes",
+        "724 02 57",
+        ""
+      ],
+      [
+        "Centre de santé",
+        "23 994 / 23 996",
+        ""
+      ],
+      [
+        "Dr George G. TSEKOURAS",
+        "27 407 / 27 464",
+        "Orthopédiste et traumatologiste"
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port située à l’étage du bâtiment de la National Bank of Greece. Port Authority of Mykonos : 289 222 18.",
+    "cp_circulation": "Aucune restriction imposée par les autorités.",
+    "cp_locales": "",
+    "cp_incendie": "Aucune caserne de pompiers sur l'île.",
+    "cp_douane": "Douane située sur le port à la base de la jetée Sud : 22 492. Police touristique : 22 482. Police municipale : 22 235 - 22 716.",
+    "cp_autorisations": "Plongée autorisée sous surveillance du bord. Préavis de 10 jours pour vols dans l’espace aérien grec, 48 heures pour vols en FIR hors espace aérien national.",
+    "cultes_lieux": "Église catholique romaine place Alefkandra, près de la 'petite Venise'.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "CDT BIROT",
+      "Septembre 1997"
+    ]
+  ]
+}

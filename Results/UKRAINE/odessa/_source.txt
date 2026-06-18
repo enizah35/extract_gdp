@@ -1,0 +1,565 @@
+### SOURCE: guide du port odessa.doc
+
+Guide particulier du port de Odessa
+(Ukraine)
+
+Edition : 1999     
+                                            
+Dernière correction :                                      
+Juin 2015
+
+Derniers bâtiments ayant fait escale dans ce port :
+ACONIT:                                                                   Juillet 2004
+LA MOTTE PICQUET :				  Mai 2005
+JEAN BART :                                             	Avril 2006 
+DUPUY DE LOME :			      Novembre 2006
+MONTCALM :				             Juillet 2009
+LA FAYETTE :					 Mars 2015
+LA FAYETTE :					 Mars 2017
+GUEPRATTE :				       Novembre 2017
+FREMM AUVERGNE			       Décembre 2021
+
+Sommaire
+
+1. APERCU GENERAL
+
+2. ATTERRISSAGE
+
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales.
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES 
+
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+
+9.1. – Liens internet vers les sites utiles : sport, clubs officiers, foyers du marin, excursions, spectacles, hôtel, restaurants 
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Principal port de la mer Noire, Odessa est avec 800 000 habitants, la quatrième ville d’Ukraine. Elle est le chef lieu d’un “ oblast ” (région) de 33 500 km2, limitrophe de la Moldavie et de la Roumanie (delta du Danube) et comprenant 300 km de côtes. 
+Le site d’Odessa est habité depuis la plus haute antiquité: les Scythes et les Sarmates y ont laissé leur marque ainsi que diverses peuplades appartenant aux slaves orientaux (Oulitchi et Tivertsy). Conquis par les Tartares au XIIIème Siècle, l’emplacement sera aux mains des turcs jusqu’au XVIIIème Siècle, qui y édifient la forteressede Khadji-Bey.
+L’empire russe ne mettra fin à la domination turque qu’en 1789: prise de Khajid-Bey par SOUVAROV. CATHERINE II décide alors la création de la ville et la construction d’un port.  L’année 1794 voit la réalisation du plan d’urbanisme et marque la date de naissance de la ville qui a célébré solennellement l’an dernier son 200ème anniversaire. Chef lieu de la “ nouvelle Russie ”, elle doit son nom à la volonté de la tsarine de renouer avec les traditions de la Grèce antique et de ses colonies au bord du pont-Euxin (la colonie d’Odessos était située toutefois bien plus au Sud). 
+Trois français joueront un rôle déterminant dans la naissance et le développement de la ville: l’architecte Thomas de THOMON, le premier gouverneur, le Duc Armand-Emmanuel de RICHELIEU (1803-1814), futur Premier Ministre de Louis XVIII, son successeur le Comte LANGERON. Ils ont, surtout le second, donné à Odessa une empreinte qui subsiste encore aujourd’hui et en fait la ville d’Ukraine la plus naturellement tournée vers notre pays et la plus marquée par notre influence. 
+Odessa occupera pendant tout le XIXème Siècle une place de premier plan dans l’empire russe: principal débouché maritime du pays, premier port d’exportation du blé et siège d’une importante industrie (chantiers navals, raffineries, constructions mécaniques), la ville est également un foyer révolutionnaire: le mouvement décembriste de 1825 y avait des ramifications et le premier parti “ prolétarien ”, l’Union des ouvriers de Russie du Sud, y a été fondé en 1875. Maxime GORKI travailla comme docker au port et le frère de Lénine exerça dans une clinique de la ville. Les plus grands écrivains russes séjournèrent à Odessa: POUCHKINE en 1823 et 1824 (il y écrivit deux chapitres d’Eugène ONEGUINE), Nicolas GOGOL, Isaac BABEL. Le poète bulgare Christo BOTEV y fit ses études et Adam MICKIEWICZ y vécut. 
+Au XXème Siècle, Odessa verra naître le “ rayonnisme de Michel LARIONOV et Nathalia GONTCHAREVA et sera le cadre, en 1910-1911, de  “ l’exposition de l’art international ” où se retrouveront également des oeuvres de KONTCHALOOWSKI  TATLIN et KANDINSKI.
+Autres célébrités d’Odessa, l’ophtalmologiste FILATOV, pionnier des greffes de cornée et de la chirurgie oculaire, les disciples russes de PASTEUR: SEVTCHENKO et MENTCHIKOV (lequel vécut plus longtemps à Paris), David OISTRAKH et Emile GUILELS qui y firent leurs études. 
+Les deux guerres mondiales ont laissé des traces profondes dans la ville: l’instauration du pouvoir soviétique en 1918 sera suivie de plusieurs années de troubles: combats contre les armées de WRANGEL et DENIKINE. Occupation austro - allemande puis, franco-britannique.
+La ville sera prise en 1941 par les allemands après un siège de 73 jours.
+Administrée par la Roumanie, elle sera reconquise le 10 avril 1944 par les armées du maréchal MALINOWSKI. Bien que sérieusement endommagée, elle a largement conservé, du moins dans le centre historique, l’apparence qu’elle avait au Siècle dernier.
+L’escalier immortalisé par la mutinerie du Potemkine et le film d’Eisenstein est toujours le centre de l’animation et la place où se dresse la statue de RICHELIEU le point de rencontre d’une population qui flâne volontiers le long de la promenade ombragée surplombant le port.
+La ville a été construite selon un plan régulier, les rues formant des damiers successifs s’ordonnant à partir du boulevard maritime. Long de 450 m, il est la promenade préférée des Odessites (vue sur la mer et le port). En son centre, la place en hémicycle où s’élève la statue du Duc de RICHELIEU (érigée en 1827 par l’architecte MELNIKOV et le sculpteur MARTOS) ; à l’extrémité Nord Ouest, le palais VORONTSOV construit par BOFFO en 1826/1827 ; à l’extrémité Sud Est, le monument POUCHKINE, fontaine ornée d’un buste en bronze (elle a été érigée grâce à une souscription des habitants de la ville) et l’hôtel de ville (architecte BOFFO). L’ensemble présente une grande unité architecturale, de style néo-classique. 
+Le grand escalier, (192 marches en 10 volées) relie le centre du Boulevard maritime au port. Construit entre 1837 et 1841, il a été conçu de telle manière que le visiteur n’aperçoit du haut que les paliers du bas des marches (la scène finale du film d’EISENSTEIN qui s’y déroule n’a en fait jamais eu lieu).
+L’Opéra à proximité de l’hôtel de ville est considéré comme un des plus beaux d’Europe. Construit en 1884/1887 par deux architectes viennois FELLNER ET GELMER et l’ingénieur russe GONSIOROVSKI, son acoustique est réputée. Il reste encore aujourd’hui une des grandes salles d’opéra et de ballet. 
+La ville abrite plusieurs musées et bibliothèques d’importance majeure: 
+-  Le musée des arts (ancien hôtel du comte POTOCKI) consacré aux artistes russes et ukrainiens. 
+- Le musée d’art occidental et oriental (entre autres, tableaux de BRUEGHEL? RUBENS, CANALETTO ET UN CARAVAGE).
+- Le musée de la littérature, installé dans la maison qu’habita POUCHKINE (souvenirs des écrivains qui ont fréquenté Odessa).
+- Le musée archéologique (salles consacrées à la civilisation scythe),
+- La bibliothèque Gorki. Elle abrite (ainsi que la bibliothèque de l’université) un fond français d’une richesse remarquable (notamment une collection unique de journaux de la révolution française) que l’on peut visiter.
+Odessa compte en outre un nombre important d’établissements d’enseignement:
+- L’université METCHKINOV, fondée en 1865 a pris la succession du lycée Richelieu créé en 1818 par l’abbé NICOL: 13 facultés, 11 000 étudiants,
+- Le conservatoire NEJDANOVA (qui a formé D. OISTRAKH et E. GUILELS),
+- L’école musicale Stolarski (associe les études musicales et l’enseignement général),
+- L’académie militaire (Odessa est le siège de la 2ème région militaire).
+Odessa est après Kiev, la ville ukrainienne où notre présence et notre coopération sont les plus visibles et les plus étoffées, même s’il n’existe pas de véritable communauté française. Notre lecteur auprès de l’université semble être, avec un représentant d’Air Liquide et quelques représentants (épisodiques) de compagnies maritimes, le seul français de la ville. Une Alliance française, très dynamique, maintient les traditions de francophilie et de francophonie de la ville (310 membres). Disposant d’un local propre, et prochainement d’une salle de lecture, elle organise des cours pour étudiants, des cours de traduction et de français des affaires et des conférences. Ses moyens financiers restent malheureusement limités. L’ouverture récente de deux filières bilingues, l’une en sciences économiques au lycée Richelieu, l’autre en sciences humaines à l’école n°10 devrait améliorer la situation de la langue française.
+Un centre culturel français a été récemment installé dans des locaux mis gratuitement à disposition par la bibliothèque GORKI. Il permet de mettre à la disposition des Odessites une bibliothèque en langue française et organise régulièrement des manifestations à caractère culturel. Des cours de français pour de futurs “ formateurs ” y sont également organisés.
+Tendues la première année, les relations entre le centre culturel et l’Alliance française se sont nettement améliorées avec le changement de la présidente de cette dernière. En revanche une rivalité semble toujours existée entre le lycée RICHELIEU et l'alliance française.
+Il existe un jumelage entre Marseille et Odessa. En dépit d’efforts périodiques pour le “ revitaliser ”, il ne fonctionne pas. Les points communs et les affinités entre les deux villes sont pourtant évidents. 
+Notre action de coopération dans les domaines culturel et scientifique comporte actuellement les volets suivants: 
+Bibliothèque Gorki et bibliothèque de l’université:
+- Organisation en mars 1995 d’une semaine du livre français,
+- Don de livres destinés à un fonds de mise en route d’une “ salle de lecture ” française pour laquelle la bibliothèque Gorki met gratuitement des locaux à notre disposition. Cette salle accueille le centre culturel français.
+- Projet d’aider les deux bibliothèques à la constitution d’un catalogue de leurs collections françaises (récent	e mission à cet effet du conservateur en chef de la bibliothèque municipale de Montpellier.
+Port d’Odessa
+L’institut de formation et d’échanges portuaires de Marseille mène une coopération depuis 1992 avec le port (fourniture entre autres par BULL d’un centre informatique, actions de formation pour les cadres du port).
+Université
+La signature d’une convention de jumelage entre l’université d’Odessa et celle de Toulon-Var a permis d’établir une bonne coopération dans le domaine des mathématiques et de la physique des métaux. Le programme d’échanges a été renouvelé en juin 1995.
+Existence d’un accord entre l’institut polytechnique d’Odessa et l’Ecole supérieure de commerce de France Telecom (accueil d’étudiants).
+Rôle des bâtiments :
+D'une manière générale toutes ces institutions sont particulièrement intéressées par des livres de français et des posters ou photos de la France. Les bâtiments qui font escale à Odessa peuvent se procurer auprès des bibliothèques (pilon) ou des collèges français, avant leurs départs, ce genre d'ouvrages.
+La latitude d’Odessa est celle de Nantes, mais son climat est plus continental. Il arrive que la mer se couvre d’une mince couche de glace, facile à briser il est vrai, de sorte que le port reste ouvert toute l’année. La moyenne de janvier (-2,6°C) est trompeuse, car elle comprend à la fois de belles semaines d’hiver et des jours où les masses d’air froid de Russie descendent sur la mer Noire ou un ‘’mistral’’ glacé se met à souffler. La température peut alors tomber à - 28°C. 
+L’été (moyenne de juillet : + 22,7°C), les vents chauds et secs à l’odeur d’absinthe qui soufflent de la steppe, se mêlent à l’air marin en un climat extraordinairement sain.
+Septembre est le mois le plus ensoleillé.
+La pollution atmosphérique engendrée par les véhicules est assez importante. La ville est néanmoins très propre et jouit de la réputation d’offrir la meilleure qualité de vie d’Ukraine.
+APERÇU GENERAL ET CARTE DE SITUATION
+
+Principal port de la mer Noire, Odessa est avec 800 000 habitants, la quatrième ville d’Ukraine. Elle est le chef-lieu d’un “ oblast ” (région) de 33 500 km2, limitrophe de la Moldavie et de la Roumanie (delta du Danube) et comprenant 300 km de côtes. 
+
+
+
+
+
+ATTERRISSAGE
+
+ATTERRISSAGE
+
+2.1. Caractéristiques particulières
+Cartes :
+Cartes britanniques n° 2243 et 2212.
+Instructions Nautiques D7 (remplacée par NP 24)
+Livre de feux DE
+Caractéristiques :
+En rade extérieure d’Odessa, un haut-fond, prolongeant le banc de la côte Nord et couvert de 8,8 m. d’eau, est situé à 1,5 Nq environ dans l’Est – Nord - Est de l’entrée du port; il est marqué au Sud par une bouée rouge, lumineuse et à réflecteur radar (remplacée l’hiver par une grande bouée non lumineuse). A 3 Nq à l’Est de cette bouée, une épave, couverte de 8,3 m. d’eau, est marquée par une bouée verte, lumineuse et à sifflet.
+Devant Mys Severnyy Odesskiy, des profondeurs irrégulières, inférieures à 9 m, avec de nombreuses obstructions, s’étendent jusqu’à environ 2,5 Nq dans le Sud-Ouest. Deux hauts-fonds rocheux couverts de 5 à 6 m d’eau sont situés à environ 2 Nq au Sud-Sud-Ouest du cap; l’alignement à 250° d’accès à Odessa fait passer à 0,5 Nq au Sud de ces hauts-fonds. 
+Des navires à ailes portantes circulent entre Odessa et les ports d’ Il’ichevsk et de Kherson, ainsi que  des ports de la partie Nord-Ouest de la mer Noire. Il est recommandé d’être prudent dans ces secteurs.
+Se méfier des filets de pêche mouillés en plusieurs points de la côte en particulier aux abords d’Odessa.
+Les navires sortants ont priorité sur les navires entrants. Dans le chenal, et dans le port au voisinage des bouées, les navires ne doivent pas naviguer à plus de 4 nœuds; la vitesse doit être la plus faible possible au passage près des dragues.
+La variation maximale de la hauteur du niveau de l’eau, à la suite de coups de vent, est de 2 m. 
+Les navires quittent la rade d’Odessa en suivant, par l’arrière, l’alignement à 250,4° du phare d’Odessa par celui du môle Vorontsovkiy (les navires à grand tirant d’eau devant laisser dans le Nord la bouée rouge lumineuse marquant le haut-fond de 8,8 m. situé à 1,5 Nq dans l’Est – Nord -Est de l’entrée.
+Mouillages extérieurs
+Les navires arrivant du large doivent mouiller en rade extérieure ou dans l’avant-port et porter le pavillon de quarantaine, sans communiquer avec la terre, jusqu’à la fin des opérations de contrôle médical. 
+Les navires transportant des explosifs doivent prévenir immédiatement les autorités portuaires et attendre leurs instructions sur rade extérieure.
+Il y a, en rade d’Odessa, deux zones de mouillage d’attente (marquées sur les cartes) :
+- la zone polygonale n° 354, centrée à 4,6 Nq à l’Est de mys Lanzheron et qui se développe sur une longueur d’environ 5 Nq dans le sens Nord-Sud, pour une largeur moyenne de 1,8 Nq; elle offre de 19 à 23 m. d’eau;
+- une seconde zone polygonale n° 355, centrée à 1,5 Nq au N.E du phare Vorontsovskiy, offre par 7 à 13 m. d’eau des postes de mouillage pour une douzaine de navires; le fond de vase molle, sable et coquillages y est de bonne tenue.
+Les navires mouillés sur rade doivent avoir une seconde ancre en mouillage et assurer la veille phonie (VHF, canal 16) avec le poste de régulation des mouvements.
+Les navires autorisés à pénétrer dans la rade intérieure, ou avant port, (zone comprise entre les extrémités des môles intérieurs et le vieux brise-lames) peuvent, en attendant la visite des autorités portuaires, s’amarrer ou s’embosser le long de la face interne du vieux brise-lames qui dispose de bittes et de coffres.
+Zone interdite au mouillage : zone 605, à l’intérieur de la jetée Est (Reydovvy mol) et entre la jetée Est et le musoir Est du vieux brise-lames d’Odessa. Il est également interdit de mouiller dans une zone circulaire de 0,2 Nq de rayon centrée à 2,5 Nq au Nord Est du musoir de la jetée Est d’Odessa. 
+Heures :
+Heure GMT + 2 heures en hiver (du dernier dimanche de septembre au dernier dimanche de mars).
+Heure GMT + 3 heures en été (du dernier dimanche de mars au dernier dimanche de septembre).
+
+2.2. Veille radio
+Le poste de régulation des mouvements (tour située à 191° et 630 m. du phare VORONTSOVSKIY) assure une veille radio téléphonique permanente sur le canal 14, indicatif “ ODESSA PORT CONTROL ”. Sa zone de contrôle s’étend jusqu’à 3 Nq au large, distance à partir de laquelle le poste guide les navires vers le point de mouillage (les distances sont annoncées tous les 0,5 Nq jusqu’au point de mouillage).
+FREMM Auvergne - décembre 2021:
+Dès l’entrée dans le DST d’approches d’Odessa, contact avec « Illichivsk control » sur VHF 10 afin de s’identifier et confirmer notre destination. On leur donne également notre indicatif de coque ainsi que notre indicatif international.
+Dès la sortie du « rond-point », contact avec « Odessa Port Control » sur VHF14 afin de confirmer l’horaire de prise de pilote.
+Le pilote est sur VHF6 avec les remorqueurs mais il n’y a pas de nécessité de prendre contact avec celui-ci.  
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Point d’exécution : 46° 26’ 35’’ N - 030° 48’ E.
+Emplacement de la batterie : à proximité de la pointe Lanzheronskiy.
+
+3.2. Pilotage
+La station de pilotage d’Odessa est située dans le petit port Lanzheronskiy, au Nord du phare du même nom.
+Le pilotage est obligatoire à l’entrée et à la sortie. Il est arrangé par l’intermédiaire de l’agence INFLOT. Le bateau pilote stationne en rade extérieure, près du phare du musoir de la jetée Est. Il est reconnaissable par son pavillon international de pilote.
+Les navires se rendant à Odessa doivent s'identifier au près d'Illichivsk control sur VHF canal 10. En cas d'oubli, ils sont directement contactés. Illichivsk control assure la surveillance du dst en approche sur odessa. Les navires se rendant a Odessa doivent ensuite avertir le centre de contrôle 'Odessa port control' par VHF canal 14 (156,7 mhz) environ 8nq au sud du point de prise de pilote. Le pilote doit être demande avec un préavis de 12 jours. Confirmation de l'heure d'arrivée doit être donnée par radio 90, 24 puis 6 heures avant l'arrivée en rade extérieure. Le bâtiment demandant le pilote doit se faire reconnaître en hissant le pavillon international 'g'.le pilote est pris a environ 2nq a l'est du phare de Vorontsovskiy.
+Les navires se rendant à Odessa doivent en avertir le centre de contrôle “ Odessa Port Control ” par VHF canal 14 (156,7 MHz). Le pilote doit être demandé avec un préavis de 12 jours. Confirmation de l’heure d’arrivée doit être donnée par radio 90, 24 puis 6 heures avant l’arrivée en rade extérieure. Le bâtiment demandant le pilote doit se faire reconnaître en hissant le pavillon international “ G ”.
+S’il est indispensable de changer de poste d’amarrage ou de sortir du port, le pilote doit être demandé 2 heures avant le mouvement.
+Le pilotage est également obligatoire pour se rendre d’Odessa à port Yuzhnyy et à Kherson (donner un préavis de 24 puis de 6 heures). Le pilote de mer est embarqué aux abords du musoir de la jetée Est, tant que le temps le permet; dans le cas contraire, il faut mouiller en attendant une amélioration des conditions météorologiques.
+Les pilotes rencontrés parlent anglais
+Avril 2006 : pilote moyen (anglais – ne contrôle pas les remorqueurs)
+Guépratte – Novembre 2017 : 
+A l’accostage à Odessa, le pilote s’est présenté avec 25 min de retard sans aucune raison évoquée par Odessa Port Control. Sinon, les pilotes parlaient bien anglais et avaient un bon sens marin. De plus, ils étaient de bon conseil tout en laissant la main au Commandant.
+FREMM Auvergne - décembre 2021:
+« Odessa Port Control » assure le guidage des bâtiments depuis la sortie Nord du DST vers le chenal d’accès au port à partir de sa tour de contrôle, en donnant directement des ordres de cap.
+Le pilote est en liaison avec la pilotine et les remorqueurs sur VHF6. Pilote anglophone, très professionnel. 
+
+3.3. Remorquage
+Il est obligatoire pour les bâtiments de plus de 100 m. 
+Des remorqueurs se tiennent prêts à intervenir; ils sont équipés d’une propulsion à l’avant et à l’arrière, ce qui leur permet une grande rapidité de manœuvre.
+Au fil des années les bâtiments remarquent que les manœuvres des remorqueurs sont plutôt brusques (Cdt blaison en 1998, Cdt birot en 1999, Jeanne d'arc en 2002), ceux-ci étant pris en fléchard le plus souvent, les unités fournissant la remorque. Si parfois ils n'osent pas se présenter (Jeanne d'arc en 2002) ils sont alors utilisés en pousseur sur la fin de la présentation.
+Avril 2006 : les deux remorqueurs ont été pris en pousseur-tireur.
+Le pilote a demandé de laisser pendre la remorque de 2 m à l’extérieur. Les remorqueurs ont interprété ce geste comme un accord pour se présenter. Ils se donc présenté sans ordre par le travers de la jetée Vorontsovskiy. Le pilote a demandé un positionnement par rapport à un chaumard non adapté.
+Guépratte – Novembre 2017 : 
+Lors de l’accostage, la prise des remorqueurs ont été pris en pousseurs/tireurs dans les passes et en fléchard à l'appareillage. Efficaces, ils ont travaillé en sécurité et conformément aux ordres du pilote. Les remorques ont été fournies par le bord et le pilote avait demandé à ce qu'elles pendent 2 m au-dessus de l'eau Enfin, les lamaneurs (marins UKR) ont été efficaces et de bonne volonté.
+
+
+FREMM Auvergne - décembre 2021:
+Deux remorqueurs de type Voight ont été utilisés. Le premier remorqueur a été pris en fléchard à l’avant et le second en pousseur tireur à l’arrière, avant de venir chercher l’axe d’entrée au Sud pour franchir les passes. Les remorques ont été fournies par les remorqueurs. Prise des remorqueurs à 3 nds, 5nds max ensuite. Manœuvre réalisée remorques molles comme demandé.
+
+
+3.4. Conditions d'accostage
+L’alignement à 250,4° du phare d’Odessa par celui du musoir de la jetée Est conduit aux abords des passes :
+- la passe EST entre la jetée Est et le vieux brise-lames;
+- la passe Ouest entre ce dernier et le nouveau brise-lames.
+- L’accès à la passe Ouest se fait par un chenal dragué à 13,4 m (1989), large de 100 m, balisé par des bouées lumineuses ou non et dont l’axe est indiqué par un alignement lumineux à 274,6°.
+Un deuxième alignement lumineux à 327,6° et faisant passer par 13,4 m d’eau, largeur 100 m, conduit au port pétrolier, partie Nord du port d’Odessa; cet alignement est doublé, à l’intention des navires appareillant du port pétrolier, par alignement lumineux à 147,6° de deux balises, la balise postérieure (colonne de 12 m) située à 0,2 Nq au Nord-Ouest de mys Lanzheron, la balise antérieure (mât de 6 m), sur le nouveau brise-lames.
+- Le chenal dragué est marqué par trois bouées lumineuses, de tribord, à réflecteur radar, numérotées 5, 3, 1 à partir du large; la bouée n° 3, à sifflet, indique le changement de direction de l’axe du chenal.
+Trois bouées de câbles, à raies jaunes et noires, lumineuses et à réflecteur radar, sont mouillées, en ligne, au Sud du premier tronçon du chenal dragué et parallèlement à lui; ces bouées marquent la limite Nord de la zone 184, interdite à la navigation.
+Un second chenal permet d’accéder au port pétrolier en passant par le Nord du nouveau brise-lames. Ce chenal dragué à 9,5 m, est marqué par l’alignement de deux feux à 286,6°; le feu antérieur de l’alignement se trouve sur l’extrémité Nord de la jetée en T du port pétrolier. L’utilisation de ce second chenal n’est pas recommandée en raison de l’absence de balisage et de l’extinction en 1992 du feu postérieur.
+Guépratte – Novembre 2017 : 
+Accostage :
+Nous avions un vent de travers ce qui a engendré une dérive de 10°. A l’approche du quai, on a eu un vent décollant avec le frégate US Williams sur l’arrière de notre emplacement. Nous avons alors eu une présentation parallèle au quai puis nous avons utilisé les remorqueurs en tireurs en final.
+Appareillage :
+Vent légèrement décollant (W 5/10Nd). Appareillage sans difficulté et effectué en sécurité.
+
+3.5. Amarrage
+Pour l’amarrage des bâtiments, l’ordre suivant a été établi par l’autorité du port en 1990 :
+- quai n° 12, 13, 25, 26, 33 : amarrage sur bâbord pour des bâtiments de fort tonnage ayant un tirant d’eau compatible avec ces quais;
+- quai n° 8 : amarrage sur bâbord;
+- quai n° 32 : amarrage sur tribord;
+- quai n° 4 du port pétrolier : amarrage sur tribord;
+- quai n° 1 du port pétrolier : amarrage sur tribord pour les pétroliers de fort tonnage;
+- autres quais : amarrage sur le bord indiqué par le pilote en accord avec le bâtiment.
+En cas de nécessité, il est possible de changer de bord d’amarrage après obtention de l’accord de l’autorité du port, sauf pour les quais n° 25, 26, 32, 33.
+Le port pétrolier est composé de 7 quais pouvant accueillir des tankers de dimensions suivantes :
+- quai n° 1 : 240 m de long, 40 m de large et 12 m de tirant d’eau;
+- quai n° 2, 3, 4, 7 : 145 m de long, 20 m de large et 8,7 m de tirant d’eau;
+- quai n° 5 : 240 m de long, 40 m de large et 11,5 m de tirant d’eau;
+- quai n° 6 : 125 m de long, 16 m de large et 4 m de tirant d’eau.
+FREMM Auvergne - décembre 2021:
+Bâtiment accosté quai Novyy Mol poste 19, bâbord à quai.
+
+
+3.6. Equipement des postes d'amarrage
+Poste 19 : quai bien défendu et bien équipe en 1996
+Poste 15 : quai bien défendu et disposant de bittes d'amarrage tous les 20 mètres en 1998
+Poste 18 : quai situe en face de la gare maritime, bien défendu (défenses toutefois assez fines type Kleber - 1 mètre de long et 0.45 de large), bollards espaces tous les 20 mètres en 2002
+Poste 16 : idem poste 18. La mise en place de deux défenses cylindriques est nécessaire pour les FLF.
+La mise en place de 2 défenses yokohama est indispensable. Elle n’a pas été possible en avril 2006 (ship incapable de les fournir).
+Guépratte – Novembre 2017 : 
+Accostage au quai 15 (217 m dans le prolongement du quai 16 ou était accosté une type Oscar Austin US). Le quai était bien défendu avec des nouvelles défenses tampons qui nécessitent pas de Yokohama pour l'accostage des frégates de type FLF.
+
+
+FREMM Auvergne - décembre 2021:
+Bâtiment accosté quai Novyy Mol poste 19, bâbord à quai. Le quai mesure 400m de long (200m pour le poste 19 et 200m pour le poste 18). Il est équipé de 16 bollards espacés de 25m ainsi que de défenses « bananes » tout le long du quai. La hauteur du quai est de 1,70m.
+
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Port d’Odessa
+1, Square Tamogenaya
+Odessa 270026
+
+4.2. Circulation du personnel
+L'équipage peut se déplacer librement, dans le port civil comme dans la ville. Le quai de la gare maritime n'est, entre autre, pas réglementé. La réservation de chambre d'hôtel peut s'avérer en revanche plus compliquée en l'absence de visa d'entrée sur le territoire ukrainien.
+Horaire des permissionnaires
+Il n’y a pas de restriction dans les horaires du fait de la libre circulation dans l’enceinte du port civil. Les découchés peuvent être autorisés.
+Tenue des permissionnaires
+Les permissionnaires sortent en tenus civile.
+Les visites qui sont éventuellement organisées par l’alliance française d’Odessa peuvent se faire en tenue avec coiffe.
+Patrouilles - Lieux interdits
+Il n’y a pas de lieux vraiment interdits. En revanche, la MMF Kiev met en garde contre la délinquance locale dont sont victimes les étrangers (pickpocket, vol de sac, molestage, racket, arnaque sur les cartes de crédit). La circulation isolée est vivement déconseillée le soir.
+
+4.3. Consignes locales
+Dans les 24 heures de leur arrivée sur rade, les capitaines doivent fournir au bureau du port les renseignements sur le navire, son équipage et son chargement, conformément au modèle établi par le bureau.
+Les navires sur rade ou dans le port doivent porter les feux réglementaires. Les navires amarrés ou embossés à l’intérieur du vieux brise-lames, amarrés à l’extrémité des môles ou embossés l’arrière à quai doivent allumer leurs feux de mouillage et éclairer leurs coupées.
+Sauf en cas de détresse, il est interdit de lancer des fusées, de brûler des feux bleus, de faire tinter la cloche ou de donner des coups répétés de sifflet ou de sirène.
+
+4.4. Incendie
+Pas d’information.
+Guépratte - Novembre 2017 : Le bord a recensé plusieurs incidents, le plus grave se passant dans la boîte « Burlesque », où 3 marins du bord ont été empêchés de sortir pour une fausse raison à moins de payer 430 dollars, nécessitant l’intervention du CSD et de l’ADA.
+
+4.5. Douane – Police
+Police (Militia) : Tél. : 29 34 10 
+Numéro des pompiers du port: 29 32 32
+
+4.6. Autorisations diverses
+Il est presque impossible de faire plonger des plongeurs français même accompagnés de plongeurs locaux. Si la plongée est nécessaire, il est obligatoire de passer par la direction du port (via le shipchandler) qui vend ce type de service à un tarif particulièrement élevé voire prohibitif.  La mise a l'eau des embarcations est interdite.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Ambassade
+- tél. : 00 380 44 228 73 69
+- fax : 00 380 44 229 08 70.
+b) Militaire.
+MILFRANCE KIEV
+Attaché de défense
+- tél. : 00 - 380 - 44 - 229 - 72 - 19 / 229- 60 - 43
+- Fax : 00 - 70 - 380 - 229 - 60 - 43
+- Email :  mmf.kiev@diplomatie.gouv.fr
+c) Personnalités françaises.
+mme. Tatiana YURCHENKO est la présidente de l'alliance française à odessa. Elle s'est distinguée par sa disponibilité et sa volonté de faire découvrir la ville d'Odessa à l'équipage.
+
+5.2. Autorités locales
+Militaires :
+Cdt de la base navale ouest d'Odessa : CV Karen Ervandovitch Katchatourov
+Gouverneur de la région d'Odessa : M.VASSILI PETROVITCH TSOUCHKO
+Civiles :
+Maire d'Odessa : M. EDOUARD ISOSSIFOVITCH GOURVITS
+Il est régulièrement organisé, proposé une conférence de presse aux commandants des unités en escale à Odessa (Pm l'her en 1994, Cdt birot en 1999, aconit en 2004). Cette conférence de presse rassemble en moyenne une dizaine de journalistes de la presse écrite et audiovisuelle.
+En 2006, une interview du commandant a été réalisée par un parterre de journalistes nombreux. Une équipe de la télévision ukrainienne s’est déplacée avec pour objectif de suivre les marins durant l’escale et de réaliser quelques interviews (seule une interview de deux officiers a été réalisée à bord du Jean Bart).
+
+5.3. Visites
+Il est de coutume de rendre les visites suivantes :
+- Cdt de la base navale
+- maire d'Odessa
+- gouverneur de la région d'Odessa
+Un déjeuner est généralement offert en retour par le Cdt de la base navale et par l’ambassadeur de France en Ukraine lorsqu’il fait le déplacement.
+Guépratte – Novembre 2017 : Le commandant a rendu visite le 30 novembre après l'accostage avec Son Excellence Mme Isabelle Dumont, ambassadrice de France en Ukraine, à :
+- M. Pavlo Vugelman, 1er vice-maire d'Odessa ;
+- le contre-amiral Andriy Tarassov, adjoint du chef d'état-major de la Marine ukrainienne.
+
+
+TELEPHONES UTILES 
+
+Selon les besoins exprimés par l'unité dans sa lettre d'escale, il peut être mis à disposition des lignes téléphoniques filaires ou bien des portables, avec accès international. Les téléphones portables français captent quel que soit l'opérateur, le numéro compose devant être précédé de +33 et non de 0033. Pour appeler la France d'une ligne filaire, composer : 8 (tonalité) 1033 et le numéro sans le 0). 
+Monnaie
+Depuis septembre 1996, la monnaie nationale est le GRIVNA.
+Toute opération de change en dehors de la banque est interdite et tombe sous le coup de la loi.
+Le consulat ne s’implique pas dans l’opération de délivrance et de récupération des devises et laisse la mission militaire se débrouiller.
+Postes – Courrier
+Poste principale : 10 rue Sadovaïa. - Tél. : 22 - 38 - 95
+Cartes postales, enveloppes et timbres peuvent être achetés dans les nombreux petits kiosques le long des rues.
+La réception et l'envoi de dépêches ne posent pas de difficulté, ces opérations s'effectuant en liaison avec la MMF kiev.
+Transports urbains :
+Tramway – Autobus - Taxi
+Les taxis n’ont pas de compteur, le prix de la course se négocie avant. Taxis (jaune aux portières à petits damiers noirs)
+Radio taxis : Tél. : 004 
+L’aéroport est situé à 18 km. Vols internationaux directs avec plusieurs pays d’Europe centrale.
+Vols vers Moscou 4 fois par jour.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le transfert de gazole se fait par bateau ravitailleur. Les caractéristiques du combustible sont proches de celles du gazole zéro. La qualité des prestations était excellente. Un certificat d’analyse parfaitement renseigné est remis. Le bâtiment ravitailleur dispose d’un compteur. 
+La Fayette- Mars 2015 : Livraison de 120 m3 effectuée par camions par la société Rudder. Le point éclair était en limite de paramètre (valeur sur le bulletin d’analyse 60,0°C). Ils ne possédaient pas de raccords OTAN mais une solution a été trouvée (cf. photo). Le débit était très faible (entre 15 et 20 m3/h). Pas d’écart de quantité à la fin de l’embarquement.
+
+ 
+
+Guépratte – Novembre 2017 : Ravitaillement de 110 m3 de GO (ULSD, 10 PPM) par camions (nb : 03) mandatés par la société KATRAL OIL. Paramètres du bulletin d’analyse conformes avec la norme. Absence de raccord OTAN, mise en place d’une adaptation (cf photo). Débit moyen de 28m3/h. Respect de la procédure de la part du ravitailleur (sondage des camions, réalisation des échantillons, ensemble des éléments administratifs présenté). Présence de pompiers ukrainiens sur le quai. 
+
+  
+
+7.2. Eau 
+Eau non potable, une sur chloration est conseillée.
+Le ravitaillement en eau par barge (15 tonnes minimum) est possible mais le prix est élevé. 
+Poste 19 : ravitaillement en eau par le quai. Le raccord nécessaire était du type à deux oreilles une adaptation a été faite en collaboration avec un bâtiment ôte ukrainien. La pression est de 3 bars la nuit et chute la journée. Un compteur est mis en place). 
+Poste 15 : ravitaillement en eau par le quai, eau non potable. Mise en place d'un compteur. Problème de manque de pression d'eau, Raccord diamètre 45 fait bord (problème d’encombrement au niveau du branchement)
+
+Poste 18 : branchement sur le quai a l'aide d'un raccord de diamètre 45, pression d'environ 2,5 bar, eau non potable, compteur.
+Poste 16 : branchement sur le quai en adaptant une manche sur le raccord fourni a l'aide de serflex - compteur fourni.
+Guépratte – Novembre 2017 : Un branchement par le quai était possible. Les analyses réalisées par le bord ont montré une turbidité à 8 et une conductivité en limite haute. Le bord a sollicité un approvisionnement par barge ou camion. Le shipchandler a assuré que, quel que soit le moyen d’approvisionnement, l’eau délivrée serait de même qualité car il s’agit d’un réseau commun avec la ville. Il n’a pas été embarqué d’eau à cette escale.
+
+7.3. Electricité
+Pas d’information.
+
+Fournitures diverses
+La Fayette - Mars 2015 :  Le shipchandler INFLOT avait été choisi. 
+Possibilité de louer des réchauffeurs électriques pour des coquetels par grand froid. 
+Attention, insister sur le respect des horaires sous peine de voir les livraisons repoussées sine die. 
+ Adresse e-mail : agent@pacificm.odessa.ua et http://www.pacific.com.ua. 
+Tél : +380 482 210566
+Souvenirs : 
+- coffrets de Palekh (motifs ornementaux sur fond noir de laque);
+- objets en bois travaillé, incrustés ou peints;
+- soldats de plomb ;
+- céramiques ukrainiennes;
+- chemises et nappes brodées à la main ;
+- matriochki (poupées russes) ;
+- caviar.
+
+INFRASTRUCTURES MEDICALES
+
+Situation sanitaire de la ville et du pays : recommandations préalables
+- EAU NON POTABLE (liée principalement à la présence d’hydrocarbures).
+- MST nombreuses, SIDA présent mais peu étendu.
+- Alcoolisme : très important.
+- Aucun suivi vaccinal et obstétrical depuis l’indépendance de l’Ukraine.
+- 4 véhicules SAMU pour la ville qui compte 2,6 millions d’habitants.
+- Les médicaments sont rares et les pharmacies n’offrent que quelques spécialités de médicaments.
+
+8.1. Service sanitaire du port : urgences, ambulances
+- Numéro donné pour une ambulance: 29 30 30 (1998)
+
+8.2. Hôpitaux et formalités d'admission
+HOPITAUX CIVILS
+Ils sont moins bien équipés que les hôpitaux militaires.
+Services d’urgence, de médecine interne, chirurgie, O.R.L., stomatologie.
+Réanimation : 10 lits mais pas de matériel de surveillance (un ou deux scopes) et peu de personnel.
+Matériel radiologique ancien, pas de scanner ni de RMN. Existence d’un computer tomographique à l’hôpital n° 11.
+Les actes médicaux ainsi que les soins infirmiers sont gratuits mais le patient doit amener ses médicaments ainsi que le matériel médical (pansements, compresses, fil de suture, matériel d’injection, etc...)généralement acheté au marché noir.
+Dans la pratique, il est nécessaire de rémunérer de manière personnalisée le personnel infirmier pour s’assurer de la qualité des soins.
+Hôpital du Ministère des chemins de fer 4, rue Chkliarouka tel : 65 90 97
+HOPITAL MILITAIRE
+Deux hôpitaux militaires dont un pour la marine et un pour l’armée de terre. Celui de la marine étant mieux équipé que son homologue.
+Formalités : officier de liaison, ambulance.
+Hôpital central de la marine 1, rue Soudostroïtelnaïa tel : 63 90 97
+Hôpital militaire rue Pirogovskaïa
+Guépratte - Novembre 2017: Nous n'avons pas eu affaire aux structures de santé locales. L'hôpital militaire, public, est réputé correct même s'il ne correspond pas aux standards européens d'après un personnel français de la croix-rouge expatrié en Ukraine. Il exisste une clinique privée de bon niveau, où se font soigner les expatriés, mais nous n'avons pas eu l'adresse ni le numéro de téléphone. Prendre contact avec l'attaché de liaison lors du cocktail, pour faire le relai avec les structures locales en cas de problème. Le standardiste de l'hôpital, contacté avant d'arriver en escale ne parlait pas anglais. Concernant la plongée, il n'existe pas de caisson à Odessa. Le seul caisson disponible en Ukraine est un caisson monoplace ancien. Prendre contact avec le CEPHISMER si accident de plongée afin d'obtenir des conseils et le protocole de Clipperton en cas de nécessité de recompression, sans caisson disponible. Quelques cas de gastroentérite retrouvés post-escale, sans lien fort pour une TIAC. Concernant l'EDCH: analyses fournies par le pays non scientifiques: aspect/ goût/ arrière-goût. La turbidité était beaucoup trop élevée. Il a donc été décidé de ne pas embarquer d'eau locale dans les soutes.
+ DISTRACTIONS
+
+9.1. Liens internet vers les sites utiles : Sport, Clubs officiers, Foyers du marin, Excursions, Spectacles, Hôtels, Restaurants.
+Stadium de l’institut polytechnique.
+Des rencontres (football, volley) peuvent être organisées contre des équipes de l'armée ukrainienne (armée de terre, marine), sur demande dans la lettre d'escale. Les modalités pratiques sont ensuite vues avec l'officier de liaison sur place.
+Excursions
+L'alliance française à Odessa est très active et peut permettre l'organisation de nombreuses manifestations (visites guidées d'Odessa ou des musées en français par des membres de l'AF - prestation souvent gratuite - , visite et places pour l'opéra en saison, etc.) Il est possible de prendre contact assez tôt via la MMF Kiev (par émail). A l'accostage, des excursions peuvent être proposées également par des sociétés de tourisme.
+- des visites d’ODESSA (statue de Pouchkine; musée des arts de l’Occident et de l’Orient; musée Pouchkine; musées historique, archéologique et d’histoire naturelle ; les catacombes; l’opéra; le palais Vorontsov; la petite place de la Commune; le palais des marins; l’escalier du Potemkine; le monument au Duc de Richelieu; la maison de Pouchkine);
+- une visite d’une usine produisant du champagne;
+- des sorties à la plage.
+Guépratte - Novembre 2017 : La mairie a offert des places pour une représentation à l’opéra, et l’EMM ukrainien a loué un tour opérator pour organiser un tour de la ville pour une vingtaine de marins.
+Spectacles
+- Théâtre d’opéras et de ballets - 8 rue Lastotchkine - Tél. : 25 - 24 - 08
+- Théâtre de poupées - 62 rue Pasteur - Tél. : 23 - 20 - 58
+- Cirque - 25 rue Podbelskovo - Tél. : 22 - 12 - 08
+La zone de loisir 'Arcadia', située au sud d'Odessa, rassemble toutes les plus grandes discothèques de la ville, en plein air et en bord de plage (transport par taxi : 25 grivnas environ 2006).
+Hôtels Restaurants
+- Hôtel restaurant ODESSA - 11 Primorskiy boulevard;
+- Hôtel restaurant KRASNAIA - 15 rue Pouchkine;
+- Restaurant COSMOS ;
+
+8.2. Cérémonies et fêtes locales
+
+Jean Bart - Avril 2006 : A l’occasion du lancement du « Printemps français », participation de délégations de l’équipage à un vernissage d’une exposition « très traits mode ». Dans le cadre des relations entre la Marine ukrainienne et la Marine nationale : dépôt de gerbe au monument du marin inconnu.
+Le dépôt de gerbe par le commandant et monsieur l’ambassadeur en Ukraine au monument du marin inconnu est une cérémonie importante. Le bord a constitué une délégation de 30 marins. La marine ukrainienne était représentée par une fanfare (environ 30 musiciens) et par un peloton d’environ 50 marins. Le bloc délégation  accède au monument en marchant au pas derrière les autorités par une allée d’environ 200 mètres qui comporte trois petits escaliers. Une reconnaissance du site est recommandée.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires.
+Novembre 1998 - CDT DUCUING : Il existe une église catholique romaine. Les horaires sont les suivants :
+A 0930, messe en russe et à 1100, messe en polonais.
+Ces indications sont valables pour la journée du dimanche. L’église se trouve boulevard Catherine.
+
+Cathedral of the Blessed Virgin Mary (Кафедральний собор Успіння Пресвятої Діви Марії)Adresse : вул. Катерининська, 33, Odessa (Одеса), Odes’ka Oblast’ 65045 (33 Rue Katerininska)
+Pas de messes en anglais. Messe en russe à 9h le dimanche..
+
+b) Cimetières français.
+Pas d’information.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+III – II – FAA JEANBART
+
+### SOURCE: fiche de manoeuvre jean bart.doc
+FICHE DE MANŒUVRE FAA (JEAN BART)
+
+ACCOSTAGE/APPAREILLAGE ODESSA (POSTE NMR 16)
+AVRIL 2006
+
+1.- Situation du bâtiment
+Bâtiment au poste de manœuvre général. Totale disponibilité de la propulsion et de la barre. 
+
+2.- Météo et conditions d’atterrissage
+Accostage avec vent de sud-est 13 nd – visibilité moyenne 
+Appareillage 
+
+3.- Prise de pilote 
+La pilotine a amené le pilote au sud de la bouée de prise de pilote (sectionnement de l’échelle de pilote).
+
+4.- Manœuvre d’accostage
+
+
+	
+Sur VHF 14 : la tour de contrôle a donné très tôt (3 nq) des consignes de cap et de vitesse (290/6 nd)
+Ralliement du pilote très au sud du point théorique de prise de pilote
+Cap au 270  à 0,5 Nq au nord du feu Vorontsovskiy
+Pilote a demandé de lancer la giration très tôt (avant l’alignement feu Vorontsovskiy et tour de contrôle) (6 nd / giration avec angles de barre compris entre 20° et 5°)
+Les bouées sur la droite de l’axe ont tendance à faire rester à gauche de l’axe au 180°
+Sur l’alignement feu Vorontsovskiy et feu jetée tribord (arrière passe Vorontsovskiy) mise barre 5° à droite puis 30° (AV0 des deux bords)
+Remorqueurs se présente et attrape la remorque pendue sur 1 m (conformément à la demande du pilote) sans ordre. Pilote non avisé de l’action du remorqueur
+Pilote a fait viser la tour bleue du quai (axe 258 environ)
+Remorqueur arrière se présente sans ordre
+Point d’accostage précisé plus sur l’arrière que prévu. Ordre de barre à droite.
+Par le travers des quais flottant ordre stop
+Cap au 243 sur l’axe au 243. Dérive importante (5°)
+Bd AR0 pour remettre parallèle au quai (150 m du quai) et pour freiner (2 nd erre)
+Ensuite divergence et Td AR0
+2 bords AR0
+Arrivée parallèle au quai tenu parallèle par les remorqueurs. 
+Arrivée à 0,5 nd contre le quai (amortissement par défenses gibraltar)
+Rebond et accostage final avec arrière rentré de 3 m 
+
+5. Manœuvre d’appareillage
+
+Prises des remorqueurs en fléchard
+Evitement par la gauche pour venir cap au nord-est
+Mauvais contrôle de l’arrière du bâtiment qui s’est rapproché à 50 m des bâtiments accostés au sud est
+
+### SOURCE: AVG_Photos Odessa.ppt
+Vues satellite et aérienne
+Photos Odessa
+Port et amers
+Photos Odessa
+Photos Odessa
+BRIEFING NAVRES
+
+Port et amers
+Photos Odessa
+
+### SOURCE: quais (NXPowerLite).ppt
+Poste 16
+Poste 18 et 19
+Quai ferry et commerce
+
+### SOURCE: moyens (NXPowerLite).ppt
+Pilotine
+Remorqueurs
+
+### SOURCE: amers (NXPowerLite).ppt
+Entrée sud du port
+Phare de Vorontsovskiy
+Tour de contrôle
+
+### SOURCE: amarrage (NXPowerLite).ppt
+Défenses du quai poste 16
+Amarrage AR poste 16
+Yokohama

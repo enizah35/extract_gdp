@@ -1,0 +1,592 @@
+### SOURCE: Port Mahon.doc
+
+
+Guide particulier du port de Port Mahon
+(Espagne)
+
+Edition : 1997                                          
+
+Dernière correction :              	 
+Juin 2014                     		
+	
+Derniers bâtiments ayant fait escale dans ce port :
+LA MOTTE-PICQUET :                     	        Mai 2002        
+SABRE :          	       Juillet 2003
+CHEVREUIL :	Septembre 2005
+SABRE :	          Juin 2005
+ARAGO :	         Août 2005
+GREBE :        	Septembre 2005
+CHEVREUIL :	         Avril 2006
+CAPRICORNE :	           Mai 2007
+BISON :	          Juin 2007
+CDT BIROT :	         Mars 2008
+BELIER :	           Mai 2008
+CAPRICORNE :	      Janvier 2010
+ACHERON	           Juin 2013
+GUEPRATTE	           Juin 2014
+GUEPRATTE	 Septembre 2016
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Minorque est la deuxième des îles Baléares par la superficie (669 km2, 285 km de côtes). L'île allongée d'ouest en est, mesure moins de cinquante kilomètres dans sa plus grande médiane sur une douzaine de kilomètres de large en moyenne.
+C'est un ample plateau calcaire appuyé sur quelques collines schisteuses, d'une altitude moyenne de 50 à 100 m au-dessus de la mer, sorte de causse auquel les hommes ont durement disputé la moindre parcelle de terre arable. Il est dominé, au centre de l'île, par la silhouette caractéristique du Monte Toro qui culmine à 357 m.
+Vue d'avion, l'île prend l'aspect d'une grande mosaïque où les champs, bordés de murets de pierre blanche, sont séparés par des chemins sinueux.
+Les arbustes y poussent davantage que les arbres et ce sont des pierres qui les soutiennent car les vents les couchent quand ils sont  jeunes. Vents qui ont donné leurs noms aux deux parties distinctes de l'île : le Nord, que l'on a souvent comparé à la Bretagne du Léon ou à l'Irlande, est le pays de la tramontane. Le Sud, aux falaises sèches, celui du mitjorn, plus humide et moins violent, qui rétablit l'équilibre. 
+Minorque vit de l'agriculture. Le climat y est particulièrement doux (24°C de moyenne en août, 10°C en janvier) et le ciel d'une grande luminosité. Elle produit des légumes, quelques céréales et du fourrage. La principale ressource de l'île est l'élevage, élevage traditionnel des ovins - les laines de Minorque étaient célèbres dans toute la Méditerranée au Moyen-Age  - élevage plus récent des bovins, dont le développement a donné naissance à une importante industrie du cuir : Minorque produit une grande partie des chaussures espagnoles.
+Jusqu'à ces derniers temps, la plupart des plages étaient restées dans leur état naturel. Désormais, un grand nombre de criques fait l'objet d'une urbanisation systématique. Des règles strictes ont été établies en matière d’urbanisation, de plus l’île a été classée “ Réserve de la Biosphère ” le 7 octobre 1993.
+Cependant, l'île est restée à l'écart du grand essor touristique en grande partie grâce à l’ostracisme dont elle a fait l’objet de la part de franco durant des années. Son équipement routier, hôtelier et balnéaire a pris du retard. Deux villes ponctuent Minorque à chaque extrémité : Mahon (23000 hab) capitale pleine de vie et Ciudadela (20000 hab), ex-capitale, plus ancienne. Les deux rivales sont éloignées l'une de l'autre par 45 km de route qui traversent l'île d'Est en Ouest.
+Histoire et archéologie
+Il y a 4000 ans et plus, à l'âge du bronze, des hommes se sont installés à Minorque parce que le sol leur offrait les abris naturels dont ils avaient besoin.
+On peut voir, notamment à Cala Covas, des grottes décorées de fresques. On dénombre plus de deux cents "talayots", tous dans le sud, plus anciens encore, car ils remontent à l'époque mycéenne (XX - XV av J-C).
+Ces grands cônes de pierre renfermaient sans doute une chambre funéraire et portaient une maison. Souvent, ils sont groupés en villages entourés d'enceinte de grandes pierres plates et de menhirs au centre desquels se trouvent des "taulas", probablement des autels formés d'une pierre verticale de 3,5 m de haut coiffée d'une table horizontale.
+Autres monuments préhistoriques, les "navetas", en forme de nef renversée, avec porte et couloir menant à une chambre mortuaire, et avec des dalles hyspostyles à peine explorées.
+Mahon dans l'histoire
+Les Phéniciens seraient à l’origine de Mahon vers le XIVème siècle av. J-C. Ils avaient établi à Minorque un de leurs comptoirs, mais son nom lui viendrait du Carthaginois Magon, frère d'Hannibal, qui y séjourna en  205 av. J-C.
+L'occupation romaine qui suivit la troisième guerre punique (122 av. J-C) a laissé de nombreuses traces, notamment la nécropole découverte en 1726 au cours de la restauration de l'église des Carmen et les bornes militaires qui jalonnent la voie antique de Alayor.
+Des Sarrasins, qui en furent maître jusqu'à la conquête d'Alphonse III (1286), il ne subsiste que le curieux passage de la Cuesta del General, dans la vieille cité, à l'emplacement de l'acropole antique sur la falaise qui domine le port.
+Mahon fut assiégée par Barberousse en 1535. Contre les nombreuses incursions barbaresques, qui dévastaient l'île, le fort San Felipe fut élevé, au XVIIème siècle à l'entrée du port, et occupé en 1705 par les troupes franco-espagnoles de Philippe V, qui soumirent les insulaires ralliés aux Carlistes. La prise du fort par une escadre anglaise, en 1708, aboutit à l'occupation britannique, confirmé par le traité d'Utrecht (1713).
+Mahon devint la capitale de l'île en lieu et place de Ciudadela, en raison de l'importance de sa rade. Le gouverneur Sir Richard Kane entreprit de vastes travaux publics pour la défense de la ville, l'aménagement du port et de la huerta, construisit la route centrale vers Cuidadela, oeuvre qui lui vaut de compter parmi les grands citoyens de Mahon. En 1756, l'escadre française de la Galissonnière débarqua, à Cuidadela; l'armée du maréchal duc de Richelieu s'empara du fort San Felipe et de la ville de Mahon après un siège de deux mois. Pendant les huit années que dura la souveraineté de la France, les gouverneurs, le marquis de Frémeur et le comte de Lannion, morts tous deux à Mahon, continuèrent l'oeuvre de Kane au point de laisser un souvenir respecté.
+Dans les années trente, 10 canons de 380 mm ont été installés en Espagne. Quatre d’entre eux furent positionnés sur la péninsule et six à Minorque dont deux à l’entrée du port, ces derniers étant en parfait état de marche.
+L’ile et port Mahon ont été à plusieurs reprises bombardés par l’aviation franquiste et italienne pendant le guerre civile.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D 1
+Livre des feux : DC
+Ouvrage : 92.1 (page 63), 93.2 (page 285)
+Cartes françaises n° 5505 et 7117.
+
+2.2. Caractéristiques particulières
+Approches du large
+Port-Mahon se trouve au fond d'une calanque de 3 Nq de long environ. Le chenal d'accès, bien balisé, est profond. Sa largeur en certains endroits ne dépasse pas 150 m. Le trafic dans le chenal est faible. Ce chenalage ne soulève pas de difficulté particulière.
+Courant - Vents
+Il n'y a pas de marées régulières mais le niveau d'eau dans le port est influencé par les vents régnant au large.
+Les vents soufflant du secteur Nord à Nord-Est donnent naissance devant le port à un courant portant au Sud-Ouest ; on observe des courants contraires par vents très forts soufflant du Sud-Ouest.
+
+2.3. Mouillages extérieurs
+Il est possible de mouiller dans la calanque en dehors des endroits resserrés (profondeur moyenne 8 m).
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre
+.
+2.5. Veille radio
+Une veille optique est effectuée par la vigie de la Mola. Pas de liaison radio possible.
+La station de pilotage possède un E/R VHF et assure la veille de 06H00 à 24H00 sur chenal 16 - 12 - 14 - 20 – 27 contact effectué sur chenal 14.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+La marine espagnole peut disposer une garde sur l'île de la Pinta pour rendre les honneurs lors des arrivées/départs des bâtiments.
+
+3.2. Pilotage
+La station de pilotage se trouve à Villa Carlos. Le contact VHF 16 peut être difficile à établir entre un bâtiment au large et la station de pilotage.
+Le pilote se prend normalement entre les deux bouées d'entrée du chenal.
+Le pilote conseille d’emprunter la passe Nord de l’Isla del Rey, ce qui permet de chenaler sans changements de route importants, mais laisse le choix au Commandant.
+Les pilotes parlent tous un anglais correct, certains parlent également français.
+Capitainerie ( : 971 364107
+Pilote ( : 971 354520 (fixe) ou 669 896364 (mobile)
+Pas de difficulté particulière pour ce chenalage étroit mais dont les dangers sont bien signalés. Vitesse de chenalage comprise entre 6 et 10 nds. Le passage au nord de l’île du roi est fortement conseillé. Le passage au sud, plus profond, est cependant très souvent encombré de plaisanciers.
+Septembre 2016 – Guépratte : les pilotes sont ponctuels et compétents. Peu intrusifs, ils ont laissé le Guépratte manœuvrer seul, à sa demande.
+Avril 2024 – CMT PEGASE : Le pilote est jovial, ponctuel et compétent. Il est de bons conseils concernant les route à suivre.
+
+3.3. Remorquage
+Un remorqueur de 1500 CV armé par un équipage civil apporte son concours sur demande. Un second peut cependant être obtenu avec préavis. Il vient alors de Majorque (2002).
+La marine espagnole dispose d'une embarcation puissante, susceptible d'aider à l'évitage.
+Mai 2002 - LAMOTTE-PICQUET : Le remorqueur a été simplement utilisé en final comme pousseur pour coller l'arrière, il manœuvre avec précision et dans le calme.
+Pour l'appareillage, le second remorqueur était présent ; il a été utilisé avec profit pour la manœuvre d’évitage au mole commercial.
+Mars 2008 – L’aviso CDT Birot s’est accosté sans utiliser de moyens, la météo étant clémente (vent observé durant tout le chenalage inférieur à 10 nœuds).
+Mai 2014 – GUEPRATTE : Le remorqueur civil Catalina a été pris en fléchard à l’arrière du Guépratte tandis que le pousseur militaire se tenait paré à faciliter la manœuvre. Le pilote utilise efficacement les moyens mais ne parle pas très bien Anglais.
+Septembre 2016 – Guépratte : Le remorqueur civil fournit sa remorque. Il a été pris en fléchard arrière à l’accostage et à l’appareillage mais est resté en remorque molle à la demande du bord.
+
+3.4. Conditions d'accostage
+Par vent de secteur est, une houle importante subsiste jusqu'aux deux bouées d'entrée du chenal.
+Les bâtiments de commerce, et notamment les ferries, accostés au "muelle commercial" semblent s'éviter systématiquement avant l'accostage. La pilotine peut servir pour s’éviter si besoin est.
+Il peut être également intéressant de mouiller avant d'accoster pour décoller plus facilement du quai à l'appareillage.
+En 2002, le pilote a demandé un accostage bâbord à quai au môle commercial, il n’y a donc pas eu d’évitage avant accostage. La manœuvre semble cependant possible en se retournant après avoir dépassé la batterie de la base navale et le môle commercial.
+Mars 2008 – L’aviso CDT Birot s’est accosté tribord à quai au mole commercial après s’être éviter dans la partie la plus large du port, entre le quai des passagers et le quai de la base navale.
+Guépratte – Juin 2014 : Le bâtiment s’est évité sur place sans difficulté, en différenciant et avec l’aide du propulseur d’étrave, avant de venir s’amarrer Tribord à quai au « Muelle pasajeros levante », pour faciliter la manœuvre suivante d’appareillage.
+Septembre 2016 – Guépratte : manœuvre identique à celle de 2014. La suppression du décrochement (voir ci-dessous) a facilité la manœuvre.
+
+Des travaux ont été effectués sur le quai « Muelle passajeros levante » : le décrochement a été arasé.
+
+
+Avril 2024 – CMT PEGASE : Accosté dans la base navale, à triple avec un patrouilleur et un chasseur espagnols
+
+3.5. Amarrage
+Il existe trois possibilités d'amarrage pour les bâtiments de guerre :
+Le muelle commercial
+Ce quai dragué à 8,5 m (2002) est abondamment pourvu de défenses. Il est essentiellement utilisé par les ferries et les paquebots. Le quai est en fait séparé en deux par un slip pour RORO. Il fait maintenant 170 m à l’ouest du slip RORO et toujours 360 m à l’est. 
+Le LAMOTTE PICQUET était accosté dans la partie la plus récente à l’ouest. Il faut seulement se méfier à l’accostage du décrochement causé par le slip. Le quai est largement dragué (8,5m). 
+En 2007, le BISON était accosté dans la partie Est du muelle commercial, non loin le bâtiment de la capitainerie. Il est bien défendu et largement pourvu en bollards.
+En mars 2008, le CDT Birot était accosté au mole commercial. Le quai est bien défendu et est fourni en point d’amarrage.
+
+FLF Guépratte – Juin 2014 : Bâtiment amarré au quai « Muelle pasajeros levante »
+
+
+
+Septembre 2016 – Guépratte : amarrage strictement identique à celui de 2014. L’emplacement réservé au Guépratte, délimité par un grillage, faisait environ 160m de long (11 bollards numérotés de 9 à 19, espacés de 15m). Attention cependant, il n’est pas très large (7m à l’ouest et 9m à l’est).
+
+Quai de la Base Navale
+La Base Navale dispose d’un quai de 260 mètres de long orienté au 278° - 100°. Le quai est très bien défendu par des défenses (plaques en caoutchouc rectangulaires amorties) disposées tous les 20 mètres. Il accueille sans difficulté des frégate (ITS SCIRROCCO et PS CORTE REAL en mai 2002. Ces deux bâtiments s’étaient évités sans difficulté avant accostage bâbord à quai. Le pilote a annoncé que le sonde de 5,8 m le long du quai de la base navale n’existe plus ; ce quai est dragué à 6,7 m et se prolonge à l’ouest par le « Muelle de Cos Nou » qui est dragué à 6,5 m. En fait (2002), les cartes du port françaises et anglaises ne sont pas à jour ; la carte espagnole l’est et les frégates espagnoles pratiquent couramment ce quai.
+Le muelle des Cos Nouv
+Il est dragué à 8 m sur une partie de sa longueur et est équipé de défenses. Il est utilisé par les cargos rouliers qui ravitaillent l'île et dispose d'une zone de stockage de conteneurs.
+Les épis de la base navale
+Dragués à neuf mètres; ils mesurent environ cent mètres.
+
+3.6. Equipement des postes d'amarrage
+Quai base navale alimentation électrique 380v 50htz.sur une des bornes jaunes
+2007 : Sur le muelle commercial, l’alimentation électrique ne convient qu’à des bateaux de plaisance ou de tourisme.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitaine de Frégate, Commandant la Station Navale.
+Port-Mahon n'est qu'une station. L’effectif total dans la base est de 24 personnes.
+Aucun bâtiment n’y stationne mais la base est conservée en l’état, et dispose de capacités réduites de ravitaillement en gazole.
+
+4.2. Circulation du personnel
+Aucune restriction imposée par les autorités. Les voitures de location peuvent circuler sans problème dans la Base Navale.
+
+4.3. Horaire des permissionnaires
+Aucune consigne particulière.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+En temps normal, aucune consigne particulière.
+Avril 2024 – CMT PEGASE : La question d’une base OTAN à Mahon est ouverte. La population locale y est opposée. La raison avancée est la protection de l’environnement et la lutte contre la pollution. Il a été demandé d’appliquer un tri selectif strict aux différents bâtiments de la force. Une manifestation contre la venue des bâtiments de l’OTAN a eu lieu lors de notre escale. En ville la présence de tags « Dehors l’OTAN » à été relevée.
+
+4.7. Incendie
+Fire departement  ( 971 35 10 11
+
+4.8. Douane – Police
+Des patrouilles fréquentes sont effectuées par la guardia civil et la police municipale. La police du port est installée dans le bâtiment le long du quai commercial. police locale ( 091/092.
+2007 : Présence très marquée de la police du port sur le muelle commercial, barrières disposées devant le BISON. Des rondes nautiques aléatoires ont été observées.
+
+4.9. Autorisations diverses
+Les plongées sous coque peuvent être réalisées au port de commerce après autorisation des autorités du port. Un caisson hyperbare se trouve à l’hôpital civil de Mahon
+Avril 2024 – CMT Pégase : Difficile voire impossible de plonger sans être accompagné par les plongeurs locaux.
+
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Il y a à Port-Mahon un vice-consul honoraire qui dépend du consul à Palma de Majorque.
+Française, épouse d'un avoué espagnol, cet agent consulaire est compétent et efficace. Aimable, dévouée, Mme PEREZ semble avoir toujours excellé dans l'organisation des escales de bâtiments français (2001).
+Adresse : C/DEYA 30 Mahon Minorca
+( agence (: 354387 - particulier (: 367862 - Télex : M TOUR (69030 - Mobile 680169460)
+Ambassade de France en Espagne
+Calle Salustiano Olozaga n° 9 - 28001 MADRID
+( (: (00 34) 91 423 89 00 (depuis la France) - Fax : 91 423 89 01
+b) Militaire
+Attaché de Défense : CV Suard
+(( : 91 423 89 70 - 91 388 12 05 (domicile)
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+Militaires
+- Colonel gouverneur militaire
+- Capitaine de Frégate commandant la marine
+Civiles
+- Maire
+- Président du gouvernement insulaire
+- Représentant du gouvernement
+- Juge d'instance.
+- Général à la retraire D.Luis Alejandro Sintes, ancien CEMAT espagnol ( à quitté le service en juin 2004)
+
+5.3. Visites
+Les visites sont généralement réalisées en compagnie du vice-consul.
+En 2004 les visites officielles se sont effectuées en petit blanc, accompagnées de Mme la Consul, au maire de port Mahon, au CDT militaire de Minorque, au CDT de la base navale et au directeur insulaire de l’administration de l’état.
+Repas officiel à bords avec le CDT militaire, le CDT de la base navale, Mme la Consul et le général Alejandro Sintes.
+
+5.4. Presse et information
+Il existe un quotidien de quelques pages "Le Menorca" qui publie en général un article et des photos du bâtiment de passage. En 2004 Lors du coquetel offert par le CDT de la base navale une interview a été réalisée par un reporter du journal. 
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Le bureau principal est situé Calle Rosario.
+
+6.3. Téléphone
+Les communications téléphoniques avec la France sont faciles depuis les hôtels et les nombreuses cabines téléphoniques implantées dans l'île.
+Indicatifs :  
+- Baléares : 971 (+ 6 chiffres)
+- Madrid : 91 (+ 7 chiffres)
+- Barcelone : 93 (+ 7 chiffres)
+- France : 0033 (+ 9 chiffres)
+Téléphone Standard Base Navale : ( 971 157500
+Les bâtiments peuvent être raccordés au standard de la Base Navale, qui donne accès à l’international.
+L’attaché de défense à Madrid conseille cependant de demander des portables, beaucoup plus rentables que les lignes téléphoniques dont les coûts de branchements sont très élevés.
+Pendant son escale en mars 2008, le CDT BIROT a bénéficié de trois portables accès international.
+
+6.4. Transports locaux
+Taxi
+Le service des taxis fonctionne correctement, quand les rues de Mahon ne sont pas encombrées, ce qui est rare, notamment pendant les heures ouvrables- (du lundi au vendredi inclus, de 09h00 à 13h00 et de 15h00 à 19h00) - ((: 36 71 11.
+Communications avec le continent
+Les communications aériennes et maritimes avec Majorque et le continent (Barcelone) sont nombreuses, surtout l'été.
+Location de voitures
+La voiture est le moyen de transport le plus adapté au tourisme dans l'île de Minorque. Les routes sont en bon état et assez nombreuses.
+De nombreux services de location de voitures, scooters et cyclomoteurs existent à Mahon. Par l'intermédiaire de l'agent consulaire, des réductions peuvent être obtenues auprès de l'agence de voyage suivante :
+VIAJES PONS SANS - Plaza Colon n° 6 - Mahon
+( : 35 08 85 - 36 96 96
+Autre agence conseillée en 2007 : AVIS(sur le port).
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le ravitaillement en combustible est possible par camion aussi bien à la base navale qu'au port de commerce. S'adresser à la société CAMPSA
+Cala Figuera / Bureau 38
+Rue San Esteban ( : 30 10 50.
+
+Avril 2024 – CMT PEGASE :
+Société REPSOL. Embarquement par camion.
+Pas de bulletin d’analyse fourni, les principaux éléments apparaissent sur le bon de livraison.
+Manche de ravitaillement et raccord adapté, fournis par le livreur. Gazole de très bonne qualité TCF 1.01, vérifié par valise DFTK du bord.
+Le fournisseur désigné initialement a été changé la veille du ravitaillement. Ce dernier n'a pas pu être réalisé.  Prévu initialement le vendredi 26 avril après accostage A/C de 14h00 car le camion ne disposait que d'une longueur de manche de 30 mètres et le PGS était accosté à triple.
+La solution proposée de rajouter des longueurs de manches du bord n'a pas été acceptée  par le livreur,pour cause de risque de pollution et/ou de difficulté de pression de refoulement.Ce ravitaillement a été reporté au lundi 29.04.2024 à 07h00, sous réserve de changement de quai du PGS,  acté pour l'occasion. La veille vers 20h00, le ship a informé le bord de l'impossibilité de ravitaillement à l'horaire prévu. Reporté à 10h15, le camion est arrivé à 11h10.
+
+7.2. Eau
+A la base navale : la marine espagnole fournit un adaptateur pour raccord Guillemin de 45. Il n'y a pas de compteur.
+Au port de commerce : Eau disponible avec faible débit (tuyau d’arrosage), le service des eaux a un petit touret avec compteur (bien relever le compteur à l’arrivée et au départ). Le raccordement s'effectue au moyen d'un raccord Guillemin de 45 ou type OTAN diamètre 70 ou90 mm. Des restrictions d'eau peuvent être imposées en fonction de la saison et les bouches des quais isolées sur décision de la Mairie. Le ravitaillement est dans ce cas assuré par des camions citernes.
+FLF Guépratte – Juin 2014 :
+Alimentation eau douce: raccords fournis par le ship, pression suffisante pour alimenter le bord sans recours à l'hydrophore. Qualité correcte évaluée par le bord en l'absence de bulletin d'analyse eau douce.
+Eaux noires : pas de problème de raccordement. La manche a été insérée directement dans la trappe du camion.
+FLF Guépratte – octobre 2016 :
+L’eau du quai était impropre à la consommation à cause d’un taux de nitrates trop élevé. Le bord n’a pas pu être ravitaillé par un camion en raison du préavis trop court. Penser à s’assurer à l’avance de la qualité de l’eau afin de pouvoir demander un ravitaillement par citerne suffisamment en avance, le cas échéant.
+
+7.3. Electricité
+ Des bornes électriques 380v/50hz/150a avec branchement a cosses 3p+n+t sont disposées sur les trois épis orientes au nord de la base navale. En septembre 2005, le Grèbe, accoste au mole de 260m de la base navale, est reste sur da car la longueur du câble de terre du bord (100 m) ne permettait pas de se sur les bornes brancher.
+FLF Guépratte – Juin 2014 :: pas de raccordement au quai « muelle pasajeros levante » possible, nécessité de rester alimenté par le bord. Avril 2024 – CMT PEGASE : Alimentation électrique par un groupe électrogène pour l’escale. Les câbles du bord avec les adaptateurs hazmeyeur/cosse on suffit pour se brancher directement sur le groupe. Le groupe électrogène avais une capacité de 250KW. Branchement en RST par cosse. 
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Il est facile de s'approvisionner en pain auprès des commerçants locaux, et de fréquenter le marché dans le cloître de Carmen.
+La société « Multinational Logistic Services » (MLS) était l’agent maritime désigné en juin 2007. Disponible et efficace, sa représentante (Mme QUETA) est joignable au 670365281 (mobile). MLS ( : 971 363223 (bureau)  - 971 360325 (fax) – email : armar.v@teleline.es
+Douanes ( : 971 362218
+En JANVIER 2010, la ville ne dispose pas de ship. Cependant l’agent du port est présent et il nous a emmené au supermarché local afin de pouvoir s’approvisionner en produits locaux (fromages). Il ne prend pas de commission. Les produits sont de qualité et pas trop chers pour une île.
+Avril 2024 – CMT PEGASE : Minorque est une petite île, les vivres y sont plus chers mais de qualités. Le ship ne dispose pas de liste des produits disponibles. Privilégier une île plus grande ou une autre escale pour le ravitaillement en vivre.
+7.5. Fournitures diverses
+L'île produit essentiellement des bijoux, des cuirs (vêtements, sacs, chaussures) du gin et du fromage et de la charcuterie.
+Au port de commerce, les eaux usées peuvent être évacuées quotidiennement par camion citerne.
+
+REPARATIONS
+De petites réparations mécaniques sont possibles à la base navale.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Un médecin "de garde" se trouve dans l'infirmerie située sur le quai des douanes.
+Ambulances ( : 061
+Urgences ( : 112
+Pompiers ( : 971 351011
+
+9.4. Hôpitaux et formalités d'admission
+Résidencia Sanitaria - (( : 36 35 00
+Rue Baralana
+Hôpital Militar -  (: 36 02 00
+Conetera san Clementes
+Hopital Mateu Orfila ( : 971 487000
+Polyclinique privée Virgen de Gracia ( : 971 351115
+
+9.5. Drogue
+Les cas de toxicomanie seraient en augmentation au sein de la population locale, peut-être à cause de l'afflux de touristes en été.
+
+DISTRACTIONS
+
+10.1. Sport
+Possibilités de compétitions sportives (essentiellement football) avec le personnel de la base navale.
+La marine espagnole peut mettre à la disposition des bâtiments ses installations sportives.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+L'agent consulaire est d'excellent conseil et accepte volontiers d'intervenir en matière de location de bus pour les excursions.
+Syndicat d'initiative - 25 Calla Général Gedet
+Office du tourisme - Plaza Generalissimo près de l'église Santa-Maria
+A Port-Mahon
+- l'église Santa-Maria et son fameux orgue baroque où sont organisés des concerts de musique classique à la fin de l'été,
+- le Palais Marchandal transformé en musée,
+- la citadelle d'Isabelle II (à la Mola),
+- les canons de 380 (à la Mola). La visite de la Mola doit être soumise à l'accord des autorités militaires espagnoles. Effectuer une demande préalable par l'intermédiaire du consul.
+Aux alentours
+A l'opposé de Port-Mahon, l'ancienne capitale médiévale Cieudadela offre aux touristes une magnifique vieille ville et de nombreux monuments à visiter dont la cathédrale. Les amateurs d'antiquités y trouveront un choix divers de par le passé historique de la ville.
+Au centre se trouve le mont "El Toro" d'où l'on domine toute l'île. Plus a Nord s'étendent les paysages de Tramontana et de Mitjania alternance de vallées et de collines d'une notable richesse agricole. Il ne faut pas hésiter à pousser les grilles et parcourir les petites routes qui, bordées de murets de pierres, vous amènent au pied de vestiges mégalithiques. Une statue à la mémoire des Minorquins ayant peuplé l’Algérie a été inaugurée en octobre 1994.
+La côte Sud présente de nombreuses criques et calanques. Le village de Calan Porter est à visiter, ainsi que la crique de Maccarella et celle de Santa Galdana
+Dans la moitié sud de l'île on peut trouver de nombreux fossiles.
+
+10.4. Spectacles
+Les cinémas sont vétustes. Les films sont peu récents.
+Le théâtre local présente régulièrement des concerts de musique moderne. Mahon peut être qualifiée de ville morte la journée, mais hors saison, les rares lieux de distraction font le plein la nuit.
+Ceux-ci sont composés de quelques boîtes de nuit dont :
+- La Discothequa Si - ouverture de 19H30 à 20H30 puis à partir de 24H00 jusqu'à l'aube.
+- La Discothequa Lui - 3 pistes dont 1 sur l'eau. A l'extérieur de la ville - prendre un taxi.
+- Le Tonic - à 1,5 km de la ville en direction de St Luis.
+- Cova d'En Xoroi - à la Cala En Porter, située dans des grottes naturelles. 
+Les discothèques se remplissent tardivement vers 02H00 du matin. Ce sont les cabarets et les bars du port qui connaissent l'affluence en début de soirée ( 23h00).
+
+10.5. Hôtels Restaurants
+Principaux hôtels
+- Hôtel PORT-MAHON situé sur la pointe de la Cala Giguera, de style victorien, hôtel 4 étoiles confortable.
+- Hôtel Hamilton (à Villacarlos).
+Restaurants
+Les cafés sont très accueillants. Il est très agréable d'y déjeuner avec un repas de Tapas (spécialité composée de multitudes de petites préparations).
+Le port offre un grand choix de restaurants, très bien tenus, où l'accueil est agréable :
+- Le Marivent : Excellente cuisine – feu de cheminée
+- Jàgaro : cuisine minorquine remarquable.
+- Le Grécal : Plus modeste, c'est un endroit sympathique au cadre agréable.
+- Dans la ville de Port-Mahon :
+- Le Gréco
+- Chez Gaston : Cuisine française. Pas cher. Très bien.
+- A Ciudadela : Manolo conseillé par l'agent consulaire.
+
+10.6. Cérémonies et fêtes locales
+- La semaine Sainte.
+- 24 au 29 juin : fêtes de la Saint-Jean.
+- 6 au 8 septembre : fêtes de la mer.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+Nombreuses églises, horaires tournant.
+A l’Eglise Santa Maria, messes le samedi à 19h30 et le dimanche à 8h00, 10h30 et 19h00
+b) Cimetière français
+Au cimetière de Mahon, s’élève un mausolée français, érigé vers 1930 par les autorités consulaires françaises il regroupe les restes des soldats du XVIIIème siècle morts lors de la guerre contre les anglais et la conquête de l’Algérie qui reposaient auparavant au “ cimetière français ” sur la côte nord de la calanque et qui porte toujours ce nom. Sans indication nominative, ce mausolée est encadré par les tombes de deux consuls de France.
+En face de ce mausolée se trouve la tombe de l’enseigne de vaisseau Mesnard officier en second du FAUNE décédé en 1829.
+A l'église principale de Mahon (Santa Maria), se trouvent les tombes de deux gouverneurs français de l'île au XVIIIème siècle.
+Il est souhaitable que les bâtiments devant faire escale à Mahon prennent éventuellement contact avec l'agent consulaire pour approvisionner le matériel nécessaire à l'entretien de ce mausolée.
+
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+1 / Cartes
+
+Traces SENIN de l’accostage du CDT BIROT en mars 2008
+
+
+
+2 / Photographies
+
+2.1 /  Atterrissage
+
+    
+
+  
+
+2.2 /  Amers
+
+   
+
+   
+
+   
+
+   
+
+   
+  
+   
+
+2.3 /  Chenalage
+
+
+
+
+
+
+
+
+
+2.4 /  Moyens portuaires
+
+   
+
+2.5 /  Quais	
+
+2.5.1. Muelle commercial
+
+  
+
+2.5.2 Base navale
+
+  
+Annexe – III –
+
+Fiches de manœuvres
+
+EDIC SABRE
+
+ACCOSTAGE Port Mahon le vendredi 27 juin 2003
+tribord à quai Base navale quai n°6
+
+1.- Situation du bâtiment
+Poste de manœuvre général. 2MPX 2 DA
+
+2.- Météo et conditions d’atterrissage
+Vent du Nord-Est pour 10 nœuds 
+Atterrissage sans problème, bonne image radar optique sur les feux de « Punta del Espero » (rayures noires et blanches) ainsi que sur le phare de « l’îsla del Aire ».
+Le chenalage s’est fait en empruntant à l’aller comme au départ le passage nord de l’île del Rey.
+
+3.- Prise de pilote 
+La prise de contact sur VHF avec Port Mahon Port Control et le pilote (vhf 14)a été difficile.
+Il a fallu attendre 45 minutes avant que le pilote ne monte à bord, deux ferries étant en sortie.
+Pour l’appareillage, même scénario, le départ a eut lieu à 09h55 au lieu de 09h00.
+L’exactitude ne semble pas être leur fort !
+
+4.- Manœuvre d’accostage
+Tribord à quai, quai n°6 de la base navale, le môle le plus à l’ouest.
+Pas de difficulté majeur si ce n’est qu’un vent d’une dizaine de nœuds légèrement décollant. En final, la pilotine est venue nous pousser pour nous maintenir contre le quai le temps de tourner les traversiers.
+
+Difficultés de la manœuvre  
+
+5.- Observations de l'officier de manœuvre
+Pour l’appareillage le vent était du 200 pour 15 nœuds, écarter l’arrière en différenciant puis culer franchement de manière a se donner suffisamment d’eau avant de se mettre dans l’axe de sortie.
+Durant le chenalage, il faut être attentif aux bateaux de plaisances qui peuvent appareiller devant nous sans grandes méfiances.
+
+### SOURCE: environnement (NXPowerLite).ppt
+Atterrissage La Mola
+Base navale

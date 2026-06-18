@@ -1,0 +1,199 @@
+{
+  "port": {
+    "nom": "tunis",
+    "pays": "Tunisie",
+    "zone": "MEDOC",
+    "lat": 36.8202,
+    "lon": 10.3125
+  },
+  "quais": [
+    {
+      "nom": "Quai Nord",
+      "axe": "128-308",
+      "type": "plein",
+      "longueur": "1000",
+      "hauteur": "1,5 m",
+      "bollards": "Tous les 25 m",
+      "defenses": "Défenses tampons de 1,5 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 7",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Sud",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 27 à 30 m",
+      "defenses": "Défenses cylindriques en caoutchouc plein avec un axe en chaîne de 1 m de diamètre sur 2 m de long disposées tous les 20 m",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/amers-phare-residence-presidentielle-tunis.jpeg",
+    "photos/appontement-port-tunis-2020-vue.jpeg",
+    "photos/barge-port-tunis-zone-stockage.jpeg",
+    "photos/bateau-pneumatique-securite-port-tunis.jpeg",
+    "photos/bateau-surveillance-port-tunis-navigation.jpeg",
+    "photos/batiment-militaire-dixmude-port-tunis.jpeg",
+    "photos/batiments-port-tunis-defenses-25m-30m.jpeg",
+    "photos/bouee-rouillee-quai-port-tunis.jpeg",
+    "photos/carte-nautique-port-la-goulette.jpeg",
+    "photos/carte-nautique-port-tunis-balisage.jpeg",
+    "photos/coque-navire-fenders-quai-tunis.jpeg",
+    "photos/fenders-abimes-quai-port-tunis.jpeg",
+    "photos/paneau-amarre-quai-port-tunis.jpeg",
+    "photos/panorama-carthage-cathedrale-mosquee-mer.jpeg",
+    "photos/panorama-industriel-port-tunis.jpeg",
+    "photos/panorama-port-tunis-mer-bleue.jpeg",
+    "photos/passagers-debarquant-navire-port-tunis.jpeg",
+    "photos/patrouilleur-maritime-tunis-en-mouvement.jpeg",
+    "photos/plan-port-goulette-amarrages-details.png",
+    "photos/porte-acces-bateau-tunis-corrode.jpeg",
+    "photos/quai-duc-albe-port-tunis.jpeg",
+    "photos/quai-port-tunis-vue-laterale.jpeg",
+    "photos/remorqueur-entree-port-la-goulette.jpeg",
+    "photos/remorqueur-entree-port-tunis.jpeg",
+    "photos/remorqueur-port-tunis-la-goulette.jpeg",
+    "photos/remorqueur-port-tunis-panorama-maritime.jpeg",
+    "photos/silos-et-grues-port-tunis.jpeg",
+    "photos/tuyau-evacuation-concrete-port-tunis.jpeg",
+    "photos/ville-cotiere-montagne-antennes-tunis.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8202, 10.3125",
+    "port_apercu": "Le port de La Goulette est situé à l'entrée du canal menant au bassin de Radès et au port de Tunis, en Tunisie. Il est marqué par un chenal dragué de 2,5 nq, orienté au 288°, et est un port d'entrée important en Tunisie. La région est soumise à des variations de fuseau horaire selon la période de l'année.",
+    "att_carac": "Le chenal d'accès est marqué par des bouées lumineuses et des amers tels que le phare du cap Carthage et la cathédrale de Carthage. Le chenal a été dragué à 12 m en 2009. Les conditions météo peuvent rendre l'entrée difficile pour les grands navires, notamment par vent supérieur à 20 Nd.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "9",
+        "156.450 MHz",
+        "Fréquence de travail pour les acteurs du port"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16",
+    "ep_pilotage_obs": "Les pilotes parlent français et sont compétents, mais leur familiarité avec les POD peut varier. Ils sont de bon conseil pour le franchissement de la passe.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs disponibles sont un remorqueur Voith Schneider de 3200 CV et un remorqueur classique de 1600 CV. Ils peuvent être brusques dans leurs manœuvres.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Protection civile du port : Tel : 736469",
+    "med_hopitaux": "Hôpital militaire principal : 39 11 33 (autres numéros : 289200 / 289418); Hôpital civil AZIZE OTHMANA : 260384; Garde médicale du port : 275300",
+    "telephones": [
+      [
+        "Pilotage",
+        "+216 71 73 59 32",
+        ""
+      ],
+      [
+        "Port",
+        "+216 71 73 53 00",
+        ""
+      ],
+      [
+        "Douane",
+        "275 012 - 275 038",
+        ""
+      ],
+      [
+        "Sécurité du port",
+        "275 662",
+        ""
+      ],
+      [
+        "Ambassade de France",
+        "71 105 111",
+        ""
+      ],
+      [
+        "Consulat Général de France",
+        "71 105 000",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "71 105 105",
+        ""
+      ],
+      [
+        "Ambulances",
+        "491 313",
+        "Express Ambulances"
+      ],
+      [
+        "SAMU",
+        "190",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du port de La Goulette : 735 676",
+    "cp_circulation": "Le personnel militaire en tenue civile peut circuler librement. Un périmètre de sécurité est installé autour du bâtiment, avec une veille permanente assurée par un garde armé.",
+    "cp_locales": "Pas de délivrance de congelés. Les tenues en vigueur correspondent aux tenues en vigueur en région méditerranéenne. Le rejet d'eaux noires ou grises est interdit.",
+    "cp_incendie": "Protection civile du port : Tel : 736469. Moyens fixes : bouches à incendie le long des quais. Moyens mobiles : camions à eau, camions citerne, véhicules légers, moto-pompes remorquables.",
+    "cp_douane": "Douane : permanence à la porte principale du port : Tel : 275 012 - 275 038. Direction des douanes : tel 735 064 - 736 472. Chef de poste de la douane : Major Habib MATSUUKI tel : 736 856.",
+    "cp_autorisations": "Les demandes de plongée doivent être émises via la lettre d'escale et via l'officier de liaison. Elles sont autorisées mais doivent être effectuées en présence d'un plongeur tunisien.",
+    "cultes_lieux": "Monseigneur l'Evêque de Tunis - 4, rue d'Alger - Tunis - Tel : 245 831",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.625,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_dispo",
+      "rav_eau_qualite",
+      "rav_eau_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cultes_cimetiere",
+      "quais[2].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.450)"
+      }
+    ]
+  }
+}

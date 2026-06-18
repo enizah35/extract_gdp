@@ -1,0 +1,248 @@
+{
+  "port": {
+    "nom": "Porto Torres",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 40.8333,
+    "lon": 8.4167
+  },
+  "quais": [
+    {
+      "nom": "Quai Segni Est",
+      "axe": "",
+      "type": "plein",
+      "longueur": "220",
+      "hauteur": "1.5",
+      "bollards": "Espacés de 20m",
+      "defenses": "Panneaux en téflon (1m x 1m) espacés de 20m",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Alti Fondali",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Segni-Dogana",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Teleferica",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo di Levante",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo di Ponente",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/accostage-jetee-porto-torres-vue-rapprochee.jpeg",
+    "photos/bateaux-peche-port-porto-torres-2.jpeg",
+    "photos/bateaux-peche-port-porto-torres.jpeg",
+    "photos/bateaux-travail-port-porto-torres.jpeg",
+    "photos/batiments-et-jetee-port-porto-torres.jpeg",
+    "photos/batiments-port-porto-torres-front-mer.jpeg",
+    "photos/beacon-et-mur-port-porto-torres.jpeg",
+    "photos/brise-lame-port-porto-torres.jpeg",
+    "photos/ferry-port-porto-torres-quai-nuages.jpeg",
+    "photos/paysage-cotier-porto-torres-nuageux.jpeg",
+    "photos/paysage-industriel-port-porto-torres.jpeg",
+    "photos/paysage-port-porto-torres-crane-2.jpeg",
+    "photos/paysage-port-porto-torres-crane.jpeg",
+    "photos/pilote-port-porto-torres-navigation.jpeg",
+    "photos/plan-port-commercial-porto-torres.png",
+    "photos/port-ville-jetee-phare-bateau.jpeg",
+    "photos/quai-accostage-port-porto-torres.jpeg",
+    "photos/remorqueur-port-porto-torres.jpeg",
+    "photos/usine-port-panorama-mer-porto-torres.jpeg",
+    "photos/usine-port-porto-torres-lointain.jpeg",
+    "photos/usine-port-vue-mer-porto-torres.jpeg",
+    "photos/vue-cotiere-porto-torres-port.jpeg",
+    "photos/vue-eloignee-port-porto-torres.jpeg",
+    "photos/vue-mer-port-porto-torres.jpeg",
+    "photos/vue-mer-port-torres-bateaux.jpeg",
+    "photos/vue-mer-porto-torres-ville.jpeg",
+    "photos/vue-port-ferry-porto-torres.jpeg",
+    "photos/vue-port-porto-torres-lighthouse.jpeg",
+    "photos/vue-urbaine-port-porto-torres.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "40.8333, 8.4167",
+    "port_apercu": "Porto Torres est situé dans le nord de la Sardaigne, dans le golfe Dell’Asinara. C'est le principal port industriel et commercial de la région, avec des liaisons régulières vers Gênes et Toulon. La ville compte environ 22 000 habitants et est riche en vestiges historiques.",
+    "att_carac": "La côte est bien découpée, offrant une bonne image radar. De nuit, les phares de la pointe Delo Scorno et de Porto Torres sont visibles à 20 milles nautiques. Attention aux nombreuses bouées de casiers dans les approches.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Compamare Porto Torres (08h00-21h00)"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Corpo Piloti Porto Torres"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Obligatoire pour les navires de plus de 500 TJB. Contact 24h avant l'entrée dans les eaux territoriales.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "5",
+    "ep_remor_obs": "Remorqueurs vétustes. Le remorqueur de haute mer Sean Christopher (3600cv) est disponible pour les gros navires.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Ravitaillement par camion.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de raccordement électrique. Un groupe électrogène de quai peut être obtenu via TLS.",
+    "med_ssp": "",
+    "med_hopitaux": "{'nom': 'Hôpital Unita Sanitaria Locale N.1 Sassari', 'coordonnées': 'Reg. Andriolu, Tél: 079 50 41 002'}",
+    "telephones": [
+      [
+        "Pompiers",
+        "115",
+        ""
+      ],
+      [
+        "Police",
+        "113",
+        ""
+      ],
+      [
+        "Carabiniers",
+        "079 50 24 32",
+        ""
+      ],
+      [
+        "Secours routiers",
+        "116",
+        ""
+      ],
+      [
+        "Capitainerie du port",
+        "+39 079 51 51 51",
+        ""
+      ],
+      [
+        "Pompiers du port",
+        "+39 079 508 008",
+        ""
+      ],
+      [
+        "Radio taxi Sassari",
+        "079 25 39 39",
+        ""
+      ],
+      [
+        "Radio taxi Porto Torres",
+        "368 307 84 09",
+        ""
+      ],
+      [
+        "TLS Shipchandler",
+        "+39 3356984693",
+        ""
+      ],
+      [
+        "Centre hyperbare Marina Di Sorso",
+        "079 35 90 08",
+        ""
+      ],
+      [
+        "SAMU",
+        "00 39 078 51 03 92",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine de frégate Maurizio Scarano, Tél: +39 079 51 51 51",
+    "cp_circulation": "Accès non contrôlé dans le port civil. Le quai Segni est surveillé par caméras et ses accès sont contrôlés.",
+    "cp_locales": "",
+    "cp_incendie": "Pompiers (Tél: 115), Pompiers du port (Tél: +39 079 508 008)",
+    "cp_douane": "Police (Tél: 113), Carabiniers (Tél: 079 50 24 32)",
+    "cp_autorisations": "Autorisation requise pour les plongées via la capitainerie (Tél: 079 51 51 51 ou VHF 16).",
+    "cultes_lieux": "Basilique San Gavino",
+    "cultes_cimetiere": "Cimetière catholique à Porto Torres"
+  },
+  "fiabilite": {
+    "score_global": 0.719,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_qualite",
+      "rav_elec_spec",
+      "med_ssp",
+      "cp_locales",
+      "quais[1].type",
+      "quais[2].type",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[5].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai Segni Est: 1.5)"
+      }
+    ]
+  }
+}

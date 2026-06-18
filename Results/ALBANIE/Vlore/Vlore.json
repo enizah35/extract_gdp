@@ -1,0 +1,219 @@
+{
+  "port": {
+    "nom": "Vlore",
+    "pays": "Albanie",
+    "zone": "MEDOC",
+    "lat": 40.4667,
+    "lon": 19.4833
+  },
+  "quais": [
+    {
+      "nom": "Quai Sud du port de commerce",
+      "axe": "026°, 206°",
+      "type": "creux",
+      "longueur": "420",
+      "hauteur": "2.8 à 3",
+      "bollards": "20 m",
+      "defenses": "simple pneus de faible épaisseur",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Nord-Ouest du port de commerce",
+      "axe": "",
+      "type": "",
+      "longueur": "110",
+      "hauteur": "2.8 à 3",
+      "bollards": "20 m",
+      "defenses": "tampon caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 1A",
+      "axe": "",
+      "type": "plein",
+      "longueur": "90",
+      "hauteur": "",
+      "bollards": "20m, 22m et 24m",
+      "defenses": "simples pneus",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LYRE",
+      "Septembre 2021"
+    ],
+    [
+      "LOIRE",
+      "Mars 2021"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2017"
+    ]
+  ],
+  "photos": [
+    "photos/acces-securise-port-vlore-controle.jpeg",
+    "photos/amarrage-jetee-port-vlore.jpeg",
+    "photos/antennes-sommet-colline-vlore.jpeg",
+    "photos/bateau-amarre-quai-vlore-ville.jpeg",
+    "photos/bateau-colore-quai-port-vlore.jpeg",
+    "photos/bateau-cote-montagnes-vlore.jpeg",
+    "photos/bateau-garde-cote-roja-bregdetare-vlore.jpeg",
+    "photos/bateau-patrouille-devant-ferry-vlore.jpeg",
+    "photos/bateau-patrouille-rapide-vlore-port.jpeg",
+    "photos/bateau-peche-colore-quai-vlore.jpeg",
+    "photos/bateaux-militaires-quai-port-vlore.jpeg",
+    "photos/bateh-gris-forme-simplifiee-vlore.png",
+    "photos/bateil-surveillance-baie-vlore-montagnes.jpeg",
+    "photos/bateur-amarre-quai-vlore-nuit.png",
+    "photos/batiment-ancien-base-sousmarine-vlore.png",
+    "photos/batiment-militaire-quai-vlore-jour.jpeg",
+    "photos/batiments-front-mer-jetee-vlore-2.jpeg",
+    "photos/batiments-front-mer-jetee-vlore-3.jpeg",
+    "photos/batiments-front-mer-jetee-vlore.jpeg",
+    "photos/batiments-moderne-jetee-port-vlore.jpeg",
+    "photos/batiments-modernistes-quai-port-vlore.jpeg",
+    "photos/bouche-egout-port-vlore.jpeg",
+    "photos/carte-google-port-vlore-localisation-hotel.jpeg",
+    "photos/carte-maritime-amers-vlore-approches.png",
+    "photos/carte-maritime-baies-ports-valona.png",
+    "photos/drapeau-albanie-fond-rouge-aigle.png",
+    "photos/drapeau-albanie-port-vlore.jpeg",
+    "photos/entree-port-vlore-batiments-quai.jpeg",
+    "photos/ferry-port-vlore-vue-urbaine.jpeg",
+    "photos/forme-jetee-brise-lame-vlore-2.png",
+    "photos/forme-jetee-brise-lame-vlore-3.png",
+    "photos/forme-jetee-brise-lame-vlore-4.png",
+    "photos/forme-jetee-brise-lame-vlore.png",
+    "photos/forme-quai-est-vlore.png",
+    "photos/icone-commentaire-general-port.png",
+    "photos/icone-commentaire-general.png",
+    "photos/icone-signal-port-vlore.png",
+    "photos/installation-electrique-murale-desuete-vlore.jpeg",
+    "photos/installation-electrique-murale-vlore.jpeg",
+    "photos/localisation-hotel-port-vlore-albanie.png",
+    "photos/manoeuvre-accostage-port-vlore-jetee.jpeg",
+    "photos/monnaies-slovenes-diverses-valeurs-faces.jpeg",
+    "photos/monument-rouge-port-vlore-promenade.jpeg",
+    "photos/navire-militaire-quai-port-vlore-2.jpeg",
+    "photos/navire-militaire-quai-port-vlore.jpeg",
+    "photos/navire-militaire-quai-vlore-drapeau-francais.jpeg",
+    "photos/panneau-flou-texte-port-vlore.png",
+    "photos/panorama-cotier-vlore-port-ville.jpeg",
+    "photos/panorama-industriel-port-vlore.jpeg",
+    "photos/patrouilleur-coast-guard-vlore-p134.jpeg",
+    "photos/patrouilleur-militaire-quai-vlore-inflatable.jpeg",
+    "photos/paysage-cotier-montagnes-port-vlore.jpeg",
+    "photos/paysage-cotier-vlore-montagnes-mer-2.jpeg",
+    "photos/paysage-cotier-vlore-montagnes-mer.jpeg",
+    "photos/personnel-port-jetee-vlore-reunion.jpeg",
+    "photos/personnel-sur-jetee-port-vlore-2.jpeg",
+    "photos/personnel-sur-jetee-port-vlore.jpeg",
+    "photos/plages-urbaines-et-port-vlore.jpeg",
+    "photos/plages-urbaines-et-port-vlore.png",
+    "photos/plan-amarrage-parking-port-vlore.jpeg",
+    "photos/plan-amarrage-port-vlore-imbarco.jpeg",
+    "photos/plan-amarrage-port-vlore-imbarco.png",
+    "photos/plan-bathymetrique-mole-ouest-vlore-2.jpeg",
+    "photos/plan-bathymetrique-mole-ouest-vlore.jpeg",
+    "photos/plan-bathymetrique-mole-ouest-vlore.png",
+    "photos/plan-port-vlore-amers-postes-marina.jpeg",
+    "photos/plan-port-vlore-berths-existants.jpeg",
+    "photos/plan-port-vlore-layout-existant.jpeg",
+    "photos/plan-port-vlore-layout-existant.png",
+    "photos/plan-profondeur-baye-vlora-amarrage.jpeg",
+    "photos/poste-garde-port-vlore-acces.jpeg",
+    "photos/remorqueur-port-vlore-jetee-ouest.jpeg",
+    "photos/symbole-dolphin-amarrage-port.png",
+    "photos/symbole-jetee-brise-lame-vlore.png",
+    "photos/taux-change-devises-albanian-lek.png",
+    "photos/texte-ancien-flou-vlore-port.png",
+    "photos/trace-cotier-port-vlore-albanie.jpeg",
+    "photos/tugboat-quai-port-vlore.jpeg",
+    "photos/vue-aerienne-port-vlore-baie.jpeg",
+    "photos/vue-aerienne-ville-port-vlore-2.jpeg",
+    "photos/vue-aerienne-ville-port-vlore.jpeg",
+    "photos/vue-panoramique-port-vlore-soleil.png",
+    "photos/vue-port-cabane-bateau-vlore.jpeg",
+    "photos/vue-port-ferry-vlore-ville.jpeg",
+    "photos/vue-port-vlore-montagne-arriere-plan.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "40.4667, 19.4833",
+    "port_apercu": "Vlorë est une ville côtière albanais située sur la baie de Vlorë, en mer Adriatique. C'est le deuxième port du pays et une station balnéaire en expansion. La ville est entourée de montagnes et possède un climat méditerranéen avec des étés chauds et secs et des hivers doux et humides.",
+    "att_carac": "L'atterrissage se fait via un chenal obligatoire pour éviter la zone minée de la baie. Peu d'amers sont présents, mais le trait de côte permet de bons points radar. La côte sud-ouest de la baie est très escarpée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Autorité portuaire"
+      ],
+      [
+        "16, 11",
+        "",
+        "Station de pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16",
+    "ep_pilotage_obs": "Le pilote embarque à 0.25 nautiques avant les quais. Il est recommandé de confirmer l'HPA une heure avant la prise de pilote.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Un remorqueur, un pousseur et une pilotine sont disponibles.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Branchement sur le quai avec relevé du compteur. Le plein en eau peut être effectué par camion.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "Limitée à 100 ampères",
+    "rav_elec_obs": "L'alimentation électrique est limitée à 100 ampères, au lieu des 125 requis.",
+    "med_ssp": "126",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Urgences",
+        "126",
+        ""
+      ],
+      [
+        "Police",
+        "129",
+        ""
+      ],
+      [
+        "Police militaire",
+        "00 355 698 150 077",
+        ""
+      ]
+    ],
+    "cp_autorites": "Maître de port: VHF 12-16, +355(0)33 24659, +355(0)33 409700, info@portivlore.com, www.portivlore.com",
+    "cp_circulation": "L'entrée du port est très bien gardée. La carte de permissionnaire suffit.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Police Station: 129, Military Police: 00 355 698 150 077, Officier coordonnateur: 00 355 698 623 038",
+    "cp_autorisations": "Les demandes de plongées sous coque ou de mouvements d’embarcations sont à formuler par l’officier de garde, en informant l’officier de liaison et les autorités portuaires.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.719,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "med_hopitaux",
+      "cp_locales",
+      "cp_incendie",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[1].type"
+    ],
+    "champs_incertains": []
+  }
+}

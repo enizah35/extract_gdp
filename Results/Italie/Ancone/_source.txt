@@ -1,0 +1,567 @@
+### SOURCE: Ancone.doc
+
+Guide particulier du port de ANCONE
+(Italie)
+
+Edition : 1998                                        
+
+Dernière correction :                             
+Avril  2008                                    
+ 
+Derniers Bâtiments ayant fait escale dans ce port :      
+CAPRICORNE :				         Octobre 2005
+PLUTON :                                                                  Avril 2008                                                         
+                                                                             
+                                                                
+                                                                             
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+a) Diplomatique et consulaire.
+b) Militaire.
+c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Ancône, ville commerçante de 110 000 habitants, une des plus importantes de la côte Adriatique, est bâtie sur un promontoire rocheux terminé par le Monte GUASCO qui s'avance dans la mer. Son port est très actif.
+Fondée par des Grecs venus de Syracuse en 387 avant J.C, Ancône prit le nom de DORICA ANCON (du grec AKON, coude, en raison de la forme de son promontoire). Colonie romaine en 276 avant J.C, elle connut une époque de prospérité sous le règne de TRAJAN qui la dota d'un môle. Devenue ville libre au XII° siècle, elle fit partie de la Ligue Lombarde. Ancône conserva ses privilèges jusqu'en 1532 et échut alors au Pape Clément VII. Occupée par les Français en 1797, puis par les autrichiens et de nouveau les Français, sous le ministère de CASIMIR PERIER de 1832 à 1838, elle fût encore assiégée et bombardée par les troupes autrichiennes en 1849. En 1866, les Piémontais prirent la ville aux troupes pontificales commandées par LAMORICIERE. Au cours de la Seconde guerre mondiale, Ancône a été gravement endommagée.
+Le port et la ville sont dominés par la citadelle du XVI° siècle. Au-delà de la porte PIA, la via 29 settembre s'élargit pour former un square et débouche sur la Piazza Kennedy séparée de la Piazza Della Republica par l'église S. SACRAMENTO (XVI°s.). Sur ces deux places s'ouvre le corso Stamira et le corso Garibaldi, artère principale conduisant au quartier moderne.
+Le quartier ancien :
+Le plus intéressant est situé sur le promontoire qui s'élève en arrière (au Nord) de la Piazza Della Republica. Au fond de la Piazza Del Plebiscito, une rampe conduit à l'église San Domenico qui a été reconstruite au XVIII° siècle; à l'intérieur, une annonciation de Guerchin et un crucifiement du Titien. Il est à noter que ce vieux quartier, même éprouvé par la guerre, recèle encore un palais du XVème siècle (où est installée la Préfecture), et d'autres vestiges de la même époque. Il est le siège de l'université à laquelle appartiennent beaucoup de bâtiments.
+Sur la Piazza Steacca s'élève le Palazzo Degli Anziani, ancien palais communal du XIII° siècle, remanié au XV° et XVII° siècles, qui est le siège de l'université et de la pinacothèque (musée de peinture ouvert de 10h. à 16h. dimanche et fêtes de 10h. à 13h., fermé le lundi) qui renferme d'importantes collections, dont le Guerchin, le Titien et Salvator Rosa.
+Au-delà de la place, le Palazzo Ferretti, construit au XVI° siècle abrite le musée national des marches (même horaire que la pinacothèque) abritant de nombreuses et précieuses collections préhistoriques et archéologiques : salles de sculptures préhistoriques, de mosaïques romaines sont à remarquer : une magnifique collection de bijoux, et l'importante salle des bronzes.
+Au sommet du Monte Guasco a été érigé le Duomo ou église San Ciriace en souvenir de St Ciriaque, premier évêque d'Ancône. Cet édifice, bâti sur l'emplacement d'un temple de Vénus, présente un mélange des styles roman et byzantin et date des XI° et XIII° siècles. Son porche est encadré de colonnes reposant sur des lions en pierre rose.
+La coupole dodécagonale est considérée comme l'une des plus anciennes d'Italie. La crypte renferme le tombeau de San Ciriace.
+De la terrasse du Duomo, on domine le port très actif et très animé d'Ancône.
+Le quartier moderne :
+A peu près à mi-chemin entre le port et le quartier résidentiel et balnéaire, la vaste Piazza Cavour forme un carrefour animé. Entre le palais municipal et la grande poste s'ouvre la Viale Della Vitteria aboutissant à un temple rond (monument aux morts) qui domine le rivage escarpé (ascenseur).
+Donnant aussi sur la Piazza Caveur, le corso Garibaldi est l'artère la plus importante de la ville.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D 4 page 147 et suivantes
+- Livre de feux DD page 77
+- Cartes françaises 3975 - 3987 - 3992 - 6971
+- Carte italienne 210
+
+2.2. Caractéristiques particulières
+Le mont GUASCO est facilement identifiable par de larges bandes alternativement très foncées et très claires formées par des murs de soutènement. La cathédrale SAN CIRIACO est remarquable par son dôme et le campanile qui lui est juxtaposé.
+Sur la côte Est du promontoire, un monument aux morts, blanc, se présentant de loin comme un cylindre vertical au sommet arrondi, est très remarquable. De grands escaliers en descendent vers la mer en formant deux larges courbes symétriques. Ce monument, non visible sur la carte 5179, est à l'extrême Est du prolongement du cours Garibaldi.
+Le clocher de l'église San Sacramento est de forme caractéristique (sorte de colimaçon).
+La RACON du feu de la jetée facilite l'atterrissage et l'approche vers les passes.
+Avril 2008 : Pluton. La RACON A du feu de la digue ne fonctionne pas. Pas d’image sur le radar.
+
+2.3. Mouillages extérieurs
+Pas d’information
+
+2.4. Heure en service
+Le changement d'heure en Italie à lieu en même temps qu'en France (fuseaux A et B).
+L’heure d’été (UT + 2) est en usage entre le dernier dimanche de mars et dans la nuit du samedi au dimanche avant le dernier dimanche d’octobre.
+
+2.5. Veille radio
+Février 1993 :
+- fréquences interdites : 4205 - 4207 - 8397 - 8411,5 - 12560 kHz ;
+- fréquences autorisées, sous réserve d'éviter les interférences :
+4204 - 6307 - 6311,5 - 8404 - 12566 - 12572 - 16785,5 - 16787,5 - 16791,5 - 16793,5 - 22366 - 22732 kHz.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas d’information
+
+3.2. Pilotage
+Obligatoire. Pilote parlant français ou anglais, embarqué à 0,5 Nq du port (conformément aux IN)
+Prise de contact radio sur VHF 16 - dégagement sur canal 12
+ou VHF 67 dégagement 12 .MARIDIRPART indicatif d appel "COMPANARE".
+Avril 2008 : Pluton. Appel sur 16, dégagement 12 ; indicatif d’appel "ANCONA PILOT".
+.
+
+3.3. Remorquage
+Le port dispose, de 3 remorqueurs civils de plus de 500 CV.
+Janvier 1994 : l'OURAGAN a remarqué l'existence d'un remorqueur militaire de faible puissance réservé à la marine italienne.
+
+3.4. Conditions d'accostage
+Pas d’information
+
+3.5. Amarrage
+Poste 11. Le quai est défendu par des madriers de bois et par des défenses Gibraltar. L'usage des défenses du bord est recommandé.
+Poste 4. Il s’agit d’un quai défendu par des défenses type Gibraltar espacées de 50 m. La profondeur y est partout supérieure à 9 m (vérifiée par plongeurs).
+Poste 1. Le quai est long de 290 m et est défendu par des défenses type Gibraltar espacées de 50 m. Les bollards sont espacés de 25 m. La hauteur du quai par rapport au niveau de l’eau est d’environ 1 m. Le quai est occupé par des remorqueurs, des bateaux de la marine nationale italienne et des vedettes des garde-côtes.
+
+3.6. Equipement des postes d'amarrage
+Eau de ville disponible pour le bord
+Lignes de téléphone sur demande à certains quais seulement; pour les autres, il est possible d'utiliser un téléphone sans fil "SIP".
+Avril 2008 : Pluton. Alimentation de l’eau par le quai, raccord OTAN.
+
+3.7. Escales de SNA
+Pas d’information
+
+3.8. Escales de TCD/BPC
+Pas d’information
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+C'est le commandant du port (un capitaine de vaisseau) dont l'autorité s'étend sur l'ensemble des installations portuaires civiles et militaires d'Ancône.
+
+4.2. Circulation du personnel
+Il n'y a pas de restrictions de circulation du personnel. La porte du port est ouverte 24h./24.
+
+4.3. Horaire des permissionnaires
+Il n'y a pas d'horaires particuliers pour les permissionnaires. Les règles en vigueur à la Force d'Action Navale ont été appliquées.
+
+4.4. Tenue des permissionnaires
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+Au mois de mai, la Marine italienne porte encore l'équivalent de nos tenues 22 et 42.
+
+4.5. Patrouilles - Lieux interdits
+La ville d'Ancône est très calme; il n'y a pas de quartier réservé.
+
+4.6. Consignes locales
+L'accès au quai est interdit aux pétroliers.
+
+4.7. Incendie
+Marins pompiers (Vigili del Fuoco). Tél. 115 ou 20.17.15.
+Pompiers de la ville. Tél. 2.222
+Délais d'intervention 2 mn pour le camion avec moto pompe et 5 mn pour le bateau pompe, amarré dans le port.
+
+4.8. Douane – Police
+Poste de douane et de police sur le quai face à la gare maritime, à proximité du poste 9.
+Douaniers et policiers à l'entrée du port : contrôles peu fréquents.
+Carabiniers : via 25 Aprile. Tél. 21.21.21  ou 12 en cas d'urgence
+Carabiniers maritimes : Tél. 24.48 (numéro marine).
+Commissariat : vigili urbani via Piave. Tél. 22.252
+
+4.9. Autorisations diverses
+Demandées dans le message LOGREQ, des plongées peuvent être effectuées de 8h. à 14h locales sous la surveillance d'une embarcation du bord. Avant la plongée, il faut demander l’autorisation à la capitainerie sur VHF 16, puis celle des carabiniers dont il faut attendre la présence pour débuter la plongée. 
+Possibilité d'organiser des séances d’entraînement communes avec les plongeurs démineurs de la Marine italienne en sollicitant MARIDIPART.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+2007 : La France est représentée à Ancône par un Consul Honoraire de nationalité française 
+Mme. COLLARD. 
+Tél domicile : (00 39) 34 96 95 49 25
+Ancône fait partie de la circonscription du Consul Général de France à Rome.
+Tel : (00 39) 0688.02.152 ou 0688.004.37
+Les cartons d’invitation sont à adresser directement au consul honoraire.
+
+b) Militaires.
+
+c) Personnalités françaises diverses.
+
+5.2. Autorités locales
+a) Civiles.
+Le Préfet de la province de Marches (M.ou Dottorre COLLI)
+Le Commissaire du gouvernement ( Dottore Giuseppe COLLI )
+Le président de la province.
+Le maire d' Ancône (M. ou Dottorre GALEAZZI).
+b) Militaires
+- Autorité du port : Capitaine de Vaisseau de BERARDINIS
+- L'Amiral Commandant le département militaire maritime de l'Adriatique (MARIDIPART  ANCONA :   Contre Amiral Mario BURACCHIA).
+- Le Commandant de la Capitainerie du port (Commandante COLLI).
+c) Religieuses
+- L'Archevêque de Loreto (26 km au Sud d' Ancône).
+
+5.3. Visites
+- Préfet de la région des Marches;
+- Maire  d’Ancône;
+- Vice - Amiral Commandant en Chef du département militaire maritime de l’Adriatique.
+- Vice-Préfet de la région des Marches,
+- Commissaire du Gouvernement,
+
+5.4. Presse et information
+
+RENSEIGNEMENTS PRATIQUES
+6.1. Monnaie
+L’euro
+
+6.2. Postes – Courrier
+Arrivée :
+Il est possible de se faire expédier du courrier par l'intermédiaire de la Marine italienne :
+Bâtiment Français
+Type et nom du bâtiment
+ANCONA
+MARIDIPART
+ANCONA
+Départ :
+Expédition des dépêches à l'agence postale de la gare ferroviaire par sacs plombés (4 km du port).
+Ouvert : en semaine de 08h.30 à 12h.30 - 13h.30 à 16h.30
+le samedi  de 8h.30 à 12h.30
+
+6.3. Téléphone
+Septembre 1998 : L’AIGLE n’a pu obtenir d’autre ligne téléphonique qu’une ligne militaire.
+Avril 2008 : Pluton. Deux téléphones portables sont fournis au bord pour la durée de l’escale.
+
+6.4. Transports locaux
+Liaisons aériennes : ALITALIA assure des liaisons avec les grandes villes (Aéroport de Falconara)
+- Paris (quotidien);
+- Rome (quotidien);
+- Marseille (4 vols par semaine).
+Lignes maritimes vers :
+- la Grèce;
+- la Turquie;
+- la Yougoslavie;
+- Chypre;
+- Israël.
+Lignes ferroviaires vers :
+- Rome;
+- Rimini;
+- Bologne;
+- Milan ;
+- la France.
+Location de voitures :
+- HERTZ V. Flamina 32.                              Tél. (071) 4.13.14
+- AVIS V. Marconi 17.                                 Tél. (071) 207.04.70
+- EUROPCAR Aéroport de Falconara            Tél. (071) 20.45.33
+- EUROPCAR Piazza Rosselli n°16                Tél. (071) 20.31.00
+DAVANTI STAZZIONE FS ANCONA
+(Tarifs spéciaux pour l'OTAN)
+- MAGGIORE V. Marconi, 215                     Tél. (071) 4.26.24
+Taxis :
+Les taxis sont très chers et ceux empruntés ne possédaient aucun compteur laissant une grande liberté au chauffeur pour déterminer le prix de sa course.
+- Piazza Rosselli (Train station)          24h/24                 4.33.21
+- Piazza Roma                           (de 6h45 à 21h)               20.28.95
+- Corso C. Alberto                    ( "                 ")              89.48.94
+- Piazza della Republica           ( "                 ")              20.42.00
+- Servizio Taxi (Minibus 9 places)		3338497000/3382832502
+RAVITAILLEMENT
+
+7.1. Combustible
+F 76 et F 44 disponibles en quantité limitée par l'intermédiaire de la Marine italienne.
+F 76 : ravitaillement par barge; capacité 500 m3 (c'est la plus grande de la Marine d'Ancône);
+débit de 60 m3/h.; compteur sur barge. Adaptation du raccord italien sur la bride 8 trous DN 150 du bord.
+F 44 : camion citerne italien; capacité 10 m3; débit 20 m3/h.; compteur sur le camion (gradué en litres); le camion utilise des manches DN 85; un raccord GB 100/85 a été utilisé par le bord;          appellation locale : JP 5.
+Avril 2008 : Pluton. Embarquement de 35 t de F76 par camion. Gasoil délivré par le fournisseur local ENI SPA ANCONE.  Débit de la pompe de transfert 60 m3/h.
+Paiement par voie consulaire.
+Il existe des possibilités de ravitaillement (F 77, F 66, F 44) dans le civil par l'intermédiaire d'agents maritimes locaux.
+- Alessandro ARCHIBUGI E FIGLIO
+57 Via Cialdini - 60121 ANCONA
+Tél. (071) 20.22.23
+Fax. (071) 567.52
+Télex 56 0069 AGBKAN 1
+56 0047 AGBKAN 1
+- Capt. P. AMATORI
+Via Loggia 16 - 60121 ANCONA
+Tél. (071) 20.45.16
+Fax (071) 562.56
+Télex 56 0063
+
+7.2. Eau
+a) Eau douce
+Eau douce sur le quai (potable).
+Raccord italien particulier, pression suffisante pour alimenter le bord à 2 bars.
+Livraison par une société civile (CARBONARI - Tél. 522.35) sous couvert de la Marine italienne.
+Avril 2008 : Pluton. Branchement au quai par la société du port. Utilisation de manche de 45 et raccord OTAN. Réduction raccord OTAN/GUILLEMIN rigide fournie par le bord. Compteur d’eau mis en place par la société du port.
+b) Eau usées
+Vidange des eaux usées par camion citerne. S'adresser au shipshandler (Capt. P. AMATORI - Agenzia Marittima Spedizioni)
+
+7.3. Electricité
+Pas d'électricité disponible pour les bâtiments de passage.
+Les dragueurs stationnés à Ancône semblent être alimentés par le quai.
+Avril 2008 : Pluton. Pas de branchement possible par le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Pas d’information
+
+7.5. Fournitures diverses
+Un radeau de 3 x 5 m. pour entretien de la coque peut être demandé par LOGREQ à MARIDIPART.
+
+REPARATIONS
+
+- CANTIERI RTUNITI 80 Lg mare VANVITELLI
+Tél. (071) 58.244 ou 58.245 ou 58.246
+- CANTIERE - EL. ME A. via M. PANTALEONI
+Tél. (071) 29.409 ou 20.18.40 ou 20.35.09
+Télex. 56.08.76 RI. NA. CO I
+- MARIO MORINI Via ETNAUDT
+Tél. (071) 29.806 ou 20.48.06
+-CONSTRUZIONI RIPARAZIONI NAVALI molo sud
+Tél.(071) 20.17.54
+- TELMECANIQUE : via BUOZZI 48 - 50020 TORRETTE ANCONA
+Tél.(071) 804. 72.49 ou 804. 72.52
+- CGE 177/C Zona Industriale Baracola
+Tél. (071) 80.45.23
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Haut niveau sanitaire de la ville d' Ancône, grâce à un équipement hospitalo-universitaire très complet.
+Législation en vigueur : OMS (vaccinations internationales).
+Eau salubre : navire alimenté par l'eau de la ville.
+
+9.2. Règlement de santé
+Les autorités sanitaires locales ne visitent pas systématiquement le bord et ne demandent pas de documents.
+En cas de maladie contagieuse à bord, rédiger avant l'escale un message pour le bureau opérations de MARIDIPART ANCONA (à l'attention du directeur de santé du département) en expliquant le type de problème et en mettant en info MARISAN. Les autorités sanitaires du port sont ainsi averties par la Marine italienne et dépêchent à l'arrivée à quai une équipe qui prendra toutes mesures utiles (examens de dépistage, hospitalisation en service d'isolement, surveillance...). Dans ce cas, il est interdit de quitter le bord sans autorisation des autorités sanitaires.
+
+9.3. Service sanitaire du port : urgences, ambulances
+La Marine italienne possède une infirmerie-hôpital située à l'extérieur du port. Des spécialistes y assurent des consultations de petite chirurgie, médecine, ORL, ophtalmologie, cardiologie, stomatologie (soins de bonne qualité), psychiatrie, jusqu'à 17h. En dehors des heures ouvrables, un médecin de garde assure les urgences jusqu'au lendemain matin. Cet hôpital possède un laboratoire assurant les examens biologiques courants, un service de radiologie et une capacité d'hospitalisation de 36 lits. Pour faire admettre un patient dans cet hôpital, il convient de passer par le bureau opérations de MARIDIPART (Tél. militaire 22.31 ou 22.32 24h./24) qui répercute l'appel sur l'hôpital qui envoie alors vers le bord une ambulance pour récupérer le malade. Cette procédure un peu complexe pourrait être facilitée en téléphonant directement au service d'urgences et des ambulances de cet hôpital (Tél. 22.22), mais les autorités militaires tiennent à ce que toute demande passe par MARIDIPART. Le médecin chef de cet hôpital parle français.
+Cet hôpital est situé à 20 m. d'un terrain de football qui peut, de jour, recevoir des hélicoptères de tous types transportant des blessés.
+Par ailleurs, le port est doté d'un caisson hyperbare situé près de la Capitainerie. Une garde est assurée par un médecin hyperbariste. S'adresser à la Capitainerie (Tél. 24.16), mais il est encore nécessaire, en ce cas, d'aviser le bureau OPS de MARIDIPART qui dépêche les moyens pour le transport de l'accidenté s'il ne peut être pris en charge par les moyens de la Capitainerie.
+
+9.4. Hôpitaux et formalités d'admission
+La ville dispose de plusieurs hôpitaux civils pouvant accueillir les marins : 2 grands hôpitaux généraux et deux hôpitaux plus spécialisés réalisant un groupe hospitalier universitaire très complet.
+a) Hôpital universitaire de TORRETTE (ospedale generale regionale di Torrette) : situé au nord de la ville, datant d'une vingtaine d'années, il était en cours d'extension en février 1993.
+Tél. (ligne civile) : - Urgences 88.31.56 ou 596.40.16
+- Direction 88.33.71
+C'est l'équivalent de nos CHR dont il possède tous les grands services :
+- chirurgies orthopédique, viscérale et vasculaire - neurochirurgie - anesthésie-réanimation - néphrologie, dialyse - médecine interne - neurologie - cardiologie - gastro-entérologie - pneumologie
+- hématologie - endocrinologie - oncologie
+- spécialités chirurgicales : ophtalmologie, ORL, stomatologie
+Cet hôpital peut assurer le traitement de brûlés légers. Le plateau technique très développé
+comporte :
+- un département d'imagerie : IRM, TDM, angiographie, radiologie conventionnelle.
+- des laboratoires performants : biologie et biochimie classiques, virologie, immunologie, anatomo-pathologie.
+Cet hôpital possède également une zone de poser pour hélicoptères, accessible jour et nuit.
+b) Hôpital régional UMBERTO 1 : situé 1 piazza Capelli, implanté dans d'anciens bâtiments rénovés, il est plus proche du centre ville. Il ne possède pas de zone de poser pour hélicoptères.
+Tél. :  - Urgences : 20.20.95
+- Ambulances : 596.30.40
+Il possède également un éventail très large de services :
+- chirurgies orthopédique, viscérale, maxillo-faciale et plastique
+- urologie
+- réanimation, anesthésie
+- Médecine interne et maladies infectieuses
+- cardiologie
+- gastro-entérologie
+- service de dermatologie et traitement des brûlés
+- endocrinologie
+- allergologie
+- psychiatrie
+- spécialités chirurgicales : ophtalmologie, ORL, stomatologie.
+Le plateau technique est développé :
+- service d'imagerie : TDM, radiologie conventionnelle
+- service de médecine nucléaire
+- ensemble complet de laboratoires
+c) Hôpital cardiologique GM LANCISI : il est situé au 6 Via Baccarini
+Tél. Urgences : 54.291 ou 596. 51.16
+Il possède les services suivants :
+- cardiologie pédiatrique et adulte
+- chirurgie cardio-vasculaire
+- unités de soins intensifs
+- hémodynamique
+- explorations complémentaires : épreuves d'effort, écho-doppler, angiographie.
+d) Hôpital SALESI : il est situé Via Corridoni. C'est un hôpital mère-enfant.
+Tél. Urgences : 33.331 ou 596.20.16
+Maternité, service de gynécologie.
+Services de pédiatrie spécialisée, chirurgie viscérale et orthopédique, maladies infectieuses, cardio-pédiatrie, neuro-psychiatrie, anesthésie, réanimation.
+Les formalités d'accès à ces hôpitaux sont prises en charge par l'hôpital militaire par lequel il est toujours préférable de passer au préalable (selon les modalités décrites au chapitre précédent).
+e) Conduite à tenir en cas d'évacuation sanitaire à partir d'un bâtiment à la mer :
+un message de demande d'évacuation doit être adressé à MARIDIPART ANCONA à l'attention du bureau opérations, précisant les besoins et le degré d'urgence. Ce bureau met en oeuvre les moyens d'accueil du patient et prend en charge les démarches pour l'autorisation de vol des hélicoptères.
+De jour, en cas d'urgence relative, le blessé peut être accueilli par le service de santé italien sur le terrain de football servant de zone de poser d'hélicoptères. Il est ensuite transféré vers l'hôpital le plus approprié (en général l'hôpital de Torrette avec lequel la Marine italienne travaille couramment).
+En cas d'urgence absolue ou de nuit, l'hélicoptère peut déposer le blessé sur la DZ de l'hôpital de Torrette. Selon la pathologie et les capacités de traitement, le patient est traité à Torrette ou est transféré vers un autre hôpital de la ville. Du personnel du service de santé de la Marine italienne est sur place pour faciliter les formalités d'admission du patient.
+Août 1994 : en cas d’EVASAN par hélicoptère sur l’aéroport de FALCONARA, on peut utiliser les ambulances de « CROSSE ROSSA ITALIANA » (Ospedale n° 68 - Falconara - Tél. : 91.61.769), corps militaire. Ces ambulances militaires permettent un transfert de blessés vers les hôpitaux de TORETTE et UMBERTO PRIMO. Malgré la présence d’un médecin militaire accompagnateur (urgentiste), ce transfert souffre de la rusticité des véhicules sanitaires (pas de scope, pas d’oxygène, absence de vide ou de matériel médical).
+Les « PRONT SOCCORSO » pour les urgences civiles (équivalents des SAMU et SMUR français) sont stationnés dans les hôpitaux de TORETTE et UMBERTO PRIMO.
+
+9.5. Drogue
+La drogue ne semble pas être un fléau majeur à Ancône.
+
+DISTRACTIONS
+
+10.1. Sport
+Matchs possibles avec la Marine italienne (foot, basket, volley) si la demande en est faite par LOREQ avant l'arrivée en escale.
+Un terrain de football et un gymnase avec volley et basket, ainsi qu'un court de tennis, situés à côté de l'infirmerie - hôpital de la Marine, sont accessibles sur réservation (demander un car), mais il n'existe pas de terrain à proximité du port.
+
+10.2. Clubs officiers - Foyers du marin
+Cercle des officiers, 59 via San Martino (9 chambres simples, 16 chambres avec un grand lit). Des réservations lancées avec un important préavis semblent nécessaires pour y obtenir des chambres.
+Cercle des sous-officiers, 1 et 2 via XXIX Septembre
+Très bon accueil.
+
+10.3. Excursions
+Pas d’information
+
+10.4. Spectacles
+- Théâtres (DORICO, via Grazié; GALLERIA, via Giannelli; METROPOLITAN, corso Garibaldi; SPERIMENTALE, via Redipuglia);
+- Cinémas (Supercinema COPPI, via Lotto)
+
+10.5. Hôtels Restaurants
+a) Hôtels :
+- DORICO, V. Flaminia, 8                                                     42.761
+- FIORE, Piazza Rosselli, 24                                                43.326
+- FORTUNA, Piazza Rosselli, 15                                           42.662
+- GINO, V. Flaminia, 4                                                          43.332
+- GRAND HOTEL PALACE, Lungomare Vanvitelli, 24            20.18.14
+- GRAND HOTEL ROMA & PACE, V. Léopardi, 1                   20.20.07
+- GRAND HOTEL PASSETTO, V. Thaon de Revel, 1              31.307
+- HOTEL EMILIA, Collina del Conero                                    80.11.17
+- HOTEL VIALE, Viale Della Vittoria, 23                              20.18.61/20.40.53
+- JOLLY, Rupi di via XXIX Settembre, 14                             20.11.71
+- MODERNO, V. Giordano Bruno, 1                                         89.62.17
+- SPORTING HOTEL, V. Flaminia Torrette (A.N)                  88.88.13
+- ITALIA, Piazza Rosselli, 9                                                  42.607
+b) Restaurants (excellents = *) - Pizzeria
+- LA MORETTA, Piazza Plebiscito, 52 *                                20.23.17
+- PASSETTO, Piazza IV Novembre, 1                                    33.214
+- TRATORIA 13 CANNELLE, C.so Mazzini, 108                     20.60.12
+- FORTINO NAPOLEONICO, Baia di Portonovo                    80.11.24
+- OSTERIA N.1, Via Marconi, 3                                              207.52.79
+- STRABACCO, Via Oberdan, 11*                                            56.748
+- LA BUSSOLA (Senigallia), L. mare Alighieri*                       792.23.53
+- IL TUCANO (Senigallia), L. mare da Vinci, 50/bis                792.54.72
+- DIVINA COMMEDIA (Senigallia), L. mare da Vinci 52/1     60.643
+- DA MICHELE (Senigallia), L. mare da Vinci                          60.568
+- IL FORTE DEI PIRATI, Via Forte Scrima,13                      42.917
+- IL DESIDERIO, Via Barnabei, 7                                          20.11.67
+- DEL PINCIO, Via Circonvallazione, 63                                  56.672
+- LA TARTARUGA, Lazzaretto
+c) Discothèques
+- AQUA (Marcelli)                            30 mn
+- ODISSEA (Ancona)                         20 mn
+- BLACK MOON (Ancona)                  10 mn
+- JUJUBE (Ancona)                           10 mn
+- PIRANA (Falconara)                       20 mn
+- ZERO BABELE (Marzocca)              30 mn
+- COCORICO (Riccione)                    60 mn
+- PASCIA (Riccione)                          60 mn
+- BIBLOS (Riccione)                          60 mn
+- PETER PAN (Riccione)                    60 mn
+d) Pubs
+- BOUNTY (Ancona), Pizza Diaz
+- IL BOCCALE (Ancona), Galleria Risorgimento
+- SNOOPY (Senigallia), Strada Bruciata,168
+- VOCE DELLA LUNA (Passetto-Ancona)
+- BOUNTY (Rimini)
+- STRABACCO (Ancona), Via Oberdan
+- PASSEPARTOUT (Ancona), Dogana del Porto
+
+10.6. Cérémonies et fêtes locales
+Mi-mai : foire internationale de la pêche professionnelle et des sports nautiques.
+Début septembre : fête de la mer.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires.
+S. MARIA DE PIAZZA : église la plus proche de la gare maritime. Messe quotidienne à 18h. Les samedi et dimanche à 10h. et 18h.
+S. FRANCESCO DI SCALE : samedi et dimanche à 9h., 11h. et 18h.
+b) Cimetière français.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: amers (NXPowerLite).ppt
+Feu rouge d’entrée
+Phare de l’ancien sémaphore
+Vigie du port
+Mont pulito
+Duomo san ciriaco
+Cappuccini 
+Tour crenele
+Silos ancone
+
+### SOURCE: quai (NXPowerLite).ppt
+Grue du port

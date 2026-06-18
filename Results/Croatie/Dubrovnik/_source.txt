@@ -1,0 +1,557 @@
+### SOURCE: Dubrovnik.doc
+
+Guide particulier du port de Dubrovnik
+(Croatie)
+
+Edition : 1998                                                  
+
+Dernière correction :                                      
+Octobre 2021
+
+Derniers bâtiments ayant fait escale dans ce port :
+QM ANQUETIL :				Mars 1998
+CASSARD :				     Septembre 2007
+ORION :					 Juin 2008
+CHEVREUIL :				         Octobre 2009
+LYRE :				         Octobre 2016
+TAAPE                                                                 Février 2018
+CHARLES DE GAULLE		          Octobre 2021
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+- Ex-Yougoslavie
+Pays montagneux et présentant une côte très découpée sur l'Adriatique, l'ex-Yougoslavie apparaît comme un pays essentiellement hétérogène.
+Fondée à l'issue de la première guerre mondiale sur les restes des empires Ottoman et Austro-hongrois, la Yougoslavie était jusqu'il y a peu de temps une fédération de Républiques (Serbie, Croatie, Bosnie-Herzégovine, Slovénie, Macédoine, Monténégro), très diverses par leurs ressources économiques, leur langue ou leurs religions. Des populations imbriquées sous les effets conjugués des flux et des occupations, mais gardant chacune une forte spécificité culturelle, une localisation géographique sur la ligne de partage entre les empires d'Orient et d'Occident, le catholicisme romain et le catholicisme orthodoxe, la Chrétienté et l'Islam, le relâchement de la poigne de fer dans laquelle TITO a maintenu le pays jusqu'à sa mort, tout a contribué au développement de la crise qui débuta en 1990. 
+Un lourd contentieux historique opposait depuis toujours les différentes républiques de l'ex-Yougoslavie. En mars 1991, les premiers affrontements entre Serbes et Croates se produisirent. Puis se fut la déclaration par la Croatie et la Slovénie de leur indépendance vis à vis du pouvoir fédéral le 25 juin. Le 1er mars 1992, c'est au tour de la Bosnie Herzégovine de proclamer son indépendance. 
+La Serbie a maintenant formé une « République Fédérale Yougoslave », avec le Monténégro, le Kosovo et la Voïvodine.
+- Croatie
+En 1997, La reconstruction est en grande partie achevée, grâce au concours international, en particulier de la Suisse, qui a reconstruit entièrement trois villages, et des Etats Unis.
+La guerre est encore présente dans l’esprit de nombreux habitants, qui veulent tirer un trait sur l’époque du communisme.
+Depuis la déclaration de son indépendance, la Croatie est en effet fière d’affirmer son identité et de se différencier de la Serbie.
+Cette différence est marquée entre autres par la volonté de « refonte » de la langue croate, qui n’emploie pas certains mots utilisés surtout par les Serbes, et accentue la prononciation croate d’autres mots. La structure grammaticale restant inchangée, le Croate et le Serbe restent tout de même deux langues très peu différenciées.
+Cette nouvelle république s’efforce de redevenir économiquement viable, à l’image de la Slovénie voisine, qui bénéficie pour sa part de ressources pétrolières et n’a pas subi les dommages de la guerre.
+La volonté de la Croatie est de nouer des relations économiques avec les pays Européens pour envisager à moyen terme son entrée dans la Communauté Européenne. 
+Les échanges commerciaux ont lieu principalement avec l’Italie voisine et l’Allemagne, qui a déjà implanté de nombreuses industries (témoin, le parc élevé d’automobiles allemandes, qui équipent également les administrations Croates). La France a quant à elle implanté une usine métallurgique.
+- Dubrovnik
+Généralités
+Située sur la côte dalmate, DUBROVNIK apparaît comme une ville ancienne remarquablement conservée, entourée d'importants remparts. Bâtie sur une presqu'île rocheuse qui se détache d'une côte abrupte recouverte d'une végétation méditerranéenne, elle a reçu le surnom mérité de "perle de l'Adriatique".
+Histoire
+Après la destruction par les Slaves, au VIIème siècle, de la ville d'origine grecque EPIDAURE (aujourd'hui CAVTAT), ses habitants se réfugièrent dans un village de pêcheurs nommé RAGUSIUM situé sur un îlot rocheux. Cette bourgade, fondée par les Romains, se développa alors et se dota de fortifications pour assurer sa protection contre les Slaves occupant le littoral. Ces derniers bâtirent  DUBROVNIK (de dubrava, bois de chêne) juste en face sur le littoral.
+Cependant des relations s'établirent peu à peu entre les deux communautés et la ville gréco-romaine de RAGUSE s'associa à celle slave de DUBROVNIK lorsque le bras de mer fut comblé au XIIème siècle. De cette alliance naquit un esprit fait de diplomatie.
+Menacés dès le VIIIème siècle par les Arabes, les habitants se dotèrent d'une flotte puissante.
+Brièvement occupée à la fin du XIème siècle par les Normands du royaume de Naples, RAGUSE s'associa avec le Prince de Serbie pour affermir sa position face à sa principale rivale, VENISE.
+Les recteurs de RAGUSE parvinrent pendant plus d'un siècle à éviter l'affrontement mais en 1205, VENISE réussit à s'emparer de la ville et la conserva sous sa domination pendant cent cinquante ans.
+Malgré cette occupation, RAGUSE resta une république, statut particulier qu'elle n'abandonne pas, lorsqu’après le départ des Vénitiens, elle reconnut l'autorité du roi de Hongrie, puis d'Anjou.
+Au XVème siècle, Raguse signa un traité avec l'empire OTTOMAN. Cette dernière alliance lui permit de développer son commerce avec l'Asie Mineure en échange d'un tribut payé au Sultan.
+Malgré plusieurs tentatives, VENISE ne parvint plus à s'emparer de la ville et RAGUSE louvoya habilement entre la puissante république vénitienne et l'Empire Turc, continuant à s'enrichir.
+Cependant en 1667, un tremblement de terre catastrophique détruisit la ville et stoppa son essor. Quoique reconstruite, la république ne parvint plus à retrouver sa prospérité antérieure.
+En 1806, la ville fut occupée par les troupes napoléoniennes puis annexée en 1808 aux provinces Illyriennes gouvernées par le Maréchal MARMONT, duc de RAGUSE. Ce fut la fin de la République.
+1814 marqua le début de la présence autrichienne à DUBROVNIK et en DALMATIE qui dura jusqu'à la première guerre mondiale. La ville fut intégrée à la Croatie pendant cette période.
+En octobre 1991, puis en décembre 1991, DUBROVNIK fut victime des offensives de l'armée fédérale yougoslave. De terribles bombardements détruisirent une grande partie des splendeurs de la ville, parmi lesquelles les vieux remparts crénelés gardant le port.
+En mars 1997, avec le concours de l’aide internationale, les monuments de la ville ont été entièrement reconstitués. De nombreuses curiosités méritent donc d’être vues (voir le chapitre excursions).
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D 4
+Livre des feux DD
+Cartes :
+- cartes françaises 7697 3976 et 3552 (atterrissage et entrée de port)
+- cartes britanniques 1580 (atterrissage) et 683 (entrée au port)
+- carte italienne 6010 (atterrissage) - la carte 6012 n’est pas tenue à jour
+- cartes croates 333 (port) et 100.15 à100.28 disponibles à l’OCI/DC Toulon (à jour de leurs dernières corrections en 1997)
+
+2.2. Caractéristiques particulières
+Le chenal Nord de l'île DASSA est utilisé pour rentrer et sortir du port de GRUZ.
+Amers
+Les instructions nautiques ne sont pas très précises mais les indications données sur la côte et le paysage sont suffisantes, les amers sont nombreux et facilement exploitables
+- Le fort situé au sommet de l’île Otok Lokrum était caché par la végétation (IN D4 § 8.9.1.1.03)
+- Le vieux fort SRD est maintenant surmonté d’une antenne de télévision, en plus du pylône radio à l’Ouest du fort (IN D4 § 8.9.1.1.02)
+- Concernant les amers portés sur la carte anglaise n°683, les amers indiqués sont toujours présents à l’approche du port, mais il ne reste que deux cheminées sur les trois indiquées au fond de la baie de Luka Gruz.
+- Dans le port de GRUZ, la jetée PETKA existe toujours, ainsi que le feu 62170 qui est situé à l'angle Sud-Ouest du quai orienté au 338
+- Conditions météorologiques
+Dans la baie de Gruz, le vent est amplifié à cause du relief. Il est tourbillonnant et des rafales le rendent difficile à prévoir. La visibilité est bonne.
+A la sortie de la baie de Gruz, le courant dans le canal Daksa est fort (1 nœud observé ; Il peut atteindre 3 nœuds). On observe un courant très faible sortant dans Luka Gruz.
+Le fonds du côté de l’île Lokrum est sain.
+
+Zones d’évitage pour grand bâtiment :
+-	Deux zones d’évitage identifiées :
+- La plus proche du quai pour se retourner avant d’accoster Td à quai se situe à l’ouvert du quai, dans le canyon de Dubrovnik, en face du pont. Zone de 480m de diamètre bordée par des tombants à pic le long des berges (qui se situent à moins de 50m au-delà de la limite de la zone d’évitage) 
+- La plus éloignée, située à l’Est de l’île de Daksa, qui permet d’avoir un espace de manoeuvre bien plus conséquent au détriment d’une navigation en marche arrière d’environ 2000yds pour rejoindre le premier quai. 
+- Evitage potentiel à l’Ouest de l’ïle de Daksa mais peu pertinent car impose une navigation longue en marche arrière et un évitage au niveau de la zone de mouillage, parfois très chargée.
+
+
+Chenalage : 
+Chenalage en passant au nord de l’île avant d’embouquer le « canyon » pour rejoindre une zone d’évitage, s’y retourner, puis se présenter - en s’aidant des moyens portuaires - sur le quai en marche arrière.
+Passes :
+Pas de passes, le quai donne directement dans le « canyon ».
+
+2.3. Mouillages extérieurs
+Possibilités de mouillage
+Zone de mouillage dans l’Ouest de l’île, avec une navigation d’environ 2Nq pour rejoindre la ville.
+
+
+Autre zone de mouillage possible à Lokrum (site sublime, aux pieds de la vieille ville) mais pas en hiver (faible protection contre la houle de Sud).
+
+En cas de mouillage, possibilité d’utiliser les « tenders », larges « boat people » utilisés pour la mise à terre des paquebots (environ 200 pax, mais uniquement hors saison croisiériste).
+
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu les derniers dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Aucune restriction.
+Prendre contact avec le pilote sur VHF chenal 12 et 10.
+Prendre contact avec le port de Dubrovnik « Port authority » VHF 09
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le port n’est pas équipé pour rendre le salut.
+
+3.2. Pilotage
+Le pilotage est obligatoire pour entrer et sortir du port de GRUZ (contact sur chenal 12 ou 10).
+La pilotine est un bâtiment ponté à coque bleu.
+
+
+
+Les pilotes parlent anglais. Ils se montrent très sûrs d’eux et manœuvrent franchement. Ils n’hésitent pas à donner des conseils pour la manœuvre (angles de barre et allures machine)
+En octobre 2016 le pilote resté assez discret.
+Taape Février 2018 :
+Présence d’un pilote à l’accostage, mais pas à l’appareillage. Pilote compétent et discret. 
+
+3.3. Remorquage
+Il n'y a pas de remorqueur à DUBROVNIK. Il faut le faire venir de PLOCE en le demandant auparavant.
+- Avril 1998 - QM ANQUETIL : le remorqueur était venu de Split.
+Taape Février 2018 :
+Le pilote nous a signalé la présence d’un petit remorqueur. Globalement le port n’accueille que des paquebots qui manœuvre de manière autonome.
+
+CDG Octobre 2021 :
+Dubrovnik ne dispose pas de remorqueurs en propre. Il faut faire appel à ceux de Split et de « Plutchaj » (2*20T, 1*35T et 2*50T).
+
+3.4. Conditions d'accostage
+L'amarrage se fait dans le port de GRUZ. La hauteur d'eau dans le port de DUBROVNIC/GRUZ varie entre 5 et 13 m (il existe une sonde de 5 m aux postes 7 et 8).
+A signaler un haut fond de 4,80 m dans la partie Sud de l'Anse de GRUZ, balisé par un coffre, qui ne gène pas.
+
+CDG Octobre 2021 :
+-	Protection de la rade :
+Pas de rade. Port protégé par son encaissement dans un « canyon » sauf en cas de « Bura », fort vent de Nord.
+-	Vent le plus contraignant :
+Le « Bura », fort vent de secteur Nord qui accélère dans la rivière par effet venturi. 
+Port fermé par 35kts de vent établi. Décision d’un accostage à prendre pour des vents compris entre 25 et 35kts. Ces vents ne se rencontrent qu’en cas de Bura, et sont prévisibles à compter de J-7. Les pilotes en avertissent alors les unités prévues d’accoster. Le Bura ne s’observe que la matin et chute rapidement en fin de matinée. Il est généralement possible d’accoster dès le début d’après-midi.
+-	Mer la plus contraignante :
+Néant, sauf pour les mouillages sur le site de Lokrum ou la houle secteur Sud de l’hiver le rend impraticable.
+-	Effet de site potentiels :
+Fort effet venturi par vent de secteur Nord dans le « canyon » de Dubrovnik entrainant la fermeture du port.
+
+3.5. Amarrage
+Le poste 9 est bien protégé par tampons en guise de défense. Il y a un bollard tous les 15 m. Le tirant d'eau du quai est de 7,8 m en moyenne (un peu plus dans la partie Nord).
+Pas d’information pour les autres quais.
+Taape Février 2018 :
+Quai en excellent état. Le poste 12 est aussi protégé par des défenses « tampons » espacés d’environ 15m, un bollard pour chaque tampon. Hauteur de quai ~1,20m.
+
+
+
+CDG Octobre 2021 :
+Longueur :
+Q9 : 306,74m
+Q10-11 : 603,88m
+Q12 : 220,82m
+Q14 : 217,68m
+
+Profondeur à pic :
+Q9 : 5 à 6,5m
+Q10-11 : 11m
+Q12 : 11 à 11,5m
+Q14 : 10m
+
+
+Défenses :
+Quai 12 en excellent état et extrêmement bien défendu. Défenses en tampons de 2m*2m, espacées de 12m.
+
+Bollards :
+Bollards tous les 24m le long des quais, tous les 21m aux extrémités.
+
+Servitudes :
+Canalisations d’eau douce disponible sur le quai. Raccordement électrique également possible par le quai. Autres servitudes par camion.
+
+Dangers :
+Q12 à l’ouvert du port, qui voit passer tout le trafic commercial et croisiériste. Quai qui peut exposer le nez du PA par fort vent de Nord (le « Bura »).
+
+
+Peu de place pour de belles pointes AV, sauf à reculer le PA (mais méfiance alors à l’angle de quai sur l’arrière, entre Q12 et Q11, afin que PA s’appuie toujours sur ce dernier => 40m utiles max de déport, mais qui empièteraient sur le quai suivant…). Cependant, pointes embelles possibles sans difficulté (nombre et qualité des bollards).
+
+
+3.6. Equipement des postes d'amarrage
+Il existe des engins de levage ; étaient en état de fonctionnement en mars 1997 :
+- Deux grues sur pont roulant dont la capacité de levage est de 1,5 tonne chacune, 
+- Trois grues  dont la capacité de levage est de 5 tonnes.
+- Cinq chariots élévateurs, dont la capacité de levage est d’environ 1 tonne.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La Capitainerie du port est située sur le quai à proximité immédiate du poste d'amarrage n° 7.
+
+4.2. Circulation du personnel
+Aucune restriction de circulation pour le personnel. Consigne de prudence pour ne pas sortir des routes et chemins (risques de mines) ainsi que dans la zone du Mont SERGE (SRDJ), en cours de déminage et de désobusage (1998).
+L'accès au poste d'amarrage est libre pour les Français et les véhicules transportant des Français. L'accès est surveillé par un garde (calot gris clair) mais aucun contrôle d'identité ni de contrôle douanier n'ont été effectués même pour le personnel en civil.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découché autorisé.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille demandée. Pas de lieux interdits.
+
+4.6. Consignes locales
+Pas d’information
+.
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Poste de douane à l'entrée du port.
+La police assure la surveillance à proximité des bâtiments.
+
+4.9. Autorisations diverses
+Plongée : la mise à l’eau est autorisée pour des plongées sous coque et jusqu’à 20 mètres autour du bâtiment, des plongeurs de la police militaire effectuant régulièrement des plongées au-delà de ce périmètre.
+Les horaires de plongée sont à préciser à la police militaire le premier jour de l’escale.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et Consulaire
+Ambassade de France en Croatie
+HEBRANGOVA 2
+ZAGREB 10.000 CROATIE
+( : (00 385) 1.48.93.600 / 1.48.93.604 (depuis la France)
+b) Militaire
+Attaché de Défense : Lcl  (Armée de Terre)
+( : (00 385) 1.48.93.639- 
+Généralement, l’ambassadeur de France à Zagreb, l’attaché de défense et son adjoint se déplacent.
+c) Personnalités  françaises diverses
+Néant.
+
+5.2. Autorités locales
+a) Civiles
+- M le Préfet (JOUPAN) de la région de Dubrovnik.
+- M le maire de Dubrovnik, M. Vic Bogdanovic.
+b) Militaires
+- Le général PETKOVIC Commandant la 4ème région militaire de Croatie (STON - DUBROVNIK) (P.C. dans l’ancien hôtel KUPARI).
+- le CV Ante Urlic, commandant le secteur sud de l’adriatique
+c) Religieuses
+- Monseigneur Zelimir PULTIC, évêque de Dubrovnik.
+
+5.3. Visites
+- Avril 1998  - QM ANQUETIL - Le commandant quitte le bord le premier jour de l’escale accompagné de l’ambassadeur et de l’attaché de défense, pour effectuer ses visites officielles : M. Vic Bogdanovic, maire de Dubrovnik, M. Antun Mati vice-joupan (sous-préfet), le brigadier général SUNDOV adjoint au commandant de la IV région militaire et le CV Ante Urlic, commandant le secteur sud de l’adriatique.
+
+5.4. Presse et information
+Il n’y a pas de presse quotidienne française, mais des revues comme  PARIS MATCH, ELLE ou VOGUE, qui sont en anglais.
+Le journal régional Slobodna Dalmatia a couvert l’escale de QM ANQUETIL en avril 1998 par un article quotidien.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise de la Croatie est le KUNA, le 100ème du KUNA est le LIPA.
+Mars 1997 - Les devises ont été récupérées par le comptable du bord à la DUBROVACKA BANK, avec une escorte de police. Le numéro de passeport ainsi qu’un exemplaire de la signature du comptable ont été préalablement faxés à l’ambassade sur sa demande. Elles ont été restituées à la fin de l’escale à l’attaché de défense.
+
+6.2. Postes – Courrier
+Les tarifs en vigueur en 2016 sont, pour une lettre à destination de la France : 5.80 Kunas, et pour une carte : 2,40 Kunas.
+- Mars 1997 - Le courrier a été adressé sous couvert au BMP 651 DUBROVNIK (adresse correspondant à la SFOR) .
+
+6.3. Téléphone
+Possibilité de téléphoner dans les postes ouvertes de 08H00 à 20H00.
+Plusieurs lignes téléphoniques internationales sont installées. Un annuaire est fourni aux bâtiments.
+N° de téléphones utiles :
+- renseignements - postes de DUBROVNIK    : 988
+- service des urgences médicales                      : 94
+- police                                                              : 92
+- radio-taxi                                                        : 23 343 / 23264 / 24799
+- capitainerie du port de GRUZ                       : 23386
+- pompiers : 93
+
+6.4. Transports locaux
+- Aérodrome
+L'aérodrome le plus proche est celui de CILIPI situé à 25 km.
+- Bus
+GRUZ-DUBROVNIK : lignes n° 1A ou 1B - un bus toutes les 15 minutes environ, de 5H55 à 23H50 ; Il est conseillé d'utiliser ce mode de locomotion pratique, peu cher (15 Kunas), rarement bondé et dont la fréquence est soutenue.
+- Taxis
+Les taxis ne prennent que quatre personnes au maximum. Le prix est fixé par le taximètre et est élevé.  : 451-027 ou mobile 099-474-806
+- Location de voitures
+La location de voitures est possible dans toutes les agences. L’état des routes est bon en ville, et correct aux alentours.
+BUDGET dans l’hôtel Dubrovnik Président
+Iva Dulcica 18
+/fax : 432 685 (08h00 à 20h00)
+BUDGET
+Obala S. Radica 20, près du port
+ : 411-649 (08h00 à 20h00)
+DUBROVNIK RENT A CAR
+Obala S.Radica 29, près du port
+/fax : 21983
+HERTZ
+Kardimala Stepinca 21
+ : 23779 - Fax : 411534
+- Mars 1997 - PREMIER MAITRE L’HER - Des minibus de 8 places avec chauffeur ont été loués à l’agence ATLAS, pour les déplacements de l’équipage entre Gruz et la vieille ville. 
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+Néant.
+
+7.2. Eau
+L'eau est délivrée à partir d'une bouche de quai par raccord avec le compteur d’eau. Aucune restriction en quantité, y compris le week-end. La pression délivrée est d’environ 7 bars. Raccord OTAN 
+En octobre 2016 l’eau n’était pas potable.
+Taape Février 2018 :
+Ravitaillement 10 mètres cube d’eau douce par camion.
+
+7.3. Electricité
+En octobre 2016 nous étions raccordés à un GE de quai, il n’était pas possible d’effectuer de couplage avec leur installation.  
+Taape Février 2018 :
+Batiment alimenté par un groupe électrogène. Pas de branchement possible sur le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+- Mars 1997 - PM L’HER - L’agent maritime est :
+ATLANTSKA PLOVIDBA d. d. DUBROVNIK,
+représenté par le Captain VLAHO PUTICA / Obala Stjepana Radica 26, 20 000 DUBROVNIK.
+ : (00385 20) 411 585 - Fax.: (00385 20) 411 588.
+Le contact a été établi par fax, avant l’arrivée. Le shipchandler a pris en charge tous les besoins du bâtiment: nourriture, déchets...
+Les prestations sont bonnes, les vivres frais ou surgelés étant de bonne qualité.
+Le paiement s’est effectué en monnaie locale.
+
+7.5. Fournitures diverses
+En octobre 2016, l’évacuation des déchets alimentaires était restreinte à une benne seulement où les sacs poubelles devaient être doublés, sans doute pour des problèmes de rats. Pour le reste des déchets une benne a été disposée le 2eme jour et juste avant l’appareillage.
+
+REPARATIONS
+Néant.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucun problème d'hygiène particulier.
+Mettre en garde le personnel contre les alcools locaux qui sont particulièrement forts.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Numéro d’urgence: 94
+Deux pharmacies situées en face du port de Gruz, sont bien achalandées, et il y a possibilité d’acheter des médicaments pour le bord.
+ : 27-725 de 8h à 20h
+
+9.4. Hôpitaux et formalités d'admission
+L'hôpital de DUBROVNIK est situé entre le port de GRUZ et la vieille ville de DUBROVNIK sur le boulevard TITO (61, TITO Put). Les installations médicales sont assez récentes et toutes les spécialités sont représentées.
+Le nouvel hôpital de DUBROVNIK est situé ROKA MISETICA Poulvand dans la presqu’île de LAPAD. Tel 431-777 
+De construction moderne interrompue par la guerre, il a une dimension équivalente à un Centre Départemental français. La capacité d’accueil est évaluée par son personnel à 300 lits. 200 nouveaux lits devraient être créés dans l’année 1997.
+Cet hôpital est équipé d’un scanner. En mars 1997, Le plateau technique, notamment radiologique, semble satisfaisant, quoiqu’un peu limité: pas d’I.R.M. et un seul T.D.M. 
+Le service des urgences, l'accueil, le bloc opératoire (2 salles équipées), la salle de réanimation (8 lits) sont situés au rez-de-chaussée.
+Il n’y a pas de service radiologie, les patients étant évacués vers Split.
+
+9.5. Drogue
+La jeunesse de Dubrovnik est particulièrement touchée par le fléau de la drogue.
+
+DISTRACTIONS
+
+10.1. Sport
+- Avril 1998 - QM ANQUETIL - Match de football contre une sélection de la marine croate de très bon niveau.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+L'agence ATLAS (située à la sortie du port) organise des excursions.
+ATLAS HEAD OFFICE, Pile 1
+20 000 DUBROVNIK – Croatia
+ : 422 222
+Chacune nécessite un minimum de quinze personnes.
+L'intérêt touristique de la vieille ville entièrement piétonne est très grand. Musées, couvents, églises, palais ainsi que les remparts sont ouverts toute la journée sauf certains qui ferment à l'heure du déjeuner.
+Le musée de la Marine est fermé l’après midi en semaine (entrée: 5 Kunas), les remparts (entrée 5 kunas) sont ouverts jusqu’à 15H30 et fermés en cas de pluie .
+Un téléphérique permet d'accéder au Mont Serge qui domine la ville. Parmi les curiosités à visiter, on peut citer
+- Les vieux remparts gardant le port construits entre le Xème et le XVème Siècle.
+- La porte principale, côté Ouest de PILE, surmontée de l’ effigie de St Blaise, patron de la ville.
+- La rue principale « Stradum » qui séparait autrefois le rocher de Raguse du faubourg slave de Dubrovnik,
+- La fontaine construite par Onfrio Della Cava, architecte italien ayant fait construire un aqueduc long de 11,5 km. - Le palais des recteurs, anciennement résidence des recteurs de Raguse et des conseils de la République,
+- Le palais Spontza, construit par maître Pascal dans le style renaissance au début du XVIème Siècle, ancien hôtel des monnaies, 
+- Les églises, parmi lesquelles St Sauveur, St Blaise, la cathédrale St Ignace et l’église des jésuites.
+- Les couvents, notamment franciscain et dominicain, 
+- Le musée historique de Dubrovnik, ainsi que le musée de la Marine.
+- Avril 1998 - QM ANQUETIL - l’agence ATLAS a organisé un tour panoramique de Dubrovnik pour 20 personnes.
+
+10.4. Spectacles
+Plusieurs discothèques sont situées à proximité des portes de la vieille ville (l'ARSENAL, le LABYRINT, le BACOS) ainsi qu'une plus luxueuse à l'hôtel LIBERTAS.
+Une seule discothèque est ouverte en semaine, près du port
+Casino à l'hôtel LIBERTAS (roulette, baccara, chemin de fer).
+Nombreux concerts de musique classique.
+Animation dans les rues : bals - concerts.
+
+10.5. Hôtels Restaurants
+Les nombreux hôtels de DUBROVNIK (LIBERTAS, ARGENTINA, PALACE, EXCELSIOR..)
+ont tous les mêmes caractéristiques : grands hôtels internationaux avec bar, restaurants, piscine et vue sur la mer. De nombreux petits restaurants se trouvent dans la vieille ville dans une rue  parallèle à la rue principale. Les prix sont parfois "touristiques".
+Les hôtels LIBERTAS, EXCELSIOR, IMPERIAL et BELVEDERE sont très endommagés à la suite des bombardements de décembre 1991.
+En mars 1997, quelques adresses de restaurants:
+- ATLAS CLUB NAUTICA, Brsajle 3,  : 442 526, fax: 442 525. 
+Apparemment le plus réputé, les prix des menus correspondent à ceux d’un bon restaurant français - Restaurant EDEN, Kard. Stepinca 54,  : 411 160.
+Testé et approuvé par des officiers du bâtiment.
+- Restaurant KOMIN, Babin Kuk, Iva Dulcica,  : 448 613.
+- Restaurant RAGUSA 2, Zamanjina 2,  : 22 435 - fax: 34 737
+On y mange des plats typiques à base de fruits de mer.
+- Restaurant ROSARY derrière la grande place près d’une chapelle. Très bonne cuisine, prix corrects
+Quelques adresses de bars:
+- HARD JAZZ CAFFE TROUBADOUR, Bunicevap. Gunduliceva p.,  : 412 154.
+Dans le style « pub irlandais », ce bar propose des pintes à 30 Kunas.
+- LUT, à partir de la Placa, deux rues à gauche en allant en direction du Palais Spontza.
+Propose une bière croate à 6 Kunas.
+
+10.6. Cérémonies et fêtes locales
+Chaque été se tient à DUBROVNIK un festival avec des représentations de théâtre, de musique classique avec de nombreux concerts dans les différentes églises et en plein air.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Néant.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Messes à DUBROVNIK :
+- Cathédrale : 06H00, 09H00, 10H00 et 18H00.
+- Eglise Ste Croix (en face de l’entrée du Port à Gruz) : 07H00, 09H00 et 19H00 l’été,
+- Eglise St Blaise (ST VLAHO) : 9H00 - 10H00 - 11H00 (en français) et 17H00 le dimanche.08H00 et 09H00 en semaine.
+Nombreuses messes également à l'église des Franciscains, des Dominicains et des Jésuites.
+Eglise orthodoxe située ULICA OD PUCA - Office à 10H00 le dimanche.
+Dans la vieille ville on compte aussi une synagogue (sans rabbin à demeure) et une mosquée.
+Messes à Medjugorje (lieu de pèlerinage dédié à la Vierge Marie): tous les jours, messe en français à 12h00 dans une chapelle située à proximité de la cathédrale.
+b) Cimetière français.
+Néant.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

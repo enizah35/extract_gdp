@@ -1,0 +1,264 @@
+{
+  "port": {
+    "nom": "Iskenderun",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.5833,
+    "lon": 36.1667
+  },
+  "quais": [
+    {
+      "nom": "Quai n°1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 23 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°2",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 23 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°3",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 23 m",
+      "defenses": "Bien défendu par des pneus de camion et des défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°4",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 23 m",
+      "defenses": "Bien défendu par des pneus de camion et des défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°5",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°6",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défendu par des pneus de petite dimension",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°7",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 30 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°8",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 30 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°9",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 30 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°10",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 30 m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/alignement-entree-port-silo-149-degres.jpeg",
+    "photos/bollard-anneau-quai-iskenderun.jpeg",
+    "photos/borne-quai-numerotee-port-iskenderun.jpeg",
+    "photos/cranes-quai-iskenderun-bateau-pilotage.jpeg",
+    "photos/entree-port-iskenderun-phare-jetee.jpeg",
+    "photos/entree-port-sud-ouest-feu-199.jpeg",
+    "photos/feu-digue-port-iskenderun-ville.jpeg",
+    "photos/memorial-cotier-ville-iskenderun.png",
+    "photos/memorial-et-antenne-port-iskenderun.jpeg",
+    "photos/panorama-montagneux-port-iskenderun.jpeg",
+    "photos/petrolier-quai-ouest-port-iskenderun.jpeg",
+    "photos/plan-amarrage-quai-port-iskenderun.jpeg",
+    "photos/quai-chargement-port-industriel-iskenderun.jpeg",
+    "photos/quai-endommage-anneaux-rouilles-iskenderun.jpeg",
+    "photos/quai-nord-cranes-port-iskenderun.jpeg",
+    "photos/remorqueur-port-iskenderun-en-mer.jpeg",
+    "photos/remorqueurs-pilotes-iskenderun-moyens-portuaires.jpeg",
+    "photos/vue-ensemble-port-iskenderun-depuis-mer.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.5833, 36.1667",
+    "port_apercu": "Iskenderun est un port situé en Turquie, sur la côte méditerranéenne. Fondé par Alexandre le Grand, il fait partie de la province du Hatay. Le port est un pôle commercial important pour la région, avec un trafic maritime en augmentation. La ville est entourée de zones productrices de céréales, de tabac et de fruits.",
+    "att_carac": "L'approche du port est facilitée par une côte bien découpée et visible au radar. Les amers optiques sont peu nombreux et difficiles à identifier. De nuit, plusieurs feux sont visibles, dont celui de la jetée du large du port de pêche. L'entrée dans le port s'effectue en relèvement constant sur le silo ou le feu situé au pied de ce dernier.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial avec Iskenderun Port Control"
+      ],
+      [
+        "13",
+        "156.65 MHz",
+        "Contact avec Iskenderun Pilot"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 13",
+    "ep_pilotage_obs": "Les pilotes parlent un anglais médiocre mais suffisant pour la compréhension. Les pilotes sont parfois fébriles et peu confiants dans les moyens de remorquage.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont puissants mais manœuvrent de manière brusque. Les patrons de remorqueurs sont disciplinés et prudents.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le gazole est d'excellente qualité et peut être ravitaillé par barge ou camion. Les raccords disponibles sont compatibles avec les installations du bord.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "La pression sur le quai est insuffisante. Le raccordement s'effectue à partir d'un tube de diamètre 75mm.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/50Hz/600 triphasé",
+    "rav_elec_obs": "",
+    "med_ssp": "Ambulance : 112",
+    "med_hopitaux": [
+      {
+        "nom": "Hôpital public",
+        "coordonnées": "0-326-615 3750"
+      },
+      {
+        "nom": "Hôpital privé",
+        "coordonnées": "0-326-618 6666"
+      }
+    ],
+    "telephones": [
+      [
+        "Préfecture du Hatay",
+        "0-326-214 6213",
+        ""
+      ],
+      [
+        "Commandement maritime Méditerranée",
+        "0-326-614 2373",
+        ""
+      ],
+      [
+        "Mairie",
+        "0-326-613 4990",
+        ""
+      ],
+      [
+        "Direction de la sûreté",
+        "0-326-614 2123",
+        ""
+      ],
+      [
+        "Commandement de la Gendarmerie",
+        "0-326-614 3974",
+        ""
+      ],
+      [
+        "Direction du port (ligne fixe)",
+        "0-326-614 0047",
+        ""
+      ],
+      [
+        "Direction du port (portable)",
+        "0-532-305 1718",
+        ""
+      ],
+      [
+        "Pompiers",
+        "0-326-614 1000",
+        ""
+      ],
+      [
+        "Hôpital public",
+        "0-326-615 3750",
+        ""
+      ],
+      [
+        "Hôpital privé",
+        "0-326-618 6666",
+        ""
+      ],
+      [
+        "Ambulance (urgence)",
+        "112",
+        ""
+      ],
+      [
+        "Croissant rouge",
+        "0-326-613 6327",
+        ""
+      ]
+    ],
+    "cp_autorites": "Sous-préfet d’İskenderun : Ali İhsan SU, Maire d’İskenderun : Yusuf Lütfi CİVELEK, Commandant de la garnison d’İskenderun : Contre-amiral Haken ATINÇ, Commandant de la base navale d’İskenderun : Contre-amiral Nejat Atilla DEMİRHAN, Chef d’état-major auprès de la Base navale d’İskenderun : Colonel Fırat BAĞLARLIOĞLU",
+    "cp_circulation": "La circulation du personnel dans le port est interdite. Un système de navettes est organisé pour permettre à l'équipage de se rendre en ville.",
+    "cp_locales": "Pas d'information",
+    "cp_incendie": "Pompiers : 0-326-614 1000",
+    "cp_douane": "En 2006, l’EMT B était en vigueur. Un protocole concernant les mesures de protection a été signé entre le bâtiment et les autorités turques.",
+    "cp_autorisations": "La plongée est autorisée tous les jours par les autorités du port sous surveillance d’un ou plusieurs plongeurs turcs.",
+    "cultes_lieux": "Cathédrale catholique d'Iskenderun : office quotidien et messe dominicale en langue turque.",
+    "cultes_cimetiere": "Cimetière militaire français très bien entretenu par du personnel turc employé par l’ambassade."
+  },
+  "passages": [
+    [
+      "LV LAVALLEE",
+      "Juin 2013"
+    ],
+    [
+      "JEAN BART",
+      "Mars 2010"
+    ],
+    [
+      "MONTCALM.",
+      "Septembre 2006"
+    ],
+    [
+      "BOUGAINVILLE",
+      "Octobre 2002"
+    ]
+  ]
+}

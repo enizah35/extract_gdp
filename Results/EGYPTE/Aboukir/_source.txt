@@ -1,0 +1,464 @@
+### SOURCE: Aboukir.doc
+
+Guide particulier du port d’Aboukir
+(Egypte)
+
+Edition : 2019                                                  
+Dernière correction :  
+  
+Derniers bâtiments ayant fait escale dans ce port :
+
+LYRE				Mars 2019
+
+SOMMAIRE
+
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+9.1. – Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+1 APERÇU GENERAL
+
+Généralités historiques et géographiques : 
+
+Aboukir est une ville située à 14 km en banlieue d’Alexandrie, deuxième agglomération d’Egypte. Elle fut le lieu de batailles importantes pour la France. 
+En 1798, la flotte du général Bonaparte, au mouillage dans la baie  fut attaquée par celle de l’Amiral Nelson. La France connut alors une grande défaite maritime et 1700 marins y périrent. Aujourd’hui l’île qui se situe à l’entrée du port est toujours nommée « Nelson Island ». 
+Un an plus tard, la ville d’Aboukir fut de nouveau le lieu d’une bataille, cette fois ci terrestre entre les forces expéditionnaires française et Turques. Le Directoire avait ainsi écrasé le détachement ottoman, soutenu par la flotte britannique et commandé par Mustafa Pacha. La ville dispose d’un château que Mehemet Ali, vice-roi d’Egypte pendant le XIXème siècle, a transformé en prison d’Etat.
+C’est également en baie d’Aboukir que des fouilles sous-marines ont permis de révéler l’ancienne cité antique d’Héracleion. 
+
+
+Vue n°1 : Aboukir et Alexandrie
+
+
+Vue n°2 : Ville d’Aboukir
+2 ATTERRISSAGE
+
+2.1. Caractéristiques particulières 
+
+La baie d’Aboukir (Abū Qīr) s’ouvre entre l’extrémité de la presqu’île de Abū Qīr, au SE, et l’embouchure du bras occidental du Nil, appelée Maṣabb Rashīd (bouche de Rosette), à 17 nq plus au NE.
+Les abords, ainsi que la baie elle-même, sont parsemés de dangers, parmi lesquels on compte de nombreuses installations d’extraction de gaz.
+Les installations portuaires et les postes de chargements sont répartis sur quatre sites :
+le port d’Aboukir ;
+le poste de chargement d’ammoniac ;
+le port de Al Mu‘addīyah ;
+le port gazier de Idkū.
+
+À environ 14 nq au Nord du port d’Aboukir, Aḍ Ḍaḥl al Akhḍar est un haut-fond isolé, couvert de 15,2 m d’eau. Sur les cartes sont portés deux coffres d’amarrage mouillés à 4,1 nq à l’WSW de ce haut-fond à proximité au Sud duquel gît une épave dangereuse et passe une longue conduite sous-marine coudée en provenance du port d’Idkū.
+
+À environ 3 nq à l’ENE de Aḍ Ḍaḥl al Akhḍar les plates-formes « NAF 1/NAF 2 », « NAQ P-1D », « NAQP-II » et « NAQP-III » exploitent le gisement de gaz naturel North Abū Qīr Gas Field. Toutes les quatre portent des feux, et « NAQ P-1D », qui est la plus au NW, est équipée d’un Racon. Un gazoduc sous-marin relie chacune d’elles aux plates-formes « Q.A/Q.P-2 » et « A/Q P1 » à 11,5 nq au SSE, à l’ouvert d’Aboukir.
+
+Au SSE et au SE du groupe des plates-formes « NAF 1/NAF 2 » et « NAQ P-1D », la route maritime côtière d’Alexandrie à Port-Saïd longe d’assez près l’isobathe de 20 m. À l’Est du groupe, un court tronçon de cette route se trouve dans une zone profonde de moins de 20 m. La route passe alors à 1,4 nq au NW d’une épave dangereuse.
+
+À 7,5 nq au Sud de la plate-forme « NAF 1/NAF 2 » des feux marquent la plate-forme d’extraction « West A/Q », qui exploite le gisement West Abū Qīr Gas Field. Cette plate-forme, à moins de 1 nq au SE de la route côtière, est reliée par un gazoduc sous-marin à la plate-forme « Q.A/Q.P-2 » à 6,2 nq au SE.
+
+À environ 25 nq à l’ENE de Ra’s Umm an Nabāyil, deux plates-formes exploitent un gisement de gaz naturel. Toutes deux portent des feux, et deux sont équipées d’un Racon. Deux gazoducs sous-marins les relient aux installations du port gazier de Idkū.
+
+ZONE INTERDITE : Une zone circulaire est établie autour des plates-formes dans laquelle seuls les navires ayant reçu une autorisation préalable sont autorisés à pénétrer. Le gisement comme les gazoducs sont protégés par une zone interdite au mouillage et à la pêche.
+
+Certains puits de forage autour des plates-formes sont indiqués sur la carte.
+
+AMERS (voir également IN D6) :
+
+La carte papier anglaise GB 2681 à l’échelle 1/100000ème est d’un usage peu pratique pour la navigation ; les ENC égyptiennes à une échelle 1/45000ème sont plus détaillées. Il existe une carte papier équivalente : M 12 – Rosetta Mouth to Abu Qir (remise par la « Lyre » à CECMED. A commander auprès du SHOM ?).
+
+En venant du large, les principaux amers exploitables sont :
+La jetée nord du port (au radar) (photo 1)
+La capitainerie du port (photo 2)
+L’île Dissouky (Nelson Island) et son phare (photo 3)
+2 grandes cheminées juste à l’Est du port de Al Mu’addiyah (photo 5)
+Les deux tours de l’alignement au 195° (photo 8)
+
+Țābiyat al Burj (fort El Burg) [31° 19,7' N — 30° 04,2' E], signalé comme fort remarquable par les Instructions nautiques n’est, en fait, pas exploitable en raison de sa faible hauteur.
+Un brise-lames coudé (photo 1), long d’environ 500 m, prolonge vers le Nord l’extrémité de la presqu’île. Ce brise-lame est facilement identifiable au radar pour atterrir.
+Un môle long de 700 m orienté à l’ENE, est enraciné dans le rivage à proximité à l’Est de Țābiyat al Burj. Ce môle est complété par deux jetées divergentes. L’une prolonge le môle vers l’ENE, l’autre est orientée au SE. À l’extrémité de la jetée ENE, on trouve la vigie du port (bâtiment de 5 étage) (photo 2) mentionnée par les IN comme « une balise lumineuse marque l’entrée du port d’Aboukir ».
+
+De nombreux haut-fond parsèment le voisinage du port (voir IN). La mer y brise en de nombreux endroits.
+Jazīrat Dīsuqī (île Dissouky) [Nelson Island] (photo 3) est une petite île haute de 9 m. Elle porte un phare, pylône blanc à sommet rouge, haut de 10 m, équipé d’un Racon.
+
+Une bouée d’atterrissage, marque d’eaux saines lumineuse (photo 4), est mouillée à 1,3 nq au Nord du Récif Culloden.
+
+Dans le village d’Aboukir, le minaret porté sur la carte et mentionné par les IN n’est pas identifiable. Les nombreux forts ou fortins signalés ne sont pas exploitables pour la navigation. Il en va de même pour les cheminées et tours perdues au sein du complexe industriel.
+
+Deux hautes cheminées (photo 4) portant des feux clignotants (1 seule signalée sur les ENC) s’élèvent à 0,3 nq à l’Ouest du port de Al Mu‘addīyah (31°16,21N – 030°08,534E), ainsi qu’une tour (31°16,137N – 030°08,341E) et deux châteaux d’eau (31°16,24N – 030°08,20E). 
+
+MARS 2019 – CMT Lyre : L’atterrissage s’est effectué à environ 5 nq de l’entrée du port, l’essentiel des amers étant regroupé à proximité immédiate de celui-ci (2 distances radar et phare de Nelson Island).
+
+
+Vue n°3 : Vue SENIN de la baie d’Aboukir
+
+
+Photo 1 : Brise-lames au Nord du port
+
+
+Photo 2 : Vigie du port
+
+
+Photo 3 : Jazīrat Dīsuqī (île Dissouky) [Nelson Island] 
+
+
+Photo 4 : Boué d’atterrissage
+
+
+Photo 5 : 2 cheminées (31°16,21N – 030°08,534E)
+
+
+Photo 6 : Capitainerie (à gauche) et ville d’Alexandrie (à droite) vues du Nord
+
+
+Photo 7 : L’image radar à l’atterrissage (on remarque le décroché du brise-lames du port)
+
+2.2. Veille radio
+
+Le port veille en permanence le chenal VHF 06 (indicatif d’appel « Aboukir port control »).
+
+3 ENTREE AU PORT
+
+3.1. Salut et honneurs
+
+Pas de salut à la terre.
+
+3.2. Pilotage
+
+Le pilotage est obligatoire pour les navires faisant route vers l’une des installations portuaires de la baie. Il est assuré de 08 h 00 à 18 h 00 locales. L’HPA doit être signalée à la direction du port 7 jours à l’avance, puis confirmée 72 heures et 24 heures avant l’arrivée.
+Un navire arrivant doit établir le contact radio (VHF 06) avec le service de pilotage d’Aboukir deux heures avant d’arriver au point d’embarquement du pilote.
+Le pilote embarque au point 31° 22,65' N — 30° 05,34' E à l’angle SE de la zone d’attente rectangulaire établie au NW de Jazīrat Dīsuqī.
+
+MARS 2019 – CMT Lyre : Le pilote a embarqué avant d’embouquer le chenal avec une vingtaine de minutes de retard sur l’horaire annoncé lors du contact VHF mais l’accostage avait été avancé tardivement pour arriver un vendredi (jour férié).
+A l’appareillage comme à l’accostage le pilote était le CF Same Baraka, commandant des pilotes du port d’Aboukir. Il connait bien le chenal et les courants et apporte des conseils pertinents.
+
+
+
+CHENALAGE POUR LE PORT D’ABOUKIR
+
+Un chenal balisé (photos 9 et 10) permet d’accéder au port à partir d’un point à environ 0,5 nq à l’Ouest du phare de Jazīrat Dīsuqī (Nelson Island). Le tronçon Nord de ce chenal, long de 1,5 nq, est matérialisé par l’alignement lumineux (195°) de deux tours métalliques blanches (photo 8) de 18 m de haut, avec des voyants triangulaires blancs, pointe en haut pour la balise antérieure, en bas pour la balise postérieure. Cet alignement permet de traverser en oblique la ligne de haut-fond qui relie Jazīrat Dīsuqī et les ouvrages de protection du port. Le chenal d’approche a été dragué à 16 m (2017) (vérifié par la Lyre en mars 2019).
+
+Le tronçon Sud, long d’environ 0,5 nq est une route recommandée à 213° qui passe à environ 250 m au SE de la capitainerie à l’entrée du port, et à 0,4 nq au NW d’un dock flottant (structure en ruine) (photo 11). Les deux tronçons du chenal sont représentés sur la carte.
+
+MARS 2019 – CMT Lyre : Les deux premières bouées au Nord du chenal, dont la bouée cardinale Nord marquant le Récif Culloden, étaient absente. Le reste du chenal est bien balisé par des bouées illuminées de nuit. Les deux amers de l’alignement d’entrée au 195° ont été facilement identifiés par le chef du quart.
+
+
+Photo 8 : Phare et alignement d’entrée à 195° (ouvert à gauche)
+
+
+Photo 9 : Balisage bâbord (et les 2 cheminées)	
+ Photo 10 : Balisage tribord
+
+Photo 11 : Docks flottants en ruine
+
+
+Photo 12 : Docks en ruine (à gauche) et alignement d’entrée (à droite)
+
+
+Photo 13 : Alignement d’entrée et vigie
+
+
+Photo 14 : Docks et capitainerie vus du large
+
+3.3. Remorquage
+
+La base navale possède un remorqueur type Stan Tug IV et un remorqueur type Stan Tug 2208 (2 hélices, 2720 ch). 
+
+MARS 2019 - CMT Lyre : Les manœuvres réalisées n’ont pas nécessité d’utilisation de moyens. Cependant les remorqueurs étaient présents à notre accostage et appareillage. En cours d’escale un remorqueur a appareillé sous faible préavis (moins d’une heure) pour aider le CMT en cas de besoin en raison de conditions météorologiques difficiles. 
+
+
+Photo 15 : remorqueur Stan tug 2208
+
+Photo 16 : remorqueur Stan Tug IV3.4. Conditions d’accostage
+
+Malgré un chenal d’accès relativement étroit, l’espace de présentation dans le port est suffisant. 
+
+MARS 2019 – CMT Lyre : Par fort vent d’ouest le quai n°4 est peu abrité du vent et de la houle. Deux traversiers ont été endommagés à cause du mouvement de ressac. La houle a mis plus d’une journée à s’amortir.
+
+
+Photo 17 : Quai n°4 (100m de large) avec la vigie à l’extrémité
+
+
+Photo 18 : Quai n°4 côté Sud 
+
+3.5. Amarrage
+
+MARS 2019 – CMT Lyre : Un fort vent décollant de 25 nd (rafales à 40 nd) a contraint le bâtiment à renforcer son amarrage (les simples des traversiers avant et arrière ont rompus).
+Le PHA égyptien aurait également connu des ruptures d’aussières à ce même poste. En cas de fort vent, il utilise les remorqueurs de la base navale pour l’appuyer sur son poste. 
+
+3.6. Equipement des postes d'amarrage
+
+
+Photo 19 : le port d’Aboukir
+Les quais de la zone en constructions sont similaires au quai n°4 présenté ci-dessous (même hauteur, même type de défenses et de bollards). 
+
+Quai n°4 : 
+
+
+Photo 20 : le quai n°4
+
+
+Photo 21 : CMT Lyre accosté au quai n°4
+Bollards : 
+Dimensions : Gd bâtiments
+Distance entre bollards : 20 mètres
+Numérotation : non
+
+Protection du quai :
+Type de défenses : cylindrique « Gibraltar »
+Nature : caoutchouc
+Dimensions : Longueur : 150 cm
+                      Diamètre : 100 cm
+Distance entre les défenses : 10 mètres  
+
+MARS 2019 – CMT Lyre : Présence de lamaneurs équipés de lances amarres
+
+3.7. Escales de SNA
+
+3.7.1 : Police plan d’eau
+La police du plan d’eau pendant l’escale était assurée par des moyens égyptiens légers (embarcations semi-rigides diverses).
+Les plongées sous coques quotidiennes sont assurées par la Marine égyptienne.
+Des grenades CNC sont jetées quotidiennement dans le port.
+
+3.8. Escales de BPC
+
+4 CONSIGNES DU PORT
+
+4.1. Autorités du port
+
+4.2. Circulation du personnel
+
+La circulation à pied interdite dans la base navale Egyptienne. 
+
+MARS 2019 – CMT Lyre : Une zone était aménagée autour du bâtiment sur le quai pour la pratique du sport par l’équipage. Le personnel souhaitant sortir devait prendre un minibus fourni par l’agent de transport. Le contrôle des papiers à l’entrée de la base navale n’est pas réalisé.
+
+4.3. Consignes locales
+
+Toute demande doit être réalisée auprès « Aboukir port control » sur VHF 16 pour toute demande (plongée, mise à l’eau d’embarcation, remorquage, etc.). En cas de besoin l’officier de sécurité du port est également joignable par téléphone (fourni à l’accostage).
+
+4.4. Incendie : Idem §4.3
+
+4.5. Douane – Police
+
+4.6. Autorisations diverses
+
+Autorisation de plongée : les plongées sous coques sont autorisées en présence d’un plongeur égyptien. Un préavis de quelques heures est nécessaire.
+
+5 RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+
+a) Diplomatique et consulaire
+
+Ambassade de France au Caire :
+Adresse : 29, avenue Charles de Gaulle - GUIZEH - BP 1777 LE CAIRE
+Tél : HO (002) 02 3567 32 00
+Permanence (nuit du vendredi-samedi et week-end), uniquement en cas d’urgence : + 202 35 67 33 10.
+Courriel : questions@ambafrance-eg.org
+Site web : http://www.ambafrance-eg.org/
+
+Consulat Général à Alexandrie
+Adresse : 2, Pl. Ahmed Orabi, BP 474, Mansheya
+Tél: +20 3 48 47 950
+Urgences pour Français en difficulté uniquement : +20 12 22 10 41 33Courriel : consulat.Alexandrie-fslt@diplomatie.gouv.fr
+Le consulat général reçoit sur rendez-vous uniquement, du dimanche au jeudi, de 9 h 30 à 17 h
+
+b) Militaire
+
+Tél : HO (002) 02 3567 33 05
+Mobile : 0020 122 788 03 26
+
+Fax : (20) (2) 572 30 55
+Fixe : 0020 2 35 67 32 37
+
+Un attaché de défense : Capitaine de vaisseau
+Tél : 00 202 35 67 32 39
+
+Un attaché de l’Air : Lieutenant-Colonel
+TEOREM : 00 202 35 67 32 55
+
+Un attaché Naval : Capitaine de Corvette 
+Liaison sur SIC 21 à l’adresse suivante : 
+
+Adjoint de l’attaché de défense
+mmf.le-caire@resiad.defensecdd.gouv.fr
+
+
+c) Personnalités françaises diverses
+
+5.2. Autorités locales
+
+Le commandant de la base navale d’Alexandrie et Aboukir est le Vice-Amiral Hesham Safwat. 
+
+5.3. Visites
+
+MARS 2019 – CMT Lyre : une visite officielle au commandant de la base navale d’Aboukir a été réalisée. 
+
+6 TELEPHONES UTILES
+
+MARS 2019 – CMT Lyre : Téléphonie locale : fourniture de 4 téléphones pour l'état-major et l'infirmière, pas de difficultés particulières à signaler.
+
+Liaison sécurité via 4G (VPN) : un essai de connexion à INTRADEF par 4G a été tenté. Les cartes SIM VODAFONE et ORANGE ne sont pas compatible avec le VPN (service IPSEC bloqué), seul le fournisseur d’accès ETISALAT permet l’accès à ce service.
+
+Liaisons HF : la configuration du port ne permet pas de bonnes propagations HF. Liaisons TRAM et Naviter impossibles à établir depuis un CMT (désynchronisations fréquentes sur le TRAM et pas de réponse de l'opérateur Naviter malgré essais de plusieurs composantes à différentes heures de la journée).
+Liaisons satellites : Pas de difficultés particulières sur l'utilisation du satellite civil Inmarsat qui fonctionne de façon nominale.
+
+7 RAVITAILLEMENT
+
+7.1. Combustibles
+
+Il n’y a pas de branchement fixe pour un ravitaillement par les quais. Les ravitaillements se font par camion.
+
+MARS 2019 – CMT Lyre : ravitaillement de 14 tonnes par camion de la société MISR Petroleum. Gasoil de bonne qualité apparente mais débit très faible et raccordement très difficile (pas de raccord OTAN, bricolage d’un raccord par le bord). Le camion ne disposait pas de compteur et ne pouvait pas ravaler la manche à gazole. 
+
+7.2. Eau
+
+Le branchement en eau se fait au niveau des guérites tout le long du quai. 
+
+MARS 2019 – CMT Lyre : Raccordement en eau douce sur le quai ; l’état des raccords vissés est mauvais, le bord a effectué un montage avec un raccord vissé femelle de diamètre 70 (étanché avec du ruban caoutchouc) et une réduction 70/45.
+L’état intérieur des collecteurs est fortement corrodé mais l’eau et de qualité EDCH.
+ 
+Photo 21 : guérite pour le raccordement en eau
+
+7.3. Electricité
+
+Les  quais ne sont pas équipés de raccordement sur un réseau électrique. En cas de besoin, un groupe électrogène mobile doit être demandé. 
+
+MARS 2019 – CMT Lyre : pas de raccordement 440V – 60 Hz disponible sur le quai. Un raccordement sur groupe électrogène a été tenté mais n’a pas été concluant : fréquence trop élevée (62 Hz) et raccordement non conforme aux standards OTAN.
+
+8 INFRASTRUCTURES MEDICALES
+
+8.1. Service sanitaire du port : urgences, ambulances
+
+8.2. Hôpitaux et formalités d'admission
+
+Hôpital El Salama – Semouha
+Adresse : 35 rue Mohamed Bahaa Al Din Al Ghouri, Sidi Gaber, Alexandrie
+Site web : www.andalusia-smouha.net
+Pour les urgences et réserver les consultations : 16781
+Pour réserver les opérations : 03 42 76 532
+Pour communiquer avec les services administratifs : 03 42 75 12
+Pour tout renseignement par internet : smouha@andalusiagroup.net 
+Hôpital El Salama – Al Chalalat
+Adresse : 7 rue Mohamed Motawaa, de la rue Sultan Hussein, El Chalalat, Alexandrie
+Site web : www.andalusia-alshalalat.net
+Pour les urgences et réserver les consultations : 16781
+Pour réserver les opérations : 012 07 77 26 69 / 012 07 77 26 70
+Pour communiquer avec les services administratifs : 03 48 79 999
+Pour tout renseignement par internet : alshalalat@andalusiagroup.net 
+Le nouveau Centre Médical – Semouha
+adresse : Avenue 14 mayou « 14 mai », Semouha, Alexandrie
+téléphones : 03 42 72 652 / 03 42 72 663 / 012 22 37 01 71 /  012 22 37 01 17
+
+9 DISTRACTIONS
+
+9.1 Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtel, restaurants
+
+La ville d’Aboukir située en banlieue d’Alexandrie n’offre pas grand intérêt touristique. Les permissionnaires peuvent avoir lieu dans le centre-ville d’Alexandrie (1 heure de bus) ou au parc Montazah (30 min de bus). 
+
+MARS 2019 – CMT Lyre : Une excursion organisée par la compagnie Magi Tour (agent de tourisme travaillant en collaboration avec l’ambassade) aux pyramides de Gizeh et au musée du Caire sur une journée.
+
+9.2 Cérémonies et fêtes locales
+
+10 CULTES – CIMETIERES
+Cimetière français
+
+### SOURCE: CR OBSERVATION ABOUKIR_TAP_23mai19.pdf
+R 231411Z MAI 19
+FM TAAPE
+TO CECMED
+INFO COMESNA
+RFFLORB/RUBIS BLEU
+BT
+D I F F U S I O N R E S T R E I N T E
+MCA ACT/SM/MED
+NMR/6063 DR 2305
+OBJ/CR OBSERVATION ABOUKIR
+TXT
+PRIMO
+VOUS REND COMPTE AVOIR PROCEDE AUX OBSERVATIONS DES DEUX ZONES
+IDENTIFIEES PAR RBS AFIN DE PROCEDER A UNE REMONTEE D'ALR.
+OBSERVATIONS CONDUITES DU 201400Z AU 201500Z MAI 2019.
+SECUNDO
+ALFA/ZONE P1
+MER-2 / VENT-080/12ND / VISI 4-5NQ / HOULE 0.5M
+ZONE CLAIRE DANS SON ENSEMBLE. AUCUNE PRESENCE DE PECHEURS NI DE
+NAVIRES AU MOUILLAGE.
+PAS D'OBSTACLE REPORTE HORMIS SONDE A 9.8M AU NW DE LA ZONE.
+BRAVO/ZONE P2
+MER-2 / VENT-080/12ND / VISI 4-5NQ / HOULE 0.5M
+ZONE A PLUS FORTE DENSITEE AVEC PRESENCE DE PECHEURS (INF A 12METRES)
+DANS LA PARTIE NORD ET NORD EST DE LA ZONE.
+4 NAVIRES AU MOUILLAGE OBSERVES DANS LA PARTIE NE ET E DE LA ZONE A
+PROXIMITE DE LA ZONE D'ATTENTE POUR LA PRISE DE PILOTE.
+BIEN QUE LA ZONE SOIT PHYSIQUEMENT COINCEE ENTRE UNE ZONE DE
+MOUILLAGE TEMPORAIRE ET LA LIGNE DES FONDS DE 10M IL N'A PAS ETE
+OBSERVE
+DE MOBILES DANS LA SA PARTIE SUD ET SUD OUEST
+TERTIO
+OBSERVATIONS COMPLEMENTAIRES :
+TOUTES PLATES-FORMES OBSERVEES ET REPORTES CONFORMES AUX POSITIONS
+INDIQUEES SUR LA CARTE ENC EG4EGM12.
+VISIBILITE DE JOUR ALTEREE PAR POLLUTION EMISE PAR LA VILLE ET LES
+COMPLEXES INDUSTRIELS.
+LA ZONE DE PRISE DE PILOTE SE SITUE DANS UNE ZONE DE PECHE, TOUTEFOIS
+LES EMBARCATIONS PRESENTES DEMEURRENT DE TAILLE MOINDRE.
+ESCORTE ET POLICE PLAN D'EAU ASSUREE PAR PATROUILLEUR EGY TYPE
+SWIFTSHIPS N?597 DURANT LA PHASE DE CHENALAGE.
+PHOTOS PRISES DES REMORQUEURS ET DES APPARAUX DE MANOEUVRE PLAGE
+ARRIERE.
+QUATRO
+BATIMENT ACCOSTE TRIBORD AU QUAI N4 SUR L'ARRIERE DU PHA EGY.
+POSTE EXPOSE A LA HOULE VENANT DE SECTEUR EST. MOUVEMENT DE RESSAC
+CONTINUE DURANT L'ESCALE.
+SI STATISTIQUEMENT LES VENTS DOMINANTS SONT DE SECTEURS NW, LES
+OBSERVATIONS CONDUITES ONT REVELE UN VENT DE SECTEUR ENE
+ENTRE 10 ET 15ND AVEC UNE HOULE RENTRANTE 0.5 A PARFOIS 1M A
+PROXIMITE DU QUAI 4.
+CINQO
+AUCUNES OBSERVATIONS VISUELLES N'ONT PU ETRE CONDUITES LE 230800B
+APRES APPAREILLAGE, LE BATIMENT ETANT ESCORTE PAR UN PATROUILLEUR
+DE LA MARINE EGYPTIENNE.
+TOUTEFOIS AU RADAR ET SELON AIS, LES DEUX ZONES NE PRESENTAIENT PAS
+PLUS D'ENCOMBREMENT QUE DURANT LES OBSERVATIONS DU 20 MAI.
+BT
+#6063

@@ -1,0 +1,113 @@
+{
+  "port": {
+    "nom": "Nauplie",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.5667,
+    "lon": 22.8
+  },
+  "quais": [
+    {
+      "nom": "Quai central",
+      "axe": "",
+      "type": "plein",
+      "longueur": "80",
+      "hauteur": "",
+      "bollards": "Trois bollards sur un quai de 80m. Le Bollard ouest est formé de 2 bites dont une seule est utilisable.",
+      "defenses": "Quai bien défendu par des défenses Panama",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Est",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Des bollards tous les 20m.",
+      "defenses": "Quai défendu par des pneus d’environ 60cm de diamètre. Ces défenses sont suffisantes pour un BSAM.",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "37.5667, 22.8000",
+    "port_apercu": "Nauplie est une petite ville grecque située au fond du golfe de l'Argolide, dans le Péloponnèse. Elle est connue pour son histoire riche et son importance culturelle. Le port peut accueillir des bâtiments de taille inférieure ou égale à un aviso. C'est un lieu de villégiature prisé des Athéniens.",
+    "att_carac": "L'atterrissage ne pose pas de difficultés particulières grâce à la position de Nauplie au fond du golfe. Le découpage des côtes du golfe au radar est excellent.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "156.6 MHz",
+        "Capitainerie du port"
+      ],
+      [
+        "16",
+        "156.8 MHz",
+        "Capitainerie du port"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF canal 12 ou 16",
+    "ep_pilotage_obs": "Le pilote embarque à 1 nautique des passes. Il se présente à bord d’une petite embarcation de transport de passagers ne portant aucune marque distinctive.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Le port ne possède pas de remorqueur. Il est possible d’en faire venir du Pirée si nécessaire, moyennant un préavis de 4 jours ouvrés.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole possible par camions citernes en provenance d’Athènes. Demande par lettre d’escale.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Eau douce disponible toute la journée sur le quai. Branchement par raccord OTAN type « Storz », compteur en ligne. Adaptateur Storz/DSP nécessaire. Pression de 8b dans le circuit.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucune installation.",
+    "med_ssp": "",
+    "med_hopitaux": "NAFPLION HOSPITAL (sur la route d’Epidaure), ASKLIPIOU AVENUE, tel : 0752 27309",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "VHF canal 12 ou 16",
+        ""
+      ],
+      [
+        "Madame Catherine Tzannetoulakou",
+        "0752 28390 - 28551",
+        "Consule honoraire"
+      ],
+      [
+        "Attaché de Défense à Athènes",
+        "+30 210 239 1059 / +30 693 705 4308",
+        ""
+      ],
+      [
+        "NAFPLION HOSPITAL",
+        "0752 27309",
+        ""
+      ],
+      [
+        "Michalis E. KALLIANOS",
+        "(0752) 22715",
+        "Dentiste"
+      ]
+    ],
+    "cp_autorites": "Le Capitaine du Port (Harbour Master) est un militaire appartenant au corps de direction des ports. Avril 2002: le capitaine de corvette NICOLAS ALEVIZOS assure les fonctions de commandant de port.",
+    "cp_circulation": "Aucune restriction. Le portail pour sortir du port se trouve à une vingtaine de mètres de l’angle entre les quais Est et Sud.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Un bureau de douane se trouve sur le port. En cas de problème, on peut faire appel à la police par l’intermédiaire de la capitainerie du port (VHF chenal 12 ou en s’y rendant à pied (5 minutes).",
+    "cp_autorisations": "",
+    "cultes_lieux": "Eglise catholique romaine, rue FOTOMARA. Messes le dimanche à 10H00 et 19H00. Agia Georgios, Place Georgion. Le culte est célébré le samedi et dimanche à 9H, 11H, 17H et 19H; en semaine à 17H et 18H.",
+    "cultes_cimetiere": "Il n’existe pas de cimetière français à NAUPLIE mais un monument aux Français est érigé à la mémoire du maréchal Maison, du général Fabvier, de l’Amiral de Rigny et des marins et soldats français morts pour l’indépendance hellénique."
+  },
+  "passages": [
+    [
+      "SEINE",
+      "Avril 2025"
+    ],
+    [
+      "CHEVREUIL",
+      "Février 2003"
+    ]
+  ]
+}

@@ -1,0 +1,508 @@
+### SOURCE: La Maddalena.doc
+
+Guide particulier du port de La Madalena
+(Italie)
+
+Edition : 1990                                                   
+
+Dernière correction :                                       
+Octobre 1999
+
+Derniers bâtiments ayant fait escale dans ce port :
+PERLE:                                                                   Octobre 1999
+SAPHIR :				      Décembre 2005
+GRAVONA / MAURY :				  Juin 2011
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+La Maddalena est une jolie petite île d’environ 15 000 habitants qui descend vers la mer sur les pentes Gardia Vecchia (146m d’altitude). Son histoire nous est transmise par de brèves notes écrites de Ptolémée et Pline, par la découverte de nombreuses amphores romaines et par les historiens Spano et Albini ("Iles intermédiaires" - "Iles Caruggi").
+Au début du XVIIIème siècle, La Maddalena était habitée par quelques bergers corses. Son développement en 1767 est décidé par le roi de Sardaigne pour "le ravitaillement maritime".
+Aujourd’hui la ville est le siège d’un commandement de la Marine (AMIRAGLIO DI DIVISIONE) et de l’Ecole du corps des Equipages. Elle est aussi un centre de tourisme balnéaire ; il y a des hôtels modernes et bien équipés. De nombreuses anses sablonneuses sont disséminées dans les Iles de l’archipel, paradis des pêcheurs sous-marins. Le long de la route panoramique, on peut admirer de magnifiques paysages.
+A observer : le Capo d’Orso, vu de la mer, dont un des pics naturels représente un ours polaire, visible de l’ouest uniquement..
+L’archipel de La Maddalena se compose de nombreux îlots et rochers et de sept îles principales, constituées en deux groupes :
+- un premier groupe au Nord-Ouest ,délimitant au Sud l’entrée des Bouches de Bonifacio
+composé des îles Razzoli ,Budelli et Santa Maria ;
+- un deuxième groupe au sud-est ,plus proche de la Sardaigne ,composé d’Ouest en Est des îles Spargi ,La Maddalena (16,5 km²), Santo Stefano et Caprera (15,5 km²).
+On appelle Rada di Maddalena le plan d’eau qui s'étend entre les îles de La Maddalena et San Stefano et Rada di Santo Stefano celui qui s'étend entre S.Stefano et Caprera. Cette seconde rade est réservée presque en totalité à la marine militaire. La marine de guerre italienne dispose d’installations sur La Maddalena ,au nord de la rade S.Stefano; la base OTAN (US NAVY)se trouve à l’est de l’île S.Stefano. Un bâtiment américain ravitailleur de sous-marins se trouve quasiment en permanence embossé l’arrière au quai Nord de la  base OTAN.
+Parmi toutes, Caprera est peut-être la plus belle. Reliée à La Maddalena par le “ Pont de la Moneta ” et par une route asphaltée, elle est depuis quelques années un lieu d’intense trafic touristique international. Le CLUB MED’ y a implanté un grand village où l’on vit au contact de la nature ; celle-ci offre de merveilleuses falaises, des plages splendides et une pinède silencieuse et parfumée, dans un paysage enchanteur. 
+Mais le nom de Caprera est devenu célèbre dans le monde entier parce que le Général Giuseppe 
+Garibaldi y vécut de 1856 jusqu’à sa mort en 1882.
+Dans l’île est conservée la première maisonnette construite personnellement par le Général et dans la maison blanche où il mourut et où a  été recueillie l’histoire de son épopée, la dépouille de Garibaldi repose dans un sarcophage de granit brut non loin de la demeure où il habita.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D III pages 288 à 293
+- cartes françaises 7025, 7190 , 7191 et 7024
+- cartes italiennes 281 et 282
+- carte anglaise 1212, avec son cartouche au 1/10000ème
+
+2.2. Caractéristiques particulières
+Les amers remarquables, signalés par les instructions nautiques sont : 
+* pour un atterrissage et un chenalage par l’Est de Caprera :
+- antenne radio sur CAPRERA , bien visible , treillis rouge et blanc? 
+- phare du CAPO FERRO (le plus élevé ,tour 18m et maisons blanches),
+- tourelle de l’île PECCORA, bien visible,
+- petit bunker au sommet de l’île CAPUCCINI, très difficile à discerner,
+- espar"danger isolé" de la SECCA DI TRE MONTI : ne se voit que très tard,
+- pointe sud-ouest de S.Stefano par le phare du Capo d’Orso
+- phare de la PUNTA ROSSA, bien visible,
+- phare de la CALA CAPRA, impossible à discerner 
+- fort de SAN GIORGIO, difficile à discerner,
+- phare et maison blanche du CAPO D’ORSO, bien visibles.
+* pour un chenalage par l’Ouest (carte 7024) :
+- phare de la pointe Villamarina
+- phare de la pointe Palau (tour blanche,sommet vert,10m)
+- danger isolé de la Secca di mezzo passo (20m au Nord d’une ancienne balise pyramidale)
+- rocher et obélisque blancs du Scoglio blanco
+- phare de la pointe Sardegna (maison blanche 13m)
+- tourelle de l’écueil du Lavezzi (22m)
+- cardinale Sud de Secca corsara (7m)
+- phare de l’île Chiesa (pilier blanc à bandes verticales noires)
+Le chenalage par l’ouest, en passant au sud d’Isola Spargi et à l’ouest d’Isola S.Stefano est déconseillé par les autorités italiennes, tout au moins pour les bâtiments à propulsion nucléaire (ce chenalage ne présente pourtant pas de difficulté particulière)
+Deux alignements permettent l’accès à la rade de La Maddalena. L’alignement lumineux à 064° du phare du port Camicio par le phare de l’île Chiesa, décrit  précédemment, fait passer entre la “ sèche de Mezzo Passo ” et la “ sèche de Del Palau ”.
+L’alignement à 014° de deux phares identiques (maisons blanches à larges bandes verticales noires) situés sur le Mont Guardia  Vecchia, l’autre près de la côte, fait passer entre la “ sèche Del Palau ” et l’îlot Roma.
+Les bâtiments doivent se présenter dans la rade de Santo Stefano où a lieu normalement l’embarquement du pilote (1 officier ou un officier marinier italien).
+La Maddalena ne possède pas de service de pilotage (contact VHF 68 avec les remorqueurs ROMEO PAPA).
+
+2.3. Mouillages extérieurs
+Les coffres de la rade de La Maddalena et de la rade de Santo Stefano sont réservés à l’usage exclusif de la Marine Militaire. Aucun navire ne peut s’y amarrer sans autorisation préalable.
+Certains de ces coffres A1, B1, C5 sont munis d’un câble téléphonique pour le branchement sur le réseau Marine. Pour ce branchement il est nécessaire de prévenir MARITELE.
+
+2.4. Heure en service
+Heure ALFA en hiver et heure BRAVO en été.
+Les dates de changement d'heure sont les mêmes qu'en France.
+2.5. Veille radio
+La Marine italienne (MARISARDEGNA)  veille le chenal VHF 68 (Call Guardia Vecchia ou “ CHIEF COMARSARDEGNA ”).
+La Marine américaine (LA MADDALENA PORT SERVICE) ainsi que les embarcations américaines sur le plan d’eau veillent sur le chenal 13.
+Octobre 1999 - PERLE - S’est fait reconnaître à l’ouvert des bouches de BONIFACIO auprès du sémaphore de PERTUSATO ( VHF 16 puis 10 indicatif “ PERTUSATO TRAFFIC ”).
+Au point de prise de pilote ( 41°12 N - 009°30 E), n’a eu aucun contact avec les autorités italiennes ou américaines. Le concours du sémaphore de PERTUSATO a été précieux pour prendre contact avec les autorités locales. Un contact radio a été établi avec “ CHIEF COMARSARDEGNA ” sur chenal VHF 68. Ce dernier a ensuite appelé COMSUBRON 22 qui a pris contact sur chenal VHF 68 puis 14.
+Le contact avec les moyens  américains, remorqueur (pilote) et pousseurs, s’est fait à l’aller sur chenal 14 et au retour sur le chenal 13 en raison de l’arrivée de l’USS JACKSONVILLE.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de batterie de salut à terre.
+
+3.2. Pilotage
+Il n’existe pas de service de pilotage .La Marine Militaire dispose de personnel connaissant bien la rade, lequel, sur demande, assure avec un remorqueur le guidage des unités.
+L’U.S. Navy ne dispose pas de service de pilotage. La présence d’un officier U.S. est précieuse pour les manœuvres d’accostage et d’appareillage ainsi que les ordres de manœuvres à donner aux remorqueurs et pousseurs de l’US Navy.
+Octobre 1999 - Le chef d’état major du COMSUBRON 22 a embarqué au point de prise de pilote et a conduit les manœuvres portuaires.
+
+3.3. Remorquage
+Les remorqueurs de la Marine italienne assurent les services normaux de 08H00 à 17H00 les jours ouvrables. En dehors des heures de service, il est cependant possible, sur demande et avec préavis d’une heure, d’obtenir les services d’un remorqueur.
+La Marine italienne dispose d’un remorqueur de 1000CV. 
+
+3.4. Conditions d'accostage
+Pas d’information
+
+3.5. Amarrage
+Pas d’information.
+
+3.6. Equipement des postes d'amarrage
+Les quais d’amarrage réservés à l’usage exclusif de la Marine Militaire sont ceux situés : 
+- PUNTO CHIARA : unités de 70 à 80 m de long et de T.E inférieur à 4 m.
+- CALA CHIESA : unités inférieures à 40 m et de T.E de 3.5 m.
+- MOLO CARBONE : unités inférieures à 120 m et de T.E de 5 à 10 m.
+- PONTILE SANTO STEFANO : idem MOLO CARBONE.
+Les postes d’amarrage sur coffre et à quai sont désignés par MARISARDEGNA.
+Depuis août 1972, un navire américain, ravitailleur de sous-marins, est amarré sur le site de San Stefano. 
+
+3.7. Escales de SNA
+Accostage - amarrage
+La base OTAN se situe à l’est de l’île S.Stefano et dispose de deux quais. Les SSN en escale à La Maddalena  sont soutenus par le ravitailleur de sous-marins “ USS EMORY S LAND ", amarré l’arrière au quai nord (il est embossé sur deux coffres sur son avant).
+Le EMORY S LAND mesure 196m de long; les SSN de la classe LOS ANGELES mesurent 109m de long. Il est orienté au 097; les SSN sont accostés à couple à la française ( les deux bords sont possibles), éventuellement à couple l’un l’autre dans le cas probable où plusieurs SSN sont en escale en même temps (tous bâtiments amarrés cap au 097). Il est préférable de s’accoster sur le tribord du bâtiment américain afin de faciliter la présentation ( route au 325° ) et la manœuvre de départ ( route au 145 °). Par ailleurs, l’amarrage d’un SNA français à couple d’un LOS ANGELES ne pose pas de problème particulier; la coupée est alors disposée entre le massif et le sas de sauvetage avant.
+Le EMORY S LAND dispose des moyens suivants :
+- quatre bittes d’amarrage situées dans des niches à 2 mètres de la flottaison ; en revanche les pointes dites de ‘’tempête’’ (storm lines) sont amarrées sur le pont du ravitailleur, environ 15 m au dessus de la flottaison,
+- deux défenses immergées (gros cylindres souples d’une hauteur de 4 mètres). Ces défenses, parfaitement dimensionnées pour un SNA sont espacées de 40 mètres et écartent le SNA de 2 mètres du franc-bord du bâtiment ;
+- des aussières de 80mm de diamètre ( 2 pointes tournées au cabestan, 2 pointes en belle, 2 traversiers et 2 gardes doublées et tournées sur les bittes),
+- une coupée en acier qui est placée à l’arrière du panneau TR. C
+L’US NAVY met à la disposition du sous-marin les moyens demandés par le LOGREQ parmi les suivants :        
+- 1 pilote, le “ navigation adviser ” (COMSUBRON 22 ou son chef d’état-major), 
+- 2 pousseurs équivalent à nos 800 CV ( aspect extérieur proche d’un LCM) pour le retournement du SNA avant d’accoster
+- 1 vedette rapide (HP 1 pouvant servir à éloigner l’antenne lors de sa mise à l’eau
+- 1 remorqueur équivalent à nos 1000CV ( du type SCB 147 )qui accompagne le SNA durant son trajet dans le chenal d’accès au port militaire de DI STEPHANO. 
+Octobre 1999 : le pilote américain était le CEM du COMSUBRON . Aucun moyen italien n’a été mis à la disposition de la “ PERLE ”. Le remorqueur a accompagné la “ PERLE ” durant son trajet dans le chenal d’accès au port militaire de DI STEPHANO et assuré la police du plan d’eau. La présentation s’est faite au 325° en visant le milieu du bâtiment américain. : l’accostage s’est effectué par un vent d’ouest de force 7/8. La manœuvre de retournement s’est faite à l’aide des deux pousseurs sous les ordres du CEM de COMSUBRON 22. Ce dernier, également en liaison avec les chefs de plage sur le bâtiment américain, a passé très tôt deux pointes qui ont été virées aux cabestans. Ceci a permis de positionner rapidement le SNA à couple ( le massif entre les deux défenses cylindriques immergeables). Toutefois, il a été nécessaire de battre AR pour faire culer le SNA de 3 mètres et pour soulager les efforts de la pointe AR. Les aussières ont été passées au fusil lance-amarre par les Américains. Les pointes ont été tournées aux cabestans; les traversiers, gardes et pointes en belle sur les bittes . 
+La coupée a été mise en place par une grue de l’EMORY S LAND qui a dérapé à deux reprises en raison de conditions météorologiques mauvaises ( vent d’ouest - force 7/8 ).
+L’appareillage s’est fait en s’écartant à l’aide des deux pousseurs. Puis, le pousseur sur l’avant a permis de venir plus facilement en route au 145°. Les deux pousseurs ont été largués très tôt et le pilote a été débarqué en baie de STEPHANO. Le remorqueur a accompagné le SNA jusqu’au point de prise de pilote à l’est de l’île de CAPRERA.
+Selon l’US NAVY, la présence d’un patrouilleur de la GUARDIA COSTERA n’est pas garantie, de même que la prise de liaison avec ce patrouilleur est aléatoire ( en août 98, présence du patrouilleur à l’appareillage uniquement).
+Le soutien fourni par le SUBMARINE SQUADRON 22 est excellent ;un officier de liaison est désigné par COMSUBRON 22.
+Manœuvre d’antenne linéaire remorquée (ALR)
+Les manœuvres de relevage et de mise à l’eau de l’antenne linéaire remorquée être effectuées dans le Sud-Sud Ouest de l’îlot MONCACI dans la zone suivante :
+- 270 sur pylône de CAPRERA
+- 270 sur la balise de îlot PECORA
+- 180 sur bunker de îlot CAPPUCINI
+- 170 sur le bord ouest de îlot CAPPUCINI
+Cet emplacement, idéal par beau temps ou par vent d’ouest modéré, offre un espace suffisamment large pour la manœuvre et un fond de sable de 65m. Cependant, pendant les mois d’été les mouvements doivent être effectués tôt en matinée (avant 09h00) ou tard le soir (après 20h00) afin de se prémunir de la présence d’une multitude d’embarcations de plaisance rapides.
+Deux autres emplacements semblent également possibles (SW de PUNTA ROSSA par vent d’est ou rade SAN STEFANO par vent fort, avec l’aide d’un remorqueur pour se maintenir en place). Attention cependant au trafic estival de petites embarcations qui y est encore plus important.
+Services proposés - soutien logistique :
+Le soutien fourni par le SUBMARINE SQUADRON 22 est excellent ;
+un officier de liaison est désigné par COMSUBRON 22.
+- courant alternatif :deux lignes de 800 a (pas de possibilité de contrôle de l’isolement par le bord)
+- eau douce potable (isoler tout de même les caisses EJ, car l’eau peut être déclarée non potable avec un faible préavis).les manches fournies sont dotées d’un pas anglais :les services techniques du SIMON LAKE ont fabriqué une manche adaptable à l’aide d’un raccord GUILLEMIN fourni par le bord
+Octobre 1999 : une manche d’eau douce potable a été passée, mais n’a pas été utilisée. Une manche à incendie a été également passée.
+- un système d’assèchement des caisses à eaux usées,
+- deux lignes téléphoniques (les fréquences vocales utilisées pour la numérotation téléphonique par le EMORY S LAND peuvent être différentes ; dans ce cas ,le EMORY S LAND prête des combinés ad hoc.
+- vente (dollars ou lires) de vivres frais et de pain
+- rejet des eaux usées : le EMORY S LAND dispose d’une pompe pneumatique ainsi que des raccords permettant d’assécher les caisses FA vers ses caisses à eaux usées.
+- buanderie : le EMORY S LAND assure un lavage quotidien (dépose à 08h30, récupération à 14h00)
+- eau à caractère nucléaire : la demande doit être effectuée avec un préavis d’une heure.
+NOTA:
+En janvier 1998, la marine italienne n'a pas autorisé le RUBIS à sasser ses poulaines ni assécher ses caisses FA. Des sanitaires ont été mis à la disposition de l'équipage à bord du EMORY S LAND.
+
+3.8. Escales de TCD/BPC
+Pas d’information
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le commandant de la Marine en Sardaigne est un amiral de division (MARISARDEGNA) ; L’amirauté se situant  Place Umberto 1er à La Maddalena.
+
+4.2. Circulation du personnel
+Pas de limitation.
+
+4.3. Horaire des permissionnaires
+Pas d’information.
+
+4.4. Tenue des permissionnaires
+Octobre 1999 - Tenue civile
+
+4.5. Patrouilles - Lieux interdits
+Le service de rondes est limité aux heures de permission des équipages. Ce service est obligatoire lorsque le nombre prévu de permissionnaires est important.
+Dans les autres cas, ce service est cependant conseillé. La patrouille de ronde doit être composée d’un officier marinier et d’au moins deux hommes accompagnés d’un militaire italien; les modalités d’exécution (lieu de permanence, itinéraire... ) sont définies en accord avec MARISARDEGNA.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Pas d’information.
+
+4.9. Autorisations diverses
+Pas d’information.
+
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Pas d’agent consulaire  français à La Maddalena. Quand l’agent consulaire ne se déplace pas, le consul général de France à Rome est le seul interlocuteur valable.
+- Attaché naval à Rome :
+Standard : tel 39 66 87 16 23
+Fax : 39 66 87 15 43
+- Consul de France (H) à Cagliari :
+M. Andréa DOR
+Dotor Andréa Tore (1999)
+Piazza Daffenu
+9,Cagliari
+tel : (070) 664 272 ou (070) 657 697
+- Agent consulaire à Sassari, mais, trop âgé, il n’est d’aucun secours.
+- Janvier 1998 - En l’absence de tout consul, un civil italien, monsieur Rolando S. SHAMA, traducteur officiel auprès de l’US Navy, a proposé ses services en cas de problème à résoudre.
+Ses coordonnées sont les suivantes :
+Rolando S. Shamà 
+Ufficio Legale U.S. Navy
+Via Principe Amedeo 17
+07024 La Maddalena
+tel. 0789 79 82 80
+fax (00 39) 0789 79 83 00
+b) Militaire.
+Attaché naval : 0039 06 684 032 24
+c) Personalités francaises diverses / sociétés francaises.
+Pas d’information.
+
+5.2. Autorités locales
+- La plus haute autorité est l’Amiral , commandant la Marine en Sardaigne (MARISARDEGNA).
+- Autorités civiles : le maire
+
+5.3. Visites
+Visite à MARISARDEGNA qui restitue la visite (ou son représentant).
+Octobre 1999 - Visite à COMSUBRON et au CEM de MARISARDEGNA. Déjeuner à bord pour le CEM de MARISARDEGNA, le CDT et le CEM de COMSUBRON, le CDT de l’USS EMORY S LAND et le CDT de l’école des officiers mariniers italiens.
+
+5.4. Presse et information
+Pas d’information.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’euro.
+
+6.2. Postes – Courrier
+Le bureau de poste de La Maddalena se trouve dans le centre, sur le front de mer (2 levées par jour). Les timbres pour la France  sont également vendus dans les bureaux de tabac. L’obtention de toute desserte postale est à demander directement à l’amirauté.
+
+6.3. Téléphone
+Le téléphone est installé par les soins de la Marine Militaire qui relie le bâtiment au standard Marine. On trouve une dizaine de cabines téléphoniques devant la poste. Les cartes téléphoniques sont en vente dans les bureaux de tabac. Pour les personnes disposant d’une carte FRANCE TELECOM, utiliser les cabines à pièces (pièce rendue en fin de communication) en composant le 172 00 33 puis le numéro de la carte.
+Octobre 1999 - Deux lignes internationales ont été fournies et ont bien fonctionné.
+* Pour appeler le bord : 
+- Depuis l’Italie : 0 789 798 446 puis demander le transfert au n° de poste attribué (extension) 7710
+- Depuis la France : 00 39 puis numéros identiques à ceux faits en Italie.
+* Pour appeler du bord : 
+- 115 pour sortir du EMORY S LAND et accéder au standard de la marine italienne (standard automatique)
+puis
+- 99 pour sortir du réseau de la marine italienne et accéder au standard civil de LA MADDALENA (standard automatique)
+puis
+- vers la France, en officiel : 00 33 puis le n° neuf chiffres (sans le zéro)
+- vers la France, carte France Télécoms : 172 00 33 puis standard vocal automatique de FT
+- vers l’Italie : le n° directement
+* Numéros de téléphones utiles :
+- TAXI : ‘ 0347 ’ 847 3353 – 847 3354 - 765 6170 - 791 2610
+- Urgence médicale du EMORY S LAND
+Médecin       : 798 481
+Clinique       : 798 276
+- COMSUBRON 22 : 798 502 ou 798 503
+- Postes internes du  EMORY S LAND :        
+CDT                     : 050
+CSD                     : 052
+OSEM                  : 003
+Médecin chef         : 012
+OG CSS 22          : 424
+
+6.4. Transports locaux
+La Marine italienne s’occupe en général des transports entre La Maddalena et l’île de Caprera (Club Med). Le cas échéant un car marine est mis à la disposition de l’équipage le matin pour assurer le transport  du personnel de garde à bord.
+Des ferries relient l’île de La Maddalena à la Sardaigne (port de Palau). Départ environ toutes les 45 mn.
+Liaisons régulières par bus entre Palau et Olbia (aéroport, ferries italiens).
+Pour obtenir un taxi, s’adresser au bar FABRIS, ou s’adresser à :
+Taxie Minibus di Acciaro Franco
+CELL. 0347/3568745
+CELL. 0347/3669167
+TEL. 0789/722080
+LA MADDALENA (SS)
+Locations : 
+- pas de locations de voitures à la MADDALENA, il faut se rendre à PALAU en ferry       (toutes les 15 minutes en été)
+- de nombreux loueurs proposent des deux-roues sur le port de la MADDALENA. 
+RAVITAILLEMENT
+
+7.1. Combustible
+La fourniture de combustibles et de lubrifiants peut être faite à titre onéreux , selon disponibilité et après avoir reçu l’accord des autorités centrales de Rome. La livraison sera effectuée contre signature de formules par l’officier qualifié du navire ravitaillé.
+
+7.2. Eau
+L’eau est non potable
+
+7.3. Electricité
+Pas d’information
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Pas de shipchandler.
+
+7.5. Fournitures diverses
+Il faut aller chercher le pain en ville.
+
+REPARATIONS
+Après avoir obtenu l’accord des autorités centrales, l’arsenal militaire peut effectuer, à titre onéreux, des petits travaux de réparations.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+L’eau de l’île de La Maddalena est non potable.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+L’USS EMORY S LAND dispose de trois médecins et de trois dentistes et COMSUBRON 22 dispose d’un médecin.
+N° pour urgence médicale :         
+USS EMORY S LAND    :798 481
+NAVAL SUPPORT ACTIVITY/ BRANCH MEDICAL CLINIC 
+via Amadeo                     :798 276 ou 798 277
+numéros à faire depuis un téléphone italien local
+Hôpital civil : ‘’unita locale sanitaria’’ , via Fratelli
+
+9.4. Hôpitaux et formalités d'admission
+Pas d’information.
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Tous les sports au Club Méditerranée.
+Préférer les plages du nord ou de l’est de l’île de La Maddalena aux plages du sud, peu sûres pour la baignade et plus polluées car fréquentées par des jets-ski et embarcations en tout genre.
+Plages : 
+- au nord, plages de sables très fréquentées, la plus connue étant BAIA TRINITA
+- à l’est, la plage d’IL SPALMATTORE est conseillée
+- CAPRERA offre de multiples petites plages ou criques peu fréquentées, 
+- enfin le CLUB MED, situé sur CAPRERA, d’un accès difficile (fitrages aléatoires) n’offre pas de prestations exceptionnelles.
+Il est possible de pratiquer le ski nautique sur le plan d’eau qui sépare CAPRERA de la MADDALENA 
+Le BARABO CLUB, sur la route menant à CAPRERA, propose des promenades à cheval autour de l’île,
+enfin de nombreuses échoppes proposent sur le port des tours des plages sur des vedettes accueillant de 50 à 100 personnes .
+
+10.2. Clubs officiers - Foyers du marin
+Sis Amiriglio Mirabello, il est ouvert aux officiers des unités françaises.
+Le cercle dispose d’une salle de lecture, d’un bar, d’une salle de jeux, d’une salle de T.V. et de 2 tennis.
+Il existe aussi un cercle des officiers mariniers et un foyer de quartiers-maîtres et marins.
+A l’ouest de la ville se trouve le complexe du PARADISO ,sorte de foyer du marin américain géré par le ‘’MORALE ,WELFARE & RECREATION’’. On y trouve de nombreux équipements sportifs, une piscine et une salle de cinéma (film américains en VO très récents).
+MWR  :                 
+PSC 816,BOX 1795
+FPO AE 0912-0051
+LA MADDALENA ,ITALY
+TEL : (00 39) (789) 798 187 / Fax (00 39) (789) 798 288
+- Les horaires des navettes militaires entre La Maddalena (quai dénommé ‘’fleet landing’’), Palau et la base OTAN sont fournis à l’arrivée pour un bâtiment soutenu par COMSUBRON 22 : un bateau environ toutes les heures en semaine ; premier départ de La Maddalena à 5h45.
+- Un bus américain fait la navette entre ‘’fleet landing’’ ,le centre ville et le PARADISO environ toutes les heures.
+
+10.3. Excursions
+Grâce aux navettes fréquentes entre La Maddalena et Palau, de très belles excursions en Sardaigne sont possibles. La Costa Smeralda en particulier est très proche.
+Syndicat d’initiative : Via XX Settembre - Ufficio "pro locco".
+
+10.4. Spectacles
+* Bars/discothèques :
+- ROLLING ROCK CAFE, en face du port de plaisance
+- PENNY DROPS (IRISH PUB), place SANTA MARIA MADDALENA
+- IL SPALMATTORE à 2km du centre sur la côte est, propose de multiples activités, de la plage à la discothèque
+- IL CORMORANO, après IL SPALMATTORE sur la même route, n’est animé que le week-end.
+
+10.5. Hôtels Restaurants
+*Hôtels :
+- Hôtel Garibaldi : hôtel confortable, très calme et central. Idéal en hiver.
+- Hôtel Villa Marina (standing d’un très bon deux étoiles français, bon rapport qualité/prix, accueil sympathique), via Magnaghi, tel (0039) (789) 738 340
+- Hôtel Gabiano, via J.Cesare, tel (0039) (789) 722 507; demander M.Alberto Froio, très serviable, parlant français couramment;
+- Hôtel Excelsior, via Amendola, tel (0039) (789) 737 020
+- Hôtel Marilongo : hôtel estival très confortable avec piscine, mais un peu en dehors de la ville.
+- Hôtel MIRA LONGA , strada panoramica via Don Vico ( 30mn à pied du centre ville), tel (0039) 0789 7 22563/64/65 - Fax 0789 7 22 404 – E.mail@calalonga.it :piscine et prix intéressants selon saison.
+- Hôtel CALALUNGA, seul 4* de l’île. Il est confortable et dispose d’un site superbe dans le nord de l’île.
+*Restaurants :
+- La GROTTA, dans le centre, offre des spécialités de poisson et un accueil chaleureux, tarifs assez élevés,
+-  EL GALLEONE, également dans le centre, propose des spécialités de poisson de qualité, pour un prix plus abordable
+- POLDO, également dans le centre, est un “ fast-food ” à l’italienne où il est possible de manger à toute heure,
+- MISTRAL PUB, situé sur la côte ouest est comparable à nos “ BUFFALO GRILL ”
+- la Mangana,
+- Pizzeria Caprera, dans une petite rue proche de l’église Santa Maria Maddalena : bonne table et accueil agréable
+- pizzeria Vera Napoli, à droite de l’Amirauté
+- Ristorante Pizzeria SOTTOVENTO Via Independenza, 1, La Maddalena. A dix minutes à pieds en longeant le bord de mer vers l’est depuis l’embarcadère.  Prix raisonnables, nourriture dequalité et en quantité satisfaisante.
+- Ristorante La ROCCA : restaurant très convoité par les américains - cadre agréable - cuisine convenable- attention aux prix ...
+A noter que la plupart des restaurants-pizzeria ne servent pas de pizzas pour le déjeuner.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+Eglise catholique de SANTA MARIA MADDALENA : messes en semaine, tous les jours à 07h15 et 19h00 ; messes dimanche et fêtes : 07h30, 08h30, 09h30, 11h00 et 19h00 en été, 08h30, 11h00 et 19h00 en hiver.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

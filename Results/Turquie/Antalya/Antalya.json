@@ -1,0 +1,420 @@
+{
+  "port": {
+    "nom": "antalya",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.8869,
+    "lon": 30.7081
+  },
+  "quais": [
+    {
+      "nom": "Quai n° 1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 2",
+      "axe": "",
+      "type": "plein",
+      "longueur": "80",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 3",
+      "axe": "",
+      "type": "plein",
+      "longueur": "82",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 4",
+      "axe": "",
+      "type": "plein",
+      "longueur": "35",
+      "hauteur": "1",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 5",
+      "axe": "",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 6",
+      "axe": "",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 7",
+      "axe": "",
+      "type": "plein",
+      "longueur": "170",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 8",
+      "axe": "",
+      "type": "plein",
+      "longueur": "170",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 9",
+      "axe": "302",
+      "type": "plein",
+      "longueur": "130",
+      "hauteur": "",
+      "bollards": "4",
+      "defenses": "pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 10",
+      "axe": "301",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "3",
+      "defenses": "pneus",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LORRAINE",
+      "Novembre 2024"
+    ],
+    [
+      "AUVERGNE",
+      "Mai 2022"
+    ],
+    [
+      "LANGUEDOC",
+      "Janvier 2019"
+    ],
+    [
+      "LV LAVALLEE",
+      "Juillet 2013"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Septembre 2012"
+    ],
+    [
+      "LA MOTTE-PICQUET",
+      "Mai 2006"
+    ],
+    [
+      "CDT DUCUING",
+      "Novembre 2005"
+    ],
+    [
+      "DUPLEIX",
+      "Septembre 2005"
+    ]
+  ],
+  "photos": [
+    "photos/acces-portuaire-antalya-etat-degrade.jpeg",
+    "photos/amarrage-quai-port-antalya.jpeg",
+    "photos/amers-quai-port-auvergne-mai-2022.jpeg",
+    "photos/barrage-flottant-installation-port-auvergne.jpeg",
+    "photos/barrage-flottant-mise-place-port-auvergne.jpeg",
+    "photos/barriere-rocheuse-port-antalya-bateau.jpeg",
+    "photos/bateau-garde-cote-sahil-guvenlik-antalya.jpeg",
+    "photos/bateau-pilotage-port-antalya-navigation.jpeg",
+    "photos/bateau-pilote-port-antalya-navigation.jpeg",
+    "photos/bateaux-sauvetage-fremm-au-large.jpeg",
+    "photos/bateaux-sauvetage-gardes-cotes-antalya.jpeg",
+    "photos/batiment-fremm-auvergne-amarrage-mai2022.jpeg",
+    "photos/bouee-amarrage-quai-port-antalya.jpeg",
+    "photos/carte-maritime-zones-port-antalyahamacage.jpeg",
+    "photos/carte-maritime-zones-port-antalyahamayip.jpeg",
+    "photos/carte-nautique-port-antalya-details.png",
+    "photos/carte-port-antalya-avec-amers-2.jpeg",
+    "photos/carte-port-antalya-avec-amers.jpeg",
+    "photos/carte-port-antalya-et-amers.jpeg",
+    "photos/carte-port-antalya-points-reperes.jpeg",
+    "photos/casque-camera-surveillance-port-novembre.jpeg",
+    "photos/coque-navire-maintenance-port-auvergne.jpeg",
+    "photos/coque-navire-quai-fremm-auvergne-mai.jpeg",
+    "photos/corde-amarrage-navire-port-antalya.jpeg",
+    "photos/dommages-passerelle-port-antalya.jpeg",
+    "photos/fenders-jetee-port-auvergne-mai-2022.jpeg",
+    "photos/formation-securite-maritime-lorraine.jpeg",
+    "photos/fregate-amarree-quai-lorraine-novembre-2024.jpeg",
+    "photos/fremm-lorraine-port-antalya-novembre-2024.jpeg",
+    "photos/gros-plan-amarrage-bateau-antalya.jpeg",
+    "photos/montagne-arriere-plan-port-antalya.jpeg",
+    "photos/navire-fremm-auvergne-amarrage-port.jpeg",
+    "photos/navires-militaires-a-quai-antalya.png",
+    "photos/navires-militaires-quai-entretien-port-antalya.jpeg",
+    "photos/panorama-cotier-port-antalya.jpeg",
+    "photos/patrouille-garde-cote-turquie-antalya.jpeg",
+    "photos/paysage-port-antalya-montagnes.jpeg",
+    "photos/plan-amarrage-lorraine-nov2024.jpeg",
+    "photos/plan-amarrage-passager-port-antalya.jpeg",
+    "photos/plan-amarrage-port-antalya-amers-jetees.png",
+    "photos/plan-amarrage-port-antalya-amers.jpeg",
+    "photos/plan-detaille-port-antalya-amers.png",
+    "photos/port-antalya-vue-jetee-montagne.jpeg",
+    "photos/port-antalya-vue-montagne-marina.jpeg",
+    "photos/remorqueur-port-auvergne-mai-2022-2.jpeg",
+    "photos/remorqueur-port-auvergne-mai-2022.jpeg",
+    "photos/remorqueurs-port-antalya-novembre-2024.jpeg",
+    "photos/schema-amarrage-bouees-languedoc-fremm.jpeg",
+    "photos/schema-amarrage-fremm-languedoc.jpeg",
+    "photos/vue-port-antalya-carte-et-photos-amers.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8869, 30.7081",
+    "port_apercu": "Antalya, située au fond d'un golfe dominé par la chaîne du Taurus, est une ville turque en pleine croissance démographique et touristique. Le port, situé à 9 km à l'ouest de la ville, est un point de départ idéal pour des excursions vers des sites antiques remarquables. Il accueille régulièrement des bâtiments de la 6ème Flotte américaine et est l'une des trois escales possibles en Turquie pour les bâtiments de la Marine Nationale.",
+    "att_carac": "Le port est protégé par deux jetées brise-lames et est profond et clair de dangers. L'atterrissage radar est aisé, mais l'atterrissage optique est plus difficile en raison du peu d'amers remarquables. Les courants portent généralement à l'Ouest et sont irréguliers près de Taslik Burnu.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Veille radio assurée par le port de commerce"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Fréquence de travail avec le pilote"
+      ],
+      [
+        "8",
+        "156.4 MHz",
+        "Contact avec les garde-côtes"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 puis canal de travail 12",
+    "ep_pilotage_obs": "Les pilotes sont généralement compétents et coopératifs, mais leur pratique de l'anglais peut être aléatoire. Ils donnent des indications sans intervenir par eux-mêmes.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs peuvent être utilisés en fléchards ou en pousseurs-tireurs. Ils sont généralement bien employés par le pilote, mais peuvent manœuvrer mal et vouloir une remorque longue.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le ravitaillement en gazole se fait par camions. Il peut être retardé par des contrôles douaniers et des problèmes d'organisation des pompistes.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Branchement en eau douce sur le quai. La qualité de l'eau est bactériologiquement satisfaisante, mais ne répond pas toujours aux critères EDCH.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Pompiers : 110, Service des ambulances : 112",
+    "med_hopitaux": "Hôpital public Olympos Hastanesi, Hôpital public Eğitim ve Araştirma Hastanesi, Hôpital privé Medical Park Hastanesi",
+    "telephones": [
+      [
+        "ANTALYA DENIZ KOMUTANI - ANTALYA LIMANI",
+        "248.14.86, 248.14.50, 248.14.51",
+        "Autorité portuaire militaire"
+      ],
+      [
+        "Pompiers",
+        "110",
+        "Service des urgences"
+      ],
+      [
+        "Service des ambulances",
+        "112",
+        "Service des urgences"
+      ],
+      [
+        "Police - Urgences",
+        "241 16 01 et 155",
+        "Service des urgences"
+      ],
+      [
+        "Commissariat central",
+        "345 41 03",
+        "Police"
+      ],
+      [
+        "Permanence de surveillance en ville",
+        "345 41 10",
+        "Police"
+      ],
+      [
+        "Directeur de la police",
+        "345 41 00/01",
+        "Police"
+      ],
+      [
+        "Directeur de la police municipale",
+        "241 19 41",
+        "Police"
+      ],
+      [
+        "Standard police militaire (AZIZ)",
+        "243 11 37",
+        "Police militaire"
+      ],
+      [
+        "Gouverneur de la province d'Antalya",
+        "0 242 243 18 80 / 83",
+        "Autorité locale"
+      ],
+      [
+        "Vice gouverneur",
+        "259 13 75 (direct) central : 259 13 76",
+        "Autorité locale"
+      ],
+      [
+        "Maire d’Antalya",
+        "241 22 81 ou 241 28 66",
+        "Autorité locale"
+      ],
+      [
+        "Commandant de la garnison d’Antalya",
+        "321.53.55 - domicile : 321.53.56",
+        "Autorité militaire"
+      ],
+      [
+        "Commandant de la base navale d’Antalya",
+        "",
+        "Autorité militaire"
+      ],
+      [
+        "Commandant du régiment de gendarmerie",
+        "345.61.41 - domicile : 345.61.43",
+        "Autorité militaire"
+      ],
+      [
+        "Directeur du tourisme",
+        "242.18.33",
+        "Autorité locale"
+      ],
+      [
+        "Bureau de police (tourisme)",
+        "242.10.61",
+        "Autorité locale"
+      ],
+      [
+        "Ambassadeur de France",
+        "",
+        "Représentation française"
+      ],
+      [
+        "Consul honoraire",
+        "532 414 74 50",
+        "Représentation française"
+      ],
+      [
+        "Premier conseiller",
+        "",
+        "Représentation française"
+      ],
+      [
+        "Chancellerie diplomatique",
+        "312.455.45.45",
+        "Représentation française"
+      ],
+      [
+        "Attaché de défense",
+        "00 90 312 455 46 20",
+        "Représentation militaire française"
+      ],
+      [
+        "OLIMPOS Hospital",
+        "+90 242 228 0909",
+        "Hôpital privé"
+      ],
+      [
+        "HIPEROX (caisson hyperbare)",
+        "+90 242 322 0099",
+        "Centre spécialisé privé de médecine hyperbare"
+      ]
+    ],
+    "cp_autorites": "L'autorité portuaire militaire est le commandant du centre d’entraînement des COASTS GUARDS de la marine turque qui assure également la fonction de COMAR ANTALYA.",
+    "cp_circulation": "Un factionnaire à la barrière de sécurité permet le libre passage du personnel à toute heure de la journée. Des navettes entre le port et le centre-ville ont été mises en place pour les permissionnaires.",
+    "cp_locales": "Le Port d’Antalya et sa région sont très touristiques et très sûrs. Ils n’appellent aucune consigne et précautions particulière.",
+    "cp_incendie": "Le bâtiment est responsable de la veille incendie. Si les possibilités de lutte propres du bâtiment lors d'un éventuel sinistre sont insuffisantes, un concours peut être demandé à COMAR ANTALYA qui diligente l'arrivée des pompiers municipaux.",
+    "cp_douane": "Aucun contrôle douanier n'est effectué dans l'enceinte du port militaire. Par contre, les douanes exercent un contrôle poussé des camions de ravitaillement gazole, ce qui génère des retards.",
+    "cp_autorisations": "Demande de plongée soumise à l’accord des autorités turques. Présence de plongeurs turcs exigée.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.844,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[5].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.4)"
+      }
+    ]
+  }
+}

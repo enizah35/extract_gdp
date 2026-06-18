@@ -1,0 +1,643 @@
+### SOURCE: guide du port Almeria.doc
+
+Guide particulier du port d’ ALMERIA
+(Espagne)
+
+Edition : 1990 
+                                     
+Dernière correction :                           
+Octobre 2018                                                          
+                                                               
+                                                                                                                                         
+Derniers Bâtiments ayant fait escale dans ce port
+BOUGAINVILLE:                                              Juin 2001
+ETOILE - BELLE POULE :                         Octobre 2001
+BUFFLE :                                                            Juin 2003
+DE GRASSE :                                                     Mai 2006
+BISON :					      Juin 2007
+ACHERON :                                             Novembre 2007
+ACHERON :                                             Novembre 2008
+GREBE :				     Mars 2009
+ARAGO :				Octobre 2009
+THETIS :			          Septembre 2010
+L’ADROIT			          Septembre 2013
+MALABAR		                       Septembre 2014
+CDT BOUAN                                            Octobre 2018
+
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Almeria et son site :
+Almeria est une province andalouse, située au Sud-Est de l'Espagne. Elle s'étend sur 8774 km² et sa population dépasse 425 000 habitants.
+La côte d'Almeria découverte et fréquentée depuis peu par les touristes offre aujourd'hui un véritable paradis écologique sur le littoral méditerranéen. Les vergers et les potagers offrent la richesse et la finesse de leurs produits, les raisins des hautes treilles, les orangers touffus. On pratique actuellement une nouvelle agriculture sur les terrains sableux couverts de bâches en plastiques où l'on cultive des primeurs, des fruits tropicaux hors saison et des fleurs de tous temps.
+Les montagnes arides et les terres dénudées, qui cachèrent autrefois l'argent, le plomb et l'or, livrent aujourd'hui de la fluorine, de la bentonite et depuis toujours du marbre, du fer et du sel.
+Les cameramen ont trouvé dans son site, un filon pour leurs caméras. Ils y ont tourné des films d'une qualité telle que celle de "Lawrence d'Arabie", "Patton", "les Centurions" et des douzaines de productions du Far West. Des villages et des forts de ce faux "ouest lointain" sont encore debout dans les plaines de Tabernan.
+
+Les astronomes hispano-allemands ont eu l'idée d'installer l'un des plus puissants observatoires d'Europe sur le mont Calar Alto (2168 m) à la position 37°13'N et OO2°22'W. Les coupoles qui contiennent les télescopes sont nettement visibles dans le lointain.
+Deux projets pour utiliser l'énergie solaire ont vu le jour dans les parages de "Los Retamares", l'un national, d'une centrale électrique solaire, dont la puissance nominale est de 1 000 KW et un autre international, avec participation espagnole, de deux centrales de 500 KW chacun.
+La ville d'Alméria
+Au commencement de l'histoire de l'Espagne, Almeria est la porte d'entrée des civilisations phéniciennes et carthaginoises. Par la suite, Almeria acquiert toute sa splendeur sous la domination musulmane.
+La ville compte plus  de 139 000 habitants. Contemplée depuis l'Alcazaba toute proche. C'est une ville orientale dont le dédale de ses rues tortueuses échappe au soleil, avec ses maisons blanches couvertes de terrasses.
+Les fleurs poussent partout sans effort tandis que les orangers et les palmiers encadrent opportunément le charme de son ensemble urbain. La ville ancienne déborde en quartiers neufs et elle prend un aspect inédit de cité moderne et résidentielle aux larges avenues et aux vastes jardins.
+Le centre vital de la ville commence à la porte Purchera et descend vers la mer par l'avenue d'Almeria voie importante où se manifeste la vie citadine: les commerces, les édifices publics et les cafés qui installent leurs terrasses tout le long des larges trottoirs. C'est une ville tranquille où la paix andalouse s'extériorise sur toutes les places et dans toutes les ruelles étroites.
+L'Alcazaba domine la ville, c'est sans doute, le monument le plus important d'Almeria. Outre l'intérêt et la beauté de son architecture, l'Alcazaba offre des points de vue incomparables sur la mer. Les Phéniciens y construisirent d'abord un fortin que les Arabes convertirent, plus tard, en une splendide forteresse, celle-ci occupe une surface de 43 500 m² pour une circonférence de 430 m et une largeur de 83 m. Elle a été construite à l'époque du Calife Abderraman III de Cordoue et c'est le puissant Almanzor qui l'a agrandie.
+La tour de la cloche, appelée aussi tour de la Vela, que Charles III fit construire pour avertir la population en cas de danger, est située à l'intérieur de l'Alcazaba.
+La cathédrale fut bâtie en 1524, pour remplacer l'ancienne mosquée. Des raids incessants de pirates barbaresques imposèrent la construction d'un bâtiment fortifié, nécessité rare à une telle époque. En dépit de son caractère militaire la cathédrale possède deux portails aux lignes étudiées. L'intérieur, spacieux et homogène (s'adresser au sacristain pour l'illumination) le maître-autel et les chaires en marqueterie de marbre et de jaspe sont du 18ème siècle. Les stalles datent de 1560, la cloison de jaspe ou "Krascoro" avec trois statues d'albâtre est encore du 18ème siècle. La chapelle axiale contient l'effigie couchée de l'évêque qui bâtit la cathédrale.
+2. ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 1
+Livre des Feux LB
+Radiosignaux 92.1 – 93 – 96.1
+Cartes françaises : 6569.- 7504 - 7672
+
+2.2. Caractéristiques particulières
+Amers remarquables : de la pointe de la Gata à Almeria
+- Salines de C. de Gata : tour blanche ressemblant à un clocher, située à coté de bâtisses blanches très remarquables.
+- avant le port, deux cheminées de la centrale thermique visible de loin.
+- château d'eau angle Nord-Ouest du port à côté de la maison des pilotes.
+- deux jetées désaffectées situées à 120m et 600m au Sud-est de la Dique de Levante, Cargadero 1° et Cargadero 2°, étant respectivement une rampe métallique pour train servant à l’embarquement de minerais et un quai pétrolier.
+Le Muelle de Poniente porte un feu d'angle à son extrémité Sud-est (36°49,2N - 002°28,23W).
+- zone draguée de 12m à 10,50m le long de ce quai sur une largeur de 100m environ.
+- extrémité de la digue Ouest, une tourelle octogonale blanche avec le haut rouge, de 12m de hauteur, est facilement repérable de loin.
+- La tour de contrôle de trafic (extrémité du MUELLE DE LEVANTE) est un amer visible de très loin.
+- Castillo de San Telmo : un ancien fort, situé à l’Ouest du port et équipé d’un feu d’une portée de 15Nq.
+
+Octobre 2018  - Commandant Bouan :
+L’atterrissage ne présente aucune difficulté particulière et peut se faire à partir de 12Nq. Ce dernier s’effectue en venant du sud ou de l’est sur le phare de Capo de Gata qui marque l’entrée du golfe d’Almería puis sur Punta del Rio une fois dans le golfe. La côte est également bien dessinée et offre de très bonnes distances radar. 
+
+La route d’entrée dans le golfe se fait en relèvement constant au 321° sur le phare de Castillo de San Telmo situé à côté du pont autoroute (36°49,7’N-002°29,51’W). Ensuite la route au 354° s’effectue sur la marque latérale tribord (36°49,67’N-002°27,61’W) représentant l’entrée du port. Une giration sur la gauche pour venir au 297° en relèvement constant sur le bord du quai Muelle de Poniente (36°49,83’N-002°28,29’W) permet de rentrer dans le port. 
+
+ La tour de contrôle de trafic/pilotage et le feu rouge de l’entrée du port sont également bien visibles et forment de très bons amers. La partie Est de la ville ne comporte quasiment aucuns amers.
+Les amers remarquables sont les suivants : 
+
+Phare de Castillo de San Telmo - relèvement constant au 321°
+
+
+Marque latérale tribord - relèvement constant au 354° (36°49,67’N-002°27,61’W)
+
+
+Bord du quai « Muelle de Poniente » - relèvement constant au 297° (36°49,83’N-002°28,29’W)
+
+
+Entrée du port 
+
+
+Phare blanc – Entrée du port (36°49,55’N-002°27,84’W)
+
+
+Tour de contrôle de trafic  « Muelle de Levante » (36°49,85’N-002°27,99’W)
+
+
+Cardinale ouest (36°49,1’N-002°26,6’W)
+
+
+Cheminée et antenne (36°50,3’N-002°28,7’W)
+
+
+Château d’eau (36°50,23’N-002°28,53’W)
+
+Château de la ville - Alcazaba
+
+
+2.3. Mouillages extérieurs
+Zone de mouillage au sud de la jetée Ouest, par fond de 16 à 20m (fonds de sable).
+Zone de mouillage interdite à l'Est du port, vers la cheminée de la centrale, en raison de la présence d'un câble sous-marin.
+Juin 2007 : le Bison a pris un mouillage d’attente dans le 225 du feu rouge de la grande jetée pour 1000 yards. Fond de sable de bonne tenue, profondeur 27m.
+Septembre 2014 : le Malabar a pris un mouillage pendant 24h dans le 225° du feu rouge de l’extrémité de la digue Ouest pour 1400 yards. Fond de sable de bonne tenue, profondeur 30m. Le point de mouillage est donné, sur demande, par ALMERIA TRAFIC.
+
+2.4. Heure en service
+L'heure en service est l'heure Bravo en été et Alfa en hiver. Le changement d'heure a lieu le dernier dimanche de mars et d'octobre.
+
+2.5. Veille radio
+La station de pilotage veille la VHF canal 16. CABO DE GATA TRAFIC veille le canal 74, de même que le port d’Almeria (ALMERIA TRAFIC). ALMERIA TRAFIC veille également le canal 11 (canal de travail principal). Enfin, les pilotes d’Almeria (ALMERIA PRACTICOS) veillent le canal 12.
+Dans la grande tour de contrôle sur le Muelle de Levante, les personnes de quart assurent la veille VHF en qualité de MRCC, capitainerie (ALMERIA TRAFIC) et surveillance du DST de Cabo de Gata.
+
+Octobre 2018  - Commandant Bouan :
+Contact établi 2h avant l’accostage par VHF 11 indicatif « ALMERIA TRAFICO » pour signaler notre arrivée. Le dernier appel 30 minutes avant sur l’indicatif « ALMERIA PRACTICOS » pour confirmer le pilote a été initié en Espagnol puis en anglais.
+Il a semblé durant l’escale que, si l’on veut une réponse à la VHF (plongée notamment), il faut appeler en Espagnol. Aucune réponse aux appels en langue anglaise. 
+
+2.4. Heure en service
+L'heure en service est l'heure Bravo en été et Alfa en hiver. Le changement d'heure a lieu le dernier dimanche de mars et d'octobre.
+
+2.5. Veille radio
+La station de pilotage veille la VHF chenal 16. Dégagement sur chenal 74 (ALMERIA traffic) ou chenal 12 (Practicos Almeria).
+Dans la grande tour de contrôle sur le Mulle de Levante, les personnes de quart assurent la veille VHF en qualité de MRCC, capitainerie (ALMERIA TRAFIC) et surveillance du DST de Capo de Gata.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut.
+
+3.2. Pilotage
+Pilotage obligatoire. Prendre contact par VHF canal 11 avec ALMERIA TRAFIC deux heures avant l’arrivée au point de prise de pilote ; rappeler 30 min avant ce même point par VHF canal 12 ALMERIA PRACTICOS. La station du pilote se trouve à côté du château d'eau, dans l'angle Nord-Ouest à l'intérieur du port : 617 393 454.
+Par beau temps, le pilote se prend à l'intérieur de la passe. Par vent de secteur SW, il se prend dans le Sud de la digue Ouest. La pilotine est une embarcation à moteur avec le mot PRACTICOS en noir.
+Les deux pilotes du port sont compétents. Si l’un est discret, l’autre au contraire tend à s’exprimer abondamment en toute situation (y compris lorsque la situation appelle au calme et à la concentration). Tous deux ont une maîtrise approximative de l’anglais courant, mais précise de l’anglais technique. Aucun ne parle français même s’ils en comprennent quelques termes.
+La veille de l’appareillage, confirmer à ALMERIA PRACTICOS sur canal 12 l’heure d’appareillage du bâtiment et les moyens souhaités. Rappeler une dernière fois 30 min avant l’appareillage.
+novembre 2007 : l’Acheron a accosté et appareillé du Muelle de Ribera sans pilote. 
+septembre 2014 : le Malabar a accosté au quai RoRo et au Dique de Levante à plusieurs reprises. 
+
+Par beau temps, le pilote se prend à l'intérieur de la passe. Par vent de secteur SW, ils se prend au niveau de la jetée de l'Est. La pilotine est une embarcation à moteur avec la lettre P en noir.
+Les pilotes au nombre de deux sont compétents mais discrets. Ils ont tous une bonne maîtrise de l'anglais et certains parlent français.
+La veille de l’appareillage, confirmer à Almeria Pilot sur 74 l’heure d’appareillage du bâtiment et les moyens souhaités.
+nov 2007 : l’Acheron a accoste et appareille du muelle de ribera sans pilote .une zone de travaux d’agrandissement du muelle de poniente vers le sud-est est en cours , aucune correction a ce jour sur la carte 7504 :puerto de almeria .  
+
+Octobre 2018 : Commandant Bouan
+Le pilote discret n’a apporté aucune plus-value à la manœuvre. Embraqué avec 30 min de retard il ne se fait pas obéir de ses moyens. Le remorqueur pris en flèche avant a tiré sans ordre obligeant le bord à recommencer son approche finale.
+
+3.3. Remorquage
+Des remorqueurs à propulsion classique appartenant à une société privée, la SERTOSA (Services Auxiliaires de Puertos S.A.) sont disponibles sur zone. Ils développent 1100 à 2400 CV. Pour un navire de moins de 10 000 t, un remorqueur suffit. En cas de mauvaises conditions météorologiques, un bâtiment peut demander un ou plusieurs remorqueurs en contactant la station de pilotage sur VHF 16. Si les remorqueurs sont libres, les délais sont très courts 
+Par beau temps, le concours des remorqueurs n'est pas nécessaire. La pilotine passe les aussières sur le quai.
+
+Octobre 2018 : Commandant Bouan Muelle de Levante
+Le remorqueur pris en fléchard à l’accostage a tiré sans ordre lorsque le bord était en présentation finale ce qui a fait tomber le cul. Après avoir dû insister plusieurs fois auprès du pilote (qui transmettait les ordres sans vraiment de conséquence) le bord a du recommencer son approche pour venir s’accoster. 
+Le bord a fourni la remorque, le croc du remorqueur est central, ce qui doit lui permettre d’être efficace rapidement en cas de besoin.
+
+3.4. Conditions d'accostage
+Plan d'eau très dégagé, mais peu abrité des vents de SW.
+
+3.5. Amarrage
+Le port de commerce est protégé par deux jetées :
+- la jetée de l'Ouest, longue de 1 600m, orientée au 120 porte un phare à son extrémité (construction blanche). Un quai le Muelle de Poniente la déborde à 100 m. de son enracinement, il est accostable sur une longueur de 600m pour un tirant d'eau de 12 m à 10,50m. Ce quai est utilisé pour l’embarquement de minerais, la manutention de conteneurs et comme quai pétrolier. Il possède une à plusieurs grues sur roues.
+Une nouvelle digue est en construction à 0,75Nq à l’Ouest du port.
+Le quai de Costa, réaménagé est accostable sur 300 m. à l'Est. Il est protégé efficacement par des défenses disposées tous les 30 mètres.
+Le quai ouest est accostable sur 300 mètres.
+Les aménagements du port d’Almeria sont en partie terminés. Le nouveau quai face à la gare maritime est perpendiculaire au Muelle de Ribera et parallèle au Muelle de Levante. Il est aménagé d’une passerelle d’embarquement pour le transit des passagers. Il peut recevoir de chaque bord les ferries assumant les rotations essentiellement sur l’Afrique du Nord.
+Les défenses, type Gibraltar, existant le long des quais sont trop hautes pour protéger efficacement la coque et les appendices d'un sous-marin.
+
+Les bâtiments de guerre français sont généralement amarrés au Muelle de Levante. Ce quai, d'environ 350 m, se trouve en dehors de l’enceinte du port et est bordé par un parking ; il n’est donc pas aux normes ISPS malgré la présence de barrières permanentes. Ce quai est souvent utilisé par les embarcations de sauvetage de la SASEMAR.
+mai 2006 : Le « De Grasse » était amarré au quai des ferrys (n°3) à l’ouest du Muelle de Levante. Ce nouveau quai, comme celui encore plus à l’ouest, est remarquablement défendu avec espacement des bollards tous les 20m. Il date de 2005 et se situe dans une zone sécurisée très pratique pour le respect des EMT.
+juin 2007 : le Bison était accosté au quai perpendiculaire au Muelle de Levante en son NO. Il s’agit en fait d’un Slipway bien défendu, cela convient parfaitement à un petit bâtiment bas sur l’eau.
+septembre 2014 : le Malabar était accosté au quai RoRo puis au Muelle de Levante, ces deux quais sont très bien défendus par des assemblages de gros pneus (type GIBRALTAR) et possèdent des bollards tout les 20m.
+
+3.6. Equipement des postes d'amarrage
+Moyens de levage :
+Le port possède plusieurs grues polyvalentes sur roues et pouvant se déplacer librement. La grue sur le Muelle de Levante est hors d’usage et sert de monument.
+Défenses Gibraltar tous les 20m au quai sur la jetée Ouest.
+Le quai Muelle de Ribera est protégé par des défenses type Gibraltar tous les 30m. Il est équipé de bollards tous les 30m. Une vaste zone de parking borde ce quai. Aucun problème de branchement en eau douce.
+Le quai Muelle de Levante est défendu par des assemblages de pneus (type GIBRALTAR) tous les 20m. Il est équipé de bollards tous les 20m.
+Octobre 2018 : Commandant Bouan Muelle de Levante
+Le quai est bien défendu par des défenses composées de pneus disposées à la verticale des bollards qui sont espacés de 28 m. Pour des raisons évidentes de contrôles aux frontières, le port et les quai sont gardés H24 par des patrouilles de la Guardia Civil et la police portuaire. 
+
+3.7. Escales de SNA
+Pas d'information.
+
+3.8. Escales de TCD/BPC
+Pas d'information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Autorité civile : direction du port 
+Autorité militaire : Commandant Militaire de la Marine : 23 08 65.
+Une permanence est assurée jour et nuit. Il est conseillé de traiter en priorité avec cet organisme pour tout problème pouvant se présenter.
+L'immeuble du commandement militaire de la marine est facilement repérable avec sa façade jaune. Il se trouve à côté du "Grand Hôtel" qui jouxte l'avenue principale d'Almeria à environ 150m du port.
+
+4.2. Circulation du personnel
+Aucune restriction.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Tenue civile pour tout le personnel dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille demandée.
+Il n'y a pas de lieux interdits. Toutefois le quartier de l'Alcazaba (quartier se situant en contrebas et tout autour du fort du même nom) est à éviter de nuit principalement car les risques d'agression subsistent. 
+Pour la visite de ce fort, il est nécessaire de transiter par ce quartier, il est donc conseillé de ne pas circuler seul.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+Il n'est pas donné de consignes à ce sujet. L'Agent Consulaire recommande, en cas d‘alarme d'avertir le commandant militaire de la marine (téléphone 23.08.65) permanence jour et nuit qui alertera le service incendie de la ville.
+Pompiers -  : 24.00.80.
+
+4.8. Douane – Police
+Douane : petite bâtisse blanche sur le quai Nord-Ouest du port. En cas de problème il est recommandé,  pour la Marine Nationale, de traiter par l'intermédiaire du Commandant de la Marine.
+Administration des Douanes : Calle Martinez Campos.
+Police : pour tout incident mineur il est vivement conseillé de traiter par l'intermédiaire du Commandant Militaire de la Marine. Il faut éviter à tout prix, dans la mesure du possible de faire appel directement à la police dont le pouvoir directionnaire et coercitif est très important et sans rapport avec celui de nos gendarmes ou policiers.
+Poste de police au Muelle de Costa.
+Numéros de téléphone abrégés : 
+- Police nationale : 091 
+- Police locale : 092
+
+4.9. Autorisations diverses
+Appel nécessaire pour plonger. Le port ne répond pas aux appels en anglais, préférer un échange en espagnol. 
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+A Almeria
+Le représentant consulaire en 2014 était Mme Nicole Picat, professeur de francais au lycée de la Légion situé sur la route d’Aguadulce. Ses coordonnées sont le 950261914 (fixe) et 670616970 (mobile).
+Il y a 2000 à 3000 Français inscrits au consulat, mais 4000 à 5000 habitent Alméria ou sa région.
+A Malaga
+Consulat - 8 Calle Duquesa de Parcent - 4ème étage - MALAGA
+ (heures ouvrables) : 952.22.65.90 - 952.21.03.77.
+ (hors heures ouvrables) : 952.21.03.77.
+A Madrid
+Ambassade de France en Espagne
+Calle Salustiano Olozaga n° 9 - 28001 MADRID
+ : (00 34) 91 423 89 00 (depuis la France) - Fax : 91 423 89 0191 423 89 00 (permanence)
+b) Militaire
+Attaché de Défense : CV Christophe Suard :
+(00 34) 91 423 89 70 – portable (00 34) 605 84 92 35
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+Militaires :
+- Commandant de la Marine (2007) CV José Maria Mora y Cayetano (618 76 40 37). A contacter pour tout problème d'ordre militaire. Il doit quitter ce poste en juillet 2007.
+Permanence jour et nuit -  : 950 23.08.65
+- Gouverneur militaire.
+Civiles :
+- Le Maire (2006) Mr Luis Rojelio Rodriguez Commendador y Perez
+- Le Président de la "Deputacion". (Députacion : branche élue de l'équivalence 
+de nos préfectures). (2006) Mr José Añes
+Le Gouverneur civil – délégué gouvernement Andalou : (2006) MR Juan Callejón
+Sous délégué du gouvernement : (2006) Mr Miguel Corpas Ibanez
+
+5.3. Visites
+Décembre 1999 - EV JACOUBET : le commandant a rendu visite aux autorités suivantes :
+- Le maire (2006)
+- Le commandant de la marine à Almeria. (2003)
+- Le président de la « deputacion » (2006)
+Il était accompagné du consul honoraire et de l’officier de liaison. A l’issue le déjeuner officiel a rassemblé :
+ -sous-délégué du gouvernement espagnol (2001)
+- sous-délégué du gouvernement andalou (2001)
+
+5.4. Presse et information
+Deux journaux locaux : "LA VOZ DE ALMERIA" - "LA CRONICA DE ALMERIA".
+Bon accueil en général de la population.
+On trouve des journaux français (Le Monde, le Figaro) dans certains kiosques à journaux de la grande rue.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Poste et télégraphe : sur la gauche, à mi-chemin en montant la rue principale "Paseo de Almeria".
+Poste : ouverte de 09H00 à 14H00 les jours ouvrables. Fermée les dimanches et jours fériés.
+Télégraphes : tous les jours de 08H00 à 22H00.
+Aucun problème pour la prise en charge des dépêches. Le Consul prépare une lettre pour le vaguemestre l'autorisant à retirer le courrier.
+
+6.3. Téléphone
+La compagnie du téléphone (CNTE) se trouve Calle Gonzales Garbin, en haut à droite de la rue principale "Paséo de Almeria".
+Heures d'ouverture : 09H/13H30 et 16H/21H00 y compris samedi et dimanche.
+Pour avoir la France : 00 33 + numéro à 9 chiffres (du CNTE comme des cabines publiques). Obtention rapide, excellente qualité, tarifs normaux. Possibilité de régler avec carte de crédit au CNTE. 
+On peut également téléphoner à l'étranger à partir de cabines publiques, soit en disposant d'une carte téléphonique (que l'on peut acheter dans les bureaux de tabac ou les kiosques), soit de pièces de monnaie. Les cartes de crédit VISA sont aussi acceptées ce qui n’est pas le cas des cartes EUROCARD.
+Le raccordement au téléphone est à demander dans la lettre d’escale. Les bâtiments disposent généralement d’une ou plusieurs lignes internationales. L’installation de la ligne laisse parfois à désirer.
+Du point de vue des transmissions, pour un bâtiment étant amarré au milieu de la digue « levante », il a été remarqué que des porteuses étaient présentes sur les fréquences SHF, brouillant notamment la réception et l’émission SYRACUSE, HF et VHF. Il s’agissait de brouillage intermittents. Les liaisons télégraphiques ont du être prises par TRAM PSK.
+En 2007, le Bison a disposé d’un téléphone mobile local fourni par l’agent maritime (société RONCO) et à l’usage de l’officier de garde. La carte prépayée de 20 euro a été laissée au bâtiment à la fin de l’escale.
+
+Principaux numéros de téléphone
+Pilots						 617 393 454 / VHF Channel 12
+Harbour Master					 950 27 12 48 / VHF Channel 15
+Port Authority					 950 23 60 33
+Port Control Tower				 950 27 17 26 / VHF Channel 74
+Port Guards					 950 23 54 08
+Police						 091
+Town Police					 092 ou 950 62 12 05
+Guardia Civil					 062 ou 950 23 51 20
+Fire Brigade					 080 ou 950 24 00 80
+Hospital Emergencies				 061
+Torrecardenas Hospital, Casualties		 950 01 62 08
+Torrecardenas Hospital, Information		 950 01 61 03
+Hospital Provincial				 950 01 76 00
+Cruz Roja (Red Cross)				 950 22 22 22
+Ambulance					 950 26 89 94
+Airport						 950 21 37 00
+Bus Station.					 950 26 20 98
+Railway Station.				 902 24 02 02
+Taxi Service					 950 25 11 11 / 950 22 61 61
+
+6.4. Transports locaux
+Taxis
+Prise en charge et fonctionnement au compteur. Prix assez élevés.
+Voiture de location :
+BUDGET
+Plaza Marques de Heredia, 7 (Bajo)
+ : (951) 25.83.47. - Voitures en bon état.
+Agence HERTZ et AVIS
+Paseo d'Almeria
+ : 789 80 - Voitures en bon état - prix élevés.
+EUROPCAR
+Rueda Lopez - 23 Almeria
+ : (951) 23.49.66
+VIACAR
+26, Avda de la Estacion
+ : (951) 26 77 22.
+Routes
+Les routes sont en bon état. Une autoroute a été construite vers MOTRIL
+Trains
+Pour Grenade, Madrid et Séville (souvent en retard).
+Avion 
+Aéroport desservant Madrid, Barcelone, etc.. A El Alouiam, 12 km d'Almeria.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Plusieurs prises à gazole sur le quai de la jetée Est (faible débit).
+Les compagnies d’hydrocarbure ne disposent pas toujours des raccords OTAN.
+Juin 2001 - BOUGAINVILLE : le ravitaillement s'est fait par camion de capacité de 25 m3 environ, aucun raccord présenté par le camion ne s'adaptait au raccord d'embarquement du bord. L'embarquement s'est fait au pistolet directement dans le collecteur d'embarquement limitant le débit. La quantité de 50 tonnes demandée n'a pu être respectée, les 2 camions n'étant pas au plein complet.
+OCT 2001 - ETOILE - BELLE POULE : Les besoins logistiques ont été assurés par la société Ronco y Cia. Très bonne prestation. La totalité de la commande de GO n'a put être honorée en raison de l'heure tardive de livraison et du manque de raccords OTAN de la compagnie d'hydrocarbure de Grenade. Retards dus à une procédure floue et tatillonne.
+Mai 2006 – « De Grasse »:	pas de bouche d’alimentation gazole sur les quais pour ferries.
+Le ravitaillement ne peut se faire que par camions qui viennent d’un dépôt situé à 100 Km d’Alméria (à Motul).
+Octobre 2018 : Commandant Bouan :
+Bonne prestation. Ravitaillement par camion. Long délai d’attente entre chaque délivrance (1er camion à 10h00, 2éme à 16h00 et le dernier à 16h30). Contact difficile avec les livreurs qui ne parlent qu’exclusivement espagnol. 
+
+7.2. Eau
+L’alimentation en eau douce se fait par l’intermédiaire de plusieurs prises d'eau sur le quai, le service des eaux fournit le compteur équipé en sortie d'un adaptateur pour raccord Guillemin de 45 (fourni par le bord). Pression faible, débit variant de 3m3/H en juin à 30m3/H en janvier.
+L’eau est potable mais goût très prononcé obligeant la consommation d'eau en bouteille.
+Eau distillée : possibilité de ravitaillement en eau distillée fabriquée par la centrale thermique. Le transport est assuré par camion citerne (salinité 1mg/litre).
+septembre 2014 : le Malabar n’a eu aucun problème de raccordement, la sortie du compteur été équipée d’un raccord permettant de se connecter directement avec les manches de 45. La pression était correcte au quai RoRo, par contre elle était faible (environ 1,5 bars) au quai Levante.
+Octobre 2018 : Commandant Bouan :
+Délivrance par bouche de quai. Eau de bonne qualité.
+
+7.3. Electricité
+Juin 2007 : le Bison a pu être alimenté en 380V/50Hz par le quai. La prise spécifique est fournie par le prestataire.
+septembre 2014 : le Malabar a été alimenté en 380V/50Hz par le quai avec toute fois une intensité disponible maximum de 100A. La prise spécifique est fournie par le prestataire. Pas de problème de branchement sur le quai RoRo, par contre, le quai Levante n’a pas d’alimentation électrique, le prestataire a fourni au bord une rallonge pour être alimenté depuis le quai des ferries.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+HARPO SHIP SUPPLIER S.L.
+PROVISIONES GENERALES
+BUQUES, MUELLE DE PONIENTE 04002 ALMERIA- SPAIN.
+Vendeurs de qualité inégale mais marchandises de bonne qualité et prix raisonnables.
+Shipchandler choisi par l’EV JACOUBET en décembre 1999 et le BOUGAINVILLE en avril 2001.
+2006 – Marchandises de qualité et à bon prix fournies par HARPO SHIP’S SUPPLIER 
+2007 – Commande passée auprès de cette même compagnie : respect des délais, mais attention à la chaîne du froid et aux quantités de denrées facturées qui peuvent être supérieures à la demande initiale.
+Tèl : 950 251 682	mobile : 654 358 576	fax : 950 274 664	e-mail : harposhipsuppliers@telefonica.net 
+
+7.5. Fournitures diverses
+Une benne à détritus est disposée sur le quai, usage libre. En 2007, le port a également déposé une benne à déchets industriels par camion sur le quai. Seul son éventuel remplissage donne lieu à une facturation.
+ Les eaux usées sont évacuées par un camion de capacité 6 m3 : le bord a refoulé directement par une tape d’accès de la citerne.
+Le Commandant de la Marine à Alméria à une adresse message: CONTEMAR ALMERIA, à laquelle il peut recevoir des LOGREQ. Ses moyens d’action semblent toutefois limités et la voie civile (agence RONCO) peut être la solution à un LOGREQ.
+
+
+REPARATIONS
+
+REPARATIONS
+
+Mai 2006 – « De Grasse » : confection à l’identique d’une durite en élastomère équipé de 2 raccords coudés pour le circuit de réfrigération d’eau à 8°c du schelter Syracuse.
+Caractéristique de la durite confectionnée :
+Ø : 20mm, L : 50cm, 2 raccord coudés pas de vis ¾, Pression épreuve : 15 bar. Prix : 60 euros.
+Prestation de très bonne qualité réalisée en 3 heures par l’intermédiaire du Shipchandler : HARPO SHIP’S SUPPLIER (harposhipsuppliers@telefonica.net) 
+Septembre 2014 : le Malabar a eu un problème mécanique sur son moteur principal bâbord nécessitant le changement d’une culasse. Une entreprise sérieuse de réparation de moteur diesel (BARLOWORLD FINANZAUTO de Malaga) est intervenue pour l’investigation, l’intervention et les essais à la mer. Contacts avaient été pris avec cette entreprise via l’agent francophone (Carlos del Amo) de l’agence LOPEZ-GUILLEN facilitant le dialogue entre l’entreprise et le bord. Très bonne prestation et coopération avec l’agent et l’entreprise. L’entreprise BARLOWORLD FINANZAUTO est spécialisée en moteur MAK et CATERPILLAR, il est possible d’effectuer des réparations pour des moteurs de marques différentes.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Beaucoup de trachomes, surtout dans la Médina.
+Selon l'agent consulaire, les maladies vénériennes seraient assez répandues dans les quartiers pauvres de l'Ouest, au pied de l'Alcazaba (informations anciennes).
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Urgences -  : 061. Le centre régional coordonne toutes les urgences de la province. Le patient est dirigé vers l’hôpital de Torre Cardenas.
+- Poste de secours : Alcade Munoz -  : 23.07.12.
+- Secours routier : Carreta de Ronda -  : 22.15.88.
+- Croix Rouge espagnole : Carretera de Ronda.
+- Ambulances privées  : 22.69.03
+Urgences, ambulances
+Hôpital de Torre Cardenas.
+Calle Hernandad de Donantes de Sangre 04009 Almeria
+
+9.4. Hôpitaux et formalités d'admission
+Les urgences médicales et chirurgicales sont assurées 24H/24 par l'hôpital "Residencia Torre Cardenas" à l'extérieur de la ville à 3 km du port, hôpital très moderne et très bien équipé, niveau d'un CHU français). Tel standard hôpital : 25.23.21 - 25.21.21. La connaissance de la langue est nécessaire. Les consultations sont gratuites.
+Il n'y a pas d'hôpital militaire mais seulement un service hospitalier destiné aux militaires dans l'hôpital provincial, situé en face du port derrière l'hôtel Alméria. Cet établissement à vocation plutôt médicale comporte, en outre, un service maladies infectieuses.
+2006 : Une échographie a été réalisée dans une clinique privée « Virgen del Mar. Rad ». Les services y sont jugés de qualité. La réservation a été faite par le consul.
+
+9.5.  Le  Caisson hyperbare est à Malaga
+Avenida Espana, 24229680 EsteponaMalagaTel du service : 663 418 02Tel de l'accueil : 952 806 796
+
+9.6. Drogue
+La détention et la consommation de drogue sont interdites en Espagne.
+Consommation importante, par la jeunesse, de drogues dites "douces" type haschich ou marijuana qu'il semble facile d'obtenir dans les quartiers fréquentés le soir par la jeunesse (entre la cathédrale et l'hôtel Almeria).
+Peu de consommation de drogues dures type cocaïne ou héroïne. Pas de cas connu en cours de désintoxication à Almeria.
+
+DISTRACTIONS
+
+10.1. Sport
+Alméria
+La ville ne semble pas disposer d'une infrastructure sportive très conséquente. Néanmoins, il existe :
+- un stade de football. N'accepter les matches contre les équipes locales que si l'équipe du bord est de bon niveau ; les Espagnols sont très susceptibles dans ce domaine. 
+- des plages dont l'aménagement (douches, promenade pavée, arborisation) fait oublier la couleur grise, peu engageante du sable et qui permettent de se baigner dans une eau très propre près du port .
+- des courts de tennis au club del Mar.
+- un front de mer agréable pour le jogging (coté plage, après le grand pont métallique noir)
+- Il n'y a pas de piscine.
+- une piste cyclable passant par le « Paséo Maritimo » (promenade le long de la plage) qui emmène jusqu’à l’aéroport en bord de mer.
+
+Environs
+- AGUADULCE (Ouest 18 km) et ROQUETAS DEL MAR (ouest 30 km) sont des sites touristiques de bord de mer, avec de grandes plages propres et bordées de complexes hôteliers, comprenant piscines et tennis. Des promenades à cheval sont possibles à l'entrée de ROQUETAS en venant d'Alméria.
+- ALMECIMAR (Est 30 km) dispose d'un complexe hôtelier doté d'un golf, de tennis et d'une piscine utilisables par les non-résidents.
+- La SIERRA NEVADA offre des possibilités de ski remarquables jusqu’au mois de mai.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+
+Alméria
+La ville présente essentiellement 4 centres d'intérêts :
+- L'ALCAZABA, forteresse arabe du VIIIème siècle
+- le château SAN CRISTOBAL
+- la cathédrale fortifiée
+- le musée d'archéologie, résultant des différentes fouilles dans les environs.
+Environs
+Dans les abords immédiats de la ville on trouve des :
+- vestiges, romains à MURGIS (43 km)
+- sites préhistoriques de LOS MILARES (18 km) et MONTE-GANOYO (43 km)
+- Décors de cinéma du Far West  "MINI HOLLYWOOD" qui ont servi à de nombreux tournages de western - route de MURCIE (20 km).
+Grenade
+Probablement l'une des plus intéressantes villes d'Andalousie est à 183 km, soit 6 heures de car aller et retour d'Aléria. On peut visiter :
+- L'ALHAMBRA et le GENERALIFE, véritable oasis,  palais et jardins somptueux, aboutissement de toute la civilisation hispano-arabe, dans un décor de montagnes arides sur les flancs de la SIERRA NEVADA.
+- La cathédrale gothique de la renaissance.
+- La vieille ville de l'époque coloniale.
+Plusieurs agences organisent ces excursions :
+ALAMO CARS - Paseo Almeria (avenue principale)
+VIAJES KORAL S.A. - Paseo Alméria 47 
+Il est déconseillé de prendre un guide à la journée, car ceux-ci ne sont pas autorisés à commenter les visites de l'ALHAMBRA. Mieux vaut prendre un guide pour visiter l'ALHAMBRA uniquement. La ville elle-même peut être découverte sans être accompagné.
+Des excursions sont également proposées pour NERJA, MOJACAR et MALAGA.
+
+10.4. Spectacles
+Le sens de la fête espagnol n'est pas une légende et à partir de minuit, les rues s'animent de jeunes gens venus se distraire dans une ambiance décontractée. Toutefois, ces réunions de jeunes gens sont aussi, comme dans d’autres villes d’Espagne, l’occasion de consommer de l’alcool dans la rue et sur les places (phénomène des « botilions »).
+
+10.5. Hôtels Restaurants
+Hôtels
+Dans le centre ville :
+- Hôtel TORRELUZ (****) plaza de las flores n°6 -  : (950) 23 47 99
+- Hôtel COSTA SOL (***) pases de Almeria -  : (950) 23 40
+Aux alentours d'ALMERIA dans les centres touristiques tels que AGUADULCE, ROQUETAS DEL MAR, ALMERIMAR.
+Restaurants
+- RINCON DE JUAN PEDRO, 6 plaza del Carmen, certainement le meilleur restaurant d'Alméria
+ : 23.51.84.
+- ANFORA, Gonzales Gartin 25 -  : 23.13.74. - ALMERIA.
+- MESON EL AGUELA, Aguadulce, cuisine typique.
+- CASA PUGA, très bon restaurant de tapas situé rue Jovelanos près de la place de la constitution
+Bars et discothèques
+Nombreux cabarets, discothèques et bars flamenco autour du Paséo d'Alméria sur le parque de Salmeron sur le port, dans le quartier proche de la cathédrale ainsi qu'a AGUADULCE.
+Vers AGUADULCE et ROQUETAS on peut citer le "H20" et le "BLOODY MARY". L'animation nocturne ne manque pas…
+
+10.6. Cérémonies et fêtes locales
+En janvier
+- Fêtes de janvier
+En mai
+- « Feria del caballo » ainsi que la fête de la sainte patronne de la ville.
+En juin
+- Feria à GRENADE pendant une semaine.
+En août
+- Festivités en l'honneur de la patronne "la vierge de la mer", dernier dimanche d'août.
+- Festivals d'arts et de musique dans les jardins de l'Alcazaba.
+- Semaine taurine (plazas de toros).
+- Fête de la ville, pendant 8 jours, entre les deux derniers dimanches d'août.
+En décembre
+- Foires et fêtes d'hiver
+- A l'occasion de la Ste Barbe, les administrations et presque tous les commerces sont fermés.
+- Rallye automobile de la "Costa Del Sol".
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+- La cathédrale (église fortifiée)
+- Eglise SAN PEDRO
+- Eglise SANTIAGO et VIEJO.
+Nombreuses messes à toute heure.
+b) Cimetière français
+Néant.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: moyen (NXPowerLite).ppt
+Pilotine
+Remorqueur
+Vedette
+
+### SOURCE: environnement (NXPowerLite).ppt
+Bassin commercial
+Appontement

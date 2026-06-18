@@ -1,0 +1,465 @@
+### SOURCE: Monaco.doc
+
+Guide particulier du port de MONACO
+
+Edition : 1997                                                  
+
+Dernière correction :                                                                                                              
+JANVIER 2013
+
+Derniers bâtiments ayant fait escale dans ce port :
+	CAPRICORNE :	                                                           Avril 2007
+GREBE :                                                    Septembre 2007
+ACHERON :		                                                            Octobre 2008
+ABEILLE FLANDRE :                                           Octobre 2008
+CDT BIROT :				 		                                                      Décembre 2009
+GUEPRATTE :                                                    Septembre 2010
+ORION :			   							                                                                     Mars 2011
+ETOILE :			                                                                     Juillet 2011
+GEORGES LEYGUES                              		                   	Mars 2012
+LA FAYETTE							 :										                                                             Avril 2012
+CDT BIROT                                                               Janvier 2013
+ORION				 	                                                                  Décembre 2013
+CDT BOUAN							                                                              Janvier 2014
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+La principauté de Monaco est un état indépendant, membre de l’ONU depuis le 28 mai 1993. Il s'étend sur 195 hectares (dont plus de 40 gagnés sur la mer) et forme une enclave dans le territoire du département des alpes maritimes. Elle ne compte qu’une seule commune (Monaco), divisée en quatre quartiers : Monaco Ville (Le rocher), Monte Carlo, la Condamine et Fontvieille.
+Sa population est de 30 000 habitants, dont 6000 monégasques, 12000 français et 5000 italiens.
+La langue officielle du pays est le Français. La langue traditionnelle monégasque (similaire au dialecte du pays niçois) est parlée par les anciens et enseignée à  l'école.
+Histoire :
+Initialement peuple de montagnards ligures, le territoire et plus encore le port de l’actuelle Monaco étaient, pendant l’antiquité, apprécié des marins phéniciens et carthaginois. En 1215, les Génois entreprennent la construction d’une forteresse sur le Rocher. En 1297, François Grimaldi, aristocrate génois ayant pris la tête du parti guelfe de la ville, s’empare de la forteresse monégasque. Cette première prise de possession de Monaco par les Grimaldi marque l'établissement d'une nouvelle seigneurie qui donnera naissance à un état.
+ Rattache en France en 1793, puis au royaume de Piémont-Sardaigne en 1815 (Congres de vienne), la principauté ne recouvrera sa pleine souveraineté qu'en 1861, depuis lors, les princes Charles III (créateur de Monte Carlo), Albert 1ier, Louis II et Rainier III ont fait de Monaco un petit état de renommée mondiale.
+Aux termes de la constitution de 1962, le prince est le chef de l'état. Il a l'initiative des lois, les promulgue, signe et ratifie les traites. Le pouvoir judiciaire lui appartient ; il le délègue aux cours et tribunaux. Le pouvoir exécutif, exerce sous l'autorité du Prince, est confie au ministre de l'état, lequel est assiste de trois conseillers (finances et économie, affaires sociales et travaux publics, intérieur et sûreté publique). Le ministre d'état est toujours un diplomate français. Le pouvoir législatif revient au conseil national, assemblée de 18 membres élus au suffrage universel pour cinq ans par les citoyens monégasques.
+le prince Rainier III est décédé en juillet 2005. SAS le prince Albert II
+a été intronisé le 19 novembre 2005.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instruction nautique D2.2
+- Cartes marines 6863 – 6881
+
+2.2. Caractéristiques particulières
+amers remarquables:
+- Chapelle de la pointe saint hospice,
+- Radiophare aéronautique de Silva Mari
+- Feu et sémaphore du cap ferrât
+- Feux de jetée du port Fontvieille
+- Feux de jetée du port de la Condamine
+- Hôtel de la pointe de la Veille
+- Feu de la jetée semi-flottante
+- Tour du casino (Trs 78) carte 7441
+
+2.3. Mouillages extérieurs
+En novembre 2005, l'Aconit a mouill	é par fond de 75m (fond de vase) dans le 097/feu de la digue/0,72nq. bonne tenue avec 7 maillons.
+Par vents de 15 a 18 nds présence d'une houle qui rend dangereuses les manoeuvres de débarquement de personnel par les portes de bordée. 
+
+2.4. Heure en service
+L'heure en service est la même qu'en France - Bravo du dernier dimanche de mars au  dernier dimanche  d'octobre et Alfa le reste du temps.
+
+2.5. Veille radio
+
+- Pilotage Monaco indicatif "Monaco pilote" est joignable sur chenal 12:
+- du 01/05 au 30/09 de 0800 à 2300
+- du 01/10 au 30/04 de 0800 à 2000
+- La capitainerie du port indicatif "Monaco port" est joignable sur chenal 12:
+- du lundi au vendredi de 0830 à 1830
+- le samedi et le dimanche contacter Pilotage Monaco
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+A l'occasion du 700ème anniversaire de la famille Grimaldi, le Georges Leygues a salué la terre de 21 coups de canon à hauteur du fort Saint Antoine. Le salut a été rendu de ce fort.
+En novembre 2005, à l'occasion de l'intronisation du prince Albert II, l'Aconit en escale officielle n'a pas effectué de salut au canon. Les tirs ont lieu de la terre.
+
+3.2. Pilotage
+Un pilote est en théorie obligatoire pour tous les bâtiments de plus de 30 mètres. Cependant les autorités portuaires ne l’imposent pas systématiquement.
+Officier pilote, M. Lionel Avias : (00 377) 9315 8577, Portable : 06 09 04 51 91.
+Pilote du « Georges Leygues » en 2012 : M. Pierre Bouchet +377 98 98 22 80 / portable 06 07 93 17 99, pbouchet@gouv.mc
+
+
+3.3. Remorquage
+En novembre 2005, le port de Monaco ne disposait pas de remorqueur. En cas de nécessité, un remorqueur pourrait être détaché par cecmed. Ce ne fut pas le cas pour l'escale de l'Aconit en raison du manque de disponibilité de moyens. En revanche par vent atteignant 15 nds, les manoeuvres d'accostage et d'appareillage sans moyens pour une frégate type Lafayette ( même avec propulseur d'entrave) sont délicates voire risquées compte tenu  de l'étroitesse des passes et de l'espace de manoeuvre. (configuration nouvelle digue)
+En 2012, le port dispose de deux remorqueurs basés à Fontvieille. Ce sont deux remorqueurs classiques de 1000 et 500 cv.Pour la manœuvre du « Georges Leygues », ils se sont montrés lents et peu habitués à travailler avec de gros bâtiments. 
+
+3.4. Conditions d'accostage
+Le Georges Leygues s'est présenté en relèvement constant au 267 sur le musée océanographique.
+novembre 05 Aconit: le bâtiment s'est présenté avec un pointe de 10 degrés sur la nouvelle digue. Le pilote est de bon conseil, il indique des amers (coins d'immeubles, poteaux) que seul un initié peut connaître. Le vent n'est dangereux que s'il vient d'est, la géographie de la principauté (en cuvette) génère des vents tourbillonnants irréguliers à l'approche de la nouvelle digue. L’effet d'un propulseur d'étrave est très important car le quai est plein.
+Septembre 2007 Grèbe : Le bâtiment s’est présenté en relèvement constant au 285 sur la tour SW du casino. Le Grèbe s’est accosté bâbord à quai sur la digue semi flottante, le bloc passerelle au niveau du bollard n° 11.
+Le pilote était de bon conseil notamment à l’occasion de la manœuvre d’appareillage.
+
+2012 : Vue du quai d’accostage (digue semi-flottante).
+
+3.5. Amarrage
+La profondeur le long de la nouvelle digue côté intérieur est de 15 mètres, en raison de la présence d’une marche, dès que l’on s’écarte de quelques mètres, la profondeur augmente considérablement. La nouvelle digue mesure 350 mètres.
+CDT Birot : en 2013, à fin de privilégier l’aspect PRODEF avec les autorités du port, le bâtiment a été placé à l’extrémité du quai Rainier III (digue semi-flottante). Il a été constaté un fort ressac du à une houle de SW qui contournait l’extrémité de la digue.
+
+3.6. Equipement des postes d'amarrage
+La digue est pourvue de bittes tous les 30 mètres et de défenses tous les 15 mètres.
+4 défenses type 'Yokohama' ont été disposées le long de la digue.
+Les défenses existantes permettent de recevoir une frégate type . Deux lamaneurs ont été fourni par le port, ils étaient dirigés par le pilote par moyen radio.
+
+3.7. Escales de SNA
+Pas d'information.
+
+3.8. Escales de TCD/BPC
+Pas d'information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port Mr Gilles Blanchi : (377) 98 98 22 80 très bon contact pour la préparation de l'escale et très disponible, a travaillé en étroite collaboration avec le consulat pour la préparation de l'escale.
+
+4.2. Circulation du personnel
+La circulation est libre dans la principauté,  des caméras de surveillance sont implantées aussi bien dans les domiciles privés que dans les lieus publics.
+
+4.3. Horaire des permissionnaires
+Autorisation de découcher, dernière rentrée des permissionnaires sans découcher fixée à 02H00. Les rotations étaient assurées par une embarcation civile réservée par le shipchandler "Monaco maritime" depuis le port de la Condamine jusqu'au Georges Leygues (une rotation toutes les vingt minutes). Il est à noter que si l'équipage de l'embarcation estime périlleux l'accostage à bord, il cesse les rotations sans préavis.
+
+4.4. Tenue des permissionnaires
+Les permissionnaires peuvent sortir indifféremment en tenue civile ou militaire. Si cette dernière permet d’accéder à des établissements ou le port d’une veste et d’une cravate est de rigueur, tel le Yacht Club de Monaco, elle n’est pas pour autant systématiquement autorisée dans les night clubs, et est interdite dans les casinos.
+
+4.5. Patrouilles - Lieux interdits
+Monaco est une ville très calme ou l'insécurité est inexistante. Les policiers sont particulièrement nombreux en ville, et la plupart des rues surveillées par des cameras. Aucun lieu interdit n'est répertorié.
+
+4.6. Consignes locales
+Il est interdit de rejeter des eaux noires dans le port mais il y a possibilité de se brancher sur les bornes situées sur la grande jetée, les raccords et manches sont fournis par une entreprise locale.
+
+4.7. Incendie
+Les pompiers de Monaco situés à proximité du port de la Condamine sont joignables en composant le  112 ou le ( 93 15 66 99 )
+
+4.8. Douane – Police
+Division police maritime et aéroportuaire (DPMA): VHF 16/72 - tel 
+(00 377) 9315 3016 - fax 9330 2245 - e-mail dpma @gouv.
+Direction de la sûreté publique : tel (00 377) 9315 3015
+Les douanes françaises sont représentées à Monaco, en vertu de la convention du 18 mai 1963 instituant une union douanière entre la France et Monaco.
+Adresse: 6, quai Antoine 1er
+ 97 97 02 30
+Des caméras de surveillance contrôlent les quais.
+
+4.9. Autorisations diverses
+Des autorisations de plongée ont été accordées suite à la lettre d’escale. Prendre contact sur VHF 12 avec « Monaco Port » avant et après toute plongée.
+
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a)     Représentation Française  Diplomatique et consulaire.
+Ambassade de France à Monaco
+Adresse: 1, rue du Ténao – BP 345 - 98006 Monaco Cedex
+St	andard    : (00377) 92 16 54 60
+Secrétariat : (00377) 92 16 54 63
+Fax            : (00377) 92 16 54 64
+téléphone permanence : 06 78 63 18 99
+nov. 05: consul général : m. Serge Telle
+consul général adjoint : mme Sylviane Galland
+régisseur : m. christiania Mercier
+Mars 2012 : 1er conseiller : Mme Claudine Jaffré-Baron
+Secrétaire : Mme Ménudier
+2012 : ambassadeur : SE M. Hugues Moret. Le 1er secrétaire de l’ambassade fut le point de contact pour l’organisation de l’escale du « Georges Leygues » en mars 2012.
+
+b) Militaire
+Néant
+
+c) Personnalités françaises diverses / sociétés françaises
+- Ministre d'état
+- Conseiller pour l'intérieur
+- Chef de la garde
+- Chef des sapeurs - pompier
+- Commissaire de police
+- aide de camp du Prince (en 2012 : CRC1 Prache, en service détaché. Sera désigné chambellan du Prince en 2013. Tél : 06 43 91 41 80). Point de contact privilégié pour l’organisation de l’escale du « Georges Leygues » en mars 2012.
+- Archevêque de Monaco
+Il existe une "maison de France" à Monaco (présidente : madame Maria Deschamps). C'est une association patriotique rassemblant des associations d'anciens combattants, de médaillés, des membres du conseil supérieur, des français de l'étranger et divers représentants de l'importante communauté française installé à Monaco
+Adresse: 42 rue Grimaldi : (377) 93 30 84 97
+
+5.2. Autorités locales
+Maison souveraine
+Albert II (chef de l'état).  
+ses soeurs : caroline (épouse Ernst-Auguste de Hanovre, deux enfants) et Stephanie.)
+Gouvernement et élus:
+- Le ministre de l'état (Mr Jean-Paul Proust) 
+- Personnalité française proposée par le gouvernement français et les trois  
+  conseillers
+- Membres du gouvernement (finances et économie, affaires sociales et travaux 
+   publics, intérieur)
+- Le président (Mr Stéphane Valeri) et les membres du conseil national.
+- Le maire de Monaco (Mademoiselle Anne-Marie Campora, sœur jumelle du 
+  président du conseil national)
+- Le président du yacht-club de Monaco (Monsieur d'Alessandri)
+- Le président de l'automobile club de Monaco (Monsieur Boeri)
+- Le chambellan du prince (Colonel Lambin)
+
+5.3. Visites
+
+Septembre 2007 Grèbe : Le commandant a effectué une visite de courtoisie à l’ambassade de France le jour de l’arrivée.
+Un coquetèle fut organisé à bord le soir en la présence de :
+* Mme Jaffré-Baron, premier conseiller à l'ambassade
+* Mr. Calcagno, conseiller du gouvernement pour l'équipement, l'environnement et l'urbanisme,
+* Mr et Mme Masseron, conseiller du gouvernement pour l'interieur, représentant le gouvernement princier,
+* Mr Raimbert, adjoint au maire, représentant le maire de Monaco,
+* Le colonel Leblanc, commandant de la force publique,
+* Mr Réalini, directeur administratif, représentant Mr
+Borea d'Olmo, directeur géneral de la sociéte d'exploitaton des ports de Monaco,
+* Mr et Mme Bissuel, directeur des affaires maritimes,
+* Mr Avias, pilote maritime,
+* Mr et Mme d'Allessandri, secrétaire général du yacht club de Monaco,
+* Le capitaine de vaisseau Stonor, attaché naval de la marine Britannique,
+* le major Thornhill, chef de la musique de la marine Britannique.
+Mars 2012 : collation pour les enfants de l’association « Louis Carlesimo » à bord en présence des personnes suivantes :
+* SE M. Hugues Moret, ambassadeur de France à Monaco et Mme Claudine Jaffré Baron, 1er secrétaire.
+Pour le Palais princier de Monaco :
+* colonel Luc Fringant, chambellan de S.A.S. le Prince Albert II de Monaco, commandant supérieur de la force publique ;
+* CRC1 Xavier Prache, aide de camp de S.A.S. le Prince Albert II de Monaco ;
+* commandant Philippe Rebaudengo, commandant la compagnie des carabiniers du Prince ;
+* un groupe de 4 carabiniers du Prince, correspondants de l'association « Louis Carlesimo ».
+En l'absence du Prince Albert II sur le Rocher et sur consigne du Palais princier, un cocktail dînatoire limité a réuni une vingtaine de personnes dont :
+* M. Paul Masseron, conseiller du gouvernement pour l'intérieur, représentant le Ministre d'Etat ;
+* 	S.E. M. Hugues Moret, ambassadeur de France à Monaco.
+* COL Luc Fringant, chambellan de S.A.S. le Prince Albert II de Monaco, commandant supérieur de la force publique ;
+* CRC1 Xavier Prache, aide de camp de S.A.S. le Prince Albert II de Monaco ;
+* M. Bernard d'Alessandri, secrétaire général du Yacht Club de Monaco ;
+* M. Jean-François Cullieyrier, directeur central HSBC Private Bank ;
+* AC1AM Jean-Louis Bissuel, directeur des affaires maritimes ;
+* M. Olivier Dufourneaud, chargé de la politique des océans à l’Institut océanographique de Monaco ;
+* M. Jérôme Froissart, directeur de la coopération internationale ;
+* M. Guillaume de Rouvroy (CF® LSM/PLDEM - EMF/OM 87), directeur des opérations de la Direction des activités maritimes et fluviales de Véolia Environnement ;
+* LCL Tony Varo, commandant les sapeurs-pompiers de Monaco (ex-LV® marin-pompier de Marseille) ;
+* CDT Philippe Rebaudengo, commandant la compagnie des carabiniers du Prince (ex-officier de cavalerie - EMIA 92) ;
+-	M. Honoré Carlesimo
+
+Janvier 2013 CDT Birot : après l’accostage, visite officielle de SE M. Hugues Moret, ambassadeur de France à Monaco.
+
+5.4. Presse et information
+Télévision et radio:
+- TV Monaco ( chaîne câblée locale contrôlée par le gouvernement)
+- TMC (télé Monte-Carlo)
+- RMC (radio Monte-Carlo)
+  Journaux:
+Nice-matin (pages locales)
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L'euro.
+
+6.2. Postes – Courrier
+La poste Monaco Condamine est située près de la gare SNCF.
+
+6.3. Téléphone
+La mise à disposition de téléphones cellulaires au profit des bâtiments en escale à Monaco est possible mais pas systématique. Les portables des unités fonctionnent a Monaco et restent connectés au réseau national français.
+
+6.4. Transports locaux
+La gare de Monaco est située à 5 minutes à pied du port de la Condamine.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Janvier 2013 : Le CDT Birot s’est fait ravitailler en GO par camion. La société n’avait pas de raccord OTAN. Des raccords non OTAN du bâtiment ont été utilisés. Le GO était de bonne qualité et la livraison s’est faite à l’heure prévue.
+
+7.2. Eau
+Le quai de la grande jetée est équipé d'un collecteur eau douce dont la pression est de 10 bars (raccord DN 100 Guillemin). Branchement en eau douce sur le quai par raccord standard. le service est de bonne qualite, les intervenants sont ponctuels.
+Septembre 2007 Grèbe : Branchement sur le quai ; les affaires maritimes Monégasques ont pris à leur charge les frais liés à la consommation d’eau.
+
+7.3. Electricité
+Septembre 2007 Grèbe : Alimentation par le bord durant toute l’escale. Un branchement électrique sur le quai (380 V / 50 Hz) pouvait être envisagé au moyen d’un raccord adapté fourni par le port. Cependant, l’équipe portuaire n’avait pas la clé permettant d’ouvrir le coffret et d’accéder à la borne du quai. 
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Le shipchandler local est "Monaco Maritime"
+Adresse:9, avenue Président J.F.Kennedy – MC 98000 Monaco
+(: (377) 93 50 34 00
+Fax: (377) 93 50 65 27
+Il peut assurer toutes sortes de prestations, notamment la fourniture d'embarcations pour le transport des permissionnaires ou l'enlèvement des poubelles et des eaux usées par barge.
+Les prix sont élevés:
+Mars 2012 : excellentes prestations. Pas de ravitaillement en vivres effectué.
+Pain: Boulangerie Costa (prix raisonnables, bonne qualité)
+Adresse:7,rue de l'industrie : (377) 92 05 24 38
+novembre 2005 : aucun ravitaillement effectue par l'aconit.
+
+7.5. Fournitures diverses
+La vidange des eaux usées est assurée tous les jours par barge à 08H00 et 18H00.
+En mars 2012 : vidange des eaux usées par camion (par société : Monaclean). Service mis en place par l’agent maritime.
+
+REPARATIONS
+Pas d'information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire de Monaco est similaire à celle de la France.
+
+9.2. Règlement de santé
+Les dispositions en cas de maladie infectieuse sont conformes à la réglementation internationale.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'a pas d'infirmerie ou d'ambulance du port. L'évacuation d'un malade se fait après contact avec le médecin régulateur des pompiers (joignable au (377) 93 30 19 45).
+
+9.4. Hôpitaux et formalités d'admission
+L'hôpital "Princesse Grâce" : (377) 93 25 90 00 possède un service d'urgence bien équipé. Il est dote d'une IRM, d'un scanner, et d'équipements de médecine nucléaire. Hormis la neurochirurgie (spécialité pour la quelle les patients sont évacués vers l'hôpital Saint Roch de Nice), toutes les spécialités y sont représentées. L'hôpital possède en outre une héli-station.
+L'hôpital de Monaco ne possède pas de caisson hyperbare (hôpital le 
+plus proche : hôpital pasteur a nièce).
+standard des sapeurs-pompiers : (00 377) 9315 6699
+
+9.5. Drogue
+Pas d'information.
+
+DISTRACTIONS
+
+10.1. Sport
+Pas d'information.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d'information.
+
+10.3. Excursions
+Le musée océanographique de Monaco mérite le détour. En septembre 1997, des entrées gratuites ou à tarif réduit ont été fournies à l'équipage du Georges Leygues.
+De nombreux autres musées présentent un grand intérêt:
+- Le musée des timbres et monnaies (Fontvieille)
+- Le musée naval
+- La collection d'automobiles anciennes du prince Rainier
+- Le palais princier
+Le jardin exotique offre un magnifique point de vue sur la principauté.
+Septembre 2007 Grèbe : 19 invitations ont été offertes à l’équipage pour le « Monaco yacht show » par le chef de la police maritime et le pilote. Cette manifestation, liée au yachting de luxe, fut très appréciée du personnel.
+
+10.4. Spectacles
+Pas d'information.
+
+10.5. Hôtels Restaurants
+Pas d'information.
+
+10.6. Cérémonies et fêtes locales
+Fête nationale monégasque : 19 novembre
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d'information.
+
+CULTES – CIMETIERES
+La religion catholique est religion d'état à Monaco. Néanmoins la liberté de culte est garantie par la constitution.
+Monaco est le siège d'un archevêque depuis 1981. Le diocèse directement rattaché au Vatican depuis 1887 (plus petit diocèse du monde) se compose de cinq paroisses.
+La cathédrale se trouve à  Monaco-Ville (Rocher), à proximité du musée océanographique et du palais.
+Messe dominicale a la cathédrale a 10h30.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres		                                 FASM GEORGES LEYGUES – Mars 2012.

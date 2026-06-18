@@ -1,0 +1,121 @@
+{
+  "port": {
+    "nom": "kusadasi",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 37.8556,
+    "lon": 27.2619
+  },
+  "quais": [
+    {
+      "nom": "Quai Sud",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 20 mètres en moyenne",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "37.8556, 27.2619",
+    "port_apercu": "Kusadasi est un port turc situé sur la côte égéenne, dédié principalement aux ferries. Il est géré par une société privée et accueille un nombre important de ferries, surtout pendant la saison touristique. Le port est ouvert sur sa baie, sans protection particulière, et est soumis à la houle.",
+    "att_carac": "Le port de Kusadasi est ouvert sur sa baie, sans promontoire, goulet ou jetée pour le protéger. L'atterrissage et l'approche du port nécessitent l'usage de distances radar et de relèvements sur chutes de terre, car peu d'amers sont visibles. Il existe une incohérence entre les cartes concernant une sonde de 7 mètres à l'ouest du fort.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Contact du pilote en anglais"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui pour les bâtiments de plus de 500 tonnes",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Le pilote est compétent et dirige l'équipe de quai lors de l'accostage. La pilotine est de couleur rouge.",
+    "ep_remor_oblig": "Oui pour les bâtiments de plus de 2000 tonnes",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs sont disponibles à toute heure. En novembre 2004, un seul remorqueur a été utilisé pour les manœuvres d'entrée et de sortie.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Fournis par la marine turque ou la société Kalkanlar",
+    "rav_comb_obs": "Le ravitaillement par camion citerne est à privilégier. Les autorités turques sont très sévères en cas de pollution par hydrocarbures.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Un collecteur eau douce est à poste fixe sur le quai. Le compteur et la manche de raccordement sont fournis par les autorités portuaires.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Il n'y a aucun tableau électrique ni groupe électrogène sur le quai.",
+    "med_ssp": "112",
+    "med_hopitaux": [
+      "Government Hospital, tél. 0256 613 0702 ou 0256 421 8620",
+      "Kusadasi Hospital, tél. 0256 613 2013 ou 0232 259 5959"
+    ],
+    "telephones": [
+      [
+        "Directeur du port",
+        "0256 614 1025",
+        ""
+      ],
+      [
+        "Pompiers",
+        "110",
+        ""
+      ],
+      [
+        "Police",
+        "155",
+        ""
+      ],
+      [
+        "Poste de police central",
+        "0256 614 1231",
+        ""
+      ],
+      [
+        "Ambassadeur de France à Ankara",
+        "0312 455 45 45",
+        ""
+      ],
+      [
+        "Consul général de France à Istanbul",
+        "0212 292 4810",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "0312 438 8209",
+        ""
+      ],
+      [
+        "Adjoint marine",
+        "00 90 533 725 6692",
+        ""
+      ],
+      [
+        "Assistant",
+        "00 90 533 725 6693",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le directeur du port est joignable au 0256 614 1025.",
+    "cp_circulation": "Pas de limitation.",
+    "cp_locales": "",
+    "cp_incendie": "Appeler les pompiers au 110.",
+    "cp_douane": "Les quais sont situés dans une zone dédouanée comprenant un magasin duty free. L'accès à cette zone est contrôlé.",
+    "cp_autorisations": "Les plongées sous coque ne sont autorisées qu’avec la présence d un plongeur turc d accompagnement. Pour obtenir une autorisation, contacter le directeur du port.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "EV JACOUBET",
+      "Octobre 2004"
+    ],
+    [
+      "ORION",
+      "Mai 2004"
+    ]
+  ]
+}

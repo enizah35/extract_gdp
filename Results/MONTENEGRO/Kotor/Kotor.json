@@ -1,0 +1,200 @@
+{
+  "port": {
+    "nom": "Kotor",
+    "pays": "Monténégro",
+    "zone": "MEDOR",
+    "lat": 42.4246,
+    "lon": 18.7712
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "132°",
+      "type": "plein",
+      "longueur": "500",
+      "hauteur": "1,5",
+      "bollards": "Espacés de 20 mètres.",
+      "defenses": "Poutres creuses en polymère de section trapézoïdale, placées horizontalement tous les 5 mètres.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LYRE",
+      "Avril 2023"
+    ],
+    [
+      "PLUTON",
+      "Septembre 2021"
+    ],
+    [
+      "TAAPE",
+      "Février 2018"
+    ],
+    [
+      "LYRE",
+      "Octobre 2016"
+    ],
+    [
+      "PLUTON",
+      "Avril 2008"
+    ],
+    [
+      "CAPRICORNE",
+      "Septembre 2005"
+    ],
+    [
+      "CDT BOUAN",
+      "Juin 2004"
+    ],
+    [
+      "CDT DUCUING",
+      "Juillet 2001"
+    ]
+  ],
+  "photos": [
+    "photos/antennes-colline-arriere-plan-kotor.png",
+    "photos/bateau-militaire-jetee-kotor-montagne.png",
+    "photos/batiment-isole-colline-vegetation-dense-kotor.jpeg",
+    "photos/bollard-quai-port-kotor-amarrage.jpeg",
+    "photos/carte-maritime-secteur-surveillance-kotor.jpeg",
+    "photos/carte-nautique-baie-kotor-details.jpeg",
+    "photos/carte-nautique-port-kotor-amers.jpeg",
+    "photos/carte-navigation-maritime-port-kotor-itineraire.png",
+    "photos/chapelle-colline-verdoyante-kotor-arriere-pays.png",
+    "photos/defense-caoutchouc-quai-kotor.jpeg",
+    "photos/eglise-colline-vue-kotor-foret.png",
+    "photos/fort-marin-entree-kotor.png",
+    "photos/fort-maritim-collines-kotor-vue-mer.png",
+    "photos/fort-maritime-entree-kotor.png",
+    "photos/fort-montagne-vue-kotor-port.png",
+    "photos/ilots-religieux-kotor-baie.png",
+    "photos/jetee-port-kotor-batiments-montagneux.jpeg",
+    "photos/maisons-cotieres-port-kotor-lighthouse.png",
+    "photos/panorama-eglise-colline-kotor-mer.jpeg",
+    "photos/panorama-montagneux-port-kotor-baie.jpeg",
+    "photos/petit-edicule-cotier-kotor-paysage-marin.png",
+    "photos/phare-entree-baie-kotor-montagne-2.png",
+    "photos/phare-entree-baie-kotor-montagne.png",
+    "photos/phare-entree-baie-kotor-montagnes.png",
+    "photos/phare-entree-baie-kotor-rochers.png",
+    "photos/phare-entree-port-kotor-vegetation.png",
+    "photos/quai-cotier-port-kotor-montagnes.jpeg",
+    "photos/vue-cotiere-ville-kotor-montagnes.jpeg",
+    "photos/vue-eglise-montagne-kotor.jpeg",
+    "photos/vue-lointaine-forteresse-kotor-montagnes.png",
+    "photos/vue-urbaine-collines-kotor.png"
+  ],
+  "guide_port": {
+    "port_coords": "42.4246, 18.7712",
+    "port_apercu": "Kotor est situé au fond d'un fjord naturel entouré de montagnes. La ville, d'apparence médiévale, est fortifiée et marquée par une histoire riche. Son économie est tournée vers le tourisme, et son patrimoine est classé par l'UNESCO.",
+    "att_carac": "Les amers sont distincts et bien visibles. La côte est montagneuse, ce qui rend les vents irréguliers. Les goulets et vallées influencent fortement les conditions locales.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "VHF"
+      ]
+    ],
+    "ep_salut": "3 coups de sifflet longs (10 s) en passant devant les îles Madonna de Scapello et San Giorgo.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Le pilote est pris à l'entrée de la baie de Topla. Il est professionnel et parle anglais.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Un remorqueur militaire est disponible à Tivat, mais n'a pas été utilisé.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Aucun ravitaillement en combustible possible à Kotor.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Eau industrielle avec forte salinité. Ravitaillement en eau potable possible par camions citernes.",
+    "rav_elec_dispo": "Partiel",
+    "rav_elec_spec": "220V",
+    "rav_elec_obs": "Pas de bornes 440V. Branchement possible sur le port de plaisance (380V – 50Hz – 125A).",
+    "med_ssp": "Deux pharmacies en centre-ville. Hôpital civil à 500m du port.",
+    "med_hopitaux": "Hôpital civil à 500m du port. Caisson hyperbare à l'hôpital de Meljine près de Herceg Novi.",
+    "telephones": [
+      [
+        "Capitaine du port",
+        "381 82 325 581",
+        ""
+      ],
+      [
+        "Fax capitaine du port",
+        "381 82 325 578",
+        ""
+      ],
+      [
+        "Police",
+        "92",
+        ""
+      ],
+      [
+        "Police locale",
+        "362 1012",
+        ""
+      ],
+      [
+        "Jugobank",
+        "082 32 53 10",
+        "Bureau de change"
+      ],
+      [
+        "Poste centrale",
+        "85 330",
+        ""
+      ],
+      [
+        "Montenegro Express",
+        "325 627",
+        "Compagnie de bus"
+      ],
+      [
+        "AVIO BOKA",
+        "082 325 189",
+        "Location de voitures"
+      ],
+      [
+        "MERIDIAN",
+        "381 82 111 88",
+        "Location de voitures"
+      ],
+      [
+        "Gare maritime",
+        "323 75 80",
+        ""
+      ],
+      [
+        "Gare routière",
+        "349 72 22",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine du port : M. Drakulovic. Autorités militaires : CV Bulatovic (CEM marine monténégrine).",
+    "cp_circulation": "Le personnel doit détenir sa carte d'identité et une attestation signée du commandant. Les déplacements hors de Kotor ou Tivat doivent être signalés à l'attaché de défense.",
+    "cp_locales": "Interdiction de photographier certains édifices signalés par des panneaux.",
+    "cp_incendie": "Caserne des pompiers à 500m de la ville sur la route de Tivat et Budva.",
+    "cp_douane": "Poste mobile de douane sur le quai principal.",
+    "cp_autorisations": "Les plongées sous coque sont autorisées après accord du commandant du port.",
+    "cultes_lieux": "Église catholique Ste Claire (messe à 19h), Église orthodoxe Saint Nicolas (ouverte de 08h00 à 13h00 et de 17h00 à 19h00).",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "ep_remor_nb",
+      "rav_comb_types",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      }
+    ]
+  }
+}

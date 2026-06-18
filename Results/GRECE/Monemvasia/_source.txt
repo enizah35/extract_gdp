@@ -1,0 +1,337 @@
+### SOURCE: Monemvasia.doc
+
+Guide particulier du port de Monemvasia
+(Grèce - Péloponnèse)
+
+Edition : 1991                                                   
+
+Dernière correction :                                      
+Juillet 1991
+
+Derniers bâtiments ayant fait escale dans ce port :
+PERSEE - LYRE.:                                                    Juillet 1991
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+On ressent une étrange impression de « bout du monde » lorsque l’on parvient à Monemvasia jadis nommée Malvoisie par les français. Cette silencieuse petite cité fortifiée médiévale à demi ruinée se dissimule, face à la mer, sur le versant d’un rocher abrupt qu’une simple jetée relie à la côte, dans un site particulièrement spectaculaire.
+Formant une presqu’île constituée d’un rocher haut de 300 mètres et d’un isthme étroit que renforce une digue coupée d’un port. Monemvasia tient son nom de la locution grecque "moni émavassis", "unique entrée".Les anciens connaissaient bien cet endroit. Ils mirent souvent à profit sa valeur stratégique. Le fort défendait à la fois la côte et la vaste baie d’Epidave timera qui a servi de port tout au long de l’histoire.
+Fortifiée par les Byzantins au moment des invasions slaves, Monemvasia tomba aux mains de Guillaume de Villehardoin en 1248 après trois ans de blocus. Les francs réparèrent le château que Guillaume dut rendre en en 1263 à Michel VIII Paleologue.
+Durant le despotat de Morée, les Byzantins entretiennent un commerce actif à Monemvasia, située sur la route de Constantinople. Puis l’îlot appartient aux turcs, mais les vénitiens l'occupent à deux reprises, de 1464 à 1540 et 1690 à 1715.
+A l’heure vénitienne, "Napoli di Malvasia" (Naples de Malvoisie) joue un rôle important comme escale et centre d’échange avec le LEVANT, la place étant protégée par une citadelle, une enceinte  et un port fortifié. La ville comprend alors plus de 30 000 habitants et une quarantaine d’églises.
+Durant tout le Moyen - Age, et jusque ’au XIXème siècle, le port exporta le « Malvoisie », vin blanc liquoreux provenant non seulement de la région mais surtout des îles de l’Egée.
+Aujourd’hui, la ville n’a même pas les tribunaux qu’elle avait au siècle dernier, et son ancienne école secondaire n’a rouvert ses portes qu’en 1977 à YEPHIRA, dans l’intérieur. Malgré une légère amélioration dans l’infrastructure, les résidents continuent d’émigrer de Monemvasia.
+Ce n’est que pendant quelque mois de la saison touristique que les restaurants et les "kafénia" (cafés) de Yéphira débordent de touristes venus du monde entier, dans un fourmillement de couleurs. Monemvasia et Yéphira, dit "Monemvasia-la-Neuve" forment une cité très accueillante, l’une pleine d’histoire, l’autre, pleine de charme. Le petit port de pêche / plaisance et le quai pouvant accueillir des bâtiments de moyen tonnage, sont des atouts supplémentaires pour y faire le détour.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions Nautiques D 5
+- Carte grecque 431/1 + cartouche
+
+2.2. Caractéristiques particulières
+L’atterrissage ne pose aucune difficulté en raison d’un excellent découpage de la côte au radar.
+L’île de Monemvasia est remarquable: 1,8 km de long - 300 mètres de hauteur.
+
+2.3. Mouillages extérieurs
+En fonction des vents dominants, on peut mouiller d’un côté ou de l’autre de la digue (préférer le mouillage nord au mouillage sud compte-tenu des fonds.
+Le PERSEE et la LYRE ont mouillé à proximité de la digue Monemvasia par 20 mètres de fond.
+
+2.4. Heure en service
+L'heure en service est l'heure Charlie en été et l'heure Bravo en hiver. Le changement d'heure a lieu le dernier dimanche de mars et d'octobre.
+
+2.5. Veille radio
+Inexistante.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Néant.
+
+3.3. Remorquage
+Néant.
+
+3.4. Conditions d'accostage
+Le quai permet un accostage dans ses 80 premiers mètres, jusqu’à une hauteur d’eau de 4 mètres.
+Les bâtiments de la taille d’un chasseur de mines peuvent accoster sans problème.
+
+3.5. Amarrage
+Le quai ne possède pas de défenses. Il y a 6 bollards bien répartis sur la longueur du quai.
+Le petit pont sous la digue permet le passage d’un zodiac.
+
+3.6. Equipement des postes d'amarrage
+Eau et électricité ne sont pas disponibles sur le quai.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le capitaine du port est un habitant de Yéphira -  : 61110
+Il ne parle ni anglais, ni français.
+
+4.2. Circulation du personnel
+Aucune restriction.
+
+4.3. Horaire des permissionnaires
+Aucune consigne particulière.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+Néant.
+
+4.8. Douane – Police
+Pas d'information.
+
+4.9. Autorisations diverses
+Pas d'information.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul honoraire de France à Nauplie : réputé pour sa remarquable disponibilité et son efficacité. 
+Monsieur Antoine ANGELONIDES
+5, rue KOTSOMOPOULOU - NAUPLIE (21100)
+ : 0752   28390 / 28551
+Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+ : (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes 
+724 02 57 - (00 30 69) 37 05 43 08 (portable)
+Secrétariat :  724 44 68
+
+5.2. Autorités locales
+Pas d'information.
+
+5.3. Visites
+Pas d'information.
+
+5.4. Presse et information
+Pas d'information.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l'Euro.
+
+6.2. Postes – Courrier
+Le bureau de poste se trouve à Yéphira dans la rue principale. (5 minutes à pied du débarcadère)
+
+6.3. Téléphone
+Il existe un centre de communications un peu à l’écart dans la ville : 3 cabines téléphoniques, possibilité de communication internationale et d’envois de télégrammes: ouvert en été de 08H00 à 15H00 (semaine) de 08H00 à 13H00 (Dimanche).
+
+6.4. Transports locaux
+Il existe une station de taxis au centre ville.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas de possibilité de ravitaillement en gazole marine.
+
+7.2. Eau
+Pas de branchement à quai.
+
+7.3. Electricité
+Aucune possibilité.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Possibilité d’achats de vivres chez les commerçants locaux.
+Fruits et légumes en quantité. Prix honnêtes.
+
+7.5. Fournitures diverses
+Néant.
+
+REPARATIONS
+Pas d'information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Non évaluée.
+
+9.2. Règlement de santé
+Pas d'information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pas d'information.
+
+9.4. Hôpitaux et formalités d'admission
+Pas d'information.
+
+9.5. Drogue
+Pas d'information.
+
+DISTRACTIONS
+
+10.1. Sport
+Pas d'information.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d'information.
+
+10.3. Excursions
+Promenade à Monemvasia.
+
+10.4. Spectacles
+Pas d'information.
+
+10.5. Hôtels Restaurants
+Plusieurs hôtels et restaurants en ville.
+
+10.6. Cérémonies et fêtes locales
+Pas d'information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d'information.
+
+CULTES – CIMETIERES
+a) Lieux de culte Horaires
+Eglise orthodoxe à Monemvasia.
+b) Cimetière français
+Néant.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

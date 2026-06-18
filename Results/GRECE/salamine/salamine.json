@@ -1,0 +1,198 @@
+{
+  "port": {
+    "nom": "salamine",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.9667,
+    "lon": 23.5
+  },
+  "quais": [
+    {
+      "nom": "Quai N°1 Est",
+      "axe": "202°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 10 mètres",
+      "defenses": "1 défense tous les 15 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai N°2",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 15 mètres",
+      "defenses": "Débordoirs garnis de caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Appontements « Provlitas Kilkis »",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/bateaux-militaires-quai-port-salamine-2.jpeg",
+    "photos/bateaux-militaires-quai-port-salamine.jpeg",
+    "photos/batiment-amarre-quai-salamine.jpeg",
+    "photos/bouee-isolee-salamine-oiseaux-marins.jpeg",
+    "photos/entree-ecluse-port-salamine.jpeg",
+    "photos/installations-quais-salamine-reservoirs-tuyaux.jpeg",
+    "photos/remorqueur-port-salamine-a441.jpeg",
+    "photos/vue-generale-port-salamine-bateaux.jpeg",
+    "photos/vue-generale-port-salamine-navires.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "37.9667, 23.5",
+    "port_apercu": "Salamine est une île grecque située dans le golfe Saronique, à proximité d'Athènes. Elle est connue pour son histoire maritime, notamment la bataille navale de 480 av. J.-C. L'île abrite une base navale militaire et un port civil. Le climat est méditerranéen, avec des étés chauds et secs et des hivers doux.",
+    "att_carac": "L'atterrissage est facilité par la présence de nombreuses îles et de feux remarquables. Le chenal est sain et bien balisé, avec une vitesse limitée à 7 nœuds. La présence de remblais et de terminaux non cartographiés nécessite une approche prudente.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact initial"
+      ],
+      [
+        "09",
+        "156.45",
+        "Communication avec les moyens portuaires"
+      ],
+      [
+        "12",
+        "156.6",
+        "Pilotage civil"
+      ]
+    ],
+    "ep_salut": "Grand pavois durant trois jours pour la fête nationale grecque (23, 24, 25 mars).",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Les pilotes ont généralement du retard malgré la confirmation des horaires d’appareillage et d’accostage.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Deux remorqueurs militaires disponibles (1000 CV et 800 CV).",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazoil",
+    "rav_comb_obs": "Ravitaillement possible aux quais des appontements « Provlitas Kilkis » à l’aide d’une manche reliée à un ravitailleur de la marine grecque.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Ravitaillement possible aux quais des appontements « Provlitas Kilkis » à l’aide d’une manche reliée aux installations du quai.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "400 A",
+    "rav_elec_obs": "Des boites de connexion électrique sont présentes sur le quai, mais le régime de neutre est différent de celui utilisé en France.",
+    "med_ssp": "Hôpital militaire général d’Athènes : 74-94-000. Kinésithérapeute-ostéopathe civil francophone : M. Boulanger Dimitri, 19 rue Irodotou, Athènes.",
+    "med_hopitaux": "Hôpital militaire général, Messogeion et Katechaki, 115 25 Athènes, tel : 74-94-000.",
+    "telephones": [
+      [
+        "Police",
+        "100",
+        ""
+      ],
+      [
+        "Pompiers",
+        "199",
+        ""
+      ],
+      [
+        "Renseignements",
+        "131",
+        ""
+      ],
+      [
+        "Base navale SALAMINE",
+        "210 46",
+        ""
+      ],
+      [
+        "Duty officer",
+        "49 214 ou 49 686",
+        ""
+      ],
+      [
+        "Duty officer in fleet headquarters",
+        "49 028",
+        ""
+      ],
+      [
+        "Commandant",
+        "49 221",
+        ""
+      ],
+      [
+        "Administration Division",
+        "49 222",
+        ""
+      ],
+      [
+        "Supply division",
+        "49 700",
+        ""
+      ],
+      [
+        "Naval weapons Division",
+        "49 900",
+        ""
+      ],
+      [
+        "Technical division",
+        "49 800",
+        ""
+      ],
+      [
+        "Port control officer on duty",
+        "49 747",
+        ""
+      ],
+      [
+        "Fire brigade",
+        "49 334 ou 49 666",
+        ""
+      ],
+      [
+        "Hôpital",
+        "49 611",
+        ""
+      ],
+      [
+        "Police",
+        "49 160 ou 49 264",
+        ""
+      ],
+      [
+        "Check point n°3 (Perama)",
+        "31 688",
+        ""
+      ],
+      [
+        "Check point n°4 (entrée principale)",
+        "49 162",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant de la COMHELFLEET (Commodore), Capitaine de vaisseau G. PITSIKAS, commandant de la base navale de SALAMINE.",
+    "cp_circulation": "Les déplacements du personnel sont libres à l’intérieur de l’enceinte militaire, sous réserve de posséder une pièce d’identité.",
+    "cp_locales": "",
+    "cp_incendie": "Fire brigade : 49 334 ou 49 666.",
+    "cp_douane": "",
+    "cp_autorisations": "Plongées sous coque uniquement après accord de l’officier de liaison en début d’escale. Prévenir SALAMIS BASE sur VHF16 du début de la plongée.",
+    "cultes_lieux": "Plusieurs églises orthodoxes à Paloukia. Église de St Denis (Cathédrale catholique romaine) à Athènes.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "LA FAYETTE",
+      "Avril 2003"
+    ],
+    [
+      "CASSARD",
+      "Mars 2003"
+    ]
+  ]
+}

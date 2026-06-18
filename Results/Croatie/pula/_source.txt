@@ -1,0 +1,507 @@
+### SOURCE: Pula.doc
+
+Guide particulier du port de Pula
+(Croatie)
+
+Edition : 2000                                                 
+
+Dernière correction :                                      
+Mars 2000
+
+Derniers bâtiments ayant fait escale dans ce port :
+QM ANQUETIL:                                                      Mars 2000
+PLUTON					 Juin 2017
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Géographie.
+La. superficie totale de la Croatie est de 87.677 Km2 dont 56.610 de terre et 31.067 Km2 maritime ce qui représente 1.185 îles et une bande côtière de 1.800 Km
+Le pays du nord au sud a :
+        - 500 Km de frontière avec la Slovénie
+        - 330 Km de frontière avec la Hongrie
+        - 930 Km de frontière avec la Bosnie
+        - 250 Km de frontière avec la serbie-monténégro.
+Il est à noter qu’il n’y a pas de frontière commune avec l’Italie qui est seulement à 50 Km
+La répartition selon les grandes villes est la suivante :
+        - 700.000 habitants à Zagreb, capitale
+- 190.000 habitants à Split
+- 170.000 habitants à Rijeka
+- 100.000 habitants à Osijek
+- 76.000 habitants à Zara
+- 62.000 habitants à Pula
+Climat méditerranéen et continental
+Les langues étrangères comprises en Croatie sont l’allemand, l’anglais ou l’italien.
+Les religions pratiquées en Croatie sont les suivantes :
+        - 76,5 % des croates sont catholiques
+        - 11,1 % des croates sont orthodoxes
+        - 1,2 % des croates sont musulmans.
+Les orthodoxes constituent une forte minorité de Serbes. Les Bosniaques et les Albanais sont traditionnellement des musulmans.
+Histoire
+L’Istrie fut une des régions peuplées en premier en Europe. Son histoire remonte au néolithique.
+On retrouve ensuite la culture romaine suivie de la culture Gréco-byzantine qui l’une et l’autre ont laissé de très nombreux vestiges.
+En 1918 est créée la première Yougoslavie, union des pays slaves de la région, c’est-à-dire regroupant serbes, croates et slovènes. C’est alors le prélude de tous les événements qui vont survenir en Croatie jusqu’à nos jours ; en effet, les serbes sont des vainqueurs de la 1ère guerre mondiale et, à ce titre, obtiennent sans difficulté que cette « union » des peuples slaves soit en réalité une monarchie sous leur férule. Et la situation s’envenime très vite, la Croatie, avec 13 siècles d’histoire derrière elle, n’acceptant pas la perte de son identité juridique et étatique. Les tensions sont vives, les années émaillées d’incidents plus ou moins graves (entre autres, assassinat du roi de Yougoslavie), et ce jusqu’à la 2ème guerre mondiale qui remet en question le régime en place. La Yougoslavie se retrouve dépecée par les troupes allemandes, italiennes, hongroises et bulgares, et la région sombre sous un régime politique pro-nazie. Une résistance antifasciste ne tarde pas à s’organiser (« les Partisans »), exploitée par le chef du parti communiste (illégal) : Tito, qui prend le pouvoir à la fin de la guerre. Il impose alors un régime totalitaire communiste dans la nouvelle Yougoslavie, et mise sur l’idéologie pour réunir les 6 « républiques » qui la composent alors : Serbie, Croatie, Bosnie-Herzégovine, Slovénie, Monténégro et Macédoine, mais là encore, puisqu’ils sont les plus nombreux, les Serbes s’emparent vite de l’appareil dirigeant du pays et tentent d’imposer leur culture à l’ensemble. Un « printemps croate » a lieu en 1971, mais c’est un échec ; conscient de la volonté d’émancipation des minorités, le gouvernement entreprend quand même une refonte de la Constitution en 1974, attribuant à chaque pays membre un statut confédéral. Cela ne suffit pas à enrayer la décomposition de l’union et la Croatie finit par accéder à l’indépendance, au prix de la guerre et de violences (1990 à 1998).
+L’Istrie et Pula
+L’Istrie est devenue en 1991 une zapunija (région) de la Croatie indépendante, après avoir été occupée par les Italiens jusqu’en 1947, puis par l’armée Yougoslave (pro-serbe) jusqu’à l’indépendance. Sur la côte au sud-ouest de l’Istrie se trouve la plus grande ville de la péninsule, Pula, qui compte environ 60 000 habitants. Elle s’étend sur le côté sud-est d’une baie de presque 5 km de long et 2 km de large, et est bâtie au pied de 8 collines basses. Ces conditions géographiques idéales ont permis à Pula de devenir le centre économique, politique et culturel le plus important du nord-ouest de la Croatie. Pula possède également un passé très riche à cause de nombreuses occupations pendant son histoire, entre autres par les Grecs puis les Romains (Antiquité), les Goths, l’église par l’intermédiaire de Constantinople, par les Vénitiens, ce qui explique la présence de nombreux vestiges d’époques très différentes (cf. III. Distractions). Depuis 1947, à l’intégration dans l’état Yougoslave, Pula connaît un important essor industriel et touristique.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 4
+Livre des Feux DD
+ADLL Area 4
+Cartes : 
+- Française : 5793
+- Britannique : GB1426
+- Croate : 100-16
+
+2.2. Caractéristiques particulières
+La côte se découpe très bien au radar et permet un atterrissage au radar.
+Atterrissage :
+- Le feu de la pointe de Peneda ( tour carrée blanche de 15m sur une maison ) est visible à plus de 12Nq.  
+- Le feu de l'île de Girolamo peut être confondu avec une tour blanche, qui n'est pas représentée sur la carte 5793, et se situe 400m plus à l'Est du feu.
+- La tour de la pointe Cristo ( tour carrée blanche avec un sommet rouge ), est visible d'assez loin et apparaît plus tôt que le feu de bout de jetée.
+- Le sémaphore Brdo Muzilj (81m)  n'est pas visible de l'extérieur du port.
+Principaux amers dans le port de Pula :
+- Le  château de Muzilj est bien visible à l’intérieur du port.
+- Le feu de l'île Andrija ainsi que les feux entre l'île Ondrija et la presqu’île Katarina.
+- L'église positionnée en 44°51.75N - 13°50.40 E ( carte GB1426 ) dont le clocher est une tour carrée blanche à colonnes de 25 m de haut environ surmontée d'une statue en bronze.
+- Le clocher positionné en 44°52.31 N - 013°50.92 E.
+- Une tour carrée blanche qui ne figure pas sur la carte GB 1426, a été positionnée en 44°52.49N - 013°48.43E.
+- Une petite tour carrée surmontant une maison sur l'île Monumenti, qui ne figure pas sur la carte GB 1426, a été positionnée en 44°52.60 N - 013°49.35 E.
+- Confondue au milieu de la cimenterie qui occupe toute la presqu'île, la cheminée située sur la presqu'île de Poluotok S. Petar n'est pas visible.
+- L’Amphithéâtre porté sur la carte GB 1426 n'est pas visible.
+La navigation dans le port de Pula est précise, facilitée par de nombreux amers bien placés.
+Marée - Courants :
+Dans le Sud de la pointe Peneda, le courant  (environ 1 nd) porte vers l'Ouest. 
+Le marnage maximal observé était de 0,80m (0,40m calculé aux ATT). Durant toute l'escale à soufflé un vent d'Est modéré.
+
+2.3. Mouillages extérieurs
+Aucun navire au mouillage.
+En mauvais état, le coffre situé dans l'Ouest de l'île Andrija pour 0.3nq reste le seul encore en place.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Contact sur VHF chenal 12 avec « LUKA PULA PILOTS ».
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas salué au canon. Le bâtiment a été accueilli sur le quai par l'ambassadeur de France en Croatie (Mr Albert Turot) et une délégation composée de l'officier hôte ( CF Milhevc, chef d'état-major de région maritime Nord), du chef de la police de Pula, du premier adjoint au maire, de l'attaché de défense (Colonel Decool), et de deux officiers de liaison interprètes ( LV JOSIC et Mlle Lenka Buce). La télévision croate " HR " et la presse régionale " GLAS ISTRE " étaient également présentes.
+
+3.2. Pilotage
+Contact sur VHF chenal 12 avec " LUKA PULA PILOTS " deux heures avant l'HPA. Il semble que le pilotage ne fait pas de veille la nuit quand aucun trafic n'est prévu (trafic portuaire peu dense en hiver).
+Le pilote embarque 0,5nq avant les passes. Le port de Pula possède un seul pilote qui parle anglais et a une bonne connaissance du port, mais pratique très peu car il y a peu de mouvements dans le port.
+Contact deux heures avant l'appareillage. Le pilote et le remorqueur sont à l'heure. 
+Habitué aux manœuvres des navires de commerce à une hélice, le pilote ne maîtrise pas du tout celle d'un bâtiment de guerre. Bien que la manœuvre d'accostage ait été discutée avec celui-ci, le bord a manœuvré sans tenir compte de son avis. Le bord à quai nous a été communiqué par le pilote à son embarquement (quai Ouest Cadavica).
+Dans l'avant-port, la vitesse semble réglementée à 5nd. Le pilote à cependant fait transiter le bâtiment à 8nd après l'appareillage.
+Juin 2017 – Pluton : Le pilote a embarqué à l’intérieur de la baie au niveau du Sud de la digue, le pilote est directif pour le chenalage, n’hésitant pas à demander de couper les virages préparés pour la NAVRES. 
+La prise de contact se fait sur 16 avec dégagement sur 12 pour l’arrivée au port. 
+Indicatif : " LUKA PULA PILOTS ".
+La prise de contact s’est faite sur 09 pour l’appareillage.
+
+3.3. Remorquage
+Aucun remorqueur n’est affecté à Pula, ils viennent de Rijeka.
+Pour l'accostage, le bâtiment avait demandé deux remorqueurs, puis un seul pour l'appareillage, qui n’a pas été utilisé.
+Juin 2017 – Pluton : Le bord a demandé deux pousseurs au service de pilotage (vent traversier supérieur à 20 nds, pour un accostage avec 1 MP). Le service de pilotage ne possède pas de pousseurs. 
+Néanmoins, le bord a pu profiter de deux semi-rigide de 115 Ch., appartenant à la marine Croate. La demande a été faite au patrouilleur Croate qui nous escortait. Celui-ci a appelé sa base navale pour faire pousser ces deux zodiacs. Leur présence s’est avérée indispensable afin de pouvoir ramener le nez, alors que le PE n’étalait plus le vent.
+
+3.4. Conditions d'accostage
+Le quai Cadavica est défendu par des défenses type "Gibraltar" en bon état. L'accostage est effectué directement bâbord à quai. La hauteur du quai est d'environ 2 m. 
+Les autorités croates et l’Attaché de défense avaient insisté pour un amarrage au quai rijeka qui n’a pas été retenu faute de précisions (voir ci-dessus).
+
+Quai passager Gate Rijeka: quai plein très bien défendu et rénové (Cf annexe III - XIII)
+longueur : 100 m
+hauteur : 1 m 
+profondeur mini : 5 m
+numérotation des bollards : néant
+espacement des bollards de couleur noir: 25 m 
+emplacement des défenses : une tous les 2 m
+type de défenses : cylindriques en caoutchouc, de faible épaisseur.
+en bout du quai, présence d’un grand mât de pavillon (repère efficace et bon indicateur de vent) 
+
+3.5. Amarrage
+Le quai Cadavica est défendu par des défenses type "Gibraltar" en bon état. Le quai  ne descend pas droit jusqu'au fond, une "marche d'escalier" le déborde de 2m, située par 7m de fond. Le long du quai, le fond moyen relevé était de 10m.
+Le quai  " Gat Rijeka ", situé au cœur de la ville est bien défendu par des défenses cylindrique en caoutchouc Gibraltar mais la profondeur est incompatible avec les tirants d'eau d'un aviso. Une série de mesures a été réalisée par des plongeurs en coopération avec des plongeurs croates afin de déterminer le profil exact du fond à proximité du quai. A l'avenir, si la marine croate souhaite accueillir un bâtiment de la taille d'un aviso à cet endroit, un important travail de dragage d'aménagement (dragage et équipements du quai) doit être réalisé. L'édition d'une carte précise du port s'impose également.
+.
+3.6. Equipement des postes d'amarrage
+Bollards droits en très bon état avec eau et électricité sur le quai.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Pas d’information.
+
+4.2. Circulation du personnel
+L’accès du port est libre la journée mais fermé la nuit. Un gardien ouvre la porte aux permissionnaires sans aucune difficulté et sans demander de papiers d’identité. Aucune liste de l’équipage n’est demandée
+Juin 2017 – PLUTON : le quai est protégé par des barrières, gardé par 1 personne (forces de sécurité) faisant du quart dans sa voiture).
+
+4.3. Horaire des permissionnaires
+Pas de limitation horaire pour la rentrée des permissionnaires autre que celles fixées par le bord. Deux journées du dimanche ont été accordées avec autorisation de découcher.
+
+4.4. Tenue des permissionnaires
+Tenue de sortie  pour les quartiers maîtres et matelots. Tenue civile à partir de SM.
+La tenue des marins français a  suscité la sympathie des croates.
+Juin 2017 – PLUTON – Tenue civile pour tout l’équipage.
+
+4.5. Patrouilles - Lieux interdits
+La nécessité d’effectuer des patrouilles n’a pas été signifiée par les autorités locales.
+La ville est globalement sure. Attention toutefois, il n’est pas rare que les gens soient armés (armes à feu). La boite de nuit de l’hôtel ISTRIA est connue pour le prix prohibitif des boissons et ses problèmes de prostitution. A éviter absolument.
+Attention également à certains bars qui proposent de la drogue ( café bar par exemple).
+
+4.6. Consignes locales
+Le port de la carte de circulation est obligatoire (la photocopie de la carte militaire suffit)
+
+4.7. Incendie
+Pompiers -  : 193-93
+
+4.8. Douane – Police
+Police -  : 192/+385 52 532 629-92/
+Commissariat de Pula (policijska postaja Pula)
+Trg Republike1, 
+M.Elvis Kubaj, +385 52 532 018 / +385 52 532 700 / ekubaj@mup.hr
+
+Douane -  : 212 977
+
+4.9. Autorisations diverses
+Les plongées sous la coque sont autorisées et ne nécessitent pas la présence de plongeurs croates. Le programme de plongée doit cependant être fourni à l'officier de liaison le jour de l'accostage.
+En mars 2000, une plongée réalisée en coopération avec les plongeurs croates a permis de réaliser le profil du fond au quai RIJEKA. Le profil tracé a été transmis aux autorités croates et à l'attaché de défense. La partie croate a déployé les moyens nécessaires au traitement in situ et au transfert vers un caisson de recompression en cas d'accident de plongée (médecin hyperbariste et ambulance présents sur les lieux de la plongée).
+Juin-2017 : Juin 2017 - PLUTON : autorités prévenues en avance, plongées autorisées pour la durée de l’escale.RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Ambassade de France en Croatie
+HEBRANGOVA 2
+ZAGREB 10.000 CROATIE
+( : (00 385) 1.48.93.600 / 1.48.93.604 (depuis la France)
+b) Militaire
+Attaché de Défense : Colonel Duda +385 98 45 6464  (Armée de Terre)
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+a) Civiles.
+- Préfet : Mr Zufic. Adjoint du préfet : Fabrizio Radin.
+- Maire de Pula : Mr  Zupic. Maire-Adjoint : Mr Robert Cvek.
+- Directeur de la police de Pula : Mr Pimper
+b) Navales.
+- Le commandant de la zone maritime nord : CV Majer
+- deux officiers de liaisons/interprètes à la disposition du QM ANQUETIL: LV JOSIC et Mlle Lenka BUCE. Ils ont fait preuve tous les deux d’une disponibilité remarquable et d’une excellente connaissance du français pour mlle BUCE.
+c) Militaires.
+- Le Commandant de la cinquième région militaire : Général Filipovic (ancien légionnaire)
+- Le Chef d’état-major du 1er corps de la garde présidentielle : Général Skander (ancien légionnaire)
+- Le Commandant de la base aérienne de Pula : Colonel  Mikac
+
+5.3. Visites
+Les visites de courtoisie ont été effectuées à 10h00 aux autorités suivantes:
+- Mr Zufic, prefet
+- Mr Zupic, maire de pula
+- CV Majer, Commandant de la région maritime nord.
+chaque visite a fait l'objet d'une couverture médiatique assurée par la chaîne de télévision "HR" et le journal régional d'Istrie  le "glas istre". 
+En retour un déjeuner officiel a réuni à bord  les autorités suivantes
+- l'ambassadeur de France en Croatie
+- le préfet 
+- le maire de Pula
+- le commandant de la région maritime nord
+- le chef d’état-major
+- l’attaché de défense
+- les officiers de liaison.
+Un coquetel a été organisé  plage arrière (météo très favorable pour la saison) pour une centaine d’invités.
+
+Juin 2017 Pluton : Absence du maire et du Joupan (Préfet) lors des visites de courtoisie, finalement représentés par leurs adjoints (Maire-Adjoint : Mr Robert Cvek, et Adjoint du préfet : Fabrizio Radin). Visites réalisées conjointement à la mairie de Pula.
+
+5.4. Presse et information
+La télévision croate « TV HR » et le journal régional « Glas Istre » ont assuré une couverture médiatique de l’escale ( arrivée du QM ANQUETIL, visites de courtoisie du Commandant et interview de l’ambassadeur de France, du Commandant et de l’attaché de défense).
+Un article de presse est paru le lendemain de notre arrivée. Les journalistes proposent un CD ROM de photos numériques de l’escale, vendu assez cher (800,00 francs) mais qui peut être intéressant pour un  bâtiment n’ayant pas embarqué de photographe. 
+Contact journaliste: CRISTIAN BRUNO GALIC -  : 591531
+On ne trouve pas la presse française à PULA.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie croate est le KUNA. il existe des coupures de 500,100,50,20,10 et 5 KUNA.
+Le pouvoir d’achat  d’un français en Croatie est en moyenne de 30% supérieur à la France.
+
+6.2. Postes – Courrier
+(Hrvatska posta) : Danteov trg 4, 
+Tèl. : 072 30 33 04
+Horaire : 7h-20h
+Les bureaux de postes et les boites aux lettres sont nombreux dans toute la ville.
+
+6.3. Téléphone
+Les cabines téléphoniques de couleur bleue sont très nombreuses. Elles utilisent des cartes à puces semblables aux françaises. Vers la France. (00 33 +9 chiffres; en cas d’échec, essayer 99 33 + 9 chiffres)
+En 2000,  Le port n’a pas été en mesure de fournir une liaison téléphonique filaire.
+Le bord disposait exclusivement de 2 téléphones portables.. Les téléphones sont crédités en communications avec des cartes prépayé. Le shipchandler a proposé de prêter gracieusement sa ligne téléphonique filaire pour permettre les accès Internet quotidiens en vue de l’envoi et la réception d’E-mails.(Sur cette ligne il a été constaté que le débit était de 12 Kbits/s).
+Juin 2017 –Pluton : Indicatif international : +385. Téléphones (avec carte SIM) loués par le bord et achat de deux cartes SIM prépayées valides 7 jours (Internet 4G illimitée pour utilisation dans modem COVIE et VPN Intradef).
+Réseau mobile TELE2.
+
+6.4. Transports locaux
+Les lignes de bus sont nombreuses et desservent bien la ville.
+Liaisons ferroviaires et routières avec les villes voisines. La gare se trouve à l’ouest de la ville à environ 1 km des arènes.
+Liaisons maritimes avec Venise, Rijeka et les autres ports de l'Adriatique.
+Aéroport à 8 km à l'Est.
+RAVITAILLEMENT
+
+7.1. Combustible
+La société proposée, en relation avec le shipchandler, est la suivante :
+S&P and BUNKER DPT - Trg Ivana Koblera 2
+HR - 51000 RIJEKA / CROATIA
+ : 00385 - 51 - 211 794 / 211 798 - Fax : 00385 - 51 - 215 357 - telex : 24153 JADRA RH
+e-mail : bunkering@jadroagent.com
+La délivrance minimale est de 40 m3 ; en deçà, la société applique une augmentations du prix.
+Le ravitaillement du QM ANQUETIL n'a pu être réalisé pour deux raisons :
+- mauvaise qualité du gazole proposé (gazole MGO DMA - ISO 8217/96): 
+densité : 0,874 T/m3
+indice de cétane : 40
+teneur en soufre : 0,92% du poids
+- impossibilité d'effectuer le ravitaillement par camion citerne venus de RIJEKA.
+L’Attaché de défense a précisé qu’avec un préavis suffisant un ravitaillement par camion avait pu être facilement organisé (y compris depuis SPLIT)
+
+7.2. Eau
+Le ravitaillement en eau s'effectue par l'installation du quai CACAVICA. Elle est équipée d'un compteur fiable et nécessite l'emploi d'un raccord OTAN. Les pleins ont été effectués chaque jour à l'heure convenue avec le shipchandler. Le débit est de 8 T/h, la pression de 2 bars. L'eau délivrée est potable ; elle a néanmoins été traitée (deux fois la dose).
+Aucune bouche n'est disponible au quai RIJEKA ; compte tenu de la largeur du quai et de la nature de son revêtement, le ravitaillement en eau y semble difficile.
+Juin 2017 – Pluton : Quai Gate Rijeka équipé en branchement en eau avec raccord OTAN. Aucun problème constaté. (Cf annexe III - I) 
+
+7.3. Electricité
+Juin 2017 – Pluton : Prise type-industriel en 3ph+N et terre. Câble branché en 3ph + terre. 125 A protégé par disjoncteur 125A + différentiel 30mA. Coffret récent et en bon état. Le disjoncteur différentiel est trop sensible pour le démarrage de certaines installations (Convertisseur 50/400Hz et Immunisation). Défaut d’isolement permanent, très certainement à cause du couplage du transfo de quai. (Cf annexe III - XIII)
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Fournisseur : la société « JOADRAGENT »
+Prix tout à fait correct.
+Marchandise de bonne qualité, en particulier les crudités. Attention toutefois à la viande qui bien que mentionnée comme étant surgelée à la commande, a été livrée fraîche.
+
+7.5. Fournitures diverses
+Eaux noires
+L'évacuation des eaux noires a été réalisée par une société affrétée par le shipchandler, mettant à disposition un camion citerne. Le service est ponctuel ; il faut toutefois noter que l'évacuation des eaux noires n'a pas été possible le samedi et le dimanche. La facturation est faite au m3
+Ordures ménagères : 
+Une benne a été mise à la disposition du bâtiment sur le quai ; l'enlèvement de la benne a été réalisé de manière quotidienne. Le tri sélectif des déchets n'est pas exigé. La facturation est faite au m3. 
+Juin 2017 – Pluton : passage quotidien à 09h00 locale, d’une benne à ordure.
+REPARATIONS
+Le chantier de construction navale est de bonne taille. Un bâtiment d’une longueur de 250 m environ était en construction lors du passage de l’ANQUETIL.
+Grues jusqu'à 75 tonnes aux chantiers. Bassins de radoub et cales de halage dont une de 400 tonnes.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+L’état sanitaire de la ville et de la région est excellent. Aucune précaution particulière n’est à prendre.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Ambulance -  : 194-94
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital général de Pula,
+Zagrebacka 30,
++385 52 376 000
+L’Hôpital militaire se situe à proximité du port. 
+Polyclinique avec caisson de recompression : 217-877
+
+9.5. Drogue
+Beaucoup de drogue circule dans certains bars.(Café Bar). Il semble facile de s’en procurer.
+DISTRACTIONS
+
+10.1. Sport
+Les infrastructures sportives sont nombreuses. Club d’aviron près des arènes, nombreux tennis et piscines dans la zone MARINA VERUDA.
+En 2000, un match de football a été organisé avec l’armée croate dans un gymnase. Excellente ambiance (près de 200 spectateurs pour la plupart militaires) et bon esprit sportif.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Une excursion à l’île de Brioni a été organisée par l’amirauté croate. Cette île a été utilisée par Tito au pouvoir pour recevoir les chefs d’état et personnalités étrangers; il s’y était fait construire de somptueuses demeures à son usage et pour ses invités. On lui a fait présent de nombreux animaux exotiques qu’il conservait dans son zoo particulier. Les paysages de l’île sont magnifiques car celle-ci est admirablement préservée; en effet, la circulation y est interdite, et personne n’y habite. Seuls quelques hôtels permettent aux touristes de dormir sur place. On peut également visiter les ruines d’une villa romaine autour de laquelle s’était construit un village antique. La côte y est magnifique, l’eau turquoise et verte, et les différents animaux qui y vivent en liberté (mouflons, cerfs) taillent les pelouses et les arbres et donnent l’impression que l’île est entretenue par une armada de jardiniers.
+Toute la côte ouest de l’Istrie est très jolie. La visite de Rovinj ou d’autres villages « de pêcheurs » sur la côte est recommandée.
+Juin 2017 – Pluton : Excursion sur l’île présidentielle de Brioni, en présence de l’ambassadeur français en Croatie.
+
+10.4. Spectacles
+La ville possède un théâtre très proche du port.
+En saison, des représentations sont également données aux arènes.
+
+10.5. Hôtels Restaurants
+Hôtels.
+- PALMA - Verudela -  : 590 760
+- RIVIERA – SPLITSKA -  : 211 166 (c’était l’hôtel de l’attaché de défense)
+Restaurants.
+- FANTAZIJA - Arsena Vivode 35 -  : 506 306
+- MILAN - Stoja 4 -  : 210 200 (en sortant du quai où se trouvait l’Anquetil, à droite à 5 minutes à pied, un des plus cotés de Croatie)
+- KARLO
+- STARIGRAD - 2 restos: le 1er: Stoja 66 -  : 386 640, le 2nd: Sisplac 3 -  : 213 808
+- BORGHESE - Ulica Monte Paradiso 25 -  : 215 255
+- OAZA - Padulj 3 -  : 534 043
+Tous ces noms nous ont été recommandés par l’officier de liaison croate; pour ce qui est du MILAN, il a été testé, et approuvé!
+Quelques boîtes de nuit ou bar-boîtes sont à votre disposition dans la ville et aux environs:
+- MONTE SERPENTE (Demander aux Taxis, ils connaissent)
+- CULT (se trouve à Pomer au Nord de Pula à 7 km)
+- PODRUM (se trouve à Véruda)
+- COCCO BAR
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires.
+La chapelle Vierge de la mer se situe à environ 500 m du port. L’aumônier présent à bord y a concélébré une messe (2000).
+Horaires: 09H00 - 10H30
+b) Cimetière français.
+Néant.
+
+Juin 2017 – Pluton
+Culte catholique : 
+- Cathédrale : Trg sv. Tome 2 - +385 52 222-538 
+- Eglise Saint-Antoine : Scalierova ul. 22A
+
+Culte musulman : 
+- Mosquée : Ul. Leonarda da Vincija 11 - +385 52 211 175 
+
+Culte juif : pas de temple
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres et RETEX
+III – XIII – PLUTON – Juin 2017
+
+### SOURCE: III – XIII – PLUTON – PULA – Juin 2017-RETEX MAN-NAVRES-LOG pour quai Rijeka - vld CDT.pptx
+RETEX NAVRES/MAN/LOG  PULA
+NAVRES-ACCOSTAGE PULA du 28 /06/20167 - EMT N MANOEUVRE CRENEAU HORAIRE : 1600B – 1700B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: MP Bd + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 8m puis 5m PDG		: non SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : 8 N ds puis 5 N ds DISTANCE ARRET	: Immédiat SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 5m FOND                                         : VASE 30M PUIS 20M GENERALITES VENT : 15h00: SE 17nds / raf 20 16h00: SE 20nds / raf 25 HOULE	: NEANT NEBU : 7 VISI	: BV SITUATION	: jour MAREE : PM 1520 0,75m  BM 2048 0,5m ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) VHF 17 (Zodiac 115 cv) A/O pilote ou OPS GPD Externes de travail VHF 16 « PULA port control» VHF 12/16 « LUKA PULA pilot » Rappel 2h avant Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage FLA : plage AR Coupée : plage AR SENIN :	pas de detection de danger DMP: 5 0 Yd MATERIEL RAS INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS
+177° 134° 205° Balaguier 0,55 Nq 109,5° Fx V 0,326 Nq Vielle 028° (Cheminée) 0,72 Nq (digue) Entrée NAVRES 0,10 Nq PDS = 8 m 081° 088° 021° 094° 500m 1,9 Nq 1000m 600m Route annulée Prise d’une route plus ENE pour prendre du tour par rapport au virage de la digue La route au 021° portait sur cet amer d’ op portunité (entre les immeubles)       ( cf diapo suivante) RETEX: Le pilote fait couper les virages  pour le chenalage (RAS)
+Route au 021°
+Idée de manœuvre 116 PLT 2 Zodiacs de la marine Croate (115 cv) PLT
+Manœuvre Arrivée sur 1 MP avec vent de 20 nds décollant. Présentation AV 10 sur Bd en longeant le quai (4,5 nds ), barre à zéro et en utilisant le PE pour ajuster l’axe de présentation. Passage AR 7 puis AR 10 sur une fois la passerelle passée le quai. L’AV n’ayant pas passé assez rapidement son traversier, un zodiac croate a été utilisé en pousseur pour ramener le nez (PE droite toute inefficace, bâtiment stoppé). RETEX: la présence des zodiacs en pousseurs de secours est indispensable. Un grand pavillon croate, situé en bout de quai permet de bien évaluer la force du vent.
+Quai des passagers – POSTE A1 Longueur: 1 00 m Orientation du quai: 101°, 281° Profondeur mini du quai : 05 m Bollards tous les 25 m D éfenses tous les 5 m Hauteur 0,7 m ORDRE DE PASSAGE DES AUSSIERES (TBC): - GARDE AV / TRAVERSIER AR ASAP TRAVERSIER AV ASAP / GARDE AR POINTE AV / POINTE AR PLUTON
+COUPEE PLAGE AR
+CARRACTERISTIQUES DU QUAI
+Branchement électrique Prise type-industriel en 3ph+N et terre. Câble branché en 3ph + terre. 125 A protégé par disjoncteur 125A + différentiel 30mA. Coffret récent et en bonne état . Le disjoncteur différentiel est trop sensible pour le démarrage de certaine installations (Convertisseur 50/400Hz et Immunisation). Défaut d’isolement permanent, très certainement à cause du couplage du transfo de quai.
+NAVRES-APPAREILLAGE PULA du 30 /06/20167 - EMT N MANOEUVRE CRENEAU HORAIRE : a/c  1800B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2 MP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 5 m puis 8m PDG		: non SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV 25 DISTANCE ARRET	: Longueur du bateau SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 5m au niveau du quai FOND                                         : VASE 20M PUIS 3 0M GENERALITES VENT : S 15-20 Nds HOULE	: NEANT NEBU : 8 VISI	: MV SITUATION	: jour MAREE : PM 1712 0,75m  BM 0023 0,45m ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « PULA port control» VHF 12/16 « LUKA PULA pilot » Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage SENIN :	pas de detection de danger DMP: 5 0 Yd MATERIEL RAS INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS
+Idée de manœuvre PLT PLT AV SUR LA GARDE
+Manœuvre Appareillage sur 2 MP avec vent de 20 nds décollant. Avant sur la garde Bd AV10. Le bord ne s’explique pas, pourquoi il aura fallu autant de puissance pour pouvoir décoller le cul du quai. Les deux machines AR 5 et du PE pour diminuer l’effet d’aulofée. Retournement par la gauche Td AV 15 / Bd AR5 / Barre toute à gauche / PE 100% gauche RETEX: Si le quai masque la plage AR et que le vent est un fort décollant, la prise au vent sur le fardage AV doit contraindre le pivot sur la garde avant si la puissance machine n’est pas assez élevée. Prévoir un éventuel remorqueur, paré à l’AR si besoin, si le vent traversier est supérieur à 25 nds .

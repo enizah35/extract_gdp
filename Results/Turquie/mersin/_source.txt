@@ -1,0 +1,746 @@
+### SOURCE: Mersin.doc
+
+Guide particulier du port de Mersin
+(Turquie)
+
+Edition : 1998  
+                                               
+Dernière correction :                                      
+Juillet 2013
+
+Derniers bâtiments ayant fait escale dans ce port :
+MISTRAL :				Juillet 2006
+JEAN DE VIENNE :			Août 2006
+JEAN BART :				Août 2006
+MONTCALM :				Août 2006
+MONTCALM :				Avril 2008
+LA FAYETTE :				Juillet 2008
+SOMME :				Septembre – Octobre 2008
+ACONIT :				Septembre 2008
+LATOUCHE TREVILLE :		Novembre 2008
+DEGRASSE :				Janvier 2009
+CDT BIROT :				Février 2009   
+DUPUY-DE-LÔME			Novembre 2012 
+CDT BOUAN				Février 2013
+LV LAVALLEE				Juillet 2013
+ACONIT				Aout 2013
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. Mesures de protection
+4.10. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. -- Vidange des eaux de cale
+7.6. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Mersin, ville du sud-est de la Turquie sur la Méditerranée, est la capitale de la province d'Içel (Cilicie). La ville est bâtie à côté des ruines d'un site néolithique et d'un ancien port romain. La population d'environ 1 500 000 habitants en 2008, provient d'origines et de confessions très diverses : kurdes, arabes, libanais, musulmans, chrétiens, juifs...
+L'économie de la ville repose uniquement sur le commerce maritime. Mersin est le principal port importateur de pétrole de la Turquie et possède de nombreuses raffineries, un terminal de conteneurs et une zone franche.
+L'économie de la région de Mersin tend de plus en plus à se diversifier depuis quelques années (grandes cultures de coton, vergers d'agrumes, riziculture et pour 2001 développement du tourisme avec la création de grands complexes hôteliers au sud de Tarsus).
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions Nautiques D6.
+- Livre des feux DE.
+- Cartes françaises 7080 et 7216.
+- Carte GB 2101
+- ENC TR200033, TR300332 ET TR503331
+
+2.2. Caractéristiques particulières
+Situé au fond de Mersin Korfési (golfe de tarse), c'est le port de commerce le plus actif de la région. Moderne et bien équipé, il peut recevoir des grands navires jusqu'a 11,6 mètres de tirant d'eau (pétroliers de 80.000 tonnes). Il exporte principalement du coton, des céréales et des minerais, et importe des machines et des produits manufacturés. C'est aussi un port de pêche et une base navale.
+Compte tenu de l'échelle de la carte 7080, l'atterrissage est tardif. Les amers remarquables ne sont pas tous répertoriés.
+L'origine du chenal, drague a 15 mètres (voir carte 7216), est marquée par deux bouées latérales lumineuses à 0,7 milles au sud-est de l'entrée du port.
+Le relèvement constant du minaret sud au 316.5 conduit dans la passe, large de 300 mètres.
+A l'intérieur, un alignement lumineux au 040.5 mène au poste pétrolier, au nord-est du port, ce chenal est dragué également à environ 14 mètres.
+Pour la sortie, son axe est indique par un feu directionnel établi au coude de la jetée sud.
+Amers  remarquables (carte 7216)
+- le phare, tour blanche de 15 mètres avec toit rouge, caché parmi la végétation et les autres maisons, se distingue mal au sud-ouest.
+- la mosquée aux deux minarets, à 0.9 milles au nord-est du phare, sur laquelle les bâtiments se présentent au 136.5 en relèvement.
+- un grand silo surmonté d'un feu rouge de nuit et d'un pavillon turc de jour.
+- la tour de l’hôtel Taksim (36°48.25 N – 034°37,46 E).
+- les deux grandes jetées dont les musoirs portent des feux.
+Dangers (non observés et non répertories sur la carte 7216)
+Un haut fond couvert de 9.5 mètres d'eau est situe a 0.4 nautique au SSE du feu rouge de jetée d'entrée du port. 
+Au sud-est du phare principal, un banc de sable et plusieurs têtes de corail gisent au nord-ouest de l'isobathe des 10 mètres.
+Port marchand
+Cinq grands moles partent de la rive, d'ouest en est : le grand mole, le mole a grains, le mole coude qui sépare les ports de pêche et de guerre, le mole a charbon et minerais, le mole atas pour pétroliers de 80 000 tonnes. Le port de plaisance forme la racine de la jetée sud. L'affectation des postes est la suivante :
+- postes 1, 2 et 3 : ferries.
+- postes 4 a 8 : quai grain jetty, pouvant accueillir cargos et portes avions. 
+- postes 9 et 10 : en travaux (276 mètres de quai, tirant d'eau 14 mètres).
+- postes 11, 12 et 13 : porte-conteneurs.
+- postes 14 et 15 : céréaliers.
+- postes 16 a 19 : cargos à faibles tirant d'eau.
+- postes 20 et 21 : bâtiments à fort tirant d'eau.
+Les quais sont raccordés au réseau ferroviaire.
+Port militaire
+Le port militaire est situé au nord-est du port marchand dans la zone interdite. Il est constitué de 3 quais de 120 mètres de long et de 5 mètres de large.
+Son accès et sa darse ne sont pas dragués uniformément entre 8 et 8.5 mètres de profondeur , le quai nmr2 est dragué à 7.5 mètres, les profondeurs ne sont donc pas conformes a la carte 7216.
+
+2008 : La mosquée sur laquelle est tracée le relèvement constant au 316.5 sur la carte 7216 est remarquable. Cette route fait passer entre les deux marques latérales marquant le point de prise de pilote. Ces marques sont en réalité à un emplacement différent de celui porté sur la carte ainsi que de celui mentionné dans les ARCS. Mention en a été faite au SHOM. 
+
+POSITIONS DES BOUEES LATERALES D'ENTREE DE CHENAL
+      TRIBORD        36 46.604N 034 39.341E
+      BABORD         36 46.604N 034 39.236E
+
+POSITIONS WGS84
+
+Le château d'eau porté sur la carte en 36°48,515 N-034°39,494 E est remarquable mais ne doit pas être confondu avec les deux autres châteaux d'eau plus petits situés à proximité.
+L'alignement au 040,5° est difficilement exploitable de jour car souvent masqué par les bâtiments de commerce à quai.
+Le silo est bien visible; c'est son extrémité la plus élevée qui doit être relevée.
+Trois nouvelles bouées ont été mises en place à l'intérieur du port. Mention en a été faite au SHOM. Le pilote a tenu à faire passer le bâtiment entre la bouée rouge et la bouée verte à l'aller et entre la bouée rouge et la bouée cardinale sud au retour.
+
+CDT BOUAN Février 2013 : Ni les ENC Turques ni la carte GB ne sont à jour,
+Positions des « nouvelles » bouées :
+
+Bouées latérales d’entrée émettant AIS : 
+	verte 		36°46,62N-034°39,34E
+	rouge 		36°46,42N-034°39,15E
+
+Dans le port :
+	bouée rouge	36°47,48N-034°38,35E
+	espar rouge	36°47,65N-034°38,71E
+	espar rouge	36°47,80N-034°38,85E
+	bouée verte	36°47,40N-034°38,61E
+	bouée verte	36°47,80N-034°38,40E
+	espar vert	36°47,82N-034°39,01E
+	Cardinale SUD	36°47,53N-034°38,51E
+
+POSITIONS WGS84     Elles n’apparaissent pas sur SENIN.
+Par vent faible du quart SE, pas de courant observé
+
+2.3. Mouillages extérieurs
+De nombreux bâtiments de commerce sont au mouillage d'attente dans le sud-ouest des passes.
+Un appontement pétrolier non porté sur les cartes se situe en :
+LATITUDE : 36°46,15NLONGITUDE : 034°43,84EAXE DU QUAI : 024°LONGUEUR DU QUAI : ENVIRON 150 METRES
+
+2.4. Heure en service
+‘BRAVO’  en hiver, ‘CHARLIE’ en été. Le passage en heure d'été ou d'hiver s'effectue à la même date qu'en France.
+
+2.5. Veille radio
+La capitainerie du port veille VHF chenal 12, indicatif "MERSIN PILOT".
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de batterie de salut.
+
+3.2. Pilotage
+Le pilotage est assuré de jour comme de nuit.
+La pilotine est une petite vedette orange.
+Le port dispose de cinq pilotes parlant anglais.
+Le pilote est contacté sur VHF 12, environ 2 heures avant l'accostage, puis à 3 nautiques des passes. Il se prend à 1 nautique des passes près des bouées.
+Les pilotes sont prudents, très compétents et dirigent correctement leurs remorqueurs et leurs pousseurs.
+
+
+Pilotine en juillet 2013
+
+3.3. Remorquage
+Le port dispose de deux remorqueurs de 3500 CV Voight Schneider de 38 tonnes ('Mersin' et ‘Izmir’) coque noire, superstructures blanches et d'un remorqueur classique de 35 tonnes de 2500 CV  ( Sonduren-9).
+Les remorqueurs attendent en général à l'entrée du port, les remorques sont fournies par le bord.
+Ils manœuvrent en général conformément aux ordres du pilote.
+Juillet 2013-LV LAVALLEE : A l’accostage, les remorqueurs n’ont pas été utilisé. A l’appareillage, un des remorqueurs a été pris en flèche pour retourner le bâtiment.
+
+Remorque fournie par le bord.
+
+
+Remorqueurs en juillet 2013
+
+Deux types de remorqueurs observés dans le port civil. Le port militaire possède ses propres RPC mais plus petits.
+
+3.4. Conditions d'accostage
+Port marchand 
+L'activité du port primant sur l'escale d'un bâtiment militaire, il est déjà arrivé que le port demande dans le port de commerce, à deux heures du matin d'avancer de 30 mètres afin de permettre l'accostage et le déchargement d'un porte conteneur.
+Le port de commerce dispose de 21 postes à quai, numérotes de 1 a 21 de l'ouest vers l'est. Les quais 8 a 12 sont réserves aux porte-conteneurs. Ils sont équipés de trois portiques Krupp récents 
+capable de soulever 50 tonnes (couleur orange).
+Les appontements 4 à 7 et 16 à 19 sont équipes de 15 grues (3 à 10 tonnes) peintes en bleu.
+Les quais 12 et 13 sont très bien défendus par des amortisseurs espacés tous les 30 mètres. 
+Le quai 15 est propre malgré sa fonction car balayé quotidiennement.
+Les bittes et les bollards sont bien repartis sur les quais.
+Tous les autres postes sont équipés de pneus n'offrant que peu de protection.
+Le quai a été prolongé entre les postes 6 et 9, les installations ne sont pas terminées.
+CDT BOUAN Février 2013 :
+Poste 14 défendu par de gros pneus. Défenses suffisantes.
+
+Juillet 2013-LV LAVALLEE : le bâtiment était accosté au poste n°14 (quai des céréaliers) tribord à quai. Il est relativement sale et il n’est pas très bien défendu.
+
+
+Poste 14 en juillet 2013
+
+Les postes situés à l’Est de la jetée sont mieux défendus avec la mise en place de défenses type ferry. Il accueillait un pétrolier qui déchargeait sa cargaison par camion ce qui encombrait voire bloquait la circulation sur le quai.
+
+Vue de la partie Est de la jetée en juillet 2013
+
+3.5. Amarrage
+Port marchand
+Les fonds ne sont pas conformes aux sondes indiquées sur la carte 7216. Des zones supplémentaires ont été draguées. Il faut se méfier des petits coffres situés dans les bassins.
+Présence d'un mètre de vase par 10 mètres de fond au poste 13.
+CDT BOUAN Février 2013 :Poste 14, 11m de fond .
+
+Port militaire
+Les 3 quais sont relativement mal équipés, des bollards et des défenses pneus à chaque bollard sont espacés de 22 mètres.
+Bien que le port soit bien abrité, il faut donc prévoir de grosses défenses afin d'assurer la protection du bâtiment.
+Il est a noter que les quais sont fissures transversalement.
+
+2008 : Le quai comportant les postes 16 à 19 est d'une longueur de 480m. Il dispose de bollards tous les 21m et de défenses tous les 5m. Il offre une hauteur d'eau cohérente avec celle précisée sur la carte. Ces quais sont en très bon état.
+
+Février 2009 – Cdt BIROT : L’aviso était accosté au poste 21. Les manœuvres d’appareillage et d’accostage n’ont pas posé de difficulté. 
+
+3.6. Equipement des postes d'amarrage
+Des bouches à eau sont situées sur les quais.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+VHF 12, permanence 24h/24h.
+
+4.2. Circulation du personnel
+La circulation du personnel dans le port est interdite, la location d’une navette est obligatoire (au vu du trafic ce n’est pas un simple confot) , les taxis rentrent dans le port.
+
+Juillet 2013-LV LAVALLEE : Interdit de circuler à pied dans le port. Location d’une navette obligatoire. Il est conseillé de sortir avec ses papiers miliaires car certains douaniers font du zèle, le passeport ne suffit pas toujours pour accéder au port.
+
+4.3. Horaire des permissionnaires
+Pas de restriction.
+A la diligence du bord, il n'y a pas en principe de restriction de la part des autorités locales. 
+La porte d'accès au port à proximité de la base navale ferme de minuit à sept heures du matin. Il faut emprunter la porte principale du port de commerce également contrôlée.
+
+4.4. Tenue des permissionnaires
+Permissionnaires en civil.
+
+4.5. Patrouilles - Lieux interdits
+Il n'est pas demandé au bord de mettre à terre une patrouille.
+A la réunion de sécurité le matin de l’accostage, la mise en place d’un factionnaire à la porte du port militaire a été abordé par l’AAD mais par le port, qui n’y voit pas d’intérêt,  refusé par le bord en 2012..
+Les autorités locales font preuve d'une bonne coopération. Tous les moyens nécessaires à la sécurité du bâtiment sont mis en place dans l'enceinte militaire.
+Il n'y a pas de lieux interdits.
+Février 2009 – CDT BIROT : L’officier de liaison a déconseillé les sorties hors de la ville si elles n’étaient pas organisées en collaboration avec le Ship ou une agence locale. De plus, toute la partie est (par rapport à la sortie du port) de la ville a été interdite aux marins du Birot. 
+
+4.6. Consignes locales
+Les turcs sont des musulmans originaires d'Asie centrale, mais ils se considèrent européens. Ce sont des patriotes ardents et font preuve parfois d'un nationalisme ombrageux. Ils sont musulmans à 98 
+pour cents mais sans aucun fanatisme. Ils boivent de l'alcool (vin ou raki) mais ne mangent pas de porc. En dépit d'un fort taux d'islamisation, la république turque est laïque.
+Il faut noter que les turcs ne supportent pas qu'on les assimile à des arabes, à l'égard desquels ils font preuve d'un fort sentiment de supériorité.
+Les autorités militaires sont rigoureuses en matière de secret.
+Cette notion s'étend parfois à des installations civiles sans qu'il soit possible d'en discuter les raisons. Le personnel militaire jusqu'au plus petit échelon fait montré d'une discipline rigoureuse 
+en général et pointilleuse en particulier pour ce qui est des personnels de permanence, de quart, de garde ou de planton.
+Les turcs sont le plus souvent charmants dans les rapports individuels, mais capables de grands débordements collectifs.
+D'après toutes ces considérations, il est impératif de:
+- respecter absolument tous les symboles nationaux ainsi que   l'effigie d'Ataturk.
+- se déchausser avant d'entrer dans les mosquées et y conserver de la retenue.
+- éviter d'évoquer les questions kurde, arménienne et grecque, et notamment le vote par le parlement français de la reconnaissance du génocide arménien.
+- se garder, sur les sites historiques, d'acheter ou de prélever des antiquités. L'exportation est interdite.
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Le service d'immigration fait remplir une fiche à l'arrivée et au départ (nom du bâtiment, nom du commandant, pavillon, équipage, tonnage net, dernier port, destination, nom de l'agent maritime).
+La police et la gendarmerie ne sont pas brutales mais intransigeantes sur l'application des règlements.
+QG police militaire : 0324 237 89 30
+CDT BOUAN  février 2013 :
+Pour le personnel rejoignant le bord bâtiment par avion doit émettre en anglais un certificat afin d’être en règle vis-à-vis de l’administration. Ce document comporte le nom prénom ainsi que le nmr de passeport et stipule que ce dernier est affecté à bord. Mr Cem Ismen (notre fournisseur) nmr portable 533 293 10 49, s’est chargé de transmettre le document accompagné du passeport du personnel afin de le faire tamponner par le service des douanes.
+
+4.9. Mesures de protection
+
+Accosté au quai n°18 du port de Mersin, le Montcalm a bénéficié du dispositif de protection suivant :
+Escorte depuis les eaux territoriales jusqu’à l’accostage par un patrouilleur des coast guards ;
+Présence d’un planton en arme de la marine turque (relève effectuée toutes les 4 heures environs) ;
+Mise en place d’une rubalise tout autour du bâtiment pour matérialiser la zone sanctuaire d’interdiction 
+Participation aux plongées quotidiennes sous coque (2 plongeurs turcs + 1 embarcation type zodiac)
+
+D’autre part, le quai n°18, moderne, dispose d’un système d’éclairage performant. La densité du trafic routier (et notamment poids lourds) est très importante (jusqu’à une centaine de camions/heure) du fait de la proximité d’une des sorties principales du port. Le trafic aérien est en revanche minime. Enfin, situé dans une partie relativement protégée du port, le trafic maritime est resté faible (4 bâtiments dont 1 militaire en 3 jours d’escale).
+
+Les accès au port sont surveillés et il faut montrer une pièce d’identité à chaque entrée. Les taxis ont néanmoins l’autorisation de venir déposer des clients devant le bâtiment. De même, les autorités portuaires acceptent que des taxis attendent devant le bâtiment pour réaliser des courses. 
+
+4.10. Autorisations diverses
+L'autorisation de plonger tous les jours sous la coque est en générale accordée facilement par l'officier de liaison.
+Deux plongeurs turcs accompagnent les plongeurs du bord et deux autres restent équipés en attente. Une ambulance est également prévue sur le quai en cas de problème.
+Février 2009 – CDT BIROT : En plus des plongeurs turcs, le caisson hyperbare de la base navale de Mersin ainsi qu’un médecin sont mis en alerte le temps de la plongée.
+Juillet 2013-LV LAVALLEE : l’autorisation de plonger a été obtenue par l’officier de liaison. Pour chaque plongée il faut être accompagné par des plongeurs turcs. Les eaux du port sont troubles et il y a de nombreux détritus métalliques dans le fond qui rendent la plongée dangereuse.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et Consulaire
+- Ambassadeur de France (en poste à Ankara)
+Mr Bernard Garcia
+70 Paris Caddesi - Kavaklidere - Ankara
+tél : 0.312.455.45.45 (standard)
+- Consul Honoraire à Iskenderun
+Mr Raymond Makzume
+tél : 0.326.613.81.90
+b) Militaire
+Mission Militaire
+Attaché de défense : COL (air) Patrice Moyeuvre
+portable : 0.533.725.66.92
+tél : 00905 336 968 804 (secrétariat)
+fax : 0.312.441.12.44
+Assistante de l’attaché de défense à Ankara : Adjudant Françoise Delacour 00 90 312 455 46 23 - francoise.delacour@diplomatie.gouv.fr
+
+5.2. Autorités locales
+- Mr Attila Osmancelebioglu, gouverneur de la région
+tèl : 0.324.237.42.43
+- Adjoints au gouverneur :
+Mr Mehmet Démir, tél : 0.324.238.57.58
+Mr Ekrem Yaman, tél : 0.324.238.57.57
+- Mr Macit Ozcan, maire de Mersin
+tél : 0.324.231.88.80
+- Contre Amiral Hayrettin IMREN, amiral commandant la zone méditerranée
+tél: 0.324.237.89.65
+Son état major, tel : 0.324.237.89.65
+- Capitaine de Vaisseau Aykut MANIOĞLU, "Commodore",  commandant le port militaire de Mersin 
+direction du port
+tél: 0.324.238.33.61
+- Colonel Nedim Agikdoz, commandant le groupement de gendarmerie de Mersin
+tél : 0.324.232.55.95 / 0.324.237.33.36
+- Chef de la police
+tél : 0.324.235.59.57 / 0.324.237.40.28
+
+5.3. Visites
+Lors des escales précédentes des bâtiments de la marine française, des visites ont été rendues aux personnalités suivantes:
+- commandant de la région méditerranée et de la garnison de Mersin
+- gouverneur de la région
+- maire de Mersin
+Un déjeuner peut être organisé à bord en présence des autorités locales.
+
+5.4. Presse et information
+Les quotidiens français ne sont pas en vente dans les kiosques à Mersin. Le "Monde" est disponible en Cappadoce et à Antakya. 
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+2008 : La monnaie locale est la Lira ou Turk Lirasi ou TL. 1LT = 0.49 Euro 
+L'usage de la carte visa internationale est par ailleurs très répandue (attention aux frais de change).
+
+6.2. Postes – Courrier
+L'adjoint de l'attaché de défense apporte les dépêches en attente à l'arrivée et emporte la dernière dépêche. 
+Départ le mercredi d'Ankara par valise diplomatique.
+Il est conseillé de se procurer des timbres auprès de la poste locale. 
+Mise en garde :
+Pour envoyer du courrier en France, il est impératif de demander des timbres spécifiques pour les envois à l'étranger appelés 'Franza Pul' 
+Février 2009 – CDT BIROT : aucune dépêche de courrier arrivée et départ possible à Mersin.
+
+6.3. Téléphone
+Le réseau de télécommunication est de bonne qualité. 
+En absence de cabines téléphoniques dans le port, il faut aller téléphoner dans le centre ville. Les cabines les plus proches sont situées à la sortie du port :
+- à la poste (environ 20)
+- sur le front de mer, à 500 mètres du port.
+Le prix des cartes téléphoniques est plus cher chez les commerçants qu'a la poste. 
+Le tarif des communications est beaucoup plus économique que le GSM :
+Une carte de 100 unités (permet de téléphoner en France durant environ une dizaine de minutes).
+Pour téléphoner de Turquie en France :
+- composer le 00 33 + le numéro à 9 chiffres français (on supprime le 0 de tête).
+Pour téléphoner de France en Turquie :
+- composer le 00 (tonalité) 90 puis pour Mersin le 324 et le numéro de votre correspondant.
+Concernant les téléphones portables, il faut toujours composer la totalité du numéro.
+La couverture GSM est correcte.
+CDT BOUAN  février 2013 : location de 4 mobiles pour 136 euros.
+
+6.4. Transports locaux
+Autobus :
+Des bus réguliers font la liaison entre le port, le centre ville et le front de mer. Tarifs économiques. 
+- gare routière (otogar) à 500 mètres de la sortie du port, bus climatisés à destination de la Capadoce (goreme).
+- Societe Nevtur, 
+tél. 237.84.10 / 233.80.95. Réservation obligatoire la veille. Départ a 09h00, durée 4 heures.
+Train :
+- gare située a 500 mètres de l'entrée du port. Trains a destination de Tarsus toutes les heures (27 km).
+Location de véhicules :
+Il est nécessaire de prendre impérativement une assurance tous risques. En cas d'accident, il ne faut pas toucher aux véhicules mais attendre que la gendarmerie ou la police se déplace sur les 
+lieux. Ils seront les seuls à déterminer les responsabilités.
+Taxi :
+Taxi nombreux, mais attention à la tarification et aux itinéraires douteux (exiger la mise en route du compteur).
+De nuit (24h00 a 06h00) le tarif est majoré de 50 pour cents.
+Le taxi peut se marchander sur Marmaris.
+2012 : La navette louée par le bord effectuait des rotations entre le bâtiment, le Forum (centre commercial) et l'hôtel Hilton (front de mer). 
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Fournisseur :
+ACM Energy Shipping Trade and Industry INC
+. 90.212.293.1047
+fax. 90.212.293.1049
+telex 607.25005
+Méthode de ravitaillement :
+Par chaland (petit pétrolier).
+2008, Le plein a été effectué par trois camions. Raccordement par bride plate 8 trous au poste 10. Bonne ponctualité du prestataire " A et B PETROL " et gazole de bonne qualité. Débit maximal de pompage 30 m3/H.
+
+7.2. Eau
+Le ravitaillement s'effectue par branchement sur le quai. Il n'y a pas de compteur. Les raccords utilisés sont vissés et de diamètre 45. Eau potable mais il est déconseillé de la boire. En 2008, un compteur était installé sur le branchement.
+
+7.3. Electricité
+Les quais sont équipés de prises OTAN qui ne donnent que du 380 V.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+- Société Gédon, 
+directeur général Mr Haldun Ozbek, tél : 0.532.212.65.94
+manager Mr Cem Ismen, tél : 0.532.275.16.32
+Les prestations fournies sont de qualité et le manager fait preuve d'une grande disponibilité.
+Ils s'occupent de l'eau, du téléphone, des formalités administratives, des locations de véhicule, des excursions...
+Février 2009 – CDT BIROT : Livraison auprès du ship CEM ISMEN. Excellentes prestations de l’agent maritime qui est totalement francophone et qui se charge des escales de bâtiments français depuis 1994. Les produits sont d’un excellent rapport qualité/prix.
+
+7.5. Vidange des eaux de cale
+Il est possible de demander une évacuation des eaux de cale par citernes de petite capacité le long du quai (3 à 4 m3). Il est nécessaire de refouler les eaux de cale à l'aide d'une pompe du bord.
+Juillet 2013-LV LAVALLEE : manque de professionnalisme de la part du personnel et de  grosses difficultés de compréhension ce qui est habituel en Turquie où l'anglais est très peu parlé. Le camion est arrivé au 2/3 plein.
+
+7.6. Fournitures diverses
+Pas d’information.
+
+ POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucune vaccination n'est exigée pour l'entrée en Turquie.
+Les maladies vénériennes existent comme partout. 
+L'eau de boisson doit être purifiée ou achetée en bouteilles cachetées.
+La propreté de certains quartiers de la ville laisse à désirer. L'hygiène est limite dans la plupart des restaurants.
+De nombreux chiens agressifs sont signales dans l'enceinte du port.
+
+9.2. Règlement de santé
+Les autorités portuaires font remplir une attestation maritime de santé à l'arrivée au port.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Les hôpitaux possèdent un service d'urgence avec ambulances médicalisées se déplaçant dans toute la ville.
+La base navale semble être équipée d'un hôpital qui doit probablement être assimilé plutôt à une infirmerie.
+Le port possède ses propres pompiers mais une grande caserne se trouve également située à proximité immédiate du port.
+- Pompiers : tél : 110 et 0.324.238.16.49
+- Ambulance d'état : tél : 112
+
+9.4. Hôpitaux et formalités d'admission
+Il existe à Mersin un nombre important d'hôpitaux dont les qualités semblent inégales. Les hôpitaux d'état (Devlet Hastanesi et Insurance Sigorta) sont à déconseiller mais il existe un certain nombre de cliniques privées dont la réputation semble bonne :
+Les trois cliniques suivantes peuvent être retenues en cas de besoin :
+- La clinique 'Ozel Dogus Hastanesi'
+Kiremithane mah. 177 sokak nmr 21, Mersin
+tél : 0.324.238.49.49 / fax : 0.324.237.09.32
+Cette clinique est située à 5 min du port. Elle est moderne et possède un service d'urgence et une ambulance médicalisée type SMUR. Elle est également équipée de 2 blocs opératoires, d'un service d'anesthésie - réanimation, d'un service de radiologie avec ultrasons et densitomètrie et d'un service de neurochirurgie.
+Cette clinique a une capacité d'accueil de 50 lits. Les chambres sont toutes à un lit et l'hôpital possède même 3 chambres VIP avec salon.
+L'accueil y est courtois, le personnel est compétent et parle anglais. L'hygiène est irréprochable.
+- La clinique IMC : 'International médical center'
+Iskiklal cadessi nmr 252/254 , Mersin
+tél : 0.324.238.00.95 / fax : 0.324.238.00.99
+Des médecins spécialises dans un nombre important de domaines y travaillent.
+- La clinique 'Ozel Yeneshir Hastanesi'
+Guvenevler mah. 20 cadessi, nmr 4 yeneshir, Mersin
+tél : 0.324.329.39.00 / fax : 0.324.329.34.51
+Cette clinique est un peu plus éloignée du port que les précédentes.
+- L'hôpital 'SSK Mersin' (hôpital affilié à la sécurité sociale) est également à déconseiller.
+C'est un hôpital de 500 lits ou les conditions d'hygiènes semblent peu respectées. L'hôpital possède 5 blocs opératoires, 1 appareil de radiologie simple, 4 vieilles ambulances et les services traditionnels d'hospitalisation. A noter qu'il est très difficile d'obtenir des informations car seul 1 ou 2 médecins parlent un anglais approximatif. 
+(tél : 0.324.233.71.80)
+Juillet 2013-LV LAVALLEE : deux consultations en chirurgie orthopédique ont été réalisées au Mersin Sistem Hospital. Il s'agit d'une clinique privée recommandée par l'agent maritime francophone, Mr Cem Ismen. Celui-ci connaît personnellement le directeur de l'établissement et prend directement rendez-vous avec le spécialiste concerné, ce qui évite l'attente aux urgences. La structure est moderne, propre et située à 5 minutes de voiture de l'entrée du port de commerce. Les prestations sont correctes, le plateau technique relativement complet (radios standards, scanner, bloc opératoire). Toutefois, l'incision d'un abcès compliqué a été réalisée sans sédation préalable. L'agent maritime s'assure du transport et reste présent pour assurer la traduction, le personnel de l'établissement ne parlant pas anglais. Il gère également les modalités de paiement avec l'ambassade de France.
+Par ailleurs, il existe également un nombre important de laboratoires aptes à faire en quelques heures un certain nombre de tests médicaux:
+- le 'cagdas tip tani merkezi'
+iskital cadessi nmr 99, mersin
+tél : 0.324.233.14.72 / fax : 0.324.233.14.71
+- le 'duygu tip merkezi'
+gmk bul. 2 caddesi girisi nmr 2, mersin
+tél : 0.324.331.21.21 / fax : 0.324.327.69.54
+Centre de transfusion sanguine, tél : 0.324.336.02.57
+Il n'y a pas de caisson hyperbare a Mersin. Les accidentés de plongée sont transfères à Istanbul. Cependant la rescue lors des plongées est bien assurée par la présence de deux plongeurs sur le quai et une ambulance.
+Les seuls dentistes de Mersin ont leur cabinet en ville.
+
+9.5. Drogue
+La possession de drogue entraîne une lourde peine de prison. 
+
+DISTRACTIONS
+
+10.1. Sport
+Deux petits terrains de football situés près de l'hôtel HILTON sont loués 13 USD l'heure chacun. Réservation par l'agent maritime avant l'escale.
+Club de football avec petits terrains à la sortie du port sur le front de mer (IDMAN YURDU F.C.).
+Le Club de tennis de Mersin, situé à 50 mètres à l’Est du Hilton, accepte de louer des courts aux non-membres pour le prix de 16 YTL/heure. Le personnel du club ne parle pas anglais.
+ 
+En 2008, les autorités militaires turcs ont mis à la disposition du Montcalm leurs installations sportives 2 heures par jour (terrain en pelouse (rugby), gymnase (installations de musculation, terrain de basket / volley), petit terrain de football synthétique)
+.
+
+10.2. Clubs officiers - Foyers du marin
+Mess officiers
+ : (0.324) 237.10.49 (CC Abdullah KOKTURK).
+
+10.3. Excursions
+L'agent maritime sous traite avec la sociéré ATOS  pour organiser des excursions en Cappadoce. 
+Durée : une journée, déjeuner et dîner compris, avec guide parlant français.
+Circuit : Dérinkuyu (cite souterraine), Goreme (cheminées de fée, musée en plein air), 
+En 2012 l’excursion vers la Cappadoce proposée par le Ship(70 euros) est très appréciée par les participants malgré les nombreuses heures de route (3 heures aller-4 heures retour). Prestations de grande qualité malgré un bus peu spacieux pour un si long trajet.
+Egalement proposée, une matinée Paint-Ball suivie d'une visite de Tarsus (55 euros). Le Paint-Ball a été apprécié (accueil-sécurité). La visite de Tarsus présentait peu d'intérêt.
+
+A Goreme, hôtel villa motel, m. ismet (parle français) organise aussi des excursions en Capadoce.
+tél : 0.384.271.22.40
+Préférer la location d'une voiture à plusieurs et suivre le circuit, avec un départ à 7 heures, arrivée en Capadoce à 10 heures, retour en soirée. Les routes sont de bonne qualité, se méfier des poids lourds.
+- Tarsus : 30 kilomètres à l'est est l'ancienne tarse ou naquit saint paul. Les vestiges antiques sont peu mis en valeur (voie romaine, pont de Justinien, musée archéologique...).
+- Adana : sites romains a 80 kilomètres par l'autoroute.
+- Antakia (Antioche) : église de st pierre et musée archéologique (3 heures d'autoroute).
+Samandag : canal de titus.
+
+En 2008, le Montcalm a participé aux excursions suivantes (organisées par la société Gédon) :
+
+Rafting sur la Goksu River: 12km de descente suivi d'un déjeuner. 55 euros/pers. Bien mais beaucoup trop coûteuse. Le chandler proposera 45 euros pour les mêmes prestations.
+
+Paintball: 40 euros/pers pour 2 heures de jeu. Le chandler proposera 30 euros/pers pour les mêmes prestations aux futurs bâtiments français.
+
+Visite de sites antiques (St Paul de Tarse et l'ouest de Mersin): journée complète qui n'a pas été appréciée par l'ensemble des participants mais qui avait le mérite de montrer une grande partie des vestiges archéologiques de la région de Mersin. 45 euros/pers avec le déjeuner. Cette excursion reste également trop coûteuse.
+
+février 2013 CDT BOUAN :
+Le shipchandler a proposé plusieurs excursions : 1 - Paintball et visite de Tarsus : départ 09h00 - retour 18h00 - 55€; 2 - Journée en Cappadoce : départ 06h15 - retour 21h00 - 80€; 
+3 - L'ouest de Mersin : départ 08h15 - retour 18h30 - 55€; 4 - Eglise de Saint Paul et panoramique de Mersin : départ 08h15 - retour 17h00 - 50€. Les excursions ne pouvant avoir lieu qu'à partir de 10 participants, il a été décidé de ne proposer qu'une seule excursion : la journée en Cappadoce. Les prix ne sont pas régressifs avec le nombre de participants et le shipchandler exige que toute inscription soit payée. 12 personnes ont ainsi profité de l'excursion n°2 sur une journée : - visite d'une ville souterraine : Derinkuyu; - visite d'un séminaire; - déjeuner traditionnel (pour toursites) à Avanos; - visite de Pasabagi et ses cheminée de fées; - visite de la vallée de Devrent. **L'excursion très intéressante est menée par un guide francophone à qui on peut reprocher une imprécision générale dans ses explications.
+
+10.4. Spectacles
+Boîte de nuit le "WHY NOT" à METZILY (14 km à l'ouest).
+Bar : le Moby Dick et le Pacha
+
+10.5. Hôtels Restaurants
+Hôtels:
+- le Mersin hôtel, correct pour les prestations et les prix mais sans luxe excessif. Il est situé directement sur le port. 
+- le Taksim hôtel, grande tour de 54 étages. belle vue, prestations de qualité. 
+- le Hilton, situé sur le front de mer.
+Restaurants :
+Par ailleurs, il existe de nombreux petits restaurants de poissons sur des bateaux situés dans le port de pêche. En s'écartant un peu du centre ville, il est possible de trouver de nombreux restaurants sur le boulevard qui longe le front de mer a l'ouest de la ville.
+
+Centre commercial:
+"le forum" où "new commercial center": centre commercial moderne (construction 2008) où l'on trouve tous les grandes marques.
+
+10.6. Cérémonies et fêtes locales
+29 octobre : Anniversaire de la République.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte horaires
+Cathédrale catholique latine St Antoine, 85 Uray Caddesi, rue parallèle au front de mer à 200 mètres de la sortie du port.
+Tél. : (0.324).231.32.27.
+Horaires : hiver, le dimanche à 08h30 et 10h30 (d'octobre à avril).
+      été, le dimanche à 08h00 et 10h30.
+En semaine l'office est à 18h00.
+Messes en turc, mais possibilité d'entendre la messe en français sur demande ou de faire dire une messe à bord (téléphoner au presbytère).
+b) Cimetière français éventuellement
+Il n'y a pas de cimetière catholique à Mersin.
+Des tombes de soldats allemands, et peut-être français, se trouvent à 30 km au nord (près de l'autoroute). Le curé de Mersin pourrait apporter des précisions.
+Les tombes des soldats français tués pendant les deux guerres mondiales sont à Iskenderun.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+III – VII – CDT BIROT
+
+### SOURCE: Fiche Mersin poste 21 Td 200209.DOC
+Date :
+Accostage le 20 février 2009
+Appareillage le 22 février 2009
+Port de :
+Mersin
+Quai :
+Poste 21 tribord à quai.
+Axe du quai 360°
+
+
+DESCRIPTION ACCOSTAGE
+( Plan détaillé de la manoeuvre )
+
+
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 260°
+Vent : 090/12Kt
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2500CV
+
+Idée de Manœuvre pour l’accostage : 
+Ne pas prendre les moyens  (il a été envisagé de prendre 1 fléchard à l’avant car le vent était fort en dehors du port. L’idée n’a finalement pas été retenue car le vent s’est révélé plus modéré dans le port);
+S’axer au 010°, en relèvement sur antenne radar
+Passer rapidement les traversiers pour ne pas être pris par le vent décollant.
+Manœuvre conforme. Un cargo accosté devant nous laissait 120m de quai disponible. La garde AV a ainsi été passée en premier. Un remorqueur a été utilisé en pousseur sur AR. 
+
+DESCRIPTION APPAREILLAGE
+( Plan détaillé de la manoeuvre )
+
+ 
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 260
+Vent : nul
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2500CV
+
+Idée de Manœuvre pour l’appareillage : 
+Ne pas prendre les moyens ;
+Faire AV sur la garde (Bd pas +2/Tb pas-1)
+Culer les 2 machines AR0, AD toute/Tb stop pour s’éviter dans la zone de grands fonds
+Différencier Tb AV0/Bd AR1 pour s’éviter et prendre le cap de sortie
+
+Manœuvre conforme. Le safran n’a eu aucune efficacité AR0 et le BRT a culé droit. En accélérant 2*AR1
+pour le safran aurait sans doute eu plus d’effet. L’évitage a été laborieux sans explication convaincante.
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Bollards tous les 20m
+Quai à 2m au-dessus de l’eau
+Quai bien défendu par des pneus de camion tous les 20 m
+coupée plage AR.
+
+
+
+
+
+
+
+OBSERVATIONS
+( danger, courant, vent, pilotage, moyens portuaires ... )
+
+
+
+
+	L’Officier de manoeuvre									Le Commandant
+	CC PETITJEAN										CC POITOU
+
+### SOURCE: quai (NXPowerLite).ppt
+Ensemble des quais
+Capitainerie 
+Poste 4 à 6
+Poste 7 à 11
+Poste 14 et 15
+Poste 14 et 16
+Défenses poste 14
+Poste 16 à 19
+Poste 18 et 19
+Quai 
+Défenses poste 18
+
+### SOURCE: moyen (NXPowerLite).ppt
+Pilotine 
+Vedette surveillance du port
+Vedette coast guard
+Pousseur 
+Remorqueur Dogancai
+Remorqueur Izmir
+Equipe de quai

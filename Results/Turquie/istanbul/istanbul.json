@@ -1,0 +1,248 @@
+{
+  "port": {
+    "nom": "istanbul",
+    "pays": "Turquie",
+    "zone": "MERNOIRE",
+    "lat": 41.02373,
+    "lon": 29.00717
+  },
+  "quais": [
+    {
+      "nom": "Quai Sarayburnu n°1",
+      "axe": "68°",
+      "type": "plein",
+      "longueur": "120",
+      "hauteur": "1.5",
+      "bollards": "14 bollards espacés entre 10 et 30 m",
+      "defenses": "Défenses « pneu » tout le long du quai",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Sarayburnu n°2",
+      "axe": "79°",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/batiments-portuaire-istanbul-galata-vue-large.jpeg",
+    "photos/batiments-portuaire-jetee-istanbul-crane.jpeg",
+    "photos/batiments-portuaires-istanbul-vue-mer.jpeg",
+    "photos/mosquee-historique-vue-istanbul.jpeg",
+    "photos/mosquee-sultan-ahmet-ville-istanbul.jpeg",
+    "photos/navires-militaires-barge-port-istanbul.jpeg",
+    "photos/palais-cotier-dolmabahce-vue-mer.jpeg",
+    "photos/panorama-istanbul-cote-bosphore-ville.jpeg",
+    "photos/phare-brumeux-port-istanbul-paysage.jpeg",
+    "photos/phare-haydarpasa-rive-istanbul.jpeg",
+    "photos/pneu-amarre-quai-port-istanbul.jpeg",
+    "photos/quai-istanbul-modern-avec-defenseurs-flottants.jpeg",
+    "photos/remorqueur-port-istanbul-detroit.jpeg",
+    "photos/remorqueur-port-istanbul-mer.jpeg",
+    "photos/tour-blanche-quartier-ferris-wheel-istanbul.jpeg",
+    "photos/tour-controle-port-istanbul.jpeg",
+    "photos/tour-maidine-minarek-pont-istanbul.jpeg",
+    "photos/vue-port-istanbul-galata-quai.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "41.02373, 29.00717",
+    "port_apercu": "Istanbul est une ville située sur deux continents, l'Europe et l'Asie, reliée par le Bosphore. Elle est la plus grande ville de Turquie et un important centre historique et culturel. Le port est divisé en plusieurs zones : port intérieur, avant-port, et port extérieur. Le climat est caractérisé par des vents dominants orientés nord-est et des brumes fréquentes le matin.",
+    "att_carac": "Le port d'Istanbul est divisé en plusieurs zones : port intérieur, avant-port, et port extérieur. Les courants dans le Bosphore peuvent atteindre jusqu'à 4 nœuds et sont très sensibles au vent. Les mouillages devant le palais de Dolmabahce sont de bonne tenue mais peuvent être affectés par des contre-courants côtiers variables.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "ISTANBUL RADIO (TAH)",
+        "500 KHz",
+        "A1"
+      ],
+      [
+        "ANADOLU KAVAK (Istanbul)",
+        "6255 kHz",
+        "A1 A (MEDCOMPLAN)"
+      ]
+    ],
+    "ep_salut": "17 coups de canon pour le Gouverneur (VALI), le Général commandant la première armée et le Vice-Amiral d'Escadre commandant la région maritime nord (COMSARNORTH).",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 dégagement 71 \"ISTANBUL PILOT STATION\"",
+    "ep_pilotage_obs": "Les pilotes sont anglophones et de bonne valeur. Le règlement des frais de pilotage est assuré par le consulat.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "500 à 800 CV",
+    "ep_remor_obs": "Les remorqueurs sont disponibles et peuvent être utilisés sans difficulté. Ils fournissent la remorque.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, Gazole",
+    "rav_comb_obs": "La livraison est effectuée par chalands uniquement, avec un débit moyen de 50 m3/h. Le mazout a les mêmes caractéristiques que les 50/50 marine ou F 77.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau est délivrée par barge de 50 tonnes ou par bateau citerne d'environ 400 tonnes sur demande du bord. Le débit est d'environ 30 tonnes/heure. L'eau n'est pas potable et nécessite une surchloration.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Pour obtenir l'évacuation d'un malade ou d'un blessé vers un hôpital, il faut s'adresser aux militaires turcs de l'embarcadère (hôpital militaire) ou au shipchandler présent sur le quai en journée (hôpital civil).",
+    "med_hopitaux": [
+      "Hôpital naval turc : hôpital Deniz Hasthanesi dans le quartier Kasim Pasa",
+      "Hôpital interarmées régional : Haydarpasa, Eyitim Hastanesi",
+      "Hôpital civil turc : PASTEUR dans le quartier TAKSIM",
+      "Hôpital allemand (Alman Hastanesi) : Siraselviver Caddesi n°119/A, Taskim, Tel. : (0212) 293 21 50",
+      "Hôpital international : Istambul Caddesi n°82, Yesilkoy, Tel.: (0212)663.30.00"
+    ],
+    "telephones": [
+      [
+        "Ambulance",
+        "112",
+        ""
+      ],
+      [
+        "Gendarmerie",
+        "156",
+        ""
+      ],
+      [
+        "Police",
+        "155",
+        ""
+      ],
+      [
+        "Pompiers",
+        "110",
+        ""
+      ],
+      [
+        "Douane",
+        "143.21.49",
+        ""
+      ],
+      [
+        "Police",
+        "528.53.69",
+        "Turizm polisi - Alemdar Karakolu Yerebatan Cad - Sulthanahmet (près de Sainte Sophie)"
+      ],
+      [
+        "Consulat Général de France",
+        "(0212) 334 87 11",
+        "Palais de France, 22 Nuri Ziya Sohagi"
+      ],
+      [
+        "Consulat Général de France",
+        "0 (212) 243 18 53",
+        "Palais de France, 22 Nuri Ziya Sohagi"
+      ],
+      [
+        "Ambassadeur de France",
+        "",
+        "Enis Behic Koryurek - SOKAK 8/4 - CANKAYA - ANKARA"
+      ],
+      [
+        "Attaché de Défense",
+        "+ 90 312 455 46 20",
+        "Mission militaire, Enis Behic Koryurek, 8/4 - Cankaya - Ankara"
+      ],
+      [
+        "Attaché de Défense",
+        "+ 90 533 438 86 94",
+        "Mission militaire, Enis Behic Koryurek, 8/4 - Cankaya - Ankara"
+      ]
+    ],
+    "cp_autorites": "Directeur du port, Gouverneur d'Istanbul (Préfet), Maire d'Istanbul, Ambassadeur, Secrétaire général de la Marine du Grand Istanbul, Vice-Amiral d'Escadre commandant la région maritime nord (COMSARNORTH).",
+    "cp_circulation": "Pour entrer et sortir du port, il est nécessaire d'être équipé d'un badge fourni par les autorités portuaires et de passer sous un portique de détection de métaux.",
+    "cp_locales": "",
+    "cp_incendie": "Les moyens de lutte contre l'incendie sont limités et vétustes. La direction du port, assistée par la brigade des pompiers de la municipalité, prend en charge la direction de la lutte en armant des remorqueurs avec son personnel.",
+    "cp_douane": "Pas de douane au débarcadère de DOLMABAHCE. Le cloisonnement du débarcadère est assuré par la police militaire (ASIZ) et la sûreté civile.",
+    "cp_autorisations": "Les vols d'entraînement et de liaison sont généralement refusés. Les plongées sont possibles mais avec un plongeur turc systématiquement.",
+    "cultes_lieux": [
+      {
+        "nom": "Eglise Saint-Louis",
+        "adresse": "Ambassade de France, Nouri Ziya Sokak",
+        "horaires": "Samedi 19H00 (français), Semaine : 07H30 (français)"
+      },
+      {
+        "nom": "Saint Antoine",
+        "adresse": "N° 331 Rue des Pera",
+        "horaires": "07H00/08H00/09H00/09H30"
+      },
+      {
+        "nom": "Cathédrale du Saint Esprit",
+        "adresse": "Face à l'accès de l'hôtel Hilton",
+        "horaires": "Dimanche : 09H00/11H15, Samedi 18H30 (français)"
+      },
+      {
+        "nom": "Eglise catholique du palais de France",
+        "adresse": "",
+        "horaires": "Dimanche : 11h00"
+      },
+      {
+        "nom": "Eglise Saint Antoine",
+        "adresse": "327, Istiklal Caddesi",
+        "horaires": "Dimanche 10h00 (anglais), 11h00 (italien), 12h15 (polonais), 18h00 (turc), semaine 19h00 (italien)"
+      },
+      {
+        "nom": "Eglise Saint Louis des Français",
+        "adresse": "Postacilar Sokak n°11 (Palais de France), Beyoglu Istambul",
+        "horaires": "Samedi 19h00, dimanche 11h00 (toutes ces messes sont en français), semaine 07h30"
+      },
+      {
+        "nom": "Temple (anglican)",
+        "adresse": "Serdar Ekrem Sokak n°12, Tunel Istambul",
+        "horaires": ""
+      },
+      {
+        "nom": "Temple (Eglise évangélique allemande)",
+        "adresse": "Emin Cami Caddesi n°40/42, Beygolu Istambul",
+        "horaires": ""
+      },
+      {
+        "nom": "Patriarcat oecuménique",
+        "adresse": "Sadrazam Ali Pasa Caddesi n°35, Fener Istambul",
+        "horaires": ""
+      },
+      {
+        "nom": "Patriarcat arménien apostolique",
+        "adresse": "Sarapnel Sokak n°20, Kumkapi Istambul",
+        "horaires": ""
+      },
+      {
+        "nom": "Grand Rabbinat de turquie",
+        "adresse": "Yemenici Sokak n°23, Beyoglu Istambul",
+        "horaires": ""
+      }
+    ],
+    "cultes_cimetiere": "Cimetière français de FERIKOY : Tombes de Crimée de la guerre 14-18 et de l'occupation. Le monument français est une pyramide blanche au N-W, à 1500 mètres du monument turc."
+  },
+  "passages": [
+    [
+      "LYRE",
+      "Mars 2025"
+    ],
+    [
+      "LANGUEDOC",
+      "Juin 2023"
+    ],
+    [
+      "ALSACE",
+      "Janvier 2023"
+    ],
+    [
+      "FORBIN",
+      "Juillet 2015"
+    ],
+    [
+      "JEAN BART",
+      "Avril 2013"
+    ],
+    [
+      "CDT BIROT",
+      "Novembre 2011"
+    ],
+    [
+      "JEAN BART",
+      "Avril 2006"
+    ],
+    [
+      "LA FAYETTE",
+      "Avril 2003"
+    ]
+  ]
+}

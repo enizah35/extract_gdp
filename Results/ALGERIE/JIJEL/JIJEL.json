@@ -1,0 +1,292 @@
+{
+  "port": {
+    "nom": "JIJEL",
+    "pays": "Algérie",
+    "zone": "MEDOC",
+    "lat": 36.85,
+    "lon": 5.9
+  },
+  "quais": [
+    {
+      "nom": "Quai Général Cargo",
+      "axe": "173/353",
+      "type": "plein",
+      "longueur": "770",
+      "hauteur": "11",
+      "bollards": "Tous les 34 m",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": "Slip en début de quai"
+    },
+    {
+      "nom": "Quai Mixte",
+      "axe": "170/350",
+      "type": "plein",
+      "longueur": "620",
+      "hauteur": "8",
+      "bollards": "Tous les 34 m",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": "Slip en début de quai"
+    },
+    {
+      "nom": "Quai Ouest (Poste 1 à 37)",
+      "axe": "028/208",
+      "type": "plein",
+      "longueur": "1060",
+      "hauteur": "18 à 10.5",
+      "bollards": "Tous les 25 m",
+      "defenses": "Défenses cylindriques ou de pneus de tracteur",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai RoRo",
+      "axe": "170/350",
+      "type": "plein",
+      "longueur": "165",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Slip de part et d’autre du quai"
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/accostage-navire-quai-port-jijel.jpeg",
+    "photos/activites-portuaires-jijel-containers-quai.jpeg",
+    "photos/activites-portuaires-jijel-cranes-montagnes.jpeg",
+    "photos/activites-portuaires-jijel-vue-large.jpeg",
+    "photos/activites-securitaires-quai-port-jijel.jpeg",
+    "photos/amarrage-bateau-quai-jijel.jpeg",
+    "photos/bateau-entree-port-jijel-phare.jpeg",
+    "photos/bateau-militaire-quai-port-jijel.jpeg",
+    "photos/batiment-administratif-port-jijel.jpeg",
+    "photos/bollards-quai-port-jijel.jpeg",
+    "photos/bouees-amarre-bateau-port-jijel.jpeg",
+    "photos/cargo-port-jijel-chargement-conteneurs.jpeg",
+    "photos/cargo-port-jijel-vue-large.jpeg",
+    "photos/carte-maritime-port-jijel-zone-approche.jpeg",
+    "photos/chantier-naval-cranes-port-jijel-2.jpeg",
+    "photos/chantier-naval-cranes-port-jijel-3.jpeg",
+    "photos/chantier-naval-cranes-port-jijel-4.jpeg",
+    "photos/chantier-naval-cranes-port-jijel.jpeg",
+    "photos/chantier-naval-infrastructure-port-jijel.jpeg",
+    "photos/chantier-naval-port-jijel-cranes.jpeg",
+    "photos/chantier-naval-port-jijel-lointain.jpeg",
+    "photos/chantier-naval-port-jijel-montagne-2.jpeg",
+    "photos/chantier-naval-port-jijel-montagne.jpeg",
+    "photos/chargement-navire-silos-port-jijel.jpeg",
+    "photos/conteneurs-quai-vue-bateau-jijel.jpeg",
+    "photos/cranes-portuaires-jijel-fond-montagne-2.jpeg",
+    "photos/cranes-portuaires-jijel-fond-montagne.jpeg",
+    "photos/extension-portuaire-jijel-projet.jpeg",
+    "photos/groupe-electrogene-chantier-port-jijel.jpeg",
+    "photos/homme-repos-bateau-port-jijel.jpeg",
+    "photos/intervention-secours-port-jijel-camions.jpeg",
+    "photos/jetee-rocheuse-port-jijel-phare.jpeg",
+    "photos/luminnaire-entree-port-digue-jijel.jpeg",
+    "photos/manuvre-accostage-port-jijel.jpeg",
+    "photos/moillage-navire-quai-port-jijel.jpeg",
+    "photos/mur-portuaire-cote-jijel-vue-mer.jpeg",
+    "photos/navire-militaire-quai-port-jijel.jpeg",
+    "photos/panorama-cotier-ville-jijel-montagnes.jpeg",
+    "photos/panorama-cotier-ville-jijel-port.jpeg",
+    "photos/panorama-industriel-port-jijel-2.jpeg",
+    "photos/panorama-industriel-port-jijel-3.jpeg",
+    "photos/panorama-industriel-port-jijel.jpeg",
+    "photos/patrouilleur-maritime-port-jijel-fond.jpeg",
+    "photos/patrouilleur-maritime-pres-jijel.jpeg",
+    "photos/paysage-cotier-montagnes-jijel-mer.jpeg",
+    "photos/paysage-industriel-jetee-port-jijel.jpeg",
+    "photos/paysage-port-jijel-montagne-arriere-plan.jpeg",
+    "photos/paysage-port-jijel-montagnes-cranes.jpeg",
+    "photos/personnel-militaire-quai-port-jijel-2.jpeg",
+    "photos/personnel-militaire-quai-port-jijel.jpeg",
+    "photos/phare-rouge-cote-montagnes-jijel.jpeg",
+    "photos/phare-rouge-paysage-cotier-jijel.jpeg",
+    "photos/pilot-boat-port-jijel-algerie.jpeg",
+    "photos/pilot-boat-port-jijel-navigation.jpeg",
+    "photos/plan-general-port-djen-djen.jpeg",
+    "photos/plan-general-port-djenet-projet.jpeg",
+    "photos/plan-port-jijel-amers-balisage.png",
+    "photos/pluton-port-jijel-signalisation-quai.jpeg",
+    "photos/port-jijel-vue-cranes-montagnes.jpeg",
+    "photos/port-jijel-vue-mer-brise-lames.jpeg",
+    "photos/port-jijel-vue-mer-equipements.jpeg",
+    "photos/quai-stockage-materiaux-port-jijel.jpeg",
+    "photos/remorqueur-entree-port-jijel.jpeg",
+    "photos/remorqueur-port-jijel-en-mer.jpeg",
+    "photos/remorqueur-port-jijel-marine-nationale.jpeg",
+    "photos/remorqueur-port-jijel-montagne-arriere-plan.jpeg",
+    "photos/remorqueur-port-jijel-montagne.jpeg",
+    "photos/remorqueur-port-jijel-pilotage-navigation.jpeg",
+    "photos/remorqueur-port-jijel-vue-mer-2.jpeg",
+    "photos/remorqueur-port-jijel-vue-mer.jpeg",
+    "photos/robinetterie-quai-approvisionnement-jijel.jpeg",
+    "photos/silos-port-et-montagnes-jijel.jpeg",
+    "photos/silos-portuaires-jijel-quai-stockage.jpeg",
+    "photos/stockage-engins-port-jijel-voiture.jpeg",
+    "photos/usine-portuaire-jijel-silos-cranes.jpeg",
+    "photos/vue-aerienne-port-jijel-amenagement.jpeg",
+    "photos/vue-aerienne-port-jijel-bassins.jpeg",
+    "photos/vue-aerienne-port-jijel-travaux-2.jpeg",
+    "photos/vue-aerienne-port-jijel-travaux.jpeg",
+    "photos/vue-avant-port-jijel-embarcation.jpeg",
+    "photos/vue-generale-port-jijel-quai.jpeg",
+    "photos/vue-lointaine-port-jijel-montagne.jpeg",
+    "photos/vue-maritime-port-jijel-navigation.jpeg",
+    "photos/vue-port-jijel-cote-mer.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.85, 5.9",
+    "port_apercu": "Le port de Djen Djen, situé à l'est de l'Algérie, est un port de commerce stratégique en Méditerranée. Il est à proximité de la route maritime reliant le canal de Suez au détroit de Gibraltar. Construit entre 1984 et 1992, il est considéré comme un ouvrage portuaire important en termes d'espaces et d'eau profonde.",
+    "att_carac": "Le port bénéficie d'une escorte des gardes-côtes algériens avant l'entrée dans les eaux territoriales. L'atterrissage peut se faire au radar à partir de 15 nautiques sans difficulté particulière. La côte ressort très bien et le trafic est très faible.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact initial"
+      ],
+      [
+        "14",
+        "156.7",
+        "Dégagement"
+      ],
+      [
+        "12",
+        "156.6",
+        "Pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16, dégagement sur canal 14",
+    "ep_pilotage_obs": "Les pilotes parlent français. La prise de pilote s'effectue à 1 nautique à l'ENE de l'extrémité de la jetée NORD.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont au nombre de trois : 2 remorqueurs de 2750 CV et 1 remorqueur de 1700 CV. La présence du remorqueur est systématique et doit être rémunérée.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Pas de bouche sur le quai. Ravitaillement avec caractéristiques conformes effectuées par la société NAFTAL.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Branchement en eau disponible sur le quai. Ravitaillement possible avec compteur fourni par le shipchandler.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V, 50Hz",
+    "rav_elec_obs": "Un groupe électrogène est disponible. Une modification des cosses de branchement a dû être faite par le bord.",
+    "med_ssp": "Un médecin hyperbariste est présent à la base navale de Jijel parlant le français. Présence d'une ambulance sur le quai durant toute l'escale du bâtiment.",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Capitainerie",
+        "+213 34 54 21 88",
+        "24h/24"
+      ],
+      [
+        "Direction du port",
+        "+213 661 33 58 27",
+        "Mr TARTAR Bader eddine"
+      ],
+      [
+        "Ambassade de France",
+        "+213 21 69 24 88",
+        ""
+      ],
+      [
+        "Consulat général de France à Annaba",
+        "+213 38 86 05 83",
+        ""
+      ],
+      [
+        "Diplomate d’Alger",
+        "+213 21 60 84 99",
+        ""
+      ],
+      [
+        "Capitaine de vaisseau Xavier Monaque",
+        "+213 21 98 17 50",
+        ""
+      ],
+      [
+        "Lieutenant-colonel Melmoux",
+        "+213 770 700 126",
+        ""
+      ],
+      [
+        "MP Varachaud Alain",
+        "+213 770 700 128",
+        ""
+      ],
+      [
+        "Colonel Vincent Roué",
+        "+213 21 98 17 50",
+        ""
+      ],
+      [
+        "Lieutenant-colonel Arnaud Beurivé",
+        "+213 770 700 126",
+        ""
+      ],
+      [
+        "Adjudant-chef Dominique Halluin",
+        "+213 770 700 128",
+        ""
+      ],
+      [
+        "Société Walship SPA",
+        "+213 23 54 35 07",
+        "M. Imad LALOUI"
+      ],
+      [
+        "Société Walship SPA",
+        "+213 770 52 59 72",
+        "Mobile"
+      ],
+      [
+        "Société Walship SPA",
+        "+213 23 54 35 06",
+        "Fax"
+      ]
+    ],
+    "cp_autorites": "Capitainerie 24h/24 : Tél: +213 34 54 21 88 ou VHF 16 avec dégagement sur 14. Direction du port : Mr TARTAR Bader eddine, EPJ Capitainerie du port, PO Box 87 JIJEL 18000, Tél mobile : 00 213 0661 33 58 27, E-Mail : tartar_bader@hotmail.com",
+    "cp_circulation": "La présence d’un important dispositif de sécurité empêche la circulation sur le quai de personnel non autorisé.",
+    "cp_locales": "En cas d'absence de l'Officier de liaison, traiter les problèmes avec l’attaché de défense ou son adjoint.",
+    "cp_incendie": "Un camion incendie est resté sur le quai durant toute l’escale du bâtiment.",
+    "cp_douane": "Police secours : 17. Plusieurs véhicules de police sont restés en permanence sur le quai.",
+    "cp_autorisations": "Les plongées sous coque peuvent être effectuées tous les jours après autorisation des autorités militaires (prévoir un préavis de 24H).",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.812,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "med_hopitaux",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

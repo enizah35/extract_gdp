@@ -1,0 +1,154 @@
+{
+  "port": {
+    "nom": "jounieh",
+    "pays": "Liban",
+    "zone": "MEDOR",
+    "lat": 33.9833,
+    "lon": 35.6167
+  },
+  "quais": [
+    {
+      "nom": "Quai Ouest",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Sud",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Est",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Nord",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "SABRE - OURAGAN",
+      "Mai 2001"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "33.9833, 35.6167",
+    "port_apercu": "Jounieh est une ville côtière libanaise située à 20 km au nord de Beyrouth. Elle s'étend autour d'une baie en forme de 'U' de 4 km, entourée de montagnes. Principalement habitée par des chrétiens maronites, elle a servi de refuge pendant les événements de 1974-1990.",
+    "att_carac": "La baie de Jounieh est ouverte à l'ouest, avec un atterrissage radar excellent. Les amers visibles incluent la cathédrale moderne, la statue de Notre Dame du Liban et l'église Saint Paul. Le port est constitué de trois darses successives d'ouest en est, avec des utilisations spécifiques pour chaque darse.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "11",
+        "156.55",
+        "Contact pilote"
+      ],
+      [
+        "126.5",
+        "",
+        "Contrôle circulation hélicoptères"
+      ],
+      [
+        "120.3",
+        "",
+        "Tour Jounieh"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre n'est prévu.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 11",
+    "ep_pilotage_obs": "Le pilote militaire embarque à 1,5 Nq du port.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Le port militaire possède des 'combat support boat' équipés pour le remorquage.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'alimentation en eau se fait par un tuyau d'arrosage vétuste avec un débit faible et irrégulier.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V / 50 Hz, 50 Ampères maximum",
+    "rav_elec_obs": "Seul le quai Sud est équipé d'une alimentation électrique.",
+    "med_ssp": "L'infirmerie de la base donne les premiers secours. Permanence médicale civile tous les matins de 8h00 à 09h00.",
+    "med_hopitaux": "Deux hôpitaux civils à Jounieh.",
+    "telephones": [
+      [
+        "Marine libanaise",
+        "",
+        "Accès au réseau national"
+      ],
+      [
+        "Poste centrale",
+        "",
+        "Accès international"
+      ]
+    ],
+    "cp_autorites": "",
+    "cp_circulation": "Les permissionnaires peuvent quitter la base pour se rendre en ville. Un laissez-passer est établi par les autorités libanaises. Trois postes de contrôle entre la base et la ville.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "La base navale possède trois aires d'atterrissage pour hélicoptères. Plongées possibles avec un groupe de plongeurs militaires.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "ep_remor_nb",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "cp_autorites",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[2].type",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.55)"
+      }
+    ]
+  }
+}

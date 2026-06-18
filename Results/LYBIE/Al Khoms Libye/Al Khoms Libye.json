@@ -1,0 +1,138 @@
+{
+  "port": {
+    "nom": "Al Khoms Libye",
+    "pays": "Libye",
+    "zone": "MEDCENT",
+    "lat": 32.6417,
+    "lon": 14.265
+  },
+  "quais": [
+    {
+      "nom": "Quai de la base navale",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1.5",
+      "bollards": "",
+      "defenses": "Défenses droites installées en biais et fixées par des chaînes prises dans le béton du quai.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ACHERON",
+      "Novembre 2011"
+    ]
+  ],
+  "photos": [
+    "photos/amers-brise-lame-port-al-khoms.jpeg",
+    "photos/bateau-amarre-quai-al-khoms.jpeg",
+    "photos/bateau-chantier-naval-al-khoms.jpeg",
+    "photos/bateau-militaire-quai-al-khoms-libye.jpeg",
+    "photos/bateau-militaire-quai-port-al-khoms.jpeg",
+    "photos/bateau-quai-port-al-khoms-libye.jpeg",
+    "photos/bateau-rouille-jetee-port-al-khoms.jpeg",
+    "photos/batiments-cotiers-port-al-khoms.jpeg",
+    "photos/brise-lames-port-al-khoms-libye.jpeg",
+    "photos/brise-lames-port-al-khoms.jpeg",
+    "photos/carte-nautique-amers-entree-port.png",
+    "photos/chantier-naval-bateaux-al-khoms-2.jpeg",
+    "photos/chantier-naval-bateaux-al-khoms.jpeg",
+    "photos/hangar-chantier-naval-al-khoms.jpeg",
+    "photos/jetee-beton-port-al-khoms.jpeg",
+    "photos/moillage-corde-bateau-quai-libye.jpeg",
+    "photos/paysage-industriel-pont-port-libye.jpeg",
+    "photos/pilier-isole-mer-port-libye.jpeg",
+    "photos/plan-nautical-boatyard-west-basin.png",
+    "photos/plan-port-al-khums-details.jpeg",
+    "photos/travaux-crane-port-al-khoms-libye.jpeg",
+    "photos/travaux-quai-carburant-port-al-khoms.jpeg",
+    "photos/vue-aerienne-port-al-khoms-installations-maritimes.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "32.6417, 14.2650",
+    "port_apercu": "Le port de Al Khoms est situé sur la côte est de Ras al Misann en Libye. Il est polyvalent et traite principalement des conteneurs, des marchandises générales et des véhicules. Il est protégé par un brise-lames et un môle rectiligne, avec une passe large de 150 mètres. La ville de Al Khoms s'étend à 2 Nq au SE du port.",
+    "att_carac": "Le port est protégé par un brise-lames et un môle rectiligne. La passe est large de 150 mètres. Une Combattante II coulée est présente sur un quai de la base navale. Les amers incluent le feu vert de la grande jetée et le phare de Ras Al Wazif.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "",
+        "Appel de la capitainerie"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "L'Achéron n'a pas utilisé de pilote à l'accostage comme à l'appareillage.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs sont en réparation sous le hangar.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Douce",
+    "rav_eau_obs": "Un camion citerne a pu délivrer de l'eau douce pour le dessalage du bâtiment.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V",
+    "rav_elec_obs": "La prise de 380V est de dimension insuffisante, mais il est possible de se brancher directement dans le tableau situé au milieu du quai.",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Mission militaire à Tripoli",
+        "00 218 92 87 24 286",
+        "Colonel Christian HERROU"
+      ],
+      [
+        "Mission militaire à Tripoli",
+        "00 218 91 220 38 52",
+        "Colonel Christian HERROU"
+      ],
+      [
+        "Iridium",
+        "00 881 622 43 62 77",
+        "Colonel Christian HERROU"
+      ],
+      [
+        "ADC THOUVENIN, AAD TRIPOLI",
+        "00 218 91 220 38 51",
+        "ADC THOUVENIN"
+      ]
+    ],
+    "cp_autorites": "Le directeur du port était représenté par le chef des services techniques de la base navale, le colonel Alhaadi.",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Le directeur du port a donné son accord pour les plongées sous coque durant toute l'escale.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.594,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai de la base navale: 1.5)"
+      }
+    ]
+  }
+}

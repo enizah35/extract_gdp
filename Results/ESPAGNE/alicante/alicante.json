@@ -1,0 +1,393 @@
+{
+  "port": {
+    "nom": "alicante",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 38.3456,
+    "lon": -0.4814
+  },
+  "quais": [
+    {
+      "nom": "Quai 14",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses type Gibraltar le long de tous les quais (tous les 17m au quai 14).",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 7",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Nombreuses bittes d'amarrage tout le long des quais, de couleur jaune et numérotées.",
+      "defenses": "Défenses type Gibraltar le long de tous les quais.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 10",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai RORO",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Août 2011"
+    ],
+    [
+      "CAPRICORNE-ORION",
+      "Avril/Mai 2011"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Août 2010"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Septembre 2009"
+    ],
+    [
+      "CHEVREUIL",
+      "Janvier 2009"
+    ],
+    [
+      "ACHERON",
+      "Novembre 2008"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE :                   Août –",
+      "Septembre 2008"
+    ],
+    [
+      "BELLE POULE",
+      "Juillet 2007"
+    ],
+    [
+      "CARANGUE",
+      "Mai 2007"
+    ],
+    [
+      "ACHERON",
+      "Avril 2006"
+    ],
+    [
+      "SABRE",
+      "Mai 2005"
+    ],
+    [
+      "BOUGAINVILLE",
+      "Novembre 2004"
+    ],
+    [
+      "LA MOTTE PICQUET – MEUSE",
+      "Juin 2000"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-pratique-port-alicante.jpeg",
+    "photos/bateaux-garde-civile-port-alicante.jpeg",
+    "photos/batiment-portuaire-alicante-zone-stockage.jpeg",
+    "photos/batiments-coucher-soleil-port-alicante.jpeg",
+    "photos/blason-prefet-maritime-mediterranee.jpeg",
+    "photos/crane-conteneurs-port-alicante-montagne.jpeg",
+    "photos/cranes-conteneurs-port-alicante-jour.jpeg",
+    "photos/cranes-conteneurs-port-alicante.jpeg",
+    "photos/entree-maritime-port-alicante.jpeg",
+    "photos/equipement-portuaire-nettoyage-alicante.jpeg",
+    "photos/equipement-quai-port-alicante.jpeg",
+    "photos/panneau-electrique-equipement-port-alicante.jpeg",
+    "photos/panorama-cotier-port-alicante.jpeg",
+    "photos/panorama-port-alicante-crane-docks.jpeg",
+    "photos/panorama-port-alicante-jetee-ouest.jpeg",
+    "photos/panorama-urbain-port-alicante.jpeg",
+    "photos/pneus-protection-quai-port-alicante.jpeg",
+    "photos/remorqueur-port-alicante-mer.jpeg",
+    "photos/remorqueur-port-alicante-quai.jpeg",
+    "photos/robinets-sol-approvisionnement-eau-port.jpeg",
+    "photos/vue-aerienne-port-alicante-alacant-2.jpeg",
+    "photos/vue-aerienne-port-alicante-alacant-3.jpeg",
+    "photos/vue-aerienne-port-alicante-alacant.jpeg",
+    "photos/vue-aerienne-port-alicante-marina.jpeg",
+    "photos/vue-mer-port-alicante-chateau.jpeg",
+    "photos/vue-montagne-port-alicante-castle.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.3456, -0.4814",
+    "port_apercu": "Alicante est située en Espagne, sur la côte méditerranéenne. La ville bénéficie d'un climat doux en hiver et chaud en été, attirant de nombreux touristes. Le port est un hub important pour le commerce et le tourisme, avec des infrastructures modernes et un trafic maritime régulier.",
+    "att_carac": "Les bâtiments arrivant du SSE atterrissent au radar sur la carte 4719 à environ 11 Nq des côtes. La côte entourant la baie d’Alicante est montagneuse au Nord. Les amers remarquables incluent le feu du Cabo de la Huerta, le Castillo de Santa Barbara, et les feux de jetée Est.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Dégagement chenal 14 ou 6"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Contact pilotage"
+      ],
+      [
+        "6",
+        "156.3 MHz",
+        "Contact pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16 puis dégagement chenal 14",
+    "ep_pilotage_obs": "Le pilote embarque à environ 1 nautique au SE de la jetée Est. Les pilotes sont compétents et à l’écoute.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont de bonne qualité et manœuvrent correctement sous les ordres du pilote. Ils ne sont pas adaptés à un sous-marin.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole possible par camion citerne. Se méfier des indications données par le compteur du camion.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Nombreuses bouches d'eau par poste d'amarrage. Les cols de cygne utilisés sont équipés d'un compteur. La pression est de 3 bars.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de possibilité de raccordement au secteur électrique. Possibilité de location d’un groupe électrogène.",
+    "med_ssp": "Un transport médicalisé peut être obtenu 24h/24 par les ambulances de la Croix Rouge en téléphonant.",
+    "med_hopitaux": "Hôpital de San Juan de Alicante, Ctra Nacional, 332, Carretera Alicante - Valencia, s/n, 03550 San Juan de Alicante, Tel: 965 938 700; Hôpital général de Alicante, Avenida Maestro Alonso,109, 03010 Alicante, Tel: 965 938 300; Clinica de Vistahermosa/Alicante, avenida de Denia,103, 03013 Alicante; Sanatorio perpertuo socorro de Alicante, Plaza Doctor Gomez Ulla,15, 03013 Alicante, Tel: 965 201 100",
+    "telephones": [
+      [
+        "Capitainerie",
+        "520.76.01 / 521.15.31",
+        ""
+      ],
+      [
+        "BOMBEROS (Fuego) ALICANTE",
+        "080 / 112 / 965 982 222",
+        ""
+      ],
+      [
+        "BOMBEROS (Playa de San Juan)",
+        "",
+        ""
+      ],
+      [
+        "GUARDIA CIVIL",
+        "965 145 660",
+        ""
+      ],
+      [
+        "Commissariat de Police",
+        "091 / 965 148 888",
+        ""
+      ],
+      [
+        "POLICIA MUNICIPAL",
+        "965 107 200",
+        ""
+      ],
+      [
+        "Consul général de France à Alicante",
+        "",
+        "M. Georges SANCHEZ"
+      ],
+      [
+        "Agent consulaire de France à Alicante",
+        "",
+        "M. Christian ASSENSI"
+      ],
+      [
+        "Postes – Courrier",
+        "965 121 686",
+        "BONO GUARNER ,1"
+      ],
+      [
+        "Central téléphonique",
+        "",
+        "10 avenue de José Antonio"
+      ],
+      [
+        "ESTACION CENTRAL AUTOBUSES",
+        "965 130 700",
+        ""
+      ],
+      [
+        "INFORMACION RENFE",
+        "902 240 202",
+        ""
+      ],
+      [
+        "AVIS",
+        "965 136 258 / 965 144 466",
+        "Avda salamanca 1"
+      ],
+      [
+        "HERTZ",
+        "965 111 714 / 965 113 236",
+        "Avda de elche 174"
+      ],
+      [
+        "EUROPCAR",
+        "965 210 227 / 902 504 880",
+        "Hotel melia alicante"
+      ],
+      [
+        "Tele-Taxi",
+        "965 10 16 11",
+        ""
+      ],
+      [
+        "Radio-Taxi",
+        "965 25 25 11",
+        ""
+      ],
+      [
+        "INFORMACION AEROPUERTO",
+        "966 919 000",
+        ""
+      ],
+      [
+        "OFICINA MUNICIPAL DE TURISMO",
+        "965 929 802",
+        "Portugal, 17"
+      ],
+      [
+        "Complexe sportif moderne",
+        "",
+        "Av de Doctor Rico"
+      ],
+      [
+        "Real-Club de Regatas",
+        "",
+        "Muelle del Levante"
+      ],
+      [
+        "Club Atletico Montemar",
+        "",
+        "Av pocta Zorilla 108"
+      ],
+      [
+        "Dr Josée Gonzalez",
+        "965 217 593",
+        "C/Duque de Zaragoza 4,9°A"
+      ],
+      [
+        "Dr Alain Eche (homéopathe)",
+        "965 264 878",
+        "Avenida Condomina 13"
+      ],
+      [
+        "Dr Stéphane Serrano",
+        "966 807 371",
+        "Avda Alfonso Puchades 21"
+      ],
+      [
+        "Dr Alejandro SENDRA BARBE",
+        "",
+        "Alfonso EL SABIO 1"
+      ],
+      [
+        "Dr Antoine SOLER",
+        "",
+        "Immeuble \"HELIOS\" 16è"
+      ],
+      [
+        "Dr Manuel Luna Caballero",
+        "",
+        "Navas, 8"
+      ],
+      [
+        "Docteur Juan ARSENIO",
+        "965 250 069",
+        "C / Alcale Alfonso de rojas 4"
+      ],
+      [
+        "Docteur Juan CANIZARES",
+        "965 131 520",
+        "Instituto dental, C / Isabel la catolica 20"
+      ],
+      [
+        "BERGE Maritima S.A",
+        "965133874",
+        "José Luis Carretero"
+      ],
+      [
+        "ABB SISTEMAS INDUSTRIALES, S.A. DIV TURBOCOMPRESORES",
+        "915819377 – 915819393",
+        "Cronos, 57, 28037 Madrid"
+      ],
+      [
+        "Shipchandlers L.CAMPELLO Escolano",
+        "34-965 203 833",
+        "Poeta vila y blanco, 4"
+      ],
+      [
+        "MARMEDSA Agencia Maritima",
+        "+34 965 142 330",
+        "Muelle 6, zona de Levante, s/n"
+      ]
+    ],
+    "cp_autorites": "Le port est sous l'autorité d'un Capitaine de Vaisseau de la marine royale. La capitainerie est à l'emplanture de la grande jetée Esplana de Espana.",
+    "cp_circulation": "Selon le quai, la circulation semble être différente : au terminal passager (quai 14 par exemple), les contrôles se font la nuit (20h00 – 08h00) par un simple pointage, tandis que pour les quais plus proches du centre ville (quai 7), aucun contrôle n’est effectué.",
+    "cp_locales": "",
+    "cp_incendie": "Alerter le Commandant de la marine pour obtenir l'intervention des pompiers de la ville. BOMBEROS (Fuego) ALICANTE, C/ Italia, 21, Tel: 080 / 112 / 965 982 222. BOMBEROS (Playa de San Juan), Avenida de la Costa Blanca.",
+    "cp_douane": "Aucun contrôle, aucune formalité pour les bâtiments de guerre et de plus, la présence physique de douaniers semble très occasionnelle.",
+    "cp_autorisations": "Plongées avec l'accord du Commandant de la marine, obtenu sans difficulté. Il convient de prévenir « Alicante port control » par VHF canal 14 au début et à la fin de chaque plongée.",
+    "cultes_lieux": "Cathédrale de San Nicolas : messes toutes les heures de 08H00 à 11H00 et soir à 18h00, 20h00 et 21h00.; Eglise de Santa Maria : messe à 19H30.; Chapelle de Los Mongas de la Sangre (en français) : messe à 19H00.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.844,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_elec_spec",
+      "cp_locales",
+      "cultes_cimetiere",
+      "quais[2].type",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.3)"
+      }
+    ]
+  }
+}

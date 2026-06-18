@@ -1,0 +1,229 @@
+{
+  "port": {
+    "nom": "Dubrovnik",
+    "pays": "Croatie",
+    "zone": "MEDCENT",
+    "lat": 42.6481,
+    "lon": 18.0922
+  },
+  "quais": [
+    {
+      "nom": "Poste 9",
+      "axe": "",
+      "type": "plein",
+      "longueur": "306.74",
+      "hauteur": "7,8 m en moyenne",
+      "bollards": "Tous les 15 m",
+      "defenses": "Tampons",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 10-11",
+      "axe": "",
+      "type": "plein",
+      "longueur": "603.88",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 12",
+      "axe": "",
+      "type": "plein",
+      "longueur": "220.82",
+      "hauteur": "~1,20m",
+      "bollards": "Tous les 15m",
+      "defenses": "Tampons de 2m*2m, espacés de 12m",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 14",
+      "axe": "",
+      "type": "plein",
+      "longueur": "217.68",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CHARLES DE GAULLE",
+      "Octobre 2021"
+    ],
+    [
+      "TAAPE",
+      "Février 2018"
+    ],
+    [
+      "LYRE",
+      "Octobre 2016"
+    ],
+    [
+      "CHEVREUIL",
+      "Octobre 2009"
+    ],
+    [
+      "ORION",
+      "Juin 2008"
+    ],
+    [
+      "CASSARD",
+      "Septembre 2007"
+    ],
+    [
+      "QM ANQUETIL",
+      "Mars 1998"
+    ]
+  ],
+  "photos": [
+    "photos/bateaux-promenade-quai-dubrovnik.jpeg",
+    "photos/fenders-jetee-port-dubrovnik.jpeg",
+    "photos/plan-maritime-approche-port-dubrovnik-amers.png",
+    "photos/plan-port-dubrovnik-details-photographie.jpeg",
+    "photos/quai-numerote-vue-mer-dubrovnik.jpeg",
+    "photos/quai-port-dubrovnik-montagne-ponton.jpeg",
+    "photos/quai-port-militaire-dubrovnik-bateau.jpeg",
+    "photos/scan-lidar-quai-dubrovnik.jpeg",
+    "photos/zones-maritimes-approche-port-dubrovnik.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "42.6481, 18.0922",
+    "port_apercu": "Dubrovnik est située sur la côte dalmate, en Croatie. Surnommée la 'perle de l'Adriatique', la ville est entourée de remparts et possède un port naturel bien protégé. La région est montagneuse avec une côte très découpée.",
+    "att_carac": "Le chenal Nord de l'île DASSA est utilisé pour entrer et sortir du port de GRUZ. Le vent est amplifié dans la baie de Gruz à cause du relief, avec des rafales imprévisibles. Le courant dans le canal Daksa peut atteindre 3 nœuds. Le fonds du côté de l’île Lokrum est sain.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "",
+        "Contact avec le pilote"
+      ],
+      [
+        "10",
+        "",
+        "Contact avec le pilote"
+      ],
+      [
+        "09",
+        "",
+        "Contact avec le port de Dubrovnik 'Port authority'"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF chenal 12 et 10",
+    "ep_pilotage_obs": "Les pilotes parlent anglais et se montrent très sûrs d’eux. Ils donnent des conseils pour la manœuvre.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Il n'y a pas de remorqueur à Dubrovnik. Il faut le faire venir de PLOCE ou de Split.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau est délivrée à partir d'une bouche de quai par raccord avec le compteur d’eau. Aucune restriction en quantité, y compris le week-end. La pression délivrée est d’environ 7 bars.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "En octobre 2016, il n’était pas possible d’effectuer de couplage avec l'installation du quai.",
+    "med_ssp": "Numéro d’urgence: 94",
+    "med_hopitaux": "L'hôpital de Dubrovnik est situé entre le port de GRUZ et la vieille ville de Dubrovnik sur le boulevard TITO (61, TITO Put). Le nouvel hôpital de Dubrovnik est situé ROKA MISETICA Poulvand dans la presqu’île de LAPAD. Tel 431-777",
+    "telephones": [
+      [
+        "Renseignements - postes de Dubrovnik",
+        "988",
+        ""
+      ],
+      [
+        "Service des urgences médicales",
+        "94",
+        ""
+      ],
+      [
+        "Police",
+        "92",
+        ""
+      ],
+      [
+        "Radio-taxi",
+        "23 343 / 23264 / 24799",
+        ""
+      ],
+      [
+        "Capitainerie du port de Gruz",
+        "23386",
+        ""
+      ],
+      [
+        "Pompiers",
+        "93",
+        ""
+      ]
+    ],
+    "cp_autorites": "La Capitainerie du port est située sur le quai à proximité immédiate du poste d'amarrage n° 7.",
+    "cp_circulation": "Aucune restriction de circulation pour le personnel. Consigne de prudence pour ne pas sortir des routes et chemins (risques de mines) ainsi que dans la zone du Mont SERGE (SRDJ), en cours de déminage et de désobusage.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Poste de douane à l'entrée du port. La police assure la surveillance à proximité des bâtiments.",
+    "cp_autorisations": "Plongée autorisée pour des plongées sous coque et jusqu’à 20 mètres autour du bâtiment. Les horaires de plongée sont à préciser à la police militaire le premier jour de l’escale.",
+    "cultes_lieux": "Cathédrale : 06H00, 09H00, 10H00 et 18H00. Eglise Ste Croix : 07H00, 09H00 et 19H00 l’été. Eglise St Blaise (ST VLAHO) : 9H00 - 10H00 - 11H00 (en français) et 17H00 le dimanche. 08H00 et 09H00 en semaine. Eglise orthodoxe située ULICA OD PUCA - Office à 10H00 le dimanche. Synagogue et mosquée dans la vieille ville.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.719,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_elec_spec",
+      "cp_locales",
+      "cp_incendie",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[0].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 9: 306.74)"
+      },
+      {
+        "champ": "quais[1].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 10-11: 603.88)"
+      },
+      {
+        "champ": "quais[2].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 12: 220.82)"
+      },
+      {
+        "champ": "quais[3].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 14: 217.68)"
+      }
+    ]
+  }
+}

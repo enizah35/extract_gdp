@@ -1,0 +1,228 @@
+{
+  "port": {
+    "nom": "Cagliari",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 39.1921,
+    "lon": 9.1134
+  },
+  "quais": [
+    {
+      "nom": "Banchina Ichnusa",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Bollards espacés de 40m",
+      "defenses": "Défenses disponibles",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo Garau",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Portail d'accès au quai fermé de 2h à 10h du matin"
+    },
+    {
+      "nom": "Molo Rinascita",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo Sabaudo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Bollards tous les 25 mètres",
+      "defenses": "Défenses cylindriques en caoutchouc noir",
+      "coupee": ""
+    },
+    {
+      "nom": "Nuovo Molo di Levante",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Nuovo Molo di Ponente",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/acces-port-cagliari-vue-quai.png",
+    "photos/acces-port-cagliari-zone-urbaine.jpeg",
+    "photos/bateau-garde-cotier-cagliari-navigation.jpeg",
+    "photos/bateau-militaire-quai-cagliari-corde.jpeg",
+    "photos/bateau-patrouille-port-cagliari.png",
+    "photos/batiments-et-quai-cagliari-port.jpeg",
+    "photos/batiments-port-cagliari-jetee-urbaine.jpeg",
+    "photos/bouee-isolee-baie-cagliari.jpeg",
+    "photos/camions-citernes-quai-port-cagliari.png",
+    "photos/carte-marine-balisage-port-cagliari.png",
+    "photos/carte-maritime-amers-port-cagliari.png",
+    "photos/carte-maritime-amers-ports-cagliari-zones-waypoints.jpeg",
+    "photos/carte-maritime-approches-cagliari-amers-balises.png",
+    "photos/carte-maritime-trafic-ports-cagliari.png",
+    "photos/debarquement-camions-ferry-cagliari.png",
+    "photos/navire-militaire-quai-cagliari.jpeg",
+    "photos/panorama-cotier-port-cagliari-2.jpeg",
+    "photos/panorama-cotier-port-cagliari.jpeg",
+    "photos/panorama-port-cagliari-jetee-ville.jpeg",
+    "photos/pilote-maritime-cagliari-en-action.jpeg",
+    "photos/plan-amarrage-port-cagliari-waypoints.png",
+    "photos/plan-amarrage-yokohama-cagliari-2013.png",
+    "photos/plan-navigation-balisage-port-cagliari.jpeg",
+    "photos/plan-navigation-port-cagliari-amers-routes.jpeg",
+    "photos/remorqueur-port-cagliari-acquillino2.jpeg",
+    "photos/remorqueur-port-cagliari-mural-colore.jpeg",
+    "photos/remorqueur-port-cagliari-vue-proche-2.jpeg",
+    "photos/remorqueur-port-cagliari-vue-proche.jpeg",
+    "photos/tour-phare-chateau-cagliari-mer.jpeg",
+    "photos/usine-port-cagliari-vue-mer.jpeg",
+    "photos/vue-aerienne-jetee-port-cagliari.jpeg",
+    "photos/vue-eloignee-cote-cagliari.png",
+    "photos/vue-port-cagliari-entree-maritime.png",
+    "photos/vue-port-moderne-cagliari-batiments.jpeg",
+    "photos/vue-urbaine-quai-cagliari-2.jpeg",
+    "photos/vue-urbaine-quai-cagliari.jpeg",
+    "photos/vue-ville-eglise-cagliari-port.jpeg",
+    "photos/vues-port-et-lighthouse-cagliari.jpeg",
+    "photos/zones-maritimes-carte-balisage-cagliari.png"
+  ],
+  "guide_port": {
+    "port_coords": "39.1921, 9.1134",
+    "port_apercu": "Cagliari est situé en Sardaigne, deuxième île de la Méditerranée. La ville, d'origine punico-phénicienne, possède un port artificiel important et une économie basée sur les activités pétrochimiques, minières et touristiques. Le port est bien protégé et équipé, avec des infrastructures modernes.",
+    "att_carac": "La définition de la côte au radar est excellente. Les amers notables incluent le Cap Carbonara, le phare de Capo Sant'Elia et les silos au nord du port. Des travaux de dragage ont éliminé certains hauts-fonds près des quais.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Contact initial"
+      ],
+      [
+        "6",
+        "VHF 6",
+        "Contact pilote"
+      ]
+    ],
+    "ep_salut": "Aucun protocole de salut spécifique.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF 6",
+    "ep_pilotage_obs": "Le pilote est généralement embarqué à environ 1 nautique de la jetée. Les pilotes sont compétents mais peuvent insister pour des manœuvres malgré des conditions météorologiques défavorables.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont modernes et puissants, mais peuvent manœuvrer avec violence. Ils ne se conforment pas toujours aux ordres des pilotes.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Nafta, Gazole, Benzine, Olio",
+    "rav_comb_obs": "Le ravitaillement en gazole peut être effectué par barge automotrice. La coloration du gazole est foncée.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Les quais Molo Garau et Banchina Ichnusa sont équipés de bouches à eau tous les 100m. Sur les autres quais, le ravitaillement s'effectue par barge automotrice.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V - 60Hz",
+    "rav_elec_obs": "Une borne de branchement est disponible au Molo Ichnusa, mais les embouts Marine nationale ne s'y adaptent pas.",
+    "med_ssp": "Infirmerie du port - tel marine : 440 ou 363",
+    "med_hopitaux": "Hôpital San Giovanni di Dio : 00 39 70 663237, Hôpital militaire - 54, Via AZUMI Tel : 65.23.36 ou 65.02.79",
+    "telephones": [
+      [
+        "Cagliari Port Control",
+        "VHF 16",
+        "Contact initial"
+      ],
+      [
+        "Cagliari Pilot",
+        "VHF 6",
+        "Contact pilote"
+      ],
+      [
+        "Pompiers",
+        "65.22.22 ou 118",
+        "Urgences"
+      ],
+      [
+        "Douane",
+        "44.371",
+        "Douane du port"
+      ],
+      [
+        "Police",
+        "44.444",
+        "Pronto intervento"
+      ]
+    ],
+    "cp_autorites": "Capitaine de Vaisseau, Commandant la capitainerie du port. Tel : 66.26.63.",
+    "cp_circulation": "L'accès n'est pas contrôlé dans le port civil. La zone militaire est gardée et nécessite une pièce d'identité militaire.",
+    "cp_locales": "Des grilles en fer fixes sont présentes à 10m du bâtiment au quai Banchina Ichnusa. L'accès est protégé par des grilles en fer fixes sur environ 230m.",
+    "cp_incendie": "Téléphoner aux pompiers : 65.22.22 ou 118. Le port dispose d'un bateau pompe incendie (VF444).",
+    "cp_douane": "Douane du port : 44.371. Aucune formalité n'est nécessaire pour le débarquement et la circulation de véhicules militaires.",
+    "cp_autorisations": "Pour effectuer des plongées, la demande est à faire auprès de l'officier de liaison. Autorisation de plonger sous coque accordée.",
+    "cultes_lieux": "De nombreuses églises catholiques proposent des messes tous les jours.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[4].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[5].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (Pompiers: 65.22.22 ou 118)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      }
+    ]
+  }
+}

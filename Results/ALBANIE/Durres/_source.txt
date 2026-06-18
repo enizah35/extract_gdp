@@ -1,0 +1,734 @@
+### SOURCE: Durres.doc
+
+Guide particulier du port de Durres
+(Albanie)
+
+Edition : 1996                                                  
+
+Dernière correction :                                     
+Juillet 2022
+
+Derniers bâtiments ayant fait escale dans ce port :
+CDT BOUAN :                                                             Mai 2004
+PLUTON :                                                                   Avril 2007
+ORION :					 Juin 2008
+CDT BIROT :				             Avril 2009
+ACHERON :					 Juin 2010
+JEAN DE VIENNE				Mars 2013
+LYRE :					          Octobre 2016
+PLUTON : 					Juillet 2022
+CDT BOUAN				        Novembre 2024
+
+Sommaire
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Location de voitures
+6.6. –Langues
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Historique :
+DURRES (prononcer DOURSS) est l'une des plus anciennes villes d'Europe. L'EPIDANINOS des Grecs, la DYRRACHIUM des Latins et la DURRAZO des Italiens fut créée en 627 avant J.C par des colons venus de Corynthe et de Lorcyze, sur un site déjà occupé par les Illyriens.
+ A cette époque, EPIDANINOS est déjà très riche et frappe sa propre monnaie. Au IVème siècle avant JC, la cité devient la capitale du royaume illyrien des Talantins. En 229 avant JC, la ville - Etat se place sous la protection de Rome et devient DYRRACHIUM. En 345, la ville est partiellement détruite par un tremblement de terre. Elle échoit à l'empire byzantin en 395.
+En 478, Dyrrachium est mise à sac par les Ostrogoths. ANASTHASE, empereur d'Orient de 491 à 518, fait alors construire une triple enceinte pour mieux la protéger. Elle devint au IXème siècle un chef lieu de région et le siège d'un archevêché.
+Occupée par les Bulgares de 989 à 1005, elle subit successivement les invasions normandes du XIème et XIIème siècles, des Croisés en 1204 pour repasser aux mains de VENISE, puis des Byzantins suivi des HOHENSTAUFEN, avant de tomber sous la domination de CHARLES d'ANJOU en 1273.
+Serbes, Albanais, Vénitiens et Turcs se succèdent à la tête de la ville qui finit par tomber en 1501 et pour longtemps dans les mains de l'empire Ottoman. Au total, en quatre siècles,        DURRES change 32 fois de souverain !!!
+Avec l'occupation Ottomane, DURRES tombe en complète décadence. En 1914, sous le règne de Guillaume DE WIED, la ville devient capitale de l'Albanie pendant quelques mois.  
+DURRES, aujourd'hui :
+En 1928, un nouveau tremblement de terre détruit les restes des murailles de la ville. Le port commence à être aménagé, mais les travaux les plus importants ne sont entrepris qu'en 1945. Aujourd'hui, DURRES est un port actif, un centre d'industries légères et la première station balnéaire albanaise (DURRES - PLAZH)
+En 2013, Avec plus de 150 000 habitants, DURRES est la seconde ville d'Albanie et se développe. C'est également le premier port du pays, le seul apte à recevoir de gros tonnages. Le port subit d’importants travaux et se rapprochent des standards de sécurité. 
+DURRES est en évolution avec le développement de quelques projets hôteliers ( en été, 70 pct des touristes viennent du Kosovo). La ville est en chantier perpétuel, assez insalubre et encore sous-équipée. Cette ville offre peu distraction, mais est à proximité de la capitale TIRANA (à 35 km) où il y a plus d’activités. 
+ 
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques  D 4
+Livre des feux : DE
+Cartes :
+-  Cartre ENC de DURES est au 1/22000 est bien adaptée
+- Carte française  3568
+- Carte britannique GB 1590  (à commander au SHOM)
+- Carte française n° 3568 ne suffit pas pour effectuer l’approche finale et l’entrée dans le port.
+- Carte anglaise n° GB 1590 est bien adaptée au chenalage d’entrée mais est insuffisamment précise pour la préparation de la manœuvre de port. Cette dernière a été élaborée à partir d’un agrandissement du plan n° 9.2.2.6.A. - Port de Durres (2017) présentée dans le fascicule des IN D 4. Les informations mentionnées sur ce document sont justes.
+- Carte americaine 1590 (ech. 1 /35000), non tenue à jour, montre un mauvais placement des bouées de chenalage. La station radar n'y est pas portée.
+- Carte de détail 54267 (ech. 1/10000 et 1/25000)est plus précise et mieux renseignée. Les mises à jour effectuées la rendent tout a fait exploitable. 
+- Caractéristiques de certains feux modifiées :
+- 66170 CAP PALIT : lire 3 secondes au lieu de 6 secondes
+- 66230 DURRES : feu blanc 2 éclats + 1 éclat long (12 secondes) au lieu des occultations, il n'y pas de feu de secours
+- 66280 CHENAL D'ACCES : les bouées 2 et 9 ont disparu; feux et voyants détériorés
+- 66540 EPAVE : bouée trelli noir et voyant rouge; feu à éclat blanc (5 secondes)
+- 66590 MOLE SUD : feu scintillant rouge (5 secondes);visible à 3,5 nautiques
+-   Feu à éclat vert (6 secondes).
+GB 1461 -  GB 1426 - SL1440
+- ENC SI3TZ003 – SI500001
+- NP 47 Mediterranean Pilot Volume 3
+- LB : Méditerranée occidentale (du détroit de Gibraltar au canal de Sicile) – Syrie - Liban
+
+2.2. Caractéristiques particulières
+Sont bien visibles pour l'atterrissage en arrivant par le Sud (dans l'ordre) :
+- Optique : 
+- Feu du Cap PALI - Feu de DURRES et du Palace - Falaises – Minaret
+- L’alignement au 018° du chenal d’accès, caché par des arbres, n’est plus visible de jour. De nuit, les feux sont faibles, mais bien visibles (1 éclat / 2 s). Les nombreux amers signalés sur les cartes sont parfaitement visibles et reconnaissables.  La route d’entrée entre les bouées du chenal se fait se fait sur une antenne en relèvement constant au 017°. Cette antenne semble plus loin dans les terres que la position indiquée sur la carte. Par mauvaise visibilité l’antenne se confond avec les lampadaires du port.
+- La station radar de Durres est le meilleur amer d'atterrissage. Il est visible de loin, et le reste tout le temps du chenalage.
+- Radar :
+- La côte se dessine très bien. Les bouées du chenal d’accès sont peu visibles sur grande et moyenne échelle.
+- Chenal d'accès : 
+- Le chenalage est conforme à la carte GB 1590. Sur les 8 bouées représentées, une manque (Nos 8  au 41°15,9’N 19°26,7’E); l'ensemble du chenal serait dragué à 9 m (information confirmée en mars 2013).
+Le feu  isophase balisant l’axe du chenal n’est pas visible de jour (masqué par les arbres) et la RACON associée n’émet pas sur le radar (mars 2013).
+L’espacement des bouées, très faible, demande une navigation très précise.  La grande majorité des bâtiments entrant ou sortant du port passent à l’est du chenal balisé, soit environ à 100 mètres dans l'est des bouées latérales tribord. La bouée Talbot shoal marque un haut fond dangereux. Il manque une Cardinale Sud signalant la présence de hauts fonds à côté du chenal (41°16,7’N 019°26,7’E).
+
+CDT BOUAN – Novembre 2024
+Chenalage
+Le chenal d’entrée est bien balisé, il est dragué à 15m. La vitesse est limitée à 6nd, cependant avec l’autorisation du pilote nous avons pu chenaler à 7.5nd (AV1).
+
+2.3. Mouillages extérieurs
+La Capitainerie recommande les mouillages suivants :
+- pour les petits bâtiments, par vent du Nord, à 1 Nq dans le sud-est / entrée du port et  1 Nq des  côtes (profondeur 9 m.)
+- pour les grands bâtiments, par vent du Sud, dans la zone "STATION PILOTAGE"
+
+2.4. Heure en service
+L’heure en vigueur est l’heure Bravo (+2) du dernier dimanche de mars au dernier dimanche d’octobre. L’heure Alfa (+1) le reste du temps.
+
+2.5. Veille radio
+Liaison avec le pilote (station pilote : de 06h00 à 22h00) : 
+- par téléphone au 22.844 ou par VHF chenal 16 ou 11 / 17 / 15 / 12.
+- il y a aussi possibilité de contacter le pilote par le biais de la Capitainerie (Tél. ou  fax en attendant la 4ème sonnerie : 22.268).
+En dehors de ces heures, contacter la Capitainerie de DURRES « DURRES PORT CONTROL » (tel : 22.268; VHF chenaux 15 et 16) ou DURRES RADIO sur phonie (22.082).
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le port n'est pas équipé pour rendre le salut au canon. Cette pratique n'est pas en vigueur dans les traditions maritimes albanaises. L'emploi du canon de salut est donc à éviter.
+Mars 2013 (JDV) : procédure standard (pavillon de courtoisie ; pavillons lors du déjeuner officiels et coquetel : apprécié par les albanais).
+
+3.2. Pilotage
+Avant d’arriver à KOPER, quelques navires de commerces sont au mouillage, dont certains sont hors zones de mouillages. 
+Le pilotage, assuré jour et nuit, est obligatoire. Les demandes sont adressées à la station radio de Durres (ZAD) avec un préavis de 5 jours. 
+A l'arrivée, les bâtiments peuvent mouiller à la station de pilotage (à proximité de l'entrée du chenal) ou, pour les bâtiments de petit tonnage, à 1 Nq dans le sud-est des passes et de la côte.
+Le pilote se prend à environ 2.5 Nq des passes au niveau de la bouée n° 9, avant d’emprunter le chenal d’entrée. L’appel se fait sur VHF 11et 15.
+Au nombre de sept, les pilotes travaillent de 06h00 à 22h00, en général il n’y a pas de pilotage de nuit, ils parlent tous anglais et italien et sont accompagnés d'un officier de la marine albanaise (capitaine du port).
+La pilotine est de très faible dimension (taille d’une baleinière).
+Juin 2010 : Le pilote, pour l’accostage, est arrivé en retard. Il a été très « frileux » durant toute la séquence d’entrée de port et d’accostage alors que la manœuvre ne présentait pas de difficultés majeures, vent nul, activité portuaire inexistante à ce moment. La vitesse n’a été que de 3,5 nd pour l’entrée dans le port. Nous avons appris plus tard qu’une collision entre deux cargos en manoeuvre portuaire avait eu lieu la veille de l’arrivée.
+En règle générale, il a été observé une lenteur dans toutes les manœuvres de port durant cette escale.
+La ponctualité était de mise pour l’appareillage, pilote mieux expérimenté et plus sûr de lui (différent du premier).
+Octobre 2016 : Le pilote, pour l’accostage, est arrivé en retard. Il a été embarqué en haut du chenal,  Il a seulement confirmé le poste à quai et n’a fourni aucun conseil sur la manœuvre.
+Pour l’appareillage le pilote n’a fourni aucun conseil également et a été débarqué à la sortie du port.
+Juillet 2022 : Le pilote a embarqué sur la route d’entrée dans le port à cause des mauvaises conditions météos et de la petite taille de la pilotine. Il a confirmé le poste à quai, a demandé l’idée de manœuvre et n’a pas interféré par la suite.
+
+3.3. Remorquage
+Mars 2013 : seuls 2 remorqueurs classiques d’une puissance de l’ordre de 1000 CV étaient présents à l’arrivée et à l’appareillage. Ils n’ont pas été pris, à la demande du pilote, pour la manœuvre d’accostage et sont restés en attente dans la darse. Ils ont été pris en fléchard AV et AR à l’appareillage. Le Jean de Vienne a fourni les remorques.
+
+3.4. Conditions d'accostage
+Durres semble être le seul port en mesure d’accueillir une frégate ou un bâtiment de taille moyenne.
+ -la profondeur moyenne à l'intérieur du port est de 8.5m.  La profondeur à quai et près de la jetée est de 7.5m.  La profondeur de l'entrée du chenal est de 9.3m. 
+Mars 2001 – CDT BIROT - Accostage bâbord à quai au poste 04 : le quai est très bien défendu et dispose de bollards tous les 10 mètres. Fort vent traversier (24 nds). Utilisation des fusils lance-amarre. Bâtiment collé aux aussières.
+La pilotine a amené la pointe avant sur le quai ainsi que la pointe arrière. Le pilote avait visiblement du mal à se faire obéir par la pilotine qui prend des risques (passage entre l’étrave et le quai en final de la présentation).
+Mars 2013 : Jean de Vienne – Accostage bâbord à quai, poste n°4. Le quai est plutôt mal défendu, de vieux pneus font office de défenses. Des défenses bord ont été rajoutées sur l’avant du bâtiment afin d’améliorer la protection de la coque. 
+Octobre 2016 : La Lyre a accosté poste 9, face à l’entrée du port.
+Juillet 2022 : Le Pluton a accosté au poste 5, quai en bon état et très bien défendu.
+
+3.5. Amarrage
+Poste n 4. : le quai est très bien défendu et dispose de bollards tous les 10 mètres, état plus ou moins correct. Certains d’entre eux, marqués par la rouille, n’ont plus d’oreille. Les fonds observés sont de l’ordre de 8,5 m à l’aplomb du quai. 
+.
+Poste n 5. Le quai a été refait à neuf. De grosses défenses fixes de 1,5 m sont situées tous les 10m.
+Les bollards sont en bon état et régulièrement espaces (15m). Le fond varie de 7,5 a 10m.
+Juin 2010 Achéron : Poste 4, quai en décomposition, le poste 5 est toujours à neuf (entretenu) à l’inverse du poste 4.
+
+Poste n 9. Le quai est bien défendu et les bollards sont espacés de 30m.
+
+3.6. Equipement des postes d'amarrage
+Les abords du quai sont dégagés. Pas de problème pour les raccordements téléphoniques: un technicien est présent pour effectuer la liaison.
+Juin 2010, Achéron, poste 4 : Abords du quai dégagé mais pas (ou plus) de raccordement téléphonique, branchement électrique uniquement à 60 A maximum sur une prise qui n’a pas du servir depuis 10 ans…L’Achéron est resté sur courant bord durant la totalité de l’escale.
+Pas de branchement possible en eau, ravitaillement par camion citerne.
+Mars 2013, Jean de Vienne : pas de possibilité de raccordement électrique quai N°4.
+Juillet 2022 : Raccordement électrique possible au poste 5 (voir ppt annexe). Pas de raccordement en eau possible.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le district naval de Durrès est placé sous l’autorité d’un capitaine de  vaisseau. Un major est commandant de la capitainerie du port de Durrès et également commandant général de tous les ports albanais. Le directeur du port, plus particulièrement chargé de l’activité marchande, est un cadre civil de très bon niveau (2013)
+KAPITENPORT DURRES : . 268 (bureaux situés à la Capitainerie).
+
+4.2. Circulation du personnel
+L'accès au port possible jour et nuit est surveillé par la police albanaise et nécessite une pièce d'identité.
+Juin 2010 Achéron : pas de pièces d’identité demandées, circulation libre de l’équipage à la porte principale, toutefois recommandée.
+Mars 2013, Jean de Vienne : accès surveillé, mais libre accès du personnel en sortie et en entrée. Les pièces d’identité ne sont pas contrôlées à l’aubette.
+Juillet 2022 : Permissionnaires avec cartes d’escale. Le contrôle à l’aubette est laxiste en journée. La nuit la carte d’escale est vérifiée.
+
+4.3. Horaire des permissionnaires
+Juin 2010 Achéron : pas de restriction.
+Mars 2013, Jean de Vienne : pas de découchers
+
+4.4. Tenue des permissionnaires
+Pas de tenue prescrite par les autorités portuaires.
+Mars 2001 - Tenue 22 jusqu’au grade de SM inclus le premier jour. Tenue civile le restant de l’escale.
+Juin 2010 Achéron : permissionnaires en tenue civile.
+Mars 2013, Jean de Vienne : permissionnaires en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Pas d'obligation de constituer une patrouille; aucun lieu n'est interdit; cependant, la circulation nocturne en ville est déconseillée après 22h00 en raison de l'absence d'éclairage urbain.
+Avant 22h00, l'éclairage des magasins suffit à éclairer légèrement les rues.
+Le plan de la ville joint en annexe indique la zone surveillée par la police dans le créneau horaire décidé par le bord.
+Mars 2013, Jean de Vienne : éclairage dans les principales rues du centre ville toute la nuit. Pas de lieux interdits. Attention aux chiens errants sur le front de mer.
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Numéro  pompiers : 128
+
+4.8. Douane – Police
+Novembre 1995 - En début d’escale, un papier signé du chef de la police et contresigné par le bord fixe les modalités du système de surveillance mis en place.
+- créneau horaire 0800- 2400 (peut être plus étendu a priori).
+- présence sur le quai d’un policier
+- patrouille de police en ville.
+Une pièce d’identité militaire est à présenter à l’entrée du port.
+Juin 2010 - Achéron : pas de surveillance en ville à notre profit, uniquement une permanence militaire à proximité de la coupée H24.
+Mars 2013, Jean de Vienne : présence permanente sur le quai d’un policier, le quai est placé sous surveillance vidéo.
+Numéro police : 126
+Juillet 2022 : Présence permanente sur le quai d’une voiture de police.
+
+4.9. Autorisations diverses
+Mai 2004 Cdt bouan : plongées autorisées après avoir prévenu les autorités portuaires.
+Juin 2010 : plongées sous coque autorisées, une autorisation de se rendre à l’extérieur du port sur une épave a été accordé en concertation avec l’officier de liaison au profit des PLD. Plongée annulée suite mauvaise conditions météo.
+Mars 2013, Jean de Vienne : plongée sous coque autorisée avec plongeurs Albanais. Très mauvaise visibilité dans le port.
+Octobre 2016 : La lyre a été autorisée à effectuer des plongées sous coque tous les jours.
+Juillet 2022 : Le Pluton a été autorisé à plonger où bon lui semblait sauf dans le chenal d’accès au port.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Madame DAVIET, Ambassadeur de France à TIRANA
+Adresse : 14, rue SKENDERBERG-TIRANA
+(: (00 355 4) 234 054 ou 234 250
+Fax : (00 355 4) 234 442
+Attaché de défense non résident : colonel Henri Sowa (AD- Air Italie)
+Téléphone : 0039 335 75 69 727
+Téléphone portable: 0039 06 68 40 32 23
+Fax : 0039 06 68 71 543
+Premier conseiller près l’Ambassade de France : M. Didier Guilbert.
+Téléphone : 00 355 4 238 97 00
+Consul adjointe : Mme Monique Chatel
+Téléphone : 355 4 238 97 20
+
+c) Personnalités françaises diverses.
+A DURRES : M. Julien ROCHE, Homme d’affaire français, implanté depuis plus 30 ans, responsable de la première entreprise privée en Albanie. Intermédiaire dans la vente des COUGAR ; connaît bien l’armée et a un beau carnet d’adresses. 
+
+5.2. Autorités locales
+- préfet de Durres
+- maire de Durres,
+- commandant du district maritime de Durrès (un  CV),
+- commandant de la division de Durrès (un colonel).
+
+5.3. Visites
+Mai 2004 : le commandant  s'est rendu en visite officielle auprès de l’amiral, CEMM de la marine Albanaise, visite au commandant du district de Durres, puis a visite la base de Shegjin. Il a également été reçu a déjeuner par le chef de cabinet du ministre de la défense albanaise. Le commandant de district de Durres et un groupe d'officiers du D1D de Durres ont visite le bord. Un déjeuner officiel et un coquetèle ont eu lieu a bord des le premier jour. De nombreux AD étaient présents.
+Juin 2010, Achéron : Après l’accostage, le commandant a reçu en visite de courtoisie le commandant de la flottille nord ainsi que deux officiers du district de Durrès. Puis il s’est rendu en visite officielle auprès de l’amiral, commandant la marine Albanaise.
+Un Coquetel a été organisé à bord en soirée en présence notamment de l’adjoint du CEMA Albanais.
+Invitation à un déjeuner en ville par le CV, adjoint du commandant de la marine.
+Dîner à la résidence de madame l’ambassadeur à Tirana la veille de l’appareillage avec la présence du ministre de la défense et du CEMA Albanais.
+Mars 2013, le commandant du Jean de Vienne a rendu visite au Chef d’état-major de la marine albanaise le général de brigade Qemal Shkurti, au préfet de la région de Durres M. Genc Alizoti, à M. Vangfush Dako Maire de Durres et au directeur du port de Durres M. Eduart Ndreu.
+Un coquetel (avec 127 invités) a été organisé le 5 mars 2013 sur la plate-forme hélicoptère ; ce coquetel a été présidé par Mme Christine Moro, Ambassadeur de France en Albanie.
+Cette dernière a également présidé un déjeuner officiel réunissant M. Arben Imami, ministre de la défense albanais, le général de division Xhemal Gjuinkshi (CEMA albanais), le général de brigade Qemal Shkurti (CEMM albanais), un adjoint au maire de la ville de Durres, un adjoint au préfet de la région de Durres, M. Eduart Ndreu (directeur du port de Durres) et le colonel Henri Sowa (attaché de défense non résident en Albanie).
+M. Julien Roche (entrepreneur français à la tête du Groupe ADA premier groupe privé en Albanie) a organisé le 6 mars une réception dans sa résidence privée près de Durres pour le commandant et trente marins du bord.
+Mme Christine Moro, Ambassadeur de France, a également reçu le commandant et deux officiers dans sa résidence le même soir.
+
+5.4. Presse et information
+Un correspondant de l'AFP se trouve à TIRANA.
+En mai 2004, les télés et radios ont fait bon écho de notre arrivée, puisqu'à une heure de route on nous attendait déjà. TV Albania est venue faire un court reportage sur l'escale.
+Juin 2010, Achéron : La télévision locale était présente lors de l’accostage.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L'unité est le LEK. Le dollar et la lire sont aussi très appréciés. 
+L’euro est accepté chez de nombreux commerçants.
+Mars 2013, Jean de Vienne : 1 euro= 140 LEK
+
+6.2. Postes – Courrier
+Les timbres albanais sont en vente uniquement à la poste de DURRES. Il semble plus facile de s'en procurer à la poste de TIRANA.
+Il n'y a pas de boites aux lettres dans les rues; il faut porter ses lettres à la poste.
+Horaires de la poste de DURRES : 
+- semaine : 08h30 à 12h00 - 14h00 à 17h30.
+Pour les expéditions de courrier vers la France, la vignette par avion est recommandée. Il faut compter entre 15 et 20 jours d'acheminement.
+Le seul courrier pouvant être acheminé vers l’Albanie est la valise diplomatique.
+
+6.3. Téléphone
+Mars 2001 - Pas de branchement téléphonique possible sur le quai. Deux cabines téléphoniques à la sortie du port et deux autres sur le front de mer. Commande de cartes téléphonique au profit de l’équipage via l’AD livrées à l’accostage.
+La couverture pour les téléphones portables est très bonne (vodafone albanie ou amg albanie) mais très chère (1,32 euros la minute, juin 2010)
+Détail des tarifs  en mars 2013
+Depuis ce pays,
+-appel émis à destination de ce même pays ou de la France 1.50 euros la minute.
+-appel reçu 0.67 euros la minute.
+-SMS 0.30 euros.
+-MMS envoyé : tarif national + 10.24 euros le méga octet.
+Juillet 2022 : La quasi-totalité des marins ont acheté une carte SIM albanaise (Vodafone) au prix de 2000 Lek pour 34 GB de données.
+
+6.4. Transports locaux
+DURRES - TIRANA : 35 km; 1 heure de route et et  3000 LEK.
+DURRES - VLORA : 120 km; 2h30 de route.
+Pas de location de voiture. Il faut prendre le bus.
+Quelques taxis attendent devant la gare de DURRES; tarif : 100 lekes le kilomètre.
+Le soir des particuliers proposent leurs voitures personnelles.
+Les horaires des trains à la gare de DURRES sont fantaisistes. Il existe une ligne de chemin de fer entre DURRES et TIRANA. Les locomotives sont anciennes.
+L'état des routes est correct sur les grands axes, entièrement dégradé sur les traverses et routes secondaires. Les obstructions occasionnelles sont fréquentes (cailloux, bois...).
+L'Albanie compte désormais 35km d'autoroute reliant Tirana à Durres. Il s'agit en fait d'une route deux fois deux voies traversant des villages.
+Juin 2010, Achéron : Un bus avec chauffeur a été mis en place au profit de l’équipage pour les trajets vers Tirana ainsi qu’une voiture pour le CDT.
+
+6.5 Location de voitures
+Mars 2013 : Par précaution, la location de voiture sans chauffeur et la circulation en vélo n’ont pas été autorisées. 
+
+6.6 Langues
+Dans la rue l’italien est plus parlé que l’anglais.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le ravitaillement en F 76 est possible en cas d'urgence par l'intermédiaire des autorités portuaires.
+DREJTERIANO PORTIT DURRES
+Ravitaillement possible par camion, peu de débit et prix élevé.De plus, les fournisseurs ne sont pas sûrs.
+Ravitaillement par barge; débit : 10 m3/h.
+Qualité inconnue. Le DLSEA déconseille vivement de ravitailler en Albanie.
+Juillet 2022 : Le ravitaillement en F 76 a été effectué par camion. Les analyses étaient correctes et le ravitaillement s’est bien déroulé.
+
+7.2. Eau
+Pas de branchement sur le quai. Ravitaillement par barge. Eau de qualité douteuse.
+Fonctionnement du bouilleur impossible en raison de la pollution de l'eau du port.
+Ravitaillement par camion. L’eau considérée non potable n’a pas été utilisée pour la boisson.
+Mai 2004 Cdt Bouan : ravitaillement en eau par camion.
+Juin 2010 Achéron : ravitaillement par camion citerne
+Mars 2013 Jean de Vienne : ravitaillement par camion car pas de bouches sur le quai. Bonne qualité de l’eau embarquée (analyses bord).
+Juillet 2022 : Pas de branchement en eau au poste 5. Le ravitaillement en eau s’est fait par camion. La qualité de l’eau était bonne.
+
+7.3. Electricité
+Pas d'électricité sur le quai.
+Mars 2013, Jean de Vienne : pas de raccordement électrique poste 04. De nombreux projecteurs assurent cependant un éclairage puissant et régulier.
+Juillet 2022 : Le branchement du poste 5 est en 380V / 50 Hz. Le Pluton ne s’est pas branché à cause d’un défaut sur un des disjoncteurs du bord.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+La qualité des denrées reçues est bonne (fruits, légumes, pain).  Les prix sont très raisonnables, mais le manque de professionnalisme du shipchandler (durazzo) n'autorise qu'un approvisionnement en faible quantité de denrées de base.(pas de catalogue ) . Je préconise d'effectuer ces achats soi-même a l'aide du carnet d'achat directs.
+Bon professionnalisme du shipchandler et de l’agent maritime Erled Shipping.
+7.5. Fournitures diverses
+Enlèvement des déchets et vidange des eaux usées par camion.
+Mars 2013, Jean de Vienne : une barge à eaux mazouteuses, proposée par le shipchandler mais refusée dès l’arrivée en escale, a été facturée en fin d’escale. Il faut rester vigilant.
+
+REPARATIONS
+
+Outillage du port :
+- Grues mobiles sur rail (puissance de 5 à 27 tonnes);
+- Grues sur roues (puissance 40 tonnes);
+- Une grue flottante (puissance de 100 tonnes);
+- Un dock flottant (16000 t - 26 m de large) .
+Capacité de réparation : 
+- Aucun bassin;
+- Chantier naval aux moyens vétustes pour des bâtiments de 50 m. maximum.
+
+POSSIBILITES MEDICALES
+
+9.1. Service sanitaire du port : urgences, ambulances
+Mars 2013 : JDV : Téléphone des urgences médicales 127
+	
+9.2. Hôpitaux et formalités d'admission
+Il existe un hôpital à DURRES et deux à TIRANA (civil et militaire). 
+L’hôpital de Durres est rue Aleksander Goga, tel 00355 52 22 222 (ou 42 22 235). Il semble de qualité acceptable. Aucun médecin des urgences ne parle anglais. Si analyse sanguine à réaliser, se diriger directement vers le laboratoire du l’hôpital avec un interprète.
+
+9.3. Caisson hyperbare :
+Un caisson hyperbare, dont l’état de fonctionnement est inconnu, est présent sur Tirana (max 40 min de route), au centre de Médecine Hyperbare. Il est géré par le Dr TAULANT (tel : 00 355 67 30 18 627).
+Un autre caisson est à l’école militaire de plongée, à 2 heures de route, sur une base militaire (Sinanai Vladimir), tel  00355 67 4021920.
+
+9.4. Drogue
+Néant.
+
+DISTRACTIONS
+
+10.1. Sport
+Mars 2012 : Jean de Vienne, un match de foot a été organisé contre l’état major de la Marine albanaise. Aucune restriction à la pratique du sport de jour. La pratique de la course à pied est possible et agréable sur le front de mer (route côtière se terminant en chemin sur le côté nord du port, plages sur le côté sud).
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Il n’y a pas de location de véhicules à Durres (seulement à Tirana) et il est préférable de ne rien louer, la circulation en Albanie étant très dangereuse.
+Mars 2013 – 2 excursions ont été organisées, l’une à Tirana (Musée national et visite de la ville) et l’autre à Kruja. Ces excursions ont été appréciées par l’équipage. Les guides francophones travaillaient pour la société Mediteran (web : www.mediterantravel.com , mail : reservations@mediterantravel.com)
+Compte-tenu de la saison, les boites de nuit sont fermées à Durres. Cette société propose ses services pour une sortie restaurant « traditionnel », boite de nuit et transport sur Durres. La discothèque serait alors ouverte spécialement pour cette soirée. Le préavis n’a pas permis d’étudier cette possibilité au profit de l’équipage pendant cette escale. 
+Attention, les albanais ne comprennent et ne parlent que peu la langue anglaise. Par contre, l’italien est plus utilisé.
+
+10.4. Spectacles
+Il existe un palais de la culture à TIRANA avec un cinéma.
+Certains festivals de cinéma européen, voire français, y sont organisés.
+
+10.5. Hôtels Restaurants
+Possibilité de se procurer des plaquettes sur la ville de Tirana incluant les bonnes adresses
+Hôtels à Tirana :
+- Hôtel TIRANA - ( : 8809 et 2540
+- Hôtel TAJIII - ( : 5405 et 5406
+Restaurants français : 
+- Chez Laurent
+- L'Aigle noir
+- Chez Alexandre
+2013 - DURRES est une ville en développement, de nombreux restaurants à dominante italienne sont présents sur le front de mer, mais la ville reste relativement insalubre et sous-équipée. 
+Le Sky bar en haut d’une tour face au port à été apprécié par les marins.
+
+10.6. Cérémonies et fêtes locales
+Juin 2010, Achéron .Une fête du port fut organisée par la ville de Durres et ouverte au public avec spectacles et concert.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+- Mosquées à DURRES et TIRANA.
+- Eglises catholique et orthodoxe à TIRANA.
+b) Cimetière français
+Néant.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes-photos
+
+Vue satellite 01 
+Vue satellite 02
+Vue satellite 03
+
+Annexe – III –
+Fiches de manœuvres
+
+				Annexe – III – VII
+CDT Birot
+
+				Annexe – III – IX
+Pluton
+
+### SOURCE: Fiche Durres poste 4 aviso CDT Birot avril 2009.DOC
+Date :
+Accostage le 8 avril 2009
+Appareillage le 10 avril 2009
+Port de :
+Durres
+Quai :
+Poste 4
+
+
+DESCRIPTION ACCOSTAGE
+( Plan détaillé de la manoeuvre )
+
+
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 320°
+Vent : nul
+Courant : nul
+Moyens portuaires : 2 remorqueurs 
+
+Idée de Manœuvre pour l’accostage : 
+Ne pas prendre les moyens ;
+Prendre 15° de pointe sur le quai
+Passer garde avant et traversier AR rapidement.
+Manœuvre conforme. Un bâtiment accosté perpendiculairement au quai roro a imposé d’arrondir pour venir avec plus de pointe (20°) pour le parer. 
+
+DESCRIPTION APPAREILLAGE
+( Plan détaillé de la manoeuvre )
+
+ 
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 320°
+Vent : nul
+Courant : nul
+Moyens portuaires : 1 remorqueur 2200CV et 1 pousseur
+
+Idée de Manœuvre pour l’appareillage : 
+Ne pas prendre les moyens ;
+Faire AV sur la garde (Td pas +3/Bb pas-1) et prendre au moins 15° de pointe pour parer le bâtiment accosté perpendiculaire au quai roro ;
+Culer les 2 machines AR1, pour s’éviter dans la zone de grands fonds
+Différencier Tb AV0/Bd AR1 pour s’éviter et prendre le cap de sortie
+
+La garde AV a été passée par le chaumard axial pour autoriser plus de pointe. Une Gibraltar a été avancée pour protéger l’avant de la proue en appui sur le quai. Le bâtiment n’a pas réussi à prendre plus de 12° de pointe ! Garde trop longue (élasticité) et Gibraltar en appui sont sans doute à l’origine du problème. Un fléchard a été pris à l’AR pour nous donner l’impulsion nécessaire. Il a été largué avant que l’on ne prenne de l’erre en AR.
+Reste de la manœuvre conforme. 
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Bollards tous les 20m
+Quai à 2m au-dessus de l’eau
+Quai mal défendu : mettre les Gibraltar
+coupée passe Bd.
+
+
+
+
+
+
+
+
+OBSERVATIONS
+( danger, courant, vent, pilotage, moyens portuaires ... )
+
+RETEX appareillage. Ne pas prévoir de garde exagérément longue et ne pas déplacer les Gibraltar vers l’avant : risque de se retrouver bloqué  !
+
+
+	L’Officier de manoeuvre									Le Commandant
+	CC PETITJEAN										CC POITOU
+
+### SOURCE: 20220711_Durres_Quais_amarrages.pptx
+DURRES QUAI ET AMARRAGE Source IN D4 Position des prises de vues
+Poste 4
+Poste 5
+Branchement électrique en 380V 50Hz Pas de branchement eau douce Servitudes poste 5
+Poste 9
+Poste 11
+Digue
+
+### SOURCE: 20220711_Durres_chenalage_amers.pptx
+DURRES CHENALAGE ET AMERS
+La route d’entrée du chenal se fait sur l’antenne en relèvement constant au 017°.
+
+### SOURCE: 20220711_Durres_moyens_portuaires.pptx
+DURRES MOYENS PORTUAIRES - 2 Remorqueurs - 4 pilotines
+
+### SOURCE: Chenalage - Amers (NXPowerLite).ppt
+ALBANIE
+DURRES
+***CHENALAGE***
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+1 début de chenalage
+2  n°1 
+3 cardinal sud
+4 cardinal sud
+5 n°3
+6 n°5
+7 feu rouge bout de jetée
+8 feu vert bout de jetée
+9 n°7
+10 n°6
+La marque latéral bâbord n°6 n’est plus présente
+11 n°4
+12 n°2
+La marque latéral bâbord n°2 n’est plus présente
+
+***DURRES***
+13,14 et 15
+16
+17
+18
+19
+20
+21
+13.14.15
+16 capitainerie
+17 postes 3 et 4
+18 postes 5 et 6
+19 église
+20 quai nord
+21 panoramique des quais nord
+
+### SOURCE: MOYENS PORTUAIRES (NXPowerLite).ppt
+PILOTINE 1
+PILOTINE 2
+PILOTINE 3
+REMORQUEUR 1
+REMORQUEUR 2
+GARBADGE
+
+### SOURCE: QUAI ET AMARRAGES (NXPowerLite).ppt
+DURRES
+ENTREE DU PORT
+ARRIVEE POSTE 4
+POSTE 4
+VUE D’ENSEMBLE DE L’ARRIERE
+VUE DE L’AVANT
+GARDE AVANT
+BOLLARD
+COFFRE RACCORDEMENT EAU DOUCE
+RACCORD EAU DOUCE
+
+### SOURCE: Durres Pluton Avril 2007 (NXPowerLite).ppt
+ACCOSTAGE A DURRES
+Date et Heure  : Vendredi 06 avril 2007 à 09h00B
+Météo : Vent de  SE force 1 sans impact sur la manœuvre
+Lieu et Quai  : Port de DURRES en ALBANIE poste 4 (voir carte US 54267)
+Orientation du quai  : 320/140
+Moyens  : Pilote 
+Intentions de manœuvre : 
+Qui : CDT
+Comment : Se présenter parallèlement au quai, stabiliser le bâtiment et translater 
+Déroulement de la manœuvre :
+		Le pilote nous demande d’arrondir le franchissement des passes par bonds 	successifs et le bâtiment se présente sur un axe au 306° puis en final au 320° parallèle 	au poste 4. Le bâtiments est stable parallèle au quai et on translate propulseur Bd 2/4 	puis ¼  et 	GA AG70 AR 3. Inversement Propulseur et GA en final pour contrer	l’abattée.
+Observations de l’officier de manœuvre :
+		Pas de difficultés particulière pour cette manœuvre, vent négligeable et place 	suffisante à quai entre un remorqueur et un Catamaran transport de 	passagers. Quai non défendu sur l’avant et mal défendu sur l’arrière (pneus de 	camion sur porte-manteau en chaîne) mise en place de nos défenses fixes. Bollards 	suffisants pour un amarrage classique (pointe,garde,traversier)   
+Observations du commandant :
+                 S/O
+306°
+017°
+Accostage port de Durres
+
+Après avoir arrondi sur conseil du pilote pour se placer su l’axe de présentation au 306° puis parallèle au quai au 320° le bâtiment a translaté pour se positionner à quai entre un remorqueur sur l’arrière et un catamaran transport de passager sur l’avant
+Quai disponible environ 70 m
+  
+320°
+APPAREILLAGE de DURRES
+Date et Heure  : Lundi 09 avril 2007 à 09h00B
+Météo : Vent de  ENE force 1 sans impact sur la manœuvre
+Lieu et quai  : Port de DURRES en ALBANIE poste 4 (voir carte US 54267)
+Orientation du quai  : 320/140
+Moyens  : Pilote 
+Intentions de manœuvre  : 
+Qui : CDT
+Comment : Se décoller du quai en translatant et se retourner par la gauche en remontant le cul    	dans le nord 
+Déroulement de la manœuvre :
+		Après avoir largué GA AG70 AV2 et PE Td 2/4, le bâtiment décolle avec une tendance 	à l’avancée jusqu’à parer le remorqueur sur notre arrière puis PE Stop et GA AR2 	AD70° puis 50 et enfin 30 pour prendre de l’erre en arrière tout en remontant le cul 	dans le Nord. Quand l’eau est suffisante, PE Bd ¾ et GA AG50 Av 3 pour se placer sur 	la route de sortie au 135°. 
+		Comme à l’arrivée la route a été arrondie à la sortie après les passes 
+Observations de l’officier de manœuvre :
+		Pas de difficultés particulière pour cette manœuvre, vent négligeable.
+		Le commandant a décidé contrairement à l’idée de manœuvre première de décoller 	avec une avancée plutôt qu’avec une reculée pour s’affranchir de la proximité du 	remorqueur sur l’arrière. 
+		Une fois la giration lancée tout s’est déroulé comme prévu, le cul a été envoyé dans le 	nord et la giration par la gauche s’est faite sur place. Le pilote à débarqué dans les 	passes, la pilotine étant collée à la coque sur Bd   
+Observations du commandant :
+		S/O
+197°
+130°
+Routes suivies
+Appareillage du port de Durres
+
+Du poste 4 quand tout est largué mettre PE Td  2/4 et GA AG 70° Av2 et translater pour décoller.
+Stoppé PE et inversé l’angle de barre AG70 puisAG50 et enfin AG30 pour arrondir et remonter le cul dans le Nord.
+Pivoté par la gauche PE Bd 3/4 et GA AG50° AV4 et venu sur une route au 130 et franchi les passes.
+Venu par la droite au 197° par bonds successifs dans les eaux d’un patrouilleur « Coast Guard » pour emprunter le chenal de sortie 2 Nq jusqu’à la bouée d’atterrissage (marque d’eaux saines)
+  
+DURRES Porte du Port 
+DURRES Poste à Quai

@@ -1,0 +1,134 @@
+{
+  "port": {
+    "nom": "porto cervo",
+    "pays": "Italie",
+    "zone": "MEDOR",
+    "lat": 41.15,
+    "lon": 9.5167
+  },
+  "quais": [
+    {
+      "nom": "Quai Molo Vecchio",
+      "axe": "",
+      "type": "plein",
+      "longueur": "100",
+      "hauteur": "1,5",
+      "bollards": "Bittes espacées de 10m",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "PLUTON",
+      "Juin 2013"
+    ],
+    [
+      "GREBE",
+      "Juin 2001"
+    ],
+    [
+      "BISON",
+      "Mai 1998"
+    ]
+  ],
+  "photos": [
+    "photos/borne-electrique-quai-port-2.jpeg",
+    "photos/borne-electrique-quai-port.jpeg",
+    "photos/bouee-maritime-oiseau-porto-cervo.jpeg",
+    "photos/bouee-rouge-roche-porto-cervo.jpeg",
+    "photos/bouee-sauvetage-quai-porto-cervo.jpeg",
+    "photos/bouee-verte-entree-port-porto-cervo.jpeg",
+    "photos/panorama-port-porto-cervo-vegetations.jpeg",
+    "photos/plan-detaille-port-porto-cervo.jpeg",
+    "photos/plan-detaille-ports-marinas-porto-vecchio.jpeg",
+    "photos/plan-marina-porto-cervo.jpeg",
+    "photos/proue-bateau-port-porto-cervo.jpeg",
+    "photos/quai-embarquement-porto-cervo-voitures.jpeg",
+    "photos/robinets-eau-quai-porto-cervo.jpeg",
+    "photos/vue-aerienne-port-porto-cervo-marina.jpeg",
+    "photos/vue-aerienne-porto-cervo-marina.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "41.1500, 9.5167",
+    "port_apercu": "Porto Cervo est un port de plaisance situé au nord-est de la Sardaigne, à environ 30 km d'Olbia. Il est bien abrité des vents, sauf ceux d'Est à Nord-Est. Le port est principalement actif pendant la saison touristique, de mai à septembre/octobre. Il offre des installations de luxe et est destiné exclusivement aux plaisanciers.",
+    "att_carac": "L'approche du port est facile grâce à la hauteur et la structure de la côte, ainsi qu'à des amers identifiables. L'entrée du port est orientée à l'Est/Nord-Est et est marquée par deux tourelles lumineuses. Par vents de secteur Est, un ressac important se fait sentir. Par fort vent de Nord-Ouest, la tenue du mouillage n'est pas excellente.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Veille VHF capitainerie"
+      ],
+      [
+        "9",
+        "",
+        "Veille VHF capitainerie (en saison de 07H00 à 24H00, hors saison de 08H30 à 18H00)"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF 9",
+    "ep_pilotage_obs": "Le directeur du port fait office de pilote et parle français.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Un petit remorqueur de 150cv est disponible.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Essence, gasoil",
+    "rav_comb_obs": "Distribution par l'intermédiaire de pompes type station service sur le quai.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Eau courante sur le quai. Pression : 2 bars. Débit : 5m3/heure.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V / 380V / 440V – 50 Hz – 250A",
+    "rav_elec_obs": "Les prises électriques ne sont pas compatibles avec la marine nationale. Une prise maréchal peut être fournie par la capitainerie.",
+    "med_ssp": "",
+    "med_hopitaux": "{'nom': 'Sa Donca', 'type': 'Centre médical', 'details': 'Infirmerie bien aménagée pour les premières urgences. Médecin et infirmière présents pendant la saison (juillet-août).'}; {'nom': 'Ente ospedaliero', 'type': 'Hôpital', 'details': 'Situé à Olbia.'}",
+    "telephones": [
+      [
+        "Consul honoraire (M. Andrea DORE)",
+        "070 65.76.97",
+        "Consulat à Cagliari"
+      ],
+      [
+        "Consulat Général de France à Naples",
+        "081-598-07-11",
+        ""
+      ],
+      [
+        "Société Demontis Autonoleggi",
+        "078992250",
+        "Autocars et locations de voitures"
+      ],
+      [
+        "Taxis",
+        "078992250",
+        "Points de rendez-vous sur le quai molo Vecchio"
+      ]
+    ],
+    "cp_autorites": "{'nom': 'Giovanni Marinedda', 'role': 'Directeur du port'}; {'nom': 'Capo Barra', 'role': 'Commandant de la capitainerie'}; {'nom': 'Finiraiu Teodoro', 'role': 'Maître de port'}",
+    "cp_circulation": "Libre",
+    "cp_locales": "Une rencontre avec les autorités avait été demandée par le bord. Le directeur du port attend sur le quai est paré à transmettre toutes les informations nécessaires au bon déroulement de l’escale.",
+    "cp_incendie": "Des postes d'intervention gréés et des bouches à incendie sont disponibles sur tous les appontements.",
+    "cp_douane": "Douane en saison estivale seulement.",
+    "cp_autorisations": "Une autorisation de plongée avait été demandée avant l’escale. L’accord a été donné pour toute l’escale sans aucune restriction.",
+    "cultes_lieux": "{'nom': 'Église de Porto-Cervo', 'horaires': 'Samedi 17h00-20h00, dimanches et fériés 08h00-11h00-17h00-20h00'}",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "med_ssp",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "port": {
+    "nom": "canal suez",
+    "pays": "Égypte",
+    "zone": "MEDOR",
+    "lat": 31.2653,
+    "lon": 32.3019
+  },
+  "quais": [
+    {
+      "nom": "Poste V8",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste C1",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/antenne-desert-port-canal-suez.jpeg",
+    "photos/antenne-radar-zone-portuaire-suez.jpeg",
+    "photos/antenne-telecom-pres-canal-suez.jpeg",
+    "photos/antennes-port-canal-suez-ville.jpeg",
+    "photos/bateau-bloque-canal-suez.jpeg",
+    "photos/bateau-pilote-canal-suez-merna.jpg",
+    "photos/bateau-transport-mer-rouge-suez.jpg",
+    "photos/bateau-traversier-entree-canal-suez.jpeg",
+    "photos/bateaux-echoues-rive-canal-suez.jpeg",
+    "photos/bateaux-port-ville-canal-suez.jpeg",
+    "photos/bateaux-rivage-zone-aride-suez.jpeg",
+    "photos/bateaux-transit-canal-zone-portuaire.jpeg",
+    "photos/bateaux-travail-port-structure-industrielle.jpeg",
+    "photos/batiment-controle-ecluse-canal-suez.jpeg",
+    "photos/batiments-fonctionnels-port-canal-suez.jpeg",
+    "photos/batiments-radar-port-canal-suez.jpeg",
+    "photos/batiments-rivage-canal-zone-suez.jpeg",
+    "photos/batiments-rive-canal-bateau-amarre.jpeg",
+    "photos/batiments-securises-zone-portuaire-suez.jpeg",
+    "photos/batiments-technique-zone-portuaire-suez.png",
+    "photos/bords-canal-suez-vehicules-batiments.jpeg",
+    "photos/campement-rive-canal-suez.jpeg",
+    "photos/canal-suez-vue-rive-desertique.jpeg",
+    "photos/convoi-militaire-zone-desertique-suez.jpeg",
+    "photos/elargissement-canal-suez-carte-comparative.jpeg",
+    "photos/extension-canal-suez-details.jpeg",
+    "photos/extension-canal-suez-projet-2014.jpg",
+    "photos/installation-portuaire-canal-suez-controle.jpeg",
+    "photos/installations-cotieres-canal-suez.jpeg",
+    "photos/installations-portuaires-canal-suez-terre-plein.jpeg",
+    "photos/monument-port-entree-canal-suez.jpeg",
+    "photos/pont-autoroute-canal-suez-desert.jpeg",
+    "photos/ponts-traversee-canal-suez.jpeg",
+    "photos/poste-controle-canal-desert-eau.jpeg",
+    "photos/poste-controle-canal-suez-desert.jpeg",
+    "photos/poste-controle-desert-suez-canal.jpeg",
+    "photos/remblai-securise-canal-suez-batiments.jpeg",
+    "photos/rivage-canal-suez-zone-desertique.jpeg",
+    "photos/tour-de-surveillance-desert-suez.jpeg",
+    "photos/tour-surveillance-desert-canal-suez.jpeg",
+    "photos/trace-canal-suez-voie-maritime.jpg",
+    "photos/trajectoires-navigation-canal-suez-plan.jpeg",
+    "photos/vue-port-canal-suez-marina.jpeg",
+    "photos/vue-rive-port-canal-suez.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "31.2653, 32.3019",
+    "port_apercu": "Le canal de Suez est un canal artificiel reliant la Méditerranée à la mer Rouge, situé en Égypte. Il a été inauguré en 1869 et a une longueur totale de 193,3 km. Le canal est un point de passage stratégique pour le commerce maritime mondial.",
+    "att_carac": "Le canal de Suez présente des caractéristiques particulières telles que des courants, des zones de brume et des restrictions de vitesse. Les pilotes locaux sont obligatoires pour le transit. Les navires doivent respecter des règles strictes de navigation et de communication.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "156.6 MHz",
+        "Contact initial et enregistrement"
+      ],
+      [
+        "16",
+        "156.8 MHz",
+        "Urgences et communications générales"
+      ],
+      [
+        "73",
+        "156.675 MHz",
+        "Communication avec les pilotes"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12 ou 16",
+    "ep_pilotage_obs": "Les pilotes du canal sont compétents et parlent anglais et parfois français. Ils doivent embarquer par la coupée de mer.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Un remorqueur peut être imposé si le navire ne peut mouiller qu'une seule ancre.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76",
+    "rav_comb_obs": "Le ravitaillement en carburant est fortement déconseillé en raison de la forte teneur en particules du carburant.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau est fortement déconseillée.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "En cas d’urgence, prendre contact immédiatement avec la mission de défense.",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Agent maritime",
+        "0020 1010 504 231",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "0020 1222 118 907",
+        ""
+      ],
+      [
+        "Attaché naval",
+        "0020 1227 880 326",
+        ""
+      ],
+      [
+        "Assistant attaché de défense",
+        "0020 1274 770 072",
+        ""
+      ]
+    ],
+    "cp_autorites": "Les autorités locales incluent des gouverneurs de district, des généraux de l'armée de terre, des commodores de la marine, et des directeurs du Suez Canal Authority.",
+    "cp_circulation": "",
+    "cp_locales": "Les bâtiments militaires doivent suivre des procédures spécifiques pour le transit, incluant des restrictions de mouillage et des protocoles de communication stricts.",
+    "cp_incendie": "",
+    "cp_douane": "La douane égyptienne exerce un contrôle étroit des entrées et sorties de la ville.",
+    "cp_autorisations": "Les vols d'hélicoptères sont théoriquement possibles mais nécessitent une autorisation avec un préavis de 3 semaines.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_hopitaux",
+      "cp_circulation",
+      "cp_incendie",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[1].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.675)"
+      }
+    ]
+  }
+}

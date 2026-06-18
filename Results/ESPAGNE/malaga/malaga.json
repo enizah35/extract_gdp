@@ -1,0 +1,319 @@
+{
+  "port": {
+    "nom": "malaga",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 36.7184,
+    "lon": -4.4206
+  },
+  "quais": [
+    {
+      "nom": "Quai numéro 1 (Muelle de Guadiaro)",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "nombreux",
+      "defenses": "bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°2",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "distantes de 16m et numérotées",
+      "defenses": "distantes de 25m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°7 (Muelle transversale del Oste)",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "tous les 30 mètres environ",
+      "defenses": "grosses défenses type Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle 3.1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "117",
+      "hauteur": "",
+      "bollards": "tous les 17 mètres environ",
+      "defenses": "bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Levante",
+      "axe": "188°",
+      "type": "",
+      "longueur": "600",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/antennes-colline-arriere-port-malaga.png",
+    "photos/batiments-historiques-port-malaga-coucher-soleil.jpeg",
+    "photos/bouees-et-defenseurs-quai-malaga.png",
+    "photos/capteurs-quai-port-malaga.png",
+    "photos/infrastructures-port-malaga-astilleros-mario-lopez.jpeg",
+    "photos/jetee-accostage-port-malaga-ville.png",
+    "photos/mole-industriel-port-malaga-coucher-soleil.png",
+    "photos/monument-phare-malaga-coucher-soleil-ville.png",
+    "photos/monument-port-malaga-fond-urbain.png",
+    "photos/panorama-cotier-malaga-montagnes-mer.png",
+    "photos/panorama-cotier-malaga-tour-telecommunications.png",
+    "photos/panorama-port-et-collines-malaga.jpeg",
+    "photos/panorama-port-malaga-cathedral.png",
+    "photos/plan-muelles-port-malaga.png",
+    "photos/plan-remodelage-port-malaga.png",
+    "photos/remorqueur-port-malaga-coucher-soleil.jpeg",
+    "photos/schema-amarrage-muelle-levante.png",
+    "photos/vue-port-malaga-montagne-jetee.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.7184, -4.4206",
+    "port_apercu": "Malaga est un port espagnol situé en Méditerranée occidentale, dominé par le Gibralfaro. La ville allie modernisme et héritage historique, avec des infrastructures portuaires animées par des cargos et ferries. Le climat est tempéré avec 300 jours de soleil par an.",
+    "att_carac": "Le port est bien défini au radar, mais les amers sont difficiles à distinguer par mauvaise visibilité. L'alignement recommandé du fort par le phare n'est pas optimal. Une approche sûre peut être effectuée en utilisant des relèvements constants sur les feux.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "11",
+        "156.55 MHz",
+        "MALAGA PORT CONTROL"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "MALAGA PRACTICOS"
+      ]
+    ],
+    "ep_salut": "Batterie de salut à Gibralfaro, rarement en mesure de rendre le salut. Pas de salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 11",
+    "ep_pilotage_obs": "Pilotage obligatoire à l'accostage. Les pilotes parlent anglais et quelques-uns connaissent le français. Le service de pilotage s'est amélioré au cours des dernières années.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Le port dispose de 6 remorqueurs de 3000 CV, dont 4 appartiennent à une compagnie privée et 2 à la société du port.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Tous les combustibles et lubrifiants sont fournis par la compagnie nationale CAMPSA.",
+    "rav_comb_obs": "Approvisionnement effectué par rotation de camions citernes. Le quai pétrolier n°6 possède une installation de ravitaillement par le quai avec un débit de refoulement de 40 m3/h.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Moyenne",
+    "rav_eau_obs": "Le raccordement se fait sur le compteur par l'intermédiaire d'un raccord mâle diamètre 70 à filets triangulaires. Pression: 2,2 kg/cm2.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas d’alimentation possible sur le quai.",
+    "med_ssp": "+34 95 221 76 38",
+    "med_hopitaux": "Hôpital Carlos Haya - Camino de Antequera, +34 95 239 04 00",
+    "telephones": [
+      [
+        "Directeur du port",
+        "421.05.90",
+        ""
+      ],
+      [
+        "Commissaire du port",
+        "421.45.16",
+        ""
+      ],
+      [
+        "Commissaire du port",
+        "421.05.95",
+        ""
+      ],
+      [
+        "Commandancia Militar de Marina",
+        "421.46.53",
+        ""
+      ],
+      [
+        "Commandancia Militar de Marina",
+        "421.39.52",
+        ""
+      ],
+      [
+        "Officier de garde",
+        "421.27.06",
+        "Permanence jour et nuit"
+      ],
+      [
+        "Antenne consulaire",
+        "(95) 222.65.90",
+        ""
+      ],
+      [
+        "Antenne consulaire",
+        "(95) 221.48.88",
+        ""
+      ],
+      [
+        "Responsable antenne consulaire",
+        "(95) 244 00 89",
+        "Domicile"
+      ],
+      [
+        "Consulat général de France à Séville",
+        "(95) 422 28",
+        ""
+      ],
+      [
+        "Ambassade de France en Espagne",
+        "(00 34) 91 423 89 00",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        ""
+      ],
+      [
+        "Pompiers",
+        "080",
+        ""
+      ],
+      [
+        "Police secours",
+        "091",
+        ""
+      ],
+      [
+        "Jefatura supérior de Policia",
+        "211 – 595",
+        ""
+      ],
+      [
+        "CAMPSA",
+        "314-367",
+        ""
+      ],
+      [
+        "CAMPSA",
+        "340-891",
+        ""
+      ],
+      [
+        "CAMPSA",
+        "315-500",
+        ""
+      ],
+      [
+        "HERTZ",
+        "21.03.25",
+        ""
+      ],
+      [
+        "HERTZ",
+        "21.03.39",
+        ""
+      ],
+      [
+        "AUTOS MIRAMAR",
+        "21.52.59",
+        ""
+      ],
+      [
+        "MOCAR",
+        "223 09 99",
+        ""
+      ],
+      [
+        "MOCAR",
+        "261 45 15",
+        "Fax"
+      ],
+      [
+        "Lavanderia BLANCA LUZ",
+        "33.52.66",
+        ""
+      ],
+      [
+        "Lavanderia BLANCA LUZ",
+        "29.41.55",
+        ""
+      ],
+      [
+        "Société CANOVAS S.L",
+        "(95) 223 33 92",
+        ""
+      ],
+      [
+        "Société CANOVAS S.L",
+        "929 72 29 00",
+        "Portable"
+      ],
+      [
+        "Ambulances",
+        "+34 95 221 76 38",
+        ""
+      ],
+      [
+        "Hôpital Carlos Haya",
+        "+34 95 239 04 00",
+        ""
+      ],
+      [
+        "DAMA'S Restaurants",
+        "(952) 38 22 88",
+        "Propriétaire parle français"
+      ]
+    ],
+    "cp_autorites": "Directeur du port, Commissaire du port, Commandancia Militar de Marina, Officier de garde.",
+    "cp_circulation": "Aucune restriction. La porte principale, située à l'extrémité ouest du quai n°2, est la seule ouverte en permanence.",
+    "cp_locales": "Le consulat recommande de mettre en garde les équipages contre tout excès de nature à faire surgir des incidents, notamment dans les bars de Torremolinos. Eviter de se promener seul à Gibralfaro.",
+    "cp_incendie": "Pompiers -  : 080. Peu de bouches à incendie disponibles dans le port.",
+    "cp_douane": "Poste de police : Jefatura supérior de Policia Calle Del Muelle 31  : 211 – 595. Police secours -  : 091.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Cathédrale, Iglesia Santiago, Iglesia San Pedro, Iglesia de la Victoria.",
+    "cultes_cimetiere": "Situé avenue de Pries (à l'est de la ville)."
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "cp_autorisations",
+      "quais[4].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.55)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

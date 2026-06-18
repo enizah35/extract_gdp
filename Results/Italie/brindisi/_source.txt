@@ -1,0 +1,561 @@
+### SOURCE: Brindisi.doc
+
+Guide particulier du port de BRINDISI
+(Italie)
+
+Date de création : 1999                                                   
+
+Dernière correction :                                       
+Mai 2021
+
+Derniers bâtiments ayant fait escale dans ce port :
+ORION :				Juin 2008
+ORION :				Juillet 2010 (Escale technique de 6h)
+CAPRICORNE			Octobre 2013 (Escale technique de 5h)
+CDT BIROT :				Avril 2015
+LOIRE A : 				Mai 2021
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+- Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Située sur la façade Est de l'Italie, tournée vers la mer Adriatique, Brindisi est une grande ville portuaire de la région des Pouilles.
+La renommée de Brindisi date de l'Antiquité. En effet sous l'empire romain, elle était reliée à Rome par la Voie Appia dont elle était le terminus : une colonne érigée face à la mer le rappelle (Colonne Terminali della Via Appia). Brindisi n'était pas pour autant synonyme de rupture entre les deux mondes de l'époque, l'Occident et l'Orient. Au contraire, ce port était le point de transition, un trait d'union avec l'Orient. Ainsi, Brindisi fut le point de départ des croisades des XIIème et XIIIème siècles. De cette époque reste un château souabe édifié en 1226 par Frédéric II de Prusse, avant le départ de ce dernier pour la croisade dont il ne reviendrait pas. Les templiers, grands bâtisseurs, laissèrent aussi quelques traces de leurs passages. Au XIVème siècle, Philippe, Prince de Tarente, grand mécène et protecteur des arts, fait bâtir quelques monuments. Ces monuments disparaissent parfois, masqués par des constructions plus récentes.
+Tout au long de l'histoire, cette ville a su conserver les traits de caractère que forment le commerce et les voyages. L'été, il n'est pas rare de trouver la "piazza Vittorio Emanuele" bondée de routards, passant la nuit sur ses bancs en attendant d'embarquer pour la Grèce.
+Aujourd'hui, Brindisi tire ses principales ressources de son activité portuaire et de son centre pétrolier.
+Brindisi reste majoritairement un port industriel et commercial.Néanmoins un terminal de croisière a ouvert en 2015 afin de développer le volet touristique.Le port militaire accueille une force amphibie italienne.
+
+
+
+
+	
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- carte française 7193 (insuffisante pour une navigation précise)
+- cartes italiennes 191 et 192
+- cartes ENC italiennes
+- instructions nautiques volume D4 - livre des feux DE.
+
+2.2. Caractéristiques particulières
+- Côte basse ;
+- Plusieurs torchères non indiquées sur les cartes. En revanche, la torchère de "Capo di Torre Cavallo" (annexe A - repère A) est bien visible par temps clair ;
+- la bouée cardinale Est (annexe A - repère B) se distingue mal ;
+- le pylône de Punta de l'île San Andrea (annexe A - repère D) se voit mal,
+- de nombreux coffres d'amarrage (annexe A - repère F), situés au Sud du phare de l'île Pedagne (annexe A - repère C), ne sont pas indiqués sur la carte. L'île "Pegagne Grande" supporte une antenne radar bien visible ;
+- centre pétrolier au Sud du port;
+
+- courant portant au SE pour environ 1 Nd observé à l'extérieur des passes par fort vent de NW;
+- existence d'un pylône remarquable sur la base aéronavale au Nord du canale Pigonati, non-porté sur la carte (position approximative : 40°38' 843 N-O / 17°56' 976 E)
+
+Faire route sur cet amer pour l’entrée du port par l’est. Amer difficilement visible à l’atterrissage.
+- la bouée cardinale Est (annexe A - repère B) 
+
+- Phare de l’île de TRAVERSA ISLET 		- Feux de jetée Td d’entrée de port
+- Le feu à secteur au Nord du « Castello a Mare » (mâture de 30m blanche, visible à 20Nq) guide l’approche vers le port de Brindisi. Composé de 5 secteurs de feu (vert clignotant, alternance vert / blanc, blanc clignotant, alternance rouge / blanc et rouge clignotant) ce dernier vous donne une indication directe par rapport à votre écart de route vis-à-vis de son rythme d’éclairage. Un relèvement au 262° vous offre un cap permettant de rester dans le secteur blanc durant toute l’approche.
+- Les passes du port, à partir desquelles la vitesse se limite à 10nds, sont matérialisées par : 
+	- au nord : le feu vert de la jetée des bâtiments à passagers (n°1 sur la carte), haut de 12m ce dernier est visible à 8Nq des côtes.
+	- au sud : « Traversa Islet » avec son phare haut de 21m avec une portée allant jusqu’à 8Nq de la côte (n°2 sur la carte).
+- Le dernier amer largement visible depuis le large est le phare surplombant le « Castello a Mare », d’une hauteur de 28m sa portée est de 21Nq (n°4 sur la carte). 
+
+- le monument aux marins morts (annexe A - repère E), gigantesque gouvernail de 53 mètres est bien visible ;
+
+Pour le franchissement du Pertuis le feu à secteur est là aussi l’amer de référence (axe au 225 / 045), prévoir un XTE maximum de 20m de chaque bord pour être sûr de ne pas talonner. Deux paires de marques latérales matérialisent l’entrée et la sortie du Pertuis. La vitesse y est limitée à 6nds.
+L’amer le plus remarquable de cette zone est le monument aux morts de la Marine italienne (immense gouvernail surplombée par une statue de la Vierge Marie), en n°2 sur la carte.
+Le « Castello Aragonese » surplombant la base navale italienne est lui aussi remarquable en tant qu’amer, en n°3 sur la carte.
+Le Centre-Ville de Brindisi offre lui aussi son lot d’amers remarquables avec un pylône, une colonne romaine antique et une église, mais ces derniers n’apparaissent pas encore sur les cartes ENC ni les cartes papiers (n°4 sur la carte).
+Le dock flottant indiqué sur les cartes au niveau de l’Ouest de la base navale italienne n’est plus présent à l’heure actuelle (n°5 sur la carte).
+
+- Réglementation particulière pour l'entrée et la sortie du port (I.N. D4).
+-L’alignement d’entrée canal PIGONATI : coupole par colonne romaine au 225°.
+
+2.3. Mouillages extérieurs
+Des bâtiments peuvent être mouillés dans le Sud et le Sud-Est de la bouée cardinale Est à l'entrée du port.
+
+2.4. Heure en service
+Heure A (en hiver) et B (en été).
+
+2.5. Veille radio
+Fréquences non-autorisées : 4205 - 4207 - 8411,5 - 12560.
+Birot 2015 : 
+A l’arrivée : prise de contact sur VHF 16 dégagement VHF 67 avec « Brindisi VTS » deux heures avant la prise de pilote. Les consignes sont de contacter « Brindisi pilote » sur canal 12 une heure avant la prise de pilote puis à l’entrée du DST.
+Au départ : Prise de contact avec « Brindisi pilote » sur canal 12, une heure avant la prise de pilote.
+Contact avec « Brindisi VTS » sur VHF 67 à la sortie des passes.
+Loire 2021 :
+A l’arrivée : prise de contact avec “Brindisi VTS” sur VHF 10 avant d’embouquer le DST d’entrée du port. Contacter “Brindisi Pilot” sur VHF 12 une heure avant d’embarquer le pilote.
+Au départ : contacter “Brindisi Pilot” pour confirmation ou non d’un pilote et prise d’informations quant aux mouvements de port. 
+Nota :VTS=Vessel.Trafic.Service
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de reconnaissance par la station de "Castello a Mare" (S 4 X) qui semble désaffectée. Mais normalement à "Castello a Mare" - île San Andrea - salut possible (à vérifier).
+
+3.2. Pilotage
+- HPA donnée pour une arrivée dans les passes ;
+- appel sur VHF 16 - trafic sur VHF 12.
+Le pilote embarque à l’extérieur des passes; il parle anglais et manoeuvre les remorqueurs en italien. La compétence des pilotes est variable.
+En 2010, l’Orion a embarqué le pilote à l’extérieur des passes. Accostage et appareillage sans moyens portuaires. 
+Birot 2015 :
+Embarquement du pilote à l’extérieur des passes et débarquement à l’intérieur. Accostage et appareillage avec moyens portuaires en stand by. 
+A l’accostage : le pilote est borné et donne des ordres directifs. Idem pour les lamaneurs.
+A l’appareillage : le pilote parait très compétent. Avant de manœuvrer, il insiste sur deux points :
+-  le bâtiment se décolle rapidement à cause du vent décollant (20 nds)
+- il préfère ne pas utiliser ses remorqueurs en pousseur pour nous retourner, sauf urgence (incompatibilité de tonnage entre bâtiment et remorqueur).
+Le pilote n’intervient plus après le début de la manœuvre.
+Loire 2021 : 
+Embarquement du pilote à l’extérieur des passes (via la porte de bordée) et débarquement à quai une fois accosté dans la base navale italienne. En cas de retard du pilote ne pas hésiter à réduire tout en continuant de se rapprocher de l’entrée des passes.
+A l’accostage : le pilote est courtois et laisse la main au bord jusqu’à l’accostage sans être directif. Après entretien avec le pilote, la nécessité de son embarquement lors des prochaines manœuvres n’a pas été jugée obligatoire.
+La Loire a accosté trois fois dans la base italienne, au pied du Château d’Aragonese, dont deux fois sans pilote. Les trois appareillages se sont déroulés sans pilote ni moyens. 
+Lors d’une entrée au port sans pilote, après la prise de contact avec « Brindisi VTS », contacter « Brindisi Pilot » pour indiquer que l’on ne nécessite aucun moyen et aucun pilote. « Brindisi Pilot » demande alors de les rappeler lors du passage des passes. En profiter également pour confirmer la présence d’une équipe de quai pour la manœuvre d’accostage (même si en général la Marine italienne positionne déjà deux personnes à cet effet). 
+Lors d’une sortie du port, confirmer à « Brindisi VTS » et « Brindisi Pilot » l’heure de départ et la présence d’une équipe de quai. Ils demanderont de les rappeler dix minutes avant appareillage pour obtenir les mouvements portuaires en cours. 
+
+3.3. Remorquage
+Le port dispose de 5 remorqueurs très puissants et manoeuvrant bien :
+- 3 remorqueurs de 4 500 CV (Voight)
+- 2 remorqueurs de 2 300 CV.
+Birot 2015 : 
+Les remorqueurs sont surdimensionnés par rapport au tonnage du bâtiment. A utiliser avec précaution.
+
+3.4. Conditions d'accostage
+Les mouvements de bâtiments de guerre semblent prioritaires sur les autres.
+- PUNTA RISA: quai neuf' très bien équipé en bollards et très bien défendu par des Gibraltar. L'accostage n'est possible que dans la partie Est de la digue.
+- CARBONIFERA et DOGANA : quais très bas et défendus avec des petites défenses. Il vaut mieux prévoir de mettre des défenses bord à poste au ras de l'eau avant l'accostage. Deux embarcations de lamaneurs aident pour le passage des aussières sur le quai.
+- COSTA MORENA EST (Lato Nord) : quai neuf et bien défendu. Orienté traversier par rapport aux 2 vents dominants (S et N). Hormis la gestion de la dérive due au vent, ce quai ne présente aucune difficulté pour un accostage bâbord à quai.
+- Hauteur du quai : 3m.
+- Longueur du quai : 400m
+- Axe du quai : 255°
+
+3.4. Conditions d'accostage
+
+- COSTA MORENA WEST (Lato Nord) : mêmes caractéristiques que le Costa Morena Est Lato Nord, excepté la présence de plusieurs Slips dans la partie Ouest.
+
+Loire 2021 : 
+- BASE NAVALE ITALIENNE : accostage du bâtiment au pied du « Castello Aragonese », quai bas avec un décroché qui a nécessité l’installation de défense « OCEAN » pour être convenablement défendu. Sur l’avant du poste se trouve un slip pour bâtiment amphibie. Axe du quai au 114 / 294, longueur du poste : 120m.
+
+3.5. Amarrage
+Au quai BANCHINA DELLA DOGANA, en face de la capitainerie du port, le poste est mal dragué à l'aplomb du quai.
+- COSTA MORENA EST (Lato Nord): L’espacement et le nombre des bollards ne présente aucune difficulté pour l’amarrage. Les avisos doivent disposer leur coupée de quai au niveau du roof Syracuse. 
+
+Il est préférable d’accoster si possible dans le port militaire ou sur les quais à proximité du centre ville.
+Loire 2021 : 
+- BASE NAVALE ITALIENNE : ce quai étant prévu à la base pour des bâtiments amphibies de fort tonnage, les bollards sont très espacés et donc nos aussières se sont retrouvées particulièrement longues. A noter que la garde avant croisait avec le traversier avant.
+
+3.6. Equipement des postes d'amarrage
+- COSTA MORENA EST (Lato Nord) : 25 m d’espacement entre chaque bollard. Idem pour les défenses, centrées à mi-hauteur du quai. Présence d’échelles pour permettre aux plongeurs de remonter sur le quai.
+
+3.7. Escales de SNA
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Capitainerie du port : via - Capitainerie du port : via Regina Margherita, 1 ; tél. : 21.022 ou 393 (réseau militaire)
+- Pilote : VHF 12.
+
+4.2. Circulation du personnel
+Birot 2015 : 
+Un poste de garde situé à 500 m du quai limite l’accès au quai, aux véhicules et piétons. La distance séparant le port de commerce de la ville (environ 6 kms), impose la mise en place de liaisons par bus au profit des permissionnaires (trajet de 15 minutes environ).
+Loire 2021 :
+Un poste de garde est situé à 200m sur l’avant du quai. Le personnel ne peut pas sortir de ce côté. A 200m sur l’arrière du quai, les permissionnaires trouveront des escaliers afin d’accéder à la partie haute de la Base Navale. Une aubette se trouve un peu plus loin pour contrôler les papiers du personnel entrant et sortant. Le personnel italien dispose de la liste de l’équipage et procède à un pointage des permissionnaires de la même manière que sur le bord. 
+
+4.3. Horaire des permissionnaires
+Birot 2015 : 
+Pas de restrictions particulières : dernière rentrée à 01h00 pour la fraction de service prenante et 07h00 pour le reste du personnel. Découchés autorisés.
+4.4. Tenue des permissionnaires
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+
+4.5. Patrouilles - Lieux interdits
+- pas de patrouille à terre.
+- pas de quartiers interdits.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pompiers : tél. : 21.222
+
+4.8. Douane – Police
+- Douanes : via Regina Margherita, 3 ; tél. : 21.020.
+- Police : via Bastioni San Giacomo ; tél. : 20.911 ou 112 pour une intervention urgente.
+
+4.9. Autorisations diverses
+Birot 2015 :
+Autorisation obtenue par le Ship. Plongée sous coque réalisée sans difficulté avec une visibilité moyenne. Le fond et le quai sont propres.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Madame MASSA-UZAN Berthe, consul honoraire de France à Brindisi 
+-         Consulat de France à Brindisi : via Achille Grandi, 28 - 72100 BRINDISI ; 
+Tél.         : (00 39) 0831/54.65.85
+Portable : 0335/457.456
+Fax         : (00 39) 0831/51.73.92
+Brindisi fait partie de la circonscription du consul de France à Naples. 
+Tel          : (00 39) 081/598.07.11
+Fax         : 081.598.07.30
+Les cartons d’invitation sont à adresser directement au consul honoraire.
+Octobre 1994 - MONTCALM : le consul honoraire est d’une parfaite disponibilité et d’une efficacité remarquable.
+b) Militaire
+Attaché naval à ROME (tél. : 00 39 06 684 032 24).
+c) Personalités françaises diverses / societés française
+Pas d’information.
+
+5.2. Autorités locales
+- Commandant de la 3ème division navale (COMDINAV TRE)  
+- Commandant maritime de Brindisi (COMAR BRINDISI), n°téléphone militaire de la cellule "opérations" : 222.
+- Capitaine de vaisseau - commandant du port de BRINDISI : tel : 21022 ou 393.  
+- Maire de Brindisi : Dottore Errico.
+- Préfet de région    : Dottore Gentile.
+Août 1992 - La 3ème division navale est constituée :
+- de bâtiments à vocation amphibie (SAN MARCO - SAN GIORGIO)
+- de petits bâtiments côtiers (dont les SPARVIERO basés en Adriatique)
+- de la division de fusiliers-marins SAN MARCO.
+
+5.3. Visites
+Visites communément rendues :
+- au commandant de la 3ème division navale (un CA); 
+- au commandant maritime de Brindisi (un CV);
+- au préfet de la région.
+
+Birot 2015 :
+Une délégation de 18 personnes participe à la visite de la brigade San Marco. Dans un premier temps la visite se déroule dans le centre d’entrainement (gymnase, atelier corde lisse, échelle de spéléologie). Les italiens ouvrent ensuite les portes de la base navale pour une visite des embarcations amphibies et du parc de stockage des 400 véhicules gérés par la brigade San Marco. La visite est bien organisée et prise très au sérieux par les Italiens dont la qualité de l’accueil est à souligner.
+Une cérémonie a également été réalisée au cimetière de Castrignagno del Capo, dans la chapelle dédiée aux marins du « Léon Gambetta » torpillé en 1915. Le cimetière se situe à une heure de route en voiture de Brindisi. Un dépôt de gerbe, livrée par le ship, ainsi qu’une évocation historique et une minute de silence ont été effectués. 
+5.4. Presse et information
+Deux kiosques à journaux vendent des journaux et des revues françaises :
+- le kiosque situé dans l'enceinte de la gare (Stazione) ;
+- un marchand de journaux situé en bas de l’avenue principale (Corso Garibaldi), près de la gare maritime
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’euro.
+
+6.2. Postes – Courrier
+Direction : piazza Vittoria ; tél. : 22.33.32.
+Le courrier par dépêches :
+- Départ : remise à l'officier de liaison pour expédition par la poste navale italienne.
+- Arrivée : on peut utiliser les adresses suivantes : 
+Type - Français - Nom du bâtiment
+C/O  Commando Marina
+72100 BRINDISI - ITALIE
+ou
+Type - Français - Nom du bâtiment
+S/C  Mme MASSA
+Consul honoraire de France
+C/O  Commando Marina
+72100 BRINDISI - ITALIE
+La seconde est préférable si le consul est présent.
+
+6.3. Téléphone
+NUMEROS UTILES 
+-         PERMANENCE AMBASADE DE France A ROME : 06.68.60.11
+-         CONSULAT GENERAL DE NAPLES : 081.598.07.11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence)
+-         CONSULAT GENERAL DE TURIN : 011.573.23.11 (répondeur HNO avec numéro de téléphone du permannet à contacter en cas d’urgence)
+-         CONSULAT GENERAL DE MILAN : 02.65.59.141 (répondeur HNO)
+-         MISSION MILITAIRE : 06.687.16.23 – 06.687.15.43 (fax)
+0335.630.84.57 (Officier de permanence)
+0335.630.84.56 (sous officier de permanence)
+MMF ROME (AROBAT) CARAMAIL.COM (E..Mail)
+-         TRESORERIE DE ROME : 06.68.21.01.78
+NB : INDICATIF POUR L’Italie : 00.39
+
+6.4. Transports locaux
+- Transports en commun :
+-  lignes régulières de bus urbains interurbains,
+-  grandes lignes ferroviaires (plusieurs trains par jour pour Lecce et Bari)
+- Taxis : sans problème - Piazza del Popolo - tél. : 0831.22.25.03.
+- Location de véhicules :
+*AVIS : Aeroporto "Papola" ; tel : 0831.41.88.26,
+Via del Mare : tél. : 0831.26 407
+*EUROPCAR : Aeroporto "Papola" ; tél. : 0831.41.20.61,
+Vc. Sacramento, 13 ; tél. : 0831.52.91.04
+*HERTZ : Aeroporto "Papola" ; tél. : 41.21.09,
+Via San Franscesco, 13 ; tél. : 26.515.
+MAGGIORE (13, piazza Crispi (place de la gare) tel : (0831) 52 08 38), recommandée par le consul cette agence, située à la gare, est plus pratique que les agences de l’aéroport pour prendre et laisser les voitures, les loueurs refusant d’amener les véhicules sur le quai “ Diga Punta Riso ” où était amarré le bâtiment (à 8 km du centre-ville).
+Attention toutefois aux prix (très élevés en semaine) ; tarif week-end plus intéressant.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Gazole : ravitaillement par barge de la marine italienne. 
+TR5 : Ravitaillement par camion venant de Tarente.
+Loire 2021 :
+Gazole : ravitaillement par camions venant de Tarente (délais d’attente variable), débit de pompage 25m3 / h environ, un message de compte-rendu vers l’autorité organique a été émis au sujet des raccords que nous avons dû adapter. 
+7.2. Eau
+Ravitaillement en eau potable par le quai, compteur à poste fixe sur le quai. 
+Les eaux usées sont été retirées deux fois par jour par camion citerne.
+BIROT 2015 : 
+Ravitaillement en eau par camion (2 x 10 m3). Eau de qualité moyenne (turbidité > 1 et chlore +/- = 0). Bon débit et raccords fournis par le livreur (OTAN).
+Loire 2021 : 
+Ravitaillement par branchement sur le quai, là aussi une adaptation des raccords a dû être faite (pas de vis sur le quai).
+
+7.3. Electricité
+Pas d’information
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Février / Mai 1999 : la MEUSE a utilisé les services de la société CIANCIOLA, basée à Bari, qui dispose d’un agent à Brindisi (Tél. 0831. 562417 ; Fax : 0831.590253)
+Denrées de qualité correcte mais prix élevés (les mêmes denrées sont moins chères auprès de la même société à Bari ; raison invoquée : coûts de transport...).
+Délais de livraison souvent fantaisistes ; attention aux conditions de recette des congelés.
+Il est intéressant de noter que Brindisi dispose d’un marché couvert (le matin) pour les fruits et légumes et d’un marché au poisson (en fin d’après-midi, au bout du port) qui offre des prix beaucoup plus intéressants que le shipchandler (demander à Mme le Consul).
+De même, pour l’achat de fromage italien, il est préférable de l’acheter directement dans le commerce spécialisé (prix en moyenne divisés par deux).
+Birot 2015 : 
+Ravitaillement auprès de la société Poseidone qui a sous-traité à la société PROMED. Réactifs mais incapables de fournir du pain frais chaque matin : la société ne délivre que du pain précuit congelé. Bonne qualité des fruits et légumes. Prix corrects. Horaires de livraison à peu près respectés.
+
+7.5. Fournitures diverses
+Pas d’information
+
+REPARATIONS
+
+Sous réserve d'un préavis de quelques jours, des petites réparations peuvent être faites au bataillon San Marco; les demandes se font par LOGREQ.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Situation convenable.
+Loire 2021 :
+Contexte COVID : tous les bars et restaurants peuvent ouvrir mais la vente ne se fait qu’à emporter, la consommation sur la voie publique y est tolérée. Le port du masque est obligatoire partout en ville et sur la base navale. Le couvre-feu de 22h à 05h y est en vigueur pour l’heure actuelle. 
+
+9.2. Règlement de santé
+Aucune formalité n'est réclamée par les autorités locales à l'arrivée en escale.
+Loire 2021 :
+Contexte COVID : la totalité de l’équipage a procédé à un test PCR avant de prendre la mer (résultats négatifs). Les résultats ont été envoyés aux autorités compétentes par l’infirmière du bord. Les autorités locales n’ont pas exigé de test complémentaire et l’ensemble du personnel a pu être permissionnaire. Lors des escales, chaque permissionnaire disposait d’une copie du résultat de son test, à prendre avec soi à chaque sortie en cas de contrôle par les forces de l’ordre. 
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il existe une infirmerie militaire du port (tél. : 24.815) dans la base navale pour les petites urgences, un service d'hospitalisation et des soins dentaires.
+Le numéro de secours d'urgence est le 113. Il correspond à POLICE SECOURS en France.
+Urgence (jour et nuit) : tél. : 21.410 (service des urgences de l'hôpital "A. DI SUMMA").
+Ambulance : tél. : 24.444 (service ambulancier de l'hôpital "A.DI SUMMA").
+
+9.4. Hôpitaux et formalités d'admission
+Il existe un seul hôpital à Brindisi :"Ospedale regionale A. DI SUMMA" (tél. standard : 0.831.5101). Il possède tous les services d'un hôpital général : possibilités d'évacuation sanitaire et possède des services d'urgences, de médecine et de chirurgie générale ou maxillo-faciale.
+Les soins assurés sont corrects.
+Il est souhaitable pour une admission dans cet hôpital de passer par l'officier de liaison qui facilite les formalités.
+Les messages de demande d'évacuation à partir d'un bâtiment en mer sont à rédiger à l'attention de COMAR Brindisi en mettant en info CINCNAV MARIDIPART TARANTO - MARINFERM BRINDISI - MARISTAT.
+
+En cas d’activités de plongée lors de l’escale, ou de nécessité d’évacuation de personnel victime d’un accident de plongée, à savoir que 2 centres d’oxygénothérapie hyperbare proche de BRINDISI peuvent d'assurer les soutiens plongée (astreinte 24/24h dans les 2 centres):
+OSPEDALE "V FAZZI" -- Piazza Muratore -- 73100 LECCE ---) 30min en voiture, Sud de BRINDISI
+Chef de service : Dr CAIONE et Dr ROMANELLO (+39(0)832661291)
+A.U.S.L. BA/4, OCS. Paolo, Unit Operativa di Medicina Iperbarica -- Via Caposcardicchio -- 70100 BARI ---) 1H20 en voiture, Nord de BRINDISI
+Chef de service : Dr PICA (+39(0)805843477-80-83)
+
+9.5. Drogue
+Pas d’information.
+DISTRACTIONS
+
+10.1. Sport
+Piscine : la piscine de la Via Materdomini, se trouve en fait dans l'enceinte militaire qui s'étend tout le long des quais du port intérieur. Son usage nécessite une autorisation de l'autorité militaire et médicale locale.
+Rencontres sportives. Des rencontres sportives peuvent être organisées par l'intermédiaire de l'officier de liaison (terrain, moyen de transport et équipe adverse).
+Palais des Sports : via Ruta (tél. : 41.89.44).
+Tennis : via Ciciriello (tél. : 21.057).
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+Avec son caractère oriental, Brindisi est "la tête de pont" entre deux mondes ; l'Orient et l'Occident. Les deux bras qui enserrent la ville comme une tenaille, portent les noms de Seno di Levante (crique ou anse du Levant) et Seno di Ponente (crique ou anse du Ponant).
+Voici quelques curiosités à découvrir à Brindisi :
+- Les "colonnes terminales" de la voie Appienne qui reliait (entre autres) Rome et Brindisi. Il n'en reste qu'une seule, en haut d'un escalier majestueux ;
+- La cathédrale (Piazza Duomo), édifiée au XIIème siècle et reconstruite après le tremblement de terre de 1743. On y conserve les archives des rois normands et souabes ;
+- Le Château Souabe (Castello Svevo), à voir avec ses quatre tours d'angle. Fréderic II de Prusse le fit ériger en 1226. Il est l'auteur de quelques phrases restées célèbres : "Salut Brindisi, fille du soleil, très chère à notre coeur" ou encore, mais plus malicieuse "Ces ponts de Cologne nous ont attiré de sales coups sur les Pouilles".
+- L'église San Giovanni al Sepolcro. Un des plus beaux édifices romans de la ville. Le porche est magnifique avec ses colonnes reposant sur des lions.
+- L'église San Benedetto. Sa construction date de 1080. Il reste un beau portail roman et un cloître quadrangulaire entouré d'un portique à colonnettes polygonales.
+- L'église du Cristo, à l'Est de la ville, construite au XIIIème siècle. A l'intérieur, le visiteur peut admirer un crucifix du XIIIème siècle d'école vénitienne,
+- Le monument aux morts des marins d'Italie ; gigantesque gouvernail de 53 mètres de haut situé sur la berge droite de la "Seno di Ponente". Sa base abrite une crypte du souvenir et son sommet offre un point de vue remarquable.
+- OTRANTE, très joli ville médiévale dans les fortifications, animé le soir.
+- GALLIPOLI, jolie ville très typique de l'Italie du sud, en bord de mer
+- OSTUNI, petit village typique au sommet d'une colline
+Les abords immédiats de Brindisi ne recèlent aucune curiosité touristique importante. Néanmoins, la Marine italienne organise volontiers des excursions à destination de Lecce et Leuca (villes plus au Sud) ou de Bari (plus au Nord).
+Le village de Alberobello présente une étonnante architecture : les "Trulli" ; toits coniques en pierre grise surmontant des murs blancs cylindriques. Dépaysement assuré.
+L’office du tourisme de la région se trouve sur le port, près du glacier “ Betty ” ; il dispose d’une nombreuse documentation (plus en anglais qu’en français cependant).
+
+10.4. Spectacles
+Pas d’information
+
+10.5. Hôtels Restaurants
+
+La région des Pouilles est réputée pour sa gastronomie. A Brindisi, il n'existe pas moins d'une cinquantaine de lieux de restauration, plus ou moins abordables (voir sur place), sans compter toutes les trattorie. Celles du port sont typiques et servent une bonne cuisine.
+Attention, peu de restaurants affichent les prix, certains n'ont pas de carte.
+* Février / Mai 1999
+Le restaurant “ La Lanterna ” offre un excellent rapport qualité-prix.
+Autres restaurants recommandés :
+-Sapori delle Puglie (Saveur des Pouilles) (Corso Garibaldi)
+-Giubilo (36 via Cavour, près de la gare)
+-Hostaria  “ Porta Reale ” (restaurant disposant d’un jardin intérieur)
+-Da Iaccato (sur le port) : spécialités de poissons et de pizzas
+* Glaciers
+Betty (sur le port) est l’incontournable point de rencontre des jeunes (et moins jeunes) italien(nes) en fin d’après-midi et le soir.
+* Cavistes
+Pour ramener un bon vin italien : Enoteca DELIZIE
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - horaires
+La plupart des églises sont fermées en dehors des offices religieux.
+Messe à la cathédrale :
+- hiver (octobre à avril) semaine 0700 – 1800 - dimanche/jour férié 7h-9h-10h-12h-18h.
+- été : non communiqué 
+b) Cimetière français   
+Néant
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+
+Annexe – II –
+
+Cartes
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: environnement (NXPowerLite).ppt
+Port de Brindisi
+Instructions Nautiques D4 : Italie (Côtes Sud-Est) - Mer Adriatique
+Livre des feux DD : Méditerranée Occidentale - Mer Adriatique
+SH 93.2
+Cartes: FR 7193 et ENC Italiennes
+257
+240
+247
+Embarquement du pilote - PDMG
+SDS: 10m
+SDS: 4m
+Arrivée dans le port Extérieur
+Feu “Le Pedagne”
+Fl(2) r. 
+Feu vert de la digue “Force a Mare”
+Fl(1) v. 3s 11m 8M
+Arrivée dans le port Intérieur
+Monument aux marins morts
+En forme de gouvernail
+Sortie du port Intérieur
+Quai Banchina Garibaldi
+Longueur: 35 m
+Axe: 030°/210°

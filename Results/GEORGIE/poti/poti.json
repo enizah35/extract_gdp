@@ -1,0 +1,128 @@
+{
+  "port": {
+    "nom": "poti",
+    "pays": "Géorgie",
+    "zone": "MERNOIRE",
+    "lat": 42.15,
+    "lon": 41.6667
+  },
+  "quais": [
+    {
+      "nom": "Poste 12 quai central",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1.5",
+      "bollards": "Espacés d’une vingtaine de mètres, en retrait par rapport au bord du quai.",
+      "defenses": "De taille suffisante, espacées d’une vingtaine de mètres.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BOUGAINVILLE",
+      "Novembre 2000"
+    ],
+    [
+      "QM ANQUETIL",
+      "Octobre 1999"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "42.15, 41.6667",
+    "port_apercu": "Poti, anciennement appelée la 'porte maritime de la Transcaucasie', est un port commercial actif situé en Géorgie avec environ 50 000 habitants. Le port a une histoire riche, ayant été un centre commercial et culturel important depuis le Ve siècle av. J.-C. Aujourd'hui, il reste un port commercial actif, bien que la flotte de pêche soit à l'abandon et la marine géorgienne embryonnaire.",
+    "att_carac": "La côte est basse et marécageuse, offrant une mauvaise image radar. Le chenal d'accès est étroit et encombré par des bouées et des navires au mouillage. Les amers les plus visibles sont le Silo et la Gare Maritime située au coin Ouest du poste 12. Un courant portant à l’WNW pour 1 à 2 nœuds a été observé.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial avec Poti Pilot Station"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Dégagement après contact initial"
+      ]
+    ],
+    "ep_salut": "Aucun salut à terre, ni pavillon fourni. Cérémonie d'accueil avec fanfare jouant les hymnes nationaux.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "La station de signaux est à l’angle ouest du poste 2. La pilotine est blanche avec 'Pilot' écrit en grosses lettres bleues sur la coque.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Un remorqueur en stand-by lors de l’accostage, bonne coordination avec le pilote.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Aucun contrat de soute en Géorgie. Le point d'éclair est trop bas (40°C), gazole lourd, indice de cétane limite (45), viscosité à 20°C hors tolérance.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Le ravitaillement en eau douce s'est fait à partir d'une barge. Le débit est d'environ 15 t/h ; le raccord utilisé est un raccord US DN 70 de type ZP331.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital militaire de Poti, situé à 5 minutes de voiture du port, sur la route de Batoumi. Capacité modeste (100 lits maximum), locaux ne répondant pas aux normes sanitaires occidentales.",
+    "telephones": [
+      [
+        "Directeur du port de POTI",
+        "293 219 15",
+        ""
+      ],
+      [
+        "Directeur du port de POTI",
+        "293 219 14",
+        ""
+      ],
+      [
+        "Capitainerie",
+        "293 581 58",
+        ""
+      ],
+      [
+        "Chef de service radio du port",
+        "293 206 28",
+        ""
+      ]
+    ],
+    "cp_autorites": "Directeur du port de POTI: M. Djemal INAICHVILI. Maire de Poti: M. Akaki DARDJANIA. Vice-maire de Poti: M. Badri DVALICHVILI.",
+    "cp_circulation": "Circulation libre, pas de contrôle aux accès du port. Il est conseillé de se déplacer en groupe, particulièrement la nuit.",
+    "cp_locales": "En cas de sinistre, appeler les pompiers par le téléphone du bord (tel: 199).",
+    "cp_incendie": "Caserne des pompiers située rue Spiliadou, composée de 39 personnes, capacité d’intervention sur les bâtiments.",
+    "cp_douane": "La douane ne semble pas s’intéresser aux bâtiments de guerre français en escale. Installée dans une ancienne construction à l’entrée Sud de la ville mais est souvent fermée.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Les Géorgiens sont tous de religion orthodoxe.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.75,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_types",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "cp_autorisations",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste 12 quai central: 1.5)"
+      }
+    ]
+  }
+}

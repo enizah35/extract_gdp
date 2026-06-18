@@ -1,0 +1,610 @@
+### SOURCE: Heraklion.doc
+
+Guide particulier du port de Héraklion
+(Grèce - Crète)
+
+Edition : 1997                                                   
+
+Dernière correction :                                       
+Mai 2019                                                         
+
+Derniers bâtiments ayant fait escale dans ce port :
+BEAUTEMPS BEAUPRE :			     Janvier 2008
+LA FAYETTE :                                                         Mai 2008
+ARAGO :					Décembre 2008
+BEAUTEMPS BEAUPRE :			         Août 2009
+ALIZE :						Novembre 2009
+CASSARD :					Décembre 2009
+BEAUTEMPS BEAUPRE :			     Février 2010
+CAPRICORNE :					    Octobre 2010
+BELIER :					Novembre 2010
+CDT BIROT :					           Mai 2011
+LE MALIN :					Septembre 2011
+BEAUTEMPS BEAUPRE :			    Février  2012
+ALIZE :						Novembre 2012
+DUPUY DE LÔME :                                                             Mai 2019
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Le sol de la Crète fut le berceau d'une des plus brillantes civilisations du monde occidental.
+C'est vers l'an 7000 av. J.C., à l'époque néolithique que la Crète fut habitée. Entre 3000 et 1400 av. J.C., se situe l'apogée de l'île, c'est l'ère Minoenne.
+La Crète devint à cette époque, la plus grande puissance de la Méditerranée et devança de beaucoup les peuples dits " de la mer" .
+La civilisation minoenne fut une civilisation sans précédent, sans doute la plus moderne des civilisations anciennes. Elle a laissé de merveilleux vestiges : CNOSSOS, MOLLIA, PHACITOS.
+A cette période minoenne succéda la période Hellénique où l'île connaît une invasion dorienne lui faisant perdre sa puissance et sa culture, la faisant sombrer finalement dans l'oubli.
+Conquise par les Romains afin de leur permettre  d'avoir une position avantageuse pour leur domination en Orient, elle fut ensuite sous domination byzantine jusqu'à l'an 824 de notre ère. Envahie par les Arabes sarrasins, libérée en 961, la Crète fit de nouveau partie de l'empire byzantin jusqu'en 1204. Les Croisés latins ayant conquis Constantinople en 1204, la Crète fut vendue aux Vénitiens par le marquis Boniface de Montferrat. Cette occupation dura quatre siècles et demi et fut marquée par de nombreuses révolutions. Après un combat de 20 ans, aux Vénitiens succèdent les Turcs. Esclavage, martyrs, holocauste mais aussi sacrifices, actes héroïques et révolutions nombreuses marquèrent cette période de l'histoire crétoise.
+La Crète obtient son autonomie le 9 décembre 1898 et l'union avec la Gèce fut réalisée le 5 octobre 1912.
+La Seconde Guerre Mondiale vit les Allemands l'envahir après avoir essuyé de lourdes pertes.
+HERAKLION, également connue sous le nom de CANDIE (La Khnadat des Arabes) fut construit en 824. La ville est enfermée dans une puissante enceinte vénitienne du XVIème siècle.
+C'est la capitale du département du même nom et la plus grande ville de Crète : 260 000 habitants.
+La ville moderne s'étend en dehors des murailles, et est le siège du chef du département et de l’évêque de Crète.
+HERAKLION se trouve à 350 km du Pirée. Il y a une liaison maritime et aérienne tous les jours.
+Le port connaît un trafic intense et est en plein essor.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Carte française du port : 7536
+- Carte grecque n° 100/1   443/1
+ (Cartes non précises, déconseillées par le SHOM, non approvisionnées par l’unité)
+- Carte anglaise n° 1707 plus précise sur les fonds- Carte anglaise GB 3678.
+Instructions nautiques : Vol. D. 5.
+
+MAI 2019 – DUPUY DE LOME : L’atterrissage est facilité par l’île de Nisis Dia et son feux sur la pointe d’Akra Stravos au Nord du port. Le dôme radar au sud de l’aéroport est très visible depuis le large cependant la position de cet amer n’est pas répertorié sur SENIN. 
+De plus, la forteresse vénitienne à l’ouest du brise-lames, ainsi que les feux d’entrée des passes constituent des amers facilement identifiables et remarquables. 
+En revanche, l’église d’Agios Nikolaos n’est repérable qu’au franchissement des passes. 
+La tour « Racon Aero » de l’aéroport n’est pas visible ou n’existe plus.
+
+
+
+
+
+2.2. Caractéristiques particulières
+Fort courant (l nd) portant à l'est entre l'île Dacia et la côte. La grande digue se détache parfaitement au radar et les approches du port ne posent aucun problème.
+Les églises et chapelles mentionnées à côté de l’aéroport sont difficilement identifiables, compte-tenu du nombre de constructions à cet endroit de la côte. En revanche, la tour “ RACON AERO ”de l’aéroport constitue un excellent amer.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+Heure CHARLIE du dernier dimanche de mars au dernier dimanche d’octobre .
+Heure BRAVO pour le reste de l'année.
+
+2.5. Veille radio
+- Capitainerie du port : non-permanente chenal 16 et 12. (Il est parfois difficile d’avoir un interlocuteur)
+- Pilotage : chenal 12 " IRAKLION PILOT STATION" (conforme IN),  anglais compréhensible et adapté.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut.
+
+3.2. Pilotage
+Obligatoire pour les bâtiments de guerre des nations qui l'exigent elles-mêmes des bâtiments grecs.
+On peut à la rigueur se passer du pilotage. Il est nettement préférable de le solliciter (avec un préavis d'au moins 24 heures).
+Station                           : à la capitainerie du port.
+Fréquence                       : chenal 12, veille uniquement pour les bâtiments annoncés.
+Signaux d'appel              : code GOLF.
+Valeur des pilotes            : Variable.
+Langues parlées               : anglais correctement.
+Le pilote embarque 0,5 nautique environ avant l'entrée des passes. Par clapot important le pilote monte à bord à l'intérieur du port.
+2008 La Fayette : Relativement aimable et assez directif. 
+Mai 2019 – DUPUY DE LOME : Manœuvres non attelées, pilote aimable, parle bien anglais. 
+
+MAI 2019 – DUPUY DE LOME : pilotine.
+
+3.3. Remorquage
+Se méfier des intentions du remorqueur qui réagit parfois brusquement dans la manœuvre, ou exécute les ordres donnés avec beaucoup de retard.
+Juin 2002 – COURBET : qualité médiocre du pilote et mauvaise utilisation du remorqueur ont conduit à une situation dangereuse lors de la manœuvre d’accostage.
+2008 La Fayette : Le pilote est assez réticent à prendre les remorqueurs et a visiblement des difficultés à les diriger.
+
+Mai 2019 – DUPUY DE LOME : Les remorqueurs Minotavros. Remorqueurs de 28 m de long, pour 175t, développant respectivement 2.070 ch. (à gauche) et 960 ch. (à droite). En raison de bonnes conditions météorologiques, nous ne les avons pas utilisés. 
+
+3.4. Conditions d'accostage
+Tirant d'eau : les sondes indiquées sur la carte 6709 du port et dans les instructions nautiques sont calculées pour les basses mers de coefficient 120.
+A la sonde de 4,70 m portée sur la carte n° 6709 correspond une profondeur réelle de 5,90 m (vérifiée par sondeur et plongeurs).
+Les postes d'amarrage connus sont :
+- quai de la capitainerie
+- quai A      : 440 mètres de long -7,7 m de profondeur à l'Ouest - 5,5 m à l'Est
+- quai 1       : 155 mètres de long (partie Est) - 145 mètres (partie Ouest) - 75 mètres (partie Nord) profondeur 8,5 mètres
+- quais 2, 3, 4, 5.
+Présentation : l'évitage pour accoster dans toute la darse Ouest n'a jamais posé de problèmes. Le pilote propose souvent de mouiller à 100-120 m du quai lors d'une présentation perpendiculaire à celui-ci pour un accostage au quai oblique devant la douane. La manœuvre a pour but de se tenir sur l'ancre en cas de clapot qui peut être fort et d'aider à l'appareillage.
+Le quai portant le n° III sur la carte grecque est terminé et équipé de cinq grues pour la manutention des marchandises.
+ Juin 2002 – COURBET : accostage tribord au quai n°1, défendu par des pneus larges de 50 cm.
+La digue délimitant le nouveau port est terminée et est accostable sur sa partie intérieure;  les fonds tout le long sont dragués à 10 m.
+Entre les quais I et II, des travaux de comblement sont en voie d’achèvement. Un terre-plein relie désormais l’enracinement de ces quais à 165 m de leurs extrémités, fermant le fond du bassin à l’emplacement de l’ancien embarcadère en pierre, par fonds de 3,6 à 5 mètres.
+- môle n°4 : les travaux de comblement et de construction des quais sont achevés ; les postes 17 (axe : 165, longueur 300m) à 19 sont bien défendus, et le poste 18 (axe : 073, longueur 290m) peut accueillir de très grosses unités.
+- bassin n°2 : le poste 7, en travaux, n’est pas accostable ; de gros blocs de bétons y reposent.
+
+  2008 - La Fayette : Quai 4 très bien défendu et Yokohama à poste.
+Mai 2019 – DUPUY DE LOME : accostage au mole IV -V : quai défendu tous les 20 m. Des bollards sont présents tous les 23 m. Le quai est en très bon état et la mise en place de la coupée a été très confortable. Quai de 250 m de long, profondeur 10m minimum le long des 200 premiers mètres.  Lamaneurs réactifs, sans équipement de protection individuel. 
+
+
+3.5. Amarrage
+Les quais sont correctement équipés en bittes d'amarrage et en défenses.
+Les vents de secteur Est en s'engouffrant dans la darse font naître un clapot assez important.
+Il faut alors prévoir un amarrage en " X"  bien équilibré pour éviter toute rupture d'aussière, et renforcer le bord à quai au moyen de défenses Gibraltar.
+South Quay Reefer : bien équipé.
+Quai de la douane : une partie du quai est effondrée (dans son extrémité Est). Bien que de la passerelle le quai soit visiblement accore, il existe des piles qui débordent du quai endroit d'environ 40 à 50 cm. Dangereux pour bulbes et stabilisateurs.
+Ressac : les vents de secteurs Est font naître un violent ressac dans la darse Ouest (clapot de 1 à 2 n pour des vents de 6 à 7 Beaufort) qui pourrait obliger un petit bâtiment à appareiller.
+Avril 2000 – QM ANQUETIL – le quai de la capitainerie est mal défendu par quelques gros pneus. Les bittes d’amarrage situées à l’aplomb du quai peuvent représenter un danger pour les coques en V.
+Mai 2019 – DUPUY DE LOME : Le quai du Môle IV - V était défendu par 2 Yokohama mises en place par l’Agent Maritime. Beaucoup d’espace pour faire un bon amarrage classique. 
+
+3.6. Equipement des postes d'amarrage
+Défense et quai en très mauvais état au quai oblique. Bollards au ras du quai.
+Mai 2019 – DUPUY DE LOME : Tous les bollards et défenses sont en bon état. Quai en très bon état. Un barrage antipollution est d’office mis en place autour du bâtiment s’il ravitaille (besoin à confirmer cependant avec la MDD). Livré par camion, il est ensuite mis en place par les remorqueurs qui le tractent depuis le touret sur le quai. 
+
+Livraison du barrage antipollution. 
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Téléphone : 24.49.12
+Le Commandant du port est un Capitaine de Vaisseau qui a autorité sur toute la zone portuaire et la police des eaux territoriales. Il porte le titre de Chef des Garde-Côtes.
+Officier de Sécurité - Télécommunications et Inspection des bâtiments - Tél. 28.20.02 - 22.42.07 - Permanence à la Capitainerie au 28.25.29.
+Au premier étage du bureau du port, un poste de police possédant le téléphone est ouvert 24 heures sur 24.
+
+4.2. Circulation du personnel
+Mai 2019 – DUPUY DE LOME : Le port est intégralement clôt mais aucune restriction de circulation. L’accès y est contrôlé par un vigile à la porte la plus proche du quai. L’accès au môle IV - V auquel était accosté le DPL était surveillé par une voiture de vigile fournie par le ship. Les filtreurs de la porte comme du môle appartiennent à la société G4S et vérifient correctement les cartes de permissionnaires.
+
+4.3. Horaire des permissionnaires
+Aucune restriction de circulation et d’entrée du personnel dans le port. La dernière rentrée des permissionnaires n’est pas limitée.
+
+4.4. Tenue des permissionnaires
+Tenue civile autorisée pour tout le personnel.
+
+4.5. Patrouilles - Lieux interdits
+Il n’existe pas de lieux ou quartiers interdits.
+
+4.6. Consignes locales
+Les pavillons et drapeaux grecs sont en berne, le vendredi Saint toute la journée, et le samedi Saint jusqu'à midi.
+Le ramassage des poubelles a lieu le matin entre 7 et 8 heures, les jours ouvrables. Il est conseillé d'utiliser les bennes à ordures qui se trouvent sur les quais sinon utiliser des sacs plastiques déposés à proximité du bâtiment.
+Les gardes-rats sont très vivement recommandés.
+
+4.7. Incendie
+Contacter la capitainerie IRAKLION PORT CONTROL +30 2813406911 ou le 108 (emergency) ; il faut attendre qu’un message vocal pré enregistré se termine pour pouvoir être mis en ligne avec un agent du port. La veille sur VHF 12 ne semble pas permanente et la réponse d’un interlocuteur n’est pas immédiate. Le port dispose d’une vedette incendie accostée entre les môles 2 et 3.
+
+4.8. Douane – Police
+Douane
+Ne s'intéresse pas en principe aux bâtiments de guerre étrangers.
+Police - Tél. 100 - Comportement très discret et plein de tact.
+Police de sécurité
+Tél. 28.23.16 - Pour les cas délicats.
+Circonstances d'appel mal définies, s'adresser de préférence à la police normale qui relaiera si nécessaire. Contacter de toute façon et dans les meilleurs délais l'agent consulaire pour toute affaire où des marins sont impliqués.
+
+4.9. Autorisations diverses
+Plongées : autorisées  sur accord des autorités du port.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Mme Sophie TSANDIRAKI 
+Agence consulaire de France
+22, rue Critaraulidou – 71202 Héraklion
+Téléphone Agence consulaire : (+30) 28 10 28 56 18
+Mobile	 : (+30) 69 37 28 49 65
+Courriel : tsanthrakhs@ath.forthnet.gr
+
+b) Militaire
+Attaché de défense près l'ambassade de France en Grèce
+Bureau : +30 210 72 40 257
+Mobile : +30 693 70 543 08
+Assistant de l'attaché de défense
+Tel fixe : +30 21 03 39 12 53
+Mobile : +30 693 219 41 36
+mdd.athenes-amba@diplomatie.gouv.fr
+ 
+c) Personnalités françaises diverses
+Néant
+
+5.2. Autorités locales
+Autorités militaires
+a)     Helléniques :
+- Général de Brigade, commandant l'Ecole des officiers de réserve de l'armée de terre.
+-  Colonel, commandant la base aérienne.
+-  Colonel, commandant la Gendarmerie.
+-  Capitaine de Corvette, commandant le port.
+b)    Etrangères :
+Colonel, commandant la base U.S.
+Autorités civiles
+- Archevêque de Crète - Mgr TIMOTHEOS (influence très importante).
+-  Préfet du "NOME"  d'Héraklion.
+-  Maire de la ville.
+Il existe par ailleurs, non loin d'Héraklion, une base de l'US AIR FORCE (transmissions) de quelques centaines de personnes, commandée par un colonel. Aucun contact officieI n'a été établi au cours  de   l'escale   du  "TARTU".
+c)     Personnalités française diverses / sociétés française
+Néant
+
+5.3. Visites
+Juin 2002 – COURBET : Le commandant a rendu des visites de courtoisie au préfet de région, au maire d’Héraklion, au commandant du port, et au commandant de l’école des officiers de réserve. Un repas officiel a réuni huit représentants des autorités visitées le jour de l’arrivée, et un coquetèle a été offert à bord en présence d’environ 150 invités extérieurs ; les autorités grecques y étaient conduites par le préfet de région.
+
+5.4. Presse et information
+Marchands de journaux français : nombreux dans toute la ville en particulier place NIKIFOROU PHOKA. Quotidiens reçus 24 h après leur parution.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l’euro.
+Toutes les principales banques sont situées Avenue du 25 août :
+- Banque Nationale,
+- Banque Commerciale,
+- Crédit Bank (94, av. 25 août – tél : 22.24.43)
+- Banque de Grèce.
+
+6.2. Postes – Courrier
+Courrier civil en timbres locaux :
+PTT - ouverture : Semaine et Samedi : 08H00 à 20H00 sans interruption - Dimanche : fermé.
+Départs : tous les jours, levées à l2H45 - 20H45 - Départs avions : l4Hl0 - 22Hl0 (lettres seulement) - Adresse : Place DASKAIOGHIANNI (pas de téléphone - voir para. 6.3).
+Timbres français - Expédition du courrier : constitution de "dépêches"  à remettre à la poste ou, de préférence, à l'agent consulaire.
+
+6.3. Téléphone / internet.
+MAI 2019 – DUPUY DE LOME : Un réseau wifi gratuit est disponible dans le port.
+Le réseau téléphonique est très bon partout sur l’île, réseau Vodafone 4G. 
+
+6.4. Transports locaux
+Bus urbains fréquents :
+Bon marché, desservant très bien toute la ville. Bus interurbains et régionaux pour toute la Crète. Départs fréquents du dépôt, situé près des ponts (rond-point, début avenue Beaufort). Vers Knossos, départ square Kornarou, vers Phaestos, départ square Khanion, vers Agios Nikolaos, départ près de la Capitainerie du port.
+Taxis :
+Ils sont très nombreux en ville. Bon marché. Cependant, compteur au temps et non au kilomètre. Prise en charge en sus. 
+Tél. 28.25.25 - 28.57.57 - 22.66.00 - 28.84.04
+Scooters de location : 
+Souvent utilisés par l'équipage. Attention l'assurance "tous risques" n'existe pas.
+Agences principales :
+- HERTZ (*) : 44, avenue du 25 août - Tél. 28.27.02
+Correspondants à l'aéroport (Tél. 22.10.31) à Chania à Agios Nikolaos.
+- AVIS (*) : 58 Avenue du 25 août Tél. 22.94.02 et 22.54.21
+Agence de l'aéroport - Tél. 22.94.48
+Agence de Chania - Tél. 63.080 et 50.510
+Agence de Nikolaos - Tél. 28.497
+ADAMIS CAR RENTAL
+23, rue du 25 août
+Héraklion
+Tel.: (081) 246 202
+(*) Les réductions de 20 % (taxe gouvernementale) se pratiquent assez facilement.
+Les cartes de crédit sont acceptées et dispensent de la caution. De très nombreux garages dans toute la ville, d'une certaine importance, louent des voitures moins chères mais ces voitures sont parfois en très mauvais état et les conditions d'assurance pas très bien définies.
+La loi grecque semble rendre justiciable des tribunaux tout accident même s'il ne met pas en cause un tiers. L'intervention de l'agent consulaire est à cet égard très intéressante. La circulation est très anarchique.
+Agence ADAMIS TOUR recommandée par Mme le consul, tarifs raisonnables, véhicules livrés sous bref délais directement à la coupée (véhicule de classe supérieure à celle désirée pour cause indisponibilité modèle, tarif négocié).
+Juin 2002 : L’agence KOSMOS, recommandée par l’ambassade, propose des locations de mini 4x4 (4 places).
+
+Mai 2008 La Fayette: L’utilisation des deux roues a été interdite lors de l’escale. Seules les locations de voitures ont été autorisées. Via le shipchandler, les prix journaliers pratiqués sont les suivants (assurance comprise, essence non comprise) : 
+Véhicule type Peugeot 106 206, Fiat Punto, Fiat Grante Punto, Chevrolet Aveo 40 € / jour
+Véhicule type Peugeot 307 , Skoda Octavia and Chevrolet Laceti		46 € / jour
+Mini vans 9 personnes 							80 € / jour
+
+MAI 2019 – DUPUY DE LOME : Pour louer une voiture il est intéressant de passer par le Ship. Les voitures sont livrées le long du bord pour 30€/jour pour les modèles les plus petits. De plus le prestataire est arrangeant pour les heures de retour.
+
+
+7 - RAVITAILLEMENT
+
+7.1. Combustible
+Pas de collecteur sur les quais. Pas de pipe sur le South Quay Reefer. Ravitaillement par camion citerne.
+Si nécessaire, demander :
+- l'agent consulaire    - Tél. 225 425 Bureau - 242 352 Domicile
+- BP - Tél. 227 195    - 282 775
+- MOBIL                  - Tél. 9514 111 - 9581 101 - 105
+- SPELLE HELIAS     - Tél. 288 400
+- MAMIDAKIS         - Tél. 282 981
+Avril 2000 – QM ANQUETIL – Le ravitaillement a été effectué par la société BP HELIAS (camion citerne). Un bulletin d’analyse et un échantillon scellé ont été fourni avant le ravitaillement. Seul le branchement est difficile.
+MAI 2019 – DUPUY DE LOME : Le ravitaillement se fait par camion (prévoir à peu près 1h pour 30 m3). De plus les camions doivent passer par la douane, un retard est donc à prévoir (arrivée à 11h30 au lieu de 9h30). Lors de l’escale, le DPL n’a pas pu ravitailler car le GO fournit par la société SOCOMET présentait une TCF de 7 (le maximum toléré par la marine étant 6,08). Le GO fournit par la Crète est noir, cela est dû à un colorant mis par les autorités pour éviter le trafic illicite de carburant. 
+
+
+7.2. Eau
+Demande adressée à la Capitainerie du port avec un préavis de 1 heure (chenal 12).
+Possibilité de demander directement au pilote.
+Ouverture tous les jours de 08H00 à l9H00.
+Le quai sud est équipé de bouches de quai ; l’installation est munie d’un compteur. Le raccordement ne pose pas de problèmes particuliers. La pression est faible.
+
+7.3. Electricité
+Pas de branchement possible sur le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Agent Maritime : GELASAKIS Shipping Agencies Ltd
+Gelasakis Yannis - Aris Salavantakis
+30 25th Martiou Str, Souda, 73200 Crete, Greece
+Email : info@g-shippingagency.grwww.g-shippingagency.gr
+salavantakis@g-shippingagency.gr
+Téléphone : +30 28210 89360
+Mobile	       : +30 6947691742
+Fax 	       : +30 28210 89334 – 360
+Ne pas hésiter à lui envoyer la liste du matériel recherché quelques jours avant l’escale en renseignant au mieux les références, marques, modèles et en y ajoutant si possible des photos récupérées sur internet. 
+Les commandes de vivres sont directement traitées avec l’agent maritime. Si son catalogue ne mentionne pas toutes les denrées souhaitées, il ne faut pas hésiter à lui demander des produits spécifiques par mail.
+MAI 2019 – DUPUY DE LOME : Le Shipshandler est efficace et réactif. 
+
+7.5. Fournitures diverses
+Services locaux
+Le Bureau du Tourisme (cf. para. 10.3) délivre de nombreux dépliants et renseignement judicieux.
+Se méfier des prix pratiqués dans les magasins en ville, en général assez élevés en raison de l'affluence des touristes.
+Le dépôt des ordures se fait dans des bennes situées sur le quai.
+Blanchisserie - lavage à sec : 
+SAMOTHRAKIS - 25 th August and Koronafou 17
+Tél. 28.23.47 - 22.12.00
+Service rapide (donné le matin, livré le soir). Préparer les paquets individuels soigneusement marqués et listés en double exemplaire.
+En raison de l'affluence des touristes étrangers, les prix dans les magasins sont en général très élevés (plus élevés qu'en France).
+Dépliants touristiques : Bureau du Tourisme (cf para 10.3) ou surtout dans les agences de locations de voitures.
+Enlèvement des ordures : pour les petites quantités (petits bâtiments), service de voirie.
+Les horaires doivent être fixés de façon impérative par le bord, sinon ils risquent d'être assez fluctuants, et même de nécessiter une intervention directe auprès de la Capitainerie pour que les prévisions soient respectées. Tous les déchets sont pris sans exception.
+Pas de citerne à eau mazouteuse dans le port.
+EG/EN : Un bac est mis à disposition pour les EG/EN.
+Eaux mazouteuses : la vidange se fait par camion, prestataire efficace.
+Déchets : Une benne à ordure a été mise sur le quai (enlèvement le dernier jour).
+
+8 - REPARATIONS
+
+La Capitainerie du port peut fournir les services de 2 camions-grues (faibles possibilités).
+Pas de réparations possibles, aucune infrastructure.
+MAI 2019 – DUPUY DE LOME : Une nacelle élévatrice n’a pu être louée par le biais de l’Agent Maritime car les tarifs étaient trop élevés : 480€ de l’heure. 
+
+9 - POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucune maladie particulière signalée.
+Aucune vaccination internationale n’est exigible en Grèce, excepté la fièvre jaune pour les voyageurs provenant de zones infectées.
+Recommandations
+- javelliser l'eau de boisson ou utiliser l'eau minérale capsulée,
+- laver les fruits et légumes au permanganate,
+- se méfier de la viande peu ou mal cuite, du poisson.
+
+9.2. Règlement de santé
+Rien n'est exigé par les autorités locales.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'existe pas de structure d'urgence au niveau du port lui-même.
+Si urgence : téléphoner :
+-  à la capitainerie du port,
+-  à l'hôpital civil,  qui enverront une ambulance sur place.
+Si problème urgent : prendre un taxi :
+-  nombreux
+-  peu onéreux,
+-  rapides.
+Il n’a pas été possible d’obtenir une ambulance par l’hôpital civil, ni par la capitainerie du port. Un blessé du “ LA MOTTE PICQUET ” a dû être transporté par un véhicule de location du bord.
+
+9.4. Hôpitaux et formalités d'admission
+Les hôpitaux possèdent leurs propres ambulances.
+Les deux hôpitaux semblent assurer la garde médico - chirurgicale en alternance un jour sur deux.
+Hôpital Général VENIZELEIO (sur route de KNOSSOS)
+Tél. 23.59.2l ou 23.59.44 - Garde médico - chirurgicale 24 H/24 H - Pas de problème d'admission.
+Vétuste, hygiène juste correcte. Le niveau médical semble bon. Un dimanche il a été possible de faire déplacer un ORL pour une consultation urgente de 10 minutes, alors que l’hôpital n’était pas de garde.
+L’autre hôpital dit universitaire, situé à 6 km de la ville, est récent, moderne, plus étoffé. Il semble offrir un plateau technique plus important . le niveau médical y paraît satisfaisant. Un blessé du LA MOTTE PIQUET  y a été hospitalisé sans problème particulier.
+Une numération formule sanguine en urgence y est obtenue un dimanche soir en 10 minutes. Une transfusion sanguine urgente a pu être réalisée sans difficulté. 
+Deux membres de l’équipage ont été invités à donner leur sang en retour le lendemain : le médecin major du bord a pu vérifier que ces prélèvements étaient réalisés dans des conditions techniques et d’hygiène excellentes.
+Novembre 1997 : 5 personnes ont été conduites aux urgences de l’hôpital VENIZELEIO à la suite d’un accident de la circulation. La prise en charge a été satisfaisante. Une personne a été hospitalisée 48 heures. La vétusté de l’hôpital contraste avec la qualité des soins. Les chambres sont mixtes et comportent 10 lits. La présence de nombreux lits dans les couloirs témoigne d’une saturation des services. Le personnel infirmier est en sous-effectif. Les soins effectués par les médecins vacataires (internes de médecine générale, orthopédiste sont de bonne qualité.
+Juin 2002 – COURBET : examens et soins dentaires au profit de deux officiers et un QM ; excellent dentiste français (Dr Michel FERBUS, tel 280438, fax 283232) proposé par le consul honoraire, prise en charge des frais par le consulat. Echographie abdominale au profit d’un SM dans un cabinet de radiologie privé (frais à charge de l’intéressé).
+L’hôpital possède un scanner et un neurochirurgien assure un service de garde quotidien.
+Le Consul s’est occupé des formalités administratives et a réglé directement les frais d’hospitalisation.
+La Fayette 2008 : Les patients ont été  pris en charge par le shipchandler qui les a emmenés chez les différents spécialistes, tant pour les examens biologiques que radiologiques.
+
+9.5. Drogue
+
+10 - DISTRACTIONS
+
+10.1. Sport
+Football : - terrain de l'équipe locale,
+               - petits terrains appartenant aux différentes bases militaires.
+Tennis : Club avenue BOFOR.
+Pêche : possibilité de louer des barques dans pratiquement tous les ports.
+Alpinisme : nombreux refuges, se renseigner à l'0.N.T.H.
+
+10.2. Clubs officiers - Foyers du marin
+Aucune structure ne semble exister.
+
+10.3. Excursions
+Bureau du Tourisme: rue XANTHOUDIDOU: de nombreuses agences de location de véhicules proposent des excursions, en particulier l'Agence CRETA TRAVEL BUSCAR propose d'avril à octobre les circuits suivants à partir d'HERAKLION avec un minimum de 25 participants :
+- KNOSSOS : privilégier la visite guidée.
+- MUSEE ARCHEOLOGIQUE D'HERAKLION : visite guidée au musée d'Héraklion. 6 euros.
+- KNOSSOS - MUSEE ARCHEOLOGIQUE D'HERAKLION : 10 euros
+- PHAISTOS - GOSTYS - AGIOS TSIUDA - MATALA - 140 km : excursion au palais minoen de  PHAISTOS, en chemin visite de la Cité de GORTYNE et du site de la villa royale de Mg. TRIADA 
+- Baignade à MATALA.
+- GOURNIA - KRITSA - AGIOS NIKOLAOS - MALIA - 220 km.
+- PLATEAU DE LASSITHI - 135 km : excursion au plateau pittoresque de LASSITHI avec ses milliers d'éoliennes aux voiles blanches.
+- MALIA - AGIOS NIKOLAOS - 140 km.
+- GORGES DE SAMARIA - CHANIA - SFAKINE - 410 km : circuit de 2 jours.
+En raison de la vocation touristique de l'île, le prix des excursions est assez élevé. Il semble préférable de visiter l'île par initiative personnelle, soit en louant un véhicule, soit en utilisant le réseau d'autocars urbains et interurbains, très dense et très économique.
+Départs des autobus
+- pour PHAISTOS : base avenue 62 MARTIRON (sortie Ouest)
+- pour KNOSSOS    LOUTRA   AMNISSOU (près du port)
+- pour MALIA  (près du port) 
+- pour AGIOS NIKOLAOS - IERUPETRA (près du port)
+- pour RETHYMNON - CHANIA (près du port)
+Pour tout renseignements : Bureau du Tourisme, rue XANTHOUDIDOU.
+Musées : les heures d'ouverture du Musée Archéologique sont :
+lundi de 09H00 à l2H00 - semaine de 09H00 à l8H00 - dimanche et jours fériés de 09H00 à l6H00.
+
+10.4. Spectacles
+Cinémas. Expositions et concerts. Danses typiques au KATOI (restaurant derrière le port).
+Discothèques :  
+- LIFE - en contrebas du musée
+- PIPER - en face du musée archéologique
+- ATHINEA - près du port
+- STROMBOLI
+- ARIADONI - sur route de Knossos (sur réservation)
+- ALTION - route d'Agios Nikolaos
+
+10.5. Hôtels Restaurants
+Hôtels :    
+- ASTORIA - Platia Eleftherias
+- PETCA - Rue Dedilou
+- XENIA - Avenue Makariou (bord de mer)
+- EL GRECO - coin Av. Ides - Av. 182l
+- OULURY - Av. Dimokratius (vers Knossos)
+- CASTRO - Rue Kidonius
+- CASTILLON - Av. Therisou (vers Phaïstos)
+- PARK - Parc El Greco
+- ATLANTIS - Près Av. Bofor
+- ESPERIA - Av. Herambelou
+- KRETA - Rue Anopakos
+- OLYMPIC - Platia Kornesou
+Restaurants:
+- MAXIM FISH TAVERN - Parc El Greco
+- VULKANIA - Av. Dinokratus
+- KATOI - près du port, surtout danses et animations
+- CAPRICE - près Place El Vengueulou
+- MINOS - Rue Dédalou
+- INOMAGIRIO O AMETHYSTOS (derrière hôtel ASTORIA)
+excellent rapport qualité/prix/ambiance, repas traditionnels sans être "touristique typique crétois", ambiance locale, fréquenté par habitants. D'après mme le consul, excellente adresse (confirmée par ensemble de l'équipage) peut-être plus "touriste"durant période avril/octobre.
+- MARE : situé à l’ouest d’Héraklion est excellent et pas très cher. 
+- MURMURA : situé près du fort vénitien, il est à éviter (pas de choix, pas de produits frais). 
+
+10.6. Cérémonies et fêtes locales
+- 25 mars - Fête nationale, parades, costumes folkloriques, danses, commémoration de la révolution contre les Turcs dans le Péloponnèse.
+- Semaine de Pâques - Réjouissances. Distribution de viande grillée gratuite à certains endroits de la lville.
+- Vendredi Saint - Procession aux icônes.
+- Avril - Skiné-Kydonais (près de Hania) : fête de l'orange. Assi-Gonia : fête pour la tonte des moutons.
+- Mai - 2l au 28. Mémorial de la bataille de Crète. La fête parcourt l'île sur les lieux de la bataille. Elle commence à la Canée le 2l mai, passe à Héraklion le 26 (orchestre, place de la Liberté, danses) et s'achève le 28 à l'autre extrémité de l'île. Festival de la danse à Hania.
+- Pentecôte - Processions, prières dans les églises.
+- Juin - Fête de la cerise à Kéraki près de Rethymnon. Folklore à Piscokefalou et Krousta (région de Lassithi).
+- Juillet - Fête du vin à Rethymnon.
+- Août - Fête de la Sitanine (raisai) à Sitia et à Anogia (près de Rethymnon) où a lieu la célébration d'un mariage crétois. Les gens de passage y sont les hôtes du village. Mariage traditionnel à Krista.
+- Octobre - Fête de la châtaigne à Elos (près de Hania). 25 octobre : Saint Titus, disciple de Saint-Paul. 28 octobre : Déclaration de la résistance aux Italiens. Parades. Fêtes.
+- Novembre - 11 novembre : Saint Ninas, protecteur de l'île et dont la cathédrale porte le nom.
+- Décembre - 25 décembre : Noël.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+Une stèle a été érigée en 1992 sur le parking de l’aérodrome (partie est) en l’honneur des six membres (4 français, 1 britannique et 1 grec) d’un raid S.A.S. sur HERAKLION en 1942 qui a vu la mort d'un des français, le caporal Léostic, et en représailles l'exécution de 50 crétois.
+Un dépôt de gerbe a eu lieu le 12 novembre 1997 en présence de l’ambassadeur de France et d’une
+délégation du MONTCALM.
+a) Lieux de culte - Horaires
+Religion orthodoxe très ancrée.
+Eglise catholique (Saint Jean-Baptiste) près de l'avenue du 25 août.
+Messes le dimanche, le mardi et le vendredi ; possibilité de faire dire une messe en français.
+Catholic church - rue R. Antiniou (au-dessus du port ; panneaux indicateurs). Dimanche 10H00 - l8H00
+Il est possible de faire célébrer une messe à bord par les Capucins de l'église catholique en Crête (Saint-Jean Baptiste). Demande à préciser dans la lettre d'escale.
+b) Cimetière français
+Pas de cimetière français, sinon la tombe du Général de Beaufort, Commandant le corps expéditionnaire français envoyé au secours des Grecs.
+Cette tombe se trouve au musée archéologique.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

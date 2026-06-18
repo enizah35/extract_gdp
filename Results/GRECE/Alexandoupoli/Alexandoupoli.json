@@ -1,0 +1,185 @@
+{
+  "port": {
+    "nom": "Alexandoupoli",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 40.8544,
+    "lon": 25.8761
+  },
+  "quais": [
+    {
+      "nom": "Quai RORO (poste numéro 8)",
+      "axe": "",
+      "type": "",
+      "longueur": "180",
+      "hauteur": "10",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Rampe d’accès de 20 mètres de large"
+    },
+    {
+      "nom": "Quai LOLO (postes numéros 9, 10 et 11)",
+      "axe": "",
+      "type": "",
+      "longueur": "500",
+      "hauteur": "10",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/barriere-voie-port-alexandroupoli-b351.jpeg",
+    "photos/camions-chantier-port-alexandroupoli.jpeg",
+    "photos/chambre-simple-lits-jumeaux-alexandroupoli.jpeg",
+    "photos/cooperation-militaire-port-alexandroupoli-services-logistiqu.png",
+    "photos/debarquement-materiel-militaire-alexandroupoli.jpeg",
+    "photos/entree-batiment-thalassos-alexandroupoli.jpeg",
+    "photos/grue-liebherr-port-alexandroupoli.jpeg",
+    "photos/itineraires-logistiques-port-alexandroupoli-naples.jpeg",
+    "photos/jetee-port-alexandroupoli-bateaux-quai.jpeg",
+    "photos/localisation-geographiqe-port-alexandroupoli.jpeg",
+    "photos/logo-ministere-armees-francais.jpeg",
+    "photos/plan-developpement-ports-alexandroupoli.jpeg",
+    "photos/plan-port-alexandroupoli-amarrages-zones.jpeg",
+    "photos/plan-port-alexandroupoli-infrastructures-ferroviaires.jpeg",
+    "photos/plan-zonage-port-alexandroupolis.jpeg",
+    "photos/port-alexandroupoli-jets-bateaux-ville.jpeg",
+    "photos/reunion-officielle-port-alexandroupoli.jpeg",
+    "photos/sanitaires-port-alexandroupoli-interdiction-fumee.jpeg",
+    "photos/soutien-logistique-port-alexandroupoli.png",
+    "photos/stockage-militaire-port-alexandroupoli-2.jpeg",
+    "photos/stockage-militaire-port-alexandroupoli.jpeg",
+    "photos/voies-ferrees-port-alexandroupoli.jpeg",
+    "photos/voies-ferrees-quai-alexandroupoli-vehicules.jpeg",
+    "photos/voies-ferrees-zone-portuaire-alexandroupoli.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "40.8544, 25.8761",
+    "port_apercu": "Le port d'Alexandroupoli est situé dans le nord-est de la Grèce, sur la mer de Thrace. Il est relié aux réseaux autoroutiers et ferroviaires nationaux et internationaux, et se trouve à 5 kilomètres de l'aéroport « Démocrite ». Peu intense, il est utilisé par les armées américaine, britannique et italienne.",
+    "att_carac": "Le port dispose de deux quais et d'une zone de stockage temporaire. Il n'y a aucun moyen de manutention permanent, et les mâts d'éclairage sont hors service. Le port n’est pas totalement en conformité avec le code international ISPS pour la sûreté des navires et des installations portuaires.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "La 12e division « Evrou » de l’armée grecque peut mettre à disposition une ambulance avec personnel médical pour réaliser des transferts à l’hôpital.",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Armée grecque (12e division à Alexandroupoli)",
+        "+ 30 25510 62490",
+        ""
+      ],
+      [
+        "Armée américaine (à Athènes)",
+        "+ 30 210 400 7865",
+        ""
+      ],
+      [
+        "Autorités portuaires (ALEXANDROUPOLIS PORT AUTHORITY)",
+        "+ 30 25510 26251",
+        ""
+      ],
+      [
+        "Autorités portuaires (ALEXANDROUPOLIS PORT AUTHORITY)",
+        "+ 30 25510 28463",
+        ""
+      ],
+      [
+        "Douanes (à Alexandroupoli)",
+        "+ 306979379219",
+        ""
+      ],
+      [
+        "KARAVETIS SHIPPING AGENCY",
+        "+ 30 6972 125870",
+        ""
+      ],
+      [
+        "GELASAKIS Shipping Agency",
+        "+ 30 210 4222440",
+        ""
+      ],
+      [
+        "GELASAKIS Shipping Agency",
+        "+ 30 28210 89360",
+        ""
+      ],
+      [
+        "CRANES ARAPIS SERVICES",
+        "+ 30 210 46 24 586",
+        ""
+      ],
+      [
+        "FOWARDIS",
+        "+ 40 744 658 027",
+        ""
+      ],
+      [
+        "GRUP FEROVIAR ROMAN HELLAS",
+        "+ 30 697 7788243",
+        ""
+      ],
+      [
+        "N.O.A. CAFE/YACHT CLUB",
+        "+ 30 697 2326510",
+        ""
+      ]
+    ],
+    "cp_autorites": "Les autorités portuaires doivent être contactées pour déconflicter l’usage des quais et l’occupation des zones notamment avec l’armée américaine qui dispose d’un représentant permanent à Athènes.",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Les représentants des douanes rencontrés lors de la reconnaissance confirment que les transits peuvent être réalisés seulement sous couvert du formulaire FR302.",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.25,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "ep_pilotage_obs",
+      "ep_remor_oblig",
+      "ep_remor_nb",
+      "ep_remor_obs",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_dispo",
+      "rav_eau_qualite",
+      "rav_eau_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_hopitaux",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[1].type"
+    ],
+    "champs_incertains": []
+  }
+}

@@ -1,0 +1,344 @@
+### SOURCE: Mytilene.doc
+
+Guide particulier du port de Mytilène
+(Grèce)
+
+Edition : 1995                                                  
+
+Dernière correction :                                      
+Juin 1995
+
+Derniers bâtiments ayant fait escale dans ce port :
+PLUTON:                                                                     Juin 1995
+ARAGO : 				     Novembre 2008
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Mytilène, ou Lesbos, est, par sa surface, la troisième île grecque après la Crète et l'Eubée Très montagneuse (le mont Levethimno au nord et le mont Olimpos au sud atteignent les 1000 mètres d'altitude), elle est creusée de deux golfes profonds, dont le plus grand serait capable de contenir l'île de Mikonos toute entière, et dont les entrées sont relativement étroites . L'île est situé face à la Turquie, ce qui n'est pas sans influer sur l'ambiance générale, en particulier sur les côte nord et est de l'île,  militarisées . 
+Mytilène, par le nombre de ses petits ports charmants, voire superbes, en particulier Methymna (Molyvos), tout comme par ses plages, par la variété de ses paysages de montagnes couvertes de pin alternant avec les vallées tapissées d'oliviers, par ses superbes plans d'eau intérieurs, ses villages aux maisons traditionnelles et ses monastères , est une île qui séduit et incite à partir en ballade . 
+Cette île est relativement peu fréquentée par les touristes : ses habitants , quoique très amicaux, s'intéressent plus à leurs 11 millions d'oliviers qu'à la promotion touristique ; ils produisent d'ailleurs une des meilleures huiles d'olive au monde .
+L'île compte environ 88600 habitants ; la ville principale, Mytilène ( Mitilini ), située au sud-est , est  une bourgade assez plaisante, très ombragée, qui s'étend en amphithéâtre au bord de la mer, au pied de plusieurs collines couvertes d'oliviers et sur une sorte de petit isthme qui la relie à la citadelle gênoise (Kastro) .   
+Mytilène fût un centre de population important dès la plus haute antiquité, entretenant des liens étroits avec l'Asie mineure . Mytilène devint rapidement une des cités les plus évoluées du monde antique ; ainsi, c'est à Lesbos que naquit le fabuliste Esope . Au VI° siècle avant J.C., vécurent deux des plus grands poètes de la période archaïque, Alcée et Sappho (célèbre pour son enseignement et ses poèmes chantant les jeunes filles) ; c'est également à Lesbos que le romancier grec Logus ( IV° siècle avant J.C. ) a fait vivre ses personnages de Daphnis et Chloé. Cependant, au cours des siècles suivants, Mytilène devait rencontrer un destin moins idyllique et rejoindre le cours de l'histoire des îles égéennes de la côte asiatique. Soumise aux Perses, puis libérée, elle fera partie de la confédération maritime athénienne, puis sera successivement conquise par les Macédoniens, les Romains, les Byzantins, les Arabes, les Vénitiens et les Gênois ; à la fin du XV ° siècle , elle tombe sous le joug ottoman , dont elle ne fut délivrée qu'en 1912, par la flotte de l'amiral Kountoriakis.  
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 5 
+Livre des Feux DE
+Carte Française n° 1490
+
+2.2. Caractéristiques particulières
+Pas d’information.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre
+.
+2.5. Veille radio
+Le port veille la VHF chenal 16 et 12.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Pas de pilotage pour les petits bâtiments, uniquement pour les ferrys.
+
+3.3. Remorquage
+Le port dispose de remorqueurs. Services non apprécié par le Pluton.
+
+3.4. Conditions d'accostage
+Bonnes conditions d'accostage 
+Quai d'environ 120 mètres
+
+3.5. Amarrage
+Pas d’information
+
+3.6. Equipement des postes d'amarrage
+Le quai est bien défendu, bollards espacés environ tous les 20 m.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant du Port : Mr APOSTOLAKIS Christos
+
+4.2. Circulation du personnel
+Aucune restriction imposée par les autorités.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Pas d’information.
+
+4.9. Autorisations diverses
+Interdiction de plonger dans le port.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul Honoraire de Mitylène :
+Mr KAPSALIS (professeur de Français)
+32, Théodoron - 81100 MITILENI                                                                           
+- Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+ : (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : COL (Air) 
+ : 724 02 57 
+Secrétariat : 724 44 68
+
+5.2. Autorités locales
+Pas d’information.
+
+5.3. Visites
+Néant.
+
+5.4. Presse et information
+Presse Française avec environ 48 heures de retard.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+Il y a plusieurs banques avec distributeurs acceptant les cartes VISA et EUROCARD.
+
+6.2. Postes – Courrier
+Il existe une poste à Lemnos ouverte les jours ouvrables.
+Pas de dépôt ni de retrait de dépêches a Myrina.
+On peut se procurer des timbres (90 DR pour l'Europe) dans tous les petits kiosques.
+
+6.3. Téléphone
+Il est très facile de téléphoner en France (00 33 + n°) depuis toutes les cabines à cartes installées dans la ville. Cartes en vente dans les kiosques et dans les magasins. Communications bonnes avec la France.
+Juin 1995 - PLUTON - Le branchement téléphonique à été fait dès l’arrivée.
+
+6.4. Transports locaux
+Location de motos et de voitures à des prix raisonnables.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Il n'y a pas de bouches de ravitaillement sur le quai. La Marine Grecque ravitaille en gazole par camion.
+
+7.2. Eau
+Branchement possible sur le quai, raccord d'eau fourni par la Marine Grecque.
+
+7.3. Electricité
+Pas de branchement électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Pas de shipchandler
+Ravitaillement en fruits, légumes et pain frais auprès des petits commerces locaux et dans les marchés. Marchandises d'excellente qualité à des prix très raisonnables.
+
+7.5. Fournitures diverses
+Pas d’information.
+
+REPARATIONS
+Néant.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire est excellente . Pas de recommandations particulières avant l'arrivée . 
+L'eau du quai est de bonne qualité . Une surchloration de principe a quand même été réalisée .
+
+9.2. Règlement de santé
+Aucune vérification sanitaire.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'y a ni service médical d'urgence , ni ambulance.
+
+9.4. Hôpitaux et formalités d'admission
+Un hôpital général à Mitylène : tous services représentés
+En juillet 1995, scanner indisponible.
+Personnel renforcé par du personnel militaire.
+Evacuation sanitaire  très facile par voie aérienne vers Athènes.
+
+9.5. Drogue
+Pas de problème de drogue.
+
+DISTRACTIONS
+
+10.1. Sport
+Pas d’information.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+Aucune excursion n'a été proposée ; il est conseillé de louer un véhicule pour visiter et vraiment apprécier cette belle île très étendue. Il est possible de louer scooters, motos ou automobiles dans une des agences situées dans les rues attenantes au quai. L'équipage du Pluton a bénéficié de réductions significatives en juillet 1995. Attention toutefois au choix du véhicule : les distances sont importantes, et les routes souvent non goudronnées. 
+3 principaux circuits sont réalisables :
+Le premier consiste à se rendre à Molyvos , superbe port et deuxième ville de l'île : à l'aller , en passant par la route intérieure qui longe le golfe de Kaloni ( bonnes tavernes à skakla Kaloni ) , puis en rejoignant Perta sur , la cote nord ; au retour , on peut rentrer en longeant la côte qui fait face à la Turquie ; très belle excursion ; prévoir un journée. 
+On peut également se rendre par kaloni jusque dans la partie Ouest de l'île  , jusqu'à Eressos ( 120 km de Mitylini ) ; peut-être un peu long en une seule journée. 
+Le troisième but d'excursion se situe autour du mont Olympos , dans la partie sud-est de l'île entre le golfe de Kaloni et celui de Yera , par Agiassos ( superbe ville avec très belle église de la Panaghia et nombreux artisans ) puis Plomari. 
+Peu de choses à visiter à Mytilène ville : musée archéologique , musée bizantin  Musée Teriad à Varia ( 4 km au sud de Mytilène ) , collection privée avec oeuvres de Chagal , Miro, Picasso , entre autres , mais surtout du peintre local  Théophilos.
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+Plusieurs petites tavernes sur le port proposent des plats traditionnels à prix raisonnable ; sur le port également, quelques bars, mais pas de discothèque. 
+Nombreuses tavernes au bord de la mer dans les villages situés au nord de Mytilène (Panagiouda, Pamfila, et Thermis).
+Discothèques à Panagiouda et sur la route de l'aéroport.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+Pas d’information.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

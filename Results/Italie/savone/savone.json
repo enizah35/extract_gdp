@@ -1,0 +1,161 @@
+{
+  "port": {
+    "nom": "savone",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 44.3083,
+    "lon": 8.4736
+  },
+  "quais": [
+    {
+      "nom": "Poste 10 (Porto vecchio)",
+      "axe": "",
+      "type": "plein",
+      "longueur": "345",
+      "hauteur": "9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Terminal Ro-Ro",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "19",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Appontements de Vado Ligure",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ESTEREL",
+      "Mars 2004"
+    ],
+    [
+      "CHEVREUIL",
+      "Décembre 1997"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "44.3083, 8.4736",
+    "port_apercu": "Savone, situé à 50 km de Gênes, est le septième port d'Italie. Il assure le fret de pétrole, charbon et cellulose, ainsi que le transport de véhicules. La ville, importante depuis l'Antiquité, possède plusieurs monuments historiques.",
+    "att_carac": "Une digue de 600 m délimite une vaste darse pour les cargos. Un grand silo de béton permet de repérer facilement la passe d'entrée du port principal.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "13",
+        "VHF",
+        "Trafic commercial"
+      ],
+      [
+        "16",
+        "VHF",
+        "Pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 13 et 16",
+    "ep_pilotage_obs": "Le pilote est obligatoire pour les navires de plus de 500 tjb. Les navires arrivant doivent demander les instructions sur VHF canal 13. Le pilote se prend entre 0.5 et 1 nq de l'entrée du port.",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "9",
+    "ep_remor_obs": "Le port dispose de 9 remorqueurs récents.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Ravitaillement possible par camion citerne mais non demandé durant l'escale.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Ravitaillement effectué sans limite de quantité. Comptabilité par compteur. Raccord de diam.45 est fourni par la compagnie des eaux publiques.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de raccordement possible.",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital San Paolo situé à moins d'un kilomètre du port Alla Questura di Savona.",
+    "telephones": [
+      [
+        "Capitainerie du port de Savone",
+        "(019) 38 66 56",
+        ""
+      ],
+      [
+        "Vice consul de France à Gênes",
+        "010 2476340",
+        "bureau"
+      ],
+      [
+        "Vice consul de France à Gênes",
+        "034 84110624",
+        "portable"
+      ],
+      [
+        "Ambassade de France à Rome",
+        "(00 39 06) 68 60 11",
+        ""
+      ],
+      [
+        "Attaché naval à Rome",
+        "00 390 66 87 16 23",
+        ""
+      ],
+      [
+        "Agent maritime Mr Dodero",
+        "019 813055",
+        "bureau"
+      ],
+      [
+        "Agent maritime Mr Dodero",
+        "034 84110624",
+        "portable"
+      ]
+    ],
+    "cp_autorites": "Commandant du port.",
+    "cp_circulation": "Aucune restriction.",
+    "cp_locales": "L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes.",
+    "cp_incendie": "",
+    "cp_douane": "La gardia finanza se situe à l'entrée du port.",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.688,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_oblig",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "med_ssp",
+      "cp_incendie",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[1].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,501 @@
+### SOURCE: Salamine.doc
+
+Guide particulier du port de Salamine
+(Grèce)
+
+Edition : 2003                                                
+
+Dernière correction                                      
+Avril 2003                                                                 
+
+Derniers bâtiments ayant fait escale dans ce port :
+CASSARD :                                                                Mars 2003
+LA FAYETTE :                                                          Avril 2003
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+- Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Salamine est une île située à l’est de la Grèce, dans le golfe Saronique, au large de la côte d'Attique. Assise au large du Pirée, elle présente également l’avantage de n’être qu’à quelques kilomètres d'Athènes.  Des rotations régulières de bacs assurent d’ailleurs la liaison entre l’île et Permara d’une part et Salamine et Le Pirée d’autre part.
+Nisos Salamina (Salamine) est une grand île très accidentée d’environ 8 nautiques sur 8. Le point le plus haut de l’île culmine à 347 m d'altitude. La population de l'île, dont le chef-lieu est Salamis (Salamina), avoisine 23 000 habitants. 
+Salamine possède deux ports : militaire et civil. Dans la partie nord-est de l’île est établie la principale base navale de la marine de guerre hellénique devant la base OTAN de La Sude. 
+Selon Homère, Salamine fut le royaume de Télamon avant de devenir le lieu de résidence des héros légendaires Ajax et Teucer. 
+Le détroit entre Salamine et la Grèce fut ensuite le lieu de la victoire navale grecque de Thémistocle, homme d'État athénien, sur Xerxès Ier, roi de Perse, en 480 av. J.-C. Au cours des guerres médiques, les Perses, commandés par Xerxès, avaient volé de succès en succès à travers toute la Grèce et s'étaient emparés d'Athènes en 480 av. J.-C. Toutefois, les deux armées étaient à court de ravitaillement et les Grecs se disputaient sur leur prochain mouvement, certains plaidant la retraite sur Corinthe. Le général athénien Thémistocle soutenait toutefois qu'il serait plus efficace de poursuivre une politique navale agressive, et se tint à cette position. Thémistocle envoya alors un esclave à Xerxès, lui affirmant que la flotte athénienne était prête à se retourner contre les autres Grecs et que les Perses n'avaient qu'à attaquer pour remporter la victoire. Lorsque les Perses s'avancèrent, les Grecs se replièrent au fond de la baie, afin de les y attirer. Les Grecs se lancèrent alors dans un combat à courte portée, les Perses étant incapables de manœuvrer leurs navires. La bataille fut une victoire retentissante pour les Grecs, qui ne perdirent que 40 navires, contre 200 pour les Perses
+La Macédoine prit Salamine en 318 av. J.-C., qui repassa sous contrôle athénien au siècle suivant. L’histoire de Nisos Salamina fut ensuite liée à celle d’Athènes.
+La richesse historique de l’Attique explique la multitude de sites archéologiques de cette partie de la Grèce dont une partie est encore en accès libre.
+De par sa situation géographique, Salamine offre un panel de visites de la Grèce antique parmi lesquelles l’incontournable Acropole – le site grec le plus visité (Propylées, Temple d’Athéna Niké, Parthénon, Théâtre d’Hérode Atticus ) mais également la Porte d’Adrien, le sanctuaire de Zeus Olympien , le Stade Panathénaïque… – Delphes, ville de la Pythie et de l’Aurige, Thèbes …
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Carte française 7254 (atterrissage)
+Carte anglaise GB 1596 (1/12500)
+Nota : La carte française 7103 n’est pas recommandée car les informations qui y sont indiquées ne sont pas assez récentes et de nombreux travaux apparaissant en cours sont en fait terminés.
+La carte Grecque 413/2 permet un chenalage aisé . 
+
+2.2. Caractéristiques particulières
+L'atterrissage présente peu de difficultés. Au large, de nombreuses îles autorisent une navigation précise au radar. Les deux feux de l'île PSYTTALEIA constituent un amer remarquable. La présence de nombreux navires au mouillage impose de faire une approche prudente à proximité de la station de pilotage. L’île de PSYITALEIA et la côte nord de la pointe de KYNOSOURA comportent des remblais, terminaux et avancées sur la mer qui n’apparaissent pas sur les cartes anglaise et françaises.
+Le port de Salamine est accessible par Poros Themistokléous. Cette entrée est utilisée par tous les navires devant se rendre à Perama ou devant transiter par steno Navstathmou.
+Le chenal est sain et bien balisé. Les bâtiments s’y croisent facilement. La vitesse y est limitée à 7 nœuds.
+Le détroit (steno Navstathmou) s’élargit avant l’arrivée sur la base navale, ce qui permet des manœuvres confortables pour se présenter dans le port.
+
+2.3. Mouillages extérieurs
+La zone du port militaire de Salamine est réglementée. Aucun mouillage n’y est répertorié.
+Les bâtiments souhaitant mouiller devront se référer aux instructions nautiques et se diriger vers les zones de mouillage qui y sont indiquées (IN D5, chapitre 5, paragraphe 5.4.2).
+De nombreux coffres (rouge à bande blanche) sont positionnés à l’entrée de la base navale et apparaissent sur le carte grecque 413/2. Le coffre central n’existe pas et permet de préparer une bonne présentation sur les quais orientés au 202°.
+
+2.4. Heure en service
+Heure d’hiver « Bravo » du dernier dimanche d’octobre au dernier dimanche de mars.
+Heure d’été « Charlie » du dernier dimanche de mars au dernier dimanche d’octobre.
+
+2.5. Veille radio
+Les bâtiments sont contactés sur VHF 16. Toutes les informations et instructions ont été données sur ce chenal jusqu’à l’arrivée du pilote. Ce dernier était en relation avec les moyens portuaires et la base navale sur VHF, chenal 09.
+Le pilotage civil se fait sur chenal 12.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Durant la fête nationale Grecque (25 mars), les bâtiments grecs arborent le grand pavois durant trois jours (23, 24, 25 mars).
+
+3.2. Pilotage
+Les pilotes ont généralement du retard malgré la confirmation des horaires d’appareillage et d’accostage.
+
+3.3. Remorquage
+Le port possède de nombreux remorqueurs militaires. 
+Deux d’entre eux ont été mis à la disposition du Cassard (1000 CV et 800 CV) pour son accostage et son appareillage. Ils n’ont pas été utilisés mais semblaient réagir correctement aux ordres du pilote.
+
+3.4. Conditions d'accostage
+Les quai sont défendus par des débordoirs garnis de caoutchouc et espacés de 15 mètres environ.
+Des bollards, espacés de 15 mètres également, permettent un amarrage sûr.
+Les équipes de quai sont constituées de 6 marins expérimentés.
+
+3.5. Amarrage
+appontements « Provlitas Kilkis  quai N°1 (plus à l’Est) et 2 .
+
+3.6. Equipement des postes d'amarrage
+Le quai N°1 Est est très bien défendu (1 défense tous les 15 mètres). Il est équipé de bittes disposées tous les 10 mètres.
+Sur les quais il y a de l’eau, de la vapeur, de l’electricité.
+
+3.7. Escales de SNA
+Sans observation.
+
+3.8. Escales de TCD/BPC
+Sans observation.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Sans observation.
+
+4.2. Circulation du personnel
+Les déplacements du personnel sont libres à l’intérieur de l’enceinte militaire, sous réserve de posséder une pièce d’identité. 
+Le sport est autorisé et, sur demande, les installations sportives (terrains de sport collectif) sont accessibles par le personnel qui souhaite en profiter.
+Un factionnaire a été mis en place à l’aubette, chargé de pointer les entrées et sorties des permissionnaires.
+Les véhicules éventuellement loués peuvent sans aucun problème rentrer dans l’enceinte militaire ; aucune autorisation d’entrée particulière n’est demandée ; un vaste parking est disponible juste après l’aubette, à proximité des bâtiments.
+
+4.3. Horaire des permissionnaires
+L’accès à la base navale est permanent. Il n’y a donc aucune limite dans les horaires de permissionnaires sous réserve d’assurer une permanence à l’aubette de la base.
+
+4.4. Tenue des permissionnaires
+Les permissionnaires sortent en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Les autorités locales n’ont signalé aucun lieu interdit. Il n’a pas était demandé de patrouille. En période de manifestation, la place d’OMANIA à Athènes s’est révélée être un lieu de rassemblement et de protestation pouvant engendrer des débordements à l’encontre des permissionnaires.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Pas d’information.
+
+4.9. Autorisations diverses
+Plongées :
+Sous coque uniquement après accord de l’officier de liaison en début d’escale. Prévenir SALAMIS BASE sur VHF16 du début de la plongée.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade : 7 Boulevard Vassilissis Sophias - 
+106 71 - ATHENES 
+Tel : 210 33 91 000
+b) Militaire
+Poste de l'Attaché de Défense
+5 - 7 rue Vassileos Konstantinou - 106 74 ATHENES
+Tél. : 724.02.57 - 724.44.68 (appel de France : 00.30.210)
+Bureau ouvert de 08H00 à 15H00.
+Attaché de Défense et Attaché Naval : un Colonel (Air) COL 
+Tél. bureau : 210 72 40 257 (de France faire le 00 30 210 7 24 02 57)
+Tél. adjoint : PM  : 69 32 19 41 36 ; ADC Vigata : 69 37 05 43 09.
+Télécopie : 210 729 77 15
+E-mail : adathenes@yahoo.fr
+
+5.2. Autorités locales
+Navales : 
+Commandant de la COMHELFLEET (Commodore)
+Capitaine de vaisseau G. PITSIKAS, commandant de la base navale de SALAMINE
+Capitaine de vaisseau, commandant de l'escadrille des sous marins de la base navale de Salamine 
+Capitaine de vaisseau, chargé de l'administration et du personnel de la base navale de SALAMINE
+Capitaine de frégate, chef du service technique de la base de SALAMINE
+
+5.3. Visites
+A l'arrivée d'un navire étranger, le commandement naval délègue un officier de liaison d’un bâtiment de la base navale chargé de régler, en particulier, les détails des visites officielles auprès des autorités navales. Les visites durent une vingtaine de minutes.
+En Mars 2003 ,le commandant du Cassard a effectué une visite de courtoisie à l’adjoint du commandant de la flotte grecque à Salamine et au commandant de la base navale de Salamine. 
+Un déjeuner officiel a réuni à bord le chef de l’administration et du personnel de la base navale de SALAMINE, le chef du service technique de la base de SALAMINE.
+Il n’y a pas eu de visite de bâtiment, ni de coquetèle, ni de réception à l’extérieur.
+
+5.4. Presse et information
+On trouve dans des kiosques quelques journaux français datant de la veille (LIBERATION, LE MONDE, L’EQUIPE, LE FIGARO) ainsi que des hebdomadaires : L'EXPRESS, le NOUVEL OBSERVATEUR, le CANARD ENCHAINE, etc... 
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Depuis le premier Janvier 2002, la monnaie est l’Euro. 
+Présence de distributeurs automatiques de billets en face des embarcadères. 
+Les chéquiers sont très peu utilisés et souvent refusés (délais d’encaissement et taxe).
+Les devises sont  apportées à bord par l’adjoint de l’attaché de défense.
+
+6.2. Postes – Courrier
+Un bureau de poste est ouvert du lundi au samedi de 08H00 à 12H00. 
+Il est possible d'envoyer et de recevoir des dépêches par l’intermédiaire de l’ambassade.
+
+6.3. Téléphone
+Numéros utiles sur la base de Salamine :
+- police           : 100
+- pompiers      : 199
+- renseignements    : 131
+- Base navale SALAMINE         : 210 46 +
+- Duty officer : 49 214 ou 49 686
+- Duty officer in fleet headquaters : 49 028
+- Commandant : 49 221
+- Administration Division : 49 222
+- Supply division : 49 700
+- Naval weapons Division : 49 900
+- Technical division : 49 800
+- Port control officer on duty : 49 747
+- Fire brigade: 49 334 ou 49 666
+- Hopital : 49 611
+- Police : 49 160 ou 49 264
+- Check point n°3 (Perama) : 31 688
+- Check point n°4 (entrée principale) : 49 162
+Les cartes téléphoniques fonctionnent très bien. 
+De Salamine et ses environs : numéro bord (7 chiffres).
+De la France vers le bord : 00 30 210 + N° à 07 chiffres.
+Du bord vers la France : 00 33 + N° à 09 chiffres (sans le 0).
+Carte France Telecom : 01 800 33 11.
+Le LA FAYETTE disposait de deux lignes filaires et d’un portable. Le portable déposé par le ship à bord a été remis gracieusement à l’officier de garde (à noter que ce portable ne disposait pas de chargeur).
+L’établissement des deux lignes a été long (non préparé, cinq heures après le poste de manœuvre) et fastidieux (nécessite de faire appel au factionnaire d’un bâtiment voisin pour effectuer la traduction des deux installateurs, du grec en anglais).
+Les deux lignes sont des lignes militaires avec une numérotation à sept chiffres pour fonctionner dans la base . Le préfixe 210 (début de la numérotation pour Salamine) et les sept chiffres correspondent au numéro civil de la ligne.
+L’accès au réseau de la base se fait par le 0 et la numérotation à sept chiffres pour un autre bâtiment ou le 9 pour obtenir l’opérateur de la base.
+Pour avoir le réseau civil, la numérotation est 00 puis le numéro à dix chiffres de l’interlocuteur grec. L’accès au réseau civil est limité au niveau national, mais les deux lignes allouées au bord étaient joignables en international.
+
+6.4. Transports locaux
+a).Transports en commun :
+Des liaisons rapides et bon marché permettent de se déplacer dans l’île. Le service des bus est régulier et fonctionne en semaine, dimanches et jours fériés.
+b).Voitures de location : 
+La personne chargée des excursions, Mme Deschamps, francophone, peut centraliser les demandes et mettre en contact avec une agence de locations de voiture dont les prix sont raisonnables :
+Types de véhicules
+Conditions : avoir au minimum 23 ans et le permis depuis plus d’1 an, livraison et restitution entre 08h30 et 21h00 au Pirée.
+Tel. Mme Deschamps : 210 32 39 482, 697 203 64 62 ; fax : 210 32 38 561 ; e-mail : profilvo@otenet.gr 
+c).Taxis :
+Des taxis sont présents au lieu d’embarcation des ferries.
+d).Location de motos :
+Location possible. Se méfier car elles ne sont pas toujours en bon état. Bien que d’un usage peu répandu, le port du casque est obligatoire pour les assurances.
+La location de scooters et autres deux roues à moteur est vivement déconseillée compte tenu de la conduite locale et de l’étroitesse des rues. 
+e).Communications intérieures routières :
+Les routes sont très sinueuses et étroites. Le revêtement n’est pas très bien entretenu. En voiture, il faut compter sur une moyenne de 40 km/h.
+f).Communications extérieures pour la Grèce continentale
+De rotations régulières et nombreuses de ferries permettent des liaisons faciles et rapides depuis Salamine vers Pérama ou le Pirée (à 6 km l’un de l’autre) :
+- Vers Perama
+de 05h30 à 22h00 toutes les 15mn
+de 22h00 à 01h00 toutes les  30mn
+de 01h00 à 05h00 toutes les heures
+Durée de la traversée : 15mn environ
+Prendre le bus 143 pour aller au Pirée ou le bus A18 ou C18 pour aller au centre d’Athènes.
+- Vers le Pirée
+Il y a des ferries de façon assez régulière mais seulement de 06h00 à 17h00 toutes les 30mn.
+Durée de la traversée : 30mn environ.
+Prendre le métro pour aller à Athènes (station OMANIA pour le centre d’Athènes).
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement possible aux quais des appontements « Provlitas Kilkis » à l’aide d’une manche reliée à un ravitailleur de la marine grecque placé au quai N° 1.
+Aucun souci quand à la qualité du gazoil qui était clair (LOGCOMB DIRCOMIS PARIS avait prévenu que le gazoil grec était très noir) et dont les caractéristiques fournies étaient conformes.
+
+7.2. Eau
+Ravitaillement possible aux quais des appontements « Provlitas Kilkis » à l’aide d’une manche reliée aux installations du quai via un raccord spécifique prêté gracieusement par le bâtiment grec accosté en face. Il ne s’agit pas de raccord Otan. Pour ce qui est de la vidange des eaux noires, une caisse disposée sur le quai a été demandé en vain.
+
+7.3. Electricité
+Des boites de connections électrique sont présentes sur le quai (400 A environ disponibles par boite). Pourtant, l'installation de distribution électrique de la base navale utilise le régime de neutre à la masse, différent du régime de neutre utilisé en France et sur les bâtiments français ; il est donc impossible de se connecter (la connexion proprement dite peut se faire par raccord OTAN).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Fournisseur: PLEXIDAS DIMITRIS, Société Ship Supplues Plexidas.
+53B, Messologiou STR., Pirée Grèce
+Tel : 210 463 0955, 210 462 41 12
+Mobile : 6932 412 836
+Fax : 210 463 09 78
+Télex : 213 602
+E-mail : plexnet@otenet.gr
+Très bonnes prestations : livraisons ponctuelles, produits de bonne qualité en général, tarifs raisonnables. Le représentant de cette société parle anglais. 
+Ce shipchandler peut également fournir du matériel de rechange.
+
+7.5. Fournitures diverses
+Aucune information disponible.
+REPARATIONS
+Deux dock flottant existent à Salamine. Ils peuvent accueillir les frégates grecques de type Meko 200, Kortenaer et Charles Adams.
+Un ascenseur permet de sortir des petits bâtiments de l’eau (type Combattante) pour effectuer les entretiens courants sur les œuvres vives. 9 petits bâtiments peuvent subir ce genre d’intervention simultanément.
+Deux grues flottantes de type GFA sont présentes dans le port ; elles possèdent des capacité de levage de 20 et 30 tonnes.
+Sept grues routières sont disponibles au sein de l’arsenal
+La base navale de Salamine possède de grandes capacités de réparations quelques soit les domaines : électronique, chaudronnerie, menuiserie, armement…
+Enfin, en sortie de la base navale, on peut trouver plusieurs magasins et ateliers de mécanique générale et spécifiques embarcations.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire du port de Salamine semble être acceptable. Il existe cependant quelques stigmates des pays ruraux ayant des normes autres que les pays européens occidentaux, notamment : présence de nombreux chiens errants dans la base navale et dans tout le port de pêche. Se méfier de ces animaux qui ont parfois montrés leurs crocs à quelques uns de l’équipage sans avoir eu la véracité pour aller jusqu’à l’attaque et la morsure. 
+D’un point de vue alimentaire, on recommande facilement d’éviter d’ingérer des fruits non lavés ou des salades achetées à la « va-vite » dans des petites « baraques » qui ont valus à quelques uns des personnels de regrettables ennuis gastro-intestinaux ayant gâchés toute l’escale.
+Se méfier donc également de la typhoïde et de la fièvre de Malte, de l'hépatite virale.
+Lorsque la frontière du Pirée est passée, la situation paraît plus saine, en entrant en zone urbaine (Athènes). Il n’en demeure pas moins qu’il faille continuer à respecter toutes ces recommandations en milieu citadin également pour plus de précaution
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+A priori, en discutant avec l’officier de liaison, il n’y a pas de structures réellement médicales au sens propre du terme sur la base navale. Le service sanitaire est assuré par l'hôpital militaire général d’Athènes, dont les coordonnées sont les suivantes : 
+Hôpital militaire général, Messogeion et Katechaki, 115 25 Athènes, tel : 74-94-000.
+Pour tout problème ; médicaux ou chirurgicaux non urgents (notamment problèmes dentaires qui se posent le plus souvent) il faut téléphoner en demandant à l’officier de liaison de faire l’intermédiaire pour obtenir le rendez-vous au plus vite dans les services de l’hôpital. Ce dernier possède, après renseignement, tous les services de bases (plateaux techniques cliniques et para-cliniques) nécessaires à un diagnostic et à un traitement rapide, s’il s’impose. Il est très important d’avoir toujours en tête que l’on doit effectuer la traversée en bac avant d’arriver à Athènes….A l’hôpital. Y penser !!!! D’un point de vue logistique pour le temps et la façon de transporter, cela est très important.
+Recours à un kinésithérapeute-ostéopathe civil francophone (ayant fait ses études en Belgique) en ville (renseignements donnés par l’adjoint de l’attaché de défense), qui a rendu de très bons services (adresse : M. Boulanger Dimitri, 19 rue Irodotou, Athènes ; station de métro la plus proche : Sindagma).
+Autres adresses, concernant le milieu privé (conseillé par le personnel de l’Ambassade car francophone) :
+         Dentistes :   Dr Gouzgounis, Athènes, tel : 724-63-47
+                            Dr Liberis, Athènes, tel : 361-96-69 ou 361-11-30
+         Médecin :     Dr Bailly Dubois, Athènes, tel : 653-33-22, (port : 69-73-40-16-32), peut rendre service pour connaître les petits trucs évitant d’errer sans trop savoir où s’adresser pour obtenir rapidement certains examens (effectués sérieusement) si l’hôpital avait quelques problèmes de disponibilités.
+Il existe dans le port de Paloukia (ville d’où part les ferries pour Perama et Le Pirée), tout au long de la grande Avenue parallèle au port, des cabinets dentaires. Ces derniers n’ont pas été visités, mais semblent à priori assez vétustes (en ce qui concerne l’aspect extérieur). Se méfier des initiatives personnelles de ce côté là.
+Pas de possibilité sur place de prise en charge, ambulances possibles pour transport vers hôpitaux du Pirée. Durant les plongées, une ambulance était stationnée sur le quai (horaires a régler avec l’officier de liaison).
+
+9.4. Hôpitaux et formalités d'admission
+
+L’hôpital qui a toujours été conseillé est celui situé à Athènes : l’hôpital militaire général d’Athènes (voir adresse ci-dessus).
+Identiques à celles du Pirée. Compter une heure à une heure et demie de transport par ambulance . Consultation au profit d’un membre d’équipage à l’hôpital naval du Pirée par l’intermédiaire de l’officier de liaison.
+
+9.5. Drogue
+Pas d’information.
+DISTRACTIONS
+
+10.1. Sport
+Possibilité d’organiser un tournoi de football au profit des unités (terrain stabilisé ou terrain synthétiques). Malgré le faible préavis, un responsable de la base navale vient rapidement ouvrir le portail du terrain synthétique.
+Le footing dans le port est autorisé, sauf la colline gardée par un factionnaire interdisant l’accès, courir le long de la rade est pratique et agréable.
+
+10.2. Clubs officiers - Foyers du marin
+Aucun renseignement en ce qui concerne un cercle pour les officiers.
+Pas de cercle véritable au sens propre du terme pour les sous-officiers ou marins sur la base navale de Salamine, juste un bâtiment dans lequel les marins peuvent acheter des cigarettes et éventuellement boire un verre chaud auprès de nombreux distributeurs de boissons. Ce bâtiment se situe en face de la base des sous-marins dans l’arsenal.
+On retrouve ces mêmes distributeurs de boissons disposés également sur toute la base navale (boissons fraîches uniquement).
+
+10.3. Excursions
+a) Visites locales :
+L’île de Salamine : elle se trouve dans la baie comprise entre le Pirée, Eleusiset, Mégéra. Patrie du dramaturge Euripide, l’île est surtout connue pour avoir été le théâtre de la bataille navale de 480 av. J.C, au cours de laquelle les grecs mirent en déroute la flotte de Xerxès, ouvrant ainsi la voie au miracle grec. Aujourd’hui, le détroit où se déroula la bataille est franchi par le bac qui relie Pérama à Paloukia.
+Il y a peu d’intérêt à la visite de l’île de Salamine. Un seul monument mérite d’être visité : le monastère de la Panagia Fanéroméni (monument le plus important de l’époque byzantine, et dont l’église est décorée de fresque intéressante).
+On trouve de belles plages de sable à « Iliakti », « moulkin » « Kanakia » et « Péristéria », praticables bien souvent à partir du mois de mai quand il ne pleut pas…
+Le port de Pérama : n’est qu’un lieu de transit entre l’île de Salamine et le port du Pirée (qui est le port près d’Athènes). Il existe quelques commerces et certaines boutiques ambulantes pour la restauration.
+b) Excursions
+La Marine grecque peut fournir, mais non de façon constante un bus allant du port de Pérama au centre d’Athènes directement (un bus aller pour le matin et un bus retour pour le soir). Il suffit d’en faire la demande à l’avance dans la lettre d’escale ou bien en dernier lieu d’en discuter avec l’officier de liaison le jour de l’arrivée qui en fera la demande auprès de la base naval de façon expresse.
+L'agence PROFIL VOYAGES (Mlle DESCHAMPS) organise les excursions et les locations de véhicules en contact avec MILFRANCE ATHENES.
+Parmi les quatre excursions qui avaient été proposées (Athènes, Delphes, Argolides, Sounion). Deux excursions ont remportées l’adhésion : l'une orientée vers les découvertes archéologiques (DELPHES), l'autre de type "tourisme en citée ", découverte d’ATHENES en visitant principalement le site de l’Acropole. Finalement, il se révèle que ces deux excursions peuvent être le fruit de l’organisation individuelle et semble plus avantageux en terme de coût lorsque la visite s’effectue en petit groupe pour Delphes (car il faut compter la location de voitures à plusieurs), ou individuellement pour Athènes (le système des navettes maritimes, du bus et du métro semble très bien fonctionner). Pour l’excursion à Athènes : d’une part, le guide ne s’est pas déplacé sur le site de l’Acropole et les visiteurs n’ont pas pu bénéficiés des explications sur place, et d’autre part, le repas qui devait être compris n’a pas été honoré.
+Au total, pour toutes les excursions proposées par l’agence « Profil voyage » aucune ne s’est révélée être réellement compétitive d’un point de vue qualité-prix…
+Adresses
+Agences de voyages
+PROFIL VOYAGES (agence dépêchée par l’Ambassade): 
+Adresse :14 rue Voulis, Athènes 105 63, GRECE, 
+tel : 210-3239482 ou 210-3239585
+fax : 210-3238561
+E mail : profilvo@otenet.gr 
+HATTA (Association hellénique des agents de voyages et de tourisme):
+Adresse : 11, Rue losif Rogon
+Tel : 923-41-43 ou 923-11-98
+Fax : 923-33-07
+EOT (Office national hellénique de tourisme) :
+Adresse : aéroport Est
+Tel : 96-94-500.
+Ces deux derniers organismes (HATTA et EOT) ne sont pas à proprement parlé des agences de voyages mais peuvent indiquer de façon plus sûre les agences paraissant sérieuses et mieux conseiller les personnes voulant découvrir la Grèce.
+Location de voitures :
+KOSMOS rent a car (à priori l’agence qui fonctionne de paire avec « Profil voyage ») :
+Adresse : 9, Avenue Singrou, Athènes
+Tel : 923-46-97 ou 923-46-98 ou 921-54-30
+HERTZ , possède différentes agences (dans les grands hôtels notamment cités ci-dessous) dont la plus proche de Salamine est celle du Pirée:
+Adresse : 9-11, Rue Aghiou Nikolaou, Le Pirée
+Tel : 452-66-00 ou 452-66-22
+
+10.4. Spectacles
+Bars :
+Ile de Salamine : Quelques bars jouxtent le long du quai et tout a long de l’avenue principale de Paloukia (port de Salamine en face de Pérama). Presque tous ouvrent assez tard le soir (jusqu’à 23h00) et ouvrent souvent les jours fériés et les dimanches.
+Discothèques :
+Ile de Salamine : Une boite de nuit se trouvant à Ambelakia (bourg après Paloukia en continuant sur la route en sortant de la base navale à environs 4-5 km environs). 
+Pérama : aucune boite de nuit répertoriée.
+Pirée : nombreuses boîtes de nuit (pour tous les goûts).
+Athènes : s’arrêter à la station de métro juste avant celle nommée « Omonia », en centre ville.
+
+10.5. Hôtels Restaurants
+Ile de Salamine : un seul répertorié à Eandio s’appelant « Gabriel » (tel : 210-4662275 ou 4622223), petit hôtel de 34 lits, pas de précision sur le standing.
+La plupart des grands hôtels se trouvent dans Athènes ou sa périphérie proche, quelques noms d’hôtels portant l’estampillage deux étoiles pour le standing européens, ces derniers n’ont pas été testés…
+Athens Andris :
+Adresse : 385, avenue Singrou,175 64 P ; Phaliro
+Tel : 94-14-824 ou 94-14-826
+Fax : 94-25-082
+Athenaeum intercontinental :
+Adresse : 89-93, avenue Singrou,117 43 Athènes
+Tel : 90-23-666
+Fax : 92-43-000
+Athens Lédra Marriott
+Adresse : 113-115, avenue Singrou,117 45 Athènes
+Tel : 93-47-711
+Fax : 93-58-603
+Holiday Inn Athens
+Adresse : 50, Rue Michalakopoulou, 115 28 Athènes
+Tel : 72-48-187
+
+10.6. Cérémonies et fêtes locales
+24 octobre : anniversaire des nations unies - grand pavois - cérémonie religieuse et militaire.
+28 octobre : fête nationale - férié - grand pavois - anniversaire de Salonique en 1912.
+25 mars : Fête nationale - grand pavois - anniversaire de l'indépendance grecque - pâques orthodoxes.
+24 juin : fête de Saint Jean Baptiste.
+1er mai : fête du travail. De nombreuses fêtes aux fleurs dans Athènes.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+La radio émet toute la journée sur FM. Information en langue française vers 19H30-20h00.
+CULTES – CIMETIERES
+a) Lieux de culte - horaire 
+Ile de Salamine :
+Plusieurs églises orthodoxes se trouvent à Paloukia (en longeant l’avenue principale parallèle au port) ou se trouvant dans la ville même. Elles sont toutes ouvertes au moment des offices notamment le dimanche et sont la plupart du temps fermées en dehors des heures d’offices.
+Athènes :
+On trouve des églises de confession catholique au centre de la ville, entre autre l’église de St Denis (appelé Cathédrale catholique romaine), se nommant en grec « Dionissios »donnant sur l’Avenue El Venizelou (station de métro la plus proche étant « Sindagma »). Les offices de messes sont en fin de journée à 18h00 ou 19h00, selon la langue (grec ou anglais).
+b) Cimetière français
+Aucun renseignement à ce sujet.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: quai (NXPowerLite).ppt
+Base navale
+Quai 
+Accostage
+Débordoirs 
+Coffre 
+Ravitaillement

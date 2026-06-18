@@ -1,0 +1,66 @@
+{
+  "port": {
+    "nom": "sebastopol",
+    "pays": "Ukraine",
+    "zone": "MERNOIRE",
+    "lat": 44.6167,
+    "lon": 33.5333
+  },
+  "quais": [
+    {
+      "nom": "Quai des passagers, poste 143",
+      "axe": "179/359",
+      "type": "plein",
+      "longueur": "220",
+      "hauteur": "2.5",
+      "bollards": "Espacés de 25 m environ",
+      "defenses": "Tubes en caoutchouc maintenus par des chaînes (bon état)",
+      "coupee": "Disposée plage arrière"
+    }
+  ],
+  "photos": [
+    "photos/marins-francais-navire-sebastopol-port.jpeg",
+    "photos/navires-militaires-quai-sebastopol.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "44.6167, 33.5333",
+    "port_apercu": "Sébastopol est un port situé en Crimée, sur la mer Noire. Il est caractérisé par une baie divisée en deux parties : la baie du Nord et la baie du Sud. Le climat est marqué par des vents forts, notamment dans la baie du Sud, où des effets de venturi peuvent survenir.",
+    "att_carac": "Le port de Sébastopol présente des courants et des vents forts, notamment dans la baie du Sud. La présence de bacs traversiers et de bâtiments militaires dans la zone d'attente au nord peut influencer les manœuvres. Le quai des passagers est bien équipé avec des défenses en bon état.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF16",
+        "156.8",
+        "Contact pilote et port"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF16 'Sebastopol Pilot'",
+    "ep_pilotage_obs": "Les pilotes sont anglophones mais peuvent être directifs. Le pilote surestime la dérive du bâtiment et a tendance à vouloir faire venir très droite de la route.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Un remorqueur et un pousseur sont disponibles. Les pousseurs peuvent être utilisés pour coller au quai.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": []
+}

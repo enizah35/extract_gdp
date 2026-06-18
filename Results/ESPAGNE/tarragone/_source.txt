@@ -1,0 +1,535 @@
+### SOURCE: Tarragone.doc
+
+
+Guide particulier du port de TARRAGONE 
+(Espagne)
+
+Edition : 1987                                     
+
+Dernière correction :                         
+Novembre 2018
+                                                                         
+
+Derniers bâtiments ayant fait escale dans ce port :
+VAR :                                                                            Mai 2012
+CDT BOUAN:                                                    Septembre 2014
+BEAUTEMPS BEAUPRE                                          Avril 2015
+RC BISON                                                                    Juin 2015
+CMT LYRE                                                        Novembre 2018
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses. 
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+
+9.1. – Liens internet vers les sites utiles : sport, clubs officiers, foyers du marins, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Avec ses 110 000 habitants (1984), Tarragone est la 2ème ville de la Costa Dorada, après Barcelone. Elle est la capitale de la plus  méridionale des provinces catalanes.
+Historique
+Dès 218 av. J.C., les Romains installèrent à Tarragone une base de débarquements- dans la péninsule : ils la nommèrent alors TARRACO.En 45 av. J.C., Jules César l'éleva au rang de colonie. Capitale d'une vaste province qui prit son nom, elle fut un élément de premier ordre dans la romanisation de la péninsule.
+Le christianisme s'implanta rapidement à Tarraco. Mais bientôt  ruinée par les Barbares, au Vème siècle, puis les Maures au VIIIème siècle, elle doit céder l'honneur d'être considérée comme l'égale de  Rome  à l’ambitieuse Tolède.
+L'imposante cathédrale  médiévale qui s'y dresse, commencée entre  1170 et 1180 et terminée au milieu du XVème siècle, témoigne de la ferveur chrétienne du  Nord de la péninsule. De nombreux musées gardent les reliques des brillantes époques de la province.
+A l'heure actuelle, l'industrie pétrochimique est la principale activité économique après les activités portuaires.
+Trois stations balnéaires bordent la ville dans un rayon de 10 km : SALOU à l'ouest, ALTAFULLA et TORREDEMBARRA à l'Est.
+Le port de Tarragone est le 2ème d'Espagne.
+Au point de vue maritime, quatre zones sont à considérer :
+- le port pétrolier à l'Ouest,
+- le port de commerce au centre,
+- le port de pêche à l'Est,
+- le port de plaisance à l'Est, à l’extérieur du port principal qui a été mis en exploitation en 1996.
+
+ATTERRISSAGE
+
+2.1. Caractéristiques particulières
+La ville de Tarragone qui domine le port est bâtie au pied et sur le versant S.W. d'une colline (67 m). La passe d'entrée du port est large (540 m) et de grande profondeur (supérieure à 20 m). 
+Il  n'y a pas d'alignement d'entrée. Chaque môle aux angles des  darses est marqué par un feu. De jour, les amers portuaires sont peu visibles du fait de leur faible hauteur, en particulier l'extrémité du quai REPSOL si un pétrolier y est amarré.
+Le  "terminal"  situé à l'extérieur des passes consiste en  un  gros coffre jaune  de 3 à 4 m de diamètre et 2 m de haut, portant les  marques particulière (croix de Saint-André).
+Ne pas s'approcher à moins de 600 m de ce coffre car une ligne de dégazage y est amarrée et flotte entre deux eaux. Cette ligne, visible de jour, n'est pas balisée de nuit.
+
+Les cartes 7664 (approches), 7047 (port) et les ENC sont à jour des extensions du port.
+Instructions nautiques : D1 ; livre des feux : LB
+
+Les limites des mouillages extérieurs sont précisées par les instructions nautiques. La zone de mouillage est portée sur la carte. Pour rappel, les fonds de la zone Nord des mouillages sont constitués de pierres recouvertes de sable (déconseillés).
+Il faut éviter de mouiller sur les bancs rocheux de DEL SAGRISTA et de LOS CARBUNCLOS, qui se trouvent à moins de 0,25 Nq de la digue de  l'Est. Dans l'Est de ces bancs, une bouée sphérique marque l'extrémité d'un émissaire de rejet.
+La partie Sud de la zone de mouillage passe la digue des sondes de 30 m.
+Une grande zone de mouillage interdit s'étend du Sud-Sud-Est  du terminal pétrolier vers le large en raison du passage d'un oléoduc (voir carte 7047).
+
+L’heure en service est la même qu’en France (Bravo en été et Alfa en hiver, le changement d’heure a lieu aux mêmes dates).
+
+2.2. Veille radio
+La station de pilotage veille les chenaux 14 et 16, indicatif « TARRAGONA PRACTICOS ou TARRAGONA PILOT ».
+
+En novembre 2018, la LYRE a pris contact avec Tarragona Trafic ou Tarragona Port Control 2 heures avant l’ETA (prise du pilote 0,7 nq avant le franchissement des passes. Bien dissocier lors des appels « Tarragona Trafic » canal 74 et « Tarragona Practicos» canal 14. La station de pilotage « Tarragona Practicos » veille les chenaux 12, 14 et 16.
+La capitainerie « Tarragona Port Control » ou « Tarragona Trafic » veille les canaux 16 et 74
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Il n’existe pas de batterie de salut.
+
+3.2. Pilotage
+Il  est  obligatoire pour tous les navires et est assuré de jour  comme de nuit.
+Le  pilote  embarque au mouillage d'attente, à 0,7 Nq des passes.  Par vent d'Est,  il est préférable, à cause de la houle, d'embarquer à l'abri  de la digue Est.
+Les pilotes sont au nombre de 5 et assurent la veille 24h/24 à la tour de contrôle. Ils parlent anglais et français et manœuvrent lentement et sûrement. Les communications avec les remorqueurs sont précises et efficaces. 
+
+Septembre 2014, le pilote a embarqué à bord du CDT Bouan avec 45min de retard. Très directif, il a donné ordres de barre et de vitesses au Commandant qui manœuvrait. Sa méconnaissance des caractéristiques manœuvrières du bâtiment a rendu ses consignes parfois peu judicieuses mais l’accostage a été conduit sans difficultés majeures. Le pilote présent lors de l’appareillage s’est en revanche montré très discret. Après s’être fait briefer la manœuvre par le Commandant, ce dernier n’est pas intervenu au cours de la manœuvre et a débarqué rapidement après le franchissement des passes.
+Novembre 2018 – Lyre : pilote compétent ; l’ouverture du pont mobile a été effectuée sur sa demande.
+
+3.3. Remorquage
+Les remorqueurs actuellement disponibles au port de Tarragone sont répertoriés dans le tableau suivant:
+Entreprise
+NOM
+Puissance
+Energie
+Longueur
+
+Renave S.A.
+Elkiti
+2100
+Diesel
+26,80
+
+Renave S.A.
+Tarraco
+2050
+Diesel
+31,85
+
+Renave S.A.
+F. Sulla
+3500
+Diesel
+28,85
+
+pasa.
+Nervio
+2030
+Diesel
+25,00
+
+Repasa
+Orenga
+2030
+Diesel
+25,00
+
+Ibazizabal Petronor
+Getxo
+4000
+Diesel
+29,00
+
+Ibazizabal Petronor
+Ibaizabal Tres
+4000
+Diesel
+36,91
+
+Renave S.A.
+Cambrils
+4000
+Aquamaster
+
+
+Renave S.A.
+Gernika
+4000
+Aquamaster
+
+
+
+Septembre 2014, au vu des conditions météo clémentes (vent faiblement décollant), les remorqueurs n’ont pas été pris mais utilisés en position de pousseurs pour coller le bâtiment en final. Probablement habitués aux bâtiments de fort tonnage, malgré la demande de l’officier de manœuvre, ils ont poussé de manière franche.
+
+3.4. Conditions d'accostage
+Lorsque les vents de  S et SW soufflent, une légère houle rentre à l'intérieur du port.
+Un faible courant entre à l'intérieur, longe la digue du LEVANTE, passe par le port intérieur, pour sortir par la partie Nord.
+Le port de Tarragone est constitué de plusieurs zones :
+- le port pétrolier
+- le port de commerce
+- le port de plaisance
+- le port de pêche
+- la « darse du Qatar »
+
+- Le port de commerce
+Le port de commerce est sain et simple. D’une longueur totale de quai de 6518 mètres, il propose des postes d’amarrage adaptés à des navires nécessitant entre 3,80 et 20 mètres de fond.
+A l’extrémité Est de « Muelle ARAGON », un pont mobile a été construit pour relier « Muelle de REUS » et « Muelle de LLERIDA »
+
+La digue de Rompeolas mesure environ 1500m. Elle est épaulée sur toute sa longueur par des enrochements et se termine par une plate forme de béton rectangulaire marquée par un espar rouge.
+
+Une nouvelle capitainerie a été construite au coin Nord Ouest du « Muelle CATALUNYA », regroupant les services de capitainerie, de pilotage et au dernier étage, la tour de contrôle du système de surveillance de trafic du district de TARRAGONE.
+
+- Le port pétrolier
+Le port pétrolier est constitué de deux grands wharfs orientés au 165 :
+- le "pantalon EMPETROL" : le plus à l'Ouest, long de 1 180 m, permettant l'accostage des pétroliers de 18 m de tirant d'eau. Il est bordé de plusieurs ducs d'Albe pour l'amarrage. Les autres postes d'amarrage vont de 15 à 11 m de tirant d'eau ;
+- le "pantalon ASESA" : le second wharf, long de 600 m en eaux moins profondes et possédant un poste de 14 m et l'autre de 11 m et de 9 m.
+Toute la zone comprise entre la plage RIUCLA et le canal est occupée par un important complexe industriel pétrochimique.
+Un terminal pétrolier accueille les navires de 400 000 tonnes sur bouées techniques. Les autres pétroliers s'amarrent sur duc d'Albe avec transfert par girafe.
+Un terminal gazier accueille de navires de 50 000 m3.
+
+- Le port de pêche
+Le port de pêche est installé dans la partie ancienne du port, exclusivement pour la pêche côtière. Il existe un dock et plusieurs slips pour la réparation et la construction des bâtiments de pêche.
+
+- Le port de plaisance
+Le port de plaisance est situé à l’extérieur du port principal, à l’est vers la plage del MILOGO.
+
+- La  Darsena Interior ou « Darse du Qatar»
+2014 - Située près du centre-ville, cette darse est louée au Qatar pour 40 ans. Dans cette darse se trouvent des yachts et voiliers appartenant à des émirs Qatari. Le port de Tarragone n’a donc pas les moyens de fournir des quais d’accostage dans cette darse. Il faudrait demander une autorisation au Qatar pour y avoir accès.
+ 
+
+3.5. Amarrage
+
+- Quai  Costa , Le quai en pierre est bien défendu par de grosses défenses Gibraltar. Des bollards sont régulièrement disposés tous les 20 mètres.
+- Quai NAVARRA », nouveau quai construit entre les « Muelle CATALUNA » et « Muelle ARAGON ». Ce quai, long de 440m et profond d’au moins 14,4 mètres est très bien défendu. Il est doté de grosses défenses cylindriques et de bittes, tous les quinze mètres environ. Ce quai avait précédemment accueilli le porte-avions US « J.F KENNEDY ».
+
+Septembre 2014 – Le CDT Bouan a accosté tribord à quai « Dique Rompeolas » entre les bollards 2 et 6. Equipé de défenses cylindriques en très bon état (L=1.5m, diam. 1m), le quai dispose de bollards espacés de 23m. Relativement protégé du vent d’est, ce poste d’amarrage (bien que très éloigné de la porte d’accès au port) parait convenir à l’accostage de bâtiments de toutes tailles. 
+
+
+
+En 2015, le BISON a accosté « muelle lerida sur» avant de se déplacer  sur le slip de débarquement des RORO car le quai de 3 m de haut ne permettait pas de mettre la coupée.
+
+En 2018, la LYRE est accostée à l’extrémité Est du Muelle de Costa de la Darsena Interior.
+         
+
+3.6. Equipement des postes d'amarrage
+Les quais du port de commerce sont tous équipés de défenses Gibraltar, suffisantes pour l’accostage de tous types de bâtiments, y compris les FLF,  et de bollards espacés d'une vingtaine de mètres. Cependant, les défenses Gibraltar, placées trop hautes, ne protègent efficacement un sous-marin qu'à la condition d'intercaler des pneus entre celle-ci et le ballast.
+Au total, sont actuellement présentes sur le port 3 grues mobiles et 66 grues et portiques permettant de traiter des charges de 6t à 40t.
+Les quais sont d'autre part équipés de grues sur rails (voir I. N.) et d'un élévateur pour containers.
+
+Novembre 2018 – LYRE : Le quai Muelle de Costa est protégé et délimité par des hautes barrières en verre avec alarme.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le capitaine de vaisseau, commandant militaire du port de Tarragone. Son bureau se trouve à la capitainerie, à la porte principale du  port - ( : 977 22.51.52., Fax. 22.98.96. et télex 56460 (s'adresser à la capitainerie avant toute plongée sous coque sur VHF 74 et aux pilotes sur VHF 14) :
+- le président du port chargé des problèmes économiques et commerciaux du port.
+- Officier de service : 23.20.11
+- depuis 95, le numéro d’urgence à contacter pour tout problème (médical, incendie, agression) est le 22.99.00, numéro d’alerte de la tour de contrôle accessible 24h/24.
+N° de téléphone du port
+Tarragone port control (bureaux) 	977.25.94.25
+Tarragone port control (urgences)	977.25.94.24
+Capitainerie du port civil 		977.24.09.55
+Pilotes du port 			977.24.02.07
+
+4.2. Circulation du personnel
+Septembre 2014 – Bouan : L’entrée du port est gardée, la présentation de la carte d’identité ou d’un badge peut être demandée. Les taxis sont autorisés à rentrer dans l’enceinte du port. 
+Novembre 2018 – Lyre : un véhicule de police est resté stationné à proximité de l’accès au quai durant toute l’escale ; aucun contrôle d’identité n’a été effectué.
+
+4.3. Consignes locales
+Du fait de l’importance des installations pétrochimiques du port, un plan d’évacuation (plan PLASEQTA) de la ville existe et est dirigé par la protection Civile qui est en contact avec la tour de contrôle.
+
+4.4. Incendie
+Urgence - ( : 22 99 00
+Plus de 300 extincteurs et bouches à incendie sont répartis le long des quais et des extincteurs adaptés à certains types d’incendies chimiques sont disponibles dans le terminal chimique. Des bâtiments sont également pourvus de lances à incendie et une équipe d’action est organisée au sein du port prête à agir sur  appel au 22 99 00, à la tour de contrôle.
+
+4.5. Douane - Police
+Douane : "ADUANA" située dans le port.
+Police : La police locale se montre assez ferme et virulente en cas d'incident, même bénin.
+Septembre 2014 CDT BOUAN : Patrouille régulière de véhicule de la Guardia Civil sur le quai toute la journée.
+
+4.6. Autorisations diverses
+Plongée autorisée sous coque après accord du Commandant de la Marine.
+Même si la demande de plongée n’apparaît pas dans la lettre d’escale, les autorités militaires locales (équivalent d’un COMAR) donnent leur accord sans réticence. Il faut toutefois prévenir les responsables du port avant toute plongée sur VHF (14 puis 13).
+Septembre 2014, le CDT BOUAN a obtenu l’autorisation de plonger sans difficulté avant l’arrivée en escale. Il faut toutefois contacter les autorités portuaires sur VHF 14 et 74 avant chaque plongée.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Mai 2012 : Il n’y a plus de consul honoraire à Tarragone (raisons financières évoquées). Néanmoins, l’ex consul, Mme Béatrice Retel, a organisé et accompagné le CDT du « Var » pour les visites officielles.
+( (00 34) 977 24 49 77
+( Portable : (00 34) 650.451.762.
+Ambassade de France à Madrid
+Calle Salustiano Olozaga n° 9
+28001 MADRID
+( : (00 34) 91 423 89 00 (depuis la France) - Fax : 91 423 89 01
+b) Militaire
+ Attaché de Défense : CV 
+( : 91 423 89 70
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+a) Civiles
+- Monsieur le maire de Tarragone,
+- Monsieur le président de la "Deputación" (équivalent du président du conseil général en France),
+- Le président et le procureur du tribunal.
+- Le président du port.
+- Le délégué du gouvernement.
+b) Militaires
+- Capitaine de Vaisseau, commandant la Marine,
+- Monsieur le gouverneur militaire,
+- Colonel,  commandant  la base aérienne de REUS - ( : 30.35.01  (Base) ou 30.35.04 (ligne directe colonel).
+La  Marine n'est représentée à Tarragone que par trois officiers ce qui explique  l'impossibilité de dégager un officier de liaison. Il existe cependant une permanence à la "COMMANDANCIA NAVAL" susceptible de régler à toute heure quelque problème que ce soit.
+
+5.3. Visites
+
+Septembre 2014 – CDT BOUAN : visite protocolaire du commandant de la base navale du port de Tarragone, le CV Antonio Bergonos Gonzalez. 
+
+TELEPHONES UTILES
+
+Indicatif de Tarragone 977. Pour avoir la France 07 33 + 9 chiffres (sans le 0).
+Centre de téléphones publics : 74 RAMBLA NOVA - ( : 004.
+Plusieurs lignes internationales sont installées pour les bâtiments. La compagnie de téléphone apporte à bord un émetteur récepteur par ligne demandée (gamme de fréquence : 900 Mhz, alim. 84V 40-64 Hz - encombrement 20x20x10 cm par ligne disposée sur l’extérieur - raccordement par câble de section inférieure à 2mm²).
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Appellations :
+- mazout : intermédiaire fuel,
+- gazole : gasole.
+Bouches  sur le quai du môle transversal et au quai pétrolier (80 t/heure). Pas de bouche ailleurs.
+Possibilité de ravitailler en mazout par barge (500 t environ, débit 150 tonnes/h) en gazole par certains remorqueurs (90 t maxi).
+
+Octobre 2014 – Bouan : Ravitaillement de 53 T de gazole par deux camions (40 à 50 m3/h de débit) à la « Dique Rompeolas »
+
+7.2. Eau
+Alimentation en eau potable par le quai 24h/24. La compagnie responsable dispose de nombreux types de raccords ce qui n’entraîne aucune difficulté pour les bâtiments militaires français.
+Les prises d’eau douce  sur le quai sont assez souvent en mauvais état. La qualité de l’eau est moyenne à médiocre.
+Octobre 2014 – Bouan : prises d’eau correctes sur le quai à « Dique Rompeolas » compteur cassé : décompte forfaitaire de 2 tonnes/jour (en deçea des consommations réelles).
+
+Juin 2015 – Bison : Eau disponible sur le quai mise en place du compteur par le port.
+
+
+
+Novembre 2018 – CMT LYRE : Pour l'eau douce, le quai De Costa ne dispose que de tuyaux d'arrosage pour les pleins d'eau ; le débit est faible.
+
+7.3. Electricité
+Prise de courant sur tous les quais (125 V - 220 V/50 Hz uniquement).
+Octobre 2014 – Bouan : pas vu de prises à « Dique Rompeolas »
+Juin 2015 – Bison : Un générateur a été mis en place sur le quai dès l’accostage.
+
+INFRASTRUCTURES MEDICALES
+
+8.1. Service sanitaire du port : urgences, ambulances
+Le port de Tarragone possède un centre médical pour administrer les premiers soins; un médecin consulte de 09h00 à 11h00, une infirmière assure la permanence de 09h00 à 12h00 et de 15h00 à 19h00. Ce centre médical est situé face au quai COSTA. Il dispose de matériel de petits soins (pansements et immobilisations).
+
+8.2. Hôpitaux et formalités d'admission
+En cas d'urgences, il faut s'adresser aux services du Consulat qui font l'interface entre le bâtiment et les services d'urgence.
+L'hôpital traitant les urgences est l'hôpital SANTA TECLA. Il se situe à environ 1 km du port (+34 977 25 99 00). Avec la carte européenne d’assurance maladie, il n’y a pas besoin d’avancer les frais de soins. Il est parfois compliqué de communiquer car peu de personnel parle anglais. 
+
+DISTRACTIONS
+
+9.1. – Liens internet vers les sites utiles : sport, clubs officiers, foyers du marins, excursions, spectacles, hôtels, restaurants.
+Bureau  de renseignements du tourisme - C/Major, 39 - ( : 23.89.22.       
+L'essentiel du tourisme se trouve concentré à Salou où l'on arrive à compter plus  de 200 000 habitants l'été pour 15 000 l'hiver. Présence de nombreux étrangers, de grandes plages, discothèques variées.
+Agences de voyage :
+- MELIA - 3 Rambla Nova
+( : 20.42.90 - 20.56.67.
+- VIAJES EQUADOR - Av. Ramon Y Cajol 442
+( : 22.62.52
+Visites intéressantes :
+- Les murailles de Tarragone considérées comme les plus remarquables d'Espagne.
+- La cathédrale de style roman et ogivale ainsi que le cloître classé parmi les meilleurs du genre.
+- Le  musée archéologique provincial contient des objets de la  culture romaine répartis sur dix salles.
+- Musée et nécropole paléochrétienne, la plus importante d'Espagne et une des premières d'Europe.
+- De nombreux monastères, tels que POBLET, SANTA CREUS, REUS et MONTSERRA ainsi que des châteaux comme ESCORNABLOU et TAMARILS offrent des buts de visite intéressants.
+Barcelone est desservie par de nombreux trains. Trajet de 1H à 1H30 suivant les trains.
+
+Septembre 2014 : Une sortie au parc d’attraction PORT AVENTURA a été organisée au profit de l’équipage. La location du bus (auprès du shipchandler) pour la journée est de 600 euros et le tarif de groupe à partir de 20 personnes est de 37 euros le billet au lieu de 46 euros. 
+
+Juin 2015 : Une sortie au parc PORT AVENTURA a été organisée, Billet obtenu à l’office du tourisme. Le train partant de Tarragone coût environ 2 euro pour se rendre au parc et met 10 minutes de trajet. Aucune machine pour acheter les billets sur le quai du parc mais l’achat se fait à bord du train auprès du contrôleur pour le retour.
+
+Les magasins sont ouverts de 08h30 - 09h00 à 13h00 puis de 17h00 à 19h30 - 20h30.
+
+Restaurants
+A  Tarragone,  les restaurants sont peu nombreux mais suffisants.  Les prix pratiqués sont équivalents aux prix français. Le vieux centre piéton, restauré récemment,  regorge de petites places paisibles transformées en terrasse de restaurant.
+Chez  MAXIMO (bar-restaurant très simple) on trouve une  excellente paella, accompagnée  de  tapas (dans une petite rue piétonne  perpendiculaire  à la Rambla Nova).
+A Salou et à Cambrils, très nombreux restaurants pour toutes les bourses.
+Quelques restaurants de spécialités catalanes situés à une dizaine de kilomètres de Tarragone :
+- CALCOT  DE  LA  MORA - Carretera Barcelona 258  km  (propriétaire Ignacio CUNILLERA).
+- MASIA  TIPICA  CRUSELLS - REUS TARRAGONA 1 km (propriétaire  Hinos Miguel BREA).
+- LA CASA VERMUT – PASSEIG MIRAMAR n°8 (Frente cofradia de pescadores)
+Bars
+Enfin, les sorties nocturnes ne commencent pas avant minuit.
+Deux bars fréquentés par des étudiants sur le RAMBLA NOVA le “ FOUR ROSES ” et le “ TERTULIA ” proposent une ambiance animée et musicale pour le premier et une atmosphère très conviviale pour le second. On découvrira avec plaisir les TAPAS, excellents et bon marchés dans l’un des nombreux bars à tapas de la ville comme le “ COÎMBRA ”, dans la calle Gobernador Gonzales, rue parallèle au RAMBLA NOVA qui coupe la Calle del Unio.
+
+Night-clubs
+Les principaux sont à Salou :
+- LA CAGE DE MEDIANO 
+- PAPILLON
+- BYE-BYE
+- SAINT-GERMAIN
+- LE BOLERO (danses pour tous âges).
+
+9.2. – Cérémonies et fêtes locales.
+
+CULTES - CIMETIERES
+ Cimetière français
+Néant.
+
+### SOURCE: Dupleix - 3 juin 2005.doc
+Fiches de manœuvre
+
+ACCOSTAGE
+
+TARRAGONE
+MUELLE ARRAGON TBD à quai
+
+3 JUIN 09H00B
+
+METEO
+Vent WSW 5- 10nds
+
+SITUATION DU BATIMENT
+DP
+
+MOYENS PORTUAIRES
+2 RPC 
+
+OFFICIER QUI MANŒUVRE
+CDT
+
+DESCRIPTION DE LA MANŒUVRE
+Présentation au les 2 machines AV0. Stoppé BD pour réduire et revenir parallèle. Stoppé  puis battu AR0 sur TBD pour retenir l’arrière qui tombe sur le quai. Découplé TBD.
+
+Moyens en S.BY
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Le vent légèrement collant et le marquage peu clair du poste  à quai (barrières n’englobant que le pont milieu) ont conduit à viser trop court.
+Le repositionnement des aussières doit se faire après l’accostage ou sur ordre de la passerelle.
+Pilote francophone, sûr.
+Les travaux dans le port semblent permanents. A l’entrée du port, une balise latérale tribord marquait l’extension en cours de la DIGUE DE LEVANTE. Cette balise se situait au milieu du chenal visible.
+Un peu plus loin, une autre latérale délimite des travaux au coin SW du MUELLE DE ARAGON
+
+OBSERVATIONS DU COMMANDANT
+
+
+
+
+
+
+### SOURCE: Fiche manoeuvre tarragone - 2012 -  accostage.pdf
+Fiche de manœuvre
+ACCOSTAGE
+TARRAGONE MUELLE ARRAGON TBD à quai
+JDV-23 septembre 2011 – 09h00
+METEO
+Vent SW 1
+SITUATION DU BATIMENT
+MOYENS PORTUAIRES
+2 DP
+2 Remorqueurs
+OFFICIER QUI MANŒUVRE
+CDT
+DESCRIPTION DE LA MANŒUVRE
+Présentation perpendiculaire au quai les 2 machines AV0, avec les 2 remorqueurs pris en fléchard. Les remorques
+ont été fournies par les remorqueurs. Le pilote a demandé à stopper le bâtiment perpendiculaire au quai, à environ
+100 m de ce dernier. Puis, les remorqueurs, sur les directives du pilote, ont retourné le JDV pour le positionner
+parallèle au quai. Par la suite, les remorqueurs se sont positionnés en pousseur et ont collé le bâtiment au quai. La
+propulsion a été employée pour maintenir la position en latérale du JDV. La position en final a été ajustée
+uniquement avec Bd, tribord ayant été découplé assez tôt avant de passer les aussières.
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+(cid:1) Le pilote a manœuvré en douceur et avec professionnalisme. Ses directives étaient très claires et son niveau
+en anglais tout à fait satisfaisant.
+(cid:1) Le quai de 170 m, le môle au nord et le Slip au sud limitent la marge de manœuvre lors de la phase de
+rapprochement. Les remorqueurs agissant en pousseur, ils n’ont que peu d’influence sur le positionnement
+en latéral. L’emploi de la propulsion est indispensable.
+(cid:1) Les bollards espacés de 20 m permettent de prendre un amarrage de bonne qualité.
+(cid:1) Les défenses sont constituées de pneus reliés entre eux par de la ferraille. Il faut éviter de « scier du bois »
+en final sous peine d’abimer la coque.
+OBSERVATIONS DU COMMANDANT
+Bonne coordination pilote-bord, une attention toute particulière des chefs de plage est nécessaire pour assurer le
+positionnement du bâtiment par rapport au Slip au sud et le môle au nord.
+
+### SOURCE: Fiche manoeuvre tarragone 2012 - appareillage.pdf
+Fiche de manœuvre
+APPAREILLAGE
+TARRAGONE MUELLE ARRAGON TBD à quai
+JDV-27 septembre 2011 – 09h00
+METEO
+Vent NW1
+SITUATION DU BATIMENT
+DP Tb –TAG Bd (incident technique sur le DP MOYENS PORTUAIRES
+Bd) 2 Remorqueurs
+OFFICIER QUI MANŒUVRE
+EV1 Maurickx
+DESCRIPTION DE LA MANŒUVRE
+Les 2 remorqueurs ont été pris en fléchard pour décoller le bâtiment du quai. Les remorqueurs ont manœuvré
+franchement jusqu’à faire prendre plus de 20° de pointe divergente. Dès que l’étrave a franchi le môle situé au nord
+du quai, le DP Tb a été couplé. Les remorqueurs ont continué de tirer jusqu’à mettre le bâtiment dans l’axe du
+chenal de sorti. Tb a été réglé AV0 pour aider dans la manœuvre de retournement. La TAG Bd a été lancée lorsque
+le JDV était sur l’axe de sortie.
+Les moyens ont été libérés dès que le bâtiment était en route stable sur l’axe de sortie.
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+(cid:1) Le pilote était compétent et parlait bien anglais.
+(cid:1) Cependant, le pilote dialoguait peu avec le bord et il a fait manœuvrer avec force ses remorqueurs sans
+avertir le CDT ou l’officier de manœuvre de ses intentions.
+(cid:1) Si le pilote semblait sûr de lui, sa manœuvre a fait prendre beaucoup de pointe divergente très tôt.
+(cid:1) Le pilote a bien contrôlé le positionnement en latérale. Le tableau arrière ne s’est pas rapproché à moins de
+15 m du slip, et le remorqueur avait suffisamment décollé le cul pour que l’arrière ne touche pas le quai lors
+du retournement.
+OBSERVATIONS DU COMMANDANT
+Pilote plus habitué à manœuvrer des bâtiments civils que des bâtiments militaires, d’où certainement son manque de
+dialogue avec le bord. Comme à l’accostage, besoin d’une surveillance attentive sur le rapprochement poupe / quai
+lors de la prise de pointe divergente conduite franchement par les remorqueurs.
+
+### SOURCE: quai (NXPowerLite).ppt
+Mole tribord – extension dique rompeolas
+Entrée du port
+Accostage entre les bollards 15 et 25
+
+### SOURCE: amers (NXPowerLite).ppt
+Feu Cabo de Salou
+Feu de la Banya
+Tour cardinale Est de l’entrée du port
+Muelle de Cantabria

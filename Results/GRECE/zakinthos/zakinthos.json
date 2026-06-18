@@ -1,0 +1,112 @@
+{
+  "port": {
+    "nom": "zakinthos",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": null,
+    "lon": null
+  },
+  "quais": [
+    {
+      "nom": "Quai en béton",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1 m",
+      "bollards": "espacés de 10 à 20m",
+      "defenses": "pneus espacés de 5m et de 20m",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "TAAPE",
+      "Février 2018"
+    ]
+  ],
+  "photos": [
+    "photos/balise-portuaire-zakinthos-fond-rouge.jpeg",
+    "photos/batiment-religieux-port-zakinthos-vue-large.jpeg",
+    "photos/bouee-rouillee-quai-zakinthos-2.jpeg",
+    "photos/bouee-rouillee-quai-zakinthos.jpeg",
+    "photos/degats-quai-port-zakinthos.jpeg",
+    "photos/grue-navire-quai-zakinthos.jpeg",
+    "photos/phare-entree-port-zakinthos-rochers.jpeg",
+    "photos/pneus-protection-quai-zakinthos.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "",
+    "port_apercu": "Port situé en Grèce, sur l'île de Zakynthos. Il accueille de nombreux ferries en provenance des îles voisines. Le climat est méditerranéen avec une heure locale en UTC+2 (heure Charlie) en été et UTC+1 (heure Bravo) en hiver.",
+    "att_carac": "Les amers remarquables incluent les feux des musoirs de l'entrée et la tour carrée du campanile de Ágios Dionýsos au sud du port. Les passes sont praticables de jour comme de nuit.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "",
+        "ZAKYNTHOS PORT CONTROL"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Le pilote embarque à 0,3 M à l'Est de l'entrée du port.",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.156,
+    "champs_absents": [
+      "port_coords",
+      "att_senin",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "ep_remor_oblig",
+      "ep_remor_nb",
+      "ep_remor_obs",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_dispo",
+      "rav_eau_qualite",
+      "rav_eau_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "port.lat",
+      "port.lon"
+    ],
+    "champs_incertains": []
+  }
+}

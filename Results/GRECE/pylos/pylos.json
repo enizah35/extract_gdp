@@ -1,0 +1,200 @@
+{
+  "port": {
+    "nom": "pylos",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 36.9167,
+    "lon": 21.6944
+  },
+  "quais": [
+    {
+      "nom": "Quai A",
+      "axe": "185/005",
+      "type": "plein",
+      "longueur": "100",
+      "hauteur": "2",
+      "bollards": "6 (tous les 15 m)",
+      "defenses": "Bien défendu par des pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai B",
+      "axe": "160/340",
+      "type": "plein",
+      "longueur": "105",
+      "hauteur": "2",
+      "bollards": "6 (tous les 15 m)",
+      "defenses": "Mal défendu dans sa partie sud",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai C",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Les navires peuvent venir poupe à quai à l'extrémité du terre-plein (quai C) après avoir affourché."
+    },
+    {
+      "nom": "Quai Ouest",
+      "axe": "",
+      "type": "",
+      "longueur": "100",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses \"yokohama\" mises en place",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/ancienne-eglise-colline-pres-pylos.jpeg",
+    "photos/ancre-rouillee-port-pylos.jpeg",
+    "photos/bateau-amarre-quai-port-pylos.jpeg",
+    "photos/bateau-cotier-fort-navigant-pylos.jpeg",
+    "photos/bateau-passager-navigant-pres-pylos.jpeg",
+    "photos/bollard-jetee-port-pylos-paysage.jpeg",
+    "photos/carte-nautique-port-pylos-amers.jpeg",
+    "photos/falaise-entree-port-pylos.jpeg",
+    "photos/fumee-bateau-cote-pylos.png",
+    "photos/paysage-cotier-fortification-pylos.jpeg",
+    "photos/paysage-cotier-port-pylos-grise.jpeg",
+    "photos/paysage-cotier-port-pylos-montagne.jpeg",
+    "photos/paysage-cotier-pylos-chapelle-isolee.jpeg",
+    "photos/phare-ile-entree-port-pylos.jpeg",
+    "photos/rocher-arche-entree-port-pylos.jpeg",
+    "photos/rocher-isole-entree-port-pylos.jpeg",
+    "photos/vue-generale-port-pylos-marina-2.jpeg",
+    "photos/vue-generale-port-pylos-marina.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.9167, 21.6944",
+    "port_apercu": "Pylos est situé dans le sud-ouest du Péloponnèse, en Grèce. La région est caractérisée par un relief doux, avec des prairies et des oliviers. Le port est situé au fond de la baie de Navarin, offrant une rade bien abritée. Le port principal est constitué d'une large jetée face à la mairie, tandis qu'un petit port de plaisance se trouve au nord de la ville.",
+    "att_carac": "L'entrée de la rade est large et profonde, avec une côte accore offrant une bonne image radar. Les amers sont nombreux et bien placés sur les cartes britanniques. Attention à la visibilité des amers comme l'église et le monument aux morts, qui peuvent être difficiles à voir en approche.",
+    "att_senin": "Les positions GPS rapportées au système géodésique WGS 84 doivent être corrigées de 0,069’ vers le nord et 0,041’ vers l’est pour être en accord avec la carte grecque.",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Capitainerie"
+      ],
+      [
+        "12",
+        "156.6",
+        "Pilotage"
+      ]
+    ],
+    "ep_salut": "Le salut à la terre n'est normalement pas effectué.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 12",
+    "ep_pilotage_obs": "Le pilote embarque à 0,35 Nq à l'Est de Nisis Pylos. Il est recommandé de ne pas dépasser 5 nœuds dès son arrivée à bord.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Aucun remorqueur n'est disponible dans le port de Pylos. En cas de besoin, les remorqueurs viennent de Kalamata ou d'Athènes.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le ravitaillement en combustible se fait par citerne flottante ou camion, avec un raccord standard (femelle DN100 à vis/2,5 pouces à clipper). La couleur brun foncé du gazole est normale pour la Grèce.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le ravitaillement en eau est possible par le quai, mais les bouches se trouvent au niveau de la capitainerie. L'embarquement d'eau peut aussi se faire par camion citerne.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de courant disponible par le quai.",
+    "med_ssp": "Permanence capitainerie : VHF 12/16 ou téléphone : 22.225. Urgence hôpital : 22.135.",
+    "med_hopitaux": "Hôpital de Pylos (dispensaire) : 22.315. Hôpital de Kalamata : 0721 25.555.",
+    "telephones": [
+      [
+        "Capitainerie",
+        "22.225",
+        ""
+      ],
+      [
+        "Commandant du port",
+        "22.007",
+        ""
+      ],
+      [
+        "Police touristique",
+        "22.316",
+        ""
+      ],
+      [
+        "Poste de police de Pylos",
+        "22.100",
+        ""
+      ],
+      [
+        "Station de bus",
+        "22.230",
+        ""
+      ],
+      [
+        "Taxis",
+        "22.555",
+        ""
+      ],
+      [
+        "AUTO EUROPE - KALAMATA",
+        "22.393",
+        "Location de voitures"
+      ],
+      [
+        "Agence VERGA - PYLOS",
+        "22-221",
+        "Location de voitures"
+      ],
+      [
+        "SHIP’S WATER SUPPLIES LTD (Kalamata)",
+        "22.131",
+        "Fournisseur d'eau"
+      ],
+      [
+        "VRETTAKOS & YANNOPOULOS",
+        "22-221",
+        "Fournisseur de vivres"
+      ],
+      [
+        "Hôtel Miramare",
+        "22.751",
+        "Hôtel"
+      ],
+      [
+        "Hôtel Karalis",
+        "22.960",
+        "Hôtel"
+      ],
+      [
+        "Bureau de poste",
+        "22.247",
+        "Poste"
+      ]
+    ],
+    "cp_autorites": "Monsieur ANAGNOSTOU, commandant du port. Capitaine de Corvette BIMPIS CHRISTOS, chef de la cellule de garde-côtes locale.",
+    "cp_circulation": "Aucune restriction de la part des autorités. Aucune formalité pour l'accès à bord des invités.",
+    "cp_locales": "Poubelles : pas de benne sur le quai. Un camion passe deux fois par jour (le matin et l'après-midi).",
+    "cp_incendie": "",
+    "cp_douane": "La capitainerie sert de douane.",
+    "cp_autorisations": "Autorisation de plongée sous coque. La plongée à titre de loisirs dans la baie de Navarin est interdite en raison de la présence de chantiers de fouilles archéologiques sous-marines.",
+    "cultes_lieux": "Église orthodoxe, visible du port, rue Episkopou Grigoriou. Église de la Dormition de la Vierge Marie à Pylos (culte orthodoxe).",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "CDT DUCUING",
+      "Octobre 2013"
+    ],
+    [
+      "CHEVREUIL",
+      "Octobre 2009"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Octobre 2007"
+    ],
+    [
+      "TAAPE",
+      "Octobre 2005"
+    ]
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "port": {
+    "nom": "port said",
+    "pays": "Égypte",
+    "zone": "MEDOR",
+    "lat": 31.2653,
+    "lon": 32.3019
+  },
+  "quais": [
+    {
+      "nom": "Quai R1",
+      "axe": "030/210",
+      "type": "plein",
+      "longueur": "50",
+      "hauteur": "",
+      "bollards": "Oui",
+      "defenses": "Oui",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai R2",
+      "axe": "030/210",
+      "type": "plein",
+      "longueur": "50",
+      "hauteur": "",
+      "bollards": "Oui",
+      "defenses": "Plots moulés en caoutchouc",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Décembre 2010"
+    ],
+    [
+      "ARAGO",
+      "Mai 2009"
+    ],
+    [
+      "TAAPE",
+      "Janvier 2008"
+    ],
+    [
+      "GAZELLE",
+      "Janvier 2005"
+    ],
+    [
+      "SM LE BIHAN",
+      "Février 2002"
+    ],
+    [
+      "BISON.",
+      "Janvier 2000"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "31.2653, 32.3019",
+    "port_apercu": "Port Saïd est situé à l'embouchure méditerranéenne du canal de Suez. La ville s'est développée pendant les travaux de creusement du canal entre 1859 et 1869. Elle est isolée du reste de l'Égypte par un cordon douanier et est le siège d'un gouvernorat. Port Saïd est un point de regroupement pour les convois du canal et une escale pour les paquebots de croisière.",
+    "att_carac": "Les conditions d'atterrissage sont difficiles en raison des côtes basses, de la visibilité médiocre par vent de terre et de l'absence d'amers remarquables. Le seul amer exploitable est le grand phare de Port Saïd. La partie immergée de la jetée Ouest constitue le principal danger.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Liaison entre autorité du canal et bâtiments"
+      ],
+      [
+        "16",
+        "VHF",
+        "Contact avec la pilotine"
+      ],
+      [
+        "11",
+        "VHF",
+        "Liaison entre pilotines"
+      ],
+      [
+        "71",
+        "VHF",
+        "Réservé aux dragues"
+      ],
+      [
+        "2182",
+        "HF",
+        "Liaison entre autorité du canal et bâtiments"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 \"PORT SAID PORT CONTROL\"",
+    "ep_pilotage_obs": "La prise de pilote est obligatoire. Le pilote embarque à hauteur de la bouée \"FAIRWAY\". Il est conseillé de ne leur accorder qu'une confiance limitée pour les manœuvres anti-collision et les manœuvres portuaires.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "8",
+    "ep_remor_obs": "Seuls les bâtiments de plus de 1000 tonnes ne disposant que d’une ancre seront accompagnés d’un remorqueur. Les patrons sont rompus à toutes sortes de manœuvres.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, Gazole marine, Carburant aviation",
+    "rav_comb_obs": "Le mazout et le gazole marine peuvent être livrés par barge ou par collecteur depuis le quai. Le carburant aviation est livré par camion citerne.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Délivrance par barge de 50 ou 100 tonnes. Préavis de 24 heures. En été, l'office de la santé effectue une analyse bactériologique journalière.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "110-220 volts, 50 périodes",
+    "rav_elec_obs": "En règle générale, les bâtiments assurent leurs propres besoins électriques.",
+    "med_ssp": "Infirmerie de la base navale de PORT SAID. Un médecin responsable mais rarement présent et un dentiste appelé résidant sur place.",
+    "med_hopitaux": "{'nom': 'Hôpital Notre Dame de la Délivrance', 'coordonnées': 'Tél. : 223663 - 225395'}; {'nom': 'NASR HOSPITAL', 'coordonnées': 'En périphérie de la ville'}; {'nom': 'EL TADAMON HOSPITAL', 'coordonnées': 'Dr Mohamed RAGUIY - 23, Gali Street - Tél. 221711'}",
+    "telephones": [
+      [
+        "SUEZ CANAL AUTHORITY",
+        "221744",
+        "Directeur du transit"
+      ],
+      [
+        "SUEZ CANAL AUTHORITY",
+        "224843",
+        "Harbour Master"
+      ],
+      [
+        "SUEZ CANAL AUTHORITY",
+        "226667",
+        "Port control"
+      ],
+      [
+        "Autorité du port",
+        "224613",
+        "Président"
+      ],
+      [
+        "Autorité du port",
+        "223783",
+        "Vice-président"
+      ],
+      [
+        "Autorité du port",
+        "223892",
+        "Standard"
+      ],
+      [
+        "Base Navale de Port Saïd",
+        "223983",
+        "Amiral"
+      ],
+      [
+        "Base Navale de Port Saïd",
+        "239688",
+        "Chef d'état-major"
+      ],
+      [
+        "Base Navale de Port Saïd",
+        "220747 ou 223795",
+        "Standard"
+      ],
+      [
+        "Incendie",
+        "224716",
+        "Commandant"
+      ],
+      [
+        "Incendie",
+        "180",
+        "Standard"
+      ],
+      [
+        "Douane",
+        "222608",
+        "Directeur général"
+      ],
+      [
+        "Douane",
+        "221687",
+        "Gare maritime"
+      ],
+      [
+        "Bureau des investigations",
+        "222895",
+        "Responsable des étrangers"
+      ],
+      [
+        "Bureau des investigations",
+        "220658 - 220659",
+        "Standard"
+      ],
+      [
+        "Bureau de l'immigration du port",
+        "221601",
+        "Directeur"
+      ],
+      [
+        "Bureau de l'immigration du port",
+        "237225",
+        "Sous-directeur"
+      ],
+      [
+        "Bureau de l'immigration du port",
+        "230693",
+        "Standard"
+      ],
+      [
+        "Bureau des passeports",
+        "226720",
+        "Directeur"
+      ],
+      [
+        "Bureau des passeports",
+        "13",
+        "Standard"
+      ],
+      [
+        "Ambassade",
+        "570.39.16 à 20 - 728.649 - 729.568",
+        "Le Caire"
+      ],
+      [
+        "Consulat Le Caire",
+        "3934316 - 3934534 - 3934403 - 3934645",
+        "Le Caire"
+      ],
+      [
+        "Consulat Le Caire",
+        "3920669",
+        "Secrétariat"
+      ],
+      [
+        "Consulat Le Caire",
+        "3934922",
+        "Télécopieur"
+      ],
+      [
+        "Consulat Port Saïd",
+        "234335 - 234236 - 234337 - 238947",
+        "Port Saïd"
+      ],
+      [
+        "Consulat Port Saïd",
+        "226066",
+        "Tél. domicile"
+      ],
+      [
+        "Consulat Port Saïd",
+        "235870",
+        "Télécopieur"
+      ],
+      [
+        "Attaché Naval au Caire",
+        "3519447",
+        "Le Caire"
+      ]
+    ],
+    "cp_autorites": "SUEZ CANAL AUTHORITY (El Gomhoria Street), Autorité du port (rue Mostafa Kamel), Base Navale de Port Saïd (Admiral of Port Saïd naval base)",
+    "cp_circulation": "La circulation du personnel est limitée aux agglomérations de Port Saïd et de Port Fouad. Une liste du personnel doit être établie et remise à l'officier de liaison en plusieurs exemplaires à l'arrivée au mouillage.",
+    "cp_locales": "Une fois au mouillage d’attente, il faut contacter le port pour préciser : jauge brut Suez - tirant d’eau maximal - confirmer le petit projecteur - éventuellement prendre contact avec l’agent consulaire (sur VHF 72 ‘’Worms Shipping’’).",
+    "cp_incendie": "Commandant : tél. : 224716 - Standard : 180",
+    "cp_douane": "Douane : rue Mostafa Kamel. Directeur général: tél. : 222608. Gare maritime : tél. : 221687",
+    "cp_autorisations": "Les autorisations de plongée sont délivrées par les autorités de la Base Navale. Les vols d'hélicoptères ne sont pas envisageables.",
+    "cultes_lieux": "{'nom': 'Paroisse Sainte Eugénie', 'adresse': 'rue Ahmed Chawki Al Manchia - tél. 222161 près de la porte du port'}; {'nom': 'Ancienne cathédrale Ste Marie', 'adresse': 'rue du 23 juillet - tél. : 229460 près du front de mer'}; {'nom': 'Église protestante', 'adresse': \"rue Ibrahim, à quelques dizaines de mètres de l'ancien évêché catholique\"}",
+    "cultes_cimetiere": "Port Saïd possède deux cimetières militaires renfermant 437 tombes de combattants de la première guerre mondiale. Cimetière militaire commémoratif français et carré militaire du cimetière civil."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut"
+    ],
+    "champs_incertains": []
+  }
+}

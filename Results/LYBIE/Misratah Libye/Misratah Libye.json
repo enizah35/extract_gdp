@@ -1,0 +1,196 @@
+{
+  "port": {
+    "nom": "Misratah Libye",
+    "pays": "Libye",
+    "zone": "MEDCENT",
+    "lat": 32.3833,
+    "lon": 15.0833
+  },
+  "quais": [
+    {
+      "nom": "Quai RoRo",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai à céréaliers",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai à portes-containers",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai à chalutiers",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des remorqueurs et pilotines",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ACHERON",
+      "Novembre 2011"
+    ]
+  ],
+  "photos": [
+    "photos/amer-entree-port-misurata.jpeg",
+    "photos/bateau-amarre-jetee-port-misratah.jpeg",
+    "photos/bateau-militaire-quai-port-misratah-2.jpeg",
+    "photos/bateau-militaire-quai-port-misratah.jpeg",
+    "photos/bateau-pilotage-port-misratah-libye.jpeg",
+    "photos/bateau-police-port-misurata-libye.jpeg",
+    "photos/bateaux-pilotes-port-misratah-libye.jpeg",
+    "photos/batiment-militaire-quai-misratah-libye.jpeg",
+    "photos/batiments-cotiers-port-misratah-libye.jpeg",
+    "photos/batiments-detruits-pres-port-misratah.jpeg",
+    "photos/breakwater-et-cranes-port-misratah.jpeg",
+    "photos/chantier-naval-bateaux-misratah-libye.jpeg",
+    "photos/chantier-naval-port-misratah.jpeg",
+    "photos/conteneurs-et-quai-port-misratah.jpeg",
+    "photos/conteneurs-quai-port-misurata-libye.jpeg",
+    "photos/couchant-jetee-port-misurata-libye.jpeg",
+    "photos/epave-char-rue-port-misratah.jpeg",
+    "photos/homme-militaire-rue-misratah-libye.jpeg",
+    "photos/monument-paix-enfants-port-misratah.jpeg",
+    "photos/petrolier-quai-port-misratah-libye.jpeg",
+    "photos/plan-port-misratah-amarrage-silos.png",
+    "photos/plan-port-misratah-berthing-silos.png",
+    "photos/plan-port-misratah-dredging-silos.png",
+    "photos/plan-port-silos-amarrage-misratah.png",
+    "photos/remorqueur-port-assistage-navire-misratah.jpeg",
+    "photos/remorqueur-port-misurata-fond-maritime.jpeg",
+    "photos/remorqueurs-portmisratah-libye-bassin.jpeg",
+    "photos/ruines-combat-centre-ville-misratah.jpeg",
+    "photos/sculpture-aigle-port-misratah-libye.jpeg",
+    "photos/silos-port-misratah-coucher-soleil.jpeg",
+    "photos/tugboat-port-misratah-installations-maritime.jpeg",
+    "photos/tugboats-et-conteneurs-port-misratah.jpeg",
+    "photos/vue-aerienne-port-misratah-installations.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "32.3833, 15.0833",
+    "port_apercu": "Misratah est un port de commerce situé à environ 20 minutes du centre-ville, capable d'accueillir des navires de 11 mètres de tirant d'eau. Il est fréquenté par des cargos, des navires rouliers et des pétroliers. La partie Sud-Ouest est en travaux pour étendre les installations portuaires.",
+    "att_carac": "L'atterrissage s'effectue sur des amers comme les feux de bout de jetée et le silo sur le quai Est. L'alignement d'entrée à 270° est visible à 2 Nq à l'Est des passes larges de 180 mètres. Les grands bâtiments de commerce peuvent cacher l'amer antérieur de l'alignement.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Appel de la capitainerie"
+      ],
+      [
+        "12",
+        "156.6",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "00 218 913 81 32 33",
+    "ep_pilotage_obs": "La capitainerie ne veille pas à plein temps sur VHF 16. Contacter le directeur du port, Ramadan SAAD AL JIMAL.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "4",
+    "ep_remor_obs": "Le port est équipé de 6 remorqueurs (dont 2 en réparation).",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Pas de possibilité de ravitaillement par le quai.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Un camion pour ravitaillement d'eau de bonne qualité a été fourni par la katibat locale.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Branchement électrique possible mais risqué (branchement direct sur des câbles de calibre insuffisant).",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Directeur du port",
+        "00 218 913 81 32 33",
+        ""
+      ],
+      [
+        "Colonel Ridha ISSA",
+        "00 218 913 20 52 71",
+        "Commandant des gardes-côtes"
+      ],
+      [
+        "Agent de Misratah",
+        "00 218 9 13 21 66 02",
+        "Pacific Shipping"
+      ]
+    ],
+    "cp_autorites": "Le directeur du port était présent lors de l'escale de l'Achéron.",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "Un camion de pompier a été mis à disposition le jour du pétardement de la mine SAG-2 trouvée sur la plage.",
+    "cp_douane": "",
+    "cp_autorisations": "Le directeur du port a donné son accord pour les plongées sous coque durant toute l'escale.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "med_ssp",
+      "med_hopitaux",
+      "cp_circulation",
+      "cp_locales",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[1].type",
+      "quais[2].type",
+      "quais[3].type",
+      "quais[4].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

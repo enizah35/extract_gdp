@@ -1,0 +1,540 @@
+### SOURCE: Messine.doc
+
+Guide particulier du port de Messine
+(Italie)
+
+Edition : 1996     
+                                             
+Dernière correction :                                      
+Aout 2016
+
+Derniers bâtiments ayant fait escale dans ce port :
+BEAUTEMPS BEAUPRE :		Novembre 2006
+ORION :				Avril/Mai 2007
+TAAPE :				Janvier 2016
+CAPRICORNE :				Mars 2016
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Histoire
+Chef lieu de province, siège d’un  archevêché et d’une université, Messine est une ville animée qui s’étend face au détroit du même nom, au pied et sur les premiers versants des monts Peloritani. Principal point d’accès à la Sicile, c’est un port de transit très actif et un  marché commercial important avec, notamment, sa foire internationale au mois d’août. Sa population est de 300 000 habitants.
+Géographie
+La ville fut ravagée par les tremblements de terre de 1798 et 1908, puis détruite à nouveau par les bombardements de la dernière guerre.
+Elle aligne en bord de mer ses rues tirées au cordeau, dont l’axe principal d’activité est le Corso Garibaldi.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D 3
+Cartes françaises n° 2113 (atterrissage) et 6888 (plan du port).
+
+2.2. Caractéristiques particulières
+Détroit
+la ligne à haute tension qui passait au-dessus de l’entrée nord du détroit n’existe plus, remplacée par des câbles sous-marins. Mais les deux pylones qui la portaient sont toujours en place et constituent des amers remarquables.
+Approches du large
+Aucune difficulté de navigation, les abords sont très sains. L’entrée est nettement visible de loin ; le côté Est de la passe porte, à l’extrémité de la digue du fort Salvatore, une colonne surmontée d’une vierge éclairée de nuit. L’atterrissage ne présente pas de difficultés. L’ossuaire, dôme très remarquable, domine la ville.
+Type de port
+MESSINE est à la fois un port de guerre à l’Est et port de commerce à l’Ouest. Entre les deux, des postes d’accostage pour ferry-boats ayant une activité intense (parfois une dizaine de mouvements dans l’heure). Ces navires entrent en avant, sortent en arrière (feux inversés de nuit) et s’évitent au nord de la digue avant de retraverser le détroit vers REGGIO. Ils manœuvrent en général à vive allure.
+Au 125 et 260 mètres du phare de la pointe SALVATORE est mouillé un grand coffre “ Marine ” (Charlie 6). Ce coffre, où peuvent s’amarrer des bâtiments jusqu’à la taille d’un Aviso, sert spécialement à la régulation des compas.
+Météo, marées courants
+Le détroit de MESSINE est soumis à l’influence de deux courants: 
+- Un courant permanent portant au sud dont la vitesse moyenne est de 0,7 nœud.
+- un courant de marée périodique.
+Le courant résultant peut atteindre une vitesse de 4 nœuds. Pendant la durée du courant montant, des contre-montants peuvent se produire à l’entrée du port. En période de courant descendant, un tourbillon, le “ CAROFALI ” peut se produire devant le phare San Raineri. En d’autres termes, pendant le “ Scendante ”, (courant général)portant au sud), une branche du courant entre dans le port en longeant les quais dans le sens inverse des aiguilles d’une montre. Ce courant est d’1 nœud environ en morte eau, plus fort en vive eau. Lorsque le vent est contraire au courant, il produit un clapot désagréable pour les bateaux légers(vedettes côtières...).
+
+2.3. Mouillages extérieurs
+La capitainerie du port déconseille tout mouillage extérieur. Aucun emplacement n’est d’ailleurs prévu pour mouiller.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Appeler « COMPAMARE MESSINA » sur VHF chenal 16 ? 14 une heure avant l’arrivée au port.
+ « COMPAMARE MESSINA » est le centre régulateur du trafic pour le détroit mais également la station s’occupant du pilotage pour franchissement de Messine. 
+Conforme au document S4 (nomenclature des stations côtières). On peut contacter la capitainerie du port sur VHF 16. D’autre part, on peut obtenir une liaison avec la marine militaire par relais VHF chenal 16.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+La batterie de la marine, le fort CAMPANA est située à mi chemin entre la pointe SECCA et la pointe SAN  SALVATORE.
+
+3.2. Pilotage
+Le pilotage n’est à priori pas obligatoire mais vivement conseillé, surtout en cas de prise de remorqueurs. Le pilote embarque dans le 045 / SAN SALVATORE / 1 Nq. La pilotine est une vedette à coque noire et superstructures blanches, portant l’inscription PILOTA.
+pour contacter la station de pilotage du port de Messine, appeler  « MESSINA PILOT » sur VHF chenal 16, 12
+En 2016 l’approche portuaire est facilitée par l’escorte d’une embarcation des garde-côtes, ouvrant la voie en éloignant les quelques pêcheurs aux abords des passes.
+
+3.3. Remorquage
+Le remorquage n’est pas obligatoire.
+Le port de MESSINE dispose de trois remorqueurs de 800CV (Macistone, Milae et Muletto). Le pilote est en liaison radio avec les remorqueurs par appareil portatif. Les remorqueurs doivent être demandés à la capitainerie du port 
+
+3.4. Conditions d'accostage
+Le plan d’eau est vaste et bien dégagé.  L’évitage est assez facile. Cependant :
+- Les coups de vent violents de Nord ou de Sud compliquent les manœuvres d’évitage et d’accostage.
+- La circulation des ferry-boats est très importante.
+- Les équipes de lamanage sont correctes dans le port civil, médiocres dans le port militaire.
+La prise d’un pilote permet de gérer assez facilement le trafic dans le port. Ce dernier peut demander aux ferries d’arrêter leur mouvement.
+
+3.5. Amarrage
+Pour l’amarrage au quai de l’Amirauté situé dans l’arsenal militaire, amarrage l’arrière au quai et embossage sur le coffre, il est recommandé de prendre les deux remorqueurs de la marine militaire. Cette manœuvre est délicate, en particulier par vent frais.
+Le quai COLAPESCE et le quai du 1er septembre 1847 sont équipés de défenses Gibraltar. 
+Tous les quais sont équipés de bollards disposés tous les 20 m environ.
+ Le quai « Banchina Rizzo » est équipé de bollards ainsi que de défenses disposés tous les 20 m environ. La sonde au niveau du milieu du quai est supérieure à 10,50 m (IN : 9 m, carte 6888 : 7,20 m)
+Le quai au « Banchina Colapesce »  est équipé de bollards ainsi que de défenses disposés tous les 20 m environ. La sonde au niveau du milieu du quai est d’environ 13,00 m
+
+3.6. Equipement des postes d'amarrage
+
+Quais
+Equipements
+longueur
+Profondeurs
+
+Banchina dei vespri
+/
+102 m
+de 5,4 à 7,1 mètres
+
+Banchina Colapesce
+eau
+295 m
+de 9 à 13 mètres
+
+Banchina 1er septembre 1847
+eau - mazout
+224 m
+de9 à 10,8 mètres
+
+Banchina G. Marconi
+/
+183 m
+de10 à 14 mètres
+
+Banchina Pelore
+Grues
+151 m
+de 8,6 à 13,5 mètres
+
+Banchina Rizzo
+/
+200 m
+de 4,8  sup. 10.5 mètres
+
+Notons que des grues mobiles peuvent se déplacer le long des quais et que certains quais sont de plus équipés de voies ferrées pour train de marchandises.
+Lors de l’escale du Beautemps – Beaupré en novembre 2006, les grues paraissaient en piètre état. Par contre, la voie ferrée est régulièrement empruntée par des convois pour le transport de matières lourdes (acier,…).
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La capitainerie du port est située à l’entrée du port en face de la pointe S.SALVADORE
+Le commandant du port est un capitaine de Vaisseau. Son adjoint est un capitaine de frégate. Ces officiers sont issus du Corps des officiers de port formés à  l’académie navale de LIVOURNE mais non navigants, analogues à nos administrateurs des affaires maritimes.
+
+4.2. Circulation du personnel
+Lorsque le bâtiment est amarré dans le port civil, aucune restriction n’est imposée pour la circulation du personnel et l’accès à bord des invités. Des barrières sont généralement mises en place sur le quai.
+En 2016, Seule la porte Sud reste ouverte après 19H00 locales.
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Généralement, tenue de sortie pour le personnel équipage le premier jour, tenue civile les jours suivants.
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+
+4.5. Patrouilles - Lieux interdits
+Patrouilles : pas d’information récente.
+Il n’y a pas de lieux interdits mais des lieux déconseillés autour des chantiers navals, la gare maritime et la zone d’embarquement des voitures sur les ferries.
+
+4.6. Consignes locales
+Ramassage des poubelles : voir chapitre 7.5.
+
+4.7. Incendie
+En cas d’incendie, prévenir la capitainerie du port- tel 55 430 et les pompiers marins (tel 332 marine).
+
+4.8. Douane – Police
+Le bâtiment de la douane se trouve quai PELORO. Il existe un commissariat de police pour étrangers VIA PLACIDA.
+
+4.9. Autorisations diverses
+La mise à l’eau de plongeurs pour visite de la coque ou du mouillage (si le bâtiment a mouillé pour s’éviter et s’amarrer) est soumise à l’autorisation de la capitainerie du port qui suspendrait momentanément le trafic dans les passes.
+A ne demander qu’en cas de nécessité en raison de l’importance de ce trafic.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul honoraire de France à MESSINE : M. Gian Battista LISCIOTTO
+Il est directeur d’une agence de tourisme  “ LISCIOTTO VIAGI ” via VITTORIO Emmanuelle II, 40, 41, 98100 MESSINA. et agent maritime agréé. Il relève du consulat général de France à Naples. Personne très disponible et de bon conseil.  Courriel : messina@lisciotto.it
+Les cartons d’invitation sont à adresser directement au consul honoraire.
+Ambassade de France en Italie
+Piaza Farnese, 67 - 00186 ROME
+ : (00 39 06) 68 60 11 - Fax : 68 60 13 60
+b) Militaire
+Attaché de Défense à Rome : Général de brigade(Terre) TRELAUN Michel
+Courriel : mmf.rome@tuttopmi.it
+Attaché Naval : capitaine de frégate (ou de vaisseau), assisté d’un officier-marinier. L’attaché naval se déplace généralement à Messine à l’occasion des escales de bâtiments.
+Auprès du commandant interarmées des forces alliées à Naples (COMJFC Naples - OTAN) :
+Chef de la mission militaire française : Contre-amiral
+Un adjoint Marine, capitaine de frégate (officier de liaison de la marine nationale auprès du MCC Naples), et un OMS secrétaire sont affectés à la MMF.
+Courriel : mmfcomjfcnaples@libero.it
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+a) Civiles
+- Préfet de MESSINE
+- Maire de MESSINE
+- Premier président de la cour d’appel 
+- Procureur général de la République 
+- Recteur de l’université de MESSINE
+- Président de la chambre de commerce.
+b) Navales
+- Commandant militaire Maritime (MARISICILLIA)installé à Augusta.
+- Chef d’état major de MARISICILLIA.
+c) Religieuses
+- Archevêque de MESSINE.
+
+5.3. Visites
+BBP : novembre 2006 : le commandant du BEAUTEMPS-BEAUPRE a rendu visite au commandant du port, accompagné du consul honoraire. L’emploi du temps chargé du maire de Messine n’a pas permis d’arranger un rendez-vous.
+
+5.4. Presse et information
+Le journal de MESSINE est la “ GAZETTA DEL SUD ” 
+On trouve également en vente le “ Giornale de Sicilia ” (journal de Palerme) et “ La Sicilia ” qui est imprimé à Catane. On peut acheter des revues et des journaux français : l’EXPRESS, Le point, Paris Match, Le Monde, Le Figaro, France Soir.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+La poste se trouve Piazza ANTONELLO, à l’angle du CORSO CAVOUR. Elle est ouverte tous les jours de la semaine de 08H00 à 19H 00 et le dimanche matin.
+L’acheminement par avion met normalement un jour pour Paris. Il est conseillé de contacter l’agent postal de la base navale qui se met à disposition du bâtiment.
+L’agent consulaire peut servir d’intermédiaire avec les postes italiennes.
+
+Novembre 2006 : le BEAUTEMPS-BEAUPRE a reçu une dépêche (courrier officiel + courrier privé) qui a d’abord été égarée par la poste italienne avant d’être finalement retrouvée. Tout le courrier privé avait été ouvert.
+
+6.3. Téléphone
+NOTA : pour téléphoner de la France, tous les numéros qui suivent doivent être précédés de 00 39.
+
+Le bureau des télégraphes et téléphones se trouve CORSO CAVOUR (400 m au delà de la Poste). Il est ouvert 24 heures sur 24.Le téléphone est automatique avec la France (rapide et peu cher).
+
+BBP : novembre 2006 : Tous les téléphones portables des réseaux classiques français (Orange, Bouygues, SFR…) fonctionnent en Italie. Prendre un forfait avec option « Europe » afin d’éviter les surcoûts de communications.
+Les bâtiments sont raccordés au standard téléphonique de la base navale.
+BBP : novembre 2006 : le BEAUTEMPS-BEAUPRE, à quai au port de commerce, était directement raccordé au réseau civil Télécom Italia sur 3 lignes (CDT, CSD et bord). Une ligne supplémentaire, internet haut débit, a été proposée mais non acceptée, faute de modem adapté à bord.
+Numéros de téléphones utiles :
+- Permanence de l’Ambassade de France à Rome : 06 68 60 11
+- Consulat général à Naples : 081 598 07 11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence)
+- Consulat général à Turin : 011 573 23 11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence)
+- Consulat général à Milan : 02 65 59 141 (répondeur HNO)
+- Mission militaire : 06.687.16.23 - 06.687.15.43 (fax) - 0335.630.84.57 (Officier de permanence) - 0335.630.84.56 (sous officier de permanence)
+Indicatif pour l’Italie : 00 39
+
+6.4. Transports locaux
+Comment arriver à MESSINE ? 
+Deux possibilités:
+- Le train: ROME - MESSINE (wagons lits ou couchettes)
+- L’avion de ROME à REGGIO CALABRIA (vingt minutes de traversée), ou de ROME à CATANE.
+Communications intérieures : commodes, nombreuses, moins coûteuses qu'en France.
+Train 
+Le train est bon marché, la gare se trouve près du port.
+Etat des routes
+Les routes de l’île sont étroites et encombrées. Par contre, le réseau d’autoroutes est de plus en plus étendu et relie MESSINE à SYRACUSE et PALERME. 
+Autobus 
+La marine italienne fournit en général quelque cars pour des excursions. 
+Des cars de la société S.A.I.S. partent de la rue NATALI. Ils sont confortables, peu chers et respectent les horaires.
+Taxis :
+Ne pas les utiliser car très chers.
+Location de voitures :
+AVIS: Via Garibaldi, 109 ;
+HERTZ: Via Vittorio Emanuele II, 113;
+MAGGIORE : Via Vittorio Emanuele II, 75 (en règle générale, moins cher que les deux premiers);
+BBP : novembre 2006 : le carré CDT a loué deux véhicules moyens de gamme pour le week-end auprès de la société : SINC@R Rent – Via Vittorio Emanuele II, 35 – recommandée par l’agent maritime (90,00€ par véhicule). Pas de souci particulier.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+La capitainerie du port sert d’intermédiaire.
+Ravitaillement par camion citerne (débit moyen : 20 m3 / heure).
+Fournisseur : Marina Militare Sezione di Commissario
+BBP : novembre 2006 : Ravitaillement en gazole. 145 tonnes ravitaillées par camion (5 camions nécessaires, débit moyen : 40 m3 / heure). Gazole d’excellente qualité. Fourniture d’un bulletin d’analyse conformes aux normes européennes.
+Société: ENI Palermo. Les camions sont chargés à Milazzo (25km au nord de Messine) et compte tenu des formalités administratives, les camions ne peuvent arriver à Messine avant midi. Par ailleurs, 2 heures de retard ont été prises suite à un blocage des douanes qui ne voulaient pas laisser partir les camions un par un, mais en convoi.
+Un agent local doit absolument être désigné pour les formalités administratives (demande d'autorisation auprès de la municipalité et de la capitainerie du port). La présence des pompiers locaux est obligatoire.
+Le consul honoraire, agent maritime agréé, a rempli les fonctions d'agent local avec beaucoup d'efficacité, débloquant la situation avec la douane et réglant toutes les formalités.
+
+7.2. Eau
+Port de guerre et civil: raccordement sans difficulté.
+
+7.3. Electricité
+Port civil : pas de raccordement possible. possibilité de faire disposer un groupe électrogène sur le quai.
+Port militaire : pas de problème de raccordement (prises de 440 V/60 Hz).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Le shipchandler rencontré est De OTERI Ship Supply Company. 
+Prestations rapides et efficaces / services excellents.
+Le bureau du shipchandler se trouve en face du quai civil -  : 771 007.
+BBP : novembre 2006 : adresses courriel des deux shipchandlers agréés par les autorités locales afin de passer les commandes de vivres à la mer :
+Ditta Santi Magistri : smagistri@tiscalinet.it, 
+Davide Prestipino : davprest@tin.it
+Le BBP a travaillé avec M. Prestipino ; prestations de bonne qualité. Fruits peu chers contrairement aux produits laitiers qui sont très chers.
+
+7.5. Fournitures diverses
+Le ramassage des poubelles est assuré par un camion qui passe une ou deux fois par jour.
+
+REPARATIONS
+Il existe deux bassins et deux docks flottants de 1 000 et 4 700 tonnes.
+Trois entreprises assurent les réparations: 
+- Rodrigez, la plus importante
+- ASSARO
+- PIGGIOTO.
+La marine italienne possède un atelier d’électricité permettant des réparations de moyenne importance.
+Elle dispose également d’un atelier mécanique bien fourni en machines outils, mais ne possède ni forge, ni fonderie.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Néant.
+
+9.2. Règlement de santé
+Il n’est pas demandé de déclaration maritime de santé. Aucun contrôle n’est effectué.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Appeler sur la ligne marine 456 pour demander une ambulance militaire.
+Pour une ambulance d’urgence, appeler également le 113 sur une ligne marine. En cas de difficultés, il est toujours possible d’utiliser la Police qui, très aimablement, emmène le blessé à l’hôpital ou se charge d’appeler une ambulance (militaire ou civile).
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital militaire
+MARINA MILITARE - PRESSO
+MARIDIST : 51 904
+Dans la base marine, une infirmerie et un hôpital avec 5 médecins d’active et un service d’urgences. Accès direct autorisé pour les marins étrangers.
+Le dimanche, il y a un médecin de garde, mais tous les services sont fermés.
+- Possibilité de soins dentaires en semaine, le matin vers 10H.
+Il est nécessaire de téléphoner et de prendre rendez-vous auparavant car ce sont des chirurgiens dentistes civils qui y travaillent et ne sont pas là en permanence.
+- Possibilité de faire également des prélèvements bactériologiques (P.E. prélèvement urétraux) mais mal faits et par conséquent peu fiables.
+Toutes ces information sont anciennes (1980).
+Hôpital civil – 
+- OSPEDALE PIEMONTE
+En face du précédent. 
+Formalités d’admission: 
+Téléphoner ou adresser le malade à MARINA MILITARE, qui, suivant le cas gardera le patient ou le dirigera.
+Le dimanche, il est impossible d’y faire une radio.
+ - Clinique ORTOPEDICA CRISTO DE VIA CIRCONVALLAZIONE
+(près du dôme rouge de l’église cristore surplombant la ville). 
+Possibilités de radiographie le dimanche, la clinique paraît être bien équipée pour la traumatologie et l’orthopédie.
+- Hôpital SANTA MARGUERITA via della liberta 
+(à l’extrémité nord de cette rue, près du musée national).
+De manière générale prévenir ou faire prévenir le clinique ou l’hôpital de son arrivée.
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Equipe de football marine (en général très forte), équipe de volley et de rugby.
+Présence d’un stade bien équipé sur la base navale (avec tribunes)
+
+10.2. Clubs officiers - Foyers du marin
+Dans la base navale, entre la pointe SALVATORE, la marine dispose d’un club officiers et d’un mess pour officiers mariniers. Le club officiers dispose d’un court de tennis et d’une crique aménagée pour la baignade. Par l’intermédiaire de l’officier de liaison, les officiers ont accès au court de tennis.
+
+10.3. Excursions
+Messine 
+La ville offre quelque visites intéressantes. La “ basilique Cathédrale ” (1150) avec sa grande horloge astronomique mécanique figurative qui fonctionne à midi chaque jour ; l’église de “ l’ANNUNZIATA DEI CATALANI ” avec son architecture arabo normande du XIIIème siècle ; des fontaines datant de 1553 à 1557 ; le musée national qui rassemble des œuvres d’art, meubles et objets provenant des églises et institutions religieuses détruites par le tremblement de terre de 1908. 
+L’es autoroutes MESSINE - PALERME et MESSINE - SYRACUSE permettent des excursions vers TAORMINA, CATEANE, SYRACUSE qui sont des villes très intéressantes au plan touristique. 
+Taormina
+C’est le centre touristique le plus important de la Sicile avec son théâtre gréco-romain, ses plages d’ISOLA BELLA et MAZZARO.
+L’ETNA (3323 mètres) dont il est possible d’atteindre en marchant les bords du cratère. 
+Syracuse
+Syracuse offre le cirque romain, le théâtre grec, des nécropoles et la “ maison ancienne ” qui est un musée regroupant des oeuvres d’art, des objets et mobiliers anciens.
+Les îles LIPARI
+L’île la plus pittoresque est VULCANO (sources chaudes, volcan en activité, bains de souffre...). On peut s’y rendre par ALISCAFI (départ à côté de la capitainerie du port). La liaison est quotidienne en été. Départ de MESSINE à 08H00, de VULCANO à 17H50, transit 01H40.
+Sur place se trouvent deux hôtels dont l’un est particulièrement agréable (repas excellent et peu cher). On peut louer des bungalows au “ village VACANZE ”-  : 91 20 56.
+
+10.4. Spectacles
+La ville dispose de plusieurs cinémas et d’un théâtre.
+Principaux cinémas: 
+- APPOLO - Via Battiste
+- GARDEN 6 Via porta Imperiale
+- LUX - Via Large Seggolia
+- ODEON - Via S.Martine
+- SANDRIA - Via XXVII Julie
+La saison des concerts est très appréciée.
+
+10.5. Hôtels Restaurants
+La plupart se trouvent près de la gare ou sur la via GARIBALDI. Il existe en particulier les “ trattorias ” et les cafés où l’on peut déguster les glaces et pâtisseries siciliennes dont la spécialité locale est appelée, le “ noir et blanc ”.
+En quittant MESSINE sur la route menant vers MORTELLE, de très nombreux petits cafés typiquement siciliens offrent des dégustations de poissons frits.
+Le soir après 22 heures, surtout le dimanche, il est difficile de trouver un café ou un restaurant ouvert.
+On notera que les Siciliens, comme l’ensemble des Italiens, déjeunent tard (14h00) et dînent tard (21h00).
+
+BBP : novembre 2006 : quelques adresses de restaurants, recommandés par le consul honoraire :
+1.- Au centre-ville
+Sacha – Via Nicola Fabrizi, 15 ;
+Piero – Via Ghibellina, 121 ;
+Mario – Via Vittorio Emanuele, 108 ;
+Durlindana – Via Nicola Fabrizi, 143.
+2.- A Ganziri (10km au nord)
+La Napoletana ;
+La Sirena – Via lago grande, 96.
+3.- A Torre Faro
+Anselmo – Via prima Palazzo, 2.
+
+10.6. Cérémonies et fêtes locales
+- Le carnaval
+- La procession des “ VARIETTE ” Vendredi saint
+- La procession des “ VASCELLIZZO ” Fête-Dieu
+- Le défilé des géants  “ MATA ET GRIFONS ”
+- La procession de la VARA 15 Août
+- La fête de l’ORGUE - Décembre
+- Saisons de concerts et de prose (octobre- mai)
+- Tournoi international de Basket féminin (juillet) 
+- Tournoi international de Basket masculin (août)
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Il existe de très nombreuses églises.
+A la cathédrale, les messes du dimanche sont à 07h00, 08h00, 09h00, 10h00, 11h00 et 12h45.
+b) Cimetière français
+Néant.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: quai (NXPowerLite).ppt
+Quai Rizzo
+Quai Colapesce
+Défenses et bollards
+
+### SOURCE: moyyens (NXPowerLite).ppt
+Pilotine 
+Gardes- Cotes

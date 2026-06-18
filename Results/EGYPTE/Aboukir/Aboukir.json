@@ -1,0 +1,133 @@
+{
+  "port": {
+    "nom": "Aboukir",
+    "pays": "Égypte",
+    "zone": "MEDOR",
+    "lat": 31.3333,
+    "lon": 30.1167
+  },
+  "quais": [
+    {
+      "nom": "Quai n°4",
+      "axe": "",
+      "type": "plein",
+      "longueur": "100",
+      "hauteur": "",
+      "bollards": "Dimensions: Gd bâtiments, Distance entre bollards: 20 mètres, Numérotation: non",
+      "defenses": "Type de défenses: cylindrique « Gibraltar », Nature: caoutchouc, Dimensions: Longueur: 150 cm, Diamètre: 100 cm, Distance entre les défenses: 10 mètres",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LYRE",
+      "Mars 2019"
+    ]
+  ],
+  "photos": [
+    "photos/amers-brise-lame-port-aboukir.jpeg",
+    "photos/bateau-amarre-quai-aboukir-fenders.jpeg",
+    "photos/bouee-isolee-mer-aboukir.jpeg",
+    "photos/bouee-signal-brume-port-abukir.jpeg",
+    "photos/carte-nautique-port-aboukir-amers.jpeg",
+    "photos/epave-bateau-port-aboukir.jpeg",
+    "photos/horizon-brumeux-cote-port-aboukir.jpeg",
+    "photos/ilot-industriel-aboukir-brumeux.jpeg",
+    "photos/jetee-port-aboukir-crepuscule-installations.jpeg",
+    "photos/paysage-maritime-port-aboukir-brumeux.jpeg",
+    "photos/phare-entree-port-aboukir-soiree.jpeg",
+    "photos/pilot-boat-aboukir-en-mer.jpeg",
+    "photos/plan-balisage-port-aboukir-amers.jpeg",
+    "photos/plan-bathymetrique-amarrage-aboukir.jpeg",
+    "photos/quai-et-fenders-port-aboukir.jpeg",
+    "photos/radar-navigation-abordage-aboukir-ecran.jpeg",
+    "photos/remorqueur-port-aboukir-mer-2.jpeg",
+    "photos/remorqueur-port-aboukir-mer.jpeg",
+    "photos/robinet-exterieur-mur-port-aboukir.jpeg",
+    "photos/tour-controle-port-aboukir-ville.jpeg",
+    "photos/usine-cotiere-aboukir-panorama-industriel.jpeg",
+    "photos/vehicules-secours-quai-port-aboukir.jpeg",
+    "photos/voilier-horizon-port-aboukir.jpeg",
+    "photos/vue-aerienne-port-aboukir-toson.jpeg",
+    "photos/vue-aerienne-region-port-aboukir-alexandrie.jpeg",
+    "photos/vue-lointaine-port-aboukir-phare.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "31.3333, 30.1167",
+    "port_apercu": "Aboukir est situé à 14 km d'Alexandrie, en Égypte. La baie d'Aboukir est parsemée de dangers, notamment des installations d'extraction de gaz. Le climat est méditerranéen, avec des vents dominants de secteur NW. Le port est historique, connu pour des batailles navales importantes.",
+    "att_carac": "La baie d'Aboukir est parsemée de haut-fonds et d'installations d'extraction de gaz. Les amers principaux incluent la jetée nord du port, la capitainerie, l'île Dissouky et deux grandes cheminées. La navigation est facilitée par des alignements lumineux et des bouées.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF 06",
+        "156.3 MHz",
+        "Contact avec le port"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 06",
+    "ep_pilotage_obs": "Le pilote embarque à environ 31° 22,65' N — 30° 05,34' E. Il est recommandé de contacter le service de pilotage deux heures avant l'arrivée.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "La base navale possède un remorqueur type Stan Tug IV et un remorqueur type Stan Tug 2208. Les remorqueurs étaient présents lors de l'accostage et de l'appareillage.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gasoil",
+    "rav_comb_obs": "Ravitaillement par camion. Qualité apparente bonne mais débit très faible et raccordement difficile.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Raccordement en eau douce sur le quai. Les raccords sont en mauvais état mais l'eau est de qualité EDCH.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucun raccordement 440V - 60 Hz disponible sur le quai. Un raccordement sur groupe électrogène a été tenté mais non concluant.",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital El Salama – Semouha: 35 rue Mohamed Bahaa Al Din Al Ghouri, Sidi Gaber, Alexandrie. Tél: 16781; Hôpital El Salama – Al Chalalat: 7 rue Mohamed Motawaa, de la rue Sultan Hussein, El Chalalat, Alexandrie. Tél: 16781; Le nouveau Centre Médical – Semouha: Avenue 14 mayou « 14 mai », Semouha, Alexandrie. Tél: 03 42 72 652 / 03 42 72 663",
+    "telephones": [
+      [
+        "Ambassade de France au Caire",
+        "+202 3567 32 00",
+        "Urgences: +202 35 67 33 10"
+      ],
+      [
+        "Consulat Général à Alexandrie",
+        "+20 3 48 47 950",
+        "Urgences: +20 12 22 10 41 33"
+      ],
+      [
+        "Attaché de défense",
+        "0020 2 35 67 32 39",
+        ""
+      ],
+      [
+        "Attaché Naval",
+        "",
+        "Liaison sur SIC 21"
+      ]
+    ],
+    "cp_autorites": "Le commandant de la base navale d'Alexandrie et Aboukir est le Vice-Amiral Hesham Safwat.",
+    "cp_circulation": "La circulation à pied est interdite dans la base navale égyptienne. Une zone est aménagée autour du bâtiment sur le quai pour la pratique du sport par l'équipage.",
+    "cp_locales": "Toute demande doit être réalisée auprès « Aboukir port control » sur VHF 16 pour toute demande (plongée, mise à l’eau d’embarcation, remorquage, etc.).",
+    "cp_incendie": "Idem §4.3",
+    "cp_douane": "",
+    "cp_autorisations": "Autorisation de plongée en présence d’un plongeur égyptien. Un préavis de quelques heures est nécessaire.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": "Cimetière français"
+  },
+  "fiabilite": {
+    "score_global": 0.844,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "med_ssp",
+      "cp_douane",
+      "cultes_lieux"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.3)"
+      }
+    ]
+  }
+}

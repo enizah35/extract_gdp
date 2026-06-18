@@ -1,0 +1,532 @@
+### SOURCE: Kotor.doc
+
+Guide particulier du port de Kotor
+(Monténégro)
+
+Edition : 2001                                                   
+
+Dernière correction :                                       
+Avril 2023
+
+Derniers bâtiments ayant fait escale dans ce port :
+CDT DUCUING :				Juillet 2001
+CDT BOUAN :				Juin 2004
+CAPRICORNE :				Septembre 2005
+PLUTON :					Avril 2008
+LYRE :					Octobre 2016
+TAAPE                                                    	Février 2018
+PLUTON :					Septembre 2021
+LYRE :					Avril 2023
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+D’une superficie totale de 13 812 km², le Monténégro compte environ 650 000 habitants. La langue officielle est le serbo-croate et la religion est à dominante orthodoxe. Le Monténégro est indépendant depuis 2006.
+Située au fin fond d’un fjord naturel cerné de montagnes et blottie au fond de la baie qui porte son nom, la ville monténégrine de Kotor a l’apparence d’une citadelle médiévale.
+Elle doit son allure à son système de fortification dont la construction s’est étalée entre le IXième et le XIXième siècle. Ses murailles s’étendent sur environ 4 kilomètres et peuvent atteindre par endroit 20 mètres de hauteur. Elles permirent à Kotor de se protéger des assauts de ses différents ennemis dont notamment les turcs à la fin du XVème siècle. 
+Malgré les diverses influences et dominations subies (Venise a longtemps influencé le destin de la cité), la ville a su prospérer et s’affirmer sur les plans culturel et économique.
+L’entrée dans la ville se fait grâce à 3 portes édifiées entre le 12ième et le 16ième siècle. Kotor se caractérise surtout par un enchevêtrement d’étroites ruelles qui confèrent à la ville une image et une atmosphère toutes particulières. De nombreuses places sont éparpillées un peu partout dans Kotor, leurs styles disparates témoignant des diverses influences exercées sur la ville tout au long de ses 2000 ans d’existence.
+La région de Kotor est fortement marquée par la religion, et le paysage est parsemé d’édifices religieux. Au premier tiers du XIVème siècle, la ville elle-même comptait dix sept églises et monastères. Mais à la suite de terribles tremblements de terre subis notamment au cours du XVIème siècle, aujourd’hui seulement six édifices ont survécu. Le plus célèbre et le plus important d’entre eux, la cathédrale St Tryphon, fût bâtie en 1166 sur les fondations d’une rotonde pré-romane du IXème siècle. Elle renferme des icônes, fresques, tableaux et objets d’or et d’argent datant d’une période allant du XVème au XVIIIème siècle.
+Son économie étant aujourd’hui essentiellement orientée vers le tourisme, la ville de Kotor s’attache à préserver son environnement naturel exceptionnel et ses nombreuses richesses architecturales. Kotor, son patrimoine culturel et historique ainsi que son environnement sont inscrits par l’UNESCO au patrimoine de l’humanité.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D4 p 403 à 407
+Livres des feux DD p 132 - 133 : « Boka Kotorska »
+Radiosignaux 93.1 p 577 et 92.1
+Cartes :
+- 280 : Golfe de Kotor
+- 4256 : Bouches de Kotor et côtes environnantes
+Une carte Albanaise du chenalage des bouches de Kotor nous a été prêtée par l’officier de liaison monténégrin.
+La carte « BOKA 25 » du chenalage des bouches de Kotor nous a été donnée par les autorités monténégrines avant de débuter la NAVRES.
+
+La carte « BOKA 25 » a été donné par le pilote lors de son arrivé à bord quand bien même il avait été demandé que la carte soit envoyée à l’escale précédente avec un mois d’avance. 
+
+
+
+ATTENTION : 
+L’entrée des bouches de KOTOR se situe à la limite des TTW Croates et Monténégrines.
+
+Juillet 2021 : Lors d’une mise à l’eau pour identifier une épave à l’entrée des bouches de KOTOR, le Pluton a dû effectuer une anticollision l’amenant à pénétrer les TTW Croates un court instant. Le Pluton a été contacté immédiatement par « Dubrovnik Radio » lui demandant de quitter les TTW Croates. Cette entrée dans les TTW a entrainé l’envoi d’une note diplomatique dans laquelle la Croatie rappelle l’obligation d’informer par voie diplomatique avec un préavis de 24h le transit inoffensif des bâtiments de guerre dans les eaux territoriales.
+
+La limite des TTW Croates est représentées par les tirets magentas avec la mention « sector B -surveillance sector » sur l’ENC HR3C0028.
+
+
+
+
+
+
+2.2. Caractéristiques particulières
+Les amers sont distincts et la côte sort très bien au radar, pas de confusion possible. Atterrissage sur feux sémaphore de la pointe d’Ostro, fort île Rondini, Tour Arxa, vigie Prevlaka. 
+Les « Bouches de Kotor »sont une succession de plusieurs baies : Topla, Teodo, Risano et Cattaro, qui communiquent entre elles par deux goulets : Kombur et Verige.
+Les amers dans le Golfe de Kotor sont nombreux et bien visibles ; ils sont pour la plupart d’entre eux conformes à la carte. Par contre, l’urbanisation des villes de Castelnuovo et de Tivat est bien plus développée que ne le laisse présager la carte.
+Compte tenu de la configuration du relief (montagneux) le vent est très irrégulier tant en force qu’en direction. Les effets locaux causés par les goulets, vallées et montagnes priment sur les conditions synoptiques.
+
+2.3. Mouillages extérieurs
+La configuration de la côte à l’extérieur des Bouches de Kotor, franche, haute et sans abris, n’offre quasiment aucune possibilité de mouillage. 
+L’intérieur des baies de Topla, Teodo, Risano et Cattaro, offrent en revanche d’excellents mouillages sur fonds de vase.
+- Juillet 2001 - CDT DUCUING - Les dangers dus à la présence de mines, signalés sur la carte 280 (pour mémoire, aux points 42°24,0 N - 018°33,0 E et 42°24,0 N - 018°31,0 E) n’ont pas été confirmés par le pilote.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu les derniers dimanches de mars et d’octobre.
+
+2.5. Veille radio
+Le Port et la station de pilotage "Zelenika pilot" veille en permanence le chenal VHF 16.
+ENTREE AU PORT
+3.1. Salut et honneurs
+Au nord du goulet de Vérige, la tradition veut qu’à l’entrée et à la sortie, les navires fassent le tour des deux îles de "Madonna de Scapello" et de "San Giorgo" par le nord, et saluent les deux chapelles, l’une catholique et l’autre orthodoxe, par trois coups de sifflet longs (10 s).
+Le port de KOTOR ne possède pas de batterie de salut.
+
+CMT Lyre Avril 2023 : 
+Il est désormais interdit de faire le tour des deux îles. Afin de pouvoir rendre les honneurs aux chapelles, il faut faire la demande en amont. La Lyre a pu le faire grâce au soutien du pilote qui a insisté auprès de son directeur. 
+
+3.2. Pilotage
+La station de pilotage est contactée sur VHF chenal 16. 
+Contrairement aux indications contenues dans les instructions nautiques et les radiosignaux, le pilote est pris à l’entrée de la baie de Topla après franchissement des bouches de Kotor.
+La pilotine est une vieille embarcation en bois à coque blanche avec un "P" noir peint sur l’avant du franc bord près de l’étrave.
+- Juillet 2001 - Le pilote est un professionnel d’expérience et parle l'anglais. Il a laissé le bâtiment chenaler à sa convenance et s’est contenté de donner quelques conseils à l’approche des passages délicats.
+-Octobre 2016 – le pilote à été récupéré en face de Herceg Novi, première baie en arrivant.
+Parfois le pilote s’est permis de modifier légèrement la route pour raccourcir le temps de transit.
+Taape Février 2018 :
+Pas de pilote. Présence d’un officier de liaison monténégrin qui a embarqué à l’entrée des Bouches.
+
+Lyre Avril 2023 :
+Le pilote a été récupéré à l’entrée des bouches de Kotor à une vitesse de 10 nœuds. Le pilote était professionnel et avait une grande expérience de la navigation dans cette zone. Il a été d’une aide précieuse pour obtenir l’autorisation de saluer les deux chapelles. Il a laissé le bâtiment chenaler selon sa convenance.
+
+3.3. Remorquage
+- Juillet 2001 - CDT DUCUING - La marine yougoslave a fait appareiller du port de Tivat un remorqueur de type militaire, mais qui n’a pas été utilisé (remorqueur d’ancienne génération, propulsion par hélice à tuyère, 245 ch).
+Il n’a pas été vu de remorqueur civil à Kotor.
+
+3.4. Conditions d'accostage
+Les manœuvres de port ne présentent pas de difficultés particulières. Toutefois, un effet venturi existe par vent synoptique de nord, lorsqu’il s’engouffre dans la baie de Kotor axée nord/sud (synoptique nord-est 15nd dans la baie de Kotor, synoptique nord 20nd à 25nd en rafales) 
+En outre, des remontées de fond au droit du quai peuvent rendre délicat l’accostage des bâtiments d’un tirant d’eau supérieur à 7 mètres.
+
+Taape Février 2018 :
+Quai en excellent état essentiellement utilisé par des paquebots. Hauteur de quai ~1,20m, défendu tous les ~20m par des défenses en très bon état.
+
+Lyre Avril 2023 :
+La Lyre s’est accostée sur le quai des paquebots. Ce dernier est très bien défendu. L’accostage était délicat du fait de l’espace restreint laisser par un paquebot situé sur l’avant. Par ailleurs il faut prendre en compte l’effet de site pouvant créer des vents décollant. 
+
+3.5. Amarrage
+Le port de Kotor ne possède qu’un seul quai capable d’accueillir des bâtiments de taille et du tirant d’eau d’un aviso. Ce quai est orienté au 132 et d’une longueur d’environ 500m.
+- Juillet 2001 - Le CDT DUCUING s’est amarré bâbord à quai à 200 m de la pointe nord. La quasi totalité du quai principal est ouverte au public. Seuls les 200 premiers mètres, (zone douanière) font l’objet d’un contrôle d’accès.
+Bien qu’aucun sondage n’ait été effectué (hormis sous la coque du bâtiment), il semble que les 400 premiers mètres de ce quai soient utilisables pour un bâtiments de la taille et du tirant d’eau d’un aviso.
+Taape Février 2018 :
+Présence de suffisamment de bollard de quai pour envisager tout type d’amarrage.
+
+3.6. Equipement des postes d'amarrage
+Le quai principal, d’une longueur de 500m est récent (reconstruit après le tremblement de terre de 1979 qui détruisit l’ancien quai) et bien entretenu. Les bollards sont numérotés et espacés de 20 mètres. 
+Le quai est bien défendu. Des défenses sont disposées tous les 5 mètres. Elles sont constituées de poutres creuses en polymère de section trapézoïdale, d’une longueur de 1 mètre et placées en position horizontale.
+Le niveau du quai se situe à environ 1,5 mètres de la surface de l’eau. Tous les 120 mètres environ, quelques marches d’escalier prolongées par une échelle métallique permettent l’accès à la mer.
+
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Juillet 2001 - Le capitaine du port est M. DRACULOVIC
+ : 381 82 325 581 - Fax.  381 82 325 578
+
+4.2. Circulation du personnel
+- Juillet 2001 - CDT DUCUING - pas de restriction en matière de déplacement individuel et collectif, mais le personnel en quartier libre doit détenir sa carte d’identité ainsi qu’une attestation signée du commandant, précisant le nom du bâtiment et les dates d’escale.
+Avant accostage, une liste de l’ensemble du personnel (nom, prénom et date de naissance) avait été demandée mais n’a pas été exploitée.
+
+Lyre Avril 2023 : 
+Une liste des lieux dans lequel le personnel souhait découché a dû être transmise à l’attaché de défense. De la même manière, les déplacements du personnel en dehors de Kotor ou Tivat devaient être connus de l’AD. 
+
+4.3. Horaire des permissionnaires
+- Juillet 2001 - A la convenance du bord.
+
+4.4. Tenue des permissionnaires
+- Juillet 2001 - Tenue civile pour tous les permissionnaires. La tenue militaire a également été autorisée.
+
+4.5. Patrouilles - Lieux interdits
+- Juillet 2001 - Pas de patrouille constituée. Aucune consigne particulière n'a été adressée par les autorités locales concernant les lieux à éviter.
+
+4.6. Consignes locales
+La réglementation locale interdit de photographier certains édifices et installations. Des panneaux les signalent : appareil photo barré de rouge sur fond blanc et inscrit dans un cercle rouge.
+
+4.7. Incendie
+La caserne des pompiers se situe à environ 500m de la ville sur la route menant à Tivat et Budva..
+
+4.8. Douane – Police
+Douane : poste mobile situé sur le quai principal (locaux de type ALGECO).
+Police -  : 92.
+Police locale -  : 362 1012.
+
+4.9. Autorisations diverses
+Plongée :      
+- Juillet 2001 - Les plongées sous coque ont été autorisées après accord du commandant du port obtenu par l’officier de liaison d’état major de l’armée yougoslave. L'eau est moyennement trouble et offre des conditions de visibilité acceptables pour les plongeurs.
+Des plongées sous coque ont eu lieu chaque jour, les plongeurs du bord étant accompagnés de plongeurs de l’armée yougoslave.
+- Avril 2008 : PLUTON. Une plongée en coopération avec les plongeurs de l’armée de terre a été organisée. La visibilité dans les bouches de Kotor est médiocre.  
+-Octobre 2016 : une plongée en coopération avec les monténégrins a été effectuée chaque jour.  
+RELATIONS EXTERIEURES
+
+5.1. Représentations françaises
+a) Diplomatique et consulaire.
+Avril 2008 : Ambassadeur de France : M. Garancher
+Premier secrétaire, conseiller de coopération et d'action culturelle au Monténégro :
+M. de Marin de Carranrais
+(382) 081 655 348
+Atinska 35, 81000 Podgorica
+Ambassade de France en Serbie :
+Ulica Pariska 11, 11000 BELGRADE
+ (00 381) 11 302 35 00 (depuis la France) - Fax : 11 302 35 10
+
+b) Militaire.
+Attaché de défense : Lieutenant-colonel (terre)  :)
+Adjoint à l'attaché de défense : major (terre).
+Mission militaire près l'ambassade de France à Belgrade (Serbie) 
+ : (00 381) 11 63 53 84 (portable) - Portable : 63 325 611.
+Fax : 381 11 63 64 17.
+
+5.2. Autorités locales
+Civiles (Juillet 2001) :
+- M. Nikola KONJEVIC, maire DPS (coalition au pouvoir à Podgorica) de Kotor.
+- M. DRAKULOVIC, capitaine du port de Kotor.
+Militaires (juillet 2001) :
+- V.A. Radomir GRUJIC, commandant la marine de guerre yougoslave.
+- C.V. Dorde PRAZIC, représentant de la marine yougoslave.
+- C.V. Jovan GRBAVAC, commandant la flotte.
+- Juillet 2001 - Le capitaine de la marine marchande M. Vjeco RADIMIR s’est présenté à bord et a invité le commandant à visiter le musée de sa famille a Dobrota. A cette occasion, il a évoqué l’histoire de son ancêtre qui défendit, jadis, les couleurs de la France lors d’un combat naval contre les Anglais.
+Kapt. Vjeko RADIMIR
+Dobrota 126 - 85 330 Kotor
+ : 82 162 63
+Civiles (avril 2008) :
+- M. Catovic, maire de Kotor.
+- M. Radovic, directeur général du port ;
+- M. Drakulovic, chef de la sécurité des bouches de Kotor ;
+- M. Mihailovic, directeur du centre régional de déminage.
+Militaires (avril 2008) :
+- CV Bulatovic, CEM de la marine monténégrine ;
+- CV Zeljko Hercegovac, adjoint au adjoint au chef d’état-major de la marine de la marine ;
+- CV Dragoslav Pumpalovic, chef du J-5 (développement) de l’EMA  ;
+- CF Grujo GRADINAC, chef du bureau opérations de la base navale de Bar ;
+- LV Vladimir TODOROVIC, officier de liaison ;
+- Gal de brigade Rade KLISARIC, AD Slovène.
+.
+
+5.3. Visites
+Juillet 2001 - CDT DUCUING : Le commandant a rendu une visite officielle, accompagné par l'A.D. et les deux officiers de liaison yougoslaves (E.M.G.et marine de guerre), aux personnalités suivantes, réunies pour l'occasion à la mairie de Kotor : 
+- M. Nikola KONJEVIC, maire de Kotor.
+- C.V. Dorde PRAZIC, représentant de la marine yougoslave.
+- M. DRAKULOVIC, capitaine du port de Kotor.
+Ces trois personnalités se sont ensuite rendues individuellement à bord pour une visite retour.
+A l'issue de ces visites, un déjeuner officiel a réuni à bord l'ensemble des participants.
+Avril 2008 – PLT : visite de courtoisie du commandant aux autorités de la ville avec M. Garancher, ambassadeur de France à Podgorica, le colonel Hart, attaché de défense à Belgrade ; autorités rencontrées : Mme Catovic, maire de Kotor, plusieurs adjoints et le directeur général du port, M. Ljubo Radovic ; 
+- un déjeuner officiel offert par M. Garancher, ambassadeur de France, et Mme Garancher, avec comme invités monténégrins : Mme Catovic, maire de la ville de Kotor, le capitaine de vaisseau Bulatovic, chef d'état-major de la marine, M. Ljubo Radovic, directeur général du port, M. Niko Drakulovic, chef de la sécurité des bouches de Kotor (marine marchande), M. Vesko Mihailovic, directeur du centre régional de déminage, et, pour les invités français, l’AD de Belgrade, le colonel Hart, le 1er conseiller d’ambassade, M. de Marin de Carranrais, le commandant et le commandant en second.
+- Octobre 2016 : le CMT Lyre a organisé un cocktail à bord en présence de plusieurs autorités locales.
+Une visite de la ville de Kotor a été organisée par la mairie au profit de l’équipage.
+Un marin de la Lyre a été invité pendant deux jours à naviguer avec un patrouilleur monténégrin basé au port de Bar.
+Taape Février 2018 :
+Visite officielle au maire de Kotor et repas officielle à bord avec ambassadeur de France au Monténégro et chef de la composante maritime de l’armée monténégrine.
+
+Lyre Avril 2023 : 
+Le bord a accueilli lors d’un déjeuner officiel l’ambassadeur de France, le secrétaire d’état à la défense ainsi que le chef d’état-major de la marine monténégrine. 
+
+5.4. Presse et information
+Juillet 2001 - CDT DUCUING - A été annoncée dans la presse locale, mais n'a semble-t-il donné lieu à aucun compte rendu. Les visites officielles et le cocktail ont cependant été "couverts" par la presse audiovisuelle militaire ; le commandant a également été interviewé pour le magazine BOJCA des forces armées yougoslaves.
+Avril 2008 – PLT : deux articles ont paru dans la presse écrite nationale (« Dan » et  « Pobjeda ») à l’issue de la visite à l’issue de l’accostage par un groupe de presse monténégrin. 
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie en vigueur au Monténégro est l’euro.
+Un bureau de change existe à la Jugobank (prés de la place d’armes),  : 082 32 53 10.
+Les cartes de crédit sont en général bien acceptées. 
+Avril 2008 : PLUTON. Plusieurs distributeurs sont disponibles dans le centre de la veille ville. Cependant un marin aurait pu être victime d’une escroquerie sans la vigilance de son banquier. Alors qu’il avait effectué un retrait dans un guichet du centre ville, plusieurs achats ont été réalisés avec ses coordonnées bancaires. Sans l’opposition mise en place en France, le montant du préjudice aurait pu s’élever à 3500 euros.
+
+6.2. Postes – Courrier
+Adresse poste centrale : la poste (Posta Kotor -  : 85 330) se situe sur la place d’armes, à proximité de la porte maritime (porte ouest). Il est nécessaire de se rendre à la poste centrale pour toute expédition de courrier.
+
+6.3. Téléphone
+Pour téléphoner en France, il suffit de se rendre à la poste où se trouvent des téléphones en accès libre. Le paiement s’effectue au guichet à la fin de la communication.
+Pour appeler la France : 0033+ numéro du correspondant. 
+
+6.4. Transports locaux
+Transports en commun :
+Une compagnie de bus permet de se rendre vers les autres villes du Monténégro : Tivat, Budva, Bar… 
+La station de bus (Autobuska Stanica Kotor) se trouve sur la route qui mène à Budva, après la caserne de pompiers.
+Il existe une autre compagnie de bus : Montenegro express. L’agence se situe à l’entrée de la place d’armes,  : 325 627. Cette compagnie est aussi utilisée par les agences de voyages (ex : AVIO BOKA) qui organisent des excursions pour les touristes.
+Taxis :
+Les stations de taxi se trouvent soit au niveau de la gare routière, soit sur le quai principal du port, à côté des douanes.
+Location de voitures :
+Les forfaits location de 3 à 4 jours sont financièrement plus intéressants.
+Société AVIO BOKA
+ : 082 325 189 - E-mail : avioboka@cg.yu 
+Société MERIDIAN
+ : 381 82 111 88  - Fax : 381 82 112 26 - E-mail :travel@cg.yu
+Attention aux limitations de vitesse. Forte présence policière le long des routes et nombreux 
+Communications intérieures :
+- Maritimes : gare maritime -  : 323 75 80 
+- Aériennes : aéroport à TIVAT (12 km de KOTOR).
+- Routières : Gare routière à la sortie de Kotor, sur la route conduisant à Budva -  : 349 72 22.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Les possibilités de ravitaillement en combustible à partir du port de Kotor semblent très limitées, voire inexistantes.
+
+Lyre Avril 2023 : Il était impossible d’être ravitaillé en carburant à Kotor. 
+
+7.2. Eau
+Le quai comporte des bouches à eau douce équipées de compteurs. Toutefois, l’eau délivrée est de type "industrielle" et considérée comme non potable malgré le traitement subit en sortie des désalinisateurs. Elle se caractérise par une forte salinité (très supérieure à 300mg/litre). La pression de délivrance est de l’ordre de 3 à 4 bars, le débit est d’environ 5m3/h . Les raccords utilisés sont de type OTAN.
+Il est possible de ravitailler en eau potable par camions citernes, mais à des prix 2 à 3 fois supérieurs à ceux couramment pratiqués.
+Juillet 2001 - Le plein en eau industrielle est effectué tous les matins par le prestataire de service. Une attestation de service est rédigée lors de chaque ravitaillement.
+Avril 2008 : PLT. Branchement et ravitaillement en eau douce sur le quai
+
+7.3. Electricité
+Pas de bornes de raccordement en 440 V sur le quai. L’alimentation en 220 V reste toutefois possible.
+Avril 2008 : PLT. Pas de branchement électrique sur le quai.
+Octobre 2016 : LYR. Pas de branchement électrique sur le quai.
+Taape Février 2018
+Branchement électrique (380V – 50HZ – 125A) sur une prise du port de plaisance. Bâtiment positionné à quai en conséquence. 
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+D’une manière générale, rien ne semble prévu pour assurer un approvisionnement de denrées en grandes quantités (approvisionnement au coup par coup par l’intermédiaire des petits marchés locaux, quantités limitées, aucun catalogue ni tarif, produits livrés non emballés…)
+- Juillet 2001 - Un shipchandler, MBALIC SHIPPING AGENCY, désigné par les autorités yougoslaves, s’est chargé, avec l’aide de l’officier de liaison, de coordonner l’ensemble des prestataires de services (pilotage, lamaneurs, téléphone, eau technique, enlèvement des déchets). Le pain et l’eau de boisson (bouteilles), ont été fournis par la société RAKITE, adressée directement par la société MBALIC.
+- Avril 2008 – Le shipchandler était M. Toni Markovic (BOKA-ADRIATIC, ADRIATIC AGENT  BIJELA).
+
+7.5. Fournitures diverses
+Pas d’information.
+
+La vidange des eaux usées n’a pas été possible car l’entreprise ne disposait pas des bons raccords permettant de joindre le circuit des eaux usées du bord. 
+
+REPARATIONS
+Peu de possibilités sur Kotor. Il existe un arsenal militaire à Tivat, dont les compétences et les possibilités en matière d’intervention ne sont pas connues.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Dans l’ensemble, la situation sanitaire semble être relativement satisfaisante. Toutefois la consommation de l’eau courante comme eau de boisson est déconseillée. Consommer de préférence des eaux minérales.
+Il n’existe pas de station d’épuration, les eaux usées se déversent directement dans la baie.
+Il semble exister des problèmes sanitaires liés à la sexualité (MST, SIDA), à mettre éventuellement en parallèle avec une forte affluence touristique venant des pays de l’Est.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Deux pharmacies (Apoteka) sont situées en centre ville. L’une à proximité de la cathédrale Saint Tryphon et l’autre dans une rue adjacente à l’église Saint Nicolas. Elles sont ouvertes de 07H30 à 22H00.
+
+9.4. Hôpitaux et formalités d'admission
+Il existe un hôpital civil à proximité du port (500m environ). Pour toute visite ou admission, il est toutefois nécessaire de passer par les voies officielles (officiers de liaison). 
+Un caisson multiplace se situerait au Submarine Medical Institute à l'hôpital de Meljine près de Herceg Novi. Ce caisson type 'Dreger' comporterait deux sections et fonctionnerait jusqu'à 11 bars (100 m). 
+
+9.5. Drogue
+Pas de problème notoire de consommation de drogues au sein de la population locale. Néanmoins, de sources informelles, Kotor serait l’une des plaques tournantes pour le trafic de stupéfiants dans la région.
+
+DISTRACTIONS
+
+10.1. Sport
+Aucune infrastructure sportive importante à Kotor. Toutefois, les amateurs de jogging peuvent faire le tour des baies de Kotor et de Risan par la route du bord de mer.
+- Juillet 2001 - Des rencontres sportives de football et de volley-ball ont été organisées par les autorités militaires yougoslaves. Les rencontres ont eu lieu dans la base navale de Tivat.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Visite de la ville
+La vieille ville de Kotor est une ancienne cité médiévale fortifiée. En parcourant les rues de Kotor, on peut voir :
+- les remparts dont la construction s’est étendue du 9ième au 19ième siècle,
+- les 3 portes qui permettent d’accéder dans la ville : la porte principale date du 16ième siècle,
+- la tour de l’horloge (16ième siècle) qui se situe au niveau de la place d’armes
+- la cathédrale Saint Tryphon datant du 12ième siècle
+- l’église serbe Saint Lucas, construite au 12ième siècle
+- l’église serbe Saint Nicolas, beaucoup plus récente puisque construite au 20ième siècle
+- la mairie (prés de la cathédrale Saint Tryphon) qui auparavant était une ancienne prison utilisée par la suite comme caserne par l’armée.
+En empruntant le chemin qui mène à la forteresse Saint Jean, on peut bénéficier d’un admirable panorama sur Kotor et sur tout le fjord. Ce sentier suit les anciennes fortifications de la ville et on peut se rendre compte de l’important effort de construction et de fortification fait par les habitants durant les siècles passés. Une petite chapelle se situe sur ce chemin parfois abrupt (attention, ce sentier est infesté de serpents).
+Le musée de la marine se trouve en plein centre de Kotor. Il ouvre de 8H00 à 13H00 et de 18H00 à 23H00.
+Excursions :
+CDT DUCUING 2001
+Trois excursions ont été proposées aux membres de l’équipage par l’intermédiaire de 2 sociétés.
+Société MERIDIAN, située dans la première ruelle à droite lorsqu’on arrive sur la place d’armes (il existe aussi une agence MERIDIAN à Budva)
+ : 11 188 - e-mail :travel@cg.yu
+Cette société a proposé une excursion en minibus de 8 places (départ à 08H00, retour à 18H00) encadrée par un traducteur parlant français. L’excursion comprenait un tour dans les montagnes afin d’admirer le panorama des bouches de Kotor, une visite de Cetinje et du musée de la royauté du Monténégro (à conseiller), visite d’un monastère orthodoxe, dégustation de liqueurs locales, repas de qualité à Stefi Stefan, visite de l’île-citadelle de Stefi Stefan et visite de Budva (vieille ville et plages).
+Société AVIO BOKA, située au fond de la place d’armes à gauche en arrivant
+ : 082 325 189 - e-mail : avioboka@cg.yu) :
+L’excursion proposée (départ à 14H00, retour vers minuit) s’est faite par minibus et le groupe disposait d’un guide parlant français. Le tour comprenait une ballade dans les montagnes avoisinantes de Kotor afin d’admirer le paysage, une halte dans un village pour déguster des boissons artisanales, une visite de Cetinje, arrêt sur la route pour admirer la côte (Stefi Stefan, Budva…), visite de Budva,, repas chez l’habitant dans les montagnes prés de Tivat (le repas en terrasse comprenait une dégustation de grappa, jambon de pays et autres spécialités régionales, le tout dans une ambiance chaleureuse et avec une magnifique vue sur les bouches de Kotor).
+Le prix de l’excursion était de 60 DM par personne.
+Le bord a aussi fait appel à cette même société AVIO BOKA afin d’organiser une visite des bouches de Kotor par bateau. 
+L’excursion a duré 5 heures, avec une halte d’une heure à Tivat. Le capitaine du navire a parfois laissé la conduite du navire ainsi que les manœuvres de port aux participants.
+Cette promenade a permis une approche maritime des divers recoins des bouches de Kotor : 
+départ du quai principal de Kotor à 08H00, navigation jusqu’à Perast, passage entre les deux îles au large de Perast, puis en direction du port de commerce, passage derrière l’île abritant l’ancien club Méditerranée situé en face de Tivat, arrêt à Tivat, retour à Kotor vers 13H00 en passant devant le port militaire de Tivat.
+Le prix était de 300 DM pour la location du bateau (il peut contenir 10 personnes).
+- Conditions d'organisation :
+Un représentant de la société AVIO BOKA se trouvait sur le quai à l’arrivée du DUCUING. Il a donc été possible de discuter directement avec lui au sujet des excursions.
+La société MERIDIAN a été conseillée par les autorités locales (shipchandler en particulier).
+Budva
+Station balnéaire située à 22 km de Kotor, Budva est l’un des hauts lieux de distraction de la jeunesse monténégrine durant la saison estivale. Nombreux bars et boîtes de nuit en plain air, fêtes foraines … (fermeture à 2 heures du matin).
+Avril 2008 : PLUTON. Mme Natasa SPIRIC de la société LUMINALIS a organisé sur demande de l’ambassade une excursion dans l’arrière-pays monténégrin. Le guide était parfaitement francophone. 
+La marine du Monténégro a montée pour une dizaine de marins du bord une visite du fjord sur l’une de leurs vedettes.
+
+10.4. Spectacles
+La ville de Kotor est assez animée le soir en période estivale.
+
+10.5. Hôtels Restaurants
+Les bars, hôtels et restaurants se situent majoritairement en centre ville.
+Hôtels
+- hôtel VARDAR (sur la place d’armes)
+- hôtel MARIJA (dans une rue adjacente à l’église Saint Nicolas)
+Restaurants
+- Pizzeria Sara : prix raisonnable, les pizzas et desserts sont acceptables
+- Café pizzeria Briv (dans une ruelle perpendiculaire au bureau de poste)
+- Pizzeria Gulozeca (au niveau du Centar za Kultura)
+- Pizzeria Forza
+- Pizzeria Kantun
+- Le Bastion (ouvert de 11H00 à minuit) : restaurant de poisson de qualité.
+Bars
+- Le rendez-vous
+- Le scorpio (à proximité de l’église Saint Lucas)
+- Café bar Perper (à côté de l’église Saint Tryphon)
+- Café bar de l’hôtel Vardar
+- Café bar San Giovanni (sur la place d’armes, quasiment en face de la poste)
+- Trésor café bar
+- Malibu bar : situé en dehors de la ville, à environ 500 mètres du quai principal, il semble être un des lieux incontournables pour les noctambules de Kotor.
+- Lugano bar : situé en dehors de la ville, au delà du Malibu bar (bar/boîte en plein air, fermant à 3 heures du matin).
+
+10.6. Cérémonies et fêtes locales
+Juillet - Festival des enfants ; manifestations et spectacles présentés par des troupes d’enfants à majorité monténégrins, mais aussi serbes, croates, slovènes, et bosniaques
+Août - Carnaval de Kotor
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - horaires
+- Messe à l’église catholique Ste Claire (franciscains) à 19 heures tous les jours.
+- Eglise orthodoxe Saint Nicolas : ouverte de 08H00 à 13H00 et de 17H00 à 19H00.
+b) Cimetière français
+Néant.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

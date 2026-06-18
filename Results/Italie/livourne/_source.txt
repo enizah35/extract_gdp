@@ -1,0 +1,1129 @@
+### SOURCE: guide du port Livourne.doc
+
+Guide particulier du port de Livourne
+(Italie)
+
+Date de création : 1989   
+                                            
+Dernière correction :                                    
+Août 2021
+                                                                        
+Derniers bâtiments ayant fait escale dans ce port :
+ORAGE :				Novembre 2004
+SABRE :				Janvier 2005
+GREBE :				Mars 2005
+DUQUESNE :				Mars 2005
+ARAGO :				Août 2005
+CDT BOUAN :				Décembre 2005
+VERSEAU :				Mars 2006
+GREBE :				Décembre 2006     
+GEAOM :				Avril 2007     
+GREBE :				Mars 2008
+CAPRICORNE :				Mars 2008
+SOMME :				Juin 2008    
+LYRE : 					Juin 2010
+PLUTON :  				Novembre 2010
+CDT DUCUING :			Mars 2011
+ARAGO :				Mars 2011
+ETOILE :				Juillet 2011
+BISON :					Octobre 2011        
+BEAUTEMPS-BEAUPRE :		Août 2021
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+LIVOURNE, 160 000 habitants, est le chef-lieu de la TOSCANE. La ville est située au sud de l'embouchure de l'ARNO. Elle est le siège d'un évêché et de l'Académie Navale Italienne, fondée en 1881.
+LIVOURNE est une ville industrielle et commerçante dont l'activité la plus importante est celle du port de commerce et des chantiers navals.
+Les origines de la ville sont incertaines ; le nom de son bourg primitif serait dû à l'installation, au début du Moyen Age, d'une tribu de "Liburni" et à de fréquentes escales que les navires liburnes y faisaient. Le "Cestrum Liburni" fut cédée à PISE en 1103.
+Il succéda au port de PISE, anciennement étrusque, puis romain. En 1392 PISE l'entoure de muraille, mais par la paix de Lucques, il fut cédé en 1402 à GENES, qui en 1421 le céda, à son tour, à FLORENCE pour la somme de cent mille florins or.
+LIVOURNE fut transformé en arsenal fortifié en 1518 par Jules de Médicis puis Côme 1er de Médicis. Les Médicis abandonnèrent l'ancien centre médiéval et fondèrent en 1577, une nouvelle ville : la cité idéale, orientée plus vers l'Est et le Sud que la précédente, suivant le plan pentagonal de BUONTALENTI.
+En 1593, la promulgation de la constitution livournaise qui accordait liberté de résidence et pleins droits aux émigrés fut à l'origine de la prospérité de cette ville pendant tout le XVIIème siècle. Napoléon en fit le chef lieu du département de la Méditerranée.
+Le port est en constante expansion et son intérêt actuel vient du gros développement des porte-conteneurs.
+Une raffinerie de pétrole et des chantiers navals complètent l'activité du port. L'infrastructure du port limite l'accès aux bâtiments d'un tonnage inférieur à 100 000 tonnes.
+Une forme de radoub neuve permet le carénage des navires de commerce.
+Le port de LIVOURNE assure par "Ferries" de nombreuses liaisons avec les îles dont la Corse.
+L’intérêt de cette escale réside essentiellement dans la proximité des villes de Pise (21 km), Lucques (40 km), et Florence (110 km par la route, 1h 15 en train).
+A Livourne même, les artères commerçantes sont Via Grande, Via Cairoli et Via Ricaroli, toutes  situées au centre ville.
+Au Nord de Livourne, Viareggio est une station balnéaire agréable. Enfin, il faut citer la visite à Santa Maria di Montenero, promontoire qui domine la ville de Livourne au sud.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D31,
+- livre des feux LB ;
+- cartes SHOM n°7229 (de Nice à Piombino), 6963 (de San Rossore au canal de Piombino) et 7516 (abords et port de Livourne).
+
+2.2. Caractéristiques particulières
+Amers remarquables :
+- La cardinale sud Secche della Meloria et la Torre della Meloria permettent un atterrissage sûr
+- L'Ile de Gorgone permet un recalage précis pour une bonne présentation devant le port.
+- Le gratte-ciel (2100 m dans l'Est du phare de la digue Della Vegliana).
+- Torre del Boccale (43°28.5N - 010°19.4E).
+- Campanile de Ardenza (43°30.9N - 010°19.4E).
+- Phare principal molo di Difesa
+- Clocher église san fernando et coupole des dominicains.
+Deux alignements :
+- Celui de chenal sud (réf. I.N.).
+- Le phare d'atterrissage par le feu sud de la digue curviligne ouvert à droite.
+ Courant :
+du Nord, assez fort (estimé à 2 nœuds).
+Depuis l'accident du Ferry "MOBY Prince" en avril 1991, la sortie du port est réglementée :
+- les bâtiments sortant doivent venir au cap 238 sur 3,5 Nq après avoir franchi les passes afin d'éviter les mouillages ;
+- les bâtiments entrant doivent laisser le passage aux sortants.
+Deux chenaux d'accès : un au Nord, un au Sud qui seul est accessible aux bâtiments de tirant d'eau importants (20 à 30 pieds).
+
+2.3. Mouillages extérieurs
+- LIVOURNE est située dans la région où sévit le LIBECCIO, vent violent du SW survenant brusquement.
+- Il n'y a pas de mouillage abrité.
+- Un mouillage en attente du pilote ou d'un poste à quai est autorisé au Nord du parallèle du feu de la digue della Vegliaia.
+- Au Sud le mouillage est interdit (câbles sous-marins).
+- Par mauvaise visibilité ce mouillage peut créer une situation radar confuse. (Accident "MOBY PRINCE" 1991).
+
+2.4. Heure en service
+Le changement d'heure en Italie à lieu en même temps qu'en France (fuseaux A et B).
+.
+2.5. Veille radio
+LIVORNO RADIO peut être contacté conformément au RSX 93.2
+Certaines fréquences radio demandées pour le N/T ont été refusées.
+Une heure avant l’arrivée, appeler “ PORT CONTROL ” et LIVORNO PILOT ”.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut, quand il est effectué, est rendu depuis la batterie de l'Académie Navale.
+
+3.2. Pilotage
+Le pilotage est obligatoire pour les bâtiments de guerre. Par mauvais temps d'Ouest, le pilote embarque à l'intérieur des passes.
+GEAOM – avril 2007 : Embarquement du pilote devant la passe sud au point signalé sur la carte.
+Mars 2008 – GREBE : Le pilote, compétent et bien investit dans la manœuvre, a embarqué à l’heure prévue au point indiqué sur la carte pour la passe sud.
+
+Novembre 2010 – PLUTON : Apres avoir fait attendre le Pluton pendant une heure à l’extérieur des passes le temps que trois commerces sortent, le pilote a fait franchir les passes au Pluton alors qu’un quatrième vraquier était en sortie, obligeant le Pluton à serrer le commerce : distance de passage entre les deux bâtiments : 30m.
+Véritable caricature de l’italien typique parlant fort et donnant autant de la voix que des moulinets de bras, le pilote n’a fait que gêner les NAVRES et la manœuvre par ses conseils stériles et bruyants.
+L’appareillage s’est déroulé, après accord des autorités sans pilote (et de nuit). RAS
+
+Août 2021 – BEAUTEMPS-BEAUPRE : Embarquement du pilote à l’heure et au point prévu, celui-ci n’a pas communiqué au bord les raisons de l’attente qui s’est imposée avec l’appareillage d’un tanker. Il s’est montré très directif en donnant les ordres de cap et de vitesse sans consulter le commandant. Prise d’un pilote différent pour l’appareillage, RAS.
+
+3.3. Remorquage
+Le port de Livourne dispose de 11 remorqueurs (9 de 2000 CV, 2 de 1000 CV) équipés d’une hélice à pales orientables et d’un safran.
+Mars 2008 – GREBE : Le remorqueur, trop puissant pour le PSP, ne fut pas utilisé pour l’accostage.
+Pour l’appareillage, il fut utile pour servir d’appui et pour l’évitage dans porto Mediceo.
+
+3.4. Conditions d'accostage
+Le port fournit de petites embarcations très entraînées pour le passage des aussières à quai.
+Une équipe de quai est fournie par la Marine.
+
+Mai 2002 - Ouragan - A accosté cul à quai à Andana degli Anelli poste 65. La manœuvre a consisté à rentrer le nez au SE dans le porto Mediceo en longeant les quais flottants du port de plaisance. L'ancre bâbord a été mouillée dans le prolongement du molo Elba et déviré à la demande pendant que le remorqueur arrière présentait l'arrière dans le créneau et que celui de l'avant nous décalait vers la droite afin de mouiller l'ancre tribord. Cette dernière a été mouillée dans le prolongement du San Giorgio amarré au molo Capiteneria. Les remorqueurs ont aidé à rapprocher l'arrière afin de permettre de passer les amarres.En position finale, porte ouverte sur pantoires, 5 maillons à l'écubier sur chaque ligne de mouillage.Il a fallu reprendre un demi maillon sur tribord lorsque le vent a soufflé de NW.
+Avril 2007 - La « Jeanne d’Arc » a accosté bâbord à quai à Calata Sgarallino (poste 61/62). Deux remorqueurs type VS ont été pris  en flèche à l’avant et à l’arrière avant franchissement du pertuis d’accès au Porto Médicéo. Pour l’appareillage, le même attelage a été pris pour faire culer le bâtiment dans le pertuis et l’éviter dans l’avant port.
+Avril 2007 - Le Georges Leygues a accosté bâbord à quai au poste 75.
+Mars 2008 – GREBE : Le Grèbe a mouillé l’ancre Bâbord à l’approche du quai Andana Degli Anelli pour l’accostage sur tribord. Cette idée de manœuvre a été profitable pour l’appareillage afin d’écarter l’avant et pouvoir s’éviter confortablement sur un plan d’eau rendu restreint par la présence de bâtiments accostés aux moles nord et sud de la darse.
+Novembre 2010 – PLUTON : Le Pluton s’est accosté Td à quai à l’extrémité W du quai molo de la capitaneria coté Sud. Malgré des conditions de vent difficile (30 Nd au point de prise de pilote – 27 Nd dans l’avant port – 22 Nd au niveau du quai), le Pluton a pu s’accoster sans utiliser les remorqueurs (par ailleurs surdimensionnés pour un bâtiment tel que le Pluton) en étant complètement déventé en final par un ferry accosté au Nord du quai. Equipe de quai présente et réactive et quai parfaitement défendu. 
+Août 2021 – BEAUTEMPS-BEAUPRE : Le Beautemps-Beaupré s’est accosté BD au quai molo de la capiteneria. L’emplacement est favorable pour l’appareillage mais exposé à la sortie du port de plaisance. Les protections demandées ont été mises en place au moment de l’accostage, et un vigile d’une société privée était présent toute l’escale pour filtrer l’accès au bâtiment. 
+3.5. Amarrage
+Le mauvais temps d'Ouest à sud-ouest engendre une très faible houle dans le port Médicis, le ressac est peu sensible le long du môle W. La houle est plus forte au quai de la gare maritime de l'autre côté..
+Mars 2008 – GREBE : Le Pilote a indiqué de laisser de la place sur l’avant du quai, pour l’accostage de remorqueurs. La bâtiment était donc amarré approximativement au milieu du quai Andana Degli Anelli.
+
+3.6. Equipement des postes d'amarrage
+- Le quai calata Punto Franco est correctement défendu et dispose de bollards. L’extrémité sud
+   ouest ne possède pas de défense.
+- Le môle de la capitainerie est neuf et très bien défendu. Bollards tous les 20m..
+- Quai Andana degli anelli babord dépourvu de toute protection En revanche, il est bien desservi en 
+  bollards disposés tous les 20métres.
+-  Moles Elba et Capiteneria, très bien défendus par des défenses bélier d'un m2 environ..
+Des défenses type PRONAL peuvent être demandées aux autorités portuaires. Il est fortement conseillé de les demander pour les quais Sgarallino et Andana Degli Anelli qui sont très mal défendus et qui présentent des irrégularités sur les parois verticales en raison de leur ancienneté. De plus, le ressac peut être sensible sur ces quais, par vents d’Ouest.
+Avril 2007 - Jeanne d’Arc - Le Calata Sgarallino est un quai plein en pierre défendu par de petites défenses cylindriques (1 mètre de diamètre) enfilées sur des chaînes. Une avancée en béton sur pilotis pour porte arrière de roulier (non portée sur la carte mais visible sur photo satellite), construite dans la partie est du quai, réduit la longueur utilisable de celui-ci à environ 220 mètres. Huit bollards régulièrement espacés (environ 25 mètres) fournissent des points d’amarrage suffisants. 
+Compte tenu des devers de coque du bâtiments, la fourniture par le port de défenses type Yokohama de 2 mètres de diamètre, demandés par la lettre d’escale, était nécessaire.  
+Les coupées fournies par le port étaient vieilles (en bois) mais dans un état correct.
+Mars 2008 - GREBE : Le quai Andana degli Anelli était dépourvu de défenses.
+Août 2021 – BEAUTEMPS-BEAUPRE : quai bien défendu par défenses tampons.
+3.7. Escales de SNA
+Un SNA pourrait faire escale à Livourne, avec un bâtiment d’accompagnement (fourniture d’énergie électrique).
+3.8. Escales de TCD/BPC
+Pas d’information
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La capitainerie du port est commandée par le Major Général du port. Son appellation officielle est "Commandante compamare Livorno". La capitainerie du port se trouve à l'extrémité Nord du quai Andrana Degli Pinelli.
+N° tél. Capitainerie : 897190.
+
+4.2. Circulation du personnel
+Aucune restriction n'est imposée à la circulation du personnel.
+
+4.3. Horaire des permissionnaires
+Les horaires des permissionnaires français sont à la diligence du commandant.
+
+4.4. Tenue des permissionnaires
+La Marine italienne conserve la tenue d'hiver jusqu'à la fête nationale du 2 juin. La coiffe blanche est portée toute l'année.
+La tenue d’hiver est portée début octobre
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+Avril 2007- GEAOM - Permissionnaires en civil : Importante présence policière en ville. Cette dernière a témoigné d’un zèle marqué dans le contrôle d’identité des permissionnaires en tout lieu et à toute heure suite a un incident survenu le premier soir de l’escale. Les permissionnaires montrant des signes d’alcoolémie sont systématiquement conduit au commissariat de police.
+Août 2021 : Permissionnaires en civil : Escale sous mesures anti-COVID. Présence policière modérée, présence militaire autour des lieux touristiques. Peu de contrôles d’identité. Contrôles des pass sanitaires fréquents et conformes aux consignes européennes.
+
+4.5. Patrouilles - Lieux interdits
+- Pas de quartier de la ville particulièrement déconseillé.
+- Pour les petits bâtiments, une patrouille semble inutile.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+La réaction la plus rapide est obtenue par le n° 113 par lequel on obtient une sorte de "Police Secours" utilisable pour toute urgence incendie, blessé, etc...
+
+4.8. Douane – Police
+DOUANE : le poste de douane de l'entrée du port est armé en permanence (trafic commercial constant).
+POLICE : police-secours obtenu par le N° d’urgence 113.
+Prévenir le consul le plus tôt possible dès qu'il y a intervention de la police.
+GENDARMERIE : N° de téléphone : 112
+
+4.9. Autorisations diverses
+Plongée : téléphoner à la capitainerie du port (n° militaire : 23 80 29) et prévenir via VHF (12, 13 ou 16) des débuts et fin de plongée. 
+Août 2021 : Beautemps-Beaupré : autorisations longues à obtenir.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Le Consul honoraire de LIVOURNE, Mme FERNANDEZ-AFFRICANO Elena (fille de M. Enrico FERNANDEZ-AFFRICANO homme d’affaires : huile d’olive entre autres, parlant français, dirige d'une manière particulièrement efficace l'Agence Consulaire de FRANCE à LIVOURNE).
+Mme FERNANDEZ-AFFRICANO Elena parle en revanche très mal français. 
+Adresse : Livorno 57100 - Corso Mazzini n° 70
+Tel :( 00 39) 0586/88 23 48 ou 88.22.47 (depuis la France) secrétaire Mlle MORUCCI
+Tél (personnel) : 05 86 80 81 69 
+Fax: (00 39( 0586/88 81 84 (depuis la France).
+ouvert du lundi au vendredi de 09h00 à 12h00.
+Secrétaire Mlle MORUCCI. 
+Le concours du Consul honoraire est extrêmement précieux car sa connaissance de la ville, du port et des différentes autorités ouvre toutes les portes. Son implication, avant et pendant l’escale, est très exceptionnelle.
+LIVOURNE  fait partie de la circonscription du consul honoraire de France à Rome.
+Tel : (00 39) 0688.02.152 ou 0688.004.37
+b) Militaire
+Attaché naval à ROME.
+Tél. : (19 396) 687 16 23 - fax. : (19 396) 687 15 43
+c) Personnalités françaises diverses
+Pas d’information.
+
+5.2. Autorités locales
+a)Personnalités civiles
+- Monsieur le Préfet
+- Monsieur le Maire
+- Monsieur le Président du Conseil de la Province
+- Monsieur le Préfet de Police
+- L'Evêque de LIVOURNE
+
+b)Personnalités militaires
+La Marine italienne est essentiellement représentée par l'Académie Navale et par l'Institut de Guerre Maritime (E.S.G.N.)
+Implantée sur la côte au sud de la ville, l'Académie Navale italienne regroupe en son sein l'Ecole Navale proprement dite et les écoles de spécialités pour les officiers.
+L'ensemble est commandé par un contre-amiral qui est également COMAR LIVOURNE. Deux Capitaines de Vaisseau lui sont adjoints qui sont respectivement chargés de l'Académie Navale et du Commandement Maritime de LIVOURNE.
+L'institut de Guerre Maritime, dont les locaux sont à proximité immédiate de l'Académie Navale, est commandé par un Amiral de Division.
+Les autres personnalités militaires à mentionner sont :
+- le Général de Brigade, Commandant la Place,
+- le Colonel, Commandant la "Legione Carabinieri".
+
+5.3. Visites
+Mai  2002 : Ouragan – le commandant a rendu visite au préfet, au maire, au vice amiral commandant la guardia costiera et au contre amiral commandant l’académie navale. Le déjeuner officiel a rassemblé le consul honoraire, le vice amiral commandant la guardia costiera et le contre amiral commandant l’académie navale. Le lendemain de l’arrivée, le commandant et deux officiers ont été invités à déjeuner à l’académie navale, où le commandant a assisté à la cérémonie du « giuramento ». Un coquetèle a été organisé à bord le samedi 11 à 18 h 30 : 86 personnes extérieures étaient présentes pour 200 invitations lancées. A l’issue, le commandant, l’attaché naval et deux officiers ont été invités à dîner chez le consul honoraire.
+Avril 2007 - Jeanne d’Arc - Le commandant a rendu visite au commandant de l’Académie Navale, au préfet de Livourne, à l’adjointe au maire de Livourne et au président de la province. Le commandant en second a rendu visite au directeur du port. Le déjeuner officiel présidé par la chargée d’affaire auprès de l’ambassade a réuni le vice amiral d’escadre commandant CINCNAV, le contre amiral commandant l’académie navale, le contre amiral directeur du port, le préfet de Livourne, le président de la province, le général de brigade attaché de défense auprès de l’ambassade de Grande Bretagne, l’attaché naval, le second conseiller de l’ambassade et l’adjoint au maire. Un dépôt de gerbe au cimetière français a été effectué par un détachement interarmées du GEAOM.
+Mars 2008 – GREBE : Le commandant, accompagné du consul honoraire de France Mr Enrico Fernandez Africano, a rendu visite le jour de l’arrivée aux autorités suivantes :
+Amiral commandant l’académie navale.
+Amiral commandant la base navale de Livourne et la région maritime de Toscane.
+Un déjeuner s’est déroulé a bord le même jour en compagnie des mêmes autorités.
+5.4. Presse et information
+De très nombreux kiosques à journaux sont répartis dans la ville. On y trouve les principaux quotidiens français du jour (Monde, Figaro, France-Soir), et des hebdomadaires.
+Mai 2002 : entrefilet dans le journal local ( il Tirreno) le jour de l’arrivée de l’Ouragan et un article le lendemain relatant la visite du commandant au maire
+Avril 2007 : très bonne couverture médiatique grâce à l’implication de l’attaché de presse de l’ambassade. La venue de nombreux journalistes Italiens venant de Livourne et de Rome (presse nationale et régionale) et français témoigne de l’intérêt porté à l’escale du GEAOM. Les articles parus dans la presse locale et nationale se sont montrés enthousiastes. Des visites du bord ont été organisées pendant l’escale.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l’Euro.
+
+6.2. Postes – Courrier
+Les dépêches "Poste Navale" sont acheminées par les soins de l'agence consulaire.
+La poste principale se trouve VIA CAIROLI, 46 - tél. : 897602.
+
+6.3. Téléphone
+Il est possible de téléphoner en France(indicatif France : 0033) entre 07H30 et 20H00 à partir d'une agence située à la sortie du port MEDICEO (agence fermée le dimanche) et d'une autre à proximité de la poste ouverte même le dimanche. Il n'y a pas besoin de carte téléphonique dans ces agences. Il y a un tarif réduit à partir de 22HOO.
+Des cabines à carte sont disposées dans les principaux endroits publics.
+En mai 2002 : Ouragan – 3 téléphones portables ont été loués en ville l’après-midi de l’arrivée.
+En avril 2007 : Jeanne d’Arc – 11 lignes fixes et 5 téléphones portables ont été attribués.
+
+6.4. Transports locaux
+La ville de LIVOURNE possède tous les moyens habituels de transport : taxis, autobus...
+Le train a été utilisé en janvier 1998 pour aller à PISE et à FLORENCE (1h20 mn de trajet) et à SIENNE (via EMPOLI).
+Fréquence des trains : entre 1/2 h et 1 h.
+Les lignes de bus LAM A et B permettent de rejoindre directement la gare ferroviaire depuis le port. 
+
+Agence fermée le samedi après midi et le dimanche. La maison se charge d'amener et de reprendre les véhicules sur le quai. Il est possible de négocier les prix avec ce loueur bien qu’il offre les prix les moins élevés.
+
+Avril 2007 - exemple de prix de location de voiture : de l’ordre de 50 euros par jour pour une petite voiture.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le ravitaillement est effectué par chaland (mazout - gazole par l'intermédiaire de la Marine italienne.
+Les livraisons de combustibles ne sont pas honorées entre le vendredi 17h00 et le lundi 08h00. Le ravitaillement a été effectué par camion citerne équipé d’une pompe d’un débit d’environ 30m3/h..
+La société livrancière ne fournit pas de bulletin d’analyse. Le gazole semble toutefois de bonne qualité.
+
+7.2. Eau
+Tous les quais possèdent des bouches d'eau. Seuls les raccords NATO sont utilisables.
+L’évacuation des eaux usées est du ressort de la capitainerie du port.
+
+7.3. Electricité
+Le seul point de branchement électrique à quai (môle Médicis) est réservé aux bâtiments de commerce.
+Mars 2002 : le SABRE à bénéficié d’un groupe électrogène 380V/50 Hz dès l’arrivée à quai.
+Avril 2007 : La Jeanne d’Arc a bénéficié d’un groupe électrogène dès l’arrivée à quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+
+Août 2021 : Beautemps-Beaupré :
+Fournisseur de vivres : 
+fratellisciotto@fratellisciotto.it
++39 348 6015449
+Interlocuteur difficilement joignable, erreurs dans les commandes et les facturations.
+
+SCA : Marco Borziani
+Operations CoordinatorS.C.A. Shipping Consultants Associated
+Office: 25 Military Road, Chatham, Kent, ME4 4JG, UKMob. +33 687 411419  - Off. +44 1634 847 468
+RAS.
+
+Agenzia Marittima GIOVANNI VAJO s.r.l.
+57123 LIVORNO – Piazzale Zara, 7/B
+P.l. 00292200490
+Tel : 0586 427155 / mail : info@vajo.it
+Difficultés de communication, les opérateurs conseillés par l’agence ne parlant pas anglais.
+
+7.5. Fournitures diverses
+Blanchisserie - Teinturerie
+LAVANDERIA INDUSTRALE LIVORNESE
+Via del Mare, 81
+Blanchisserie recommandée par le consulat :
+Tintora ROSSI
+Corso Mazzini 252
+tel : 88 15 33
+
+Mars 2008 – GREBE : L’approvisionnement d’une hélice pour l’embarcation du bord (EFRC 75 CV) a été réalisé par l’intermédiaire de l’agent maritime. La facture fut estimée élevée pour ce genre de produit.
+
+REPARATIONS
+Réparations de toute nature et de toute importance possible.
+- CANTIERE NAVALE Luigi ORLANDO
+- OFFICINE MARIO BOTTEGHI (conseillé par le consul)
+- OFFICINE ALDO MONTANO
+Le port dispose de deux bassins de radoub, un de 135 m, le second de 350 m.
+On trouve à LA SPEZIA des ateliers de réparations pour bâtiments de guerre.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'existe pas d'infirmerie sur le port même.
+L'Académie Navale, à 3 km, possède une infirmerie avec un médecin de garde 24 heures sur 24, un petit laboratoire de biologie et un appareil radiologique. Si nécessaire, des spécialistes assurent des consultations dans la semaine.
+Téléphone de l'infirmerie :
+-opérateur : 23 89 00
+-médecin de garde : 23 82 34
+Ambulances :
+L'Académie Navale possède 2 ambulances auxquelles on peut avoir recours pour leur faire venir des malades.
+- publica assistenza : téléphone : 88 88 88
+- misericordia       : téléphone : 88 33 33.
+Aucune de ces compagnies d'ambulances n'est médicalisée.
+
+9.4. Hôpitaux et formalités d'admission
+- Hôpital militaire : le médecin chef de l'Académie Navale nous a déconseillé d'y envoyer des malades (!).
+- Hôpital civil : VIALE ALFIERI 36 - 57100 LIVORNO
+Téléphone :
+standard      : 418 111
+urgences      : 418 329
+réanimation : 418 337
+Cet hôpital se trouve à 1 km du port, dans le centre ville. Il ne possède pas d'ambulances et nous recommande celles de l'assistance publique (téléphone : 88 88 88). En cas de consultation médicale, les urgences sont gratuites en Italie. 
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Possibilités de rencontres sportives avec l'Académie Navale.
+Des rencontres sportives avec des équipes locales peuvent être organisées par l’intermédiaire du Consul honoraire, M. FERNANDEZ-AFFRICANO.
+Piscine, tennis, équitation et voile sur demande à l'Académie Navale.
+
+10.2. Clubs officiers - Foyers du marin
+Club officier et foyer du marin de l'Académie Navale.
+Possibilité de logement au cercle officiers (à proximité de l’Académie Navale) et au Palazzine San Jacopo (dans l’académie navale).
+
+10.3. Excursions
+La ville en elle-même est pauvre du point de vue touristique. Par contre, ses environs sont prétextes à de nombreuses visites : PISE (20 km) - FLORENCE (80 km) - SIENNE (130 km) - LUCQUES (40 km).
+Des autoroutes, payantes, permettent d'atteindre ces villes rapidement.
+Les liaisons par chemin de fer entre LIVOURNE, PISE et FLORENCE sont très fréquentes et peu coûteuses. La gare de LIVOURNE est située à l'Est de la ville. Prendre un bus ligne n°1) au bas de la Via Grande.
+L'Académie Navale met un à deux cars à la disposition des bâtiments français pour organiser des excursions à PISE et FLORENCE.
+
+10.4. Spectacles
+La ville est bien pourvue en cinémas.
+
+10.5. Hôtels Restaurants
+Hôtels
+ASTORIA
+96 via Ricasoli
+Tél. 22.250
+EXCELSIOR
+via D. Cassuto
+Tél. 23.450
+TOURING
+61 via Goldoni
+Tél. 21.080
+D'une manière générale, les hôtels sont plus chers qu'en France 
+Restaurants typiques
+La ville est bien équipée au point de vue restaurants. On y trouve les spécialités culinaires italiennes et livournaises : le "CACCIUCO" (soupe de poissons) et les "TRIGLIES" (rougets).
+Les restaurants sont corrects mais chers.
+"LA LIBECCIATA"
+Piazza Guarrazzi; Spécialité de nouilles au crabe
+"L'ANTICO MORO"
+59 via Bartelloni
+"ARAGOSTA" 
+6, place de l’arsenal - spécialiste du caccucio. Fermé le dimanche.
+
+10.6. Cérémonies et fêtes locales
+22 mai : Fête de Sainte Julie, patronne de LIVOURNE. Jour férié.
+2 juin : Fête Nationale italienne : anniversaire de la République.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+De nombreuses églises catholiques, comme dans toute l'Italie.
+Messes toutes les heures le dimanche matin, une messe le soir à 16H30.
+Culte protestant et israélite.
+b) Cimetière français
+Les cercueils ont été transférés au cimetière militaire de ROME. Seul subsiste un monument aux morts entretenu par les soins du Consulat.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Photos
+       	 
+Cardinale Secche della Meloria 		Vue aérienne du port
+
+                                   
+Phare principal molo di Difesa
+
+
+					
+
+ Quai Molo della Capitaneria
+
+### SOURCE: guide du port Livourne-archive.doc
+
+Guide particulier du port de Livourne
+(Italie)
+
+Edition : 1989   
+                                            
+Dernière correction :                                    
+Novembre 2010
+                                                                        
+Derniers bâtiments ayant fait escale dans ce port :
+ORAGE :				Novembre 2004
+SABRE :				Janvier 2005
+GREBE :				Mars 2005
+DUQUESNE :				Mars 2005
+ARAGO :				Août 2005
+CDT BOUAN :				Décembre 2005
+VERSEAU :				Mars 2006
+GREBE :				Décembre 2006     
+GEAOM :				Avril 2007     
+GREBE :				Mars 2008
+CAPRICORNE :				Mars 2008
+SOMME :				Juin 2008    
+LYRE : 					Juin 2010
+PLUTON :  				Novembre 2010
+CDT DUCUING :			Mars 2011
+ARAGO :				Mars 2011
+ETOILE :				Juillet 2011
+BISON :					Octobre 2011         
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+LIVOURNE, 160 000 habitants, est le chef-lieu de la TOSCANE. La ville est située au sud de l'embouchure de l'ARNO. Elle est le siège d'un évêché et de l'Académie Navale Italienne, fondée en 1881.
+LIVOURNE est une ville industrielle et commerçante dont l'activité la plus importante est celle du port de commerce et des chantiers navals.
+Les origines de la ville sont incertaines ; le nom de son bourg primitif serait dû à l'installation, au début du Moyen Age, d'une tribu de "Liburni" et à de fréquentes escales que les navires liburnes y faisaient. Le "Cestrum Liburni" fut cédée à PISE en 1103.
+Il succéda au port de PISE, anciennement étrusque, puis romain. En 1392 PISE l'entoure de muraille, mais par la paix de Lucques, il fut cédé en 1402 à GENES, qui en 1421 le céda, à son tour, à FLORENCE pour la somme de cent mille florins or.
+LIVOURNE fut transformé en arsenal fortifié en 1518 par Jules de Médicis puis Côme 1er de Médicis. Les Médicis abandonnèrent l'ancien centre médiéval et fondèrent en 1577, une nouvelle ville : la cité idéale, orientée plus vers l'Est et le Sud que la précédente, suivant le plan pentagonal de BUONTALENTI.
+En 1593, la promulgation de la constitution livournaise qui accordait liberté de résidence et pleins droits aux émigrés fut à l'origine de la prospérité de cette ville pendant tout le XVIIème siècle. Napoléon en fit le chef lieu du département de la Méditerranée.
+Le port est en constante expansion et son intérêt actuel vient du gros développement des porte-conteneurs.
+Une raffinerie de pétrole et des chantiers navals complètent l'activité du port. L'infrastructure du port limite l'accès aux bâtiments d'un tonnage inférieur à 100 000 tonnes.
+Une forme de radoub neuve permet le carénage des navires de commerce.
+Le port de LIVOURNE assure par "Ferries" de nombreuses liaisons avec les îles dont la Corse.
+L’intérêt de cette escale réside essentiellement dans la proximité des villes de Pise (21 km), Lucques (40 km), et Florence (110 km par la route, 1h 15 en train).
+A Livourne même, les artères commerçantes sont Via Grande, Via Cairoli et Via Ricaroli, toutes  situées au centre ville.
+Au Nord de Livourne, Viareggio est une station balnéaire agréable. Enfin, il faut citer la visite à Santa Maria di Montenero, promontoire qui domine la ville de Livourne au sud.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D3,
+- livre des feux de série ;
+- cartes SHOM n°7229 (de Nice à Piombino), 6963 (de Gombo au canal de Piombino) et 7516 (abords et port de Livourne).
+GEAOM – Avril 2007 : Les sondes de la carte 7516 ne sont pas à jour des dragages successifs pratiqués dans le port depuis 1994. La profondeur dans l’avant port (pertuis) et le port Médiceo varie actuellement entre 9,50 m et 10 mètres. Le quai Calata Sgarallino est dragué à 13 mètres.
+2.2. Caractéristiques particulières
+Amers remarquables :
+- L'Ile de Gorgone permet un recalage précis pour une bonne présentation devant le port.
+- Le gratte-ciel (2100 m dans l'Est du phare de la digue Della Vegliana).
+- Torre del Boccale (43°28.5N - 010°19.4E).
+- Campanile de Ardenza (43°30.9N - 010°19.4E).
+- Phare principal molo di Difesa
+- Clocher église san fernando et coupole des dominicains.
+Deux alignements :
+- Celui de chenal sud (réf. I.N.).
+- Le phare d'atterrissage par le feu sud de la digue curviligne ouvert à droite.
+ Courant :
+du Nord, assez fort (estimé à 2 nœuds).
+Depuis l'accident du Ferry "MOBY Prince" en avril 1991, la sortie du port est réglementée :
+- les bâtiments sortant doivent venir au cap 238 sur 3,5 Nq après avoir franchi les passes afin d'éviter les mouillages ;
+- les bâtiments entrant doivent laisser le passage aux sortants.
+Deux chenaux d'accès : un au Nord, un au Sud qui seul est accessible aux bâtiments de tirant d'eau importants (20 à 30 pieds).
+
+2.3. Mouillages extérieurs
+- LIVOURNE est située dans la région où sévit le LIBECCIO, vent violent du SW survenant brusquement.
+- Il n'y a pas de mouillage abrité.
+- Un mouillage en attente du pilote ou d'un poste à quai est autorisé au Nord du parallèle du feu de la digue della Vegliaia.
+- Au Sud le mouillage est interdit (câbles sous-marins).
+- Par mauvaise visibilité ce mouillage peut créer une situation radar confuse. (Accident "MOBY PRINCE" 1991).
+
+2.4. Heure en service
+Le changement d'heure en Italie à lieu en même temps qu'en France (fuseaux A et B).
+.
+2.5. Veille radio
+LIVORNO RADIO peut être contacté conformément au SH 93.1
+Certaines fréquences radio demandées pour le N/T ont été refusées.
+Une heure avant l’arrivée, appeler “ PORT CONTROL ” et LIVORNO PILOT ”.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut, quand il est effectué, est rendu depuis la batterie de l'Académie Navale.
+
+3.2. Pilotage
+Le pilotage est obligatoire pour les bâtiments de guerre. Par mauvais temps d'Ouest, le pilote embarque à l'intérieur des passes.
+GEAOM – avril 2007 : Embarquement du pilote devant la passe sud au point signalé sur la carte.
+Mars 2008 – GREBE : Le pilote, compétent et bien investit dans la manœuvre, a embarqué à l’heure prévue au point indiqué sur la carte pour la passe sud.
+
+Novembre 2010 – PLUTON : Apres avoir fait attendre le Pluton pendant une heure à l’extérieur des passes le temps que trois commerces sortent, le pilote a fait franchir les passes au Pluton alors qu’un quatrième vraquier était en sortie, obligeant le Pluton à serrer le commerce : distance de passage entre les deux bâtiments : 30m.
+Véritable caricature de l’italien typique parlant fort et donnant autant de la voix que des moulinets de bras, le pilote n’a fait que gêner les NAVRES et la manœuvre par ses conseils stériles et bruyants.
+L’appareillage s’est déroulé, après accord des autorités sans pilote (et de nuit). RAS
+
+3.3. Remorquage
+Le port de Livourne dispose de 11 remorqueurs (9 de 2000 CV, 2 de 1000 CV) équipés d’une hélice à pales orientables et d’un safran.
+Mars 2008 – GREBE : Le remorqueur, trop puissant pour le PSP, ne fut pas utilisé pour l’accostage.
+Pour l’appareillage, il fut utile pour servir d’appui et pour l’évitage dans porto Mediceo.
+
+3.4. Conditions d'accostage
+Le port fournit de petites embarcations très entraînées pour le passage des aussières à quai.
+Une équipe de quai est fournie par la Marine.
+
+Mai 2002 - Ouragan - A accosté cul à quai à Andana degli Anelli poste 65. La manœuvre a consisté à rentrer le nez au SE dans le porto Mediceo en longeant les quais flottants du port de plaisance. L'ancre bâbord a été mouillée dans le prolongement du molo Elba et déviré à la demande pendant que le remorqueur arrière présentait l'arrière dans le créneau et que celui de l'avant nous décalait vers la droite afin de mouiller l'ancre tribord. Cette dernière a été mouillée dans le prolongement du San Giorgio amarré au molo Capiteneria. Les remorqueurs ont aidé à rapprocher l'arrière afin de permettre de passer les amarres.En position finale, porte ouverte sur pantoires, 5 maillons à l'écubier sur chaque ligne de mouillage.Il a fallu reprendre un demi maillon sur tribord lorsque le vent a soufflé de NW.
+Avril 2007 - La « Jeanne d’Arc » a accosté bâbord à quai à Calata Sgarallino (poste 61/62). Deux remorqueurs type VS ont été pris  en flèche à l’avant et à l’arrière avant franchissement du pertuis d’accès au Porto Médicéo. Pour l’appareillage, le même attelage a été pris pour faire culer le bâtiment dans le pertuis et l’éviter dans l’avant port.
+Avril 2007 - Le Georges Leygues a accosté bâbord à quai au poste 75.
+Mars 2008 – GREBE : Le Grèbe a mouillé l’ancre Bâbord à l’approche du quai Andana Degli Anelli pour l’accostage sur tribord. Cette idée de manœuvre a été profitable pour l’appareillage afin d’écarter l’avant et pouvoir s’éviter confortablement sur un plan d’eau rendu restreint par la présence de bâtiments accostés aux moles nord et sud de la darse.
+Novembre 2010 – PLUTON : Le Pluton s’est accosté Td à quai à l’extrémité W du quai molo de la capitaneria coté Sud. Malgré des conditions de vent difficile (30 Nd au point de prise de pilote – 27 Nd dans l’avant port – 22 Nd au niveau du quai), le Pluton a pu s’accoster sans utiliser les remorqueurs (par ailleurs surdimensionnés pour un bâtiment tel que le Pluton) en étant complètement déventé en final par un ferry accosté au Nord du quai. Equipe de quai présente et réactive et quai parfaitement défendu. 
+3.5. Amarrage
+Le mauvais temps d'Ouest à sud-ouest engendre une très faible houle dans le port Médicis, le ressac est peu sensible le long du môle W. La houle est plus forte au quai de la gare maritime de l'autre côté.
+Mars 2008 – GREBE : Le Pilote a indiqué de laisser de la place sur l’avant du quai, pour l’accostage de remorqueurs. La bâtiment était donc amarré approximativement au milieu du quai Andana Degli Anelli.
+
+3.6. Equipement des postes d'amarrage
+- Le quai calata Punto Franco est correctement défendu et dispose de bollards. L’extrémité sud
+   ouest ne possède pas de défense.
+- Le môle de la capitainerie est neuf et très bien défendu. Bollards tous les 20m..
+- Quai Andana degli anelli babord dépourvu de toute protection En revanche, il est bien desservi en 
+  bollards disposés tous les 20métres.
+-  Moles Elba et Capiteneria, très bien défendus par des défenses bélier d'un m2 environ..
+Des défenses type PRONAL peuvent être demandées aux autorités portuaires. Il est fortement conseillé de les demander pour les quais Sgarallino et Andana Degli Anelli qui sont très mal défendus et qui présentent des irrégularités sur les parois verticales en raison de leur ancienneté. De plus, le ressac peut être sensible sur ces quais, par vents d’Ouest.
+Avril 2007 - Jeanne d’Arc - Le Calata Sgarallino est un quai plein en pierre défendu par de petites défenses cylindriques (1 mètre de diamètre) enfilées sur des chaînes. Une avancée en béton sur pilotis pour porte arrière de roulier (non portée sur la carte mais visible sur photo satellite), construite dans la partie est du quai, réduit la longueur utilisable de celui-ci à environ 220 mètres. Huit bollards régulièrement espacés (environ 25 mètres) fournissent des points d’amarrage suffisants. 
+Compte tenu des devers de coque du bâtiments, la fourniture par le port de défenses type Yokohama de 2 mètres de diamètre, demandés par la lettre d’escale, était nécessaire.  
+Les coupées fournies par le port étaient vieilles (en bois) mais dans un état correct.
+Mars 2008 - GREBE : Le quai Andana degli Anelli était dépourvu de défenses.
+3.7. Escales de SNA
+Un SNA pourrait faire escale à Livourne, avec un bâtiment d’accompagnement (fourniture d’énergie électrique).
+3.8. Escales de TCD/BPC
+Pas d’information
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La capitainerie du port est commandée par le Major Général du port. Son appellation officielle est "Commandante compamare Livorno". La capitainerie du port se trouve à l'extrémité Nord du quai Andrana Degli Pinelli.
+N° tél. Capitainerie : 897190.
+
+4.2. Circulation du personnel
+Aucune restriction n'est imposée à la circulation du personnel.
+
+4.3. Horaire des permissionnaires
+Les horaires des permissionnaires français sont à la diligence du commandant.
+
+4.4. Tenue des permissionnaires
+La Marine italienne conserve la tenue d'hiver jusqu'à la fête nationale du 2 juin. La coiffe blanche est portée toute l'année..
+La tenue d’hiver est portée début octobre
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+Avril 2007- GEAOM - Permissionnaires en civil : Importante présence policière en ville. Cette dernière a témoigné d’un zèle marqué dans le contrôle d’identité des permissionnaires en tout lieu et à toute heure suite a un incident survenu le premier soir de l’escale. Les permissionnaires montrant des signes d’alcoolémie sont systématiquement conduit au commissariat de police.
+
+4.5. Patrouilles - Lieux interdits
+- Pas de quartier de la ville particulièrement déconseillé.
+- Pour les petits bâtiments, une patrouille semble inutile.
+- Pour les bâtiments de taille supérieure, une patrouille est constituée à bord. Elle n'intervient que sur demande des autorités italiennes. Elle est alors prise en charge par la police italienne. Une patrouille de l'Armée de Terre italienne circule tous les soirs en ville.
+En janvier 1996, il n’a pas été demandé de patrouille.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+La réaction la plus rapide est obtenue par le n° 113 par lequel on obtient une sorte de "Police Secours" utilisable pour toute urgence incendie, blessé, etc...
+
+4.8. Douane – Police
+DOUANE : le poste de douane de l'entrée du port est armé en permanence (trafic commercial constant).
+POLICE : police-secours obtenu par le N° d’urgence 113.
+Prévenir le consul le plus tôt possible dès qu'il y a intervention de la police.
+GENDARMERIE : N° de téléphone : 112
+
+4.9. Autorisations diverses
+Plongée : téléphoner à la capitainerie du port (n° militaire : 23 80 29).
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Le Consul honoraire de LIVOURNE, Mme FERNANDEZ-AFFRICANO Elena (fille de M. Enrico FERNANDEZ-AFFRICANO homme d’affaires : huile d’olive entre autres, parlant français, dirige d'une manière particulièrement efficace l'Agence Consulaire de FRANCE à LIVOURNE).
+Mme FERNANDEZ-AFFRICANO Elena parle en revanche très mal français. 
+Adresse : Livorno 57100 - Corso Mazzini n° 70
+Tel :( 00 39) 0586/88 23 48 ou 88.22.47 (depuis la France) secrétaire Mlle MORUCCI
+Tél (personnel) : 05 86 80 81 69 
+Fax: (00 39( 0586/88 81 84 (depuis la France).
+ouvert du lundi au vendredi de 09h00 à 12h00.
+Secrétaire Mlle MORUCCI. 
+Le concours du Consul honoraire est extrêmement précieux car sa connaissance de la ville, du port et des différentes autorités ouvre toutes les portes. Son implication, avant et pendant l’escale, est très exceptionnelle.
+LIVOURNE  fait partie de la circonscription du consul honoraire de France à Rome.
+Tel : (00 39) 0688.02.152 ou 0688.004.37
+b) Militaire
+Attaché naval à ROME.
+Tél. : (19 396) 687 16 23 - fax. : (19 396) 687 15 43
+c) Personnalités françaises diverses
+Pas d’information.
+
+5.2. Autorités locales
+a)Personnalités civiles
+- Monsieur le Préfet
+- Monsieur le Maire
+- Monsieur le Président du Conseil de la Province
+- Monsieur le Préfet de Police
+- L'Evêque de LIVOURNE
+
+b)Personnalités militaires
+La Marine italienne est essentiellement représentée par l'Académie Navale et par l'Institut de Guerre Maritime (E.S.G.N.)
+Implantée sur la côte au sud de la ville, l'Académie Navale italienne regroupe en son sein l'Ecole Navale proprement dite et les écoles de spécialités pour les officiers.
+L'ensemble est commandé par un contre-amiral qui est également COMAR LIVOURNE. Deux Capitaines de Vaisseau lui sont adjoints qui sont respectivement chargés de l'Académie Navale et du Commandement Maritime de LIVOURNE.
+L'institut de Guerre Maritime, dont les locaux sont à proximité immédiate de l'Académie Navale, est commandé par un Amiral de Division.
+Les autres personnalités militaires à mentionner sont :
+- le Général de Brigade, Commandant la Place,
+- le Colonel, Commandant la "Legione Carabinieri".
+
+5.3. Visites
+Mai  2002 : Ouragan – le commandant a rendu visite au préfet, au maire, au vice amiral commandant la guardia costiera et au contre amiral commandant l’académie navale. Le déjeuner officiel a rassemblé le consul honoraire, le vice amiral commandant la guardia costiera et le contre amiral commandant l’académie navale. Le lendemain de l’arrivée, le commandant et deux officiers ont été invités à déjeuner à l’académie navale, où le commandant a assisté à la cérémonie du « giuramento ». Un coquetèle a été organisé à bord le samedi 11 à 18 h 30 : 86 personnes extérieures étaient présentes pour 200 invitations lancées. A l’issue, le commandant, l’attaché naval et deux officiers ont été invités à dîner chez le consul honoraire.
+Avril 2007 - Jeanne d’Arc - Le commandant a rendu visite au commandant de l’Académie Navale, au préfet de Livourne, à l’adjointe au maire de Livourne et au président de la province. Le commandant en second a rendu visite au directeur du port. Le déjeuner officiel présidé par la chargée d’affaire auprès de l’ambassade a réuni le vice amiral d’escadre commandant CINCNAV, le contre amiral commandant l’académie navale, le contre amiral directeur du port, le préfet de Livourne, le président de la province, le général de brigade attaché de défense auprès de l’ambassade de Grande Bretagne, l’attaché naval, le second conseiller de l’ambassade et l’adjoint au maire. Un dépôt de gerbe au cimetière français a été effectué par un détachement interarmées du GEAOM.
+Mars 2008 – GREBE : Le commandant, accompagné du consul honoraire de France Mr Enrico Fernandez Africano, a rendu visite le jour de l’arrivée aux autorités suivantes :
+Amiral commandant l’académie navale.
+Amiral commandant la base navale de Livourne et la région maritime de Toscane.
+Un déjeuner s’est déroulé a bord le même jour en compagnie des mêmes autorités.
+5.4. Presse et information
+De très nombreux kiosques à journaux sont répartis dans la ville. On y trouve les principaux quotidiens français du jour (Monde, Figaro, France-Soir), et des hebdomadaires.
+Mai 2002 : entrefilet dans le journal local ( il Tirreno) le jour de l’arrivée de l’Ouragan et un article le lendemain relatant la visite du commandant au maire
+Avril 2007 : très bonne couverture médiatique grâce à l’implication de l’attaché de presse de l’ambassade. La venue de nombreux journalistes Italiens venant de Livourne et de Rome (presse nationale et régionale) et français témoigne de l’intérêt porté à l’escale du GEAOM. Les articles parus dans la presse locale et nationale se sont montrés enthousiastes. Des visites du bord ont été organisées pendant l’escale.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l’Euro.
+
+6.2. Postes – Courrier
+Les dépêches "Poste Navale" sont acheminées par les soins de l'agence consulaire.
+La poste principale se trouve VIA CAIROLI, 46 - tél. : 897602.
+
+6.3. Téléphone
+Il est possible de téléphoner en France(indicatif France : 0033) entre 07H30 et 20H00 à partir d'une agence située à la sortie du port MEDICEO (agence fermée le dimanche) et d'une autre à proximité de la poste ouverte même le dimanche. Il n'y a pas besoin de carte téléphonique dans ces agences. Il y a un tarif réduit à partir de 22HOO.
+Des cabines à carte sont disposées dans les principaux endroits publics.
+En mai 2002 : Ouragan – 3 téléphones portables ont été loués en ville l’après-midi de l’arrivée.
+En avril 2007 : Jeanne d’Arc – 11 lignes fixes et 5 téléphones portables ont été attribués.
+
+6.4. Transports locaux
+La ville de LIVOURNE possède tous les moyens habituels de transport : taxis, autobus...
+Le train a été utilisé en janvier 1998 pour aller à PISE et à FLORENCE (1h20 mn de trajet) et à SIENNE (via EMPOLI).
+Fréquence des trains : entre 1/2 h et 1 h.
+La ligne de bus n°1 permet de rejoindre directement la gare ferroviaire depuis le port. Le loueur de voitures conseillé par le consul est :
+AUTONOLEGGIO MAGGIORE
+VIA FUIME 31/33
+Tél. : 89 22 40
+Agence fermée le samedi après midi et le dimanche. La maison se charge d'amener et de reprendre les véhicules sur le quai. Il  est possible de négocier les prix avec ce loueur bien qu’il offre les prix les moins élevés.
+Ne pas oublier de se munir de coupons essence (agences de voyage) avant de partir.
+Avril 2007 - exemple de prix de location de voiture : de l’ordre de 50 euros par jour pour une petite voiture.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le ravitaillement est effectué par chaland (mazout - gazole par l'intermédiaire de la Marine italienne.
+Les livraisons de combustibles ne sont pas honorées entre le vendredi 17h00 et le lundi 08h00. Le ravitaillement a été effectué par camion citerne équipé d’une pompe d’un débit d’environ 30m3/h..
+La société livrancière ne fournit pas de bulletin d’analyse. Le gazole semble toutefois de bonne qualité.
+
+7.2. Eau
+Tous les quais possèdent des bouches d'eau. Seuls les raccords NATO sont utilisables.
+L’évacuation des eaux usées est du ressort de la capitainerie du port.
+
+7.3. Electricité
+Le seul point de branchement électrique à quai (môle Médicis) est réservé aux bâtiments de commerce.
+Mars 2002 : le SABRE à bénéficié d’un groupe électrogène 380V/50 Hz dès l’arrivée à quai.
+Avril 2007 : La Jeanne d’Arc a bénéficié d’un groupe électrogène dès l’arrivée à quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Octobre 1999 : Somme : le ravitaillement en vivres du bâtiment a été confié à la société suivante :
+GEORGE MENABONI SRL
+VIA PISANA 444
+57121 LIVORNO
+Tel : 39 05 86 426 122
+Fax : 39 05 86 427 589
+Produits de bonne qualité, prix équivalents au pris français. Livraisons ponctuelles. Accepte le paiement des factures par chèques libellés en euro.
+
+7.5. Fournitures diverses
+Blanchisserie - Teinturerie
+LAVANDERIA INDUSTRALE LIVORNESE
+Via del Mare, 81
+Blanchisserie recommandée par le consulat :
+Tintora ROSSI
+Corso Mazzini 252
+tel : 88 15 33
+
+Mars 2008 – GREBE : L’approvisionnement d’une hélice pour l’embarcation du bord (EFRC 75 CV) a été réalisé par l’intermédiaire de l’agent maritime. La facture fut estimée élevée pour ce genre de produit.
+
+REPARATIONS
+Réparations de toute nature et de toute importance possible.
+- CANTIERE NAVALE Luigi ORLANDO
+- OFFICINE MARIO BOTTEGHI (conseillé par le consul)
+- OFFICINE ALDO MONTANO
+Le port dispose de deux bassins de radoub, un de 135 m, le second de 350 m.
+On trouve à LA SPEZIA des ateliers de réparations pour bâtiments de guerre.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'existe pas d'infirmerie sur le port même.
+L'Académie Navale, à 3 km, possède une infirmerie avec un médecin de garde 24 heures sur 24, un petit laboratoire de biologie et un appareil radiologique. Si nécessaire, des spécialistes assurent des consultations dans la semaine.
+Téléphone de l'infirmerie :
+-opérateur : 23 89 00
+-médecin de garde : 23 82 34
+Ambulances :
+L'Académie Navale possède 2 ambulances auxquelles on peut avoir recours pour leur faire venir des malades.
+- publica assistenza : téléphone : 88 88 88
+- misericordia       : téléphone : 88 33 33.
+Aucune de ces compagnies d'ambulances n'est médicalisée.
+
+9.4. Hôpitaux et formalités d'admission
+- Hôpital militaire : le médecin chef de l'Académie Navale nous a déconseillé d'y envoyer des malades (!).
+- Hôpital civil : VIALE ALFIERI 36 - 57100 LIVORNO
+Téléphone :
+standard      : 418 111
+urgences      : 418 329
+réanimation : 418 337
+Cet hôpital se trouve à 1 km du port, dans le centre ville. Il ne possède pas d'ambulances et nous recommande celles de l'assistance publique (téléphone : 88 88 88). En cas de consultation médicale, les urgences sont gratuites en Italie. 
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Possibilités de rencontres sportives avec l'Académie Navale.
+Des rencontres sportives avec des équipes locales peuvent être organisées par l’intermédiaire du Consul honoraire, M. FERNANDEZ-AFFRICANO.
+Piscine, tennis, équitation et voile sur demande à l'Académie Navale.
+
+10.2. Clubs officiers - Foyers du marin
+Club officier et foyer du marin de l'Académie Navale.
+Possibilité de logement au cercle officiers (à proximité de l’Académie Navale) et au Palazzine San Jacopo (dans l’académie navale).
+
+10.3. Excursions
+La ville en elle-même est pauvre du point de vue touristique. Par contre, ses environs sont prétextes à de nombreuses visites : PISE (20 km) - FLORENCE (80 km) - SIENNE (130 km) - LUCQUES (40 km).
+Des autoroutes, payantes, permettent d'atteindre ces villes rapidement.
+Les liaisons par chemin de fer entre LIVOURNE, PISE et FLORENCE sont très fréquentes et peu coûteuses. La gare de LIVOURNE est située à l'Est de la ville. Prendre un bus ligne n°1) au bas de la Via Grande.
+L'Académie Navale met un à deux cars à la disposition des bâtiments français pour organiser des excursions à PISE et FLORENCE.
+
+10.4. Spectacles
+La ville est bien pourvue en cinémas.
+
+10.5. Hôtels Restaurants
+Hôtels
+ASTORIA
+96 via Ricasoli
+Tél. 22.250
+EXCELSIOR
+via D. Cassuto
+Tél. 23.450
+TOURING
+61 via Goldoni
+Tél. 21.080
+D'une manière générale, les hôtels sont plus chers qu'en France 
+Restaurants typiques
+La ville est bien équipée au point de vue restaurants. On y trouve les spécialités culinaires italiennes et livournaises : le "CACCIUCO" (soupe de poissons) et les "TRIGLIES" (rougets).
+Les restaurants sont corrects mais chers.
+"LA LIBECCIATA"
+Piazza Guarrazzi; Spécialité de nouilles au crabe
+"L'ANTICO MORO"
+59 via Bartelloni
+"ARAGOSTA" 
+6, place de l’arsenal - spécialiste du caccucio. Fermé le dimanche.
+
+10.6. Cérémonies et fêtes locales
+22 mai : Fête de Sainte Julie, patronne de LIVOURNE. Jour férié.
+2 juin : Fête Nationale italienne : anniversaire de la République.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+De nombreuses églises catholiques, comme dans toute l'Italie.
+Messes toutes les heures le dimanche matin, une messe le soir à 16H30.
+Culte protestant et israélite.
+b) Cimetière français
+Les cercueils ont été transférés au cimetière militaire de ROME. Seul subsiste un monument aux morts entretenu par les soins du Consulat.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+III – X : GREBE (Accostage – Appareillage)
+
+### SOURCE: GREBE appareillage ANDANA DEGLI ANELLI-Mars 2008.doc
+APPAREILLAGE LIVOURNE QUAI ANTANA DEGLI ANELLI
+
+Date :	DIMANCHE 16 MARS 2008
+Météo :	Vent de dominante sud, 12 à 15 noeuds
+Environnement :                   Un remorqueur sur l’AV du quai, deux remorqueurs au quai molo capiteneria et
+                                                un ferry accosté molo Elba, réduisant l’espace de manœuvre dans la darse de
+                                                porto Mediceo.                                                                                                                                            
+Lieu / quai	Livourne, porto Mediceo, quai Antana degli anelli, en dur, pas de défenses,
+                                                bollards espacés de 20 mètres.
+Orientation du quai	354 - 174
+Moyens	Pilote, lamaneurs, un remorqueur.
+
+Intentions de manoeuvre :
+
+Qui : CDT
+Comment :                            Faire AV sur la garde pour écarter le cul, puis dès que l’AR est bien décollé, faire
+                                               amener le remorqueur entre nous et le quai pour nous servir de tampon. A ce
+                                               moment virer la chaîne pour s’éloigner du quai et se retourner en différenciant par
+                                              la gauche vers la sortie.
+Aussières :	                         Garde AV larguée en dernier.
+Moyens :	                          Pilote, lamaneurs, un remorqueur pour nous servir de support sans avoir
+                                               l’intention qu’il nous pousse.
+
+Déroulement de la manoeuvre :
+TD AR2, BD AV1 pour écarter le cul, le vent poussant fait tendre naturellement la garde.
+L’AV a 30° de pointe, le pilote fait passer le remorqueur entre notre cul et le quai.
+Remorqueur à poste, on vire sur la chaîne, l’AV s’écarte du quai.
+Le bâtiment parallèle au quai à 30 mètres, ancre haute et claire, commencé a différencier vers la gauche.
+Le remorqueur en appui sur TD AV nous aide a évoluer cap vers la sortie.
+
+Observations  de l’officier de manoeuvre:
+Manœuvre exécutée selon nos intentions initiales. Le pilote a évoqué, lors de son arrivée, que le remorqueur nous tire vers la sortie en marche AR, solution non retenue. Le vent a parfaitement pris le fardage BD lors de notre écartement du quai. La présence du remorqueur pour faire tampon a été sécurisante. Toutefois, il a poussé un peu tôt alors que l’on remontait la chaîne. La présence de remorqueur est indispensable pour sécuriser la manœuvre dans cet endroit. La puissance de celui-ci fut ressentie de suite lorsqu’il a été en action de pousser. Enfin, la solution de mouiller une ancre pour aider à l’appareillage fut très utile.
+
+Observations  du commandant :
+
+                         Conformes
+
+### SOURCE: GREBE accostage ANDANA DEGLI ANELLI-Mars 2008.doc
+ACCOSTAGE LIVOURNE QUAI ANTANA DEGLI ANELLI
+
+Date :	VENDREDI 14 MARS 2008
+Météo :	Vent variable faible
+Environnement :                   Un commerce accosté molo capiteneria, un ferry accosté molo Elba, réduisant
+                                                l’espace de manœuvre dans la darse de porto Mediceo.                                                                                                                                            
+Lieu / quai	Livourne, porto Mediceo, quai Antana degli anelli, en dur, pas de défenses,
+                                                bollards espacés de 20 mètres.
+Orientation du quai	354 - 174
+Moyens	Pilote, lamaneurs, un remorqueur paré à pousser.
+
+Intentions de manoeuvre :
+
+Qui : CDT
+Comment :                            Le bâtiment se présente en relèvement constant sur molo elba. Puis il entame une
+                                               giration par la gauche pour prendre de la pointe vers le quai, pour un accostage
+                                               TD à quai. L’option de mouiller l’ancre BD au milieu de la darse, pour aider à
+                                               l’appareillage a été envisagée et adoptée une fois nos intentions exprimées avec le
+                                               pilote.
+Aussières :	                          Pointe en belle en premier, pour aider, en faisant AR sur BD, à coller le cul. Puis 
+                                               finir l’accostage en virant les traversiers au guindeau.
+Moyens :	                          Pilote, lamaneurs, un remorqueur paré à pousser mais sans intention de l’utiliser  
+                                               en raison de sa trop grande puissance.
+
+Déroulement de la manoeuvre :
+Le pilote embarque à 1 nq de la passe sud, l’idée de manœuvre lui est présentée. On convient avec lui de mouiller l’ancre BD dans la darse. 
+Le CDT prend la manœuvre au moment de rentrer dans porto Mediceo au cap 094°.
+Cap sur l’extrémité de molo Elba, puis giration par la gauche AV2, pour viser le quai avec 30° de pointe max. 
+A 50 mètres du quai ordre de mouiller BD, le bâtiment AV1, la chaîne dévire tandis que l’AV se rapproche.
+Passage d’une aussière par l’AV à portée de lance-amarres. Dès que l’aussière est passée, BD en AR2, pour coller le cul. Le redressement se fait en différenciant les MPX.
+Passage d’une aussière en traversier AR, le bâtiment cule pour se positionner à son poste final.
+Les traversiers sont virés au guindeau, puis le reste des aussières capelées pour l’amarrage final.
+
+Observations  de l’officier de manoeuvre:
+Manœuvre exécutée par de bonnes conditions météo, vent calme. On aurait pu mouiller plus tôt et avoir 2 maillons à l’eau au lieu d’un. On aurait du également définir à temps ou se placer par rapport aux bollards en s’entendant avec le pilote, car en cours de manœuvre, il a fallu culer d’une bonne vingtaine de mètres, changer les aussières de place sans savoir quel allait être le traversier ou la pointe en belle.
+
+Observations  du commandant :
+
+                         Conformes
+
+### SOURCE: amers (NXPowerLite).ppt
+Entrée du port
+
+### SOURCE: quai (NXPowerLite).ppt
+Molo Capitaneria
+Défense
+
+### SOURCE: moyens (NXPowerLite).ppt
+Remorqueurs

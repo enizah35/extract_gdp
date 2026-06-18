@@ -1,0 +1,129 @@
+{
+  "port": {
+    "nom": "CANAL DE CORINTHE",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 37.9389,
+    "lon": 23.0208
+  },
+  "quais": [
+    {
+      "nom": "Port de Limeniskos Isthmia",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/bateau-traversant-canal-corinthe-vue-arriere.jpeg",
+    "photos/bateau-traversant-canal-eaux-bleues.jpeg",
+    "photos/carte-marine-terminal-petrolier-corinthe.png",
+    "photos/carte-maritime-canal-corinthie-isthmia.png",
+    "photos/carte-nautique-canal-corinthe-amarrage.png",
+    "photos/entree-port-vague-brise-lame-corinthe.jpeg",
+    "photos/ile-corinthe-vue-large-montagne.jpeg",
+    "photos/ile-rocheuse-canal-corinthe-mer.jpeg",
+    "photos/navire-guide-entree-port-militaire.jpeg",
+    "photos/panorama-cotier-canal-corinthe-port.jpeg",
+    "photos/procedure-remorquage-securite-canal-corinthe.png",
+    "photos/reservoirs-petroliers-cote-canal-corinthe.jpeg",
+    "photos/usine-petrochimique-cote-montagneuse.jpeg",
+    "photos/vue-industrielle-cote-corinthe.jpeg",
+    "photos/vue-port-et-montagnes-corinthe.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "37.9389, 23.0208",
+    "port_apercu": "Le canal de Corinthe est une voie d'eau artificielle en Grèce, reliant la mer Ionienne à la mer Égée. Il mesure 6,343 km de long et permet d'éviter un détour de 400 km autour du Péloponnèse. Principalement utilisé par des navires de touristes, il est fermé le mardi de 08h00 à 16h00.",
+    "att_carac": "Le canal a une profondeur maximale de 52 m et une largeur variant de 21 m à 70 m. Les courants peuvent atteindre 2,5 nœuds, avec des vents fréquents du NW, de l'est et du sud.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Double veille"
+      ],
+      [
+        "11",
+        "",
+        "Isthmia pilot"
+      ],
+      [
+        "14",
+        "",
+        "Rion traffic"
+      ],
+      [
+        "13",
+        "",
+        "Andirrion traffic"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 11",
+    "ep_pilotage_obs": "Le pilote est très directif et demande des angles de barre spécifiques. Vitesse demandée entre 5 et 6 nœuds.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Le remorquage est obligatoire pour les navires de plus de 800 tonneaux. Les remorqueurs sont fournis par la Compagnie du Canal.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.281,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_dispo",
+      "rav_eau_qualite",
+      "rav_eau_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

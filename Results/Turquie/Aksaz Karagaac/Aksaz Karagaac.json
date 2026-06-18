@@ -1,0 +1,270 @@
+{
+  "port": {
+    "nom": "Aksaz Karagaac",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.8361,
+    "lon": 28.3875
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai ravitaillement",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 1",
+      "axe": "050/230",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 3",
+      "axe": "228",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des réparations",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Aksaz",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Barge à gazole",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Dock flottant",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/ancres-rouillees-port-aksaz-karagaac.jpeg",
+    "photos/antenne-isolee-zone-boisee-aksaz.jpeg",
+    "photos/bateau-militaire-quai-aksaz-karagaac.jpeg",
+    "photos/bateau-militaire-quai-port-aksaz-karagaac.jpeg",
+    "photos/bateau-travail-port-aksaz-karagaac.jpeg",
+    "photos/bateaux-militaire-port-aksaz-montagne.jpeg",
+    "photos/bateaux-militaires-port-aksaz-karagaac.jpeg",
+    "photos/bateaux-militaires-quai-aksaz-karagaac-2.jpeg",
+    "photos/bateaux-militaires-quai-aksaz-karagaac.jpeg",
+    "photos/bateaux-quai-port-aksaz-montagne.jpeg",
+    "photos/batiment-militaire-dock-aksaz-karagaac.jpeg",
+    "photos/batiment-militaire-quai-aksaz-karagaac-2.jpeg",
+    "photos/batiment-militaire-quai-aksaz-karagaac.jpeg",
+    "photos/batiments-coteux-rive-port-aksaz.jpeg",
+    "photos/batiments-isoles-collines-arides-aksaz-karagaac.jpeg",
+    "photos/batiments-militaires-port-aksaz-karagac.jpeg",
+    "photos/batiments-militaires-quai-aksaz-karagaac-2.jpeg",
+    "photos/batiments-militaires-quai-aksaz-karagaac-3.jpeg",
+    "photos/batiments-militaires-quai-aksaz-karagaac-4.jpeg",
+    "photos/batiments-militaires-quai-aksaz-karagaac.jpeg",
+    "photos/carte-bathymetrique-port-aksaz-karagaac-piers.jpeg",
+    "photos/carte-bathymetrique-port-aksaz-karagaac.jpeg",
+    "photos/carte-marine-aksaz-limani-amers.jpeg",
+    "photos/carte-nautique-aksaz-karagaac-detroit.jpeg",
+    "photos/carte-nautique-port-aksaz-karagaac.jpeg",
+    "photos/ilot-forestier-aksaz-montagneux-lac.jpeg",
+    "photos/ilots-rocheux-aksaz-karagaac.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagne-eau-2.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagne-eau.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagne.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagnes-2.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagnes-3.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagnes-mer.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-montagnes.jpeg",
+    "photos/paysage-cotier-aksaz-karagaac-rochers.jpeg",
+    "photos/paysage-cotier-port-aksaz-karagaac-2.jpeg",
+    "photos/paysage-cotier-port-aksaz-karagaac-3.jpeg",
+    "photos/paysage-cotier-port-aksaz-karagaac.jpeg",
+    "photos/paysage-cotier-port-aksaz-montagnes.jpeg",
+    "photos/paysage-montagneux-antenne-isolee-aksaz-karagaac.jpeg",
+    "photos/paysage-montagneux-batiments-isoles-aksaz.jpeg",
+    "photos/paysage-montagneux-route-cotiere-aksaz.jpeg",
+    "photos/paysage-montagneux-terrain-aride-aksaz.jpeg",
+    "photos/phare-cotier-aksaz-karagaac-rochers.jpeg",
+    "photos/phare-rocheux-aksaz-karagaac-cote.jpeg",
+    "photos/plan-amarrage-bateau-aksaz-karagaac.png",
+    "photos/plan-amarrage-port-aksaz-deniz.jpeg",
+    "photos/plan-detaille-port-aksaz-karagaac.jpeg",
+    "photos/plan-port-amers-aksaz-karagaac.jpeg",
+    "photos/plan-touristique-port-aksaz-marmaris.jpeg",
+    "photos/promontoire-rocheux-port-aksaz-karagaac.jpeg",
+    "photos/remorqueur-port-aksaz-karagaac-mer.jpeg",
+    "photos/remorqueur-port-aksaz-karagaac.jpeg",
+    "photos/vue-aerienne-baie-marmaris-aksaz.jpeg",
+    "photos/vue-aerienne-marinas-marmaris-limani.jpeg",
+    "photos/vue-aerienne-port-aksaz-karagaac-installations-cotieres.jpeg",
+    "photos/vue-aerienne-port-aksaz-marmaris.jpeg",
+    "photos/vue-aerienne-port-marina-aksaz.jpeg",
+    "photos/vue-lointaine-port-rocher-aksaz.jpeg",
+    "photos/vue-port-aksaz-karagaac-jetee.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8361, 28.3875",
+    "port_apercu": "Le port d'Aksaz est situé sur la côte sud-ouest de la Turquie, à 15 km à l'est de Marmaris. Il sert de base navale majeure turque. Le port et la baie adjacente sont entourés de hautes montagnes, offrant une protection naturelle contre les vents et les conditions météorologiques. La zone est peu habitée, ce qui renforce la sécurité de la base.",
+    "att_carac": "Le port d'Aksaz est bien protégé par des montagnes environnantes, avec des hauteurs boisées de 600 à 700 mètres d'altitude. Les vents dominants sont du NW pour l'accès à la rade, mais il y a peu de vent dans la rade elle-même. Les courants sont négligeables.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial avec le pilote"
+      ],
+      [
+        "06",
+        "156.3 MHz",
+        "Communication avec le pilote"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16 ou 06",
+    "ep_pilotage_obs": "Le pilote est civil, compétent et parle bien anglais. Il est conseillé de le contacter 1 heure avant l'arrivée.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont civils et peu manœuvrants. Un seul remorqueur a la puissance nécessaire pour travailler efficacement avec un bâtiment de la taille de la Fasm.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V",
+    "rav_elec_obs": "",
+    "med_ssp": "Aksaz Naval Base Hospital, Ahu Hetman Hospital (personnel anglophone), Caria Hospital",
+    "med_hopitaux": "Aksaz Naval Base Hospital; Ahu Hetman Hospital; Caria Hospital",
+    "telephones": [
+      [
+        "Police",
+        "155",
+        ""
+      ],
+      [
+        "Pompiers",
+        "110",
+        ""
+      ],
+      [
+        "Gendarmerie",
+        "156",
+        ""
+      ],
+      [
+        "Ambulance",
+        "112",
+        ""
+      ],
+      [
+        "Aksaz Naval Base Switchboard",
+        "421 0161",
+        ""
+      ]
+    ],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.562,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_eau_obs",
+      "rav_elec_obs",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[1].type",
+      "quais[4].type",
+      "quais[5].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[6].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[7].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.3)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1427 @@
+### SOURCE: Pylos.doc
+
+Guide particulier du port de Pylos
+(Grèce – Péloponnèse)
+
+Edition : 1997                                                  
+
+Dernière correction                                         
+Octobre 2013                                                              
+
+Derniers bâtiments ayant fait escale dans ce port :
+
+TAAPE :                                                                Octobre 2005
+JEAN DE VIENNE :			        Octobre 2007
+CHEVREUIL :				        Octobre 2009
+CDT DUCUING			                       Octobre 2013
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Pour mieux cerner l’histoire de l’Antiquité grecque, il faut savoir avant tout que les grecs ne furent jamais unis politiquement ou territorialement. Si "Hellas" désigne aujourd’hui un pays, c’était une abstraction dans l’Antiquité.
+Les racines de la civilisation grecque remontent à la nuit des temps. Vers 6 000 avant notre ère, des peuplades venues d’Asie Mineure s’établissent dans la riche plaine de Thessalie où elles vont former des communautés puissantes et organisées.
+L’âge du bronze moyen fut marqué par la destruction des premiers palais minoens. La Grèce est alors divisée en minuscules états bureaucratiques, caractérisés par une aristocratie guerrière.
+Puis vint le somptueux âge de bronze mycénien, qui vit la conquête de la Crète, ainsi que la prise de Troie. Les mycéniens étaient un peuple de marins, plus marchands que guerriers, et ils poussèrent l’exploration maritime jusqu’aux limites du monde connu d’alors. De ces voyages naquirent les récits qui fondèrent l’imaginaire grec, sans oublier les fameux poèmes homériques : l’Iliade et l’Odyssée.
+La civilisation mycénienne fut détruite vers 1100 av J.C. par un peuple inconnu, sans doute des tribus thessaliennes.
+Les siècles qui suivirent sont des siècles de pauvreté et de désordre. Peu à peu se reconstituèrent des collectivités organisées (vers 800 av J.C.) jusqu’à la réunification des cités-états puis l’expansion du monde hellénique à travers le globe sous l’égide d’Alexandre le Grand.
+Après l’apothéose du règne d’Alexandre, la Grèce devint rapidement romaine (196 av J.C.).
+Suite au déclin de l’Empire Romain, la Grèce subira de nombreuses agressions étrangères et passera sous domination turque du XIV siècle jusqu’en 1830, date de l’indépendance grecque.
+Pylos (Navarin)
+Contrairement à l’ensemble du Péloponnèse, le relief de la région est très doux. Peu de pierraille, prairies et oliviers composent le paysage. Pylos sommeille au fond de l’une des plus belles rades de Grèce, dans la partie sud-est de la large baie de Navarin. Un petit port de plaisance existe au nord de la bourgade alors que le port même de Pylos, constitué principalement d’une large jetée, se trouve face à la mairie.
+L’ancienne Navarin fut le théâtre d’une bataille navale décisive pour l’indépendance grecque. En 1827, la flotte alliée qui soutenait les insurgés grecs (France, Grande Bretagne, Russie) infligea une lourde défaite aux navires turco-égyptiens d’Ibrahim Pacha, qui terrorisait à l’époque la Messénie.
+Le centre urbain de Pylos fut construit par les français qui y restèrent de 1828 à 1833. Auparavant, la population, principalement turque, résidait au château. La ville fut officiellement nommée Pylos en 1833.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D 5
+Livre des Feux DE
+Cartes :
+- française : n° 7195 (côte ouest du Péloponnèse)
+- britannique : n°GB 2404
+- grecque : n° 221/3 (baie de Navarin) pas nécessaire.
+
+2.2. Caractéristiques particulières
+Les positions GPS rapportées au système géodésique WGS 84 doivent être corrigées de 0,069’ vers le nord et 0,041’ vers l’est pour être en accord avec la carte grecque (septembre 1997).
+Principaux amers :
+- L’îlot "Nisis Pylos" situé par 36° 53,3’ N - 021°40,76’ E sort très bien au radar).Cette île de Pylos porte au sud un feu placé au sommet d’un pylône métallique. Il peut se confondre de loin avec un ancien feu situé sur une bâtisse en ruine (au nord ouest du pylône). Une stèle blanchie érigée au centre de l’île est également bien visible.
+- Le monument commémoratif indiqué sur l’annexe n° 1 par 36° 55,2’ N - 021° 40,5’ E est bien visible. Il est au raz de l’eau, ne pas confondre avec un autre amer un peu plus en hauteur et non indiqué sur la carte.
+- citadelle son feu et son église
+- Les feux de jetée sont peu visibles et peuvent se confondre avec les feux de mâture des bâtiments.
+La ville de Pylos et Néokastro n’offrent pas d’amers caractéristiques.
+En Le feu sud de l’île de Nisos Sapientza a été observé à 10 Nq de l’île. L’église au sud du sommet de Ayios Nikolaos, remarquable à 6 Nq par bonne visibilité, permet une présentation aisée sur l’ouvert de la baie.
+L’entrée de la rade large et profonde ne pose pas de problème, la côte est accore et donne une image radar de bonne qualité. Les amers sont nombreux et majoritairement bien placés sur la carte britannique. La position des monuments aux morts des îles Nisis Sfaktiria et Nisis Pylos ne semble cependant pas bien située sur la carte.
+
+2.3. Mouillages extérieurs
+La baie, quasi-circulaire et bien abritée, constitue un point de mouillage sûr.
+Le CDT Ducuing a mouillé en position 36°55.3’N – 021°41.6’E sur un fond de vase annoncé par le pilote
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+La capitainerie veille sur la VHF chenal 16, dégagement 12, indicatif « PYLOS CONTROL ». Prendre contact 1h30 avant l’accostage.
+La station de pilotage veille la VHF chenal 12, indicatif « PYLOS PILOT ».
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut à la terre n’est normalement pas effectué.
+
+3.2. Pilotage
+La station de pilotage dispose d’au moins deux pilotes privés parlant un peu l’anglais et d’une pilotine de faible puissance.
+Après contact sur VHF chenal 12, le pilote embarque à 0,35 Nq à l’Est de Nisis Pylos. Le pilote demande de ne pas dépasser 5 nœuds dès son arrivée à bord.
+Une vedette des coast guard accueille les bâtiments de guerre qui se présentent dans la baie de Pylos.
+Octobre 99 - QM ANQUETIL- Le pilote a embarqué au niveau de l’entrée du golfe de Pylos. Il ne disposait pas de VHF et parlait très peu anglais. Son rôle s’est cantonné à nous indiquer le poste à quai.
+
+3.3. Remorquage
+Un remorqueur semble disponible dans le port mais il n’a jamais été utilisé par un bâtiment de la Marine française, malgré les demandes en 1997 et 1999
+
+3.4. Conditions d'accostage
+Pour un bâtiment de longueur supérieure à 80 mètres, il est délicat d’accoster tribord au quai A.
+Le quai B est plus long mais la sonde est de 2 mètres sur les 20 derniers mètres de quai.
+Les navires peuvent également venir poupe à quai à l’extrémité du terre plein (quai C) après avoir affourché.
+La jetée offre un quai sur chaque face d’une longueur de 100 mètres environ, l’un orienté au 183 offrant 15 mètres d’eau, l’autre au 162 acceptant 12 mètres de tirant d’eau. La seule présentation possible sur les quais est par le nord, le sud (côté ville) étant, sur chaque quai, barré par une digue. Les vents tournants dans la baie peuvent rendre l’accostage délicat.
+Les grands bâtiments doivent mouiller dans l’axe de la jetée et reculer le long d’un des quais. Octobre 1999 - QM ANQUETIL : Le bâtiment s’est amarré tribord à quai au poste 2, cap au 160°. Le quai est bien équipé en bollards, mais très peu défendu et  encombré sur les 20 derniers mètres. Une fois amarré, l’arrière du bâtiment déborde d’environ 10m. Fort heureusement, Le zodiac avait été mis à l’eau après accord du pilote. L’armement a ainsi pu pallier l’absence d’équipe de quai. Notre équipe de quai a aussi servi pour l’accostage de l’AZOV Russe qui s’est amarré Td à quai poste 2 en mouillant après s’être retourné. 
+
+3.5. Amarrage
+QUAI
+LONGUEUR
+ORIENTATION
+HAUTEUR
+PROFONDEUR
+BOLLARDS
+
+A
+100 m
+185/005
+2 m
+9 m
+6 (tous les 15 m)
+
+B
+105 m
+160/340
+2 m
+8 m 
+(2 m sur les 20 m sud)
+6 (tous les 15 m)
+
+Les quais sont bien défendus par des pneus et portent un bollard tous les 15 mètres.
+Octobre 1998 : le quai B est mal défendu dans sa partie sud.
+
+3.6. Equipement des postes d'amarrage
+Les quais sont théoriquement alimentés en eau mais les seules bouches disponibles se trouvent au niveau de la capitainerie. Pas d’alimentation en électricité.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Monsieur ANAGNOSTOU, commandant du port -  : (0723) 22 007.
+ capitainerie : (0723) 22 225.
+
+4.2. Circulation du personnel
+Aucune restriction de la part des autorités. Aucune formalité pour l’accès à bord des invités.
+
+4.3. Horaire des permissionnaires
+Aucune consigne de la part des autorités.
+
+4.4. Tenue des permissionnaires
+Tenue civile excepté durant les cérémonies pour la commémoration de la bataille de Navarin, le 20 octobre, où le personnel non retenu pour les manifestations était autorisé à sortir en tenue.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille, pas de lieu interdit dans cette station balnéaire très calme et dépeuplée au mois d’octobre.
+
+4.6. Consignes locales
+Poubelles : pas de benne sur le quai. Un camion passe deux fois par jour (le matin et l’après-midi).
+
+4.7. Incendie
+Permanence capitainerie -  : 22 225.
+
+4.8. Douane – Police
+La capitainerie sert de douanes -  : 22.225.
+La police touristique se trouve dans le même bloc de bâtiments -  : 22.316 - 23.001.
+Poste de police de Pylos -  : 22 100.
+
+4.9. Autorisations diverses
+Autorisation de plongée sous coque. En revanche, la plongée à titre de loisirs dans la baie de Navarin est interdite en raison de la présence de chantiers de fouilles archéologiques sous-marines.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Pas de consul honoraire à Pylos. L’agence consulaire la plus proche se trouve à KALAMATA.
+Agence consulaire de France
+147 rue ARISTODIMOU, 24100 KALAMATA 
+ : 0721 - 25697 
+Septembre 1997 : le consul honoraire de Kalamata, Mme COUTSOMITOPOULOS s’est déplacée.
+Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+ : (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : COL (Air) 
+: 724 02 57 - (00 30 69) 37 05 43 08 (portable)
+Secrétariat : 724 44 68
+
+5.2. Autorités locales
+- Mr VRETTAKOS, maire en 1997, cumule également les fonctions de major du port et de shipchandler.
+- Monsieur le président du conseil municipal.
+
+5.3. Visites
+Octobre 1997 - CDT BLAISON : le commandant a rendu visite au maire de PYLOS en tenue 4 bis.
+En retour, un déjeuner a été offert à bord du “ Commandant BLAISON ” pour l’adjoint au maire et son épouse, le président du conseil municipal et l’adjoint au commandant du port.
+
+5.4. Presse et information
+La commémoration de la bataille de Navarin, le 20 octobre, donne lieu à une grande manifestation, particulièrement bien préparée par la Marine russe et couverte par les journaux locaux (voir paragraphe 10.6).
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+Les banques sont ouvertes de 08H00 à 14H00 en semaine, de 08H00 à 13H00 le vendredi. Il en existe trois, avec distributeurs pour carte VISA, sur la place centrale 
+
+6.2. Postes – Courrier
+Le bureau de poste ( : 22.247) donne sur la place centrale, à proximité de la mairie.
+L’acheminement du courrier poste navale s’effectue par l’intermédiaire du représentant de l’attaché de défense.
+
+6.3. Téléphone
+Indicatif téléphonique de Pylos : 0723.
+De nombreuses cabines sont présentes, particulièrement au niveau de la place et du port. Des cartes (100 unités) sont en vente dans tous les kiosques à journaux.
+Octobre 1997 - CDT BLAISON : le bord ne disposait pas durant l’escale de ligne téléphonique.
+
+6.4. Transports locaux
+Les routes nationales sont glissantes par temps de pluie, mais elles sont globalement en très bon état. Les seuls moyens de transports locaux sont les bus et les taxis.
+Station de bus (place centrale) -  : 22.230.
+- Deux bus directs par jour pour Athènes (durée 6H30).
+- Six bus par jour pour Kalamata (durée 1H00). Le dernier bus part de Kalamata à 19h45 et le premier à 05h45.
+Taxis -  : 22.555.
+Le taxi est bon marché pour aller de PYLOS à MESSENE.
+La location de voitures, motos, scooters est possible à Kalamata et Pylos.
+Le port du casque sur les 2 roues, bien que d’un usage peu répandu, est obligatoire (notamment pour les assurances).
+- AUTO EUROPE - KALAMATA -  : 0723 - 22393
+- Agence VERGA - PYLOS
+RAVITAILLEMENT
+
+7.1. Combustible
+Par citerne flottante ou camion, raccord standard (femelle DN100 à vis/2,5 pouces à clipper). Il est utile de demander à l’avance la liste des caractéristiques du gazole embarqué dès la confirmation du ravitaillement.
+La couleur brun foncé du gazole, bien qu’inquiétante, semble normale pour la Grèce.
+
+7.2. Eau
+Ravitaillement théoriquement possible par le quai mais les bouches se trouvent au niveau de la capitainerie.
+Embarquement d’eau effectué par camion citerne :
+SHIP’S WATER SUPPLIES LTD (Kalamata)
+ : 0723 22.131 - Fax : 0723 22.545
+Octobre 1999 - QM ANQUETIL : le quai ne dispose toujours que d'une seule bouche ; le branchement a du être confectionné par le bord. La pression est d'au moins 6 bars (laminage sur vanne d'alimentation).
+
+7.3. Electricité
+Pas de courant disponible par le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Les prix sont intéressants pour les produits locaux (fruits et légumes) mais très élevés pour les autres denrées.
+Pylos : VRETTAKOS & YANNOPOULOS -  : 22-221
+Kalamata :  : 0721 82.891 - Fax : 0721 82.865
+
+7.5. Fournitures diverses
+Eaux noires 
+Octobre 1999 - QM ANQUETIL : une barge a eaux noires avait été demandée et accordée ; aucune barge ou citerne n'a cependant été fournie durant l'escale par les autorités portuaires.
+REPARATIONS
+Essentiellement port touristique, Pylos ne présente aucun moyen de manutention ou de réparation. : aucun engin de levage, pas d’atelier ni de cale sèche.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Néant.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Permanence capitainerie : VHF 12/16 ou  : 22.225
+Urgence hôpital -  : 22.135
+
+9.4. Hôpitaux et formalités d'admission
+L’hôpital de Pylos ( : 22 315) est en fait un dispensaire comprenant 1 médecin et 2 infirmières. Pas de radiologie possible.
+L’hôpital le plus proche est à Kalamata (1H00 de route -  : 0721 25.555) Il faut considérer que la seule infrastructure de proximité est l’infirmerie du bâtiment.
+
+9.5. Drogue
+La consommation de stupéfiants, essentiellement le Cannabis, est très répandue dans la jeunesse Grecque. En dehors des saisons touristiques, il semble moins facile de s’approvisionner, mais il n’est pas rare de croiser des jeunes qui fument des cigarettes fortement aromatisées.
+DISTRACTIONS
+
+10.1. Sport
+Un complexe sportif se situe au sud de la ville.
+En été tous les sports nautiques. Hors saison, randonnées et sorties cyclistes. Les routes, bien qu’étroites, sont en bon état.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Aux alentours de Pylos
+- Neokastro
+Une des plus belles forteresses grecques. Construite en 1573 par les turcs sur le Mont Agios Nikolaos elle fut restaurée par les français puis les grecs après la bataille de Navarin.
+Fermé lundi et jours fériés. Ouvert de 08H00 à 15H00.
+- Ile de Sphakteria
+Belle balade agrémentée de nombreux monuments commémoratifs. Nécessité d’utiliser une embarcation (se renseigner dans les cafés du port).
+- Ile Chelonaki ou Nisis Pylos (Little turtle)
+Suite de la promenade avec le mémorial anglais de la bataille de Navarin.
+- Le palais de Nestor
+A 16 kms au nord de Pylos, direction Khora Nestor fut l’une des plus grandes figures de la civilisation mycénienne. Il fit de Pylos l’une des plus florissantes cités de Grèce et participa à la guerre de Troie, où il se distingua par la sagesse de ses conseils.
+Fermé lundi et jours fériés. Ouvert de 08H30 à 15H00.
+- Methoni
+Ville fortifiée très touristique. Magnifique plage au pied d’une impressionnante forteresse vénitienne du XIII siècle. Pylos - Methoni : 7 bus entre 06H00 et 21H00.
+Péloponnèse
+- Mystra
+La Sparte antique (la moderne est relativement inintéressante) offre l’évocation saisissante d’une ville fantôme du XIV siècle, entourée de remparts et surmontée d’un imposant château franc. Guillaume de Villehardorin dut céder Monemvasia et Mystra en guise de rançon à Michel VIII, empereur de Byzance, qui s’empressa d’enrichir cette dernière de magnifiques églises byzantines.
+La ville garda malgré tout le nom de Mystra ("maîtresse"en patois français).
+Eté : ouvert de 07H30 à 19H00, tous les jours.
+Hiver : ouvert de 08H30 à 15H00 tous les jours.
+La visite complète prend facilement 03H00.
+- Olympie
+Lieu prestigieux (et très touristique) où eurent lieu les premiers jeux olympiques en 776 av J.C.
+A l’époque, les jeux constituaient véritablement une trêve sacrée (les guerres s’arrêtaient) et étaient prétexte à de multiples fêtes.
+Très grand site archéologique, assez peu mis en valeur. Le premier stade olympique est bien conservé.
+Ouvert de 07H30 à 19H00, 08H00 à 15H00 le week-end.
+
+10.4. Spectacles
+Néant.
+
+10.5. Hôtels Restaurants
+Hôtels
+Pylos compte 10 hôtels toutes catégories, dont 4 avec vue sur la mer.
+- Hôtel Miramare ( : 22.751 - Fax : 22.226)
+Sur le port, bien situé, chambres avec salle de bain, bon petit déjeuner.
+- Hôtel Karalis ( : 22.960 - Fax : 22.980)
+26 rue de Kalamata, sur la route surplombant le port.
+- Karalis Beach
+A l’extrême ouest de Pylos, sur la plage. Le plus chic.
+Restaurants
+Pylos compte de nombreux restaurants et tavernes, notamment le long du port.
+Plusieurs restaurants de qualité proposent une carte de produits locaux  pour des prix raisonnables.
+Restaurants : le 1930, Hôtel KARALIS (3 étoiles), FISH TAVERN (en face du 1930)
+Pubs : ZOGLO, LEGITIMUS
+
+10.6. Cérémonies et fêtes locales
+- 23 mars : fête nationale
+- 1er au 15 août : "Navarina", fête typique locale
+- 15 août : Ascension
+- 24 au 30 septembre : Foire locale
+- 20 octobre : Commémoration de la bataille de Navarin.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Eglise orthodoxe, visible du port, rue Episkopou Grigoriou.
+Eglise de la Dormition de la vierge Marie à Pylos (culte orthodoxe).
+b) Cimetière français
+Néant.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: 20250827_NP_SNE_B-MAJ-guide-du-port-Pylos.pdf
+Guide particulier du port de Pylos
+(Grèce – Péloponnèse)
+Edition : 1997
+Dernière correction
+Août 2025
+Derniers bâtiments ayant fait escale dans ce port :
+TAAPE : Octobre 2005
+JEAN DE VIENNE : Octobre 2007
+CHEVREUIL : Octobre 2009
+CDT DUCUING Octobre 2013
+BSAM SEINE Août 2025
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+a) Diplomatique et consulaire.
+b) Militaire.
+c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+8. REPARATION
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la
+réception, langues utilisées).
+11. CULTES – CIMETIERES
+ANNEXES
+I - Cartes – Plans : amers (NXPowerLite)
+II – Fiches de manoeuvre
+II.XVII. – Autres : BSAM
+APERÇU GENERAL
+Généralités historiques et géographiques
+Pour mieux cerner l’histoire de l’Antiquité grecque, il faut savoir avant tout que les grecs ne
+furent jamais unis politiquement ou territorialement. Si "Hellas" désigne aujourd’hui un pays,
+c’était une abstraction dans l’Antiquité.
+Les racines de la civilisation grecque remontent à la nuit des temps. Vers 6 000 avant notre ère,
+des peuplades venues d’Asie Mineure s’établissent dans la riche plaine de Thessalie où elles
+vont former des communautés puissantes et organisées.
+L’âge du bronze moyen fut marqué par la destruction des premiers palais minoens. La Grèce
+est alors divisée en minuscules états bureaucratiques, caractérisés par une aristocratie guerrière.
+Puis vint le somptueux âge de bronze mycénien, qui vit la conquête de la Crète, ainsi que la
+prise de Troie. Les mycéniens étaient un peuple de marins, plus marchands que guerriers, et ils
+poussèrent l’exploration maritime jusqu’aux limites du monde connu d’alors. De ces voyages
+naquirent les récits qui fondèrent l’imaginaire grec, sans oublier les fameux poèmes
+homériques : l’Iliade et l’Odyssée.
+La civilisation mycénienne fut détruite vers 1100 av J.C. par un peuple inconnu, sans doute des
+tribus thessaliennes.
+Les siècles qui suivirent sont des siècles de pauvreté et de désordre. Peu à peu se
+reconstituèrent des collectivités organisées (vers 800 av J.C.) jusqu’à la réunification des cités-
+états puis l’expansion du monde hellénique à travers le globe sous l’égide d’Alexandre le
+Grand.
+Après l’apothéose du règne d’Alexandre, la Grèce devint rapidement romaine (196 av J.C.).
+Suite au déclin de l’Empire Romain, la Grèce subira de nombreuses agressions étrangères et
+passera sous domination turque du XIV siècle jusqu’en 1830, date de l’indépendance grecque.
+Pylos (Navarin)
+Contrairement à l’ensemble du Péloponnèse, le relief de la région est très doux. Peu de
+pierraille, prairies et oliviers composent le paysage. Pylos sommeille au fond de l’une des plus
+belles rades de Grèce, dans la partie sud-est de la large baie de Navarin. Un petit port de
+plaisance existe au nord de la bourgade alors que le port même de Pylos, constitué
+principalement d’une large jetée, se trouve face à la mairie.
+L’ancienne Navarin fut le théâtre d’une bataille navale décisive pour l’indépendance grecque.
+En 1827, la flotte alliée qui soutenait les insurgés grecs (France, Grande Bretagne, Russie)
+infligea une lourde défaite aux navires turco-égyptiens d’Ibrahim Pacha, qui terrorisait à
+l’époque la Messénie.
+Le centre urbain de Pylos fut construit par les français qui y restèrent de 1828 à 1833.
+Auparavant, la population, principalement turque, résidait au château. La ville fut
+officiellement nommée Pylos en 1833.
+ATTERRISSAGE
+2.1. Documentation à utiliser
+Cartes : GB 189
+GB 2404
+ENC : GR3CFMAC
+GR5MAC01
+GR6MAC01
+IN : US PUB 132
+2.2. Caractéristiques particulières
+Principaux amers :
+- L’îlot "Nisis Pylos" situé par 36° 53,3’ N - 021°40,76’ E sort très bien au radar).Cette île de
+Pylos porte au sud un feu placé au sommet d’un pylône métallique. Il peut se confondre de loin
+avec un ancien feu situé sur une bâtisse en ruine (au nord ouest du pylône).
+1. Pylône métallique près de la bâtisse en ruine
+Une stèle franco-grecque érigée au centre de l’île est également bien visible.
+2. Stèle commémorative îlot Nisis
+- Le monument commémoratif est bien visible. Il est au raz de l’eau, ne pas confondre avec un
+autre amer un peu plus en hauteur et non indiqué sur la carte.
+3. Monument commémoratif
+- citadelle son feu et son église
+4. Feu et église de la Citadelle
+- Les feux de jetée sont peu visibles et peuvent se confondre avec les feux de mâture des
+bâtiments.
+La ville de Pylos et Néokastro n’offrent pas d’amers caractéristiques.
+Le feu sud de l’île de Nisos Sapientza a été observé à 10 Nq de l’île. L’église au sud du sommet
+de Ayios Nikolaos, remarquable à 6 Nq par bonne visibilité, permet une présentation aisée sur
+l’ouvert de la baie.
+L’entrée de la rade large et profonde ne pose pas de problème, la côte est accore et donne une
+image radar de bonne qualité. Les amers sont nombreux et majoritairement bien placés sur la
+carte britannique. La position des monuments aux morts des îles Nisis Sfaktiria et Nisis Pylos
+ne semble cependant pas bien située sur la carte.
+Aout 2025 – BSAM SEINE : Une église et un monument aux mort sont présents dans le centre-
+ville de Pylos, reportés sur la carte, mais peu voire non visible en approche dans la baie.
+5. Eglise orthodoxe de PYLOS
+2.3. Mouillages extérieurs
+La baie, quasi-circulaire et bien abritée, constitue un point de mouillage sûr.
+Le CDT Ducuing a mouillé en position 36°55.3’N – 021°41.6’E sur un fond de vase annoncé
+par le pilote.
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure
+a lieu le dernier dimanche de mars et d’octobre.
+2.5. Veille radio
+Les garde-côtes assurent la veille sur VHF 12 et 16 et répondent à l’indicatif « PYLOS
+CONTROL ». La portée de leur VHF est limitée et nécessite de confirmer HPA et pilotage via
+l’agent maritime.
+Il n’y a pas de station de pilotage à Pylos. Le pilote vient généralement d’Athènes.
+ENTREE AU PORT
+3.1. Salut et honneurs
+Le salut à la terre n’est normalement pas effectué.
+3.2. Pilotage
+Après contact sur VHF chenal 12, le pilote embarque à 0,35 Nq à l’Est de Nisis Pylos. Le pilote
+demande de ne pas dépasser 5 nœuds dès son arrivée à bord.
+Une vedette des coast guard accueille les bâtiments de guerre qui se présentent dans la baie de
+Pylos.
+Octobre 99 - QM ANQUETIL- Le pilote a embarqué au niveau de l’entrée du golfe de Pylos. Il
+ne disposait pas de VHF et parlait très peu anglais. Son rôle s’est cantonné à nous indiquer le
+poste à quai.
+Aout 2025 – BSAM SEINE : Pilote discret ne servant que de relais vers le port. Il parlait
+parfaitement anglais. Il est monté à bord à l’intérieur de la baie avec une vitesse de 3 nd via une
+embarcation en bois qui assure les différentes servitudes dans la baie.
+6. Embarcation de servitude utilisée par le pilote en 2025
+3.3. Remorquage
+Il n’y a pas de remorqueur dans le port de Pylos. Si le besoin est avéré, les remorqueurs
+viennent de Kalamata ou d’Athènes.
+3.4. Conditions d'accostage
+Pour un bâtiment de longueur supérieure à 80 mètres, il est délicat d’accoster tribord au quai A.
+Le quai B est plus long mais la sonde est de 2 mètres sur les 20 derniers mètres de quai.
+Les navires peuvent également venir poupe à quai à l’extrémité du terre plein (quai C) après
+avoir affourché.
+La jetée offre un quai sur chaque face d’une longueur de 100 mètres environ, l’un orienté au
+183 offrant 15 mètres d’eau, l’autre au 162 acceptant 12 mètres de tirant d’eau. La seule
+présentation possible sur les quais est par le nord, le sud (côté ville) étant, sur chaque quai,
+barré par une digue. Les vents tournants dans la baie peuvent rendre l’accostage délicat.
+Les grands bâtiments doivent mouiller dans l’axe de la jetée et reculer le long d’un des quais.
+Octobre 1999 - QM ANQUETIL : Le bâtiment s’est amarré tribord à quai au poste 2, cap au
+160°. Le quai est bien équipé en bollards, mais très peu défendu et encombré sur les 20 derniers
+mètres. Une fois amarré, l’arrière du bâtiment déborde d’environ 10m. Fort heureusement, Le
+zodiac avait été mis à l’eau après accord du pilote. L’armement a ainsi pu pallier l’absence
+d’équipe de quai. Notre équipe de quai a aussi servi pour l’accostage de l’AZOV Russe qui
+s’est amarré Td à quai poste 2 en mouillant après s’être retourné.
+7. Quai A 185/005° Quai B 160/340° - Pylos
+Août 2025 – BSAM SEINE : Bâtiment accosté bâbord à quai au quai ouest. Le quai long de
+100 m pour 10 mètres de fond est tout à fait adapté pour un BSAM. - Moyens utilisés pour
+l'appareillage et l'accostage : 1 pilote et une équipe de lamaneurs.
+8. Amarrage SEINE BD à quai
+3.5. Amarrage
+QUAI LONGUEUR ORIENTATION HAUTEUR PROFONDEUR BOLLARDS
+A 100 m 185/005 2 m 9 m 6 (tous les 15 m)
+B 105 m 160/340 2 m 8 m 6 (tous les 15 m)
+(2 m sur les 20 m sud)
+Les quais sont bien défendus par des pneus et portent un bollard tous les 15 mètres.
+Octobre 1998 : le quai B est mal défendu dans sa partie sud.
+Août 2025 – BSAM SEINE : A la demande du bord, deux défenses "yokohama", venues
+d'Athènes, ont été mises en place par l'agent maritime. En été un vent de NW se lève en journée
+et provoque du ressac sur ce quai. La présence des yokohamas est impérative pour préserver la
+coque.
+9. Défense "yokohama"
+3.6. Equipement des postes d'amarrage
+Les quais sont alimentés en eau mais les seules bouches disponibles se trouvent au niveau de la
+capitainerie. Pas d’alimentation en électricité.
+Aout 2025 : le quai ouest est équipé d’une alimentation en eau douce. Bien qu’en mauvaise
+état, la bouche d’alimentation OTAN délivre une eau de qualité satisfaisante (eau de la ville).
+L’agent maritime n’a pas été en mesure de fournir les analyses d’eau réalisées par la ville.
+Il n’y a pas d’alimentation électrique possible par le quai.
+10. Raccord OTAN
+11. Raccord utilisé par le bord (SEINE)
+12. Alimentation quai
+3.7. Escales de SNA
+Néant.
+3.8. Escales de TCD/BPC
+Néant.
+CONSIGNES DU PORT
+4.1. Autorités du port
+Monsieur ANAGNOSTOU, commandant du port - : (0723) 22 007.
+capitainerie : (0723) 22 225.
+Capitaine de Corvette BIMPIS CHRISTOS - Chef de la cellule de garde-côtes locale.
+4.2. Circulation du personnel
+Aucune restriction de la part des autorités. Aucune formalité pour l’accès à bord des invités.
+Août 2025 – BSAM SEINE : Il avait été demandé par la ville de mettre un factionnaire sur le
+quai, au niveau des barrières d’accès. Cela n’a finalement pas été nécessaire.
+4.3. Horaire des permissionnaires
+Aucune consigne de la part des autorités.
+Août 2025 – BSAM SEINE : Les horaires habituels du bord ont été appliqués.
+4.4. Tenue des permissionnaires
+Tenue civile excepté durant les cérémonies pour la commémoration de la bataille de Navarin, le
+20 octobre, où le personnel non retenu pour les manifestations était autorisé à sortir en tenue.
+La ville étant sûre, il a été proposé, le 1er jour la sortie en petit blanc jusqu’à 20h.
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille, pas de lieu interdit dans cette station balnéaire très calme et dépeuplée au
+mois d’octobre. Durant la période estivale, la population de touriste est un peu plus importante,
+mais la ville reste calme. On y retrouve essentiellement des touristes grecs, britanniques et
+français.
+4.6. Consignes locales
+Poubelles : pas de benne sur le quai. Un camion passe deux fois par jour (le matin et l’après-
+midi).
+Août 2025 – BSAM SEINE : Réglementation portuaire: un barrage anti-pollution a été mis à
+disposition sans être déployé.
+Une benne a été mise 2 fois à disposition : à l’accostage et avant l’appareillage.
+4.7. Incendie
+Néant.
+4.8. Douane – Police
+Néant
+Août 2025 – BSAM SEINE Numéros utiles :
+4.9. Autorisations diverses
+Autorisation de plongée sous coque. En revanche, la plongée à titre de loisirs dans la baie de
+Navarin est interdite en raison de la présence de chantiers de fouilles archéologiques sous-
+marines.
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Pas de consul honoraire à Pylos. L’agence consulaire la plus proche se trouve à KALAMATA.
+Agence consulaire de France
+147 rue ARISTODIMOU, 24100 KALAMATA
+: 0721 - 25697
+Septembre 1997 : le consul honoraire de Kalamata, Mme COUTSOMITOPOULOS s’est
+déplacée.
+Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+: (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : CV LACOTE
+: 00 30 21 03 39 12 55 (Fixe) - (00 30 69) 37 05 43 08 (Mobile)
+Secrétariat : 724 44 68
+5.2. Autorités locales
+- M. Panagiotis KARVELAS - Maire de Pylos en 2025.
+- M. Constantinos ROBAKIS - Président du conseil municipal ;
+- Mme Elizavet LYBERI - Associée du maire.
+- CC Bimpis Christos – Chef des garde-côtes
+5.3. Visites
+Octobre 1997 - CDT BLAISON : le commandant a rendu visite au maire de PYLOS en tenue 4
+bis.
+En retour, un déjeuner a été offert à bord du “ Commandant BLAISON ” pour l’adjoint au
+maire et son épouse, le président du conseil municipal et l’adjoint au commandant du port.
+Août 2025 – BSAM SEINE : dépôt de gerbe avec l’adj. à l’attaché de défense, le maire et le
+commandant des garde-côtes. A l’issue, un déjeuner officiel s’est tenu à bord avec le maire.
+Une seconde visite du bord a été réalisée pour le commandant des garde-côtes. La tenue était le
+petit blanc (T26).
+5.4. Presse et information
+La commémoration de la bataille de Navarin, le 20 octobre, donne lieu à une grande
+manifestation, particulièrement bien préparée par la Marine russe et couverte par les journaux
+locaux (voir paragraphe 10.6).
+RENSEIGNEMENTS PRATIQUES
+6.1. Monnaie
+La devise nationale est l’Euro.
+Les banques sont ouvertes de 08H00 à 14H00 en semaine, de 08H00 à 13H00 le vendredi. Il en
+existe trois, avec distributeurs pour carte VISA, sur la place centrale.
+6.2. Postes – Courrier
+Le bureau de poste ( : 22.247) donne sur la place centrale, à proximité de la mairie. Il n‘est
+pas ouvert le week-end. Les boutiques ne distribuent pas de timbre.
+L’acheminement du courrier poste navale s’effectue par l’intermédiaire du représentant de
+l’attaché de défense.
+6.3. Téléphone
+Indicatif téléphonique de Pylos : 0723.
+De nombreuses cabines sont présentes, particulièrement au niveau de la place et du port. Des
+cartes (100 unités) sont en vente dans tous les kiosques à journaux.
+Octobre 1997 - CDT BLAISON : le bord ne disposait pas durant l’escale de ligne téléphonique.
+Août 2025 – BSAM SEINE : carte SIM pour le bord
+6.4. Transports locaux
+Les routes nationales sont glissantes par temps de pluie, mais elles sont globalement en très bon
+état. Les seuls moyens de transports locaux sont les bus et les taxis.
+Station de bus (place centrale) - : 22.230.
+- Deux bus directs par jour pour Athènes (durée 6H30).
+- Six bus par jour pour Kalamata (durée 1H00). Le dernier bus part de Kalamata à 19h45 et le
+premier à 05h45.
+Taxis - : 22.555.
+Le taxi est bon marché pour aller de PYLOS à MESSENE.
+Le port du casque sur les 2 roues, bien que d’un usage peu répandu, est obligatoire (notamment
+pour les assurances).
+- AUTO EUROPE - KALAMATA - : 0723 - 22393
+- Agence VERGA – PYLOS
+Août 2025 – BSAM SEINE : véhicule mis à disposition par le ship au profit du commandant.
+La location de voitures est possible directement depuis Pylos.
+RAVITAILLEMENT
+7.1. Combustible
+Par citerne flottante ou camion, raccord standard (femelle DN100 à vis/2,5 pouces à clipper). Il
+est utile de demander à l’avance la liste des caractéristiques du gazole embarqué dès la
+confirmation du ravitaillement.
+La couleur brun foncé du gazole, bien qu’inquiétante, semble normale pour la Grèce.
+7.2. Eau
+Ravitaillement théoriquement possible par le quai mais les bouches se trouvent au niveau de la
+capitainerie.
+Embarquement d’eau effectué par camion citerne :
+SHIP’S WATER SUPPLIES LTD (Kalamata)
+: 0723 22.131 - Fax : 0723 22.545
+Octobre 1999 - QM ANQUETIL : le quai ne dispose toujours que d'une seule bouche ; le
+branchement a dû être confectionné par le bord. La pression est d'au moins 6 bars (laminage sur
+vanne d'alimentation).
+Août 2025 – BSAM SEINE : Branchement en eau douce effectif via le quai ; le bord disposait
+du raccord de manche. Pas de difficulté rencontrée. 15m3 embarqués.
+7.3. Electricité
+Pas de courant disponible par le quai.
+Août 2025 : Le BSAM était autonome en production électrique.
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Les prix sont intéressants pour les produits locaux (fruits et légumes) mais très élevés pour les
+autres denrées.
+Pylos : VRETTAKOS & YANNOPOULOS - : 22-221
+Kalamata : : 0721 82.891 - Fax : 0721 82.865
+Août 2025 – BSAM SEINE : ravitaillement vivres frais d’environ 50 kg. L’agent maritime a
+livré directement le bord via son véhicule. Une commande plus conséquente nécessitera un
+camion isofrigo que l’agent ne devrait pas avoir de difficulté à trouver. Les prix sont corrects.
+7.5. Fournitures diverses
+Eaux noires
+Octobre 1999 - QM ANQUETIL : une barge a eaux noires avait été demandée et accordée ;
+aucune barge ou citerne n'a cependant été fournie durant l'escale par les autorités portuaires.
+Août 2025 – BSAM SEINE : pas de besoin.
+REPARATIONS
+Essentiellement port touristique, Pylos ne présente aucun moyen de manutention ou de
+réparation. : aucun engin de levage, pas d’atelier ni de cale sèche.
+Août 2025 – BSAM SEINE : Achat de matériels conformément aux procédures ALOPS et S-
+GBC 04-2
+POSSIBILITES MEDICALES
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Néant.
+9.2. Règlement de santé
+Néant.
+9.3. Service sanitaire du port : urgences, ambulances
+Permanence capitainerie : VHF 12/16 ou : 22.225
+Urgence hôpital : 22.135
+9.4. Hôpitaux et formalités d'admission
+L’hôpital de Pylos (22 315) est en fait un dispensaire comprenant 1 médecin et 2 infirmières.
+Pas de radiologie possible.
+L’hôpital le plus proche est à Kalamata (1H00 de route : 0721 25.555) Il faut considérer que la
+seule infrastructure de proximité est l’infirmerie du bâtiment.
+9.5. Drogue
+La consommation de stupéfiants, essentiellement le Cannabis, est très répandue dans la
+jeunesse Grecque. En dehors des saisons touristiques, il semble moins facile de
+s’approvisionner, mais il n’est pas rare de croiser des jeunes qui fument des cigarettes
+fortement aromatisées.
+Août 2025 : non observé.
+DISTRACTIONS
+10.1. Sport
+Un complexe sportif se situe au sud de la ville.
+En été tous les sports nautiques. Un club de plongée, sur le quai permet des sorties organisées.
+Hors saison, randonnées et sorties cyclistes. Les routes, bien qu’étroites, sont en bon état.
+10.2. Clubs officiers - Foyers du marin
+Néant.
+10.3. Excursions
+Aux alentours de Pylos
+- Neokastro
+Une des plus belles forteresses grecques. Construite en 1573 par les turcs sur le Mont Agios
+Nikolaos elle fut restaurée par les français puis les grecs après la bataille de Navarin.
+Fermé lundi et jours fériés. Ouvert de 08H00 à 15H00.
+- Ile de Sphakteria
+Belle balade agrémentée de nombreux monuments commémoratifs. Nécessité d’utiliser une
+embarcation (se renseigner dans les cafés du port).
+- Ile Chelonaki ou Nisis Pylos (Little turtle)
+Suite de la promenade avec le mémorial anglais de la bataille de Navarin.
+- Le palais de Nestor
+A 16 kms au nord de Pylos, direction Khora Nestor fut l’une des plus grandes figures de la
+civilisation mycénienne. Il fit de Pylos l’une des plus florissantes cités de Grèce et participa à la
+guerre de Troie, où il se distingua par la sagesse de ses conseils.
+Fermé lundi et jours fériés. Ouvert de 08H30 à 15H00.
+- Methoni
+Ville fortifiée très touristique. Magnifique plage au pied d’une impressionnante forteresse
+vénitienne du XIII siècle. Pylos - Methoni : 7 bus entre 06H00 et 21H00.
+- Koroni
+Ville fortifiée également, avec église et monastère encore tenue par des sœurs. Nombreux bars
+et restaurant sur bas de la ville.
+Péloponnèse
+- ancienne ville de Messini : Site archéologique (15 euros, gratuit moins de 25 ans) très bien
+conservé avec stade, temple, etc. A proximité, un petit monastère ainsi que les vestiges du mur
+qui protégeait la ville.
+- Mystra
+La Sparte antique (la moderne est relativement inintéressante) offre l’évocation saisissante
+d’une ville fantôme du XIV siècle, entourée de remparts et surmontée d’un imposant château
+franc. Guillaume de Villehardorin dut céder Monemvasia et Mystra en guise de rançon à
+Michel VIII, empereur de Byzance, qui s’empressa d’enrichir cette dernière de magnifiques
+églises byzantines.
+La ville garda malgré tout le nom de Mystra ("maîtresse"en patois français).
+Eté : ouvert de 07H30 à 19H00, tous les jours.
+Hiver : ouvert de 08H30 à 15H00 tous les jours.
+La visite complète prend facilement 03H00.
+- Olympie
+Lieu prestigieux (et très touristique) où eurent lieu les premiers jeux olympiques en 776 av J.C.
+A l’époque, les jeux constituaient véritablement une trêve sacrée (les guerres s’arrêtaient) et
+étaient prétexte à de multiples fêtes.
+Très grand site archéologique, assez peu mis en valeur. Le premier stade olympique est bien
+conservé.
+Ouvert de 07H30 à 19H00, 08H00 à 15H00 le week-end.
+10.4. Spectacles
+Néant.
+10.5. Hôtels Restaurants
+Hôtels
+Pylos compte 10 hôtels toutes catégories, dont 4 avec vue sur la mer.
+- Hôtel Miramare (22.751 - Fax : 22.226)
+Sur le port, bien situé, chambres avec salle de bain, bon petit déjeuner.
+- Hôtel Karalis (22.960 - Fax : 22.980)
+26 rue de Kalamata, sur la route surplombant le port.
+- Karalis Beach
+A l’extrême ouest de Pylos, sur la plage. Le plus chic.
+Restaurants
+Pylos compte de nombreux restaurants et tavernes, notamment le long du port.
+Plusieurs restaurants de qualité proposent une carte de produits locaux pour des prix
+raisonnables.
+Restaurants : O Αετός à l’angle près de la mairie, spécialité fruit de mer. Plusieurs petit
+restaurant sur la place propose des gyros pour moins de 10 euros avec boisson.
+10.6. Cérémonies et fêtes locales
+- 23 mars : fête nationale
+- 1er au 15 août : "Navarina", fête typique locale
+- 15 août : Ascension
+- 24 au 30 septembre : Foire locale
+- 20 octobre : Commémoration de la bataille de Navarin.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la
+réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Eglise orthodoxe, visible du port, rue Episkopou Grigoriou.
+Eglise de la Dormition de la vierge Marie à Pylos (culte orthodoxe).
+b) Cimetière français
+Néant.
+
+### SOURCE: 20250827_NP_SNE_B-MAJ-guide-du-port-Pylos.pdf
+Guide particulier du port de Pylos
+(Grèce – Péloponnèse)
+Edition : 1997
+Dernière correction
+Août 2025
+Derniers bâtiments ayant fait escale dans ce port :
+TAAPE : Octobre 2005
+JEAN DE VIENNE : Octobre 2007
+CHEVREUIL : Octobre 2009
+CDT DUCUING Octobre 2013
+BSAM SEINE Août 2025
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+a) Diplomatique et consulaire.
+b) Militaire.
+c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+8. REPARATION
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la
+réception, langues utilisées).
+11. CULTES – CIMETIERES
+ANNEXES
+I - Cartes – Plans : amers (NXPowerLite)
+II – Fiches de manoeuvre
+II.XVII. – Autres : BSAM
+APERÇU GENERAL
+Généralités historiques et géographiques
+Pour mieux cerner l’histoire de l’Antiquité grecque, il faut savoir avant tout que les grecs ne
+furent jamais unis politiquement ou territorialement. Si "Hellas" désigne aujourd’hui un pays,
+c’était une abstraction dans l’Antiquité.
+Les racines de la civilisation grecque remontent à la nuit des temps. Vers 6 000 avant notre ère,
+des peuplades venues d’Asie Mineure s’établissent dans la riche plaine de Thessalie où elles
+vont former des communautés puissantes et organisées.
+L’âge du bronze moyen fut marqué par la destruction des premiers palais minoens. La Grèce
+est alors divisée en minuscules états bureaucratiques, caractérisés par une aristocratie guerrière.
+Puis vint le somptueux âge de bronze mycénien, qui vit la conquête de la Crète, ainsi que la
+prise de Troie. Les mycéniens étaient un peuple de marins, plus marchands que guerriers, et ils
+poussèrent l’exploration maritime jusqu’aux limites du monde connu d’alors. De ces voyages
+naquirent les récits qui fondèrent l’imaginaire grec, sans oublier les fameux poèmes
+homériques : l’Iliade et l’Odyssée.
+La civilisation mycénienne fut détruite vers 1100 av J.C. par un peuple inconnu, sans doute des
+tribus thessaliennes.
+Les siècles qui suivirent sont des siècles de pauvreté et de désordre. Peu à peu se
+reconstituèrent des collectivités organisées (vers 800 av J.C.) jusqu’à la réunification des cités-
+états puis l’expansion du monde hellénique à travers le globe sous l’égide d’Alexandre le
+Grand.
+Après l’apothéose du règne d’Alexandre, la Grèce devint rapidement romaine (196 av J.C.).
+Suite au déclin de l’Empire Romain, la Grèce subira de nombreuses agressions étrangères et
+passera sous domination turque du XIV siècle jusqu’en 1830, date de l’indépendance grecque.
+Pylos (Navarin)
+Contrairement à l’ensemble du Péloponnèse, le relief de la région est très doux. Peu de
+pierraille, prairies et oliviers composent le paysage. Pylos sommeille au fond de l’une des plus
+belles rades de Grèce, dans la partie sud-est de la large baie de Navarin. Un petit port de
+plaisance existe au nord de la bourgade alors que le port même de Pylos, constitué
+principalement d’une large jetée, se trouve face à la mairie.
+L’ancienne Navarin fut le théâtre d’une bataille navale décisive pour l’indépendance grecque.
+En 1827, la flotte alliée qui soutenait les insurgés grecs (France, Grande Bretagne, Russie)
+infligea une lourde défaite aux navires turco-égyptiens d’Ibrahim Pacha, qui terrorisait à
+l’époque la Messénie.
+Le centre urbain de Pylos fut construit par les français qui y restèrent de 1828 à 1833.
+Auparavant, la population, principalement turque, résidait au château. La ville fut
+officiellement nommée Pylos en 1833.
+ATTERRISSAGE
+2.1. Documentation à utiliser
+Cartes : GB 189
+GB 2404
+ENC : GR3CFMAC
+GR5MAC01
+GR6MAC01
+IN : US PUB 132
+2.2. Caractéristiques particulières
+Principaux amers :
+- L’îlot "Nisis Pylos" situé par 36° 53,3’ N - 021°40,76’ E sort très bien au radar).Cette île de
+Pylos porte au sud un feu placé au sommet d’un pylône métallique. Il peut se confondre de loin
+avec un ancien feu situé sur une bâtisse en ruine (au nord ouest du pylône).
+1. Pylône métallique près de la bâtisse en ruine
+Une stèle franco-grecque érigée au centre de l’île est également bien visible.
+2. Stèle commémorative îlot Nisis
+- Le monument commémoratif est bien visible. Il est au raz de l’eau, ne pas confondre avec un
+autre amer un peu plus en hauteur et non indiqué sur la carte.
+3. Monument commémoratif
+- citadelle son feu et son église
+4. Feu et église de la Citadelle
+- Les feux de jetée sont peu visibles et peuvent se confondre avec les feux de mâture des
+bâtiments.
+La ville de Pylos et Néokastro n’offrent pas d’amers caractéristiques.
+Le feu sud de l’île de Nisos Sapientza a été observé à 10 Nq de l’île. L’église au sud du sommet
+de Ayios Nikolaos, remarquable à 6 Nq par bonne visibilité, permet une présentation aisée sur
+l’ouvert de la baie.
+L’entrée de la rade large et profonde ne pose pas de problème, la côte est accore et donne une
+image radar de bonne qualité. Les amers sont nombreux et majoritairement bien placés sur la
+carte britannique. La position des monuments aux morts des îles Nisis Sfaktiria et Nisis Pylos
+ne semble cependant pas bien située sur la carte.
+Aout 2025 – BSAM SEINE : Une église et un monument aux mort sont présents dans le centre-
+ville de Pylos, reportés sur la carte, mais peu voire non visible en approche dans la baie.
+5. Eglise orthodoxe de PYLOS
+2.3. Mouillages extérieurs
+La baie, quasi-circulaire et bien abritée, constitue un point de mouillage sûr.
+Le CDT Ducuing a mouillé en position 36°55.3’N – 021°41.6’E sur un fond de vase annoncé
+par le pilote.
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure
+a lieu le dernier dimanche de mars et d’octobre.
+2.5. Veille radio
+Les garde-côtes assurent la veille sur VHF 12 et 16 et répondent à l’indicatif « PYLOS
+CONTROL ». La portée de leur VHF est limitée et nécessite de confirmer HPA et pilotage via
+l’agent maritime.
+Il n’y a pas de station de pilotage à Pylos. Le pilote vient généralement d’Athènes.
+ENTREE AU PORT
+3.1. Salut et honneurs
+Le salut à la terre n’est normalement pas effectué.
+3.2. Pilotage
+Après contact sur VHF chenal 12, le pilote embarque à 0,35 Nq à l’Est de Nisis Pylos. Le pilote
+demande de ne pas dépasser 5 nœuds dès son arrivée à bord.
+Une vedette des coast guard accueille les bâtiments de guerre qui se présentent dans la baie de
+Pylos.
+Octobre 99 - QM ANQUETIL- Le pilote a embarqué au niveau de l’entrée du golfe de Pylos. Il
+ne disposait pas de VHF et parlait très peu anglais. Son rôle s’est cantonné à nous indiquer le
+poste à quai.
+Aout 2025 – BSAM SEINE : Pilote discret ne servant que de relais vers le port. Il parlait
+parfaitement anglais. Il est monté à bord à l’intérieur de la baie avec une vitesse de 3 nd via une
+embarcation en bois qui assure les différentes servitudes dans la baie.
+6. Embarcation de servitude utilisée par le pilote en 2025
+3.3. Remorquage
+Il n’y a pas de remorqueur dans le port de Pylos. Si le besoin est avéré, les remorqueurs
+viennent de Kalamata ou d’Athènes.
+3.4. Conditions d'accostage
+Pour un bâtiment de longueur supérieure à 80 mètres, il est délicat d’accoster tribord au quai A.
+Le quai B est plus long mais la sonde est de 2 mètres sur les 20 derniers mètres de quai.
+Les navires peuvent également venir poupe à quai à l’extrémité du terre plein (quai C) après
+avoir affourché.
+La jetée offre un quai sur chaque face d’une longueur de 100 mètres environ, l’un orienté au
+183 offrant 15 mètres d’eau, l’autre au 162 acceptant 12 mètres de tirant d’eau. La seule
+présentation possible sur les quais est par le nord, le sud (côté ville) étant, sur chaque quai,
+barré par une digue. Les vents tournants dans la baie peuvent rendre l’accostage délicat.
+Les grands bâtiments doivent mouiller dans l’axe de la jetée et reculer le long d’un des quais.
+Octobre 1999 - QM ANQUETIL : Le bâtiment s’est amarré tribord à quai au poste 2, cap au
+160°. Le quai est bien équipé en bollards, mais très peu défendu et encombré sur les 20 derniers
+mètres. Une fois amarré, l’arrière du bâtiment déborde d’environ 10m. Fort heureusement, Le
+zodiac avait été mis à l’eau après accord du pilote. L’armement a ainsi pu pallier l’absence
+d’équipe de quai. Notre équipe de quai a aussi servi pour l’accostage de l’AZOV Russe qui
+s’est amarré Td à quai poste 2 en mouillant après s’être retourné.
+7. Quai A 185/005° Quai B 160/340° - Pylos
+Août 2025 – BSAM SEINE : Bâtiment accosté bâbord à quai au quai ouest. Le quai long de
+100 m pour 10 mètres de fond est tout à fait adapté pour un BSAM. - Moyens utilisés pour
+l'appareillage et l'accostage : 1 pilote et une équipe de lamaneurs.
+8. Amarrage SEINE BD à quai
+3.5. Amarrage
+QUAI LONGUEUR ORIENTATION HAUTEUR PROFONDEUR BOLLARDS
+A 100 m 185/005 2 m 9 m 6 (tous les 15 m)
+B 105 m 160/340 2 m 8 m 6 (tous les 15 m)
+(2 m sur les 20 m sud)
+Les quais sont bien défendus par des pneus et portent un bollard tous les 15 mètres.
+Octobre 1998 : le quai B est mal défendu dans sa partie sud.
+Août 2025 – BSAM SEINE : A la demande du bord, deux défenses "yokohama", venues
+d'Athènes, ont été mises en place par l'agent maritime. En été un vent de NW se lève en journée
+et provoque du ressac sur ce quai. La présence des yokohamas est impérative pour préserver la
+coque.
+9. Défense "yokohama"
+3.6. Equipement des postes d'amarrage
+Les quais sont alimentés en eau mais les seules bouches disponibles se trouvent au niveau de la
+capitainerie. Pas d’alimentation en électricité.
+Aout 2025 : le quai ouest est équipé d’une alimentation en eau douce. Bien qu’en mauvaise
+état, la bouche d’alimentation OTAN délivre une eau de qualité satisfaisante (eau de la ville).
+L’agent maritime n’a pas été en mesure de fournir les analyses d’eau réalisées par la ville.
+Il n’y a pas d’alimentation électrique possible par le quai.
+10. Raccord OTAN
+11. Raccord utilisé par le bord (SEINE)
+12. Alimentation quai
+3.7. Escales de SNA
+Néant.
+3.8. Escales de TCD/BPC
+Néant.
+CONSIGNES DU PORT
+4.1. Autorités du port
+Monsieur ANAGNOSTOU, commandant du port - : (0723) 22 007.
+capitainerie : (0723) 22 225.
+Capitaine de Corvette BIMPIS CHRISTOS - Chef de la cellule de garde-côtes locale.
+4.2. Circulation du personnel
+Aucune restriction de la part des autorités. Aucune formalité pour l’accès à bord des invités.
+Août 2025 – BSAM SEINE : Il avait été demandé par la ville de mettre un factionnaire sur le
+quai, au niveau des barrières d’accès. Cela n’a finalement pas été nécessaire.
+4.3. Horaire des permissionnaires
+Aucune consigne de la part des autorités.
+Août 2025 – BSAM SEINE : Les horaires habituels du bord ont été appliqués.
+4.4. Tenue des permissionnaires
+Tenue civile excepté durant les cérémonies pour la commémoration de la bataille de Navarin, le
+20 octobre, où le personnel non retenu pour les manifestations était autorisé à sortir en tenue.
+La ville étant sûre, il a été proposé, le 1er jour la sortie en petit blanc jusqu’à 20h.
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille, pas de lieu interdit dans cette station balnéaire très calme et dépeuplée au
+mois d’octobre. Durant la période estivale, la population de touriste est un peu plus importante,
+mais la ville reste calme. On y retrouve essentiellement des touristes grecs, britanniques et
+français.
+4.6. Consignes locales
+Poubelles : pas de benne sur le quai. Un camion passe deux fois par jour (le matin et l’après-
+midi).
+Août 2025 – BSAM SEINE : Réglementation portuaire: un barrage anti-pollution a été mis à
+disposition sans être déployé.
+Une benne a été mise 2 fois à disposition : à l’accostage et avant l’appareillage.
+4.7. Incendie
+Néant.
+4.8. Douane – Police
+Néant
+Août 2025 – BSAM SEINE Numéros utiles :
+4.9. Autorisations diverses
+Autorisation de plongée sous coque. En revanche, la plongée à titre de loisirs dans la baie de
+Navarin est interdite en raison de la présence de chantiers de fouilles archéologiques sous-
+marines.
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Pas de consul honoraire à Pylos. L’agence consulaire la plus proche se trouve à KALAMATA.
+Agence consulaire de France
+147 rue ARISTODIMOU, 24100 KALAMATA
+: 0721 - 25697
+Septembre 1997 : le consul honoraire de Kalamata, Mme COUTSOMITOPOULOS s’est
+déplacée.
+Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+: (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : CV LACOTE
+: 00 30 21 03 39 12 55 (Fixe) - (00 30 69) 37 05 43 08 (Mobile)
+Secrétariat : 724 44 68
+5.2. Autorités locales
+- M. Panagiotis KARVELAS - Maire de Pylos en 2025.
+- M. Constantinos ROBAKIS - Président du conseil municipal ;
+- Mme Elizavet LYBERI - Associée du maire.
+- CC Bimpis Christos – Chef des garde-côtes
+5.3. Visites
+Octobre 1997 - CDT BLAISON : le commandant a rendu visite au maire de PYLOS en tenue 4
+bis.
+En retour, un déjeuner a été offert à bord du “ Commandant BLAISON ” pour l’adjoint au
+maire et son épouse, le président du conseil municipal et l’adjoint au commandant du port.
+Août 2025 – BSAM SEINE : dépôt de gerbe avec l’adj. à l’attaché de défense, le maire et le
+commandant des garde-côtes. A l’issue, un déjeuner officiel s’est tenu à bord avec le maire.
+Une seconde visite du bord a été réalisée pour le commandant des garde-côtes. La tenue était le
+petit blanc (T26).
+5.4. Presse et information
+La commémoration de la bataille de Navarin, le 20 octobre, donne lieu à une grande
+manifestation, particulièrement bien préparée par la Marine russe et couverte par les journaux
+locaux (voir paragraphe 10.6).
+RENSEIGNEMENTS PRATIQUES
+6.1. Monnaie
+La devise nationale est l’Euro.
+Les banques sont ouvertes de 08H00 à 14H00 en semaine, de 08H00 à 13H00 le vendredi. Il en
+existe trois, avec distributeurs pour carte VISA, sur la place centrale.
+6.2. Postes – Courrier
+Le bureau de poste ( : 22.247) donne sur la place centrale, à proximité de la mairie. Il n‘est
+pas ouvert le week-end. Les boutiques ne distribuent pas de timbre.
+L’acheminement du courrier poste navale s’effectue par l’intermédiaire du représentant de
+l’attaché de défense.
+6.3. Téléphone
+Indicatif téléphonique de Pylos : 0723.
+De nombreuses cabines sont présentes, particulièrement au niveau de la place et du port. Des
+cartes (100 unités) sont en vente dans tous les kiosques à journaux.
+Octobre 1997 - CDT BLAISON : le bord ne disposait pas durant l’escale de ligne téléphonique.
+Août 2025 – BSAM SEINE : carte SIM pour le bord
+6.4. Transports locaux
+Les routes nationales sont glissantes par temps de pluie, mais elles sont globalement en très bon
+état. Les seuls moyens de transports locaux sont les bus et les taxis.
+Station de bus (place centrale) - : 22.230.
+- Deux bus directs par jour pour Athènes (durée 6H30).
+- Six bus par jour pour Kalamata (durée 1H00). Le dernier bus part de Kalamata à 19h45 et le
+premier à 05h45.
+Taxis - : 22.555.
+Le taxi est bon marché pour aller de PYLOS à MESSENE.
+Le port du casque sur les 2 roues, bien que d’un usage peu répandu, est obligatoire (notamment
+pour les assurances).
+- AUTO EUROPE - KALAMATA - : 0723 - 22393
+- Agence VERGA – PYLOS
+Août 2025 – BSAM SEINE : véhicule mis à disposition par le ship au profit du commandant.
+La location de voitures est possible directement depuis Pylos.
+RAVITAILLEMENT
+7.1. Combustible
+Par citerne flottante ou camion, raccord standard (femelle DN100 à vis/2,5 pouces à clipper). Il
+est utile de demander à l’avance la liste des caractéristiques du gazole embarqué dès la
+confirmation du ravitaillement.
+La couleur brun foncé du gazole, bien qu’inquiétante, semble normale pour la Grèce.
+7.2. Eau
+Ravitaillement théoriquement possible par le quai mais les bouches se trouvent au niveau de la
+capitainerie.
+Embarquement d’eau effectué par camion citerne :
+SHIP’S WATER SUPPLIES LTD (Kalamata)
+: 0723 22.131 - Fax : 0723 22.545
+Octobre 1999 - QM ANQUETIL : le quai ne dispose toujours que d'une seule bouche ; le
+branchement a dû être confectionné par le bord. La pression est d'au moins 6 bars (laminage sur
+vanne d'alimentation).
+Août 2025 – BSAM SEINE : Branchement en eau douce effectif via le quai ; le bord disposait
+du raccord de manche. Pas de difficulté rencontrée. 15m3 embarqués.
+7.3. Electricité
+Pas de courant disponible par le quai.
+Août 2025 : Le BSAM était autonome en production électrique.
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Les prix sont intéressants pour les produits locaux (fruits et légumes) mais très élevés pour les
+autres denrées.
+Pylos : VRETTAKOS & YANNOPOULOS - : 22-221
+Kalamata : : 0721 82.891 - Fax : 0721 82.865
+Août 2025 – BSAM SEINE : ravitaillement vivres frais d’environ 50 kg. L’agent maritime a
+livré directement le bord via son véhicule. Une commande plus conséquente nécessitera un
+camion isofrigo que l’agent ne devrait pas avoir de difficulté à trouver. Les prix sont corrects.
+7.5. Fournitures diverses
+Eaux noires
+Octobre 1999 - QM ANQUETIL : une barge a eaux noires avait été demandée et accordée ;
+aucune barge ou citerne n'a cependant été fournie durant l'escale par les autorités portuaires.
+Août 2025 – BSAM SEINE : pas de besoin.
+REPARATIONS
+Essentiellement port touristique, Pylos ne présente aucun moyen de manutention ou de
+réparation. : aucun engin de levage, pas d’atelier ni de cale sèche.
+Août 2025 – BSAM SEINE : Achat de matériels conformément aux procédures ALOPS et S-
+GBC 04-2
+POSSIBILITES MEDICALES
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Néant.
+9.2. Règlement de santé
+Néant.
+9.3. Service sanitaire du port : urgences, ambulances
+Permanence capitainerie : VHF 12/16 ou : 22.225
+Urgence hôpital : 22.135
+9.4. Hôpitaux et formalités d'admission
+L’hôpital de Pylos (22 315) est en fait un dispensaire comprenant 1 médecin et 2 infirmières.
+Pas de radiologie possible.
+L’hôpital le plus proche est à Kalamata (1H00 de route : 0721 25.555) Il faut considérer que la
+seule infrastructure de proximité est l’infirmerie du bâtiment.
+9.5. Drogue
+La consommation de stupéfiants, essentiellement le Cannabis, est très répandue dans la
+jeunesse Grecque. En dehors des saisons touristiques, il semble moins facile de
+s’approvisionner, mais il n’est pas rare de croiser des jeunes qui fument des cigarettes
+fortement aromatisées.
+Août 2025 : non observé.
+DISTRACTIONS
+10.1. Sport
+Un complexe sportif se situe au sud de la ville.
+En été tous les sports nautiques. Un club de plongée, sur le quai permet des sorties organisées.
+Hors saison, randonnées et sorties cyclistes. Les routes, bien qu’étroites, sont en bon état.
+10.2. Clubs officiers - Foyers du marin
+Néant.
+10.3. Excursions
+Aux alentours de Pylos
+- Neokastro
+Une des plus belles forteresses grecques. Construite en 1573 par les turcs sur le Mont Agios
+Nikolaos elle fut restaurée par les français puis les grecs après la bataille de Navarin.
+Fermé lundi et jours fériés. Ouvert de 08H00 à 15H00.
+- Ile de Sphakteria
+Belle balade agrémentée de nombreux monuments commémoratifs. Nécessité d’utiliser une
+embarcation (se renseigner dans les cafés du port).
+- Ile Chelonaki ou Nisis Pylos (Little turtle)
+Suite de la promenade avec le mémorial anglais de la bataille de Navarin.
+- Le palais de Nestor
+A 16 kms au nord de Pylos, direction Khora Nestor fut l’une des plus grandes figures de la
+civilisation mycénienne. Il fit de Pylos l’une des plus florissantes cités de Grèce et participa à la
+guerre de Troie, où il se distingua par la sagesse de ses conseils.
+Fermé lundi et jours fériés. Ouvert de 08H30 à 15H00.
+- Methoni
+Ville fortifiée très touristique. Magnifique plage au pied d’une impressionnante forteresse
+vénitienne du XIII siècle. Pylos - Methoni : 7 bus entre 06H00 et 21H00.
+- Koroni
+Ville fortifiée également, avec église et monastère encore tenue par des sœurs. Nombreux bars
+et restaurant sur bas de la ville.
+Péloponnèse
+- ancienne ville de Messini : Site archéologique (15 euros, gratuit moins de 25 ans) très bien
+conservé avec stade, temple, etc. A proximité, un petit monastère ainsi que les vestiges du mur
+qui protégeait la ville.
+- Mystra
+La Sparte antique (la moderne est relativement inintéressante) offre l’évocation saisissante
+d’une ville fantôme du XIV siècle, entourée de remparts et surmontée d’un imposant château
+franc. Guillaume de Villehardorin dut céder Monemvasia et Mystra en guise de rançon à
+Michel VIII, empereur de Byzance, qui s’empressa d’enrichir cette dernière de magnifiques
+églises byzantines.
+La ville garda malgré tout le nom de Mystra ("maîtresse"en patois français).
+Eté : ouvert de 07H30 à 19H00, tous les jours.
+Hiver : ouvert de 08H30 à 15H00 tous les jours.
+La visite complète prend facilement 03H00.
+- Olympie
+Lieu prestigieux (et très touristique) où eurent lieu les premiers jeux olympiques en 776 av J.C.
+A l’époque, les jeux constituaient véritablement une trêve sacrée (les guerres s’arrêtaient) et
+étaient prétexte à de multiples fêtes.
+Très grand site archéologique, assez peu mis en valeur. Le premier stade olympique est bien
+conservé.
+Ouvert de 07H30 à 19H00, 08H00 à 15H00 le week-end.
+10.4. Spectacles
+Néant.
+10.5. Hôtels Restaurants
+Hôtels
+Pylos compte 10 hôtels toutes catégories, dont 4 avec vue sur la mer.
+- Hôtel Miramare (22.751 - Fax : 22.226)
+Sur le port, bien situé, chambres avec salle de bain, bon petit déjeuner.
+- Hôtel Karalis (22.960 - Fax : 22.980)
+26 rue de Kalamata, sur la route surplombant le port.
+- Karalis Beach
+A l’extrême ouest de Pylos, sur la plage. Le plus chic.
+Restaurants
+Pylos compte de nombreux restaurants et tavernes, notamment le long du port.
+Plusieurs restaurants de qualité proposent une carte de produits locaux pour des prix
+raisonnables.
+Restaurants : O Αετός à l’angle près de la mairie, spécialité fruit de mer. Plusieurs petit
+restaurant sur la place propose des gyros pour moins de 10 euros avec boisson.
+10.6. Cérémonies et fêtes locales
+- 23 mars : fête nationale
+- 1er au 15 août : "Navarina", fête typique locale
+- 15 août : Ascension
+- 24 au 30 septembre : Foire locale
+- 20 octobre : Commémoration de la bataille de Navarin.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la
+réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Eglise orthodoxe, visible du port, rue Episkopou Grigoriou.
+Eglise de la Dormition de la vierge Marie à Pylos (culte orthodoxe).
+b) Cimetière français
+Néant.
+
+### SOURCE: 20250827_NP_SNE_B-MAJ-Amers-Pylos.pdf
+2025
+2025
+Monument français
+Citadelle
+Eglise
+ILE
+Jetée
+Attention, deux amers présent dans Pylos sur la carte Senin ne se
+voient :
+- Église : qu’en route finale
+- Monument aux morts : pas du tout
+
+### SOURCE: 20250827_NP_SNE_B-MAJ-Amers-Pylos.pdf
+2025
+2025
+Monument français
+Citadelle
+Eglise
+ILE
+Jetée
+Attention, deux amers présent dans Pylos sur la carte Senin ne se
+voient :
+- Église : qu’en route finale
+- Monument aux morts : pas du tout
+
+### SOURCE: amers (NXPowerLite).ppt
+Jetée 
+ILE
+Monument français
+Citadelle
+Eglise
+
+### SOURCE: moyens (NXPowerLite).ppt
+Pilotine
+
+### SOURCE: quai (NXPowerLite).ppt
+Port de plaisance
+Quai 4
+Quai 1
+Quai 2

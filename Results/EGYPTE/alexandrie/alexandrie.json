@@ -1,0 +1,337 @@
+{
+  "port": {
+    "nom": "alexandrie",
+    "pays": "Égypte",
+    "zone": "MEDOR",
+    "lat": 31.2156,
+    "lon": 29.9525
+  },
+  "quais": [
+    {
+      "nom": "Poste 14",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "cylindre de caoutchouc de 2 à 3 m de long, diamètre 60 cm / tous les 15 m environ",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 16",
+      "axe": "77°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1 m environ",
+      "bollards": "7 bollards régulièrement espacés de 30 m",
+      "defenses": "défenses horizontales tous les 30 m",
+      "coupee": "Le bâtiment doit utiliser sa coupée"
+    },
+    {
+      "nom": "Poste 18",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Postes 20, 22 et 24",
+      "axe": "079°/259°",
+      "type": "plein",
+      "longueur": "480 mètres",
+      "hauteur": "",
+      "bollards": "espacés de 20 mètres",
+      "defenses": "cylindre de caoutchouc de 2 à 3m de long, diamètre 60cm / tous les 15m environ",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 13",
+      "axe": "319°",
+      "type": "plein",
+      "longueur": "320m",
+      "hauteur": "",
+      "bollards": "espacés de 20m",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 4",
+      "axe": "012°/192°",
+      "type": "plein",
+      "longueur": "350m",
+      "hauteur": "",
+      "bollards": "espacés de 25m",
+      "defenses": "Yokohama sur demandes préalables en préparation d’escale",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 1",
+      "axe": "051°/231°",
+      "type": "plein",
+      "longueur": "721m",
+      "hauteur": "2m",
+      "bollards": "37 bollards espacés de 20m",
+      "defenses": "espacées de 10m",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/accostage-navire-cote-alexandrie.png",
+    "photos/amers-alignement-chenal-entree-alexandrie.jpeg",
+    "photos/amers-alignement-chenal-port-alexandrie.jpeg",
+    "photos/amers-entree-port-alexandrie.jpeg",
+    "photos/amers-jetee-port-alexandrie-postes.jpeg",
+    "photos/amers-jetee-port-alexandrie.png",
+    "photos/amers-principaux-port-alexandrie-est.jpeg",
+    "photos/bateau-amarre-quai-alexandrie-2.jpeg",
+    "photos/bateau-amarre-quai-alexandrie.jpeg",
+    "photos/bateau-endommage-quai-alexandrie.jpeg",
+    "photos/bateau-francais-canal-deck-avant.jpeg",
+    "photos/bateau-garde-cotiere-quai-alexandrie.jpeg",
+    "photos/bateau-militaire-soldat-port-alexandrie.png",
+    "photos/bateau-pilotage-port-alexandrie-18.png",
+    "photos/bateau-pilote-raster-port-alexandrie.jpeg",
+    "photos/bateaux-echoues-pres-cote-alexandrie.jpeg",
+    "photos/batiment-militaire-francais-port-alexandrie.jpeg",
+    "photos/batiment-militaire-quai-alexandrie-1020.jpeg",
+    "photos/batiment-militaire-quai-alexandrie-a607.jpeg",
+    "photos/batiment-militaire-quai-alexandrie-egypte.jpeg",
+    "photos/batiment-militaire-quai-alexandrie-ens-anwar-el-sadat.jpeg",
+    "photos/batiment-militaire-quai-port-alexandrie.jpeg",
+    "photos/batiment-portuaire-centre-ville-alexandrie.jpeg",
+    "photos/batiment-postal-poste-20-alexandrie.jpeg",
+    "photos/batiments-cotes-port-alexandrie-saray-ras-el-tin.jpeg",
+    "photos/batiments-militaires-mer-alexandrie.jpeg",
+    "photos/boitier-electrique-quai-alexandrie.jpeg",
+    "photos/bouee-isolee-entree-port-alexandrie.jpeg",
+    "photos/bouees-amarrage-quai-alexandrie.jpeg",
+    "photos/bouees-protection-quai-alexandrie.jpeg",
+    "photos/canal-suez-extension-details-techniques.jpeg",
+    "photos/canal-suez-localisation-port-said.png",
+    "photos/carte-amers-brisees-port-alexandrie.jpeg",
+    "photos/carte-balisage-chenal-port-alexandrie.png",
+    "photos/carte-maritime-amers-approche-port-alexandria.jpeg",
+    "photos/carte-maritime-passes-port-alexandrie.jpg",
+    "photos/carte-nautique-approche-port-alexandrie.jpeg",
+    "photos/carte-navigation-chenal-port-alexandrie.png",
+    "photos/carte-radar-approche-port-alexandrie-poste-4.jpeg",
+    "photos/carte-securite-vigipirate-egypte-alexandrie.jpeg",
+    "photos/chantier-reconstruction-jetee-port-alexandria.jpeg",
+    "photos/chargement-grue-quai-alexandrie.jpeg",
+    "photos/defense-flottante-jetee-lorraine-avril-2023.png",
+    "photos/defenses-fixes-quai-alexandrie-port.jpeg",
+    "photos/defenses-portuaires-alexandrie-jetee-est.jpeg",
+    "photos/degats-quai-port-alexandrie.jpeg",
+    "photos/detail-navire-quai-alexandrie.jpeg",
+    "photos/disjoncteurs-electriques-quai-alexandrie.jpeg",
+    "photos/entretien-coque-bateau-port-alexandrie.jpeg",
+    "photos/etiquette-technique-appareil-electrique-europeen.jpeg",
+    "photos/etiquette-technique-equipement-electrique-europeen.jpeg",
+    "photos/etiquette-technique-materiel-electrique-alexandrie.jpeg",
+    "photos/fender-quai-port-alexandrie.jpeg",
+    "photos/fourniture-coupee-dock-alexandrie-13m.jpeg",
+    "photos/fregate-francaise-amarree-alexandrie-avril-2021.png",
+    "photos/fremm-lorraine-amarrage-avril-2023.png",
+    "photos/helicoptere-surveillance-vol-port-alexandrie.png",
+    "photos/horizon-cotier-port-alexandrie.jpeg",
+    "photos/insigne-marine-alexandrie-fregate-guepard.png",
+    "photos/jetee-port-alexandrie-lampadaires-mer.jpeg",
+    "photos/liste-medecins-cabinet-alexandrie.png",
+    "photos/navire-militaire-quai-alexandrie-cote-porte.jpeg",
+    "photos/navire-militaire-quai-port-alexandrie-2.jpeg",
+    "photos/navire-militaire-quai-port-alexandrie-3.jpeg",
+    "photos/navire-militaire-quai-port-alexandrie.jpeg",
+    "photos/navire-quai-port-alexandrie.jpeg",
+    "photos/navires-port-alexandrie-quai-ensoleille.jpeg",
+    "photos/officiers-marine-roue-timonerie-alexandrie.jpeg",
+    "photos/operations-militaires-navales-helicopteres.png",
+    "photos/patrouilles-maritimes-port-alexandrie.png",
+    "photos/patrouilleur-militaire-mer-alexandrie-362.jpeg",
+    "photos/patrouilleur-police-port-alexandrie.jpeg",
+    "photos/personnel-militaire-navire-alexandrie.jpeg",
+    "photos/phare-petit-ilot-port-alexandrie.jpeg",
+    "photos/phare-port-alexandrie-vue-mer.jpeg",
+    "photos/plan-amarrage-jetee-port-alexandrie.jpeg",
+    "photos/plan-amarrage-navire-quai-alexandrie.png",
+    "photos/plan-amarrage-port-alexandrie.jpeg",
+    "photos/plan-bouees-port-alexandrie-amers.jpeg",
+    "photos/plan-commerces-centre-ville-alexandrie.jpeg",
+    "photos/plan-detaille-port-alexandrie-amarrages-numerotes.jpeg",
+    "photos/plan-detaille-quartier-portuaire-alexandrie.jpeg",
+    "photos/plan-navigation-amers-port-alexandrie.jpeg",
+    "photos/plan-navigation-maritime-amers-alexandrie.jpeg",
+    "photos/plan-navigation-maritime-port-alexandrie.jpeg",
+    "photos/plan-navres-briefing-approche-alexandrie.png",
+    "photos/plan-touristique-port-alexandria.jpeg",
+    "photos/points-depot-permissionnaires-alexandrie.png",
+    "photos/prises-electriques-quai-port-alexandrie.jpeg",
+    "photos/projet-canal-suez-port-said-2015.jpeg",
+    "photos/projet-canaux-navigation-port-alexandrie.png",
+    "photos/protection-quai-pneumatique-alexandrie.jpeg",
+    "photos/raccord-pompage-port-alexandrie.png",
+    "photos/remorqueur-port-alexandrie-mer-bleue.jpeg",
+    "photos/remorqueur-port-alexandrie-type-voitschneider.jpeg",
+    "photos/remorqueurs-navires-port-alexandrie.jpeg",
+    "photos/remorqueurs-port-alexandrie-avril-2021.png",
+    "photos/remorqueurs-port-alexandrie-avril-2023.png",
+    "photos/remorqueurs-port-alexandrie-egypte.jpeg",
+    "photos/robinet-incendie-quai-alexandrie.jpeg",
+    "photos/robinet-incendie-rouille-quai-alexandrie.jpeg",
+    "photos/schema-amarrage-quai-navire-reperes.png",
+    "photos/transfert-carburant-port-alexandrie.jpeg",
+    "photos/vehicule-securise-zone-portuaire-alexandrie.jpeg",
+    "photos/vue-aerienne-jetee-ras-el-tin.jpeg",
+    "photos/vue-ancienne-tour-controle-port-alexandrie.jpeg",
+    "photos/vue-cotiere-port-alexandrie-phare.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "31.2156, 29.9525",
+    "port_apercu": "Alexandrie, située en Égypte, est la deuxième ville du pays avec plus de 4,5 millions d'habitants. Fondée par Alexandre le Grand en 332 avant J.C., elle est aujourd'hui un port très actif et le poumon commercial de l’Égypte. La ville bénéficie d'un climat aride avec des températures agréables toute l'année grâce à l'effet modérateur de la mer Méditerranée.",
+    "att_carac": "L'atterrissage s'effectue à 5 nautiques des côtes. Les amers sont visibles tardivement en raison de la pollution. Les bâtiments au mouillage et les bancs de sable rendent l'image radar peu fiable. Les amers remarquables incluent le phare de Ras el Tin, les mâts radio, et le palais du roi Farouk.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Capitainerie - Alexandria Port Control"
+      ],
+      [
+        "11",
+        "156.550",
+        "Pilotes de la partie extérieure - Sea Pilots"
+      ],
+      [
+        "13",
+        "156.650",
+        "Pilotes du port - Harbour Pilots"
+      ],
+      [
+        "67",
+        "156.375",
+        "Capitainerie - Alexandria Port Control"
+      ]
+    ],
+    "ep_salut": "Salut à la terre dans le port extérieur, avant de rentrer dans le port intérieur. Salut rendu par un bâtiment au mouillage devant le palais de RAS EL TIN.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 et 11 pour les pilotes extérieurs, VHF 16 et 13 pour les pilotes du port.",
+    "ep_pilotage_obs": "Les pilotes peuvent être directifs et intrusifs. Il est conseillé de confirmer les détails de la manœuvre avec le pilote.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs peuvent ne pas toujours obéir aux ordres du pilote. Une attention particulière doit être portée à leur manœuvre.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76",
+    "rav_comb_obs": "Ravitaillement par camions citernes. Débit : 58 m3/h. Qualité : Densité 0.8431, TCF 1.15.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Approvisionnement par barge (capacité 1000 tonnes). Un certificat d’analyse peut être fourni le premier jour. Débit estimé : 25 m3/h.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "L'alimentation des navires par la terre n'est pas prévue par les autorités du port.",
+    "med_ssp": "Hôpital Ras el Tin des forces navales situé dans la base navale, avec accès prioritaire. Pour davantage de facilité, passer par l’officier de liaison.",
+    "med_hopitaux": "Hôpital Ras el Tin des forces navales; Hôpital El Salama – Semouha, Adresse : 35 rue Mohamed Bahaa Al Din Al Ghouri, Sidi Gaber, Alexandrie; Hôpital El Salama – Al Chalalat, Adresse : 7 rue Mohamed Motawaa, de la rue Sultan Hussein, El Chalalat, Alexandrie; Nouveau Centre Médical – Semouha, Adresse : Avenue 14 mayou « 14 mai », Semouha, Alexandrie",
+    "telephones": [
+      [
+        "Police",
+        "122",
+        ""
+      ],
+      [
+        "Ambulance",
+        "123",
+        ""
+      ],
+      [
+        "Pompiers",
+        "125",
+        ""
+      ],
+      [
+        "Ambassade de France au Caire",
+        "(002) 02 3567 32 00",
+        ""
+      ],
+      [
+        "Consulat Général à Alexandrie",
+        "(002) 03 4847 950",
+        "Urgences pour Français en difficulté uniquement : (002) 0122 210 4133"
+      ],
+      [
+        "Attaché de défense",
+        "002 0127 592 0772",
+        "Fixe : 002 02 3567 3236"
+      ],
+      [
+        "Attaché naval",
+        "002 0122 788 0326",
+        "Fixe : 002 02 3567 3237"
+      ],
+      [
+        "Attaché adjoint coopération",
+        "002 0127 592 1209",
+        "Fixe : 002 02 3567 3291"
+      ],
+      [
+        "Coopérant Alexandrie",
+        "002 0109 0313947",
+        ""
+      ],
+      [
+        "Astreinte MDD",
+        "002 0122 215 6670",
+        ""
+      ]
+    ],
+    "cp_autorites": "La base navale d’Alexandrie est commandée par un officier général (contre-amiral voire vice-amiral) et le directeur du port civil est généralement un capitaine de vaisseau en retraite.",
+    "cp_circulation": "Découchés déconseillés hors excursions organisées. Excursions proposées au Caire ou à Alexandrie par le prestataire de tourisme conseillé par la MDD (MAGI TOURS habituellement). Dernière rentrée des permissionnaires : 01h00. Tenue : épaules et jambes couverts, en particulier pour le personnel féminin. Comportement : discret, vigilant et respectueux des coutumes locales. Déplacements isolés à éviter.",
+    "cp_locales": "Les déplacements à pied sont strictement interdits dans la base navale. Une liste de l’équipage et des excursionnistes doit être transmise à la MDD Le Caire au moins une semaine avant l’arrivée en escale.",
+    "cp_incendie": "La plupart des remorqueurs sont équipés d'une pompe à incendie. Port civil : brigade de pompiers située près de porte n° 10 du port.",
+    "cp_douane": "De nombreux fonctionnaires des douanes et de la police, en tenue civile, circulent aux abords de la gare maritime. Port civil : la surveillance des abords du bâtiment en visite est assurée par la police du port de manière permanente et rigoureuse.",
+    "cp_autorisations": "Les plongées de visite de coque sont impérativement soumises à l'autorisation préalable de l'officier de liaison. Les plongeurs sont systématiquement accompagnés par des plongeurs de la marine égyptienne. Mise à l’eau d’embarcations interdite.",
+    "cultes_lieux": "Eglise des pères Lazaristes (70, rue SABAA BANAT), messe samedi 17H00; Cathédrale Sainte-Catherine (place Sainte-Catherine), messes : dimanche 08h00 - 12h00 (en français) ; samedi 08h00 - 18h00 (en italien); Eglise Notre Dame Égypte (rue de Port Saïd), messe dimanche 19h00",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (med_hopitaux: Hôpital Ras el Tin des forces navales; Hôpital El Salama – Semouha, Adresse : 35 rue Mohamed Bahaa Al Din Al Ghouri, Sidi Gaber, Alexandrie; Hôpital El Salama – Al Chalalat, Adresse : 7 rue Mohamed Motawaa, de la rue Sultan Hussein, El Chalalat, Alexandrie; Nouveau Centre Médical – Semouha, Adresse : Avenue 14 mayou « 14 mai », Semouha, Alexandrie)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.550)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.650)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.375)"
+      }
+    ]
+  }
+}

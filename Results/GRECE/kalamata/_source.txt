@@ -1,0 +1,452 @@
+### SOURCE: Kalamata.doc
+
+Guide particulier du port de Kalamata
+(Grèce - Péloponnèse)
+
+Edition : 1991                                                    
+
+Dernière correction :                                       
+JANVIER 2009                                                               
+	
+Derniers bâtiments ayant fait escale dans ce port :
+BISON:                                                                              Janvier 2000
+GAZELLE :					      Février 2005
+TAAPE :					         Mars 2006
+CHEVREUIL :                                                      	     Octobre 2006
+TAAPE :					      Janvier 2009
+CDT DUCUING :	 Janvier 2009
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Le péloponèse : 3500 ans d’histoire
+Le nom de Morée, autre appellation du Péloponnèse, signifie "feuille de mûrier" et cependant cette vaste région du continent grec ressemblerait plutôt à une feuille de figuier dont l'isthme de Corinthe figurerait le pétiole. Ce qui frappe ici, bien plus que toutes les comparaisons botaniques, c'est l'étonnante quantité de ruines de toutes sortes semées dans des paysages. 3500 ans d'histoire ont laissé sur cette péninsule de 21 500 kilomètres carrés plus de traces visibles et déchiffrables que dans tout autre pays d'Europe. Il est rare qu'un vide de cent années, imputable  des invasions barbares catastrophiques telles celle des Doriens, au 11ème siècle avant J.C., ou celle des Turcs, au 15ème siècle de notre ère, interrompe la noble succession des temples, palais, églises, châteaux médiévaux et mosquées illustrant le déroulement de l'histoire depuis des millénaires.
+Le Péloponnèse, île de Pélops, doit son nom au fils de Tantale dont la descendance, marquée d'une atroce fatalité, domine l'histoire demi-légendaire de l'époque mycénienne. Ce fut la grande époque de la péninsule bien que par la suite, et à trois reprises, le Péloponnèse ait été appelé à jouer un rôle éminent dans les affaires du monde : quand Sparte contribua de façon décisive à la défaite de la Perse, au 5ème siècle avant J.C. et, après la guerre du Péloponnèse, domina pour un temps les autres cités grecques ; quand enfin l’évêque de Patras, en 1821, leva contre la domination turque l'étendard de la révolte. Mais le Péloponnèse a donné  à l'humanité quelque chose de bien plus important que ces victoires tôt évanouies, car c'est sur son territoire que se déroula pour la première fois une grande compétition pacifique : les Jeux Olympiques. La signification morale et spirituelle des Olympiades fut bien comprise du français Pierre de Coubertin qui les fit renaître avec l'immense succès que l'on sait.
+La messenie
+La Messenie est du point de vue administratif une création relativement récente. Aux temps préhistoriques cette région s'appelait "Messène" qui signifie si l'on se réfère à l'étymologie indo-européenne du mot - "pays du milieu" ; la Messenie était en effet un état neutre situé entre les puissants royaumes mycéniens de PYLOS et de SPARTE. 
+Sa capitale était alors PHARAE construite sur le site actuel du "kastro" de KALAMATA. Six autres villes faisaient partie de la province qui s'étendait jusqu'au Stencylarus dans le Nord, l'embouchure de la rivière Pamisus dans le Sud et le village de Thamames dans l'Est. La partie occidentale de la province - de la rivière Alphéios au cap d'Akritas constituait le royaume pré-dorien des Néléides avec PYLOS comme capitale. Le centre administratif de ce royaume était situé sur la colline d'Englianos où furent découverts en 1939 le palais de Nestor et de nombreuses tablettes inscrites en linéaire B. Huit autres villes faisaient partie du Royaume de PYLOS. En 1200 (av. J.C.) les colonies achéennes furent détruites. Au XIème siècle (av. J.C.) les Doriens fondèrent un nouvel état avec Andania comme capitale, contrôlant ainsi les plaines fertiles s'étendant jusqu'aux rives du Golfe de Messenie. L'année 740 (av. J.C.) vit le début des guerres messéniennes avec SPARTE. La dernière de ces guerres prit fin en 455 (av.J.C.). Les messéniens, commandés par Epaminondas et soutenus par les Thébains, libérèrent leur pays et fondèrent en 369 (av. J.C.) MESSENE sur les contreforts du mont ITHOME.
+En 146 (av.J.C.) la Messénie fut soumise par les Romains et ravagée par la suite par les Goths et les Avarènes. A partir du XVIème siècle de notre ère - époque de la conquête turque - elle disparut totalement de l'histoire de la Grèce.
+Durant le temps de la conquête franque la Messénie  était partagée en deux baronnies : celle de KALAMATA et celle de ARCADIA/DYPARISSIA. METHONI et KORONI devinrent ensuite deux ports importants aux mains des Vénitiens. En 1498 la Messenie fut envahie et occupée par les turcs. KALAMATA fut libérée le 23 mars 1821. La première armée révolutionnaire grecque avait été formée dans cette ville de même que la première Assemblée grecque : le Sénat messénien qui adressa aux Cours d'Europe l'appel devenu célèbre depuis. Le premier journal de la Révolution , "le Clairon grec", fut aussi publié à KALAMATA.
+La Messénie est l'une des régions les plus fertiles de la Grèce. Le sol y est riche et le climat tempéré. La région de KALAMATA est réputée pour ses olives, ses figues, ses raisins et ses primeurs. En 1976, le montant des exportations de la région s'élevait à 350 millions de nos francs.
+KALAMATA (42 000 habitants)
+La KALAMATA moderne construite par les Français en 1829 a terriblement souffert du tremblement de terre du 13 septembre 1986. La reconstruction, commencée aussitôt est lente malgré les sommes importantes allouées par la CEE.
+Il faut cependant voir le KASTRO ou le château de VILLEHARDOUIN que les Turcs firent sauter en 1685. A noter aussi dans le bazar, l'église byzantine des Saints Apôtres datant du Xème siècle. Jusqu'à la mer, des vergers d'orangers et de citronniers s'étendent sur plus de trois kilomètres ; les plages, séparées l'une de l'autre par le port, sont agréables. Le long du front de mer s'alignent des restaurants réputés pour leur poisson et en été musique et mouvement animent le bord de mer jusqu'à une heure tardive.
+Communauté francophone
+L'Institut français de KALAMATA est très actif et compte actuellement 420 élèves de tout  âges, d'où la présence d'une communauté parlant le français et comprenant de nombreux professeurs de français.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 5
+Livre des feux DE
+Cartes
+- française n° 7195 (Baie de KALAMATA)
+- britannique n° 2404 (port) Cette carte n’est pas très intéressante. Utiliser la carte grecque 222/2.
+- - Grecque n° 222/2 Cette carte, si elle n’offre pas d ’avantage une vue d’ensemble des approches, présente une vue agrandie du port.
+L’édition d’une carte couvrant la baie serait souhaitable (échelle trop grande sur la carte française 7195). 
+Les cartes et ouvrages du SHOM décrivent parfaitement les dispositions et les manœuvres d’accès au port. L’entrée, le chenalage et la sortie du port se sont effectués sans le concours des services de pilotage.
+
+2.2. Caractéristiques particulières
+Le phare du cap KITRIES est le seul amer vraiment remarquable dans la baie de KALAMATA.
+L'église ANASTASI, située à l'est du port, en 37°01,5N/022°07,5E, constitue un amer remarquable en relèvement constant pour l'approche du port.
+La jetée Est du port de KALAMATA est en partie détruite.
+Les feux d’entrées du port sont très visibles, de même qu’un vieux silo dans la partie ouest du port.
+L’intérieur de la baie n’est pas protégé par vent de N.O., en raison d’une ouverture dans le relief côtier. Les sautes de vent sont facilement observables. Néanmoins, à l’approche du port, protégé par son relief environnant, le vent tombe très nettement.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+La capitainerie du port veille le chenal 12.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de batterie de salut.
+
+3.2. Pilotage
+La station de pilotage dispose d'un seul pilote .
+Le pilote est de bon conseil et parle un anglais correct.
+On contacte le pilote sur VHF, chenal 12 et il embarque  0,5 Nq dans le sud du port.
+La pilotine est une petite vedette de faible puissance (vitesse max. : 6 nds). Le pilote demande de ne pas dépasser la vitesse de 5 nds dès le franchissement des passes.
+
+3.3. Remorquage
+Un remorqueur semble être disponible à tout instant à KALAMATA. D’une puissance d’environ 1000 CV, il est d’un modèle ancien et manœuvre comme il l’entend. Imprévisible, il peut parfois devenir dangereux. Il ne possède pas de croc à largage rapide. Ce sont les membres de l’équipage qui décapellent la remorque avant de la jeter à la mer.
+Janvier 2009 – CDT DUCUING :
+Le remorqueur utilisé pour la manœuvre d'appareillage a manœuvré doucement et conformément aux instructions du pilote. Cependant, il a largué la remorque à une quarantaine de yards du bâtiment, sans se rapprocher, malgré la consigne donnée par le pilote.
+
+3.4. Conditions d'accostage
+Les manœuvres sans remorqueurs et par vent faible ne présentent pas de difficulté pour des bâtiments de la taille d'un aviso ou plus petits.        
+La jetée Sud est bordée de bloc de pierres (glissement des blocs lors du séisme) et il faut s'en écarter largement.
+Par beau temps et avec l’aide d’un remorqueur, l’accostage d’une frégate ne pose pas de problèmes   majeurs en dépit de l’espace de manœuvre réduit à 2 longueurs de bâtiment environ. En revanche, par vent de sud, l’accostage comme l’appareillage ne peuvent s’effectuer sans remorqueurs et sans doute dans des conditions inconfortables.
+
+3.5. Amarrage
+Les postes 1, 2 et 3 sont dragués à 7 m.
+Le poste 6 est dragué à 9 m et le poste 7 à 10 m.
+Le poste 8 n'est utilisé que pour des bâtiments de plaisance ou de pêche en raison des faibles fonds (4 m).
+
+3.6. Equipement des postes d'amarrage
+Quai n° 7 : Le quai ne dispose pas d’un réseau d’alimentation électrique 380V 50H. L’embarquement en eau douce n’a présenté aucun problème (12 tonnes par manche de 45
+Les postes 6 et 7 sont bien équipés en défenses, pour des bâtiments de petite taille uniquement
+Les quais sont équipés de bollards et de défenses tous les 20 m.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant du port : Assimilé au grade de Capitaine de Corvette - ( : 22 218
+Le Commandant du port est également l'administrateur local des affaires maritimes et le Commandant des gardes côtes.
+
+4.2. Circulation du personnel
+Aucune restriction.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments.
+
+4.4. Tenue des permissionnaires
+Aucune consigne locale.
+
+4.5. Patrouilles - Lieux interdits
+Port surveillé par des vigiles dépendant du port, présence de nombreux vigiles sur la zone autour du bateau et à l’entrée du port. La nuit le portail à l’entrée est fermé et il n’y a plus de surveillance à ce niveau. Par contre la zone autour du bateau reste toujours sous surveillance. Malgré l’apparente faiblesse du dispositif les vigiles sont très réactifs et le dispositif monte très vite à une vingtaine de vigile en cas de problème.
+
+4.6. Consignes locales
+Il n’y a pas de lieu interdit, toutefois il faut être méfiant en général de l’hostilité de certains grecs vis à vis des étrangers. En 2009, quatre jeunes quartier-maîtres se sont fait « pièger » dans une affaire de dégradation de véhicules qui leur a été imputée. La procédure judiciaire se met très vite en place et il est alors difficile d’arriver à négocier. Il convient donc d’une manière générale, d’être très prudent et d’éviter tout affrontement même verbal avec la population. 
+
+4.7. Incendie
+( : 199 depuis une ligne locale.
+
+4.8. Douane – Police
+Les douanes sont à l'entrée du port - ( : 22310.
+Le Commissariat central de Police se trouve au centre ville
+ARISTOMENOLOUS, 46
+( département sécurité : 22 611
+( département police touristique : 23 187
+( département police trafic : 25 444
+
+4.9. Autorisations diverses
+Plongées : visites de coque possible après avoir prévenu la capitainerie du port (VHF 12).
+Pas d’information
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul honoraire : Mr Aristide MOUNTZOURIS (octobre 2006)
+( bureau : 27 210 92 455
+ portable : 697 299 31 12
+Disponible et efficace, il s’assure de la satisfaction de tous les besoins des bâtiments en escale.
+Ambassade de France en Grèce
+5 - 7, Avenue Vsileos Constantinou - 10674 ATHENES
+( : ( (00 30 210) 339 10 00 (depuis la France) - Fax 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : COL SMITH 
+( : 724 02 57 - (00 30 69) 37 05 43 08 (portable)
+( Secrétaire : 724 44 68 – 693 219 41 36 (portable)
+c) La communauté francophone compte environ environ 400 personnes.  
+
+5.2. Autorités locales
+Par ordre de préséance :
+- Evêque de MESSENIE, Mgr CHRISOSTOUMOS
+- Préfet de MESSENIE
+- Maire de KALAMATA
+- Colonel commandant la base aérienne
+- Colonel commandant le 9ème régiment d'infanterie
+- Commandant du port (chef des garde-côtes).
+
+5.3. Visites
+Octobre 2006 – Chevreuil – Visites rendues auprès de :
+ M. le commandant du port - CC TOUNTAS
+ M. l’archevêque de Kalamata - MONSEIGNEUR CHRISOSTOMOS
+ M. le maire de Kalamata - M. KOUTSOULIS (sortant en octobre 2006)
+ M. Le préfet de Messenie - M. DRAKOS
+
+Janvier 2009 – CDT DUCUING :
+Même circuit de visites
+
+5.4. Presse et information
+Janvier 2009 – CDT DUCUING :
+A la préfecture, des journalistes étaient présents lors de la visite officielle. Une interview à bord a ensuite été organisée.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Poste située à proximité de la capitainerie du port ouverte du lundi au vendredi de 07h00 à 14h00.
+Fermée samedi et dimanche.
+Le vaguemestre se présente pour retirer les dépêches destinées au bâtiment.
+Le week-end possibilité de récupérer à l'agence OLYMPIC AIRWAYS par l'intermédiaire du consul.
+
+6.3. Téléphone
+Plusieurs lignes téléphoniques sont installées à l’accostage des bâtiments. Certaines lignes téléphoniques peuvent être raccordées à l’ADSL.
+Nombreuses cabines à cartes reliées à la France par le réseau automatique. Cartes en ventes dans les nombreux kiosques à journaux, près des quais notamment. 
+Numéros de téléphone utiles: 
+- Consul honoraire : ( 23 072 Mr MOUNTZOURIS 
+- Commandant du port : ( 22 218
+- Police (urgences) : (23 187 ou 25 444 ou 100
+- Hôpital (urgences) : (25 555 ou 169
+Pas de lignes téléphoniques fixes disponibles sur le quai (portable loué auprès de l’agent maritime) . 
+
+Janvier 2009 – CDT DUCUING : 
+L'interface de l' autocommutateur du bord avec le réseau "RTC" grec n'a pu être effectuée suite incompatibilité de la tonalité avec notre installation. 
+En conséquence, le standard n'a pas été activé. Deux lignes téléphoniques ont été tirées en direct à partir des installations du quai et mises en place à la coupée.
+
+6.4. Transports locaux
+Taxis : prix corrects.
+Aérodrome à MESSINI (9 km de KALAMATA).
+Un vol quotidien pour ATHENES en soirée.
+Chemin de fer
+Une ligne de chemin de fer vers ATHENES : 
+7 heures de train - 4 trains par jour.
+Etat des routes
+Bon état des routes principales. Pour se rendre à OLYMPIE, préférer la route côtière plus rapide et en meilleur état.
+Les routes secondaires sont parfois en mauvais état (METHONI - KORONI).
+Location de voitures
+HANIATIS - 1, IATROPOULOU STR
+(( : 22492 - 27694 - 26025 - 25300. 
+Attention, le port du casque sur 2 roues, bien que peu répandu, est obligatoire pour les assurances.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement en gazole possible à quai.
+Gazole transporté par camions citerne SHELL à partir d'ATHENES.
+Ravitaillement sur rade impossible.
+
+7.2. Eau
+Ravitaillement en eau possible à quai seulement.
+Quai 6 raccordement type tuyau d’arrosage.
+Quai 7 raccordement manche de 45.
+Bonne qualité de l'eau. Attention aux restrictions en été.
+Octobre 2006 – Chevreuil – A l’issue de l’escale, l’agent maritime a présenté au Chevreuil une facture d’eau alors que cela n’était pas prévu initialement. Par ailleurs, il n’y avait pas de compteur au raccord sur le quai. Toutefois, l’agent à laissé au Chevreuil le soin d’évaluer la quantité qu’il avait consommé, sans discuter.
+Janvier 2009 : idem, la quantité d’eau embarquée a été donnée par le bord.
+
+7.3. Electricité
+Pas d’alimentation électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Vivres fournis par M. SPIROS KARABETSOS
+173, avenue Navarinoy - (( : 26 038 - 29 677
+par l'intermédiaire de J. VRETTAKOS et J. GIANNOPOULOS
+5, Navarinou Str. KALAMATA - ( (:  82 891 - 82 465.
+Prix et qualité corrects, mais choix limité (absence de catalogue).
+Lors de l’escale de l’Aviso « Commandant Ducuing »,  le shipshandler désigné par le consulat était le suivant :
+YIANNIS DIM. GELASAKISShipping Agent34 , Souda Square , Chania Crete 73200 Greece.Tel : +30 28210 81478 / 89065 Fax : +30 28210 89334 Mobile Phone : +30 6946 950090            E-Mail : info@stc.gr ,  http://www.stc.gr
+Il nous a ravitaillé pour l’escale de Kalamata et pour celle de La Sude (Crète). Il nous a fournit un catalogue, par mail, qui est assez fourni. Envoi de la commande par internet et réponse du ship accusant réception. Il est conseillé d’envoyer aussi la commande au consulat, pour info, à l’adresse suivante : adathenes@yahoo.fr.
+Heures d’ouverture des magasins :
+- Lundi - mercredi - samedi : 08h00 à 13h30.
+- Mardi - jeudi - vendredi : 08h00 à 13h00 et 17h00 à 20h00.
+Spécialités locales : 
+- Foulards et autres articles de soie (en ville ou au couvent où les nonnes tissent la soie sur de vieux métiers à tisser).
+- Olives noires.
+- Figues séchées.
+- "Ouzo" et "Raki", deux boissons préparées dans la région.
+- Gâteaux secs au sésame : "PASTELI".
+
+7.5. Fournitures diverses
+Evacuation des ordures :
+Un camion benne passe en principe sur le quai tous les jours, 2 fois par jour.
+Conditionnement des ordures en sacs plastiques.
+Janvier 2009 – CDT DUCUING :
+Des bennes à poubelles de 1 m3 ont été mises en place sur la quai. Pas de ramassage au cours de l’escale.
+
+REPARATIONS
+Néant.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Néant.
+
+9.2. Règlement de santé
+Il n’existe pas de banque du sang ; en cas de transfusion, il appartiendrait au bord d’approvisionner l’hôpital.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Urgence : ( 100.
+Permanence capitainerie du port : VHF chenal 12.
+
+9.4. Hôpitaux et formalités d'admission
+Pas d’information 
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Des rencontres sportives (volley, football) contre des équipes de haut niveau peuvent être organisées par l’intermédiaire du consul honoraire.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Les excursions intéressantes sont les suivantes :
+Le MAGNE : Région pittoresque le long de la côte. Eperon central du Péloponnèse terminé par le cap Matapan.
+SPARTE - MYSTRA (60 km) :
+Il ne reste pas grand chose de SPARTE antique, seuls quelques vestiges du temple d'Artémis et du sanctuaire d’Apollon MISTRA, situé à 5 km de la SPARTE moderne offre l'évocation saisissante et unique d'une ville byzantine des XIVème et XVème siècles entourée de deux remparts et couronnée par une imposante forteresse construite par Guillaume de Villehardouin.
+OLYMPE (130 km) :
+Lieu prestigieux où eurent lieu les premiers jeux olympiques. Cadre agréable. Vestiges du temple de Zeus, temple de Hera, du premier stade olympique. Nouveau musée à proximité du site. Ouvert de 08h00 à 19h00 (dimanche de 08h30 à 15h00) fermé le 1er janvier, 1er mai, 25 mars, Pâques, Noël.
+PYLOS - METHONI - KORONI :
+PYLOS (54 km de KALAMATA), voir le palais de Nestor, admirablement conservé, le musée de Hora. Panorama à partir du palais.
+La baie de Navarin où eut lieu en 1827 la bataille navale qui aboutit  à l'indépendance grecque.
+METHONI, magnifique ville fortifiée merveilleusement située, les fortifications sont un exemple de l'architecture militaire vénitienne. Cette place forte et celle de KORONI furent les deux premières têtes de pont établies en Grèce par les Vénitiens.
+KORONI, pittoresque petit fort dont les maisons sont étagées sur un promontoire couronné par une imposante citadelle vénitienne et turque.
+Grottes de DIROS (71 km de KALAMATA).
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+Hôtels 
+REX - Aristomenous 26 -  (22 334.
+Restaurants
+Nombreux petits restaurants et tavernes le long de la plage.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires
+De nombreuses petites églises orthodoxes dont les horaires sont très variables.
+Religion orthodoxe très présente (98 % des Grecs sont orthodoxes).Evêque très influent.
+b) Cimetière français.
+Néant.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

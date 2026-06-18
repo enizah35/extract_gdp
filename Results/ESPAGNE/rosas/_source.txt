@@ -1,0 +1,383 @@
+### SOURCE: Rosas.doc
+
+Guide particulier du port de Rosas
+(Espagne)
+
+Edition : 2004                                                    
+
+Dernière correction :                                         
+Juillet 2015
+
+Dernier bâtiments ayant fait escale dans ce port :
+GREBE:                                                                 Janvier 2004
+BELIER :				              Mai 2005
+CAPRICORNE :				              Mai 2006
+BISON :					         Janvier 2011
+BELIER:                                                                      Juin 2015
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+- Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Latitude 42° 15 N longitude 003° 11 E, la ville de Rosas, située au carrefour de la chaîne de rodes, de la mer méditerranée et de la plaine de l'emporda fut le théâtre de l'arrivée des civilisations
+grecque et romaine, et a vu défiler toutes sortes de navigateurs, commerçants et pirates.
+La valeur stratégique de la cite a provoqué de nombreux sièges et batailles. Maints vestiges de ce passé historique sont visibles au parc archéologique de la citadelle et le plus grand dolmen de catalogne peut être admiré au cours de l'itinéraire mégalithique proposé par la ville.
+Son littoral protégé et la proximité du golfe du lion font de Rosas le principal port de pêche de la Costa brava. La qualité de ses eaux attire de nombreux touristes depuis le 19e siècle, faisant passer de nos jours, le nombre d'habitants de 15000 hors saison a quelques 120000 pendant la saison estivale.
+Rosas dispose de nombreuses plages pourvues de tous les services, le drapeau bleu y flotte en général, d'autres sont encore vierges.
+Toute l'année la ville de Rosas offre des activités culturelles, commerciales, sportives et gastronomiques. Le carnaval, la fête de la St-jean et la fête patronale sont notamment l'occasion de
+manifestations festives très animées.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 1
+Cartes françaises n° 7505 et 7298
+La carte du port 7298 n’est pas publiée par le SHOM, bien qu’indiquée sur les cartes d’approches elle n’apparait pas dans le catalogue des cartes.
+
+2.2. Caractéristiques particulières
+L’atterrissage sur la baie de ROSAS est aisé au radar, la côte étant bien découpée , le cap CREUX
+avec son phare offre un bon amer .
+Plus prés de la côte le phare de cala nans au nord de la baie puis le phare de la Batterie (pointe sud de ROSAS)
+et la tour de Ampuria Brava  ( uniquement représenté sur la carte 7298 ) sont les principaux amers.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Pas d’information.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut
+
+3.2. Pilotage
+Un pilote peut être demandé, il vient alors de Palamos suivant les disponibilités. La maîtrise de la manœuvre dans le port de Rosas par le pilote de Palamos peut s'avérer sujette a caution, elle est en tout cas conditionnée par sa connaissance des éventuelles modifications architecturales effectuées sur le site portuaire.
+
+3.3. Remorquage
+Il n'y a pas de remorqueur a Rosas. Le canot de sauvetage du port qui fait office de pilotine peut éventuellement servir de pousseur.
+
+3.4. Conditions d'accostage
+L'accostage au quai Ponienté (bord extérieur) ne pose pas de réelle difficulté. Il doit être seulement tenu compte du mouvement de chalutiers en tout début de matinée et en fin d'après-midi sauf le week-end. La darse n'est pas protégée du vent d'ouest et de la houle d'ouest. les digues basses n'offrent pas non plus de protection au vent.
+
+Juin 2015 – Bélier : Le quai Pescadores n’est pas défendu et le Bélier a du utiliser ses defenses ; les bollards sont d’un espacement irrégulier et petit.
+Le nom des quais reste vague malgré les demandes auprès du pilote.
+
+
+
+3.5. Amarrage
+Le bord extérieur du quai Ponienté est orienté au 350 et mesure 450 mètres de long pour une profondeur de 7m.
+
+3.6. Equipement des postes d'amarrage
+Le quai Poniente n'est pas garni de défense et se compose d'une marche située à une profondeur variant de manière inégale entre 4m et 5m. Ce quai est équipé de gros bollards tous les 40 mètres et de petits bollards intermédiaires qui ne peuvent recevoir qu'une aussière et son double. Par vent violent de secteur ouest, le quai devient inconfortable.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant la marine à Rosas : Capitaine de Vaisseau de la marine royale espagnole.
+
+4.2. Circulation du personnel
+Aucune restriction de la part des autorités.
+
+4.3. Horaire des permissionnaires
+Aucune consigne particulière, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+- Patrouilles de la Guardia Civile et de la police autonome.
+- Aucune patrouille demandée au bord. Pas de lieux interdits.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+Numéro d'urgence
+Pompiers  :                     085
+Mossos d'esquadra :        088
+Numéros locaux
+Pompiers :                       25 67 72
+Croix rouge :                   67 45 45
+Ambulance urgence :        15 15 15
+
+4.8. Douane – Police
+Il n'y a pas de bureau des douanes à Rosas
+Numéro d'urgence
+Police :                           092
+Guardia civil :                 062
+Numéros locaux
+Police :                           15 37 15
+Guardia civil :                 25 62 72
+
+4.9. Autorisations diverses
+Plongée autonome : Contacter le commandant de la marine a Rosas. Des plongées avec la guardia civil sont possibles. Elles sont supervisées par la guardia civil selon un protocole de surveillance signé entre l'unité et la guardia civil.
+Contacts pour joindre directement l'équipe de plongée  de la guardia civil :
+Tél 972-75-11-36 - Portable 639-10-79-54 - e-mail gi-cmd-girona-geas @ guardiacivil.org
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Le consul honoraire à FIGUEIRAS s’est occupé de l’escale du PLUTON.
+Ambassade de France en Espagne
+Calle Salustiano Olozaga n° 9 - 28001 MADRID
+( : (00 34) 91 423 89 00 (depuis la France) - Fax : 91 423 89 01
+b) Militaire
+Attaché de Défense : CV 
+( : 91 423 89 70 )
+c) Personnalités françaises diverses
+Une forte communauté française est présente à Rosas et à Empurriabrava dont 'l'amicale des français du haut Ampurdan et leurs amis francophones' constitue la manifestation publique.
+
+5.2. Autorités locales
+- Maire
+- Commandant de la Marine à ROSAS
+- Commandant local de la garde civile
+- Commandant local de la police Catalane.
+
+5.3. Visites
+PLUTON : Visite de courtoisie au Maire.
+
+5.4. Presse et information
+PLUTON : Presse locale présente à l’accostage.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Heures d’ouverture de la poste centrale du lundi au vendredi : 09:00 à 12:00  14:00 à 17:00
+Pas d’acheminement de courrier à cette escale.
+
+6.3. Téléphone
+PLUTON : Pas de raccordement téléphonique à cette escale , un téléphone portable a été prêté au bord par l’autorité consulaire.
+
+6.4. Transports locaux
+PLUTON : Des prospectus d’agences de location de véhicules ont été remis au bord par le consul honoraire.
+Taxis : 25-64-48
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas d’information.
+
+7.2. Eau
+Eau douce sur le quai, ravitaillement par tuyau type jardinage, raccord rapide fourni par les services techniques de la ville. Pas de compteur, le gérant du port demande une estimation d’embarquement à l’issu du ravitaillement.
+Débit 100litres/minute.
+
+7.3. Electricité
+Alimentation électrique en 380 V 40 A disponible sur le quai , prise fournie par les services techniques de la ville.
+Juin 2015 – Bélier : Aucun groupe électrogène disponible. Le Bord est resté sur groupe electrogène bord toute l’escale.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Boulanger :
+INDUSTRIAL DANES S.A , FLECA – PATISSERIA
+Avinguda Jaume 25   17480 ROSAS
+Tél : 972 25 67 42
+Produits de bonne qualité à des prix raisonnables
+Produits frais :
+SPAR CERVERA Maria Cervera  Jofre 17480 ROSAS
+Fax : 00-349-72-25-61-38
+Produits laitiers et légumes à des prix intéressants et de bonne qualité , schipchandler sur le quai à l’arrivée du bâtiment et livraison effectuée le lendemain matin.
+Ce n'est pas un shipchandler mais les livraisons sont effectuées le lendemain du jour de la commande. En cas de fermeture, il est toujours possible de profiter de leur service par fax, en tenant compte d'un préavis.
+Evacuation possible par camion citerne, sous réserve de préciser type et diamètre du branchement. La société responsable est la société Hidrojet
+tel: 933-25-39-32, fax: 934-24-79-79
+Déchets : Benne disposée sur le quai.
+
+7.5. Fournitures diverses
+Pas d’information.
+REPARATIONS
+Pas d’information.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucune recommandation préalable.
+
+9.2. Règlement de santé
+Aucune disposition  particulière.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Ambulance urgence : 15-15-15
+Urgence nuit (police municipale) :22h/6h tel : 15-37-15
+Centre sanitaire (centro attentio primare) tel : 25-31-13
+Médecins français résidents à Rosas, possibilité de consultation :
+Dr Georges Bes
+Dermatologie médicale - laser dépistage lésions de la peau
+Tel 972-45-90-78
+Dr J.E Lebart
+Auriculothérapie – acupuncture
+Tél 972-45-90-78
+Dr J.P Egli
+Chirurgien dentiste
+Tél 972-45-33-64
+M.Lacans
+Kinésithérapie, Osteopathie
+Tél 972-45-90-78
+j.p. libmann: kinesitherapie, osteopathie tel: 972-45-90-78
+
+9.4. Hôpitaux et formalités d'admission
+Centre d’accueil des urgences (Centro Attentio Primare ) à ROSAS , hôpital à FIGUEIRAS
+Pharmacies Tél : 25-48-02/ 25-62-33 / 25-78-49
+
+9.5. Drogue
+Aucun problème particulier.
+DISTRACTIONS
+
+10.1. Sport
+Station balnéaire ROSAS offre toute les activités nautiques et sports de plage connus, de plus l’office du tourisme tient à la disposition du public des itinéraires de randonnée pédestre et cycliste ainsi que les adresses de terrains de sports.
+Adresse de l’office du tourisme :Avenue de Rhode n° 101 - ( : 972 25 73 31
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+L'office du tourisme offre de nombreuses possibilités. Sont en général recommandés à la visite :
+- La citadelle de rosas, le musée du Jouet, le musée Dali à Figuéras (17 km de rosas).
+
+10.4. Spectacles
+De nombreuses festivités sont organisées au cours de la période d’été afin de satisfaire la curiosité et le dépaysement des nombreuses colonies de vacancier Français et Allemands.
+
+10.5. Hôtels Restaurants
+L’office du tourisme tient à  disposition des plans de la ville renseignés des différents hôtels et restaurants.
+
+10.6. Cérémonies et fêtes locales
+Un carnaval se déroule chaque année en Février.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte Horaires
+Messes en Français les dimanches et fêtes à 10h00 en Juillet et Août à la paroisse de Santa maria de ROSAS.
+Plaça de l’esglesia 17480 ROSAS - ( : 972 25 63 91
+b) Cimetières français
+Néant.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

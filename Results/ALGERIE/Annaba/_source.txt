@@ -1,0 +1,456 @@
+### SOURCE: Annaba.doc
+
+Guide particulier du port de ANNABA
+(Algérie)
+
+Edition : 1986                                         
+
+Dernière correction :                             
+Octobre 1986                                          
+
+Derniers bâtiments ayant fait escale dans ce port :
+QM ANQUETIL:                                                       Mai 1984
+DUPLEIX :                                                          Octobre 1986
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 		– FASM
+III.IV. 		– TCD
+III.V. 		– BCR – PR
+III.VI. 		– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 		– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Grâce à son ouverture sur une large et belle baie à l'abri des vents- dominants (de Nord en été, d'Ouest en hiver) ANNABA a trouvé pour son arrière pays riche et fertile, sa vocation de porte vers la Méditerranée.
+Comptoir phénicien à l'origine, ce site a été ensuite colonisé par les Romains, qui l'ont appelé Hippone. Un champ de ruines et de belles mosaïques témoignent encore de cette période. Dominant le site d'Hippone, la basilique St Augustin abrite encore une relique du Saint, qui a été évêque de la ville au 4ème siècle.
+Longtemps présents, les Turcs ont laissé leurs empreintes dans le style architectural de certains vieux quartiers. Enfin, les Français vinrent donnant à Bône la coquette sa charmante apparence de sous-préfecture.
+Rebaptisée Annaba (mot arabe signifiant "jujubier"), cette ville est aujourd'hui un centre industriel important, abritant une usine de phosphate, avec ses inévitables problèmes de pollution, et voyant depuis les années 1980 se monter, à l5 km dans son sud, la grande aciérie d'El Hadjar, principal complexe sidérurgique de l'Algérie.
+Son port, construit par les Français et détenant toujours la troisième place en Algérie, n'a que peu changé. Seuls les quais des minéraliers se sont modernisés pour soutenir l'activité du complexe d'El Hadjar.
+La ville, 4ème d'Algérie avec près d'un million d'habitants, fait face à un grand problème de logement. Construite à l'origine autour de la citadelle qui domine le port, l'agglomération étend largement vers les plaines du sud ses faubourgs et bidonvilles.
+Le "cours de la révolution", large avenue montant du port vers l'important lycée français, constitue l'essentiel du centre ville, où l'on trouve la poste principale, quelques boutiques, et les centres administratifs de la Wilaya (district administratif) d'Annaba.
+La campagne environnante est celle d'un pays méditerranéen. Annaba est à la limite des massifs de l'ouest et de la plaine qui s'étend à l'Est. Les hauteurs sont couvertes de chêne-liège et de maquis, où les ceps abondent. Les incendies y font chaque année de nombreux dégâts. Les vignobles et les arbres fruitiers ont pratiquement disparus des coteaux depuis l’indépendance. La culture des céréales prédomine dans les plaines.
+Les précipitations, de 300 mm à 1000 mm, tombent principalement en février- mars et octobre-novembre. Le climat bien qu'humide, y est particulièrement agréable.
+Enfin, Annaba se situe à 611 km d'ALGER, à 110 km de la frontière tunisienne, et à 160 km de l'ancienne préfecture Constantine.
+
+ATTERRISSAGE
+
+Documentation à utiliser
+Instructions nautiques D 6
+Livre des feux  DD
+Cartes françaises : 3024 - 5669 - 5670.
+La topographie de la jetée Sud telle qu'elle apparaît après corrections n° 16 sur la carte 5669 n'est pas parfaitement conforme à la réalité ; le remblai, en effet, ne comble pas entièrement la partie sud-est ; en revanche, le feu d'entrée de cette jetée est correctement situé. Le relevé des fonds effectué dans le port ne fait pas apparaître de différences notables avec les indications portées sur la carte 5669.
+
+Caractéristiques particulières
+L’atterrissage radar peut se faire jusqu’à 30 Nq des côtes sur les caps de Fer, Toukouch et Axin.
+Les feux du cap Bougaroni, du cap de Fer et du Cap Toukouch portent respectivement à 25 Nq, 20 Nq et 13 Nq.
+
+2.3. Mouillages extérieurs
+Toute la rade d'Annaba constitue un excellent mouillage par les vents de secteur Ouest.
+La zone de mouillage autorisée en rade de Annaba est délimitée par :
+- le méridien 07' 50' 00'' E
+- le parallèle du phare de la jetée du Lion
+- le parallèle du phare du Fort Génois.
+
+2.4. Heure en service
+L’heure en service est l’heure Alfa toute l’année.
+
+2.5. Veille radio
+L’heure en service est l’heure Alfa toute l’année.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut à la terre ne peut être effectué, le port d'Annaba ne disposant pas de batterie pour y répondre.
+
+3.2. Pilotage
+Le pilotage est obligatoire. Le pilote embarque à l Nq au Nord-Est des jetées.
+Les pilotes sont au nombre de 4 et parlent tous le français (1986).
+
+3.3. Remorquage
+Le remorquage est obligatoire pour les bâtiments de tonnage supérieur à 1500 Tx.
+Le port d'Annaba dispose de 3 remorqueurs : le "MAZAFRAN 4" (3500 CV), le "CHELIFF 3" (1500 CV) et le "SEYBOUSE l" (800 CV) (informations 1986).
+
+3.4. Conditions d'accostage
+L'évitage dans le port ne pose aucune difficulté (300 m dans la grande darse, 150 m dans la petite).
+
+3.5. Amarrage
+L'amarrage ne pose aucune difficulté particulière. Les postes d'amarrage sont correctement équipés et il n'est pas besoin d'utiliser les défenses du bord ; les quais se trouvent à environ 80 cm au-dessus du niveau de l'eau.
+Les bâtiments militaires en escale sont généralement accostés à bâbord à quai au môle Cigogne. Les grands bâtiments doivent se méfier à l'accostage du coin Sud-Est de ce môle non défendu.
+
+3.6. Equipement des postes d'amarrage
+Pas d’information.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La capitainerie est un bâtiment de trois étages implanté sur le môle Cigogne, facilement reconnaissable par l'abri vitré situé à son sommet d'où est assurée une surveillance permanente de l'ensemble du port
+
+4.2. Circulation du personnel
+En règle générale, la circulation en Algérie est très surveillée et la suspicion permanente dès que l'on semble s'intéresser de près à une activité locale, même non militaire.
+Circulation dans le port :
+La circulation du personnel embarqué sur les bâtiments en escale est libre dans le port, mais strictement contrôlée à la porte (carte d'identité militaire obligatoire, et parfois confrontation avec le rôle d'équipage déposé à la police du port sur sa demande).
+L'accès au port des invités privés, même accompagnés par des officiers, a souvent été refusé en 1986 par les policiers de garde ; surtout après 17 heures.
+Pour contourner cette difficulté, le DUPLEIX a été amené à fournir dans la matinée à l'officier de liaison les noms des invités (sur imprimé du bord, signé du commandant en second, retransmis à la police du port par la Marine locale). Les invités doivent être pris en charge à la porte, située à proximité immédiate du quai Cigogne.
+L'accès des invités pour les manifestations prévues par le programme officiel ne soulève aucune difficulté 
+- pour le cocktail, les cartons d'invitation servent de laissez-passer,
+- pour les visites du bord (limitées en 1986 par les autorités locales aux seuls élèves non algériens du lycée français) l'accès est resté libre pendant les heures prévues.
+Sorties hors d'Annaba :
+Les autorités locales ont demandé (1986) que soit soumise à leur autorisation, par l'intermédiaire de l'officier de liaison, toute sortie hors de la Wilaya (préfecture) d'Annaba.
+Les marins ayant voyagé en train ont fait l'objet d'une surveillance policière- étroite et d'interrogatoires aux arrêts.
+Les excursionnistes en voiture n'ont pas été inquiétés.
+
+4.3. Horaire des permissionnaires
+Aucune restriction n’est imposée par les autorités locales (1986).
+
+4.4. Tenue des permissionnaires
+Les règles habituelles n'ont jamais soulevé d'objection de la part des autorités locales. Le port de l'uniforme est demandé pour tous les non-officiers participant aux excursions organisées par la Marine algérienne(1986).
+
+4.5. Patrouilles - Lieux interdits
+Pas de patrouille demandée (1986).
+Aucun lieu n'a été interdit. Il est cependant recommandé d'éviter les quartiers de l'ancien hôpital militaire et de la casbah (carte 5669) et plus généralement de ne pas se promener seul la nuit. Les vols dans les voitures et agressions par pickpockets ne sont pas rares.
+
+4.6. Consignes locales
+Il est interdit de photographier les bâtiments officiels.
+
+4.7. Incendie
+ pompiers : 14.
+En cas de problèmes contacter la capitainerie du port sur VHF chenal 14, qui coordonne les secours nécessaires.
+La caserne de pompiers la plus proche ("Protection civile"), se trouve à 100 mètres de la capitainerie, en dehors de l'enceinte portuaire, et dispose de deux véhicules RENAULT de lutte contre l'incendie.
+
+4.8. Douane – Police
+Douane :
+Inspection - Brigade des douanes
+Immeuble CNAN - quai Nord
+ : 82.42.30
+Capitainerie Route Siddi Ferruch
+ : 82.27.55.
+Police :
+ police secours : l7
+Hôtel de police rue Cherrafius
+ : 82.29.10 ou 82.32.67.
+La présence d'une école de police à Annaba explique en partie le nombre important de policiers dans les rues (Ecole de Police Avenue de l'ALN tél : 83.43.64).
+
+4.9. Autorisations diverses
+Pas d’information.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul Général de France à Annaba
+Rue Gorita
+ : 82.62.9l
+Ambassade de France en Algérie
+25 chemein Abdelkader GADOUCHE - HYDRA - ALGER 1600
+ : (00 213) 21 69 24 88 (depuis la France) - Fax : 21 69 13 69
+b) Militaire
+Attaché de Défense : COL (Terre) LUTZ Joseph
+ : 21 69 42 93 - 69 27 28 (domicile)
+ (adjoint) : 21 69 43 18
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+Civiles :
+La Wilaya d'ANNABA fait partie de la région de CONSTANTINE.
+- sous-préfecture -  : 82 38 0l
+- Hôtel de Ville -  : 82 31 87
+Militaires :
+Le Commandement de la 3ème circonscription maritime est exercé par un commandant. Il commande en particulier les vedettes garde-côtes de sa circonscription.
+Standard Marine : 82 46 93.
+
+5.3. Visites
+En 1981, 84 et 86, les escales de routine n'ont donné lieu qu'à un échange de visites avec le commandant de la circonscription maritime d'Annaba et avec le Consul Général de France.
+Les autorités civiles locales n'ont jamais participé aux manifestations officielles de ces escales.
+
+5.4. Presse et information
+Parmi les journaux d'expression française, EL MOUDJAHID est le plus lu et reflète la position officielle du gouvernement Algérien. L'ACTUALITE, quotidien "libre" d'opposition, est plus marginal.
+Radios et télévisions Algériennes régies par la Société Nationale d’émission et de diffusion (SNED) sont proches du pouvoir. Les médias sont sensibles et attentives aux actions et déclarations françaises.
+Annaba reçoit les chaînes tunisiennes et quelques italiennes, préférées au moins par les étrangers.
+Quelques journaux français sont trouvables : le Monde et surtout l'Humanité.
+Il n'y a jamais eu ni conférence de presse ni article sur les bâtiments à l'occasion des escales.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est le Dinar.
+Le trafic de devise est une activité florissante et les étrangers bien implantés profitent d'un taux deux fois plus intéressant que l'officiel.
+Il est cependant prudent de ne pas accepter les offres de change faites dans la rue qui ne sont parfois que provocation.
+
+6.2. Postes – Courrier
+La poste principale, située en haut et à gauche du cours de la révolution, est moderne et fonctionnelle. Une poste annexe est située à 200 m du port.
+Les dépêches ne peuvent pas être retirées les jeudis et vendredis. En raison d'incidents déjà survenus à Annaba, bien vérifier le plombage et le poids des dépêches reçues.
+
+6.3. Téléphone
+Une ligne téléphonique, avec accès à l'international, a été fournie au DUPLEIX en 1986 le matin de l'arrivée. Aucun problème technique n'a été rencontré.
+Pour éviter tout problème financier, les appels du bord ont été limités à la zone urbaine. Les communications venant de France ont été excellentes. Le Consulat se charge en principe du règlement de la facture.
+En ville, quelques cabines automatiques du modèle habituel français permettent l'accès au réseau international, mais sont aussi peu fiables que nos cabines nationales.
+La poste principale dispose d'un service téléphonique par opérateur, ouvert tous les jours 24 H/24. Les délais d'attente varient suivant les heures de 5 à 45 minutes.
+
+6.4. Transports locaux
+L'Office National Algérien du Tourisme (O.N.A.T.) situé à côté du théâtre près de la Place de la Révolution, ne fournit aucune documentation ni aucun renseignement (horaires - tarifs) sur les transports routiers. Il ne fournit pas non plus le plan d'Annaba, introuvable également dans les kiosques et librairies.
+Autobus
+L'autocar est le moyen populaire et économique. Une grande gare routière est installée à l'emplacement de l'ancienne cathédrale en haut du cours de la révolution.
+Train
+Le train : moyen commode et confortable (surtout en lère classe). Tous renseignements (horaires, tarifs, lieux desservis) à la gare, à 500 mètres du port.
+Les européens sont très rares dans les trains qui semblent très surveillés par la police. Eviter de se faire remarquer en utilisant appareil photo et caméra.
+Taxis
+Nombreux taxis en ville, de couleur jaune. La plupart attendent Place de la Révolution. Ils sont obligatoirement équipés d'un compteur mais font beaucoup de difficultés pour le mettre en marche. Location de voiture
+Location impossible le jeudi après-midi et le vendredi toute la journée. Prix de location et caution très élevés.
+Bien contrôler l'état des véhicules qui réservent parfois des surprises (phares, clignotants...)
+Les routes sont généralement assez bonnes mais il faut cependant rester très prudents : accotements non stabilisés, trous et bosses non signalés. Attention aux camions qui conduisent très vite (projection de cailloux).
+Il est fortement déconseillé de rouler la nuit, d'une part en raison de l'état et du manque d'aménagement du réseau routier, d'autre part car les automobilistes et particulièrement les camions ignorent l'emploi des codes.
+Il n'y a pas de station d'essence en dehors des agglomérations.
+
+ RAVITAILLEMENT
+
+7.1. Combustible
+Du fuel ou gazole marine peuvent être délivrés par une citerne flottante récente (construction des chantiers de l'Esterel) ou par des bouches de quai à certains postes pour petits bâtiments.
+
+7.2. Eau
+Malgré les restrictions qui frappent souvent Annaba, il est possible d’obtenir de l'eau douce par la capitainerie du port. La délivrance s'effectue par des bouches de quai et des manches de 45 mm, tenue par des serflex.
+Il est prudent de vérifier le compteur du quai avant de certifier la facture généralement payée par le Consulat. La qualité de cette eau étant douteuse, il est conseillé de doubler les doses de javellisation et d'en limiter la consommation en délivrant de l'eau en bouteille pour les repas.
+
+7.3. Electricité
+La capitainerie du port serait en mesure de délivrer du courant alternatif 380 V triphasé. Il n'y a pas de 440 V.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Le marché local n'offre que peu de ressources intéressantes et aucun fournisseur ne s'est présenté.
+
+7.5. Fournitures diverses
+Il n'y a aucun artisanat intéressant.
+
+REPARATIONS
+
+Les capacités de réparation sont quasiment inexistantes. Elles ne permettent que l'entretien des bâtiments de servitude portuaire et des petits chalutiers (2 cales de hissage pour bâtiments de moins de 100 tonnes).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Sauf cas particulier (cas de choléra signalés en 1986), aucune précaution particulière n'est à prendre.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pas d’information.
+
+9.4. Hôpitaux et formalités d'admission
+Annaba dispose de quatre hôpitaux dont deux surplombent le port dans son Ouest. Ils n'ont pas bonne réputation chez les Européens, en particulier à cause des conditions d'hygiène.
+
+9.5. Drogue
+Pas d’information.
+
+ DISTRACTIONS
+
+10.1. Sport
+Annaba est bien équipée en infrastructures sportives. Cependant, l'état des installations souffre souvent d'un manque d’entretien.
+Il a été dénombré :
+- 5 terrains de football en sable (plus ou moins stabilisés)
+- 2 terrains de hand-ball.
+- 3 clubs de tennis dont un est particulièrement fréquenté par les Européens. Ce dernier est situé au pied de la colline où s'élève la basilique St-Augustin, à côté du site d'Hippone, et dispose également d'une piscine (mal entretenue).
+Des projets importants sont en cours de réalisation, en particulier la construction d'un grand complexe sportif au sud de la ville avec stade olympique, gymnase, piscine, ainsi que celle d'un club sportif pour officiers au cap de Garde, avec notamment piscine et tennis.
+Il n'existe aucune infrastructure pour les sports nautiques (port de plaisance, location de voiliers ou planches à voile).
+En ce qui concerne les rencontres sportives, des matches de football ont été organisés avec l'équipe locale de la Marine à chaque escale de bâtiments français.
+Il est aussi possible d'organiser des matches de hand-ball, sport très populaire en Algérie.
+
+10.2. Clubs officiers - Foyers du marin
+Les deux cercles pour officiers, l'un en ville dans la cité militaire de KOUBA, l'autre au cap de la Garde, ne sont pas accessibles aux étrangers.
+Aucun foyer ne semble exister pour les équipages.
+
+10.3. Excursions
+Les excursions ou visites dans les environs d'Annaba peuvent être organisées facilement par entente avec l'officier de liaison :
+- Basilique St-Augustin
+- Ruines d'Hippone
+- SERAIDI (village et plages).
+D'autres excursions plus lointaines et plus intéressantes doivent cependant pouvoir être organisées vers :
+- GUELMA : 65 km au S-W d'Annaba (musées - cascades pétrifiées sites archéologiques et géologiques)
+- SOUCK ARHAS : au S-E de GUELMA (ruines romaines).
+
+10.4. Spectacles
+La ville possède quelques salles de cinéma où l'on peut voir parfois des films en français, et un théâtre. 
+Le Centre Culturel français, Boulevard BEN BOULAID (face à la poste) dispose d'une bibliothèque et d'une cinémathèque. Il est très actif, les marins français y sont très bien accueillis.
+
+10.5. Hôtels Restaurants
+
+Hôtels
+Deux hôtels de niveau convenable existent à Annaba
+- Hôtel SEYBOUSE (ex PLAZA), rue du 24 février dans le prolongement du cours de la Révolution (à 10 mn du port) -  : 82.01.59
+- Hôtel EL MOUNTABAH avec piscine et tennis situé à SERAIDI (10 km d'Annaba) -  : 82.86.82.
+Tous deux, bien que de classe internationale, n'offrent que de relatives conditions de confort et de propreté.
+
+Restaurants
+- LE TINDOUF -  : 82.05.26 - fermé le vendredi, prix abordables, est situé à côté du marché couvert.
+- LA POTINIERE -  : 70.61.41 - fermé le vendredi, prix élevés (350 dinars pour un repas) est situé l Cours de la Révolution).
+- LE LAVANDOU : situé sur la corniche à l'Est d'Annaba vous servira des plats d'une qualité incertaine à des prix abordables.
+- LA CARAVELLE : à la pointe du Lion,  contre la base marine, de qualité et prix moyens.
+Dancings
+- Hôtel SEYBOUSE, dancing ouvert l'été et pendant le Ramadan.
+- Restaurant LA POTINIERE, certains jours, se renseigner.
+Spécialités culinaires algériennes
+- BOUREK - Pâte feuilletée farcie à la viande mélangée d'oignons et d’œufs frits.
+- CHORBA - A base de viande de mouton.
+- MECHOUI - pour mémoire.
+- LHAM LABLOU (viande de mouton) et couscous.
+- DOLMA - légumes farcis à la viande.
+
+10.6. Cérémonies et fêtes locales
+Calendrier fêtes et réjouissances :
+Les calendriers chrétien et musulman n'ont aucun point commun : l'année de l'hégire (lunaire) ne compte que 354 ou 355 jours ; elle avance ainsi de 10 ou 11 jours par an sur l'année grégorienne (solaire).
+Le ler moharem (jour de l'an hégirien) de l'année 1401 est tombé le 9 novembre 1980.
+Le tableau ci-dessous donne l'ordre, le nom des mois et la date des fêtes principales :
+ler mois : Moharem (Achoura le 10)
+2e  mois : Safar
+3e  mois : Rebia El Oues (Mouloud le 12)
+4e  mois : Rebia et Tani
+5e  mois : Djoumed El Ouel
+6e  mois : Djoumed Et Tani
+7e  mois : Redjeb
+8e  mois : Châbane (Châbana le 30, veille du jeûne annuel)
+9e  mois : Ramadhân, mois du jeûne
+lOe mois : Chawwâl (Aïd Es Seghir le ler)
+lle mois : Doul Kada
+l2e mois : Doul Hidja (Aïd El Kebir le 10).
+
+L'ACHOURA qui le jour des morts est une journée à la fois de recueillement et de joie puisque l'après-midi les enfants reçoivent des cadeaux et des jouets. Le soir, des feux illuminent les rues, des pétards éclatent et dans les familles on évoque l'âme des ancêtres au cours de la veillée.
+LE MOULOUD commémore l'anniversaire de la naissance du prophète MOHAMED. La veille il n'est pas rare de voir les enfants se déguiser et organiser des cortèges dans les rues.
+LE RAMADHAN est marqué à la fois par le jeûne et par la fête qui l'entoure. Le jeûne du Ramadan est très scrupuleusement respecté en Algérie. L'activité du pays tout entier est fortement ralentie pendant la journée. Bien à l'avance, les femmes stockent les marchandises qui seront nécessaires à la préparation des chorba, bourek et du mesfouf (couscous très fin au sucre et aux raisins secs...). On n'hésite pas à repeindre à la chaux maisons et mosquées. Après le jeûne et l'énervement de la journée, l’animation envahit rues et foyers et les soirées se poursuivent fort tard, souvent jusqu'à l'heure du dernier dîner (shour) que l'on prend vers deux heures du matin.
+L'AID ES SEGHIR ou AID EL FITR, marque la fin du Ramadan avec la découverte de la nouvelle lune. Les femmes préparent à cette occasion des quantités considérables de gâteaux, les enfants étrennent habits et chaussures neufs et se pavanent dans les rues accompagnés de leurs parents, les festivités se poursuivent toute la journée...
+L'AID EL KEBIR ou AID EL ADHA, a lieu quarante jours après l'AID EL SEGHIR et célèbre le sacrifice d'Abraham prêt à tuer son fils pour prouver sa foi. A cette occasion, beaucoup de familles achètent à l'avance un mouton qu'elles engraissent avec soin. le Jour de l'Aïd le mouton est immolé selon un rituel c'est-à-dire orienté vers la Kaaba. Puis on prépare un grand méchoui et on en distribue aux plus démunis.
+Depuis le mois de Ramadan de l'année 1976 (1396 de l'Hégire) le vendredi, jour de la prière, est devenu jour officiel de repos hebdomadaire en Algérie.
+En dehors des grandes fêtes religieuses fériées et occasions de festivités de toutes sortes à travers le pays, il existe en de nombreux points de l'Algérie, dans les villes, comme dans les campagnes, des réjouissances publiques à caractère religieux ou saisonnier, ouâdas, souvent accompagnées de "fantasias" au cours desquelles des cavaliers revêtus d'éclatants burnous, montés sur des coursiers porteurs de riches selles brodées d'or, font "parler la poudre" aux applaudissements de la foule. Les danses sont accompagnés- d'instruments typiques tels que ghaïtas, mezoued, zamar, flûte, gnesba (instruments à vent), zbab, arnzad (instruments à corde), darbouka, bendir, tbal, tbilet, tar, gallal (instrument à percussion). Les syndicats d'initiative fournissent volontiers des renseignements sur les fêtes organisées dans leur région.
+En plus des festivités et des fêtes religieuses, les fêtes nationales sont, en Algérie, le ler janvier, le ler mai (fête du Travail), la fête anniversaire du 19 juin, le 5 juillet (fête de l'indépendance), le ler novembre (fête anniversaire de la Révolution) ; toutes ces dates sont fériées.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires
+Les églises catholiques ont été transformées en mosquées. Seule la basilique St Augustin, à laquelle est rattachée une maison de repos pour personnes âgées, tenue par une dizaine de Petites Soeurs des Pauvres, reste ouverte au culte.
+Deux prêtres Maltais y célèbrent les offices le vendredi et le dimanche matin à 9H30. Messe en italien le premier lundi de chaque mois.
+Depuis quelques années la paroisse est victime de nombreux cambriolages. Lors des grands rassemblements religieux le clergé fait appel à la police locale afin de prévenir les vols de véhicules.
+La synagogue, elle aussi, vient d'être transformée en mosquée.
+b) Cimetière français
+On trouve trois cimetières dont un juif et un catholique. Ce dernier est immense (14 ha), agréablement ombragé sous ses allées de cyprès et constitué de nombreux caveaux parfois somptueux ; il est fermé en permanence mais on peut y entrer en s'adressant au gardien.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

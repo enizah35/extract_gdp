@@ -1,0 +1,276 @@
+{
+  "port": {
+    "nom": "genes",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 44.4102,
+    "lon": 8.9324
+  },
+  "quais": [
+    {
+      "nom": "Quai PONTE DEL MILLE",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Calata ZINGARI",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle Adréa DORIA",
+      "axe": "",
+      "type": "",
+      "longueur": "250",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "une tous les 25 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo VECCHIO",
+      "axe": "",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "8",
+      "defenses": "8 défenses Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Porto Vecchio",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Ponte Spinola",
+      "axe": "",
+      "type": "creux",
+      "longueur": "270",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Avril 2014"
+    ],
+    [
+      "ACONIT",
+      "Mai 2013"
+    ],
+    [
+      "VESUBIE",
+      "Septembre 2010"
+    ],
+    [
+      "BELLE POULE",
+      "Juillet 2007"
+    ],
+    [
+      "VERSEAU",
+      "Mars 2006"
+    ],
+    [
+      "MEUSE",
+      "Mars/Mai 2006"
+    ],
+    [
+      "MEUSE",
+      "Novembre 2005"
+    ],
+    [
+      "ESTEREL",
+      "Septembre 2005"
+    ],
+    [
+      "GAZELLE",
+      "Juillet 2004"
+    ],
+    [
+      "ARAGO",
+      "Février 2004"
+    ],
+    [
+      "SABRE :\t\t\t     Janvier/",
+      "Février/Mars 2004"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "44.4102, 8.9324",
+    "port_apercu": "Gênes, située en amphithéâtre face à la mer, est une ville pittoresque et historique, premier port marchand d'Italie. Fondée au VIIIème siècle avant J.C., elle fut une puissante république maritime au Moyen Âge. Aujourd'hui, c'est un grand centre industriel et portuaire, avec une population d'environ 800 000 habitants.",
+    "att_carac": "Approches très dégagées avec une courbe de niveau de 100 m parallèle au rivage. La rade est bien abritée des vents de NW à NE, mais les vents du SW à SE provoquent un ressac notable. La marée est presque insensible (20 à 30 cm).",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Veille portuaire"
+      ],
+      [
+        "25",
+        "157.250",
+        "Service radio téléphone"
+      ],
+      [
+        "OTAN",
+        "Fréquences OTAN",
+        "Urgences"
+      ]
+    ],
+    "ep_salut": "Aucun salut au canon.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF canal 12 ou téléphone au 20.05.51",
+    "ep_pilotage_obs": "Le pilote se prend généralement à l'entrée du port (Bocca de Levante) et dans l'avant-port s'il fait mauvais temps. Les pilotes sont de qualité inégale.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "8",
+    "ep_remor_obs": "Le port dispose de 8 remorqueurs Voight (3500 CV). Ils donnent leur remorque et sont sur le canal 14.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout (nafta), Gazole (gazolio), Essence (benzina)",
+    "rav_comb_obs": "Ravitaillement par citernes flottantes. Les postes attribués aux navires de guerre ne comportent pas d'installation fixe de ravitaillement.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Ravitaillement possible à l'extérieur du port sauf clapot. Fournisseur : DI ROSASACO and CO, Ponte Morosini.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas d'installation fixe d'alimentation en électricité.",
+    "med_ssp": "Service sanitaire du port : 61.266. Urgences : 57.05.951 / 010 563 4760 (TRIAGE). SAMU : 35.40.22.",
+    "med_hopitaux": "SAN MARTINO : Viale Benetto XV, 10, tél. : (010) 35.351. GALLIERRA : MURA DELLE CAPPUCCINE 14, tél. : (010) 56.321.",
+    "telephones": [
+      [
+        "Capitainerie de port",
+        "26.27.00",
+        "CDT"
+      ],
+      [
+        "Central Capitainerie de port",
+        "26.74.51",
+        ""
+      ],
+      [
+        "Pompiers du port",
+        "20.55.55",
+        ""
+      ],
+      [
+        "Service des urgences",
+        "57.05.951 / 010 563 4760",
+        "TRIAGE"
+      ],
+      [
+        "SAMU",
+        "35.40.22",
+        ""
+      ],
+      [
+        "Ambassade de France en Italie",
+        "(00 39) 06 684 032 21",
+        ""
+      ],
+      [
+        "Consulat Général de France à Gênes",
+        "(00 39) 010/ 24.76.327 ou 010/24.76.340",
+        ""
+      ],
+      [
+        "HERTZ",
+        "888.670",
+        "Location de voitures"
+      ],
+      [
+        "MAGGIORE",
+        "67.206",
+        "Location de voitures"
+      ],
+      [
+        "AVIS",
+        "686.536",
+        "Location de voitures"
+      ],
+      [
+        "CORSIGLIA & C°",
+        "61.176 - 67.224",
+        "Shipchandlers"
+      ],
+      [
+        "LIVINI & SCOCCIMARRO",
+        "62.291 et 61.802",
+        "Fournisseur de cigarettes et alcools"
+      ],
+      [
+        "LIGABJ CATERING SPA",
+        "(010) 45.47.05 - 45.46.45 - 41.28.46",
+        "Fournisseurs des compagnies de navigation françaises"
+      ],
+      [
+        "UNISHIPS STORES",
+        "(010) 64.50.848 - (010) 46.85.50",
+        "Fournisseurs des compagnies de navigation françaises"
+      ],
+      [
+        "GECOM",
+        "(010) 23.24.67 /23.35.32",
+        "Retraits quotidiens par barge"
+      ],
+      [
+        "Mauro PALMIERO",
+        "(010) 246 4003 - 0335 2203312",
+        "Agent maritime de l’agence OROMARE SPA"
+      ]
+    ],
+    "cp_autorites": "Capitainerie de port : 26.27.00 (CDT), Mole Ponte Dei Mille - 26.74.51 (Central Capitainerie de port). Commandant du port : un Amiral. Commandant de la Marine à Gênes : un C.V.",
+    "cp_circulation": "Le port est du type \"port fermé\" avec entrées gardées par la douane italienne. Durant l’escale de la FOUDRE, une voiture avec 2 policiers stationnait en permanence à proximité de la coupée sur la demande du consulat français.",
+    "cp_locales": "Vidange des cales interdites. Détritus : évacuation obligatoire au moins une fois par jour, par barges à saletés. Attention aux risques d'ivresse, tapage, etc., constatés par les forces de l'ordre italiennes.",
+    "cp_incendie": "Poste de pompiers du port à la Calata GADDA (bassin des Grazie) : 20.55.55.",
+    "cp_douane": "Douane militaire (garde de finance) et civile. Contrôles à la sortie du port, attention aux cigarettes et alcools. Inspection générale - 1 via Rubattino - 61080. Carabiniers : Poste de premier secours - Palais Ducal - 112. Poste du port - liaison avec patrouilles marine - Ponte dei Mille - 61.7.22. Police secours - 31.62.22. Police routière - 1 via Saluzzo (stoz maritime 25.69.75) - 5.36.61.",
+    "cp_autorisations": "Les autorisations de plongée s'obtiennent en demandant à la capitainerie du port de Gênes (COMPAMARE Genova) sur VHF 16 et en prévenant la police du port.",
+    "cultes_lieux": "Basilique de l'ANNUNZIATA (culte en italien, messe à 10h30 dimanche), Eglise S. MARCO AL MOLO (messes à 11h et 17h dimanche), Cathédrale S. LORENZO (messes à 8h30 et 18h en semaine ; 18h samedi ; 9h, 10h30 et 18h30 dimanche et fêtes), Eglise évangélique réformée suisse (culte à 10h30), Temple israélite (via G. Bertola, 6).",
+    "cultes_cimetiere": "Cimetière STALIENO (espace réservé pour les morts français)."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "quais[0].type",
+      "quais[1].type",
+      "quais[2].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 157.250)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "port": {
+    "nom": "Bar",
+    "pays": "Monténégro",
+    "zone": "MEDOR",
+    "lat": 42.0914,
+    "lon": 19.0856
+  },
+  "quais": [
+    {
+      "nom": "Quai 05 – poste 03",
+      "axe": "180°, 000°",
+      "type": "plein",
+      "longueur": "110",
+      "hauteur": "1",
+      "bollards": "Tous les 20 m, de couleur noir",
+      "defenses": "Doubles pneus de camion tous les 20 m",
+      "coupee": "Plage AR"
+    },
+    {
+      "nom": "Quai pétrolier",
+      "axe": "",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses dynamiques tous les 20 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Gat 2 partie Nord",
+      "axe": "130.5°",
+      "type": "plein",
+      "longueur": "230",
+      "hauteur": "1.5",
+      "bollards": "12 bittes espacées de 25 m",
+      "defenses": "22 défenses cylindriques espacées de 12.5 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai ravitaillement gasoil",
+      "axe": "025-205",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "2",
+      "bollards": "Les 3 premiers : 25 m, les suivants : 18 m",
+      "defenses": "Pneus sous chaque bollard",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "PLUTON",
+      "Juillet 2022"
+    ],
+    [
+      "LYRE",
+      "Septembre 2021"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2017"
+    ],
+    [
+      "ORION",
+      "Février 2014"
+    ],
+    [
+      "MEUSE",
+      "Février 2013"
+    ],
+    [
+      "LYRE",
+      "Juin 2011"
+    ],
+    [
+      "CDT BIROT",
+      "Avril 2009"
+    ],
+    [
+      "VERSEAU",
+      "Avril 2006"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-camion-quai-bar.jpeg",
+    "photos/barriere-antipollution-quai-bar-voiture.png",
+    "photos/bateau-approche-port-montagne-bar.jpeg",
+    "photos/bateau-echoue-pres-brise-lames-bar.jpeg",
+    "photos/bateau-entrant-jetee-port-bar.jpeg",
+    "photos/bateau-quai-free-shops-bar.jpeg",
+    "photos/bateaux-port-bar-quai-journee.jpeg",
+    "photos/batiment-portuaire-bar-fond-brumeux.jpeg",
+    "photos/batiments-port-montagne-jetee-bar.png",
+    "photos/batiments-portuaires-bar-montagne-brume.jpeg",
+    "photos/batiments-quai-port-bar-personnes-matinee.jpeg",
+    "photos/bouee-port-bar-montagne-fond.jpeg",
+    "photos/brouillard-matinal-port-montagnard.jpeg",
+    "photos/brouillard-matinal-port-montagne-fond.jpeg",
+    "photos/brouillard-port-bar-montagnes-navires.jpeg",
+    "photos/carte-bathymetrique-port-navres.png",
+    "photos/carte-maritime-amers-cote-somalie.png",
+    "photos/carte-maritime-amers-port-bar.png",
+    "photos/carte-nautique-port-bar-montenegrin.png",
+    "photos/carte-nautique-port-bar-sondeurs-routes.png",
+    "photos/crane-et-jetee-port-bar.jpeg",
+    "photos/cranes-port-bar-montagne-soleil.jpeg",
+    "photos/cranes-port-bar-montagne.jpeg",
+    "photos/cylindre-amarrage-cote-quai-bar.png",
+    "photos/equipage-marine-nationale-pilotage-port-bar.jpeg",
+    "photos/fender-cylindre-quai-port-bar.bmp",
+    "photos/inspection-quai-port-bar.jpeg",
+    "photos/installations-industrielles-port-bar-montenegro.jpeg",
+    "photos/installations-portuaires-bar-quais-reservoirs.png",
+    "photos/jetee-et-crane-port-bar.jpeg",
+    "photos/jetee-port-bar-montagne-fond.bmp",
+    "photos/jetee-port-montagne-bar-adriatique.jpeg",
+    "photos/panorama-montagne-ville-bar-lointain.jpeg",
+    "photos/panorama-montagneux-port-bar-mer.jpeg",
+    "photos/paysage-cotier-montagne-bar-montenegro.jpeg",
+    "photos/paysage-cotier-port-bar-montenegro.jpeg",
+    "photos/personnes-quai-port-bar-montagnes.jpeg",
+    "photos/phare-brise-lame-port-bar.jpeg",
+    "photos/pilote-marin-barfleur-vagues-rapides.jpeg",
+    "photos/plan-amarrage-port-luka-bar.png",
+    "photos/plan-navigation-balisage-port-bar.jpg",
+    "photos/pluton-amarrage-quai-port-bar.jpeg",
+    "photos/pneus-amarrage-quai-port-bar.jpeg",
+    "photos/quai-accostage-port-bar-montenegro.jpeg",
+    "photos/rail-guidage-quai-175.jpeg",
+    "photos/recuperation-pneu-quai-port-bar.jpeg",
+    "photos/remorque-maritime-pilotage-bar.jpeg",
+    "photos/remorqueur-orange-port-bar.jpeg",
+    "photos/remorqueur-port-bar-mer.jpeg",
+    "photos/remorqueur-port-bar-montagne-arriere-plan.jpeg",
+    "photos/remorqueur-port-bar-suzina.jpeg",
+    "photos/reservoirs-cote-port-bar.jpeg",
+    "photos/reservoirs-stockage-port-bar-industriel.jpeg",
+    "photos/station-carburant-port-bar.png",
+    "photos/tug-et-quai-port-bar.jpeg",
+    "photos/tugs-quai-port-bar-montagne.jpeg",
+    "photos/ville-port-bar-montagnes-cote.jpeg",
+    "photos/voies-ferrees-quai-port-bar.jpeg",
+    "photos/vue-aerienne-port-bar-berth-3.jpg",
+    "photos/vue-aerienne-port-bar-installations-maritimes.jpeg",
+    "photos/vue-aerienne-port-bar-quai-04.jpeg",
+    "photos/vue-aerienne-port-bar-quais.bmp",
+    "photos/vue-aerienne-quais-berths-port-bar.jpeg",
+    "photos/vue-generale-quai-defense-port-bar.jpeg",
+    "photos/vue-lointaine-port-bar-montagne.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "42.0914, 19.0856",
+    "port_apercu": "Le port de Bar est situé au Monténégro, sur la côte Adriatique. C'est le principal centre économique de la région, abritant des industries clés et servant de point de désenclavement pour ce pays montagneux. La ville moderne, reconstruite après la Seconde Guerre mondiale, offre des infrastructures touristiques modestes et est entourée de zones naturelles propices aux activités de plein air.",
+    "att_carac": "La côte est escarpée, et la navigation radar est précise. Une bouée rouge répondant à l'AIS marque le point de prise de pilote. La brume peut réduire la visibilité à moins de 1000 yards, surtout en fin de matinée. Les navires de guerre sont escortés par des vedettes de police et des embarcations militaires.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Bar port control"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Bar port control"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16, puis 14 ou 12",
+    "ep_pilotage_obs": "Le pilote parle un anglais fluide et donne des conseils de qualité. La pilotine est équipée pour prendre une bosse à l'avant ou à l'arrière.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs sont équipés pour la haute mer (radar et GPS). Un remorqueur supplémentaire peut être mis en place pour les navires de guerre.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le débit maximum de délivrance est de 60 m3/H. Le ravitaillement se fait au terminal pétrolier situé au fond du port.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'alimentation en eau douce s'effectue par une bouche de quai à une pression de 4 bars. La qualité de l'eau est non conforme à la réglementation en vigueur.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "62A",
+    "rav_elec_obs": "Un GE sur camion peut être fourni pour la durée de l'escale. La production en électricité par le GE est stable.",
+    "med_ssp": "Urgences : 124",
+    "med_hopitaux": "Hôpital Opsta Bolnica Bar à Stari Bar (4 km du centre de Bar). Tél : 030 342 213. Hôpital Meljine près de Herceg Novi, avec caisson hyperbare.",
+    "telephones": [
+      [
+        "Capitainerie",
+        "+382(0)30311127",
+        "Canal 16, puis 14 ou 12"
+      ],
+      [
+        "Maître du port",
+        "+382(0)30311127",
+        "Canal 14"
+      ],
+      [
+        "Ambassade de France",
+        "+382 20 655 348",
+        ""
+      ],
+      [
+        "Ambassade de France",
+        "+382 20 655 334",
+        ""
+      ],
+      [
+        "Ambassadrice",
+        "+385 067 245 632",
+        ""
+      ],
+      [
+        "1er conseiller",
+        "+385 069 463 623",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "+385 98 45 62 64",
+        ""
+      ],
+      [
+        "AAD",
+        "+385 98 238 119",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "+355 69 705 0937",
+        ""
+      ],
+      [
+        "AAD",
+        "+355 69 705 0928",
+        ""
+      ],
+      [
+        "Pompiers",
+        "112",
+        ""
+      ],
+      [
+        "Police",
+        "122",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie : Canal 16, puis 14 ou 12 ; « Bar port control ». Maître du port : Canal 14 ; « Port master ».",
+    "cp_circulation": "Le contrôle de la porte n'est pas pointilleux. La carte de permissionnaire suffit. Des barrières supplémentaires peuvent être mises en place pour des raisons de sécurité.",
+    "cp_locales": "Pour les mouvements de drome et les plongées sous coques, il faut prendre contact avec le maître du port sur le canal 14. Les plongées sous coque sont soumises à autorisation de l’officier Force-protection avec présence systématique de plongeurs monténégrins.",
+    "cp_incendie": "La ville a une caserne de pompiers (tel : 112). Des remorqueurs du port, le Topolica et le Sozina, sont équipés de 2 canons à eau. Urgences : 124.",
+    "cp_douane": "Numéro : 122",
+    "cp_autorisations": "Les plongées sous coque sont soumises à autorisation de l’officier Force-protection avec présence systématique de plongeurs monténégrins.",
+    "cultes_lieux": "Église Catholique à proximité de la ville, à ½ heure du port à pied.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "quais[2].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Gat 2 partie Nord: 1.5)"
+      }
+    ]
+  }
+}

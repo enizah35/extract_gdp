@@ -1,0 +1,771 @@
+### SOURCE: Novorossiysk.doc
+
+Guide particulier du port de Novorossiysk
+(Russie)
+
+Edition : 1995                                                   
+
+Dernière correction :                                       
+Avril 2012                                                        
+
+Derniers bâtiments ayant fait escale dans ce port :
+CDT DUCUING :			         Octobre 2005
+CDT BOUAN :                                                 Avril 2007
+MONTCALM :				            Juillet 2009
+JEAN BART :					Avril 2013
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+La region:
+Novorossiysk se situe sur le territoire de Krasnodar, c’est l’une des deux régions administratives stratégiquement importantes du Nord-Caucase et qui est essentiellement peuplée de Russes.
+Cette région, historiquement tumultueuse, ne devint province russe qu’en 1785. Cependant ce n’est qu’en 1829 que la plupart des ports de la côte Est de la Mer Noire furent cédés par la Turquie.
+Centré sur la ville de Krasnodar ex Ekaterinodar, le territoire comprend 
+- les riches terres agricoles des steppes du Kouban (autour et au Nord de la rivière Kouban)
+dont la population souffrit particulièrement de la collectivisation forcée du début des années 30,
+- une région montagneuse à l'extrémité Ouest de la principale chaîne du Caucase,
+- une partie du littoral de la Mer Noire.
+ Il englobe également la république autonome d’Adyghéie, où vit une minorité ethnique musulmane sunnite.
+La population est à 90%  russe, le reste étant composé d’Ukrainiens, d’Arméniens, de Juifs et de Grecs (ces derniers sur le littoral). Les cosaques du Kouban constituent dans une large mesure cette population russe. Réprimés par Staline, ils sont depuis 1991 de plus en plus actifs, ils revendiquent territoire et identité nationale et manifeste leur intolérance vis à vis des minorités ethniques. Novorossiysk est un de leurs chefs-lieux.
+C’est grâce aux cosaques qu’au XIXème siècle la Russie a pu tenir le Nord Caucase et affirmer sa main mise sur la Géorgie. La frontière avec la Géorgie n’est qu’à 250Km de Novorossiysk. Du fait de tensions et de conflits ethniques dans la région, le district militaire du Nord-Caucase a pris une nouvelle importance et se trouve être un lieu privilégié pour le redéploiement des forces rapatriées de l’étranger (notamment les pays baltes). Il n'est pas rare de voir des militaires renforcer des postes de police autour de Novorossiysk.
+Situation historique et géographique
+Avec comme toile de fond l’extrémité Ouest de la chaîne des monts du Caucase, Novorossiysk bénéficie d’un agréable climat subtropical. Sa baie profonde et bien abritée est devenue depuis la chute de l’URSS non seulement le seul port russe important sur la Mer Noire, mais aussi l’un des plus important du pays. Fondée le 12 Septembre 1838 par les troupes de débarquement de la flotte de la Mer Noire, la ville comporte actuellement 20 000 habitants. Elle fut le témoin en 1918 du sabordage d'une partie de la flotte de la Mer Noire, passée aux cotés bolcheviques pour éviter sa prise par les “ interventionnistes ” occidentaux. En septembre 1942 après de terribles combats, la progression allemande fut stoppée sur le versant nord-est de la baie. en Février 1943, le sud-ouest de la baie fut le théâtre d’un débarquement célèbre de troupes soviétiques qui luttèrent 225 jours avant de libérer la ville le 16 Septembre. Léonid Brejnev qui avait été présent comme commissaire politique pendant une partie des combats, proclame en 1973 la ville comme “ héroïque ”.
+Situation économique et industrielle
+Toute l’activité de la ville tourne autour du port, par lequel passent 50% des exportations de pétrole, ainsi que du bois, du charbon, des céréales et enfin du ciment. Les capacités portuaires sont largement saturées, et des plans sont avancés pour doubler les postes d’amarrage (de 25 à 58) et les voies ferrées. Le port sert de base à toute une flottille de pêcheurs ainsi qu’à la compagnie “ Novoship ”qui envoie des pétroliers et des vraquiers dans le monde entier.
+La ville est renommée pour ses usines de ciment, dont deux d’entre elles dominent la partie nord-est de la baie. Les autres activités principales sont l’entretien des bateaux, l’industrie alimentaire, la production de pièces pour tracteurs, de vêtements et de vins. C’est dans un village des environs (Abrau-dyurso) qu’est fabriqué l’un des “ meilleurs ” champagnes russes.
+situation militaire
+ 
+L'essentiel de la flotte militaire russe se trouve a Sebastopol, base pour laquelle l'Ukraine a octroie un bail de 20 ans (jusqu'en 2017) renouvelable une fois 5 ans. Le port de  Novorossiysk est donc logiquement destine a devenir a terme la base de toute la flotte russe de la mer noire. pour 
+l'instant les travaux d'agrandissement n'ont pas encore débute. Il reste a résoudre le problème de cohabitions avec le port civil engendre par ce transfert important d'unités.
+Lien avec l’étranger
+Jumelages avec:
+~ Plymouth (G.B.) depuis la fin des années 40,
+~ Livourne (Italie),
+~ Gijon (Espagne),
+~ Gainsville (Floride U.S.A.),
+~ Larnaka (Chypre),
+~ Le Pirée (Grèce).
+Ces deux derniers jumelages ont été crées en 1993 et ont tendance à se développer en raison de la relative proximité de ces pays. Ainsi en 1993 un crédit de 10 millions de dollars a été octroyé pour achever la tour télévision et moderniser l’usine à champagne. Une compagnie turque construit des maisons individuelles. 
+Expansion de l’infrastructure maritime regionale
+Des 17 ports de la Mer Noire, 4 seulement sont revenus à la Russie. L’essentiel du trafic de la Mer Noire continue de passer par les ports d’Ukraine et de Crimée. Afin de pouvoir exploiter elle-même cette route importante, la Russie met au point un programme de développement de ses ports sur cette mer.
+La première phase de ce plan inclut l’augmentation de la capacité des ports existants. Le port de Novorossiysk devrait être équipé d’un nouveau terminal réfrigéré capable d’accueillir des conteneurs, de silos de stockage pour le sucre, le riz et les produits chimiques, ainsi que d’un  nouveau quai pour les vraquiers (aluminium, sulfure, métallurgie).
+Au total la capacité du port de Novorossiysk doit atteindre 9 millions de tonnes par an pour la cargaison sèche et 30 millions pour la cargaison liquide. Des améliorations sont aussi prévues pour le port de Tuapse afin de doubler ses capacités (aujourd’hui 3 à 3,5 millions de tonnes).
+Dans le même ordre d’idée, la construction d’un nouveau port à Tagangog pour remplacer l’ancien devrait permettre d’atteindre un volume de 20 millions de tonnes.
+Enfin le port de Sochi a décidé en mai 93 de construire un port de commerce avec une capacité de 5 millions de tonnes.
+Quatre projets sont à l’étude:
+- construction d’un nouveau port sur le lac Solyonoe,
+- Transformation du port de Kavkaz, sur le détroit de Kertch, qui sert de port d’attache à des ferries vers la Crimée, en un port de commerce,
+- le renouveau du port de Temruk, sur la Mer d’ Azov, qui avait perdu en 1949, le statut de port de commerce,
+- le groupe Neftagaz a annoncé la construction d’un terminal de gaz naturel capable de traiter un million de tonnes par an.
+La région de Krasnodar a reçu des fonds de la Fédération Russe pour développer l’infrastructure routière et électrique nécessaire au bon fonctionnement de ces ports. Il est aussi prévu la construction d’un aéroport international à Sochi, et la modernisation de ceux de Krasnodar et de Anapa, tout comme la rénovation du réseau ferré de la région. (construction d’une centrale hydroélectrique à Mostovskoy, 60km à l‘Est de Maykop et accroissement de la production de la raffinerie d’Afipskiy à 6 millions de tonnes, 50km au sud de Krasnodar).
+Climat:
+La côte de la Mer Noire bénéficie d’un climat doux en hiver, au cours duquel les gelées sont rares au niveau de la mer. L’été est chaud et humide avec 25° de température moyenne entre Juin et Septembre. La pluie tombe surtout entre Novembre et Mai, cependant les jours de pluies ne sont pas à exclure en été.
+Un phénomène local le “ Bora ”, est un vent violent de nord-est (atteignant facilement 60/80 nds) descendant des montagnes qui peut être dangereux pour les bateaux dans le port. Les nuages aux sommets des montagnes en sont le signe avant coureur. Ce vent est fortement givrant, les bateaux peuvent être rapidement couvert de glace
+.
+ATTERRISSAGE
+
+
+2.1. Documentation à utiliser
+- NP 24: Black Sea and Sea of Azov Pilot; Novorossiysk (p 248).
+-  ADP : (arborescence)
+ADDL : Zone 4 – Volume E – Mediterranean Région – Black Sea – Russia – Novorossiysk Buhkta / Novorossiysk Port.
+ADRS6 : IDEM.
+- Cartes papier :
+- GB 3316 (Novorossiysk) – publication 1991 – édition 2012. Cette carte est supprimée de la chemise 98(photocopie fournie par le SHOM) ;
+- GB 3311 (Approaches to Novorossiysk) – publication 1991 – édition 2001. Cette carte est supprimée de la chemise 98(photocopie fournie par le SHOM) ;
+- Il n’y a pas de carte de détail du port de Novorossiysk.
+- Cartes ENC :
+-RU5MELN0 « Black Sea. Caucasian coast Piers of Port Novorossiysk »;
+-RU4MDLM0 « Black Sea. Caucasian Coast. Approaches to Novorossiysk and Gelendzhik »;
+-RU3MBLJ0 « Black Sea - The Crimea and Caucasus Coasts – Point Opuk to Point Tolstyy ».
+
+2.2. Caractéristiques particulières
+L'atterrissage sur NOVOROSSIYSK se fait sans difficulté. La côte donne une bonne image radar à environ 30Nq.
+- Les sept radômes blancs situés en 44°39,9N et 037°43,4E sont visibles à environ 20 nautiques ;
+
+
+- Le phare de DOOBSKIY (tour octogonale blanche) se voit à environ 15 Nq.
+
+
+Une cheminée rayée rouge et blanche.
+
+
+
+- L'alignement d'entrée au 334 (tour carrée blanche à bande rouge par colonne rouge) fait passer près de la bouée latérale bâbord. Il se voit bien à partir de 4.5Nq de l'amer antérieur.
+
+
+
+Le coffre porte sur la carte en zone de séparation de trafic n'existe pas, ainsi que celui porte au SSE du pier nmr 3. 
+
+ 
+2.3. Mouillages extérieurs
+Les zones de mouillages sont situées près de l’entrée de Novorossiysk. Leurs limites sont indiquées sur la carte.
+
+2.4. Heure en service
+Heure C en hiver, heure D en été. Les changements d'heure se font le dernier dimanche de mars et le dernier dimanche de septembre.
+
+2.5. Veille radio
+La capitainerie veille en permanence le canal vhf 12 
+(indicatif : Novorossiysk traffic control)
+
+ ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut
+
+3.2. Pilotage
+Le pilote est appelé sur VHF 16 puis dégagement sur chenal 09.
+A l'arrivée, le pilote  embarque dans le 240 / phare de DOOBSKIY / 6 Nq, indicatif « Novorossiysk Pilot Control»  Le pilote parlait anglais.
+A l'appareillage le pilote  débarque au niveau des bouées latérales Bd et Td.
+La pilotine a une coque orange et des superstructures blanches. L'inscription "PILOT" est en lettres cyrilliques noires sur la coque.
+
+Avril 07 – CDT Bouan :
+Un bâtiment des gardes côtes russes vient à notre rencontre à l’entrée des TTW. Il prend contact sur VHF16 et demande qu’on le suive sur son arrière à 5 encablures. Il indique chaque changement de route avec un préavis de 5 minutes et parle anglais sans trop de difficultés.
+Le bâtiment est survolé dans les TTW à 5 reprises par un Sukhoi 24 Fencer en passage bas (50 mètres) sans aucun contact radio. Le dispositif de séparation de trafic est bien respecté par les bâtiments en sortie. Le pilote monte à bord sur l’axe au 334° à 6 nq de l’entrée du port. On le contact sur VHF 9/16 ‘Novorossyisk Pilot’, comme le port ‘Novorossyisk trafic control’. Des bâtiments de commerce sont mouillés dans les 2 zones d’attente de part et d’autre de la route d’entrée du port.
+Avril 2013 – Jean Bart :
+-Contact avec « Garde-côte Russe », dans le 235/Phare de Doobskiy/26Nqs, sur VHF 16 dégagement 17 à 05h43D, annoncé comme notre escorte jusqu’au port ;
+-Prise en charge du Jean Bart par un « garde-côte Russe » à 06h00D dans le 232/Phare de Doobskiy/21Nqs ;
+-Contact avec « Novorossiysk Pilot Control» en entrant dans les TTW, dans le 225/Phare de Doobskiy/12Nqs, sur VHF 16 dégagement 9 à 06h38D ;
+Lors de l’accostage, le pilote a embarqué à 07h59D dans le 302/Phare de Doobskiy/3,2Nqs au lieu de 07h30D dans le 275/Phare de Doobskiy/1,8Nqs.
+Lors de l’appareillage, Le pilote a débarqué dans le 297/Phare de Doobskiy/3,5Nqs.
+
+Lors de sa présence en Mer Noire, le Jean Bart a été survolé et « illuminé » par un aéronef militaire Russe après 3 rotations autour du bâtiment il a poursuivit son vol.
+Lors de son entrée dans les TTW, le Jean Bart a été survolé par un aéronef militaire Russe en basse altitude et faible vitesse.
+
+
+3.3. Remorquage 
+Le port dispose de nombreux remorqueurs civils de 600 à 5000 chevaux. Dont deux VOIGT SCHNEIDER.
+En 2004, la manœuvre d'appareillage a nécessité l'emploi de deux remorqueurs de 800 cv, ceux-ci ont été pris sur bosse a l'avant et en flèche arrière. la manœuvre d'évitement a été effectuée en douceur.  
+Avril 2013 – Jean Bart :
+Le nombre exact de remorqueurs n’a pas été donné, mais au moins 6 ont été vu dont un au dock flottant (voir photo). Certains à propulsions « tuyère », d’autres « voigth ».
+Accostage :
+Après l’embarquement du pilote et la prise des moyens, le JBT a attendu 15 minutes devant l’entrée du port que le quai se libère.
+Le pilote a pris les remorqueurs sur bosse sur tribord mais a accepté de laisser le bord manœuvrer. La présence des remorqueurs a néanmoins contrarié la manœuvre autonome (notamment la giration sur bâbord après l’entrée dans le port) et nécessité que les moyens présentent le JBT sur son axe de présentation. Il est utile de bien se faire préciser (dessin) par le pilote la position finale, notamment par rapport à la grille qui se trouve sur le quai (le positionnement des aussières en dépend et peut être plus long si elles se trouvent de l’autre côté de la grille).
+Appareillage :
+Le JBT a pris les 2 remorqueurs en flèche avec remorque molle, et a également tenté de manœuvrer de façon autonome. Malheureusement, le vent n’a pas permis de se passer entièrement de l’aide des remorqueurs. Le pilote s’est montré à l’écoute du commandant et très professionnel.
+
+
+3.4. Conditions d'accostage
+Pas d’information
+
+3.5. Amarrage
+Equipes de quai fournies par la Marine Russe : nombreuses (3 équipes de 6/7 hommes)
+
+Avril 2007 – CDT Bouan :
+Quai (poste 34) très bien défendu à l'aide de défenses garnies de gros pneus. Bollards de bonne qualité espacés de 20 à 25mètres.
+
+Avril 2013 – Jean Bart :
+Quai « Passenger terminal » bien équipé et bien défendu.
+
+
+
+3.6. Equipement des postes d'amarrage
+Le quai de la gare maritime est pourvu de nombreuses défenses composées de gros pneus. Il est équipé d'une borne téléphonique mais il n'y pas de prise d'eau sur le quai ni d'alimentation électrique. 
+La longueur du quai est de 425m. Il est composé des postes 33 et 34 qui sont dragués à 9m et orientés au 242.
+Le poste 34 est séparé du 33 par une barrière métallique qui peut s'avérer gênante pour une manœuvre d'appareillage sans remorqueur (prise de point en faisant avant sur la garde).
+
+Avril 07 – CDT Bouan – Quai (poste 34) très bien défendu à l'aide de défenses garnies de gros pneus. Bollards de bonne qualité espacés de 20 à 25 mètres.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Avril 2013 :
+- CV SERGUEY PINTCHOUK, commandant de la base navale ;
+- LV DENIS GUNKOV, officier de liaison dans la base navale : 007 903 454 01 90 ;
+- Capitaine MOURAT LATINOV, officier de liaison dans la base navale : 007 918 398 00 61.
+
+4.2. Circulation du personnel
+Aucune zone de la ville n'est interdite. Il est cependant recommandé de circuler en groupe la nuit, les rues n'étant pas éclairées et les réfugiés des républiques avoisinantes étant nombreux et souvent sans travail.
+Avril 2013- Jean Bart :
+Il a été conseillé de circuler essentiellement dans le centre ville, périmètre délimité par les artères principales. Le personnel devait circuler en groupe notamment la nuit. Il nous a été très fortement recommandé de ne pas passer par les parcs une fois la nuit tombée.
+
+4.3. Horaire des permissionnaires
+Avril 2007 – CDT Bouan :
+Dernière rentrée des permissionnaires fixée à 07h00. Interdiction de découcher compte-tenu des formalités administratives qu’une réservation d’hôtel implique.
+Avril 2013- Jean Bart :
+01h00 DRP pour tout le personnel durant toute l’escale. Pas de NRP.
+
+4.4. Tenue des permissionnaires
+Les autorités russes insistent pour que les permissionnaires sortent en tenue 22 durant toute l'escale. Par ailleurs, la population a accueilli favorablement les militaires en tenue.
+
+Avril 2007 – CDT Bouan :
+Tenue militaire le 1er jour et civile le jour suivant. La tenue civile et la circulation de nuit, déconseillées par la mission militaire, n’ont donné lieu à aucun incident.
+
+Avril 2013- Jean Bart :
+Tenue civile de 08h00 à 18h00 ;
+Tenue 22 de 18h00 à 08h00.
+La solution retenue (civil en journée et uniforme ensoirée) après maintes discussions avec la mission militaire est justifiée par le fait qu’en soirée il vallait mieux que les marins soit repérables immédiatement par les forces de sécurité.
+
+4.5. Patrouilles - Lieux interdits
+Pas de lieux interdits.
+Aucune patrouille requise par les autorités.
+Avril 2013- Jean Bart :
+Aucune patrouille requise par les autorités. Pas de lieux interdits mais des fortes recommandations pour éviter les lieux sombres de nuit surtout les parcs.
+
+4.6. Consignes locales
+Pas de consignes particulières pour le sport en ville.
+
+4.7. Incendie
+Pas de dispositif apparent dans cette partie du port. En cas d'urgence le numéro de téléphone pour obtenir les pompiers est 01.
+
+4.8. Douane – Police
+Pas de formalités douanières à l'arrivée ni au départ. Pas de contrôle de police à l'entrée de la gare maritime.
+Une photocopie de la carte d'identité militaire est suffisante pour sortir.
+Avril 2007 – CDT Bouan :
+Avant l’escale, les autorités russes ont demandé à recevoir un exemplaire de la carte d’accès bord. Un exemplaire de la « carte d’identité BOUAN » (fabrication BSC bord) les a pleinement satisfaits.
+Avril 2013- Jean Bart :
+Liste équipage transmise aux autorités russe avant l’accostage.
+Le personnel sort avec la CIM originale ou photocopie passeport pour le personnel ne possédant pas de CIM.
+
+4.9. Autorisations diverses
+Avril 2007 – CDT Bouan :
+Plongées sous coque interdites par les autorités portuaires.
+Avril 2013- Jean Bart :
+Compte tenu du statut civil du port de commerce et du réseau sous-marin de collecteurs liées au stockage de combustible dans la baie de Novorossiysk, les plongées sous coques menées par des plongeurs étrangers sont interdites dans les eaux du port ainsi que la mise à l’eau. En cas de nécessité (éventuelle avarie), seuls des plongeurs militaire Russes sont autorisés à intervenir sous coque.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Attaché naval a Moscou : commissaire en chef de 2eme classe Willer
+gsm : 007 905 582 44 78
+assistant : pm muret
+gsm : 007 910 459 2735
+b) Militaire.
+Le capitaine de corvette ROUSSY attaché naval  à l'ambassade de France à MOSCOU se déplace pour chaque escale.
+Ambassade de France :  : 00 7 095 937 15 00  
+Attaché naval : 237 36 24
+Fax 937 14 30
+c) Personnalités françaises diverses.
+Mars 2002 : SM LE BIHAN : de nombreux Français de la société Bouygues offshore habitent et travaillent à Novorossiysk.
+
+5.2. Autorités locales
+a)     Civiles
+Maire de NOVOROSSIYSK : M PROKHORENKO.
+b)    Militaires.
+CV POMAZAN (Valery Borissovitch) commandant la brigade de NOVOROSSIYSK et COMAR.
+
+5.3. Visites
+Avril 07 – CDT Bouan :
+- visite officielle du CDT au CDT de la force de la mer Noire, puis à l'adjoint au maire de la ville en présence de CECMED, de sa délégation, de l'AD et de l'AN à Moscou.
+- invitation du CDT et de deux officiers du bord a un repas officiel offert par la marine russe,
+- projection à l'académie maritime du film diffusé sur ARTE sur le SNA Perle pour dix membres de l'équipage et une centaine d'étudiants de la marine marchande (initiative attaché culurel), 
+- coquetèle donné par CECMED à bord du CDT Bouan pour une quarantaine d'invités russes dont l'amiral CDT de la FMN. 
+- Cérémonie militaire franco-russe sur la place des héros (monuments aux héros de la 2ème guerre mondiale et à l'armée blanche), dépôt de gerbe et court défilé franco-russe répété juste avant,
+- rencontre de football entre une équipe de l'académie maritime et l'équipe du bord,
+- visite du croiseur-musée Koutouzov pour une vingtaine de marins,
+- visite du mémorial de Malaya Zemlia,
+bâtiment ouvert à la visite de population 
+Il est à noter que l’utilisation du mini bus, spontanément mis à notre disposition pour nous rendre au match de football et à la projection du film sur la Perle a été facturée, à tort, sur la note de frais d’escale (au même titre que l’utilisation des remorqueurs). Il convient dans ce cas de demander une facturation séparée à payer par les crédits de relations publiques.
+
+Avril 2013- Jean Bart :
+Un déjeuner officiel a eu lieu a bord du JBT le jour de l'arrivée, en présence de :
+Chargé des relations internationales de la mairie de Novorossiysk ;
+Chargé des relations internationales de la base navale de Novorossiysk ;
+AN ;
+Interprète.
+Par ailleurs, à l’issue de la cérémonie « du pain et du sel » sur le quai à l’arrivée, le CDT a effectué des visites officielles auprès de M. VLADIMIR ILICH SINYAGOVSKIY, maire de Novorossiysk, et du CV SERGUEY PINTCHOUK, CDT de la base navale de Novorossiysk.
+Un coquetel organisé à bord a rassemblé une centaine d’invités, officiers russes, représentants des autorités civiles et religieuses locales et étudiants de l’université de langues et de l’école de commerce de Novorossiysk.
+Une délégation de marins du bord a participé à un dépôt de gerbe sur la place des héros de Novorossisk. 
+Des visites ont été organisées à bord pour la population de la ville pendant deux jours (100+105 personnes)
+
+5.4. Presse et information
+La presse locale, "L'ouvrier de NOVOROSSIYSK" est venue faire une interview de deux officiers en présence de l'attaché naval.
+Un officier journaliste du régiment de parachutistes a assuré également des interviews d'un matelot, d'un officier marinier et d'un officier ainsi qu'une couverture vidéo de notre visite et des différentes manifestations. Une cassette de ces enregistrements a été fournie au bord.
+Un CC de la brigade navale de NOVOROSSIYSK, officier des relations publiques, a également assuré une couverture vidéo de l'escale. Une copie a été remise au bord.
+Sept. 97 : La presse écrite, présente à l’arrivée, a réalisé une brève interview du commandant sur le quai, publiée le soir même à la une du journal local “ NOVOROSSIYSKIY RABOCHIY ” dans un article sur 2 colonnes comportant 3 photographies.
+Par ailleurs, le commandant a tenu une conférence de presse à bord, réunissant:
+- 4 journaux locaux.
+- Le journal de la marine russe.
+- 1 chaîne de télévision locale.
+- 2 chaînes de télévision régionales.
+Une conférence de presse s'est déroulée a la mairie de Novorossisk le premier jour de l'escale, en présence du commandant, de l'attache naval et des autorités russes de la ville.
+
+Avril 07 – CDT Bouan - couverture médiatique, le CDT a été interviewé par des journalistes de la télévision régionale et de la presse écrite a l'issue de l'accostage du bâtiment. Questions sommaires et très courtoises.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Avril 07 – CDT Bouan :
+Aucune délivrance de devise n’est faite. Des distributeurs pour les cartes VISA sont disponibles en ville.
+Avril 2013 – FAA Jean Bart :
+Un achat de Roubles a été effectué en banque par de l’Avance de Trésorerie de Solde. Le taux de change à la banque était plus faible (0,0243 €) que le taux fournit par le SCA-CIAO (0,0247 €). Le montant total de Roubles avait été convenu auparavant avec l’adjoint de l’attaché de défense. Aucune restitution n’avait été effectuée.
+Chaque membre de l’équipage avait perçu 3 000 Roubles soit 72,99 €.
+
+6.2. Postes – Courrier
+L'utilisation de la valise diplomatique pour l'acheminement du courrier est à été éviter compte tenu du trajet par MOSCOU et des distances.
+Une levée de courrier via l'ambassade de France a toutefois été réalisée.
+La poste centrale se trouve au niveau de la place de la Liberté, dans la rue principale de Novorossiyk.
+On y trouve timbres et enveloppes pré-timbrées. Les boites aux lettres sont de couleur bleue et sont assez rares en dehors du centre ville.
+Heures d’ouverture : en semaine, de 08h00 à 20h00 et le samedi, de 08h00 à 19h00. Ouverte le dimanche.
+Heures des levées : 08h00 et 19h00.
+Le courrier en timbres français a circulé par l’ambassade, via l’attaché naval. 
+Les délais d’acheminement du courrier en timbres russes sont aléatoires.
+
+6.3. Téléphone
+En ville, le réseau téléphonique local est peu développé et les lignes internationales sont rares et chères. Pour appeler la France, il faut faire le 810 33 et le numéro désiré. On peut téléphoner à partir du "central téléphonique" situé à 3 km au NW du centre ville. Les appels passent par un standard et il faut payer la communication à l'avance. Il n'existe pas de cartes téléphoniques.
+.En octobre 2004, le JACOUBET a bénéficié de 2 lignes téléphoniques filaires locales fournies par le port et 2 portables fournis par le shipchandler. Les communications sont de bonne qualité. Les lignes sont déjà prêtes des l'accostage et le technicien local est présent (mais il ne parle pas anglais). Une des 2 lignes filaires a un accès Internet (56kb) et le ship se charge de la configuration du pc internet avec les paramètres locaux.
+La carte France Telecom fonctionne dans cette région il y a quelques cyber cafés dont 1 fournissant un débit de 5mb (situé a 100m du musée de l'art contemporain en face de la statue de Lénine)
+
+Avril 07 – CDT Bouan – 2 lignes fixes et 3 GSM sont mis à la disposition du bâtiment.
+
+6.4. Transports locaux
+Les transports en commun sont très développés et représentent le moyen de transport essentiel de la population. Les véhicules sont toutefois fatiguées et souvent bondés.
+Il n'y a apparemment pas, d'agence de location de voitures.
+Les bus sont à 3 roubles, les taxis collectifs sont des mini bus au parcours fixe (affiché sur la portière) on paye en descendant (4 roubles), mieux vaut être accompagné d’un Russe ou vraiment savoir où l’on va.
+Taxis: On en trouve assez facilement aux environs du port. Il n'y a pas de compteur et il faut négocier le prix de la course avant. Certaines voitures particulières proposent des services identiques.
+Il existe un bureau de services à l’hôtel NOVOROSSIYSK (2km du port) pouvant trouver une solution à une demande de location de voiture. Le shipchandler assure par ailleurs la gestion d'un petit pool de véhicules avec chauffeur qu'il est possible d'utiliser pour des courses urbaines ponctuelles. (on peut l'appeler par VHF 72 ou se rendre à son bureau situé en ville: société POMME/AVERS)
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Tous les types de combustibles seraient disponibles à NOVOROSSIYSK et le port peut fournir des bulletins d'analyse qu'il n'a pas été possible de se procurer, le bâtiment ne ravitaillant pas. Toutefois d'après les responsables de la société PETRAK , les combustibles fournis présentent en général une très forte teneur en eau.
+
+7.2. Eau
+Avril 2013 – Jean Bart :
+Le ravitaillement en eau est effectué par camion d'une contenance de 10 m3. Le camion avait sa propre pompe. 
+Deux rotations de camion par jour (20m3 /jour) durant toute l'escale.
+
+Eaux noires : 
+Avril 2013 – Jean Bart :
+Les vidanges ont été effectuées chaque jour par un camion de 4m3 qui effectuait plusieurs rotations en fonction des besoins du bord. La manche de refoulement du bord débitait directement dans la cuve du camion.
+
+7.3. Electricité
+Pas de courant sur le quai. De plus la tension n'est pas adapté en Russie (220V-380V  50Hz).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Avril 2013 – Jean Bart :
+La FAA Jean Bart a travaillé avec la société  « Svemir Shipping Services » représentée par monsieur Vadim Savchuk et recommandée par l’ambassade de France.
+Adresse : 	39, Isaeva str.,
+		353905, Novorossiysk
+		Russia
+Mail : svs@shipsupltd.com
+Tél  : (8617) 630 623
+Fax : (8617) 630 295
+Respect des horaires de livraison pour le pain et viennoiseries.
+Lors de cette escale il n’a été approvisionné que du pain, des viennoiseries et du caviar rouge.
+Les prix pratiqués sont très élevés (persil et laitue : 17€ le kilo, rôti de porc congelé : 16€ le kilo) du fait de la situation géographique de la ville et des taxes imposées au shipchandler.
+Le marché local pratique des prix plus attractifs.
+
+7.5. Fournitures diverses
+L'évacuation des eaux usées s'effectue obligatoirement par barge.
+Avril 2013 – Jean Bart :
+La collecte des ordures a eu lieu par camion une fois par jour le long du bord.
+
+)
+
+REPARATIONS
+Le port de NOVOROSSIYSK possède au moins 4 dock flottants et peut normalement effectuer toutes les réparations et entretiens sur les bâtiments dont la taille n’excède pas 60000 tonnes.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La ville de NOVOROSSIYSK subit une pénurie d'eau courante; il n'est possible d'avoir de l'eau que de 6h à 9h de 18h à 21h  pour les habitants de la ville. Cette eau est de plus polluée par les industries du ciment et du pétrole et par des infiltrations de pesticides.
+Lors de la visite de la polyclinique des marins de NOVOROSSIYSK, le médecin chef du service des maladies infectieuses parlait de nombreux cas d'hépatite A, symptomatiques dans la ville, et d'une augmentation de la prévalence de la syphilis (syphilis résistant aux antibiotiques européens; peu de résultats cliniques; les anciens traitements au bismuth sont souvent utilisés). 
+Parmi les 10000 marins qui sont suivis à la polyclinique, deux sont VIH positifs et sont suivis à KRASNODAR où toutes les informations sont centralisées
+
+9.2. Règlement de santé
+A l'arrivée à NOVOROSSIYSK, il a été demandé un certificat de dératisation du "CDT BIROT" et un certificat de non-contagiosité du personnel (fièvre jaune, tuberculose, maladies infectieuses éruptives, méningite cérébro-spinale...)
+
+9.3. Service sanitaire du port : urgences, ambulances
+Urgences : tel   03
+La ville possède 3 hôpitaux tous militaires : 
+- un hôpital du génie,
+- un hôpital des troupes aéroportées,
+- un hôpital mi-civil mi-militaire,
+ainsi qu'une polyclinique des marins (civils) qu'il a été possible de visiter.
+Celle-ci soigne 40000 personnes, tant les marins que leurs famille. La polyclinique n'a pas de lit d'hospitalisation. Elle comporte 28 spécialisations. La tenue de l'établissement est correcte.
+Il a été possible de visiter les services de consultation d'ORL, de stomatologie, de maladies infectieuses, de chirurgie, de cardiologie, de radiologie, de kinésithérapie, d'électrothérapie, d’ontologie, et le service de stérilisation.
+Il y a peu de moyens techniques mais il est possible de faire des analyses biologiques courantes et des électrocardiogrammes (bicyclette pour des épreuves d'effort SIEMENS). Les radiographies sont de très bonne qualité.
+Le cabinet dentaire est très bien équipé.
+Ils utilisent du matériel à usage unique.
+Il n'y a pas de caisson hyperbare à NOVOROSSIYSK.
+Le plus proche aéroport est à 1 heure de voiture.
+
+9.4. Hôpitaux et formalités d'admission
+Pas d’information.
+
+9.5. Drogue
+Il n'existe pas de statistiques sur la ville de NOVOROSSIYSK mais tous les marins qui partent en mer doivent faire l'objet d'une analyse de recherche de morphine, cannabis, amphétamines, barbituriques.
+
+DISTRACTIONS
+
+10.1. Sport
+Une rencontre de volley-ball a été organisée avec une équipe de la Marine russe sur les terrains militaires situés au nord du port. Une rencontre de football avait également été organisée mais a été annulée en raison du mauvais temps.
+Le stade central se situe en haut de l'avenue Novorossiysk Lartiza. Des matches nationaux y ont lieu (MOSCOU NOVOROSSIYSK en l’occurrence, où le commandant avait été invité).
+Il existe deux piscines, à priori en mauvais état.
+Les plages sont praticables en été.
+Avril 2013 – Jean Bart :
+Une rencontre de football a été organisée avec les autorités locales via l’attaché de défense.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+La Marine russe a proposé une excursion à ABRAU d'URSO, lieu de production de "champagne". L'intérêt est limité mais elle permet de sortir de la ville.
+Il faut compter environ deux heures de trajet aller et retour pour Abrau d'Urso. Attention, les prix proposés par le shipchandler pour les excursions ne comprennent pas le prix du transport.
+Il y a deux petits musées à NOVOROSSIYSK:
+- le musée historique :  quelques pièces d'orfèvrerie et quelques armes anciennes. Il est situé avenue Znegepsba.
+- le musée de la ville : pièces archéologiques, animaux empaillés, scènes de la seconde guerre mondiale. Il est situé à l'angle de l'avenue des soviets et de l'avenue de la révolution de 1905.
+Il existe de nombreux monuments à la gloire des combattants de la seconde guerre mondiale.
+Mars 2002 – SM LE BIHAN : plusieurs rencontres ont été organisées entre l’équipage et les étudiants en français et anglais de l’université de Novorossiysk.
+Le quai 33 est occupe par un croiseur de la deuxième guerre mondiale amenage en musée : le Kutusov, une visite gratuite a été organisée pour le bord, seuls les extérieurs sont visitables, un projet d'agrandissement du musée a des locaux intérieurs est a l'étude.
+
+Avril 2013 – Jean Bart :
+Excursions proposées par le shipchandler vers la station balnéaire de Gelendzhik (location d’un minibus et temps libre) et visites des domaines viticoles de Miskhako et Abrau-Durso suivi de dégustation avec interprète. Ces domaines sont réputés dans la région.
+Contact : Vadim Savchuk (anglophone) / svs@shipsupltd.com
+
+10.4. Spectacles
+Deux représentations ont été organisées lors de l'escale du "CDT BIROT"
+- un spectacle folklorique très varié.
+- un concert par la musique de la garnison de NOVOROSSIYSK.
+Il existe un cinéma et un théâtre.
+Le bar discothèque "ENGLISH PUB" face au monument des héros a été très apprécié. Les prix y sont les mêmes qu'en France.
+Le restaurant « Kalinka », 26 avenue Sovietov, fut très apprécié.
+La discothèque le maximus semble être la plus grande de Novorossiysk, elle présente l'avantage d'être située en centre ville (10 min de marche du quai). 
+
+10.5. Hôtels Restaurants
+Hôtels:
+- GRAND HOTEL
+- HOTEL NOVOROSSIYSK.
+Ces deux hôtels dispose d'un restaurant.
+Restaurants:
+- L'ELEPHANT : dans le sud de la ville, près de la statue du matelot à la grenade. A conseiller
+- LE CASINO, avenue des soviets est de médiocre qualité.
+- Il existe deux autres restaurants avenue des soviets, et un au carrefour de la rue de la république.
+- Le bar-restaurant chic« La Dentelle » sert des repas de qualité et accueille des DJ amateurs.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de cultes - horaires.
+La cathédrale orthodoxe , seule église de la ville se situe au dessus du marché, avenue Zngepbsa.
+b) Cimetière français.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: acc novorossiysk  260407.doc
+DATE / HEURE		Jeudi 26 avril 07, à 10H00 D
+				
+
+LIEU				Novorossyisk
+ 
+
+TYPE DE MANŒUVRE	Accostage bâbord à quai, poste 34
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent NE 15 nds, pas de houle
+
+ENVIRONNEMENT
+
+Poste 34, axé au 242/062, longueur 200 m, quai sur pilotis.
+
+Quai à 2 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des rangés d’épais pneus maintenus par des chaînes (bon état). 
+Il ne faut pas mettre nos défenses qui limiteraient les points d’appui du bâtiment sur le quai.
+
+Les bittes d’amarrage sont espacées de 28 m environ (sauf les 2 premières). Voir schéma de positionnement. Les bittes sont numérotées.
+
+Dans l’ouest du quai, à l’avant du poste 34 se trouve un remorqueur.
+De l’autre coté du quai se trouve la vedette (40m) amiral.
+
+Un espace d’environ 100 mètres nous est réservé.
+
+MOYENS PORTUAIRES
+1 pilote parlant un anglais moyen et un officier de la marine russe qui se présente comme « officier navigateur », 2 remorqueurs.
+Embarquent également à bord l’ADA, l’officier de liaison et une traductrice.
+
+IDEE DE MANŒUVRE	
+
+Accostage
+Franchir les passes en route au 345° puis enrouler la jetée bâbord pour venir au plus tôt sur l’axe d’approche au 230° (12° de pointe) afin de pouvoir affiner la dérive et la vitesse de la présentation. Arrondir en final en passant une garde plage avant et un traversier plage AR et s’appuyer dessus. Coller l’arrière du bateau. Si nécessaire, utiliser les remorqueurs pour nous rapprocher. Passer rapidement une pointe avant. 
+Le positionnement du traversier Pl AR détermine l’amarrage final.
+
+
+
+ROLES 	Accostage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MT Cadour
+MT Gigon 
+LV Saint Loubert Bié
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+MANŒUVRE d’accostage : 
+
+Atterrissage et approche effectués sans encombre. Comme prévu, le bâtiment des gardes côtes russes vient à notre rencontre à l’entrée des TTW. Il prend contact sur VHF16 et demande de le suivre sur son arrière à 5 encablures. Il indique chaque changement de route avec un préavis de 5 minutes et parle anglais sans trop de difficultés.
+Le bâtiment est survolé dans les TTW à 5 reprises par un Sukhoi 24 Fencer en passage bas (50 mètres) sans aucun contact radio.
+Le dispositif de séparation de trafic est bien respecté par les bâtiments en sortie. 
+Le pilote monte à bord sur l’axe au 334° à 6 nq de l’entrée du port. On le contact sur VHF 9/16 ‘Novorossyisk Pilot’, comme le port ‘Novorossyisk trafic control’.
+
+Des bâtiments de commerce sont mouillés dans les 2 zones d’attente de part et d’autre de la route d’entrée du port.
+L’entrée dans le port et présentation sur l’axe se font conformément aux routes prévues en mettant parfois jusqu’à 30° de barre et TdAV1, BdAV0 pour faire venir le bâtiment. 
+Les routes successives sur relèvement constant permettent d’évaluer instantanément si le bâtiment se trouve à l’intérieur ou à l’extérieur du virage.
+
+Présentation : Le bâtiment est amené parfaitement sur son axe de présentation avec un vent de 10nds de l’arrière, légèrement collant. L’erre du bâtiment est cassée en restant Td pas 0, Bd pas 0 pendant quelques instants. En final le bâtiment se trouve parallèle au quai à 10 mètres en latérale. En complément de la différenciation des machines, les pousseurs sont utilisés pour coller au quai.
+
+Image représentant la traçe sur fond de carte ARCS.
+
+
+La garde avant et le traversier arrière sont passés. Les lamaneurs sont des cadets de la Marine.
+La manœuvre d’accostage se fait simultanément à un concert de bienvenue sur le quai ce qui ne facilite pas les dialogues avec les chefs de plage.
+La coupée est disposée pass bâbord pour la cérémonie de bienvenue puis plage AR.
+
+Amarrage final : 
+
+
+OBSERVATIONS DU CDT
+
+Franchissement du lit du vent toujours un peu lent lorsque réglé AV0 : utile de différencier avec un bord AV1. En final de présentation, quelques mètres trop loin du quai : j’ai un peu surestimé la dérive au vent du bâtiment qui n’est pas venu comme prévu dériver sur le quai et qui a rapidement perdu de l’erre malgré une composante de vent sur l’arrière fraîchissant 15 nds.
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: app novorossiysk  280407.doc
+DATE / HEURE		Samedi 28 avril 07, à 14H00 D
+				
+
+LIEU				Novorossyisk
+ 
+
+TYPE DE MANŒUVRE	Appareillage bâbord à quai, poste 34
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent SE 10 nds, pas de houle
+
+ENVIRONNEMENT
+
+Poste 34, axé au 242/062, longueur 200 m, quai sur pilotis.
+
+Quai à 2 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des rangés d’épais pneus maintenus par des chaînes (bon état). 
+Il ne faut pas mettre nos défenses qui limiteraient les points d’appui du bâtiment sur le quai.
+
+Les bittes d’amarrage sont espacées de 28 m environ (sauf les 2 premières). Les bittes sont numérotées.
+
+Il n’y a rien sur l’avant du bâtiment.
+De l’autre côté du quai se trouve un remorqueur de haute mer.
+
+MOYENS PORTUAIRES
+1 pilote parlant un anglais moyen, 2 remorqueurs.
+
+IDEE DE MANŒUVRE	
+
+Appareillage
+S’appuyer sur la garde AV en différenciant légèrement (Bd pas+2/+3, Td pas +1/0) pour prendre 20 ° de pointe (route au 222°). Culer Bd AR 0, la barre à droite et observer la tendance.
+Si l’arrière revient dans le vent, différencier sur Td pour prendre plus de pointe. 
+Culer jusqu’au centre du plan d’eau puis s’éviter par la gauche.
+Mettre un pousseur sur Bd arrière pour se protéger d’une retombée sur le quai et l’autre sur Td avant.
+
+
+ROLES 	Appareillage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MT Gigon
+MT Cadour 
+LV Saint Loubert Bié
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+MANŒUVRE d’appareillage : 
+
+Le bâtiment prend 20° de pointe sans forcer sur la garde AV grâce au vent décollant (différencier légèrement Td pas+2, Bd pas +1/0). Lorsque le bâtiment est axé au 225°, on cule Bd AR 0, 30° à droite. L’arrière tend à revenir dans le vent. Des à-coups Td AV0 sont donnés pour maintenir l’axe.
+Une fois bien dégagé, on ordonne Bd AR1/ Td AV0 pour s’éviter par la droite.
+Le bâtiment s’évite sur place en donnant des à-coups TdAV1 la barre à gauche.
+Les moyens n’ont pas été utilisés et sont partis très rapidement pendant la phase d’évitage.
+
+Image représentant la traçe sur fond de carte ARCS.
+
+
+OBSERVATIONS DU CDT
+
+Manœuvre conforme. L’évitage n’est réellement réalisable qu’avec de l’erre en avant, même faible (donner des impulsions sur bord extérieur).
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: QUAI (NXPowerLite).ppt
+POSTE 34
+AMARRAGE POSTE 34

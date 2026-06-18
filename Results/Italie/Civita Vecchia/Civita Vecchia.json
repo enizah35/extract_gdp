@@ -1,0 +1,507 @@
+{
+  "port": {
+    "nom": "Civita Vecchia",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 42.0933,
+    "lon": 11.7933
+  },
+  "quais": [
+    {
+      "nom": "Testata Molo Vespucci",
+      "axe": "",
+      "type": "",
+      "longueur": "86",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Cinciari",
+      "axe": "",
+      "type": "",
+      "longueur": "184",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Santa Rosa",
+      "axe": "",
+      "type": "",
+      "longueur": "70",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina San Teofanio",
+      "axe": "",
+      "type": "",
+      "longueur": "143",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Calata Principe Tommaso",
+      "axe": "",
+      "type": "",
+      "longueur": "192",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontile Sardegna",
+      "axe": "",
+      "type": "creux",
+      "longueur": "175",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Michelangelo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "180",
+      "hauteur": "6,5",
+      "bollards": "",
+      "defenses": "Grosses défenses horizontales",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Guglielmotti",
+      "axe": "",
+      "type": "plein",
+      "longueur": "228",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Cialdi",
+      "axe": "",
+      "type": "plein",
+      "longueur": "240",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Marconi",
+      "axe": "",
+      "type": "",
+      "longueur": "130",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Traianea",
+      "axe": "",
+      "type": "plein",
+      "longueur": "438",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina di Toccata",
+      "axe": "",
+      "type": "",
+      "longueur": "200",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina José Maria Escriva de Balaguer",
+      "axe": "",
+      "type": "",
+      "longueur": "520",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Antemurale Colombo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "530",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Albicini",
+      "axe": "",
+      "type": "",
+      "longueur": "186",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina A. Rossi",
+      "axe": "",
+      "type": "",
+      "longueur": "133",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Compagnia Roma",
+      "axe": "",
+      "type": "plein",
+      "longueur": "208",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Testata Molo S.O.I.",
+      "axe": "",
+      "type": "",
+      "longueur": "86",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Santa Fermina",
+      "axe": "",
+      "type": "",
+      "longueur": "310",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Flavioni",
+      "axe": "",
+      "type": "",
+      "longueur": "149",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina 14 Maggio",
+      "axe": "",
+      "type": "",
+      "longueur": "250",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Esterna",
+      "axe": "",
+      "type": "",
+      "longueur": "250",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "MISTRAL",
+      "Septembre 2013"
+    ],
+    [
+      "DIXMUDE",
+      "Mai 2013"
+    ],
+    [
+      "FORBIN",
+      "Mars 2013"
+    ],
+    [
+      "LA FAYETTE",
+      "Février 2013"
+    ],
+    [
+      "MEUSE",
+      "Octobre 2012"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Octobre 2012"
+    ],
+    [
+      "DUPLEIX",
+      "Janvier 2012"
+    ],
+    [
+      "CDT DUCUING",
+      "Août 2011"
+    ],
+    [
+      "CAPRICORNE",
+      "Mars 2011"
+    ],
+    [
+      "ARAGO",
+      "Février 2011"
+    ],
+    [
+      "JEAN BART",
+      "Janvier 2011"
+    ],
+    [
+      "HALLEBARDE",
+      "Décembre 2010"
+    ],
+    [
+      "ORION",
+      "Novembre 2010"
+    ],
+    [
+      "CHEVALIER PAUL",
+      "Septembre 2010"
+    ],
+    [
+      "CASSARD",
+      "Juin 2010"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Novembre 2009"
+    ]
+  ],
+  "photos": [
+    "photos/amers-defenses-port-civita-vecchia.jpeg",
+    "photos/barge-portuaire-civitavecchia-petit-bateau.jpeg",
+    "photos/barge-remorqueur-civitavecchia-installations-portuaires.jpeg",
+    "photos/bateau-accostant-quai-civitavecchia.jpeg",
+    "photos/bateau-quai-port-civitavecchia-paysage.jpeg",
+    "photos/bateaux-militaire-port-civitavecchia-coucher-soleil.jpeg",
+    "photos/bateaux-pilotage-port-civitavecchia.jpeg",
+    "photos/batiments-et-quai-portuaire-civita-vecchia.jpeg",
+    "photos/brise-lame-port-civitavecchia-cote.jpeg",
+    "photos/carte-approche-maritime-port-civitavecchia-amers.png",
+    "photos/carte-maritime-consignes-alfan-civitavecchia.jpeg",
+    "photos/carte-maritime-consignes-approche-civita-vecchia.png",
+    "photos/chargement-conteneurs-cranes-port-civitavecchia.jpeg",
+    "photos/conteneur-portuaire-civitavecchia-zone-stockage.jpeg",
+    "photos/cranes-industriels-port-civitavecchia-vue-large.jpeg",
+    "photos/cranes-navires-port-maldilo-logistics.jpeg",
+    "photos/cruise-et-pilote-port-civitavecchia.jpeg",
+    "photos/cruise-navires-port-civita-vecchia.jpeg",
+    "photos/degats-quai-port-civitavecchia.jpeg",
+    "photos/entree-bassin-dock-civita-vecchia.jpeg",
+    "photos/equipement-portuaire-quai-civita-vecchia.jpeg",
+    "photos/fenders-quai-port-civitavecchia.jpeg",
+    "photos/jetee-non-repertoriee-port-civita-vecchia.jpeg",
+    "photos/jetee-port-civitavecchia-vehicules-maritime.jpeg",
+    "photos/jetees-port-civitavecchia-vue-large.jpeg",
+    "photos/plan-amarrage-capitaneria-di-porto.jpeg",
+    "photos/plan-amarrage-poste-13-nord.jpeg",
+    "photos/plan-amarrage-poste-petrolier-civita-vecchia.jpeg",
+    "photos/plan-amarrage-terminal-conteneurs-civitavecchia.jpeg",
+    "photos/plan-approche-port-civitavecchia-amers.jpeg",
+    "photos/plan-maritime-consignes-port-civita-vecchia.jpeg",
+    "photos/plan-maritime-museo-archeologico-port.jpeg",
+    "photos/plan-port-civitavecchia-amers-installations-maritimes.jpeg",
+    "photos/plan-port-civitavecchia-amers-terminaux.jpeg",
+    "photos/plan-port-civitavecchia-details-amarrages-postes.png",
+    "photos/protection-pneu-quai-amarrage-civitavecchia.jpeg",
+    "photos/quai-accostage-navire-civita-vecchia-2.jpeg",
+    "photos/quai-accostage-navire-civita-vecchia.jpeg",
+    "photos/quai-amarrage-civita-vecchia-details.jpeg",
+    "photos/quai-endommage-pneu-port-civitavecchia.jpeg",
+    "photos/quai-industriel-port-civitavecchia-vue-mer.jpeg",
+    "photos/remorqueur-accompagnant-navire-port-civitavecchia.jpeg",
+    "photos/remorqueur-port-civitavecchia-eduardo-morace.jpeg",
+    "photos/remorqueur-port-civitavecchia-jour.jpeg",
+    "photos/remorqueur-port-civitavecchia-vue-proche.jpeg",
+    "photos/schema-amarrage-terminal-crociere-darsena-la-martonara.png",
+    "photos/schema-quais-appontements-civitavecchia.jpeg",
+    "photos/train-quai-port-industriel-civitavecchia.jpeg",
+    "photos/travaux-construction-et-remorqueurs-port.jpeg",
+    "photos/travaux-extension-brise-lames-port-civita-vecchia.jpeg",
+    "photos/vehicules-acces-quai-civita-vecchia.jpeg",
+    "photos/zones-navigation-port-civitavecchia-restrictions-mouillages.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "42.0933, 11.7933",
+    "port_apercu": "Civitavecchia est un port italien situé en Méditerranée occidentale, à environ 70 km de Rome. C'est le premier port d'Italie pour le trafic passager, avec des liaisons régulières vers la Sardaigne. La ville, reconstruite après la Seconde Guerre mondiale, abrite également l'École Supérieure de Guerre de l'Armée de Terre italienne.",
+    "att_carac": "Le port est facilement identifiable grâce à plusieurs amers optiques et radar, notamment les phares de Capo Rosso sur les îles Giannutri et Giglio, ainsi que des structures comme la cheminée rouge et blanche près de la tour Valdaliga. Le chenal d'accès est bien balisé, mais des travaux récents peuvent ne pas être répertoriés sur les cartes.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Canal d'appel et de détresse"
+      ],
+      [
+        "14",
+        "156.700",
+        "Contact avec la capitainerie et le pilotage"
+      ],
+      [
+        "11",
+        "156.550",
+        "Dégagement pour le pilotage"
+      ],
+      [
+        "2182",
+        "2.182",
+        "Appel de Civitavecchia Port Radio"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 14",
+    "ep_pilotage_obs": "Le pilote embarque à environ 500 mètres à l'ouest de l'entrée du port. Il est recommandé de prendre contact 1h30 avant l'accostage. Les pilotes parlent généralement français et anglais.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Les remorqueurs sont très puissants et bien entretenus. Ils sont généralement utilisés en flèche, un à l'avant et un à l'arrière. La prise ou le largage des remorqueurs s'effectue à l'extérieur du port, juste devant les passes.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, Gazole, Essence",
+    "rav_comb_obs": "Le ravitaillement se fait normalement par citerne flottante, mais peut aussi être effectué par camion. La mise en place d'une barrière anti-pollution est indispensable en cas de ravitaillement par barge.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est fournie par un service dépendant de la mairie. Le raccordement se fait par le quai via un compteur, mais la pression est souvent faible. Une barge d'eau douce peut être demandée à la capitainerie.",
+    "rav_elec_dispo": "Partiel",
+    "rav_elec_spec": "380V/50Hz",
+    "rav_elec_obs": "Tous les quais ne permettent pas l'alimentation en électricité. Certains quais comme le quai S. Stefanio permettent une alimentation en 380V/50Hz.",
+    "med_ssp": "En cas d’urgence médicale, contacter la capitainerie du port au 0766 366 401 ou les Carabinieri au 112. La Croce Rossa Italiana peut être contactée au 0766 33333 pour une ambulance médicalisée.",
+    "med_hopitaux": "{'nom': 'Ospedale Civile San Paolo', 'coords': 'Largo Donatori del Sangue, 00053 Civitavecchia', 'telephone': '0766 5911'}; {'nom': 'Ospedale del Celio', 'coords': 'Piazza Celimontana, 50, Rome', 'telephone': '06 701961'}",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "0766 366 401",
+        ""
+      ],
+      [
+        "Pompiers",
+        "115",
+        ""
+      ],
+      [
+        "Carabinieri",
+        "112",
+        ""
+      ],
+      [
+        "Police",
+        "113",
+        ""
+      ],
+      [
+        "Ambulance",
+        "0766 33 333",
+        ""
+      ],
+      [
+        "Hôpital San Paolo",
+        "0766 5911",
+        ""
+      ],
+      [
+        "Service des remorqueurs",
+        "+390766500858",
+        ""
+      ],
+      [
+        "Service pilotage",
+        "+390766 366361",
+        ""
+      ],
+      [
+        "Service lamaneurs",
+        "+390766 24282",
+        ""
+      ],
+      [
+        "Caisson hyperbare",
+        "06-49970424",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du port : Capitaine de Vaisseau Giuseppe Tarzia. Capitainerie : Calata C. Laurenti, 00053 Civitavecchia, Tél. : 0766 366 401, Fax : 0766 366 415.",
+    "cp_circulation": "Circulation libre dans le port. Un bus effectuant la navette Civitavecchia/Rome est mis à disposition par la marine italienne.",
+    "cp_locales": "Il est déconseillé de filmer dans l'enceinte du port marchand, cet acte pouvant conduire à une interpellation par la police locale avec confiscation du film ou de la cassette vidéo.",
+    "cp_incendie": "Pompiers (Vigile del Fuoco) : 115. En cas d’incendie, prévenir également la capitainerie du port au 0766 20 250 (jour) ou 0766 35 993 (nuit).",
+    "cp_douane": "La police financière et la douane exercent une surveillance de la sortie du port et fouillent souvent les véhicules. Les contrôles des sacs ou des véhicules de location des marins en escale sont aléatoires.",
+    "cp_autorisations": "Pour toute autorisation, s’adresser à la capitainerie. Plongée : autorisation à obtenir auprès de la capitainerie. Vols d’hélicoptères au mouillage : ils ne sont en général pas autorisés, sauf nécessité impérieuse.",
+    "cultes_lieux": "{'nom': 'Cathédrale', 'adresse': 'Piazza V. Emanuele, Civitavecchia'}; {'nom': 'Église S.S. Martini Grafonesi', 'adresse': 'Largo S. Francesco, Civitavecchia'}; {'nom': 'Église Saint-Louis des Français', 'adresse': 'Piazza S. Luigi dei Francesi, Rome'}",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "cultes_cimetiere",
+      "quais[0].type",
+      "quais[1].type",
+      "quais[2].type",
+      "quais[3].type",
+      "quais[4].type",
+      "quais[9].type",
+      "quais[11].type",
+      "quais[12].type",
+      "quais[14].type",
+      "quais[15].type",
+      "quais[17].type",
+      "quais[18].type",
+      "quais[19].type",
+      "quais[20].type",
+      "quais[21].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[5].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.700)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.550)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 2.182)"
+      }
+    ]
+  }
+}

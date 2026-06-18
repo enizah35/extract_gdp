@@ -1,0 +1,92 @@
+{
+  "port": {
+    "nom": "Thessalonique",
+    "pays": "Grèce",
+    "zone": "MEDOC",
+    "lat": null,
+    "lon": null
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/activites-militaire-quai-port-thessalonique.jpeg",
+    "photos/bouee-protection-quai-port-thessalonique.jpeg",
+    "photos/crane-dock-zone-portuaire-thessalonique.jpeg",
+    "photos/cranes-et-batiments-port-thessalonique.jpeg",
+    "photos/navire-militaire-quai-port-thessalonique.jpeg",
+    "photos/remorqueur-assistance-port-thessalonique.jpeg",
+    "photos/remorqueur-pilots-port-thessalonique.jpeg",
+    "photos/remorqueur-port-thessalonique-crane.jpeg",
+    "photos/remorqueurs-navire-port-thessalonique-brume.jpeg",
+    "photos/vue-distante-port-thessalonique.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "",
+    "port_apercu": "Port situé dans une zone urbaine avec des infrastructures modernes. Climat méditerranéen typique avec des étés chauds et secs. Topographie principalement plate avec des collines environnantes.",
+    "att_carac": "Présence de courants marins modérés et de vents saisonniers. Obstacles sous-marins signalés près de l'entrée du port. Amers visibles incluant des phares et des balises lumineuses.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Pilotage recommandé pour les navires de grande taille.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Remorqueur disponible pour les manœuvres complexes.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76, GO",
+    "rav_comb_obs": "Disponibilité de carburant pour les navires militaires et civils.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Eau potable disponible aux quais principaux.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V/50Hz",
+    "rav_elec_obs": "Alimentation électrique disponible pour les navires à quai.",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.5,
+    "champs_absents": [
+      "port_coords",
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "port.lat",
+      "port.lon"
+    ],
+    "champs_incertains": []
+  }
+}

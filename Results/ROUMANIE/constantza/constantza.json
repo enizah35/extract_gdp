@@ -1,0 +1,282 @@
+{
+  "port": {
+    "nom": "constantza",
+    "pays": "Roumanie",
+    "zone": "MERNOIRE",
+    "lat": 44.1733,
+    "lon": 28.6383
+  },
+  "quais": [
+    {
+      "nom": "Quai RORO 4/Ouest",
+      "axe": "006",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "2 mètres",
+      "bollards": "Espacés d'une trentaine de mètres, couleur jaune",
+      "defenses": "Défenses cylindriques en caoutchouc de faible diamètre, bananes en caoutchouc de 5 mètres de longueur et 50 cm de diamètre",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 78",
+      "axe": "036",
+      "type": "plein",
+      "longueur": "132",
+      "hauteur": "6 mètres",
+      "bollards": "Nombreux et en bon état",
+      "defenses": "Défenses cylindriques en caoutchouc, usagées et sales",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des passagers",
+      "axe": "006",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "2 mètres",
+      "bollards": "Espacés d'une trentaine de mètres, couleur orange fluorescent",
+      "defenses": "Défenses en forme de banane et peu épaisses, pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai DANA0",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Placés tous les 29 mètres",
+      "defenses": "Défenses cylindriques en caoutchouc fixes",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "FREMM AUVERGNE",
+      "Décembre 2021"
+    ],
+    [
+      "CDT BIROT",
+      "Mai 2021"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Juillet 2019"
+    ],
+    [
+      "LA FAYETTE",
+      "Mars 2017"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Août 2014"
+    ],
+    [
+      "SURCOUF",
+      "Juin 2014"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Avril 2014"
+    ],
+    [
+      "ALIZE",
+      "Avril 2014"
+    ],
+    [
+      "CDT BIROT",
+      "Novembre 2011"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Mars 2010"
+    ],
+    [
+      "ORION",
+      "Juillet 2009"
+    ],
+    [
+      "CAPRICORNE",
+      "Juillet 2008"
+    ],
+    [
+      "ORION",
+      "Juin 2006"
+    ],
+    [
+      "JEAN BART",
+      "Avril 2006"
+    ],
+    [
+      "LAMOTTE-PICQUET",
+      "Mai 2005"
+    ]
+  ],
+  "photos": [
+    "photos/amarsage-tetrapodes-port-constanza.jpeg",
+    "photos/amers-brise-lame-port-constantza.png",
+    "photos/amers-brise-lames-phare-constanza.jpeg",
+    "photos/amers-quai-accostage-port-constanza.jpeg",
+    "photos/bateau-en-cale-seche-constanza.jpeg",
+    "photos/bateau-militaire-dock-port-constanza.jpeg",
+    "photos/bateau-militaire-quai-port-constanza.jpeg",
+    "photos/bateau-peche-peles-constantza-navigation.jpeg",
+    "photos/bateau-pilot-rouge-mer-noire.jpeg",
+    "photos/bateau-pilotage-constanza-en-mer.jpeg",
+    "photos/bateau-sauvetage-viking-constanza.jpeg",
+    "photos/bateaux-commerciaux-port-constanta-vue-rapprochee.jpeg",
+    "photos/batiment-militaire-quai-constantza.jpeg",
+    "photos/batiment-portuaire-quais-constantza-bateaux.png",
+    "photos/bouee-protection-coque-quai-constanza.jpeg",
+    "photos/bouees-brumeuse-entree-port-constanza-2.jpeg",
+    "photos/bouees-brumeuse-entree-port-constanza.jpeg",
+    "photos/brise-lames-port-constanza-brouillard.png",
+    "photos/brise-lames-port-constanza-ville.jpeg",
+    "photos/carte-balisage-port-constanza-sud.jpeg",
+    "photos/carte-dangers-port-constantza-sousmarins.jpeg",
+    "photos/carte-maritime-port-constanta-sud.jpeg",
+    "photos/carte-maritime-port-constanza-amers.jpeg",
+    "photos/cranes-navires-port-constanta-brume.jpeg",
+    "photos/cranes-navires-port-constantza-vue-large.jpeg",
+    "photos/ecusson-pilotage-port-constanta.png",
+    "photos/escalier-quai-endommage-constanza.jpeg",
+    "photos/feu-signaletique-port-constanza.png",
+    "photos/fregate-auvergne-accostage-decembre-2021.jpeg",
+    "photos/navire-amarre-port-constanza-details.jpeg",
+    "photos/navire-drydock-cranes-port-constanza.jpeg",
+    "photos/patrouille-maritime-constanta-port.jpeg",
+    "photos/patrouilleur-maritime-constanta-eau-calme.jpeg",
+    "photos/patrouilleur-maritime-port-constanta.jpeg",
+    "photos/phare-brise-lame-port-constantza.png",
+    "photos/phare-brise-lames-port-constanza.png",
+    "photos/phare-industriel-port-constanza-bateaux.png",
+    "photos/pilote-fremm-auvergne-decembre-2021.jpeg",
+    "photos/plan-acces-marina-portia-constantza.jpeg",
+    "photos/plan-amarrage-port-constanta-priorites-remorquage.jpeg",
+    "photos/plan-amarrage-port-constantza-docks-numerotes.jpeg",
+    "photos/plan-docks-port-constanta-numerique.jpeg",
+    "photos/plan-port-constanta-amers-chenalages.jpeg",
+    "photos/ravitaillement-navire-camion-port-constanta.jpeg",
+    "photos/remorqueur-port-constanta-arriere-plan-navires.jpeg",
+    "photos/remorqueur-port-constanza-coremar-16.jpeg",
+    "photos/remorqueur-port-constanza-eau-calme.jpeg",
+    "photos/remorqueur-port-constanza-peles.jpeg",
+    "photos/remorqueurs-navires-port-constantza.jpeg",
+    "photos/remorqueurs-port-constanta-decembre-2021.jpeg",
+    "photos/rouille-equipement-portuaire-grue-constanza.jpeg",
+    "photos/schema-accostage-aussieres-ponton-bd.jpeg",
+    "photos/tableau-non-conformites-remorquage-port.jpeg",
+    "photos/travailleurs-chantier-port-constanza-dupuy.jpeg",
+    "photos/travailleurs-jetee-port-constanta.jpeg",
+    "photos/tugboats-et-grues-port-constantza.jpeg",
+    "photos/vue-aerienne-port-constanta-2.png",
+    "photos/vue-aerienne-port-constanta-containers.png",
+    "photos/vue-aerienne-port-constanta.png",
+    "photos/vue-aerienne-port-constanza-activites.png",
+    "photos/vue-port-constantza-cranes-bateaux.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "44.1733, 28.6383",
+    "port_apercu": "Constanta est le principal port de Roumanie, situé en mer Noire. Il est un hub majeur pour le transit de cargaisons variées, incluant vrac, conteneurs et passagers. Le port est accessible via un dispositif de séparation du trafic (DST) au sud. Le climat est typique de la région, avec des vents forts pouvant affecter les opérations portuaires.",
+    "att_carac": "Le port est mal protégé contre les vents du sud. Un bouchon de brume peut se former au nord de l'entrée des passes, réduisant la visibilité. Les approches du port sont généralement bien balisées, mais les courants ne sont pas significatifs.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "14",
+        "156.700",
+        "Communication avec les remorqueurs"
+      ],
+      [
+        "67",
+        "156.375",
+        "VHF Constanta Port Control"
+      ],
+      [
+        "12",
+        "156.600",
+        "Bulletin météo quotidien à 09h00 locales"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 14 et 67",
+    "ep_pilotage_obs": "Les pilotes peuvent ne pas être francophones. La pilotine est de couleur vive (coque orange, pont vert, superstructures jaunes).",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs sont compétents et coopératifs. Les remorques doivent être fournies par le bord. Les remorqueurs ne passent leurs remorques qu'après signature des papiers.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement par barge ou camion. Débit de 60 à 180 m3/heure. Gazole de bonne qualité.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Branchement par compteur et raccord de type Guillemin, Symétrique à tétons ou Storz C52. Pression faible, passage par hydrophore recommandé.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de branchement électrique disponible sur les quais.",
+    "med_ssp": "SAMU local : 112",
+    "med_hopitaux": "Clinic SF Apostol Andrei (urgences-réa, USIC, IRM/Rx, grands brûlés, neurologie, toutes chirurgies); Spitalul CF Constanţa (urgences-réa, USIC, IRM); Spitalul Militar Alexandru Gafencu (urgences-réa, USIC, IRM)",
+    "telephones": [
+      [
+        "FIRE BRIGADE",
+        "981",
+        "Urgences incendie"
+      ],
+      [
+        "ARMY FIRE BRIGADE",
+        "1222",
+        "Urgences incendie militaire"
+      ],
+      [
+        "POLICE",
+        "955",
+        "Urgences police"
+      ],
+      [
+        "EMERGENCY",
+        "961",
+        "Urgences générales"
+      ],
+      [
+        "SERVICE INFORMATION",
+        "931",
+        "Service d'information"
+      ],
+      [
+        "DERANGEMENTS TELEPHONIQUES",
+        "1002 ou 1112",
+        "Dérangements téléphoniques"
+      ]
+    ],
+    "cp_autorites": "Capitaine du port : Capitaine de Vaisseau. Division hydrographique maritime commandée par un Capitaine de Vaisseau.",
+    "cp_circulation": "Aucune limitation de circulation. Les taxis doivent payer une taxe pour entrer dans le port.",
+    "cp_locales": "Pas de restrictions spécifiques.",
+    "cp_incendie": "Numéro d'appel des pompiers : 981. Un appel sur VHF 16 permet d'obtenir le soutien de bateaux-pompes.",
+    "cp_douane": "Un poste de police se trouve à l'entrée du port. Pour tout problème avec la police, s'adresser à l'officier de liaison.",
+    "cp_autorisations": "Plongée : autorisation nécessaire avec participation de plongeurs roumains. Autorisation personnelle d'une autorité roumaine (CEMM) peut être nécessaire pour certaines opérations.",
+    "cultes_lieux": "{'nom': 'Alliance française', 'adresse': '78, bd Republicii, Constantza'}",
+    "cultes_cimetiere": "Cimetière français militaire franco-roumain à l’intérieur du grand cimetière de Constanta."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.700)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.375)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      }
+    ]
+  }
+}

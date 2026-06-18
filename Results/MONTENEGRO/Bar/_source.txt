@@ -1,0 +1,606 @@
+### SOURCE: Bar.doc
+
+Guide particulier du port de Bar
+(Monténégro)
+
+Edition : 2009                                                  
+
+Dernière correction :                                       
+Février 2014
+
+Derniers bâtiments ayant fait escale dans ce port :			                
+VERSEAU :					Avril 2006
+CDT BIROT :					Avril 2009
+LYRE :						Juin 2011
+MEUSE						Février 2013
+ORION	 Février 2014
+PLUTON					Juillet 2017
+LYRE						Septembre 2021
+PLUTON                                                       Juillet 2022
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+
+Présentation du pays
+Au Moyen Age, les navigateurs vénitiens, apercevant les sombres forets des pins qui courraient sur les pentes du mont Lovc en, baptisèrent la pays Monte negro, le « Mont noir » - un nom ultérieurement traduit en « Cma Gora » par les habitants des lieux. C'est cette traduction que les Monténégrins préfèrent toujours employer.
+Malgré une courte façade ouverte sur l'Adriatique, c'est bien entre la cohorte des sommets calcaires culminant au delà de 2500 m, puissantes forteresses naturelles, que résident le coeur et l'âme de la plus petite des anciennes républiques yougoslaves. Peuple slave, les Monténégrins, les plus ardents adversaires de la conquête turque en Europe, résistèrent jusqu'à la mort ou la victoire. Dans les combats, une identité puissante, faite de nationalisme et de foi orthodoxe, s'est forgée autour des monastères bastions et des princes évêques, pour certains élevés au rang de saints. La séparation par référendum d'avec la Yougoslavie (votée à plus de 55 %), en 2006, n'a fait que couronner cette réalité. Le Monténégro est aujourd'hui un état souverain et le plus jeune membre des Nations Unies. Pays de contrastes fulgurants, le Monténégro, dont 60 % du territoire national est situé à plus de 1000 m d'altitude, n'oublie jamais qu'il appartient aussi à la zone méditerranéenne. Il est ainsi possible, au printemps ou à l'automne, de skier et de se baigner en mer le même jour ! Etirée sur 293 Km, la côte, très découpée, voit alterner falaises et plages de sable ou de galets. Au centre se découpe le joyau du Monténégro: la baie de Kotor, classée au patrimoine mondial, exsudent un charme discret marqué par l'empreinte vénitienne de la Renaissance et celle du baroque autrichien. Le long des ruelles, les palais s'entourent de petits jardins où embaument mimosas et lauriers roses. 
+
+Présentation de Bar
+Le port de Bar est le centre économique de la municipalité. Il regroupe les principales industries de la ville (aluminium, usine FIAT). C'est aussi un vecteur de désenclavement du Monténegro pays comme son nom l'indique largement montagneux. Il offre au pays une fenêtre sur la Méditerranée. Bar est une importante cité balnéaire du littoral monténégrin, avec la présence d'une infrastructure hôtelière modeste. C'est une ville moderne, presque entièrement construite après la Seconde Guerre mondiale, offrant des immeubles récents, de grandes avenues et boulevards ainsi que de nombreux parcs de stationnement. Hors saison touristique, peu de restaurants, de bars et d’hôtels sont ouverts aux visiteurs. Bien qu'il y ait des plages dans Bar intra-muros, la plupart des touristes préfèrent les longues plages sable fin qui existent dans les petites villes de la municipalité de Bar, telles que Dobre Vode, Sutomore ou Canj.
+La ville est également très soucieuse de l'environnement et riche en végétation. La municipalité de Bar s'étend jusqu'à la rive sud du lac de Skadar et borde la région Krajina. Cette zone est propice à de nombreuses activités de plein air ainsi qu'à la randonnée.
+Mais outre cette forme de tourisme la municipalité de Bar recèle un trésor méconnu, à quatre kilomètres de la ville, Stari Bar (le vieux Bar) d'une superficie de quatre hectares, abandonnée à la fin du XIXe siècle suite à la victoire des monténégrins sur les turcs et gravement endommagée par le tremblement de terre de 1979 elle recèle des trésors architecturaux d'architecture byzantine, vénitienne et ottomane.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+IN D4
+Carte Britannique 1590 1578, carte Serbo-Monténégrine Port of Bar.
+ADRS6
+
+2.2. Caractéristiques particulières
+La côte est accore, les NAVRES se déroulent sans difficulté particulières. Il peut y avoir des navires au mouillage au niveau de la prise de pilote. Les ponts portés sur la carte 1590 ne sont pas visibles depuis la mer. La navigation radar est précise et sûre.
+Septembre 2021 : Une vedette rapide (police) puis une embarcation semi rigide (forces armées) viennent à la rencontre des navires de guerre et assure une escorte jusqu’à l’entrée dans le port.
+Une embarcation pneumatique de type ETRACO vient à la rencontre des navires de guerre et assure une escorte jusqu’à l’entrée dans le port.
+La brume peut survenir soudainement et disparaître en moins d’une heure au printemps. Toutefois, lorsqu’elle tombe, en fin de matinée, lors du réchauffement de la baie par le soleil, elle est très dense et réduit la visibilité à moins de 1000 yd. Elle reste au plus tard jusqu’en début d’après midi.
+Une bouée de couleur rouge située dans l’axe du port répond AIS. Il ne s’agit pas d’une latérale mais de la bouée marquant le lieu de la prise de pilote.
+
+2.3. Mouillages extérieurs
+Février 2014 : la zone de mouillage existante devant le port de Bar est très exposée au vent de secteur sud fréquent en cette période.
+
+2.4. Heure en service
+Alfa en hiver, Bravo en été du dernier dimanche de mars au dernier dimanche d’octobre.
+
+2.5. Veille radio
+16, puis 14 ou 12 pour « Bar port control ». Il faut prendre contact 01h00 avant la prise de pilote, puis 15 minutes avant l’arrivé au  point de prise du pilote.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut.
+
+3.2. Pilotage
+La prise de pilote s’effectue aux environs du point de prise de pilote indiqué sur la carte 1590, la pilotine manœuvre sûrement. Le pilote parle un anglais fluide, ses conseils sont de qualité, il sait rester discret et n’intervient qu’à bon escient.
+
+3.3. Remorquage
+Le port possède deux remorqueurs (voir le fichier « photos / moyens ») de 1600 CV, ils sont équipés pour la haute mer (radar de navigation et GPS).
+Février 2013 : A l’arrivée du PR Meuse, la Marine monténégrine a fait appareiller son remorqueur « Orada » pour assurer une redondance des moyens.
+Juillet 2017 : Le port possède 2 pilotines, dont une est équipée pour prendre une bosse à l’avant ou à l’arrière du bâtiment. Une embarcation de lamanage est également disponible.
+
+3.4. Conditions d'accostage
+Il y a un espace de manœuvre confortable dans le port. Quelque soit le vent, le port est bien protégé et il n’y a que peu de clapot. Les quais sont propres et bien agencés, ils sont accores et il y a une profondeur minimale de 10,4 m. Un dragage complet du port a été effectué fin 2008.
+
+Février 2014 : l’Orion était accosté au quai 2 poste 4. L’accostage n’a pas présenté de difficulté.
+Juin 2017 : le Pluton était accosté au quai 5 poste. Le bâtiment a du s’accoster plus profondément que prévu étant donné l’absence du 3ème bollard en partant du bout du quai.
+
+Septembre 2021 : Accostage de la Lyre au quai 5 poste 3 bâbord à quai. Absence du 3ème bollard, en partant du Sud du quai, et de la défense (double pneus de camions) sous le 4ème bollard.
+Les quais pétroliers, situés en fond de darse sur la partie interne de la jetée ouest, sont en deux parties. La première est composée de 3 ducs d’albe, respectivement de 18 m, 12 m, 18 m , tous trois distants de 12 m. La deuxième partie est un quai accore et bien défendu par des défenses dynamiques tous les 20 m sur une longueur approximative de 300 m.
+
+
+3.5. Amarrage
+Les quais ont des bollards tous les 20m et des défenses dynamiques tous les 10 m.
+Les quais pétroliers, situés en fond de darse sur la partie interne de la jetée ouest, sont en deux parties. La première est composée de 3 ducs d’albe, respectivement de 18 m, 12 m, 18 m , tous trois distants de 12 m. La deuxième partie est un quai accore et bien défendu par des défenses dynamiques tous les 20 m sur une longueur approximative de 300 m.
+
+Quai 05 – poste 03: quai plein très bien défendu. (Cf annexe III - XIII)
+longueur : 110 m
+hauteur : 1 m 
+profondeur mini : 5 m en début quai puis 7 m
+numérotation des bollards : néant
+espacement des bollards de couleur noir: 20 m 
+emplacement des défenses : une tous les 20 m
+type de défenses : doubles pneus de camion.
+Absence du 3ème bollard en partant du bout du quai.
+
+3.6. Equipement des postes d'amarrage
+Juin 2017 : Le quai est équipé de bornes électrique, mais le BBPD Pluton n’a pas pu se brancher dessus (puissance limitée à 62A). Un GE sur camion a été fourni pour la durée de l’escale. La production en électricité par le GE est stable.
+Le quai est également équipé d’une alimentation en eau avec compteur. 
+Septembre 2021 : le quai est équipé de branchement en eau douce avec compteur. 
+Juillet 2022 : Pour ravitailler en gasoil il faut appareiller pour se rendre au quai pétrochimique qui se trouve au fond du port (voir fichier annexe).
+
+3.7. Escales de SNA
+Pas d’information
+
+3.8. Escales de TCD/BPC
+Pas d’information
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie : 		Canal 16, puis 14 ou 12 ; « Bar port control »
+Maître du port :	Canal 14 ; « Port master »
+Téléphone :		+382(0)30311127
+				         2114
+Fax :				         1132
+				         2009
+E-mail :		lukabar@cq.yu
+Site Internet :		www.lukabar.cq.yu
+
+4.2. Circulation du personnel
+Le contrôle de la porte n'est pas pointilleux.
+Juillet 2017 – Pluton : La carte de permissionnaire suffit. Compte-tenu des facilités d’accès dans le port, la mise en place de barrières supplémentaires a été demandée dans un but dissuasif (éviter la voiture suicide). 
+
+4.3. Horaire des permissionnaires
+Pas de restrictions imposées par les autorités.
+
+4.4. Tenue des permissionnaires
+Tous les permissionnaires sont en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Les endroits suivants ont été déconseillés par la police locale (bagarres, drogue, criminalité)  Boîtes : La linea et FratelloBars : Dukja, Gaga, Jamaica, Luna, Colliseum et Napoleon
+Ne pas circuler vers la gare ferroviaire ou routière la nuit.
+
+4.6. Consignes locales
+Pour les mouvements de drome et les plongées sous coques il faut prendre contact avec le maître du port : « Port Master »sur le canal 14.
+Juillet 2017 Pluton : les plongées sous coque sont également soumises à autorisation de l’officier Force-protection. Présence de plongeurs monténégrins annoncée comme obligatoire.
+Septembre 2021 : les plongées sous coque sont également soumises à autorisation de l’officier Force-protection avec présence systématique de plongeurs monténégrins.
+
+4.7. Incendie
+La ville a une caserne de pompiers (tel : 112 )
+Des remorqueurs du port , le Topolica et le Sozina, sont équipés de 2 canons à eau.
+Lors de l’embarquement de gazole au terminal pétrolier, un camion de pompier était présent.
+Urgences : 124
+
+4.8. Douane – Police
+Numéro : 122
+
+4.9. Autorisations diverses
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation française
+Février 2013 : Escale du PR Meuse remarquablement préparée par la mission militaire française non résidente de l’ambassade de France à Pogdorica (contact : COL Fabrice Duda, DFA 2013 et son adjoint ADJ Laure Aymard). Dans le cadre du cinquantenaire du traté de l’Elysée, un coquetel donné conjointement par l’ambassadrice de France et l’ambassadeur d’Allemagne au Monténégro a été organisé à bord.
+Juillet 2017 – Pluton : cérémonie souvenir sur la plaque commémorative du contre-torpilleur français Dague (plaque située à l’entrée du port), suivi d’un cocktail à bord, présidé par Madame l’ambassadrice.
+Septembre 2021 – Lyre : réception de SE Mr Christian Thimonier, ambassadeur de France au Monténégro à bord. Un coquetel a été organisé dans un restaurant de la ville par la mission de défense non résidente de l’ambassade.
+
+Ambassade de France à Podgorica :
+98 George Washington blvd-5eme étage- 81000 Podgorica
+Tèl.: +382 20 655 348
+Tèl.: +382 20 655 334
+amba.france@ambafrance.co.me
+Mme Christine Toudic – Ambassadrice Tèl. +385 067 245 632
+
+1er conseiller : Jean-jacques Forte, tèl. : +385 069 463 623
+Attaché de défense : Col. Duda Tèl. :+385 98 45 62 64
+AAD : Adjudant Marc Kopp, tèl. : + 385 98 238 119
+Attaché de défense : Col. Coussière Nicolas Tèl. :+355 69 705 0937
+AAD : Major Roger Stéphanie, tèl. : + 355 69 705 0928
+
+5.2. Autorités locales
+Février 2013 : La Marine monténégrine (300 personnes, moyens obsolètes -> seul le remorquer est opérationnel, les deux frégates type Kotor en réalisent plus de sorties en mer) s’est investie dans le bon déroulement de l’escale pour le personnel du PR Meuse. Elle a mis à disposition du bord des terrains de sports et un véhicule pour les déplacements privés et officiels du CDT. Un PASSEX modeste a été réalisé à l’appareillage avec un remorqueur « Orada » de la Marine (pré-RAM, exercice de « crash avia » avec arrosage des canons à eaux, embarquement de deux officiers monténégrins) et des plongeurs monténégrins ont participé à la plongée de reconnaissance de la DAGUE (contre-torpilleur français coulé en 1915) avant la cérémonie des couleurs sous-marine organisées par le bord. Le CDT a effectué deux visites officielles, au maire de Bar et au CEMM monténégrin (CV Darko Vukovic). Ce dernier a invité au restaurant trois officiers du bord la veille du départ.
+Juillet 2017 - Pluton : Visite de courtoisie au commandant de la marine (CV Darko Vukovik) et au maire de Bar (Dr Zoran Srzentic).
+Plongée sur épave Dague (située à l’entrée du port).
+
+5.3. Visites
+Février 2013 : Plusieurs visites du PR Meuse ont été organisées au profit des expatriés français
+
+5.4. Presse et information
+
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Juin – 2017 : Euro.
+
+6.2. Postes – Courrier
+Présence d’un bureau de poste sur l’avenue principale, prix du timbre : 0.95€.
+
+6.3. Téléphone
+Juillet 2017 – PLUTON : Indicatif international : +382. 5 Téléphones portables loués par le bord et achat de deux cartes SIM prépayées avec 10Go d’Internet 4G (pour utilisation dédiée VPN Intradef et modem COVIE).
+Le Montenegro est hors zone Europe pour les opérateurs français de téléphonie mobile.
+Réseau Telenor.
+Septembre 2021 – Lyre : 3 téléphones portables ont été loués et achat d’une carte SIM prépayée avec 400 Go d’internet au profit de l’équipage.
+
+6.4. Transports locaux
+
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Mars 2009 : le CDT BIROT a ravitaillé au terminal pétrolier de Bar. Malgré un état général des installations assez dégradé le ravitaillement n’a pas posé de problèmes particuliers (utilisation d’un compteur, cohérence entre la quantité délivrée et celle reçue, présentation d’un bulletin d’analyse). Le débit maximum de délivrance est de 60 m3/H.
+Septembre 2021- Lyre : ravitaillement effectué au terminal pétrolier avant notre départ de l’escale. Quai bien défendu et pas de problème particuliers lors de la phase de ravitaillement. Le débit était estimé à 7 m3/H.
+
+7.2. Eau
+Mars 2009 : l’alimentation en eau douce s’effectue par une bouche de quai, à une pression de 4 bars. La qualité de l’eau est bonne mais une longue purge du circuit du quai a été nécessaire pour obtenir la qualité désirée. Un compteur a été mis en place et les raccords sont du type OTAN à oreilles. 
+Février 2013 : La qualité de l’eau douce est non conforme à la réglementation en vigueur (turbidité élevée).
+Février 2014 : alimentation en eau par le quai avec quelques fuites avant le compteur, bonne qualité de l’eau
+Juin 2017 – Pluton : alimentation en eau par le quai.
+Septembre 2021 – Lyre : alimentation en eau par le quai. 
+
+7.3. Electricité
+Juin 2017 – Pluton : Alimentation via un GE sur camion. 
+Septembre 2021 – Lyre : demande de soutien via un GE sur le quai (Ge fourni par une entreprise en Croatie). Pour des raisons techniques (dégradation de la boite de raccord à bord), l’utilisation de ce dernier s’est limité à moins d’une heure sur la totalité de l’escale. Le bord est resté sur TAG pour la durée de l’escale. 
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Capt. Toni Markovic
+Boka Adriatic Ltd.
+85343 Bijela
+Boka Kotorska
+Montenegro
+Tel.   +382 31 671 120/114
+Fax.  +382 31 671 555
+E-mail: adriaticagent@t-com.me
+Web: www.adriaticagent.com
+Le ship est d’une excellente facture. Il est tout le temps disponible et se débrouille toujours pour satisfaire le client. Les produits sont d’une excellente qualité (Ets HEMOSAN) avec des prix très attractifs. A conseiller pour les bâtiments suivants.
+Février 2013 : L’agent maritime JADROAGENT est réactif et compétent. Prix pratiques comparables à ceux exercés en Italie, avec plus de rigueur dans la facturation des services portuaires. Très bons services.
+Tel  +382 30 302 724
+Fax  +382 30 302 725
+Mobile +382 (0) 69 079 149
+
+Septembre 2021 – Lyre : L’agent maritime JADROAGENT est réactif et compétent. Bons services.
+Tel  +382 30 302 724
+Fax  +382 30 302 725
+Mobile +382 (0) 69 079 149
+
+7.5. Fournitures diverses
+
+* Eau usées :
+Mars 2009 : vidange des caisses à eaux usées par camion tous les jours en milieu d ‘après midi. Refoulement des pompes du bord et mise en place de la manche dans la cuve par la trappe d’accès supérieure.  
+
+REPARATIONS
+
+.
+
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+
+9.2. Règlement de santé
+
+9.3. Service sanitaire du port : urgences, ambulances
+
+9.4. Hôpitaux et formalités d'admission
+Février 2013 : Il existe un hôpital de construction récente à Stari Bar (Vieux Bar) à 4km du centre de Bar (environ 10 minutes en voiture depuis la base navale). C'est l'Opsta Bolnica Bar.
+
+Cet hôpital dispose :
+- d'un service de radiologie avec un scanner récent mais pas d'IRM (il faut aller à Podgorica, la capitale, pour avoir accès à l'IRM). Il a également une radiologie conventionnelle moderne.
+- d'un bloc opératoire avec 3 salles de chirurgie. Les spécialités chirurgicales sont : chirurgie générale, orthopédique, ORL et gynécologique.
+- d'une unité de soins intensifs comprenant 6 lits.
+- d'un service d'urgence de 2 lits, très rudimentaire.
+- d'un laboratoire de biologie (pas de sérologie possible).
+Même si l'hôpital dispose de matériel moderne, son fonctionnement est proche de celui d'un hôpital français des années 70. La propreté est approximative, il n'y a pas de matériel stérile à usage unique (matériel qui trempait dans l'alcool). De plus, la plupart des médecins ne parle pas l'anglais. Il est donc nécessaire d'avoir un interprète à proximité.
+Téléphone de l'hôpital : 030 342 213 depuis un téléphone local.
+Juin 2017 – Pluton : 
+Hôpital « Meljine » près de Herceg Novi, avec caisson hyperbare, il faut passer par l’agent maritime.
+
+9.5. Drogue
+
+DISTRACTIONS
+
+10.1. Sport
+Février 2013 : Une rencontre entre l’équipe de la Marine monténégrine et l’équipe du PR Meuse de basket et de football s’est déroulée : la Marine monténégrine a répondu présente à une demande du bord et s’est chargée logistiquement de l’organisation du tournoi.
+Février 2014 : une rencontre de football s’est déroulée entre une équipe de la marine monténégrine et une équipe bord. La rencontre s’est déroulée au stade couvert de Bar en parfait état.
+
+10.2. Clubs officiers - Foyers du marin
+Pas de clubs officiers ni de foyers du marin à Bar
+
+10.3. Excursions
+De nombreuses excursions sont proposées par l’agence « Jadroagent - Monténégro ». Toutefois l’ambassade en propose également et parfois pour des prix plus intéressant. Il faut à tout prix prendre le temps de visiter la ville de Kotor. 
+Sept 2021 : Stari Bar (vieille ville) se situe à 5km. Louer un véhicule pour se rendre à Trivat et Kotor. Podgorica, la capitale est sans intérêt. 
+
+10.4. Spectacles, boites de nuits et bars
+- Le Fratello : Boite de nuit à la sortie du port (10 minutes à pied), au niveau du centre ville. La musique y est beaucoup trop forte.
+- Le Luka : Boite de nuit à la sortie du port (5 minutes à pied, tout droit en sortant du port puis la première à droite). L’entrée est gratuite mais les consommations reste assez chers (5 euros le verre en moyenne). Attention aux bagarres fréquentes
+- Dublin pub : On ne peut pas le raté puisqu’il se situe 200 m après le poste de contrôle du port. L’ambiance y est excellente et la bière pas cher. Le patron, fan de rugby adore les Français.
+- Hollywood : Bar dans le centre ville de Bar
+- La Esquina : Bar en face du Hollywood, idéal pour plomber une soirée tant l’ambiance est pesante et la musique monotone. 
+- Las Remblas: Bar à tapas. Ambiance année 70 et bières espagnoles sont au rendez-vous.
+
+10.5. Hôtels Restaurants 
+- Hôtel Princess (à la sortie du port de Bar, 1er à gauche et marcher sur 300 m). Il s’agit d’un Hôtel très simple mais en bon état. Prix de la chambre 40 à 50 euros la nuit.
+- Palais d’été de la famille Austro hongroise, à proximité de l’Hôtel Princess, restaurant de qualité, service irréprochable et prix abordables (30 euros pour un repas complet).
+
+10.6. Cérémonies et fêtes locales
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+
+
+CULTES – CIMETIERES
+
+a) Lieux de culte – horaires
+Eglise Catholique à proximité de la ville. ½ heure du port à pied. Sortir du port, prendre la direction du vieux Bar, passer l’autopont. L’Eglise se situe juste derrière et est visible de la route.
+
+b) Cimetière français   
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres et RETEX
+III – XIII – PLUTON – Juin 2017
+
+### SOURCE: III – X – PLUTON – BAR – Juin 2017-RETEX MAN-NAVRES-LOG pour quai V poste 03_vld_CDT.pptx
+RETEX NAVRES/MANŒUVRE/LOG BAR
+NAVRES-ACCOSTAGE BAR du 02 /07/2017 - EMT N MANOEUVRE CRENEAU HORAIRE : 1600B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2MP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 7m PDG		: non SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV 15 DISTANCE ARRET	: Immédiat SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 12m FOND                                         : VASE GENERALITES VENT : W 11-15 Nds dans le port W17-21 N ds dans la baie HOULE	: W 0,5m NEBU : 1 VISI	: BV SITUATION	: jour MAREE : PM 1705 0,18m  BM 2150 0,2m ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16/14/12 « BAR port control» Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage FLA à l’AR Coupée plage AR SENIN :	pas de detection de danger DMP: 5 0 Yd MATERIEL RAS INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE GDP MAJ FEVRIER 2014 IP MER / RPC In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS + 382(0)30311127
+Vues  en faisant route vers le port
+168° Entrée NAVRES PDS = 7 m 094°
+REMORQUEUR TOPOLICA REMORQUEUR SOZINA PILOTINE
+Pilotine équipée d’un piton de remorquage
+Deux pilotes ont embarqué à bord. Rien à signaler sauf qu’ils n’ont donné aucune indication concernant la vétusté du quai (1 bollard en moins)
+PLT PLT PLT PLT PLT AV 10 AR 5 AR 3 PE gauche lente 11 nds AV 7
+Le bollard N°5 absent Au briefing manœuvre, le bâtiment devait avoir son traversier arrière sur le bollard N° 5. Obligation de rentrer plus profondément dans le créneau pour pouvoir établir un traversier AR.
+Lamaneurs réactifs
+Quai des passagers – QUAI V - POSTE 3 Longueur: 110 m Orientation du quai: 180°, 000° Profondeur mini du quai : 05 m en début de quai puis 7 m Bollards tous les 20 m D éfenses tous les 20 m Hauteur : 1 m ORDRE DE PASSAGE DES AUSSIERES (TBC): - GARDE AV / TRAVERSIER AR ASAP TRAVERSIER AV / GARDE AR POINTE AV / POINTE AR PLUTON PLT Le bollard N°5 abscent
+Traversier AV Gardes AV et AR Traversier AR Hormis la reconfiguration de dernière minute pour le choix du bollard de la garde, la manœuvre n’a représenté aucune difficulté.
+Camion avec GE sur remorque
+NAVRES-APPAREILLAGE BAR du 04 /07/2017 - EMT N MANOEUVRE CRENEAU HORAIRE : 1800B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2MP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Bd PDS		: 7m PDG		: non SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV 15 DISTANCE ARRET	: Immédiat SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 12m FOND                                         : VASE GENERALITES VENT : WNW  17-20 Nds HOULE	: W 0,5m NEBU : 7 VISI	: BV SITUATION	: jour MAREE : Négligeable ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16/14/12 « BAR port control» Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage SENIN :	pas de detection de danger DMP: 5 0 Yd MATERIEL RAS INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE GDP MAJ FEVRIER 2014 IP MER / RPC In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS + 382(0)30311127
+348° 134° 009° 205° Balaguier 0,55 Nq 109,5° Fx V 0,326 Nq Vielle 028° (Cheminée) 0,72 Nq (digue) Sortie NAVRES 0,10 Nq 1,2 Nq PDS = 7 m 081° 088° 021° 274° 500m 1,9 Nq 1000m 600m
+Quai des passagers – QUAI V - POSTE 3 ORDRE DE LARGAGE DES AUSSIERES : POINTE AV / POINTE AR TRAVERSIER AV / GARDE AR TRAVERSIER  AR / GARDE AV PLUTON PLT 20 nds Pilotage: Le bord a demandé à pouvoir bénéficier de la pilotine équipée du piton de remorquage en STBY au cas où le vent empêcherai de décoller le cul. Le pilote a refusé. Pas de difficultés pour appareiller avec de la puissance en AV.
+PLT PLT PE droite TOUTE B d AV 15 Td AR 5 à 3 20 nds PE gauche lente 2 MPX AR 5 PLT PLT PLT PLT Bd AV10 Td AV3
+
+### SOURCE: PORT OF BAR INFO.doc
+AA) PORT DESCRIPTION
+
+PORT OF BAR IS SITUATED IN THE SOUTHERN PART OF THE ADRIATIC SEA.    GEOGRAPHICAL POSITION ( 42  0’ NORTH LATITUDE AND 019  05’ EAST LONGITUDE)
+
+POSITION OF THE PILOT STATION : 42 06.4 N	019 03.6 E
+
+MAX DRFAT ALLOWED:
+
+12.8 M AT THE PORT ENTRANCE
+ALONGSIDE QUAY NO. 2 / BERTH NO. 2 – 10.00 M & QUAY NO. 2 / BERTH NO. 4 – 10.00 M
+
+LENGTH OF THE QUAY
+
+QUAY NO. 2 BERTH NO 2 ABT. 300 M
+QUAY NO. 2 BERTH NO 4 ABT. 250 M
+
+NO OTHER RESTRICTIONS APPLICABLE WHATSOEVER 
+
+NO PORT CONGESTION EXPECTED  BUT IN ORDER TO AVOID THE SAME A PRELIMINARY 10 DAYS NOA AS WELL AS REGULAR 72,48 AND 24 HRS FINAL NOA IS REQUIRED.
+
+BB) NAVIGATION
+
+THE PORT LIMITS ARE WITHIN THE AREA MARKED WITH THE LINE  
+       ``RT VOULICA`` - ``CRNI RT``
+PILOT STATION IS MARKED WITH THE RED BUOY APP. 1 NM DISTANT FM TH BREAKWATER LIGHT – DIRECTION NW
+VTS SCHEME – ADRIATIC TRAFFIC CONTROL
+BA CHART 1582 / LOCAL CHART 100-28 
+USE OF TUGS IN/OUT IS COMPULSORY FOR ALL VSSLS
+DENSITY – 1.025
+IN VIEW OF THE DRAFT RESTRICTION NO OTHER RESTRICTIONS WHATSOEVER
+THE PORT IS OPEN FOR NAVIGATION 24 HRS A DAY 7 DAYS A WEEK
+
+DD) GENERAL
+
+SUPPLY WITH  PROVISIONS POSSIBLE BY SHIPCHANDLER. 
+FW SUPPLY POSSIBLE WHILE VSSL  ALONGSIDE. THE PRICE EUR 4.20 1/CBM. 
+REGULAR WORKING HOURS OF THE PORT: 
+MON-FRI 0700-2100 HRS 
+SAT 0700-1400 HRS
+OFFICIAL HOLIDAYS:
+JAN 1ST, 2ND – NEW YEAR`S DAYS
+MAY 1ST, 2ND – LABOUR DAYS
+MAY 21ST, 22ND – INDEPENDENCE DAY
+JULY 13TH, 14TH – MONTENEGRIN REBELLION DAY
+
+REMARK: IF A HOLIDAY FALLS ON SUNDAY, THEN THE FOLLOWING DAY WILL BE OBSERVED AS A HOLIDAY
+
+BEST REGARDS
+JADROAGENT BAR
+AS AGENT ONLY
+
+### SOURCE: Fiche Bar Gat2 Tb aviso CDT Birot Avril 2009.DOC
+Date :
+Accostage le 3 avril 2009
+Appareillage le 6 avril 2009
+Port de :
+Bar
+Quai :
+Gat2 et quai pétrolier
+
+
+DESCRIPTION ACCOSTAGE
+( Plan détaillé de la manoeuvre )
+
+
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 130°
+Vent : 150/5Kt
+Courant : nul
+Moyens portuaires : 2 remorqueurs 1600CV
+
+Idée de Manœuvre pour l’accostage : 
+Ne pas prendre les moyens ;
+Prendre 15° de pointe sur le quai
+Passer garde avant et traversier AR rapidement.
+Manœuvre conforme. Le bâtiment a accosté au milieu du quai était pour intégrer le périmètre de sécurité (containers). 
+
+DESCRIPTION APPAREILLAGE
+( Plan détaillé de la manoeuvre )
+
+ 
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 204°
+Vent : nul
+Courant : nul
+Moyens portuaires : 2 remorqueurs 1600CV
+
+Idée de Manœuvre pour l’appareillage : 
+Ne pas prendre les moyens ;
+Faire AV sur la garde (Bd pas +3/Tb pas-1)
+Culer les 2 machines AR1, pour s’éviter dans la zone de grands fonds
+Différencier Tb AV0/Bd AR1 pour s’éviter et prendre le cap vers le quai pétrolier avec 15° de pointe
+
+Manœuvre conforme. Le safran a de l’effet les 2 machines AR1 lorsque le BRT a de l’erre. 
+A l’accostage, la garde a été tournée rapidement tandis qu’aucune aussière n’avait été passée : le nez a pivoté rapidement vers le quai faisant toucher l’ancre. Ne pas hésitez à laisser filer la garde AV lorsque il y a de la place pour éviter de pivoter autour. Passer plus rapidement les aussières à l’arrière, paré à les tourner sur ordre.
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Bollards tous les 25m
+Quai à 2m au-dessus de l’eau
+Quai bien défendu par des défenses cylindriques de 80cm
+coupée plage AR.
+
+
+
+
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Quai à 2m au-dessus de l’eau
+Quai peu défendu : mettre des Gibraltar
+coupée plage passe EDO.
+
+
+
+
+
+
+OBSERVATIONS
+( danger, courant, vent, pilotage, moyens portuaires ... )
+
+L’embarquement de gazole s’effectue sur Tb préférentiellement sur Aviso. La position reculée du pipe (40 m du nord du quai) et le peu de manches disponibles imposent d’être reculé. Un tiers du bâtiment ne repose pas sur le quai.
+
+
+	L’Officier de manoeuvre									Le Commandant
+	CC PETITJEAN										CC POITOU
+
+### SOURCE: quai_GO_BAR.pptx
+RETEX QUAI RAVITAILLEMENT GASOIL BAR
+Risques à l’accostage : Remontée de fond Le quai est défendu par des pneus sous chaque bollard. Caractéristiques du quai Axe du quai : 025-205 Longueur: 300 m Hauteur : 2 m Espacement entre le bollards : Les 3 premiers : 25 m Les suivants : 18 m Utiliser l’ENC « ME5HLBAR » pour connaitre précisément la position des bollards
+Avant : Traversier / Garde / Pointe Arrière : Garde / - / Pointe Branchement gasoil
+Branchement gasoil
+
+### SOURCE: bar Moyens (NXPowerLite).ppt
+REMORQUEUR TOPOLICA
+    
+REMORQUEUR SOZINA
+
+PILOTINE

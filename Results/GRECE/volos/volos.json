@@ -1,0 +1,80 @@
+{
+  "port": {
+    "nom": "volos",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 39.3611,
+    "lon": 22.9417
+  },
+  "quais": [
+    {
+      "nom": "Mole le plus à l'ouest",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai du Birot",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/amers-brise-lame-port-volos.jpeg",
+    "photos/bateau-garde-cotes-port-volos.jpeg",
+    "photos/bateaux-et-conteneurs-port-volos.jpeg",
+    "photos/bateaux-militaires-quai-port-volos-2.jpeg",
+    "photos/bateaux-militaires-quai-port-volos.jpeg",
+    "photos/bateaux-port-volos-quai-industriel.jpeg",
+    "photos/crane-et-zone-portuaire-volos.jpeg",
+    "photos/patrouille-maritime-port-volos.jpeg",
+    "photos/paysage-maritime-port-volos-lointain.jpeg",
+    "photos/paysage-port-volos-montagnes-mer.jpeg",
+    "photos/plan-ancien-port-volos-details.jpeg",
+    "photos/remorqueur-port-volos-cap-est.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "39.3611, 22.9417",
+    "port_apercu": "Le port de Volos est situé en Grèce, sur la côte est du pays. La zone est caractérisée par une côte rocheuse et découpée, offrant une bonne visibilité radar. Le climat est méditerranéen avec des vents fréquents du nord-est.",
+    "att_carac": "La côte est très découpée et rocheuse, offrant d'excellents points de positionnement radar. Les amers notables incluent un hôtel avec des coupoles et une église au sud. La visibilité est généralement bonne, malgré des brouillards matinaux légers.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Le pilote pris à l’heure et à l’endroit prévu, ne précisa que tardivement notre poste et notre bord d’accostage. Sa manœuvre des remorqueurs ne fut pas très claire.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": []
+}

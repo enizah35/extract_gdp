@@ -1,0 +1,412 @@
+### SOURCE: Poti.doc
+
+Guide particulier du port de Poti
+(géorgie)
+
+Edition : 1997 
+                                                 
+Dernière correction :                                     
+Novembre 2000                                                                         
+
+Derniers bâtiments ayant fait escale dans ce port :
+QM ANQUETIL   :                                                Octobre 1999
+BOUGAINVILLE :                                            Novembre 2000   
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Poti, que l’on appelait dans l’Antiquité, la “ porte maritime de la Transcaucasie ”, est resté un port commercial très actif, et compte aujourd’hui environ  50 000 habitants. Le Phasis des grecs est dès le Vème siècle av JC un port commercial et culturel développé. Le port acquiert une importance croissante, constituant le débouché de la route Orient-Occident (Inde-mer Noire), l’un des plus grands axes commerciaux de l’Antiquité et du Moyen Age. Romains, Perses, Byzantins, Arabes, Turcs s’en disputèrent  la possession . Au XVIème siècle, un sultan turc y construisit une forteresse dont il subsiste une tour ne plein centre de la ville.
+Le port de Poti est aujourd’hui le siège d’une activité commerciale relativement intense.
+La flotte de pêche est quant à elle à l’abandon, tandis que la marine géorgienne reste embryonnaire.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+
+Cartes américaines 55138 et anglaise GB3317, qui font partie de la chemise 98.
+Juillet 97 : Certains amers figurant sur ces cartes n’ont pas été vus (alignement au 40° en particulier).
+L’instruction nautique « black sea port » NP24 couvre le port de POTI.
+
+2.2. Caractéristiques particulières
+La côte est basse et marécageuse, et offre une très mauvaise image radar.
+Le chenal d’accès est étroit : des bouées sont situées sur l’axe, et il faut ouvrir l’alignement pour les éviter. Des navires au mouillage et la drague du port peuvent encombrer le chenal.
+Les amers les plus visibles sont :
+- Le Silo
+- La Gare Maritime située au coin Ouest du poste 12.
+La Station des signaux mentionnée sur la carte GB 3317 est en faite un mirador. La Station des signaux se trouve à l’emplacement du numéro du poste 11 mentionné sur cette carte.
+La base militaire se trouve dans Gavan Novyy Port.
+Novembre 2000 – BTS BOUGAINVILLE : la bouée FAIRWAY a été positionnée en 42°10,11N – 041°37,98E (i.e 290 / position portée sur la carte / 380 mètres). Par ailleurs, la bouée latérale bâbord, positionnée sur la carte en 42°09,75N 041°38,88E,   avant les passes a disparu. Un courant portant à l’WNW pour 1 à 2 nœuds a été observé.  La profondeur moyenne relevée dans le chenal est de 10,50m, et 7,50m pour la plus faible (321/ Fx jetée NW /0,35nq).
+
+2.3. Mouillages extérieurs
+Une dizaine de commerces étaient mouillés dans la zone située au Sud de l’entrée. L’axe d’accès au port de Poti par une route au SE sur l’alignement permet d’éviter les deux zones de mouillage.
+
+2.4. Heure en service
+Heure D est en service  à compter du samedi avant le dernier dimanche d’octobre, jusqu’au samedi avant le dernier dimanche de mars. 
+Heure E est en service en dehors de cette période.
+
+2.5. Veille radio
+Le trafic est très dense et en géorgien. Il est très difficile d’obtenir une communication en langue anglaise.
+Octobre 99 - QM ANQUETIL: Le contact est fait avec “ Poti Pilot Station ” VHF 16 puis dégagement VHF14 une heure et demie avant l’accostage. Le trafic était calme. Contact à nouveau établi à 5nq des passes, puis à la bouée Fairway.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+La batterie de salut de Poti se situe au nord-est du port, dans la partie militaire.
+Novembre 2000 – BTS BOUGAINVILLE : aucun salut à terre, ni pavillon fourni. 
+Bâtiment accueilli par madame l’ambassadeur de France, des autorités locales et d’une délégation de l’armée géorgienne. La fanfare a joué la Marseillaise puis l’hymne national géorgien. Le commandant a inspecté la troupe, il n’y a pas eu d’allocution.  
+Une cérémonie de départ a été organisée par les autorités locales en présence du vice ministre de la défense et du commandant des forces navales.
+
+3.2. Pilotage
+La station de signaux est à l’angle ouest du poste 2, et non pas au poste 1, comme indiqué sur les cartes. Le port de Poti possède quatre pilotes militaires.  La pilotine est blanche avec “ Pilot ” écrit en grosses lettres bleues sur la coque.
+Novembre 2000 – BTS BOUGAINVILLE : la pilotine a déposé le pilote, l’officier de liaison et un officier supérieur à 1 nautique des passes. Le pilote parlait l’anglais et s’est montré coopératif. Un contact VHF16 avec « POTI PORT CONTROL » a été établi 2 heures avant l’accostage.
+En revanche, au départ, aucun contact VHF n’a pu être établi, et le pilote a embarqué 5 minutes avant l’appareillage après avoir reporté maintes fois son absence auprès de l’officier de liaison sur le quai. Il n’y avait pas non plus de remorqueur paré. Le pilote n’avait rien préparé, et n’a pas été de bon conseil. Enfin, la pilotine n’a pas été prévenu obligeant le bâtiment d’attendre cette dernière au niveau de la bouée d’atterrissage pour débarquer le pilote.
+
+3.3. Remorquage
+Le port dispose de trois remorqueurs dont un au moins de plus de 1000 CV. Un remorqueur en stand-by lors de l’accostage bonne coordination avec le pilote. 
+
+3.4. Conditions d'accostage
+Généralement les Bâtiments accostent cul a quai au poste 12 du quai central.
+A l’avant du quai, sont accostés une grue flottante, un gros remorqueur et des petites embarcations.
+
+3.5. Amarrage
+Poste 12 quai central : Quai plein et bas  (1,50m de l’eau) Les défenses, de taille suffisante, sont espacées d’une vingtaine de mètres. Les bollards sont en retrait par rapport au bord du quai, et ne menacent donc pas la coque. Ils sont espacés d’une vingtaine de mètres. L’emploi de nos défenses reste nécessaire durant la manœuvre d’accostage.
+
+3.6. Equipement des postes d'amarrage
+Pas d’information.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port de POTI : 293 219 15 - 293 219 14
+Capitainerie : 293 581 58
+Chef de service radio du port : 293 206 28
+
+4.2. Circulation du personnel
+Circulation libre, pas de contrôle aux accès du port. Les autorités de police étaient prévenues de la présence de marins en uniforme.
+Tous les permissionnaires devaient avoir sur eux la photocopie de leur carte militaire.
+La police était omniprésente car elle craignait des actions de violence de la part des 10000 abkhases réfugiés dans la ville de Poti.
+Un matelot s’est fait agresser et dépouiller de son argent après avoir été séparé de son camarade, lui même pris à partie par un autre homme.
+A la suite de cet incident, le chef de la police a fortement conseillé l’équipage de rester à proximité du port dans les grandes artères et de rester en groupe de 5 personnes minimum.
+Novembre 2000 : circulation libre sous réserve de se déplacer en groupe, particulièrement la nuit (les rues étant désertes et non éclairées).
+
+4.3. Horaire des permissionnaires
+Pas de dernière rentrée fixée pour les permissionnaires.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Aucun lieu n’est interdit ou déconseillé. Toutefois, compte tenu de l’absence d’éclairage dans la ville, il était préférable de ne circuler que sur les grandes avenues et en groupe (5 minimum).
+
+4.6. Consignes locales
+En cas de sinistre, on peut appeler les pompiers par le téléphone du bord (tel: 199), mais ils ne parlent que le géorgien. 
+Composition de la caserne: 39 personnes, capacité d’intervention sur les bâtiments. 
+Adresse: rue Spiliadou 
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+La douane ne semble pas s’intéresser aux bâtiments de guerre français en escale, elle possède un très vieux bâtiment. 
+Installée dans une ancienne construction à l’entrée Sud de la ville mais est souvent fermée. Il est alors nécessaire de s’adresser à la capitainerie. 
+Aucun contact professionnel avec la police.
+
+4.9. Autorisations diverses
+Pas d’information.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Pas de représentation française à Poti.
+L’ambassade de France et le Consul sont situés à TBILISSI
+Ambassade :  - adresse     : 15 rue GOGUEBACHVILI - 380008 TBILISSI
+                   - téléphone   : 995-32-99-99-76
+                                        995-32-93-42-10
+                   - télécopie    : 995-32-95-33-75
+Son excellence Mme l’Ambassadeur de France à TBILISSI: 
+Mme Mireille MUSSO     :8 77 41 31 22
+Son adjoint : Mr Claude GIRARD:      :8 77 44 14 22
+Consul : Mr Marcel BRUZZO    :8 99 57 54 37 
+b) Militaire
+Postes créés depuis juillet 2000 :
+Attaché de défense à Tbilissi CL MONCAUBEIG : 00 995 32 98 86 29 - 98 70 38 - 98 48 17
+Secrétaire de l’Attaché de Défense : ADC KLAJEBERT (mobile : 995 99 15 21 17)
+c) Personnalités françaises diverses
+M r Daniel SIBACHVILI 8 99 56 54 96
+Homme d’affaire français proche de l’ambassade. Il a été à l’origine des négociations à la baisse obtenues auprès du shipchandler.
+
+5.2. Autorités locales
+- Maire de Poti: monsieur Akaki DARDJANIA,
+- Vice-maire de Poti: monsieur Badri DVALICHVILI
+- Directeur du port de Poti: monsieur Djemal INAICHVILI
+- Archevêque de l’église orthodoxe de Poti: Mgr GRIGOL
+- Chef d’état major de la marine géorgienne: CF Gyuli GALDAVA
+
+5.3. Visites
+BTS BOUGAINVILLE NOVEMBRE 2000 : cérémonie identique à l’arrivée et au départ
+Le CDT a rendu visite, accompagné de l’ambassadeur de France en Géorgie aux autorités suivantes
+- le CDT en chef des forces navales géorgiennes, le colonel IREMADZE
+- le maire de Poti, M Dardjania Akaki
+- le CEMM de la marine géorgienne, le CF Galdava Giouli
+- le directeur du port, M Inaishvili Jemal
+Un déjeuner officiel, présidé par MME l’ambassadeur,  a réuni les quatre autorités précitées ainsi qu’un adjoint au maire (non invité), puis le soir d’un coquetèle réunissant des personnalités civiles et militaires géorgiennes, suivi d’un souper en présence de MME  l’ambassadeur et du Gal  pakistanais commandant l’UNOMIG.
+A également eu lieu une cérémonie aux monuments aux morts suivi d’un dépôt de gerbe ( Bus à la charge du bord – gerbe à la charge de l’AD)
+Dîner offert par le vice ministre de la défense, le Gal major Loria Temur, le colonel Iremadze au profit d’une délégation du BGV ( 15 personnes)
+Visite du bord par deux groupes de 30 personnes des cadets de l’école militaire et de l’école navale
+
+5.4. Presse et information
+La presse mentionne un problème de pollution radioactive du sol au sein des anciens chantiers navals. La direction portuaire a répondu qu’il s‘agissait d’une pollution plutôt chimique causée par du césium répandu en faible quantité sous forme de poussière sur le sol.
+Le site aurait été nettoyé de cette pollution qui n’a pas atteint le sol en profondeur. 
+De plus il apparaît que des sous-marins nucléaires mouillaient régulièrement dans le port militaire à l’époque soviétique.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Le lari est l’unité monétaire. Le tetri, qui est divisionnaire, vaut un centième de lari.
+Les coupures en vigueur sont de 100, 50, 20, 10, 5, et 1 lari. Il existe des pièces de 50, 20, 10,5, 2 et 1 tetri. (valeur environ 0,5€ pour 1 LARI)
+1 lari = 0.61€
+Le dollar US est également accepté (et recherché) dans le pays. Les factures sont libellées en dollars, ou sur demande, en lari. Elles peuvent être réglées en dollars ou en lari.
+
+6.2. Postes – Courrier
+Bureau de poste : un seul bureau de poste dans la ville, il se situe dans une rue perpendiculaire à la place du théâtre.
+C’est le seul endroit de la ville où l’on peut trouver des cartes postales et des timbres locaux.
+Il est possible d’y affranchir et d’y poste du courrier en timbres locaux. Les timbres disponibles n’y sont pas vendus à leur valeur faciale, en raison des fluctuations monétaires enregistrées dans le pays depuis l’époque de leur émission.
+L’acheminement du courrier officiel et privé par valise diplomatique reste le seul moyen fiable.
+
+6.3. Téléphone
+Le fonctionnement des téléphones portables français donne entière satisfaction avec un abonnement au réseau Europe.
+Novembre 2000 : Deux lignes attribuées dont une international Il a fallu insister pour qu’une deuxième ligne soit branchée . Les deux lignes ont été coupées à 15H00 la veille du départ sans prévenir.
+Bonne couverture GSM dans les grandes villes et sur les axes Poti – Koutasi et Poti – Batumi
+OCTOBRE 1999 - QM ANQUETIL
+Sur 4 jours d’escale, seul un message a pu être transmis par la station NAVIRTER de DJIBOUTI. Tous les autres messages départ ont été envoyés par INMARSAT vers le COM TOULON. POTI se trouve en limite de couverture du satellite T2 EST, l’antenne étant certainement masquée, la qualité de réception n’était pas compatible avec l’emploi de PROCOMM+, il a été nécessaire de passer par le satellite indien (station de PERTH)
+La réception TRAM était inexploitable entre le coucher et le lever du soleil.
+
+6.4. Transports locaux
+Pas d’information.
+RAVITAILLEMENT
+
+7.1. Combustible
+octobre 1999 : QM ANQUETIL - il n'existe aucun contrat de soute en Géorgie ; néanmoins, il a été possible avec l'aide des autorités consulaires d'obtenir un bulletin d'analyse auprès de la société ANGLO OIL Corps. par l'intermédiaire du shipchandler. L'embarquement n'a pu être réalisé : point d'éclair trop bas (40°C), gazole lourd, indice de cétane limite (45), viscosité à 20°C hors tolérance.
+
+7.2. Eau
+octobre 1999 : QM ANQUETIL le ravitaillement en eau douce s'est fait à partir d'une barge. Le débit est d'environ 15 t/h ; le raccord utilisé est un raccord US DN 70 de type ZP331.
+La barge ne disposait pas de compteur ; seuls les sondages effectués à bord font foi.
+L'eau délivrée n'est pas potable (source attaché de défense).
+Eaux noires:
+octobre 1999 : QM ANQUETIL - la vidange des caisses à eaux noires a été effectuée quotidiennement dans une barge. Il semblerait cependant que cette barge ait été vidangée peu après la sortie du port militaire.
+
+7.3. Electricité
+Pas d’information.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+L’agent maritime EVEREST, imposé par la direction du port, fournit les vivres qu’il livre avec  ponctualité, toutefois il faut négocier les prix de toutes les prestations. 
+Il les approvisionne : 
+- au “ bazar ” ( marché) pour les fruits et légumes frais, fruits secs, condiments, viandes et poissons. Région fertile et agricole, la Géorgie produit des fruits et des légumes de qualité, pour un coût modique : on peut donc approvisionner des fruits de saison. Ne pas approvisionner de viande ou de poisson au marché (chaîne du froid inexistante, y compris pour le caviar) ;
+- chez un grossiste situé à proximité du port pour certaines denrées de conservation. Celui-ci stocke dans des conditions médiocres (hangar humide non climatisé) un assortiment peu fourni de conserves et boissons importées (principalement d’Israël, de Hongrie, Bulgarie et Grèce). On y trouve essentiellement des boites de petits pois, poivron, cornichons, mais aussi des tomates en bocal (basse qualité), des boites de bières, des boissons hygiéniques (sprite, limonade), de l’alcool (Vodka), de l’eau minérale locale (“ Borjomi ” équivalente de Perrier), des cigarette “ L&M ”, les prix sont raisonnables. Toutes les dates de péremption relevées étaient bonnes ; 
+- chez un boulanger situé à la sortie du port pour le pain (possibilité d’obtenir des pains ronds locaux, mais aussi des baguettes de bonne qualité).
+- chez la supérette “ Supermaket Aristokrat ” situé dans la rue menant du port à la place centrale du théâtre.D’autres produits réfrigérés ou congelés (salami, glaces) et une plus grande variété d’alcools peuvent être achetés. Les conditions de conservation sont bonnes, mais le tarif moins attractif.
+Le caviar disponible à Poti est conditionné en bocaux ne correspondant vraisemblablement pas à l’emballage d’origine. Il n’est conservé au frigo qu’au “ Supermaket Aristokrat ”, et sa qualité semble médiocre.
+Novembre 2000 : du caviar de BAKOU a été acheté au marché de KOUTAISI avec l’aide de l’interprète de l’ambassade. Pas de caviar à Poti.
+Il est déconseillé d’acheter du poisson ou de la viande étant donné les conditions de conservations généralement  constatées.
+L’ANQUETIL s’est par contre ravitaillé directement au marché en légumes de bonne qualité.
+Le BGV s’est approvisionné uniquement en légumes, pains et fruits en raison des conditions d’hygiènes. Produits de bonne qualité dans l’ensemble mais des retards importants dans la livraison.
+
+7.5. Fournitures diverses
+Commerce et artisanat peu développés. Un seul magasin propose quelques souvenirs emblématiques de la Géorgie : corne à vin, poignard caucasien et des poteries (tous de facture récente). Il faut aller à Batoumi ou à Kutaisi pour trouver un choix plus fourni quoique très limité, de souvenirs locaux. (magasin de  souvenirs près du marché, peau d’ours, icônes peinte et en argent….
+REPARATIONS
+Pas d’information.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Il a été signalé certaines bouteilles de Vodka, délivrées au “ bar de la tour ” en centre ville, apparemment constituées d’alcool éthylique pharmaceutique dilué.
+A Poti, l'eau du robinet n’a pas été consommée. Dans les rares restaurants, de l’eau minérale est servie.
+D’une manière générale, l’alcool et le vin blanc, qui sont vendus ou proposé à la consommation dans les établissements délivrant ces boissons, ont une forte odeur d’alcool à brûler.
+On note la présence d’animaux domestiques en liberté dans les rues (chiens, porcs, vaches, poules, oies...). La rage est peut être présente dans ce pays, il conviendra d’évoquer de façon systématique le problème notamment, et surtout, en cas de morsure au cou ou au visage. Il n’y a pas de raison de croire que la Fièvre Boutonneuse Méditerranéenne, est ici plus virulente qu’à Toulon. Le consulat, peu ou mal conseillé en matière de Santé, est volontiers alarmiste à ce sujet. Avant notre arrivée, il nous a été signifié qu’il existait un risque infectieux dû au Charbon (anthrax en anglais). Cette maladie est une maladie touchant essentiellement les bovidés. Chez l’homme c’est une maladie d’inoculation transmise par la manipulation de peaux, de laines ou de poudre d’os contaminés. C’est une maladie professionnelle qui touche essentiellement les tanneurs.
+Concernant les MST, il y a en Géorgie deux cas, officiellement déclarés, de séropositivité au VIH. Cette information a été fournie par la directrice de l’hôpital militaire.
+
+9.2. Règlement de santé
+Pas de règlement particulier en dehors des vaccinations courantes. 
+Isolement ou quarantaine laissées au jugement du médecin de bord ou du médecin local après consultation le cas échéant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pas d’information.
+
+9.4. Hôpitaux et formalités d'admission
+Une visite de l’hôpital militaire de Poti a pu être effectuée, sans préavis. Il s’agit du 4ème hôpital militaire de Géorgie, le plus important étant situé à Tbilissi.
+Situé à 5 minutes de voiture du port, sur la route de Batoumi, sa structure est celle d’un pavillon de capacité modeste (100 lits maximum), de construction ancienne.
+Les locaux ne répondent pas aux normes sanitaires occidentales. Les 2 blocs opératoires sont des grandes pièces vides, aux multiples fenêtres, avec un scialytique, une table opératoire et un respirateur hors d’âge (1950/60) couplé à une bouteille d’oxygène de blocs sont situés à l’étage, sans ascenseur. Les locaux paraissent toutefois propres et entretenus. La salle de radiologie n’est qu’une simple pièce d’habitation, au plancher  propre et bien tenu, avec un personnel (infirmières en blouse et calot) et des alités (pyjama d’uniforme) dans une tenue irréprochable.
+En secteur hospitalisation, il y a 2 lits de “ réanimation ” avec 2 respirateurs rudimentaires (années 50-60), un défibrillateur rustique, un chariot avec 2 - 3 solutés. Il n’y a pas de prises d’oxygène murales, pas de moniteurs de surveillance. Il s’agit en fait d’une chambre réservée aux malades les plus nécessiteux, mais en aucun cas d’un service organisé à cet effet.
+La pauvreté en examens complémentaires est criante. La radiologie ne dispose que d’une table de radio standard, de bout et couché, peu fonctionnelle et difficiles d’accès pour un alité. Il y aurait un échographe, qui n’a pas été montré. En biologie, les laborantins ne travaillent qu’au microscope optique. Il n’y a aucun automate d’analyse. Dans les services de consultation il n’y a pas d’appareillage diagnostic ou thérapeutique (fibroscope...), excepté en cardiologie où subsiste un vieil éléctrogramme.
+Les services de consultations sont les suivants : Ophtalmologie, O.R.L. stomatologie, cardiologie, médecine, urologie, gynécologie.
+La disponibilité en médicaments semblent assez pauvre, de même qu’il n’y a pas ou très peu de matériel à usage unique (aucun des patients vus lors de cette visite n’était perfusé).
+La bibliothèque médicale ne contient que d’anciens ouvrages russes.
+Au total, l’impression d’ensemble est celle d’un établissement d’une autre époque servi par un personnel dévoué et discipliné. Le niveau d’activité semble faible (blocs opératoires vides et chambres peu occupées). Le personnel est quasi exclusivement russophone.
+L’utilisation possible de cet l’hôpital concernerait donc surtout une urgence chirurgicale et des consultations spécialisées.
+OCTOBRE 1999 - QM ANQUETIL
+La Médecin chef, directrice de l’hôpital militaire, ainsi que 4 autres médecins de l’établissement, ont visité le bâtiment. Ils ont été impressionnés par le matériel dont disposait l’aviso.
+L’hôpital comporte 80 lits, environ 100 personnes y travaillent, il y a 20 à 25 médecins. La directrice est Gynécologue - obstétricienne, le réanimateur est aussi radiologue. La chirurgie générale, orthopédique et urologie sont représentées. Pas d’éléments concernant les autres spécialités.
+Les moyens sont très limités, il ne doit pas y avoir de matériel à usage unique. Le médecin de l’académie navale de Batoumi à avoué qu’il manquait de médicaments.
+L’activité de l’établissement “ traduite ” par l’interprète, fait état de 40 patients “ la dernière saison ”... Les conditions de l’échange (conférence) n’ont pas permis de faire préciser ce dernier point.
+Novembre 2000 : l’hôpital s’est proposé de réaliser des radios au profit d’un membre de l’équipage à la condition de lui fournir 20 litres de gazole pour son groupe électrogène. Le service de l’hôpital n’a pas été utilisé la, radio a pu être effectuée à bord.
+
+9.5. Drogue
+Il n’a pas été fait état de la présence de drogues.
+DISTRACTIONS
+
+10.1. Sport
+Aucune autorisation de pratique de sport en ville n’a été données..
+Le club cyclo du QM Anquetil a effectué une sortie de Poti. la circulation reste dangereuse dans la ville de Poti mais très rapidement le calme s’installe dans la campagne où les cyclistes ont été très bien accueillis par la population.
+Le personnel en tenue de sport a pu pratiquer au footing à l’intérieur et à l’extérieur du port.
+Une rencontre de football a eu lieu entre une équipe militaire géorgienne et l’équipe de l’ANQUETIL.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+Novembre 2000 : des excursions comprenant la visite de Koutaisi, Ghelati et bagrati ont été proposés par la société CGTT Voyages  pour un prix moyen de 180,00 francs par personne après discussion. Excellente prestation : guide très cultivé s’exprimant dans un français parfait.
+Il est à noter que les excursions restent les seules activités à faire durant l’escale.
+
+10.4. Spectacles
+Le bord a été invité par les autorités géorgiennes à un spectacle de danses folkloriques géorgiennes de très grande qualité
+
+10.5. Hôtels Restaurants
+Hôtel - restaurant du lac sur la route de Batoumi (10km du port) face à la mer avec un petit lac avec piscine - repas en terrasses - discothèque.
+Novembre 2000 : Le « complexe » comprenant un dancing, piscine et hôtels, a été ouvert exclusivement pour l’escale du BOUGAINVILLE. Cela s’est révélé être décevant car les seuls consommateurs furent les marins du Bougainville.
+
+10.6. Cérémonies et fêtes locales
+Le 7 juillet est le jour de la fête de la Marine géorgienne.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+Les géorgiens sont tous de religion orthodoxe.
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

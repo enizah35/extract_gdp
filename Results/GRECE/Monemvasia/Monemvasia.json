@@ -1,0 +1,88 @@
+{
+  "port": {
+    "nom": "Monemvasia",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 36.6875,
+    "lon": 23.0583
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "",
+      "longueur": "80",
+      "hauteur": "4",
+      "bollards": "6 bollards bien répartis",
+      "defenses": "Aucune défense",
+      "coupee": "Petit pont sous la digue permettant le passage d'un zodiac"
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "36.6875, 23.0583",
+    "port_apercu": "Monemvasia, ancienne Malvoisie, est une cité médiévale fortifiée située sur un rocher abrupt en Grèce. Elle est reliée à la côte par une jetée et forme une presqu'île. Son port, autrefois stratégique, est aujourd'hui un petit port de pêche et de plaisance. La ville attire des touristes en saison estivale.",
+    "att_carac": "L'atterrissage est facilité par un excellent découpage de la côte au radar. L'île de Monemvasia mesure 1,8 km de long et 300 mètres de hauteur.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Aucun pilotage disponible.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Aucun remorquage disponible.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Pas de possibilité de ravitaillement en gazole marine.",
+    "rav_eau_dispo": "Non",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Pas de branchement à quai.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucune possibilité d'électricité.",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Capitaine du port",
+        "61110",
+        "Ne parle ni anglais, ni français"
+      ],
+      [
+        "Consul honoraire de France à Nauplie",
+        "0752 28390 / 28551",
+        ""
+      ],
+      [
+        "Ambassade de France en Grèce",
+        "(00 30 210) 339 10 00",
+        ""
+      ],
+      [
+        "Attaché de Défense à Athènes",
+        "724 02 57 / (00 30 69) 37 05 43 08",
+        ""
+      ],
+      [
+        "Secrétariat de l'Attaché de Défense",
+        "724 44 68",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine du port : habitant de Yéphira - Téléphone : 61110",
+    "cp_circulation": "Aucune restriction.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "Église orthodoxe à Monemvasia.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "PERSEE - LYRE.",
+      "Juillet 1991"
+    ]
+  ]
+}

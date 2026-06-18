@@ -1,0 +1,127 @@
+{
+  "port": {
+    "nom": "Ras Lanouf Libye",
+    "pays": "Libye",
+    "zone": "MEDCENT",
+    "lat": 30.4833,
+    "lon": 18.5333
+  },
+  "quais": [
+    {
+      "nom": "Small Craft Jetty",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "2",
+      "bollards": "8 bittes d'amarrage espacées d'une douzaine de mètres de façon irrégulière",
+      "defenses": "Défenses longues de 5 mètres mais HS",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ACHERON",
+      "Novembre 2011"
+    ]
+  ],
+  "photos": [
+    "photos/amers-brise-lame-ras-lanouf.jpeg",
+    "photos/bateau-patrouille-port-ras-lanouf.jpeg",
+    "photos/bateau-pilote-port-ras-lanouf.jpeg",
+    "photos/bateaux-amarrage-port-ras-lanouf.jpeg",
+    "photos/boats-chantier-naval-ras-lanouf.jpeg",
+    "photos/boitiers-electriques-port-ras-lanouf.jpeg",
+    "photos/chantier-portuaire-ras-lanouf-libye.jpeg",
+    "photos/compteurs-electrique-poste-ras-lanouf.jpeg",
+    "photos/connexion-electrique-quai-ras-lanouf.jpeg",
+    "photos/entretien-jetee-port-ras-lanouf.jpeg",
+    "photos/installations-endommagees-ras-lanouf.jpeg",
+    "photos/installations-industrielles-port-ras-lanouf.jpeg",
+    "photos/installations-portuaires-endommagees-ras-lanouf.jpeg",
+    "photos/installations-portuaires-ras-lanouf-jetee.jpeg",
+    "photos/installations-portuaires-ras-lanouf-libye-2.jpeg",
+    "photos/installations-portuaires-ras-lanouf-libye-3.jpeg",
+    "photos/installations-portuaires-ras-lanouf-libye.jpeg",
+    "photos/jetee-port-ras-lanouf-activite.jpeg",
+    "photos/jetee-protection-port-ras-lanouf.jpeg",
+    "photos/paysage-industriel-port-ras-lanouf.jpeg",
+    "photos/phare-nocturne-ras-lanouf-installations-portuaires.jpeg",
+    "photos/plan-dragage-ras-lanouf-breakwaters.png",
+    "photos/plan-port-ras-lanuf-details-amarrage.png",
+    "photos/plan-port-ras-lanuf-dredging.png",
+    "photos/quai-amarrage-ras-lanouf-equipements.jpeg",
+    "photos/quai-endommage-port-ras-lanouf.jpeg",
+    "photos/quai-petrrolier-ras-lanouf-operation.jpeg",
+    "photos/remorqueur-port-ras-lanouf-libye.jpeg",
+    "photos/reservoir-petrolier-ras-lanouf-palmiers.jpeg",
+    "photos/travaux-maritimes-pres-ras-lanouf.jpeg",
+    "photos/vue-aerienne-port-ras-lanouf-jetee.jpeg",
+    "photos/vue-lointaine-port-ras-lanouf.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "30.4833, 18.5333",
+    "port_apercu": "Le port de Ras Lanouf, situé en Libye, a été repris en 2011 par les forces de l'opposition. Il a subi des dégâts importants lors des combats, notamment dans la raffinerie. Le plan d'eau a été vérifié par des plongeurs démineurs et est exempt d'obstructions dangereuses. Les cartes marines ne sont pas à jour, mais une zone draguée au sud du quai offre une profondeur de 9 mètres.",
+    "att_carac": "L'atterrissage peut se faire de nuit en utilisant des distances radar sur la grande jetée Nord et la pointe Umm al Gharaniq. Les amers remarquables incluent les torchères, le feu vert d'entrée des passes et le château d'eau blanc. Les bouées rouge et verte balisant l'entrée du port sont présentes, mais la bouée d'eau saine du début de chenalage n'existe plus.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF",
+        "16",
+        "Appel de la capitainerie"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "L'Achéron n'a pas utilisé de pilote à l'accostage ni à l'appareillage.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "8",
+    "ep_remor_obs": "Le port possède plusieurs remorqueurs de différentes tailles, dont le principal est le Ras Lanuf VII. L'Achéron n'a pas été escorté ni remorqué pour entrer et sortir du port.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Pas de possibilité de ravitaillement par le quai.",
+    "rav_eau_dispo": "Non",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Pas de possibilité de ravitaillement par le quai.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V",
+    "rav_elec_obs": "Bornes non testées.",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Directeur du port, Mr Frag DELAGE",
+        "00218926244047",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le directeur du port est Mr Frag DELAGE.",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Le directeur du port a donné son accord pour les plongées sous coque durant toute l'escale.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.594,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "rav_comb_types",
+      "rav_eau_qualite",
+      "med_ssp",
+      "med_hopitaux",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": []
+  }
+}

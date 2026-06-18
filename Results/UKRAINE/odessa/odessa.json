@@ -1,0 +1,351 @@
+{
+  "port": {
+    "nom": "odessa",
+    "pays": "Ukraine",
+    "zone": "MERNOIRE",
+    "lat": 46.4833,
+    "lon": 30.75
+  },
+  "quais": [
+    {
+      "nom": "Poste 19",
+      "axe": "",
+      "type": "",
+      "longueur": "200",
+      "hauteur": "1.7",
+      "bollards": "16, espacés de 25m",
+      "defenses": "Défenses « bananes »",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 18",
+      "axe": "",
+      "type": "",
+      "longueur": "200",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Défenses fines type Kleber",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 16",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 15",
+      "axe": "",
+      "type": "",
+      "longueur": "217",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Nouvelles défenses tampons",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 12",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 13",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 25",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 26",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 33",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 8",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 32",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 4 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 1 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "240",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 2 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "145",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 3 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "145",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 4 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "145",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 5 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "240",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 6 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "125",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n° 7 du port pétrolier",
+      "axe": "",
+      "type": "",
+      "longueur": "145",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/activites-portuaire-odessa-debarquement-passagers.jpeg",
+    "photos/amers-jetee-port-odessa.png",
+    "photos/amers-port-odessa-entree-cotiere.png",
+    "photos/balise-entree-port-odessa-industriel.jpeg",
+    "photos/bateaux-jetee-port-odessa-gris.jpeg",
+    "photos/bateaux-pilotage-port-odessa-brume.jpeg",
+    "photos/batiments-portuels-odessa-quai-bateau.jpeg",
+    "photos/batiments-portuels-odessa-vue-eau.jpeg",
+    "photos/batiments-portuels-odessa-vue-mer.jpeg",
+    "photos/bittes-amarre-quai-bateau-odessa.jpeg",
+    "photos/bouee-amarre-port-odessa-eau.jpeg",
+    "photos/bouee-rouge-epave-port-odessa.jpeg",
+    "photos/conteneurs-port-odessa-vue-eau.jpeg",
+    "photos/cranes-navires-port-odessa-brumeux.jpeg",
+    "photos/cranes-port-odessa-jetee-bateau.jpeg",
+    "photos/cranes-port-odessa-vue-mer.jpeg",
+    "photos/cranes-portuels-odessa-vue-mer.jpeg",
+    "photos/groupe-travailleurs-quai-bateau-odessa.jpeg",
+    "photos/hotels-centre-ville-odessa-port.jpeg",
+    "photos/insigne-maritime-odessa-auvergne.png",
+    "photos/panorama-jetee-port-odessa.jpeg",
+    "photos/paysage-industriel-port-odessa.jpeg",
+    "photos/phare-brise-lame-port-odessa.jpeg",
+    "photos/phare-brise-lames-port-odessa.jpeg",
+    "photos/phare-port-odessa-cranes-navires.jpeg",
+    "photos/pilote-marin-port-odessa.jpeg",
+    "photos/plan-maritime-port-odessa-amers-bassins.jpeg",
+    "photos/remorqueur-port-odessa-industrie-urbaine.jpeg",
+    "photos/remorqueur-vert-port-odessa.jpeg",
+    "photos/remorqueurs-port-odessa-mer-grise.jpeg",
+    "photos/tour-panoramique-port-odessa.jpeg",
+    "photos/vue-aerienne-port-odessa-installations.jpeg",
+    "photos/vue-aerienne-port-odessa-urbain.png",
+    "photos/vue-port-odessa-cranes-bateaux.jpeg",
+    "photos/vue-port-odessa-phare-batiments.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "46.4833, 30.75",
+    "port_apercu": "Odessa est le principal port de la mer Noire et la quatrième ville d'Ukraine avec 800 000 habitants. Située dans une région limitrophe de la Moldavie et de la Roumanie, elle bénéficie d'un climat continental avec des hivers froids et des étés chauds. La ville, construite selon un plan régulier, est connue pour son architecture néo-classique et son escalier monumental.",
+    "att_carac": "En rade extérieure d'Odessa, un haut-fond couvert de 8,8 m d'eau est marqué par une bouée rouge lumineuse. Des profondeurs irrégulières et des hauts-fonds rocheux sont présents près du cap. Des navires à ailes portantes circulent dans la région, et des filets de pêche sont mouillés en plusieurs points de la côte.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "14",
+        "156.7",
+        "Contrôle des mouvements"
+      ],
+      [
+        "10",
+        "",
+        "Contact initial avec Illichivsk control"
+      ],
+      [
+        "6",
+        "",
+        "Communication avec les remorqueurs"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 14",
+    "ep_pilotage_obs": "Le pilotage est obligatoire à l'entrée et à la sortie. Les pilotes parlent anglais et sont généralement professionnels.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs sont équipés d'une propulsion à l'avant et à l'arrière, permettant une grande rapidité de manœuvre. Les manœuvres peuvent être brusques.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le transfert de gazole se fait par bateau ravitailleur. La qualité des prestations est excellente et un certificat d'analyse est remis.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Une surchloration est conseillée. Le ravitaillement en eau par barge est possible mais le prix est élevé.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "29 30 30",
+    "med_hopitaux": [
+      "Hôpital du Ministère des chemins de fer, 4, rue Chkliarouka, tel: 65 90 97",
+      "Hôpital central de la marine, 1, rue Soudostroïtelnaïa, tel: 63 90 97",
+      "Hôpital militaire, rue Pirogovskaïa"
+    ],
+    "telephones": [
+      [
+        "Ambassade",
+        "00 380 44 228 73 69",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "00 380 44 229 72 19",
+        ""
+      ],
+      [
+        "Police (Militia)",
+        "29 34 10",
+        ""
+      ],
+      [
+        "Pompiers du port",
+        "29 32 32",
+        ""
+      ]
+    ],
+    "cp_autorites": "Port d’Odessa, 1, Square Tamogenaya, Odessa 270026",
+    "cp_circulation": "L'équipage peut se déplacer librement dans le port civil et la ville. Les permissionnaires sortent en tenue civile.",
+    "cp_locales": "Les navires sur rade ou dans le port doivent porter les feux réglementaires. Il est interdit de lancer des fusées ou de faire tinter la cloche sans raison.",
+    "cp_incendie": "",
+    "cp_douane": "Police (Militia) : Tél. : 29 34 10",
+    "cp_autorisations": "Il est presque impossible de faire plonger des plongeurs français. La mise à l'eau des embarcations est interdite.",
+    "cultes_lieux": "Cathedral of the Blessed Virgin Mary, 33 Rue Katerininska",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "FREMM AUVERGNE",
+      "Décembre 2021"
+    ],
+    [
+      "GUEPRATTE",
+      "Novembre 2017"
+    ],
+    [
+      "LA FAYETTE",
+      "Mars 2017"
+    ],
+    [
+      "LA FAYETTE",
+      "Mars 2015"
+    ],
+    [
+      "MONTCALM",
+      "Juillet 2009"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Novembre 2006"
+    ],
+    [
+      "JEAN BART",
+      "Avril 2006"
+    ],
+    [
+      "LA MOTTE PICQUET",
+      "Mai 2005"
+    ],
+    [
+      "ACONIT",
+      "Juillet 2004"
+    ]
+  ]
+}

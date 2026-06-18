@@ -1,0 +1,156 @@
+{
+  "port": {
+    "nom": "san remo",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 43.8167,
+    "lon": 7.7667
+  },
+  "quais": [
+    {
+      "nom": "Quai de la capitainerie de Porto Sole",
+      "axe": "282",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "1",
+      "bollards": "petite taille, espacement entre les bollards 7 mètres",
+      "defenses": "uniquement défendu sur une trentaine de mètres dans sa partie Ouest à la hauteur de la station essence",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai de la capitainerie du port public",
+      "axe": "270",
+      "type": "plein",
+      "longueur": "120",
+      "hauteur": "1.5",
+      "bollards": "un bollard tous les 20 mètres",
+      "defenses": "bien défendu",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "VCSM VESUBIE",
+      "Avril 2009"
+    ],
+    [
+      "SABRE",
+      "Mars 2006"
+    ],
+    [
+      "PERSEE",
+      "Février 2004"
+    ],
+    [
+      "SABRE.",
+      "Septembre 2003"
+    ]
+  ],
+  "photos": [
+    "photos/batiment-administratif-port-san-remo.jpeg",
+    "photos/batiments-cotiers-port-san-remo.jpeg",
+    "photos/jetee-rouge-port-san-remo.jpeg",
+    "photos/panorama-port-san-remo-montagne.jpeg",
+    "photos/paysage-cotier-san-remo-serres.jpeg",
+    "photos/remorqueur-port-san-remo-etoile.jpeg",
+    "photos/ville-cotiere-san-remo-brume.jpeg",
+    "photos/vue-port-san-remo-montagne.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "43.8167, 7.7667",
+    "port_apercu": "San Remo est un port de plaisance situé sur la Riviera di Ponente, en Italie. Il est constitué de deux entités administratives : le port public à l'Ouest et la marina de Porto Sole au Nord et à l'Est. Le port est accessible aux navires de 60 mètres de long et de 6 mètres de tirant d'eau. La construction du nouveau port de plaisance en 1976 a amélioré la protection du plan d'eau.",
+    "att_carac": "Amer remarquable : CAPO D’ELL’ARMA (feu blanc/2 éclats/h = 50 m) à l’Est du port. Feu de la jetée bâbord. Eglise notée Dôme sur la carte, située sur les hauteurs du port. Atterrissage radar possible sans difficulté, côte bien découpée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Veille radio de jour"
+      ],
+      [
+        "09",
+        "156.45",
+        "Veille radio de jour"
+      ]
+    ],
+    "ep_salut": "Aucun salut n’est rendu avant l’arrivée à quai devant la capitainerie.",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "Personnel du port de Porto Sole",
+    "ep_pilotage_obs": "Le guidage jusqu'au quai est assuré par du personnel du port de Porto Sole.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Possibilité d'en faire venir un de Savone (80 nautiques). Il ne peut pas être disponible à San Remo avant 11 heures.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Livré par camion après entente préalable. Présence d'un camion de pompiers durant l'embarquement et mise en place d'un barrage anti-pollution.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Alimentation par le quai. Borne domestique nécessitant un peu de bricolage pour se raccorder.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Fourniture par la société ITALNOLO de San Remo d’un groupe électrogène sur le quai. Pas de raccordement électrique sur le quai.",
+    "med_ssp": "Ambulances 118",
+    "med_hopitaux": "Hôpital de San Remo – Tél 0184 5361",
+    "telephones": [
+      [
+        "Consulat de France à Vintimille",
+        "0184 35 12 64",
+        "Standard"
+      ],
+      [
+        "Consulat de France à Vintimille",
+        "0184 35 52 21",
+        "M. le Consul"
+      ],
+      [
+        "Police d’état",
+        "0184 52 371",
+        ""
+      ],
+      [
+        "Police secours",
+        "112 ou 113",
+        ""
+      ],
+      [
+        "Carabiniers",
+        "0184 663 493 ou 663 494",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port, commandée par un Lieutenant de Vaisseau de la « Guarda Costiera » (dont les attributions équivalent à celles d’un administrateur des affaires maritimes).",
+    "cp_circulation": "",
+    "cp_locales": "Interdiction de rentrer en uniforme au casino de San Remo.",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.719,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "cp_circulation",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.45)"
+      }
+    ]
+  }
+}

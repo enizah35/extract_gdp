@@ -1,0 +1,872 @@
+### SOURCE: Alger.doc
+
+Guide particulier du port d’ ALGER
+                                         ( Algérie )
+
+Edition : 2000                                                 
+
+Dernière correction : 
+Octobre 2013
+
+Derniers Bâtiments ayant fait escale dans ce port :
+MONTCALM – GREBE :				Mai	2005
+JEANNE D’ARC – GEORGES  LEYGUES :	Avril	2006
+CDT  BIROT :					Janvier	2008
+TONNERRE :						Juin	2008
+GUEPRATTE	 :					Février	2009
+ACONIT :					      Novembre 2009
+GERMINAL :						   Mars 2010
+ACHERON / LA FAYETTE :			   Avril 2011
+ADROIT						     Juin 2012
+DUPLEIX						      Mai 2013
+SURCOUF						      Mai 2013
+SURCOUF					           Octobre 2013
+ACONIT                                                               Septembre 2017
+
+Sommaire
+
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans - Photos
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD - BPC
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+1 . APERÇU GENERAL
+
+Généralités historiques et géographiques
+Comptoir phénicien vers le IIème siècle avant l'ère chrétienne, ALGER porta d'abord le nom d'IKOSIM ("l'île aux mouettes"). Rome l'annexa en l'an 40 et elle  devint  ICOSIUM, ville  importante de la Mauritanie césarienne, dont CHERCHELL, alors nommée CESAREE, était capitale. Ce n'est qu'en 935 que BOLOGUIN IBN ZIR MANAD fonde la première EL DJAZAIR,  colonie turque, sur le site. Ce nom donnera  ALGUERE en Catalan (1375) puis ALGER.
+C'est Kheirredine ARROUDJ qui en 1529 après avoir chassé les Espagnols du fort "Le Penon" construit sur un îlot, face à la cité et qu'ils occupaient depuis le siècle précédent, décida de le relier à la terre ferme par un amas de blocs naturels. Réalisé par 30 000 hommes en trois ans, cet ouvrage reliant les îlots à la terre ferme abritera la darse de l'amirauté, efficacement abritée au Nord.
+Au XVIIIème siècle, les deys d'Alger, quasi indépendants de la Turquie pratiquent la guerre de course contre les Européens. Leur situation se  dégrade peu  à peu pour des raisons financières. L'histoire bascule lorsque  HUSSEIN frappe  d'un coup de chasse-mouches DEVAL, consul de France. C'est  avec  un corps  expéditionnaire de 37 500 hommes, 100 bâtiments, 400 navires de  commerce et 3 divisions que la France commence à occuper l'Algérie. ALGER, tombe le 5 juillet 1830. Sa conquête n'est totale qu'en 1848 où l'Algérie constitue trois départements français, après la défaite d'Abd-El-Kader.
+La présence française va provoquer une urbanisation rapide de la cité (construction d'une place d'armes, percement d'artères) autour de l'ancien  fort turc : la CASBAH. Entre 1830 et 1870 sera également construit le bassin de l'ancien port. Le haut de l'enceinte d'ALGER va éclater en  direction  de Bab-El-Oued, de l'Agha et de Mustapha.
+Les premiers mouvements nationalistes datent de 1920. ALGER fut le siège  du gouvernement provisoire de la République française en 1944. Au lendemain  de la  guerre, le Constantinois se soulève et les  organisations  nationalistes finissent par se rassembler en Front de Libération Nationale (1954, date  de l'insurrection  dans  les Aurès et la grande Kabylie,  début  de  la  guerre d'Algérie). C'est à ALGER, en 1958, que se produisent les événements responsables de la chute de la IVème République. L'Algérie accède à l'indépendance en 1962 (accords d'Evian) et Ben Bella forme le premier gouvernement. Il est renversé  trois ans plus tard par Boumedienne qui conduit l'Algérie  sur  le chemin du socialisme. Le président CHADLI, successeur de Boumedienne  depuis 1979,  est  confronté actuellement à une grave crise sociale  et  économique (émeutes  de la faim réprimée à ALGER en octobre 1988 : au moins 500  morts) et  semble décidé à conduire des réformes démocratiques (nouvelle  constitution du 23 février 1989).
+Alors  qu'ALGER  garde son charme de ville méditerranéenne qui a connu la grandeur, la Casbah, très délabrée, fait l'objet d'une tentative de restauration conduite sous l'égide de l'UNESCO.
+En juin 1990, les premières élections municipales démocratiques donnèrent la majorité a un nouveau parti d'opposition, le Front islamique du salut (FIS). 
+En décembre 1991, le premier tour des élections législatives confirmait l'avantage du FIS, sur le point d'obtenir la majorité au Parlement. L'armée refusa la victoire d'un parti confessionnel, prônant la dissolution de la nation algérienne dans l’oumma (communauté politique musulmane) et hostile à la laïcisation et à l'occidentalisation de la société algérienne. 
+Le président Chadli Bendjedid fut déposé, le 11 janvier 1992, par un coup d'État militaire; le deuxième tour des législatives fut annulé. 
+Le Parlement et la Constitution furent suspendus et le FIS fut dissous. 
+Le 16 janvier 1992, Mohamed Boudiaf, l'un des dirigeants historiques du FLN, en exil au Maroc, fut porté à la tête d'un Haut Conseil de sécurité. Il fut assassiné le 29 juin 1992. 
+Le 2 juillet 1992 était mise en place une présidence collégiale, le Haut Comité d'État (HCE), sous la direction d'Ali Kafi. 
+Les Premiers ministres successifs (Belaïd Abdesselam, le père de l'industrialisation algérienne, Redha Malek, Mokdad Sifi) menèrent une politique de répression anti-islamiste systématique. Les dirigeants du FIS, Abassi Madani et Ali Benhadj, furent emprisonnés. Les éléments les plus radicaux de la mouvance islamique (constitués en groupes islamiques armés, GIA) répliquèrent par le recours au terrorisme et engagèrent la lutte armée contre les autorités. Le pays plongea dans la guerre civile. 
+Un président par intérim, Liamine Zéroual, fut désigné le 31 janvier 1994. 
+Il annonça, début 1995, la tenue d'élections présidentielles, excluant le FIS, pour le mois de novembre. Sept partis politiques, dont le FLN, le Front des forces socialistes (FFS) dirigé par Hocine Aït Ahmed et l'ex-FIS, répliquèrent en signant à Rome une “plate-forme pour une solution politique et pacifique de la crise algérienne”. 
+Ce texte, conçu comme un contrat national, condamnait l'utilisation de la violence comme instrument d'accession ou de maintien au pouvoir, prônait le respect de l'alternance politique issue des urnes et consacrait le multipartisme. Il fut rejeté par Liamine Zéroual, que les élections du 16 novembre 1995, boycottées par le FLN, le FFS et le FIS, confirmèrent à la tête de l'État.
+Le 7 janvier 1999, la population habituée à ce que rien d’important ne se décide sans le feu vert des principaux Généraux, véritables maîtres du pays, accueille avec le plus grand scepticisme l’annonce des élections présidentielles.
+Le 16 avril 1999, Bouteflika triomphe après une élection qui aurait mobilisé de 20% à 30% des algériens selon les principaux leaders (élection au 1er tour). Il sera réélu en avril 2004.
+La guerre menée par le GIA de 1994 à 1998 a failli emporter le régime Algérien. Au début des années 2000, l’armée et les services de sécurité reprennent en main la situation. Quelques groupes subsistent mais sont isolés. Après les attentats du 11 septembre, ces groupes vont s’allier pour former le GSPC (Groupe Salafiste pour la prédication et le combat). Son but est de combattre le régime Algérien qui a renié la charia. La Guerre en Irak va changer les intentions des combattants algériens et après avoir fait allégeance à Ben Laden, le GSPC deviendra Al Qaïda au pays du Maghreb islamique en 2007. Ses objectifs sont maintenant de frapper le régime et ses alliés occidentaux par des attentas suicides sur le modèle Irakien et par des actions d’envergure.
+
+
+2.ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions Nautiques D6 ;
+- ADLL
+- Ouvrages: n° 92.1 (p. 31 & 33), 93.2 (p. 441 & 444) ;
+- Cartes françaises : 5638 et 5617 (ch. 108) - Baie et port d’Alger.
+- ENC GB 502555 (port) GB 40855A (approches).
+
+2.2. Caractéristiques particulières
+* Accès : La baie est large de 10 milles entre la pointe Pescade (Kef Raïs Hamidou) et le Cap Matifou (Borj el Baisi). La côte donne une image radar nette et  sans ambiguïté. Pour un atterrissage radar, on distingue bien la Coupée de la Mouzaia située à environ 29 nautiques au SSW de Ras Caxine et surmontée à l’Ouest par le Djebel Mouzaia (1603 m). A l’Ouest de Ras Caxine, les presqu’îles de Sidi Fredj et Kef Acrata donnent une bonne image radar, tout comme l’ensemble de la côte qui apparaît sans ambiguïté. 
+Pour un atterrissage optique, les amers les plus pertinents sont :
+      -  Le phare de Ras Caxine (cap rocheux), haute tour (31 m) carré de couleur crème et au sommet vert ;
+      - Les feux d’obstacle aérien balisant deux pylônes radio au SW de la pointe des Consuls ;
+      - Un ancien sémaphore au NNE du sommet du massif Bou Zarea ;
+      - Le dôme de la Basilique Notre-Dame d’Afrique, à l’W de la Pointe des Anglais.
+Quelques dangers sont à signaler. Le premier est la pointe des Consuls, entourée d’un  haut fond portant des roches dangereuses. Le second est le Banc de Matifou, banc rocheux couvert de 9 mètres d’eau et enveloppé par de forts courants. 
+Les  phares (du Cap Caxine, du Cap Tamentfoust et d'Alger) sont très visibles et facilement identifiables, à  environ  25 nautiques pour une approche par le Nord.
+
+* Météo : Vents dominants : NW et E.
+
+* Marée : Le marnage maximal est de 16 cm, et le marnage moyen de 9 cm. Les heures indiquées sont celles du fuseau A (UT+1). Toutes les hauteurs d’eau sont exprimées en mètres. 
+
+Courants : Au large des côtes, le courant porte à l’Est à une vitesse comprise entre 0,5 et 0,75 nœud. De forts courants sont en revanche observés autour du Banc de Matifou situé à 2,2 nq au Nord du Ras de Matifou. Dans la baie, un faible courant vers le Sud se fait généralement sentir. 
+
+Les capacités d'entreposage : Le port d'Alger dispose d'une surface totale d'entreposage de 282.000 m2, représentant 24 % de la surface totale uniformément répartie entre les 3 zones géographiques du port et accueillant diverses marchandises: 
+Terre pleins de 232.000 m2 ;
+16 magasins de 50.000 m2.
+Cette capacité permet l'entreposage de 120.000 tonnes de marchandises, alors que le volume moyen débarqué mensuellement aujourd'hui est de 800.000 tonnes. 
+Terminal à conteneurs 
+Réceptionné en 1998, le Terminal à conteneurs s'étend sur une surface de 17 hectares. Il dispose de quatre (04) postes à quai de 600 m avec un tirant d'eau de 9,00 à 11,00 mètres. 
+Il dispose de:
+01 Centre empotage et dépotage 4.800 m2 ;
+01 atelier de maintenance 2.000 m2 ;
+01 parc à engins 1.000 m2 ;
+01 bâtiment administratif 2.400 m2 ;
+01 poste de contrôle. 
+
+Installations spécialisées 
+
+Gare maritime : Située au quai 11; elle est dotée de conditions modernes pour le transit des passagers et auto-passagers. Réaménagée en 2003, elle peut faire transiter annuellement 350.000 passagers.
+
+Silo à céréales : Situé au quai 35; il a été réalisé en 1970, est dispose d'une capacité initiale de 30.000 tonnes, la vétusté des équipements a réduit sa capacité à 20.000 tonnes. Il est exploité par l'OAIC.
+
+Hangar à céréales : Situé au quai 26.
+Formes de Radoub : Deux (02) formes de radoub, actuellement concédées à l'ERENAV, se présentent comme suit : 
+Grande forme (Longueur : 136 m – Largeur : 18.50 m – Profondeur : 8 m) ;
+Petite forme (Longueur : 74 m – Largeur : 15.50 m).
+Cale de halage : Sleep Way à proximité de l'ERENAV.
+Quai pétrolier : Situé au quai 37 (trois postes à quai) spécialisé pour le chargement et le déchargement des produits pétroliers. Il est exploité sous le régime de concession d'outillage public par NAFTEC. Un volume de voûtes de 245.000 m3, concédé, destiné à différentes activités.
+
+Baie d’Alger
+Les amers remarquables de la carte 5617 sont :
+- le monument de l’indépendance (haut de 80 mètres, éclairé la nuit et balisé par des feux 
+  d’obstacles aériens ;
+- la station de signaux n'existe plus (entre la jetée de l'est et la jetée de l'Agha) ;
+- à 0,5 nq au SE de la pointe El Kettani, l’îlot de la Marine porte la tour d’un ancien phare ;
+- le phare de la jetée Kheir Eddine est bien positionné sur la même carte ;
+- sur la jetée de Kheir Eddine : le bâtiment ''mt de pon'' est un édifice blanc portant un phare ;
+- la grande mosquée est visible de par sa tour blanche ;
+- la mosquée de la pêcherie est coiffée d'un dôme de couleur blanche ;
+- la synagogue est visible grâce à sa tour blanche et verte ;
+- derrière la gare, St Augustin est peu visible mais identifiable grâce a sa coupole de couleur   
+   verte ;
+- la préfecture est un grand bâtiment de couleur blanche pourvue sur chaque aile d'une 
+  coupole blanche ;
+- la marque cardinale est nommée ''p. m. Tahem'' est bien visible et est un bon amer ;
+- les feux des jetées du port constituent également de bons amers.
+
+En 2009, le Guépratte n’a constaté aucun décalage car la carte ARCS était en Système Géodésique Europe 50 contrairement à Oran où la carte ARCS avait un Système Géodésique indéterminé. Les points optiques sur la carte (malgré un système géodésique VOIROL) étaient bons et cohérent avec le mobile SENIN .Certains amers apparaissaient sur la carte mais pas sur SENIN et inversement. Par exemple, nous avons pris une route d’entrée dans le port au 306° sur un dôme visible au dernier moment et qui n’apparaissait pas sur SENIN.
+Dupleix – mai 2013 : l’ENC d’approche (malgré un message de précaution mentionnant un doute sur le référencement au WGS 84) n’a pas montré de décalage important. Cependant elle n’a  pas pu être contrôlée avec certitude ; l’ENC GB502555 (port d’Alger) est fiable et a été contrôlée par l’optique et overlay.
+
+2.3. Mouillages extérieurs
+Le  mouillage est interdit dans une zone portée sur la carte  limitée à l'Ouest  par le relèvement au 154° du point dit "Batterie circulaire" et à l'Est par le relèvement au 197° des pylônes radio de Borj el Kiffan.
+Quatre zones de mouillage sont définies dans la Baie d’Alger pour les différents types de navires. Elles sont toutes à fond de bonne tenue. Deux zones de mouillage nous concerne : la zone n°1, située à l’Ouest du chenal d’accès, est réservée aux bâtiments ne transportant pas de produits dangereux, et la zone n°3, située entre les deux passes d’entrée dans le port, est normalement réservée aux navires de faible tonnage mais peut recevoir tous les navires autorisés par la Capitainerie du port. Ces informations sont nécessaires en cas d’attente des remorqueurs notamment. Le fond est de vase et d'une profondeur de 25 à 30 mètres à l'Est et au Nord de la jetée Mustapha.
+.
+Dupleix – mai 2013 : Les bouées (non lumineuses) balisant les zones de mouillage de part et d’autre du chenal d’accès au port d’Alger sont absentes.
+
+2.4. Heure en service
+L’heure en service est l’heure Alfa toute l’année.
+
+2.5. Veille radio
+La capitainerie, qui se trouve au quai 12, veille VHF canal 16 avec canal 14 comme fréquence de travail. L’indicatif est « Capitainerie Alger » ou « Port d’Alger ».
+En 2017, « Alger port » a fait passer l’Aconit sur VHF 10 pour confirmer les besoins. 
+3.ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut peut être rendu par  la batterie du môle de l'amirauté. En 2005, le Montcalm et le Grèbe ont fait escale à Alger dans le cadre de l’exercice Raïs Hamidou, un piquet d’honneur a rendu le salut à partir du musoir nord de la jetée Ker Heddine. De plus , une troupe en armes, commandée par le commandant de la base navale d’Alger, a accueilli les bâtiments. Pas de salut en 2013 pour le Dupleix lors de l’exercice Raïs Hamidou 13.
+
+3.2. Pilotage
+Le pilotage est obligatoire pour les navires de plus de 1500t et assuré en permanence mais les mouvements d’entrée et de sortie ne peuvent avoir lieu que de jour. Tous les pilotes parlent français. L’HPA doit être signalée 24h à l’avance. Selon le SH 93.1, le contact se fait sur la VHF canal 16, avec un dégagement sur la fréquence de travail canal 12.  Dans la pratique (2009), VHF canal 14 a été pris comme canal de travail.
+La prise de pilote s’effectue à 0,3 nautiques à l’ESE de l’extrémité de la jetée de Mustapha. En attendant le pilote, les navires doivent rester à plus de 0,5 nautiques de la bouée lumineuse mouillée à l’ESE de la jetée de Mustapha et à plus de 0,5 nautiques du phare de la jetée Kheir Eddine .
+
+Tonnerre – juin 2008 : compte tenu des conditions météorologiques (vent de NE pour 35nds) , il n’a pas été possible d’accoster le matin comme prévu, l’accostage a pu s’effectuer dans l’après-midi  après une accalmie. Dans ces circonstances les moyens portuaires et les pilotes se sont montrés souples et disponibles. Les pilotes ont été de bon conseil lors des manœuvres. Même si ceux-ci ont insisté pour rentrer le bâtiment le matin malgré les mauvaises conditions météorologiques.
+
+Dupleix – mai 2013 : Contact sur VHF 12 ave le pilote ; il a commencé à nous donner des conseils depuis la pilotine qui attendait le bateau un peu avant les passes. Le pilote parle français. Il lui a été demandé de parler en français avec les remorqueurs afin de pouvoir suivre les ordres qu’il leur donnait. Il a accepté la manœuvre proposée et a laissé l’officier effectuer la manœuvre sans trop intervenir. Il a fait pousser très doucement ses deux remorqueurs. 
+Surcouf – octobre 2013 : la capitainerie a été contactée une heure avant (VHF16) mais SCF a dû reconfirmer son ETA 30 minutes avant la prise de pilote. La pilotine attendait au NE de la jetée Kheir Eddine et est venue à couple lorsque le SCF était sur l’axe au 308° sur le monument de l’indépendance (Mnt).
+Le pilote a donné de bons conseils durant la NAVRES mais inutile durant la manœuvre.
+Aconit – septembre 2017 : la capitainerie a été contactée une heure avant sur VHF 16 puis VHF 10 pour confirmer la prise de pilote et des moyens. La pilotine s’est présentée à l’heure au point de prise de pilote.
+
+
+ 
+3.3. Remorquage
+L’utilisation des remorqueurs est obligatoire pour les navires de plus de 1500 t. Selon les Instructions Nautiques, le port dispose de 5 remorqueurs jusqu’à 3000 CV, trois d’entre eux sont équipés de moyens de lutte contre l’incendie. Le contact se fait sur VHF canal 14. Selon le guide du port d’Alger, celui-ci dispose de quatre remorqueurs de 1000 à 2000 CV (propulsion classique ou Voigt-Schneider) dont les manœuvres sont assez brutales. 
+
+Guépratte – février 2009 : 2 fléchards pris pour l’accostage et l’appareillage. Fourniture de la remorque aux fléchards par le Guépratte. Attention, le largage des remorques a été effectué de manière intempestive en fin de manœuvre par les remorqueurs. Remorqueurs de 2000CV puissants dont la traction est très forte sur nos remorques : bien demander au pilote de tirer « minimum ». Les ordres donnés par les pilotes sont en français et les mêmes que nous.
+Dupleix – mai 2013 : les deux remorqueurs étaient à propulsion classique. Un des deux a été pris en fléchard à l’avant. Le bateau lui a fourni 35m de remorque à l’aide d’un lance-amarre car il ne s’approche pas de l’étrave. Le deuxième remorqueur était en voltigeur sur l’arrière afin de pouvoir pousser. Le remorqueur a attendu que la plage avant reprenne sur la remorque avant de larguer.
+Les deux remorqueurs ont travaillé de façon souple et en douceur.
+Aconit – septembre 2017 : 
+A l’accostage, les 2 remorqueurs étaient du type Voight schneider, le pilote a proposé de n’en prendre qu’un seul en flèche AR ce qui a été fait au vu des conditions de vent favorables. A l’appareillage, le pilote est venu avec un remorqueur classique et un remorqueur voight schneider, le voight schneider a été pris en flèche à l’arrière, le pilote n’a pas souhaité que l’on prenne le remorqueur classique à l’avant estimant qu’il risquait de contrarier notre manœuvre. Le bord a fourni la remorque les 2 fois d’une longueur de 30 m. Attention : les remorqueurs ont tendance à larguer très rapidement notre remorque.
+
+
+3.4. Conditions d'accostage
+Les  bâtiments  de  guerre en escale sont  amarrés  habituellement  au  poste 9 du Môle El Djezaïr. Ce quai, long de 290 mètres et orienté au 095/275°, est très exposé en cas de vent fort de NE. Il comprend trois grues de grande taille en mauvaise état dont la proximité du bord du quai peut être gênante si le bâtiment prend une forte pointe à l’accostage ou à l’appareillage.
+
+Guépratte – février 2009 : accostage bâbord à quai au milieu du poste 9 (devant à l’ouest accostage d’une C58 algérienne et derrière à l’est d’une vedette des gardes-côtes).
+Dupleix – mai 2013 : le Dupleix était amarré au poste 9 bâbord à quai sur les deux tiers arrière du quai en laissant de la place derrière afin qu’une vedette des garde-côtes viennent s’accoster. L’accostage s’est fait par un faible vent décollant, en mauvaise visibilité, sous averse. Chercher à venir se mettre parallèle au quai et ne pas prendre trop de pointe.
+Aconit – septembre 2017 : accostage bâbord à quai sur l’avant du poste 9.  Attention, les pilotes ne maîtrisent pas toujours le plan d’accostage.
+
+3.5. Amarrage
+Poste 9 : Le quai est défendu par des défenses cylindriques creuses dépassant du quai de 50cm espacées d’environ 15 mètres et par des bollards séparés d’environ 25 mètres. En 2009 , les défenses Yokohamas demandées n’ont pas été fournies (l’ambassade n’a jamais répondu aux demandes exprimées par message). Les défenses du quai sont de mêmes dimensions que celles des quais à Toulon Milhaud 1 / 2 / 3. Par contre, la hauteur du quai, inférieure à 2m, fait que le dévers de coque n’est pas trop fort et que l’on peut s’accoster les FLF sur ces défenses. Il faut en revanche impérativement terminer la présentation parallèle au quai car le risque est de toucher de l’avant ou de l’arrière si la pointe est trop forte. Certaines défenses sont de plus écrasées, en assez mauvais état.
+Dupleix – mai 2013 : Les trois grues mobiles du quai, assez proches de la bordure du quai, étaient toutes les trois reculées à l’extrémité ouest du quai et n’ont donc pas gêné la mise en place des aussières et de la coupée.
+Aconit – septembre 2017 : des défenses Yokohama avaient été ajoutées pour notre accostage. Sans difficulté particulière.
+
+3.6. Equipement des postes d'amarrage
+Des bouches d'eau potable y sont disponibles (utiliser un raccord Guillemin de 70), pas de  compteur.  Pas d'alimentation électrique par le quai.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+
+
+Figure 1 : Port d’Alger
+
+. CONSIGNES DU PORT
+
+4.1. Autorités du port
+- capitainerie 24h/24 près des formes de radoub 
+Quai n° 12 (ex.   Auray) 
+          : 61.78.05
+- pilotage : 63.33.36
+- Direction du port : 63.03.20)
+- service des eaux du port : 63.76.23
+- Entreprise Portuaire d'ALGER 2 rue d'Angkor 63.01.61 ou 71.54.40 à 43
+
+4.2. Circulation du personnel
+La présence d’un important dispositif de sécurité empêche la circulation sur le quai de personnel non autorisé.
+
+4.3. Horaire des permissionnaires
+Il n’y a pas de permissionnaires en raison des risques d’attentats mais des excursions sont organisées par l’ambassade (site de Tipaza, Ecole Navale algérienne, bord de mer à l’ouest d’Alger, Arsenal de Mers el Khébir…), le tout encadré par des militaires lors des déplacements.
+
+4.4. Tenue des permissionnaires
+Tenue civile lors des visites organisées par les autorités locales.
+NOTA :
+- la marine algérienne porte une tenue kaki et une coiffe blanche.
+- les gendarmes sont en vert armée.
+- les douaniers en gris.
+- les policiers en bleu.
+- en hiver, la Marine algérienne porte une tenue bleue.
+
+4.5. Patrouilles - Lieux interdits
+Tous déplacements sont encadrés par un impressionnant dispositif de sécurité ( hélicoptères, convois, motards, présence armée sur les itinéraires).
+
+4.6. Consignes locales
+En  cas  d'absence de l'Officier de liaison, traiter les problèmes  avec  la permanence de la DCRE (Direction de Coopération et des Relations Extérieures) : 
+- sécurité  militaire                       : 61 15 15 (standard)
+- permanence de la base navale       : 57 94 90  (poste 3451)
+                                                    : 57 98 92  (poste 144)
+                                                    : 62 36 43  (poste 144)
+(Il vaut mieux régler les éventuels problèmes avec l'ambassade de France  car il est difficile de joindre ces numéros.)
+
+4.7. Incendie
+Pompiers : 71 14 14
+En 2006, un camion incendie est resté en bout de quai durant toute l’escale des bâtiments.
+
+4.8. Douane – Police
+* Bureau central des douanes :   
+- rue de Beziess : ( : 61 16 16
+- 12, Boulevard Khemisti : ( : 71 16 16
+* Police secours :  : 17.
+* Commissariat central, Boulevard du Colonel Amirouche :  : 63 22 12
+* Commissariat du 11ème (Alger Port) :  : 62 70 28
+
+4.9. Autorisations diverses
+Les plongées sous coque peuvent être effectuées tous les jours. Le port d’Alger est particulièrement pollué. L’officier de liaison s’est chargé de prévenir les autorités portuaires. Les plongeurs du bord ont été accompagnés pendant leur plongée par des plongeurs algériens, équipés de bon matériel, qui ont témoigné d’un bon professionnalisme. 
+Surcouf – 2013 : Les plongeurs algériens ont refusé d’accompagner un trinôme de plongeurs. Les PLB du bord ont dû plonger en binôme. Le fond était de sable vaseux avec quelques déchets (pneus, échelles, chaines). Visibilité correcte (2m) avec présence de particules en suspension.
+Une corvée détail avec déoxage a été effectuée 
+Aconit – 2017 : Les algériens ont été arrangeants, grace à  l’officier de liaison. Le bâtiment a pu effectuer une plongée de nuit et une de jour. Un binôme de plongeurs algériens était présent à chaque fois.
+
+5.RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassade de France : ( : (00 213) 21 69 24 88 (central))
+- Consulat général de France : 6, rue Salab Mirad-ALGER.( : (00 213) 21 64 59 93) 
+- Diplomate de permanence à partir de 2l H : ( : (00 213) 21 60 84 99).
+- Mission économique et financière (ministre-conseiller) - située dans l'enceinte de  l'ambassade.
+- Paierie  générale (Trésorier payeur général) - située dans  l'enceinte  de l'ambassade.
+- Office universitaire et culturel pour les Français d'Algérie.
+- Caisse centrale de coopération économique : ( : (00 213) 21 60 44 49)
+- Centre culturel à ALGER (conseiller culturel) : ( : (00 213) 21 63 66 39 ou 63 61 83).
+- Anciens combattants et victimes de guerre : ( : 57 29 76 ou 62 22 02).
+b) Militaires
+- Chef de la mission militaire et de la coordination.
+- Attaché de défense : 
+( : (00 213) 21 69 42 93 
+( : (00 213) 21 69 27 28 (domicile)
+( : (00 213) 21 48 41 05 (secrétariat)
+( : (00 213) 21 69 22 31 (télécopie clair et protégée)
+- Attaché de défense adjoint : 
+( : (00 213)21 69 43 18
+c) Personnalités françaises
+Compagnie Air France (réservations) : 
+ : 63 16 10.
+
+5.2. Autorités locales
+- Gal Necib, Cdt des Forces Navales Algeriennes,
+- Col Guelmami, Cdt La Facade Maritime Centre,
+
+5.3. Visites
+Il existe trois régions maritimes (ORAN - ALGER - JIJELL) -  Prévoir un cadeau.
+Les tenues et grades sont interarmées :
+- l croissant + 2 étoiles : Colonel  Appellation : "mon colonel".
+Surcouf  - 2013 activités de relations publiques :
+- Visite à l’autorité régionale : commandant de la façade maritime centre.
+- Déjeuner officiel à bord de la SOUMMAM, bâtiment militaire algérien.
+- Coquetel à bord du « Surcouf » en présence de SEMA en Algérie, d’expatriés français et de personnalités militaires et civiles locales. Le Coquetel qui a rassemblé environ 150 invités a été payé par la MMF Alger.
+- Déjeuner à l’ambassade de France en Algérie.
+- Réception offerte par Commandement des Forces Navales en conclusion de l’exercice de coopération CHEBEC.
+
+5.4. Presse et information
+2006 – La presse s’est déplacée pour l’arrivée du GEAOM.
+L’ensemble des médias Algériens ont diffusé et commenté l’escale du La Motte-Picquet et la présence à son bord de CECMED.
+Les journaux suivants sont en vente :
+- AL CHAAB                                 : quotidien en langue arabe.
+- ALGERIE ACTUALITE               : hebdomadaire en langue française.
+- EL MOUDJAHID                       :     "                       " 
+- REVOLUTION ET TRAVAIL      : bimensuel en langue française.
+- EL DJEICH                                : mensuel sur l'armée en langue française et arabe.
+- EL DJAZAIRA                           : mensuel de la femme en langue française et arabe.
+- L'ALGERIEN EN EUROPE          : bimensuel en langue française.
+Les journaux français sont disponibles le lendemain ou le surlendemain.
+
+2009 – un point presse a été organisé à bord du « Guépratte » pour communiquer au sujet de l’exercice « Raïs Hamidou 08 ».
+6.RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Il n’y a pas de délivrance de devise. Les factures du bord sont adressées à l’autorité consulaire.
+
+6.2. Postes – Courrier
+ALGER GRAND POSTE :
+On y trouve en particulier les services suivants :
+- télex international.
+- express mail service (colis express).
+- téléphone (Postéclair) avec Oran et Constantine.
+- Recette principale : Boulevard Khemisti Mohamed (02) 63 50 70.
+- Bureau de tri postal : Rue d'Angkor (02) 61 88 72
+- Renseignements P et T : (02) 64 99 99
+Les dépêches sont reçues par l'intermédiaire de l'ambassade.
+
+6.3. Téléphone
+Pour appeler d’Alger en France composer le 00 33 + le numéro sans le zéro.
+Pour appeler Alger de France composer le 00 213 + le NR à 8 chiffres
+* Alger grand poste :
+On y trouve en particulier les services suivants :
+- télex international.
+- express mail service (colis express).
+- téléphone (Postéclair) avec Oran et Constantine.
+* Recette principale : Boulevard Khemisti Mohamed (02) 63 50 70.
+* Bureau de tri postal : Rue d'Angkor (02) 61 88 72
+* Renseignements P et T : (02) 64 99 99
+En novembre 2006, deux lignes fixes et trois téléphones portables ont été mis à disposition.
+En janvier 2008, deux lignes fixes accès international ont été mis à disposition en plus des 3 téléphones portables reçus pendant l’escale d’Oran quelques jours auparavant.
+
+6.4. Transports locaux
+Ils sont nombreux et variés :
+Bus : 
+Toujours bondés et inutilisables pour celui qui ne connaît pas la ville.
+Taxis : 
+Ils sont de couleurs jaune, ils possèdent des compteurs. Les stations sont localisées aux  abords  des grands carrefours et des grands hôtels. Ils  peuvent  aussi s'arrêter en route s'ils sont hélés. Prise en charge : 5 dinars le jour et 7,5 dinars de nuit et le tarif est de 1,85 dinar au kilomètre. Le tarif minimum de course est de 7 dinars. De 2l heures à 5 heures, il est majoré de 50 %.
+ALLO TAXI : 58 99 99.
+Transport aérien :
+- Air Algérie (réservations), 4 chemin de Kouba, Alger : 58 95 03 et 05
+- Aéroport Houari Boumédienne : 50 70 00 ou 50 80 00
+Chemins de fer :
+La gare se trouve en face du quai d'Abbeville.
+- Alger gare : 64 73 80
+- Gare Agha - Alger : 63 65 25
+- Gare Hussein Dey - Alger : 77 13 61
+- Gare El Harrach - Alger : 76 50 19
+Taxis-bus :
+Ce sont des minibus jaunes et verts qui desservent la banlieue et en particulier l'aéroport de Dar El Beida.
+Location de voitures : 
+Elle est très onéreuse
+- Location auto :12, rue des Frères Achache - Bab el Oued : (02) 57 10 85.
+- Garage Auber : 4, rue Rabah Noël : (02) 66 11 9l. 
+
+7.RAVITAILLEMENT
+
+7.1. Combustible
+Pas  de  bouche  sur le quai. Le ravitaillement se fait  par  chaland  autopropulsé.  Le raccord utilisé est à brides plates à quatre  trous  (100  mm). Le débit maximum est de 250 m3/h. 
+Société : NAFTAL TEL : 00 213 21 50 95 53
+                             FAX : 00 213 61 56 04 44
+Bonne prestation, arrivée ponctuelle du livreur. Qualité du gazole excellente. Pas de problème de raccord (bride DN150 avec réduction fournie par la société).
+
+7.2. Eau
+Le service des eaux du port assure la mise sous pression d'une bouche  munie d'un raccord Guillemin de Æ70. Le débit est de 30 T/h. La pression est d'environ 2 bars. La  consommation totale d'eau potable a été évaluée par le bord qui a signé un contrat forfaitaire correspondant à la quantité qu'il avait estimée. Le  service  des eaux dispose  de deux barges de 100 T ayant un  débit de 60 T/h.
+L'eau  non potable doit être javellisée. La facture est payée par l'ambassade.
+La ville connaît des problèmes de pénurie d'eau en été.
+Adresse : office national des ports
+                   Port d'ALGER
+                   Exploitation commerciale
+                   Service des Eaux (tél : 63.76.23)
+
+Le « Guépratte » a été ravitaillé par camion citerne de 10 T (au vu de la faible quantité demandée 20 T).
+
+7.3. Electricité
+Pas d'alimentation utilisable par un bâtiment de guerre sur le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Fournisseur retenu : sarl marine Consult, 90 rue m. Didouche et 6 rue Med Bounab, alger (tel : 21 74 26 01, fax : 21 74 76 54)
+Le catalogue fournisseur est bien fourni. les denrées, de bonne qualité, sont vendues a un prix 'européen'. le shipchandler est sérieux, présent et disponible sur son portable.
+Avril 2006- escale du GEAOM : 
+Approvisionnement de 15 tonnes de vivres auprès de la société COMARPEX sous la responsabilité de l’agent maritime WALSHIP.  
+La qualité des produits est excellente, à des tarifs particulièrement compétitifs. L'approvisionnement en fruits et légumes sur Alger étant délicat, il fallu tous les efforts déployés par le shipchandler pour réunir les denrées nécessaires au bord (commande honorée à 75% environ).
+Attention toutefois : les délais de livraison sont démotivants (une journée entière au lieu de 2h pour la même quantité...). Refus du shipchandler du paiement des factures vivres et autres prestations fournies (lavage couchage…) en dinars, le paiement a été effectué en euros par la JEANNE D’ARC et laissé à la charge de l’ambassade par le GEORGES LEYGUES.
+Cette remarque est à prendre en considération lors de la demande de mise en place de devises par DCCM/ACTM pour éviter une mise en place trop importante.
+Par ailleurs, l'agent s'est révélé inutile. Si possible, il est préférable de travailler directement avec le shipchandler.
+Agent : Walship                     EMail:Walship@wanadoo.dz
+- Tel: +(213) 21449810 - M. Boucenna
+Ship chandler - Comarpex
+- E-Mail :comarpex@gmail.com
+- Tel : +(213) 78140511
+- M. Frid Mouncef
+Surcouf – octobre 2013 : le shipchandler proposé par la mission militaire de France était M. Imad Laloui. L'agent maritime a fait preuve d'une bonne disponibilité. La qualité générale des services est correcte
+7.5. Fournitures diverses
+Une benne est disponible sur le quai pour les détritus.
+le prix du ramassage des poubelles est proportionnel au nombre de
+sacs. 20 sacs correspondent a un m3. disponible et efficace.
+ - le pompage des eaux noires se fait par camion de 30 m3. le prix est proportionnel au temps de pompage.
+- toutes les fournitures diverses sont demandées au shipchandler qui se charge de contacter les différents prestataires de service.
+Jeanne d’Arc – avril 2006
+Eaux noires : Vidange par camion de 10m3, les 2ème et 4 ème jour. Déversement dans le trou d’homme de la cuve.
+
+8.REPARATIONS
+
+Chantier de réparations navales de l'Etat : chaudronnerie, mécanique, bobinage de moteurs électriques, soudures. Pas de réparation sur les installations frigorifiques.
+Deux bassins et un dock flottant (faible capacité, environ 1500 tonnes) sont disponibles dans la base navale d'ALGER.
+
+9.POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+L'eau de la ville est de bonne qualité mais il est conseillé de la chlorer de nouveau à bord.
+Certaines maladies sévissent à l'état endémique : tuberculose, R.A.A., typhoïde, mais ce sont les hépatites A et B les plus fréquentes.
+Les conseils traditionnels sur l'alimentation sont donc à renouveler avant l'arrivée en escale à ALGER.
+Eviter les restaurants à hygiène douteuse (une enquête récente à ALGER a montré que seule une minorité de restaurants offrait toutes les garanties sanitaires voulues). Les poissons et la viande de mouton sont généralement frais et de bonne qualité ; par contre il faut éviter de consommer des coquillages crus (hépatite A) et des pâtisseries au beurre et à la crème (chaîne du froid non respectée, matières premières avariées).
+A Alger, les M.S.T. n'ont pas une grande diffusion. La population de prostituées et de toxicomanes est sûrement très restreinte. Le SIDA est un problème récent pour l'Algérie (une trentaine de cas de SIDA déclarés et 150 séropositifs environ sur les dernières publications épidémiologiques locales).
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Médecins :
+Deux médecins français V.S.N. assurent une astreinte médicale 24 heures sur 24. Pour les contacter, il faut téléphoner au Consulat général de France - ( : 74.15.40 (vérifier les numéros de téléphone car ils changent souvent), ou bien à l'Ambassade de France (( : 60.44.88).
+Ambulances :
+Le Consulat dispose normalement d'une ambulance. En cas d'urgence et pour disposer d'une ambulance dans le port d'ALGER, il faut contacter l'officier de liaison algérien le jour ou bien l'officier de permanence de la Base Navale d'ALGER la nuit (: 62.02.93 poste 34.51).
+Pharmacie :
+Les pharmacies sont approvisionnées selon les marchés d'état du médicament et des ruptures de stock sont possibles. 70 % environ des produits viennent de France, le restant est fabriqué en Algérie ou provient d'autres pays. Il n'y a pas pour le moment d'équivalent local du dictionnaire "VIDAL" et il faut mentionner sur les ordonnances plusieurs produits par classe thérapeutique que le pharmacien servira en fonction de son stock.
+La Marine algérienne dispose une ambulance avec un médecin urgentiste algérien au bout du quai, disponible H24 et double d’une autre ambulance lors de rencontres sportives. Un camion de pompiers est également à la disposition du bateau en escale, au bout du quai. Un dentiste algérien peut être mis à disposition. Les militaires travaillent avec l’Hôpital militaire central d’Alger (à 25min de route), c’est donc l’hôpital à privilégier. L’Hôpital Mustapha Bacha est le CHU de référence, à 5min du port (place du 1er Mai) et dispose d’un plateau technique complet (neurochirurgie…)
+
+9.4. Hôpitaux et formalités d'admission
+En cas de nécessité d'hospitalisation à ALGER, la solution la plus intéressante pour les marins en escale est l'hôpital militaire AIN NADJA à KOUBA, inauguré en juin 1987. La grande majorité des médecins y est de formation française et l'équipement est satisfaisant. Les spécialités urgences, réanimation, orthopédie sont de bonne qualité.
+Les C.T.S. d'Alger et des principales grandes villes d'Algérie offrent à priori les mêmes garanties de bonne qualité des produits sanguins qu'en France. Les tests de dépistage sont normalement effectués.
+Pour les autres hôpitaux ou cliniques, il vaut mieux se renseigner auprès du médecin d'astreinte du Consulat général de France.
+Un autre médecin français est en poste à ALGER, il fait partie du personnel diplomatique de l'Ambassade et s'occupe de coordination médicale entre l'Algérie et la France (mission de formation, d'enseignement).
+L'Institut Pasteur d'ALGER assure les vaccinations contre la rage dont le principal vecteur en Algérie est le chien et qui a entraîné 10 morts infantiles l'an dernier. Le virus aurait même été isolé sur une chauve-souris.
+
+9.5. Drogue
+Du fait de la présence policière constante dans la rue et de la religion islamique, la drogue est sûrement un problème marginal à ALGER. Les propositions de vente de drogues dans la ville sont très rares.
+
+10.DISTRACTIONS
+
+10.1. Sport
+Selon la situation sécuritaire, les permissionnaires ne sont pas autorisés, la course à pied peut-être possible sur les quais, elle fût interdite lors de l'escale de l'aviso Commandant Birot en janvier 2008. Un match de football est régulièrement organisé lors des escales de bâtiments français, il oppose l'équipe du bord a une équipe de la marine algérienne d'excellent niveau. Sinon, le village de l'ambassade permet de pratiquer la course à pied, le tennis, la natation (en été), la pétanque... Les bâtiments français en escale y sont régulièrement accueillis, sorties appréciées par les bords, surtout lors des escales sans permissionnaires.
+L’ambassade possède une équipe de rugby, cette activité peut être proposée lors des prochaines escales.
+En 2009, un match de football a été organisé au profit du Guépratte, l’équipe algérienne est de très bon niveau. Idem avec l’Aconit en 2017.
+
+10.2. Clubs officiers - Foyers du marin
+Le cercle des officiers algériens n'est pas ouvert aux officiers étrangers.
+
+10.3. Excursions
+La Marine algérienne a mis à la disposition du bord deux cars de 45 places pour visiter le centre d'ALGER (Mémorial du Martyr, centre RYADH EL FETH, Palais du peuple) et visite du site de TIPAZA. Ces excursions étaient commentée par un guide.( déc 89)
+Excursions au musé de l’armée et au Bastion 23 sous escorte policière.
+Repas offert par l’attaché de défense.
+Visite de l’école navale.(2000)
+Visite de la ville :
+* Quartier du port :
+- Mosquée de la Pêcherie.
+- Grande Mosquée.
+- Mosquée Ali Bitchnine.
+- Port de pêche.
+* La Casbah :
+- Mosquée de Katchaoua.
+- Dar Aziza Bent el Bey.
+- Dar Mustapha Pacha.
+- Hammam Sidna.
+- Musée des Arts et Traditions populaires.
+- Marché Chaat.
+- Cimetière des princesses.
+- Fort de la Casbah.
+- Mosquée Sidi Ramdan.
+- Mosquée Sidi Abderphamane.
+* Le centre :
+- Rue Ben M'Hidi Larbi.
+- Grande Poste.
+* Quartier de Mustapha :
+- Ville et musée du Bardo.
+- Musée National des antiquités classiques et musulmanes.
+- Palais du peuple.
+* Quartier de Sidi M'Hamed et du Hama :
+- Musée National des Beaux Arts.
+- Musée National de la Nature.
+- Mémorial du Martyr.
+- Musée du Djihad et musée de la guerre.
+- Centre commercial de Riadh el Feth.
+* Reste d'ALGER :
+- Bab el Oued.
+- Notre Dame d'Afrique.
+* Environs d'ALGER :
+- Tombeau royal maurétanien : 60 km à l'ouest d'ALGER.
+- Tipaza : 80 km à l'ouest d'ALGER.
+                   Les plus belles ruines romaines du Maghreb.
+*Grands musées :
+- Musée du Bardo : préhistoire et ethnolographie.
+- Musée National des antiquités classiques et musulmanes.
+- Musée des arts et traditions populaires.
+- Musée  du Djihad (sous le sanctuaire des martyrs, grande flamme de béton qui domine la ville).
+En l'absence de permissionnaires, c'est la mission militaire qui organise toutes les excursions (notre dame d'Afrique, Tipaza,...).
+
+Aconit – 2017 : Permissionnaires interdits par les autorités algériennes. Plusieurs excursions organisées par leurs soins (ND d’Afrique, Tipaza, musée). Elles étaient étroitement encadrées par les forces de sécurité.
+
+10.4. Spectacles
+NEANT
+
+10.5. Hôtels Restaurants
+NEANT
+
+10.6. Cérémonies et fêtes locales
+Principales manifestations :
+Les  dates  du  calendrier  musulman se  décalent  d'une dizaine de jours supplémentaires  chaque année par rapport au calendrier grégorien et le ler Moharem,  jours  de l'an hégirien de l'année 1401 est tombé  le  9  novembre 1980.
+Par ailleurs, le jeûne du Ramadan est très scrupuleusement respecté en Algérie.  L'activité du pays est fortement ralentie pendant la journée ; en revanche, les soirées et les nuits peuvent être animées et bruyantes.
+Calendrier, fêtes, et réjouissances :
+Le tableau ci-après donne le nom des mois et la date des fêtes principales :
+1er mois                    : Moharem, le lO, Achoura
+2ème mois               : Safou
+3ème mois               : Rebia El Oues, le 12, Mouloud
+4ème mois               : Rebia El Tani
+5ème mois               : Djoumed Tel Oued
+6ème mois               : Djoumed El Tani
+7ème mois               : Châbane, le 30, Chabana, veille de jeûne annuel
+9ème mois               : Ramadhân, mois du jeûne annuel
+l0ème mois              : Chawâhm : le ler, Aîd Es Seghir
+l1ème mois              : Doul Kada
+l2ème mois              : Doul Hidja, le 10, Aïd El Kébir.
+L'Achoura :
+jour  des morts et du recueillement. L'après-midi les enfants reçoivent des jouets et des cadeaux. On évoque, au cours de la soirée, l'âme des ancêtres dans la joie.
+Le Mouloud :
+c'est la commémoration de l'anniversaire de la naissance de Mohamed.
+Le Ramadan :
+période de jeûne diurne. On repeint à la chaux maisons et mosquées. L'animation succède à l'abstinence à la tombée de la nuit.
+L'Aïd es Seghir :
+(ou  Aîd  el Fitr) marque la fin du ramadan avec découverte de  la nouvelle lune.
+L'Aïd El Kébir :
+(ou  Aîd El Adha) a lieu quarante jours après l'Aïd es Seghir. On immole un mouton ce jour-là selon un rituel (orienté vers la Kaaba). Un grand  méchoui est ensuite préparé et le partage se fait avec les plus démunis.
+Le vendredi est le jour de congé hebdomadaire.
+Le week-end commence le mercredi soir.
+En dehors de ces fêtes religieuses fériées, un certain nombre de festivités sont organisées à travers le pays. Se renseigner auprès de l'Office National Algérien du Tourisme (ONAT) 25, 27 rue Khélifa Boukhalfa 61 80 82.
+Fêtes légales (fériées) :
+ler janvier                      : nouvel an du calendrier chrétien.
+ler mai                            : fête des travailleurs.
+19 juin                            : anniversaire du 19 juin 1965.
+5 juillet                          : fête de l'indépendance.
+1er novembre                  : anniversaire de la révolution.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+11.CULTES – CIMETIERES
+
+a) Lieux de cultes Horaires
+Tous les cultes sont représentés :
+* Cathédrale du Sacré-Coeur : messe le dimanche à 19 heures.
+               Les autres jours à 18 heures.
+* Notre Dame d'Afrique : messe tous les jours à 18 heures.
+Mgr Tessier, archevêque d'Alger, est dispose a se déplacer
+pour célébrer le culte catholique a bord des bâtiments.
+b) Cimetières français
+* Cimetière de Bologhine (ex. Saint-Eugène) : cimetière européen avec carré militaire et monuments aux marins péris en mer.
+* Cimetière El Mouridia (ex. Le Golfe).
+
+ 
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes – Plans - Photos
+ (Moyens portuaires – postes d’amarrage – amers)
+
+Annexe – III –
+
+Fiches de manœuvres
+
+Les bâtiments accostent au poste 09 sans grande difficulté, car les changements de route sont assez faibles. Par mauvais temps (fort vent de NE), la dérive due au vent peut être assez importante lors de la route au 304 pour passer entre les deux musoirs de la passe Nord. Se méfier des grues du poste 09 pour les bâtiments présentant des débordements aériens (les bidons BB36) passent à environ 1.5m des grues).
+A l’appareillage du poste 09 deux manœuvres sont préconisées :
+- envoyer le cul du bâtiment vers la darse de l’amirauté, puis partir directement vers les passes.
+- envoyer le cul du bâtiment dans le sud pour s’éviter vers la droite en différenciant en direction des passes.
+Pour une frégate comme le Montcalm, la première manœuvre est difficile à effectuer sans l’aide de remorqueurs. La deuxième est réalisable seul par temps calme.
+
+Annexe – III – IV
+Tonnerre
+
+Annexe – III – VII
+Cdt Bouan
+
+Annexe – III – XVII
+Jeanne d’arc
+
+### SOURCE: Fiche de manoeuvre TNR juin 08 .doc
+ALGER ( Algérie)
+
+BPC TONNERRE
+Escale du:	lundi 09/06/08  à 17h30A  au mardi 10/06/08 à 12h00A
+
+Fêtes jour fériés, commémoration:Foire d’Alger
+
+Fuseau horaire: Alfa (Z+1)
+
+ACCOSTAGE : Lundi 09 06 2008 – 17h30 A	
+
+Situation du bâtiment:
+Amarrage: Accostage TD à quai poste 9 du môle El Djezaïr.
+Propulsion: 2 Pods + propulseur Av sur  2DA;
+Remorqueurs: 3 non utilisés
+Environnement 
+L’accostage prévu le matin 09 heures est repoussé (vent établi de 35 nds) jusqu’à ce que le vent tombe à 15 nds. On accoste à 17h30 au môle 9 où le vent est de 5 nds.
+– No Go 15  nds
+Marées :	0.13 m de marnage pour un coef de 68
+Courants :	Très faible portant au sud.  
+Idée de manœuvre	
+Se présenter au 305 sur la cathédrale, réglé av 060 trs pour stopper et battre en AR 080 quand la passerelle est dans le travers des musoirs de la passe nord. On est stoppé devant la darse 1. On passe en T-bone avec le Pod bâbord orienté 90 gauche pour se mettre cap au nord. On cule plein sud avec le Pod Tb réglé AR 60 trs puis 30 trs jusqu’à avoir l’alignement du poste 7 (môle EL Djefna) par le travers de la passerelle. On prend 90° sur la droite avec le Pod bd réglé gauche 060 trs pour venir chercher l’alignement du poste 9.On cule avec le Pod Td et on se colle avec le Pod Bd et propulseur.
+Réalisation
+Manoeuvre conforme, présentation un peu plus sud dans la darse.
+
+RETEX intéressants: Le vent d’est tombe très vite et on observe entre 5 et 10 nds de moins dans le port
+
+Observations du commandant
+
+APPAREILLAGE : Lundi 1 mai 2006 – 09h00
+
+Situation du bâtiment:
+Amarrage: TD à quai poste 9 du môle El Djezaïr
+Propulsion: 2 Pods + propulseur Av sur  2DA
+Remorqueurs: 1 non utilisé
+Environnement 
+Vent: SE 5 /10  nds 	observé: variable  3 nds
+Marées :	0.13 m de marnage pour un coef de 68
+Courants :	nul
+Idée de manœuvre	
+Passer en T-bone avec le Pod bâbord 90° gauche, propulseur en fonction. S’écarter en avançant suffisamment sans remorqueur en faisant tête sur le musoir nord (Pod tribord dans l’axe réglé avant 30).
+Se mettre dans l’axe de la sortie au 125 (Pod Bâbord 060 gauche) Culer pour laisser 300m par rapport  à la passe. Les deux Pods dans l’axe en « fast Ramp » régler les deux machines AV100 pour sortir des passes
+Réalisation
+Conforme à l’idée de manœuvre le vent quasiment nul à permis au bateau de passer de 0 à 6 nds sur 150m
+
+Observations du commandan
+
+t
+
+### SOURCE: Fiche de manoeuvre BOU nov.06.doc
+Annexe – IV –
+
+Fiches de manœuvres
+
+Les bâtiments accostent au poste 09 sans grande difficulté, car les changements de route sont assez faibles. Par mauvais temps (fort vent de NE), la dérive due au vent peut être assez importante lors de la route au 304 pour passer entre les deux musoirs de la passe nord. Se méfier des grues du poste 09 pour les bâtiments présentant des débordements aériens (les bidons BB36) passent à environ 1.5m des grues).
+A l’appareillage du poste 09 deux manœuvres sont préconisées :
+- envoyer le cul du bâtiment vers la darse de l’amirauté, puis partir directement vers les passes.
+- envoyer le cul du bâtiment dans le sud pour s’éviter vers la droite en différenciant en direction des passes.
+Pour une frégate comme le Montcalm, la première manœuvre est difficile à effectuer sans l’aide de remorqueurs. La deuxième est réalisable seul par temps calme.
+
+Novembre 2006 : commandant Bouan 
+
+
+
+Amarrage Poste 9
+
+
+
+Trace de l’approche en vert, on peut voir le décalage SENIN
+ 
+
+### SOURCE: Fiche manoeuvre JDA mai 06.doc
+ALGER
+Algérie
+Escale du:	mercredi 26/04/06 au lundi 01/05/06
+
+Fêtes jour fériés, commémoration:	néant
+
+Fuseau horaire: Alfa (Z+1)
+
+ACCOSTAGE : Mercredi 26 avril 2006 – 09h00
+
+Situation du bâtiment:
+Amarrage: Darse n° 2, Bd au poste 9 - Axe  (sonde 11 m)
+Propulsion: 2 chaudières sous les feux
+Remorqueurs: 2
+Environnement 
+Vent : NE 15 nd		observé: 12 nd			– No Go 20 nd
+Marées :	néant
+Courants :	nul
+Idée de manœuvre		(COMOPS)
+Se présenter au 304 sur la cathédrale pour passer au nord de l'épave qui se trouve dans le chenalage.
+Prendre les deux remorqueurs en fléchard si possible avant de franchir les passes sans réduire (AV1 jusqu'aux passes puis STP) ou dans la darse en restant volontairement nord. Conserver l'axe au 304 jusqu'à ce que l'arrière soit clair puis venir rondement vers le quai pour rejoindre, avec la dérive l'axe au 260 (conserver 3 nd – Td AV0). Casser l'erre et venir chercher l'axe du quai (Td AR1 AD 30° puis 2x AR0/1). Les remorqueurs contre la dérive due au vent. Si vent sup à 20 nd, différer la manœuvre en concertation avec le pilote.
+Venir se présenter bien parallèle au quai car des grues sont près du bord et peuvent constituées des obstacles aériens.
+AV: garde puis traversier – AR: traversier puis garde
+Réalisation
+Manoeuvre conforme, présentation un peu plus nord dans la darse.
+Remorqueurs travaillent en douceur et avec précision. Très bon contrôle des moyens par le pilote qui coopère volontiers pour faire "l'accostage di l'amiral".
+
+REX intéressants:
+
+Observations du commandant
+
+
+
+
+
+ALGER
+Algérie
+Escale du:	mercredi 26/04/06 au lundi 01/05/06
+
+Fêtes jour fériés, commémoration:	néant
+
+Fuseau horaire: Alfa (Z+1)
+
+APPAREILLAGE : Lundi 1 mai 2006 – 09h00
+
+Situation du bâtiment:
+Amarrage: Darse n° 2, Bd au poste 9 - Axe  (sonde 11 m)
+Propulsion: 2 chaudières sous les feux
+Remorqueurs: 2 classiques (1 civil – 1 militaire)
+Environnement 
+Vent : S 3nd		observé: S 5nd
+Marées :	néant
+Courants :	nul
+Idée de manœuvre		(COMOPS)
+Alignement du bt sur l'axe de sortie avec les moyens. Bd AR0 puis 2xAR0 pour aider l'arrière à remonter dans le vent. Attention à bien contrôler l'erre en arrière.
+Prendre de l'erre 2 x AV1 et larguer les moyens après les passes.
+AV: garde en dernier – AR: traversier en dernier
+Réalisation
+Manœuvre conforme, il eût été préférable d'avoir un voith à l'arrière (plus puissant).
+Remorqueurs travaillent en douceur et avec précision. Le remorqueur militaire manœuvre moins bien (manque d'expérience ?)
+
+REX intéressants:
+
+Observations du commandant
+
+
+
+
+
+### SOURCE: AMERS (NXPowerLite).ppt
+Monument de l’indépendance
+Feux d’extrémité de la grande jetée
+Tour de la pointe de l’amirauté
+Cardinale est « M’Tahen » 
+29/01/2008
+29/01/2008
+29/01/2008
+29/01/2008
+Mât radio à l’ouest d’Alger 
+Notre Dame d’Afrique
+Grand théâtre d’Alger
+Passe Nord 
+29/01/2008
+29/01/2008
+29/01/2008
+29/01/2008
+ND d’Afrique
+Dôme à côté du port de pêche
+Dôme de la cathédrale
+Musoir sud de la passe nord
+Musoir nord de la passe nord
+29/01/2008
+29/01/2008
+
+### SOURCE: POSTE D AMARRAGE (NXPowerLite).ppt
+Poste 7
+29/01/2008
+Poste 8
+29/01/2008
+Poste 9
+29/01/2008
+Poste 9
+29/01/2008
+Poste 9
+29/01/2008
+Poste 9
+Poste 9
+29/01/2008
+29/01/2008
+AFFECTATION DES QUAIS
+
+### SOURCE: MOYENS PORTUAIRES (NXPowerLite).ppt
+Remorqueur
+29/01/2008
+Remorqueur
+29/01/2008
+Pilotine
+29/01/2008

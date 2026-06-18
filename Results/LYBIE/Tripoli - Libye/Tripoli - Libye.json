@@ -1,0 +1,189 @@
+{
+  "port": {
+    "nom": "Tripoli - Libye",
+    "pays": "Libye",
+    "zone": "MEDOR",
+    "lat": 32.9,
+    "lon": 13.1833
+  },
+  "quais": [
+    {
+      "nom": "Môle Karamanli",
+      "axe": "339°",
+      "type": "plein",
+      "longueur": "457",
+      "hauteur": "8.4 m",
+      "bollards": "Bollards et bittards régulièrement espacés",
+      "defenses": "Pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle 3, postes 18 et 19",
+      "axe": "040°/220°",
+      "type": "plein",
+      "longueur": "210",
+      "hauteur": "",
+      "bollards": "13 bollards espacés de 15m",
+      "defenses": "Très bien défendus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai sud",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "8 m",
+      "bollards": "",
+      "defenses": "Pneus disposés très régulièrement",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/activites-portuaire-tripoli-voitures-debarquement.jpeg",
+    "photos/bateau-pilote-skyline-port-tripoli.jpeg",
+    "photos/bateau-quai-port-tripoli-libye.jpeg",
+    "photos/bateau-skyline-port-tripoli-libye.jpeg",
+    "photos/bateaux-commerciaux-quai-port-tripoli.jpeg",
+    "photos/bateaux-travaux-port-tripoli-libye.jpeg",
+    "photos/batiments-portuaires-et-cargo-tripoli.jpeg",
+    "photos/batiments-portuaires-jetee-tripoli-libye.jpeg",
+    "photos/bouees-amarrage-quai-tripoli-libye.jpeg",
+    "photos/camions-citernes-port-tripoli-libye.jpeg",
+    "photos/chantier-naval-bateau-tripoli-port.jpeg",
+    "photos/chantier-naval-port-tripoli-libye.jpeg",
+    "photos/controle-routier-quai-port-tripoli.jpeg",
+    "photos/ilot-rocheux-entree-port-tripoli.jpeg",
+    "photos/installations-portuaires-tripoli-libye-vue-large.jpeg",
+    "photos/installations-portuaires-tripoli-vue-large.jpeg",
+    "photos/panorama-port-industriel-tripoli-libye.jpeg",
+    "photos/pilote-maritime-rapide-tripoli-libye.jpeg",
+    "photos/plan-hydrographique-port-tripoli.jpeg",
+    "photos/plan-nautical-port-tripoli-libye.jpeg",
+    "photos/ravitaillement-bateau-camion-port-tripoli.jpeg",
+    "photos/remorqueurs-types-port-tripoli-libye.jpeg",
+    "photos/robinet-incendie-sol-port-tripoli.jpeg",
+    "photos/securite-quai-port-tripoli-libye.jpeg",
+    "photos/tripoli-port-brume-horizon-maritime.jpeg",
+    "photos/vue-aerienne-port-tripoli-libye-2.jpeg",
+    "photos/vue-aerienne-port-tripoli-libye.jpeg",
+    "photos/vue-cotiere-ville-port-tripoli.jpeg",
+    "photos/vue-generale-port-tripoli-libye.jpeg",
+    "photos/vue-lointaine-port-tripoli-libye-2.jpeg",
+    "photos/vue-lointaine-port-tripoli-libye.jpeg",
+    "photos/vue-mer-depuis-navire-tripoli-port.jpeg",
+    "photos/vue-port-breakwater-tripoli-skyline.jpeg",
+    "photos/vue-urbaine-port-tripoli-libye-2.jpeg",
+    "photos/vue-urbaine-port-tripoli-libye-3.jpeg",
+    "photos/vue-urbaine-port-tripoli-libye-4.jpeg",
+    "photos/vue-urbaine-port-tripoli-libye.jpeg",
+    "photos/vues-maritimes-port-tripoli-libye.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "32.9000, 13.1833",
+    "port_apercu": "Tripoli est situé en Libye, sur la côte méditerranéenne. Le port est divisé en deux parties : le port extérieur (outer harbour) et le port intérieur (inner harbour). Le climat est méditerranéen, avec des étés chauds et secs et des hivers doux et humides. Le port est bien protégé des vents dominants.",
+    "att_carac": "L'atterrissage se fait sur des amers remarquables comme le phare, le château d’eau et la tour radar. Les jetées du port extérieur sont franchies en utilisant la tour radar et la station de pilotage comme amers. Le port est bien protégé mais nécessite une attention particulière aux hauts-fonds et aux courants.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Appel de la capitainerie"
+      ],
+      [
+        "11",
+        "VHF",
+        "Dégagement après appel"
+      ],
+      [
+        "10",
+        "VHF",
+        "Chenal des pilotes"
+      ],
+      [
+        "8",
+        "VHF",
+        "Chenal des pilotes (spare)"
+      ]
+    ],
+    "ep_salut": "Aucun salut n’a été effectué, mais un pavillon de courtoisie libyen est arboré pendant le transit et l’escale.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Les pilotes sont très directifs et peu coopératifs. Ils ont l’habitude de voir les navires de commerce manœuvrer seuls. Les pilotes sont susceptibles et n’acceptent pas d’autres idées de manœuvre que les leurs.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Les remorqueurs sont habitués à travailler avec des bâtiments de commerce et n’interviennent qu’en fin de manœuvre. Le vendredi, jour férié en Libye, il est difficile d’obtenir des moyens.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76",
+    "rav_comb_obs": "Ravitaillement par camion citerne.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L’eau est embarquée par camion citerne.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Clinique Medilink International: +21 483 72 92 ou 091 21 03 302. Dr Françoise Monfort: 092 518 70 98.",
+    "med_hopitaux": "Medilink International Clinic: +21 483 72 92 ou 091 21 03 302; Clinique Al Afia: +21 22 33 051 à 054; Libyan Swiss Diagnostic Clinic (LSDC): +21 361 9693; Dental Clinic (LADIC): +21 478 1938",
+    "telephones": [
+      [
+        "Ambassade de France",
+        "+281 21 4778267 / 4773807 / 4774891 / 4774892",
+        ""
+      ],
+      [
+        "Mission militaire",
+        "Central puis poste 23 ou 24",
+        "LCL Vrignaud ou MP Ajlani"
+      ],
+      [
+        "Europe Assistance",
+        "(21) 48 33 625 ou 092 506 04 32",
+        ""
+      ],
+      [
+        "Pompiers",
+        "444 81 11 à 15",
+        ""
+      ],
+      [
+        "Police",
+        "192",
+        ""
+      ],
+      [
+        "Ambulance",
+        "191 ou (021) 46.25.536/7/8",
+        ""
+      ]
+    ],
+    "cp_autorites": "Secrétariat général des comités de la Chabbya de Tripoli (gouvernorat), Base navale de Tripoli.",
+    "cp_circulation": "Circulation libre. Un bus est mis à disposition pour les permissionnaires. Tenue civile obligatoire à terre.",
+    "cp_locales": "Interdiction de photographier des infrastructures militaires et civiles. Critiques interdites contre le régime et l'islam. Badge d’accès obligatoire pour tout l’équipage.",
+    "cp_incendie": "Pas de service particulier.",
+    "cp_douane": "Bâtiment des douanes situé au bout du quai Ash-Shaab. Pas de contrôle systématique à l'entrée du port.",
+    "cp_autorisations": "Plongée sous coque possible avec des plongeurs libyens, mais niveau d’entraînement faible.",
+    "cultes_lieux": "Messes à Tripoli (catholic Church - Kalid Ibn Al Walid Street): Vendredi: 10h00 et 16h00, Samedi: 18h00 en français, Dimanche: 10h00, 12h00 et 18h00 (en italien ou en anglais).",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Môle Karamanli: 8.4)"
+      }
+    ]
+  }
+}

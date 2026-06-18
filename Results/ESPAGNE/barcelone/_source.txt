@@ -1,0 +1,1258 @@
+### SOURCE: Barcelone.doc
+
+Guide particulier du port de BARCELONE
+(Espagne)
+
+Date de création  : 1998                                                 
+
+Dernière correction :                                     
+Juin 2019
+
+Derniers bâtiments ayant fait escale dans ce port :  
+FORBIN					Septembre 2015   C.R. Escale
+DIXMUDE					Décembre 2015    C.R. Escale
+LANGUEDOC					Décembre 2017
+MISTRAL					Juin 2019
+ACHERON					Juillet 2021
+ORION					Septembre 2021
+
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de PHA
+
+4. CONSIGNES DU PORT 
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Incendie.
+4.4. – Douane – Police.
+4.5. – Autorisations diverses. 
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. POSSIBILITES MEDICALES 
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+09. DISTRACTIONS 
+–  Sites internet pour : le Sport, Clubs officiers – Foyers du Marin,  Excursions, Spectacles.
+Hôtels – Restaurants.
+ – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES 
+Cimetières français
+
+APERÇU GENERAL
+Généralités historiques et géographiques
+Situation géographique de la ville
+Elle est située sur la côte méditerranéenne à 70 km à l'Est de Tarragone et à 140 km au Nord de Majorque. La ville est délimitée par le delta du Llobregat et la colline de Montjuich, Sud-Ouest. Les monts Tibidabo marquent la limite Nord.
+Elle est constituée de trois ensembles de caractères très différents :
+- La vieille ville ou quartier gothique en forme de trapèze est située en bordure du port. On y retrouve les principaux monuments (cathédrale, maison de l'Archidiacre, palais de la députation, église Sainte-Marie de la Mer...). Ce quartier est traversé par de grandes artères appelées Ramblas qui sont les principaux lieux de vie nocturne de la ville.
+- La ville récente appelée Ensanche, construite au XIXème siècle sur un plan quadrangulaire; elle ceinture la vieille ville jusqu'aux flancs des monts Tibidabo, quartier résidentiel.
+- La troisième partie est constituée d'anciennes localités rattachées à la ville de Barcelone.
+Historique : 
+Barcelone est la capitale de la généralité de catalogne, province autonome et également le siège de l’archevéché suffrageant de Tarragone. Ancienne colonie phocéenne, occupée successivement par les Carthaginois (vers 218 av. J.C.) par les Romains qui en firent une ville florissante. Elle devint au Vème siècle, capitale d'un roi Goth, puis connut l'invasion islamique (712). Indépendante à partir de l'an 874, elle fut remise à l'Aragon au XIIème siècle. Le XIIIème siècle et le XIVème siècle marquent la deuxième période de prospérité de la ville qui devient une des premières places bancaires et commerciales de l'Europe du Sud.
+La découverte de l'Amérique lui coûte sa prospérité et la ville s'endort dans une médiocrité jusqu'au XIXème siècle. Cette renaissance est consacrée par le succès de l'exposition universelle de 1888 et confirmée par celle de 1929. Son histoire récente est bien sûr marquée par la guerre civile, un soulèvement militaire est réprimé en juillet 1936; violemment bombardée par l'aviation italienne en 1938, elle ne fut conquise par les troupes franquistes qu’en 1939.
+
+                      
+ ATTERRISSAGE
+
+	
+
+- Les travaux de comblement dans la partie coudée de la digue Del Este sont toujours en cours.
+
+2.1. Caractéristiques particulières
+De jour pour le navigateur venant de l’Est, les nombreux amers portés sur la carte 7663 depuis le cap San Sébastien sont difficilement identifiables.
+Il faut pour un bon suivi de la navigation optique transiter à moins de trois nautiques de la cote. Cependant le pylône TV (519 mètres) implanté sur le mont Tibidabo (dominant la ville) s’aperçoit à plus de 30 nautiques. Le château de Monjuich et les trois cheminées (situées à l’embouchure du Rio Besos – trois nautiques au NNE de Barcelone) offrent également de jour de bons amers à plus de 20 nautiques du port.
+Les deux tours du village olympique constituent d’excellents amers, elles ne sont portées que sur la carte7046.
+Il est difficile d’apercevoir le musoir de la digue Del Este. Par contre les quatre gros réservoirs blancs à 0,75 Nautiques au NE de l’embouchure du Rio Llobregat constituent un excellent amer pour une approche sûre. De nuit cap à l’ouest, les feux du cap San Sébastien, de la pointe Del Molino, du cap De Tossa, de Callela puis les deux principaux feux du port ( Monjuich et Llobregat) sont de précieux amers en raison de leur grande-portée.
+La pointe De Tordera apparaît comme le dernier écho radar fiable, la ligne de cote devenant ensuite trop uniforme. La bouée sierra (Racon) apparaît sur l’image radar à environ 10 Nautiques.
+Un dispositif de séparation de trafic obligatoire permet l’accès au port. Son entrée sud est délimitée par la marque d’eaux saines (bouée Racon sierra). Large d’environ 900 mètres, il faut laisser cette bouée sur bâbord pour emprunter le rail montant axé au 347°. Ses limites sont à l’Est, la zone de mouillage Sud et à l’Ouest, la zone de navigation interdite.
+Pour accéder à la partie Nord du port de Barcelone, il faut avoir l’autorisation de Barcelona pilot avant de se présenter vers la bouée N (Racon N) et la passe nord et prendre le pilote à 1 nq des passes.
+Les deux tours du téléphérique Torre San Sebastian et Torre San Jame constituent deux excellents amers visibles de loin, même par temps de brume.
+
+L'atterrissage se fait sur les amers remarquables suivants :
+- La Racon N (41°20’053N – 002°12'008 E)
+
+- El Tribidabo  (φ :41°25’3 N – G : 002°06’8 E )
+
+- Le feu de Montjuich (φ : 41°21'600 N – G : 002°09’900E )
+
+- L’entrée des passes : (coin gauche : φ : 41°21’4 N- G : 002°11’0 E)
+                              (coin droit : φ : 41°21’4 N- G : 002°11’1 E)
+
+- Le feu bâbord (φ : 41°22'911 N – G : 002°10'979 E )
+
+- Le téléphérique (φ : 41°22'326 N – G : 002°10'803 E ) 
+et le World Trade Center (φ : 41°22'289 N – G : 002°10'898 E )
+
+- L’hôtel W (φ : 41°22’1 N – G :002°11’4 E )
+
+- Le feu rouge du quai du môle WTC Este (φ : 41°22'296 N – G : 002°10'977 E )
+
+Le feu bâbord (φ : 41°22'224 N – G : 002°10'921 E ) 
+et tribord (φ : 41°22'239 N – G : 002°11'068 E ) de la jetée du port de plaisance 
+
+- Le bureau Marine de Barcelone (φ : 41°22'544 N – G : 002°10'606 E )
+
+- La statue de Christophe Colomb (φ : 41°22'552 N – G : 002°10'669 E )
+
+  
+
+-  l’entrée des passes 
+
+Juillet 2021 – Acheron : L’atterrissage s’effectue facilement à 10 Nq sur le château de Montjuic. Ainsi qu’au radar. Les amers sont identifiables et reconnaissables de loin. Lors du chenalage, peu de trafic a été observé avant et après le DST. Une embarcation de type semi rigide de la GUARDIA CIVIL nous a escorté à partir de 5 Nq jusqu’à l’entrée du port. Les NAVRES s’effectuent sans problème sur des relèvements constants bien définis.
+
+   
+
+
+Septembre 2021 – Orion : Atterrissage aisé à 13Nq des côtes en arrivant par le NE grâce aux 3 cheminées de Sant Adria de Besos et au radar. Nombreux plaisanciers au Nord du chenal d’entrée.  Escorte par une vedette de la GUARDIA CIVIL qui fait écarter les plaisanciers de la route.
+
+2.2. Veille radio
+- 02H00 avant l’arrivée, prendre contact sur VHF 16 puis dégagement sur VHF 10 avec le port (station civile abritant également le MRCC) pour confirmer l’HPA à la bouée sierra ou november (02H30 avant l’accostage).
+Indicatif de la station : BARCELONA TRAFIC
+BARCELONA TRAFIC fait prendre contact avec la station de pilotage qui demande à garder la veille sur VHF 14.
+Indicatif de la station de pilotage : BARCELONA PILOT ou BARCELONA PRACTICOS. 
+30 min et 2 Nq avant l’arrivée à la même bouée reprendre contact avec la station de pilotage, seule habilitée à donner l’autorisation d’embouquer le chenal.
+Décembre 2017 – Languedoc :
+Contact avec « Barcelona Traffic » en entrant dans les TTW sur VHF 10, nous demandant de contacter sur VHF 14 « Barcelona Pilot ». Trois rolex ont été demandés par « Barcelona Pilot » ce qui a conduit à un accostage 1h plus tard que prévu initialement.
+Juin 2019 – Mistral :
+Appel sur VHF canal 10 avant la bouée « Sierra » (marque d’eau saine) et VHF canal 14 au nord de cette dernière.
+Juillet 2021 – Acheron : 
+Bon contact sur VHF 10 avec « Barcelona Port control » 2 heures avant l’entrée dans le DST puis contact avec « Barcelona Pilot » sur VHF 14. Un rolex de 30 min a été demandé par « Barcelona Pilot » lors de l’accostage ainsi qu’un rolex de 1 heure lors de l’appareillage.
+Septembre 2021 – Orion : Bon contact sur VHF 10 avec « Barcelona Traffic » 2 heures avant l’entrée dans le DST puis avec « Barcelona Port Control », sur le même canal, 1 heure avant l’entrée dans le DST. 
+ 
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+La batterie de salut est située au fort de Montjuich, elle répond coup pour coup au salut.
+L’accord pour le salut à la terre est pris par l’intermédiaire du consul général avec le commandant du secteur naval de Barcelone.
+Salut aux bâtiments :
+Présence assez fréquente de bâtiments de guerre USN et italiens.
+Couleurs :
+08H00 et coucher du soleil (même après 20h00). En l'absence de bâtiments de guerre espagnols, la cérémonie peut être exécutée à 20h00.
+
+3.2. Pilotage
+Le pilotage est obligatoire dans le port. Le pilote monte normalement à bord 01 Nq au Sud del ‘extrémité Sud de la digue Del Este, par beau temps entre 500 et 300 yards des passes Sud ou à 01 Nq des passes Nord et par mauvais temps entre 300 et 500 yards des passes Nord.
+
+	
+
+Les pilotines sont des petites vedettes à coque noire, pont orange portant une lettre P (blanche) de chaque coté de l’étrave et l’inscription PILOTS et PRACTICOS respectivement sur Bâbord et Tribord des infrastructures.
+A l’accostage, le pilote embarque par pilotine avant de franchir les passes et débarque par la pilotine.
+A l’appareillage, le pilote est présent à bord, il embarque par pilotine, bâtiment à quai. Il débarque avant de franchir les passes. 
+
+
+Les pilotes sont compétents, habitués à manœuvrer de grands bâtiments, généralement ponctuels, maîtrisant bien les remorqueurs. Ils parlent l’anglais et pour certains le français.
+La vitesse dans le port est limitée à 06 nœuds mais le pilote peut conseiller d’adopter 07 à 08 nœuds.
+A l’issue de l’accostage, le pilote demande que l’heure d’appareillage soit confirmée 30 minutes avant.
+Numéro de téléphone de la station de pilotage: 22 19 567.
+Des courants traversiers estimés de 02 à 03 nœuds peuvent se faire ressentir dans le port, notamment juste après le pont levant, étroitement liés à la nouvelle passe.
+Selon l’EMT en vigueur, une vedette de la guarda civil de couleur blanche et verte accompagne le bâtiment depuis la bouée sierra jusqu’à l’accostage et inversement à l’appareillage.
+L’accès aux quais du môle de barcelona se fait par la passe nord.
+
+l’EMT A était en vigueur. Une vedette de la Guarda civil a accompagné le bâtiment depuis la bouée sierra jusqu’à l’accostage.
+
+Décembre 2017 – Languedoc :
+Bon dialogue avec le pilote, le pilote est arrivé avec 45min de retard sans préavis et en reportant progressivement son heure d’arrivée. Une escorte de la Guardia Civil a accompagné le bâtiment depuis la bouée N jusqu’à l’accostage. Pour l’appareillage, le pilote est arrivé pile à l’heure d’appareillage, mieux vaut donc fixer un horaire 15min plus tôt.
+
+
+Juin 2019 – Mistral : Pilote très compétent et directif en chenalage, vitesse comprise entre 06 et 07 nœuds. La prise et le débarquement du pilote se sont effectués dans les passes.
+Lors de l’appareillage, le pilote a embarqué par la mer, dix minutes avant l’appareillage. 
+Juillet 2021 – Acheron : Malgré les retards des pilotes lors de l’accostage et de l’appareillage, ces derniers restent compétents et de bon conseil. Ils savent rester discrets tout en surveillant attentivement les manœuvres. L’embarquement a eu lieu juste après le DST et le débarquement dans les passes. 
+
+
+Septembre 2021 – Orion : A l’accostage, pilote ponctuel, discret, compétent et de bon conseil. L’embarquement a eu lieu juste après le DST et le débarquement dans les passes.
+
+3.3. Remorquage
+Le port possède 7 remorqueurs et aucun pousseur :
+- 07 remorqueurs de puissance comprise entre 3200 et 5000 ch : JOAQUIM RUIRA, PAU CASUALS, MONTORNES, MONTJOI, MONTGAT, MONTORIOL et JOAN MIRO.
+Les manœuvres sont généralement effectuées remorqueurs en flèche AV et AR pour les gros bâtiments.
+Pour les bâtiments de moindre tonnage un remorqueur est fourni, il suit dans les eaux mais n’intervient qu’à la demande du bord via le pilote.
+A l’appareillage, le pilote est présent à bord, il embarque par pilotine, bâtiment à quai. Il débarque en principe avant de franchir les passes. Suivant le type de bâtiment, les moyens portuaires peuvent ne pas être demandés.
+
+Le MONTORIOL
+
+Le MONTBRIO 
+
+LE SALVADOR DALI
+
+PHM
+Le pilote a souhaité que l’échelle de pilote disposée sur tribord soit relevée à 1 m au dessus de l’eau afin que la pilotine accoste à couple. Le pilote, énervé, n’a pas du tout été rassuré par la reprise de l’amarrage de l’échelle malgré nos démonstrations d’une bonne tenue. Il s’est finalement décidé à monter à bord par l’échelle disposée sur bâbord. Le reste de la manœuvre s’est déroulée dans une ambiance détendue et courtoise, mais a retardé de plus de 20 minutes notre accostage.
+A l’appareillage, les remorqueurs et le pilote sont arrivés avec du retard, décalant notre appareillage de 20 minutes. Le pilote ne nous a pas informés du mouvement d’un yacht venant du Muelle Nuevo, nous plaçant en situation de proximité avec celui-ci.
+Décembre 2017 – Languedoc :
+Les remorqueurs sont pris en fléchard avant et arrière. Ils sont rapides pour passer les remorques et sont pris juste avant de franchir les passes. La manœuvre a été faite remorque molle de bout en bout, les remorqueurs n’ont pas gêné la manœuvre et se sont tenus parés à intervenir au besoin. Seul point notable, la remorque du remorqueur arrière était en mauvais état.
+
+Juin 2019 – Mistral : 
+Deux remorqueurs pris en fléchards avant et arrière.
+
+
+
+Juillet 2021 – Acheron : Aucun remorqueur n’a été pris lors des manœuvres portuaires.
+
+Septembre 2021 – Orion : Aucun remorqueur n’a été pris lors des manœuvres portuaires.
+
+3.4. Conditions d'accostage
+Le trafic de passagers est assez important. Les mouvements sont constitués par une centaine de plaisanciers, des pêcheurs (sortant notamment au lever du jour), des cargos, des porte-conteneurs et des ferries (nuit et jour). 
+Le port de Barcelone est un port artificiel en évolution constante. Un pont construit entre la digue de l’est et le môle du Ponant réduit à 90m la largeur du chenal. Les deux tableaux du pont se situent à 18,50m au dessus de la mer. 
+Les extrémités des quais sont balisées par des feux rouges ou verts, selon le bord, placés sur des poteaux respectivement peints en rouge et vert. Le port est bien abrité des vents de terre (secteurs NW dominant) par contre ouvert aux vents de secteurs Est pouvant être violents. 
+                      
+Décembre 2017 – Languedoc :
+Accosté au quai Barcelona Est, cap au 031°. Vent du 045° pour 8nd avec un courant portant à l’Est pour moins d’1nd en passage à l’approche du pont. Manœuvre effectuée conformément au briefing. Afin d’éviter des grands changements de route, le dernier virage a été anticipé. Le bâtiment s’est alors présenté avec une pointe plus importante et la barre est restée à droite pour venir coller le cul du bâtiment. Le vent ayant tourné dans le port, il s’est retrouvé dans l’axe du bâtiment en final et a contribué à ralentir le bâtiment. L’ART n’a été utilisé qu’en final pour casser l’erre et coller le nez du bâtiment.
+
+
+Juin 2019 – Mistral : 
+Accosté au quai Muelle Principe de Espana, tribord à quai, cap au 186°. Vent NNE/ 05 à 10 nœuds, aucun courant constaté dans le port et une bonne visibilité.
+
+Juillet 2021 – Acheron : Accosté au Muelle WTC (World Trade Center) Este, tribord à quai. Vent E légèrement collant de 05 à 10 nœuds. Manœuvre conforme au briefing. Le retournement s’est effectué sans difficulté à 50 mètres du quai. Aucun courant ni ressac n’a été constaté.
+
+Septembre 2021 – Orion : Accosté au Muelle WTC (World Trade Center) Norte, bâbord à quai. Vent d’W décollant de 5Nd mais quai déventé par le bâtiment WTC. Quai bien défendu, il est conseillé pour les CMT de poser l’arrière sur une défense pour pouvoir passer la coupée.
+
+3.5. Amarrage
+
+Les bâtiments de guerre en escale sont généralement accostés au Môle WTC quai  EST, tribord ou bâbord à quai. 
+
+Les bâtiments de guerre en escale sont généralement accostés au quai ADOSADO, tribord ou bâbord à quai. L’effet de ressac peut y être important.
+- Quai du bassin national : 
+Au  Nord du quai Ouest se trouve le quai d'honneur, les fonds varient entre 8,50 m et 9,50 m au moins.
+L'accès à ce bassin est limité par les câbles du téléphérique aux navires ayant un tirant d'air inférieur à 60 mètres.
+La darse nord du bassin national n’est pas accessible, elle a été condamnée par une digue. 
+- Môle de Rompéolas : 
+Postes  d'amarrage  tout le long du môle pour les cargos - largeur  au sommet 90 m.
+La  nouvelle  contredigue est terminée ; au Nord de celle-ci  se  trouve un appontement de 500 m de long pour les pétroliers (appartient à la Campsa).
+Les môles de la contredigue et de l'Ouest servent au déchargement des cargos et porte-conteneurs.
+- Môle Word Trade Center  dit WTC:
+Les quais Nord et Sud du mole sont les points d’accostage principaux des ferries.
+La partie Nord, quai de 490 mètres orienté au 301° est en parfait état. Les tirants d’eaux maximum sont de 9,50 mètres dans sa partie Est et de 08 mètres dans sa partie Ouest.
+Le quai Est est orienté au 031° et fait 160m de long.
+- Quai de Barcelone partie Est
+Un poste d'embarquement a été construit pour les ferries 
+Septembre 2009 : la Lyre était accostée à ce quai cap au nord.
+- Môle du Levant : 
+Si les conditions d’approches sont aisées et les défenses nombreuses et en bon état, il faut se méfier de la verticalité du quai (celui-ci comporte des décrochements immergés). Malgré de larges défenses (1 m env.), l’aileron arrière du SUFFREN n’était qu’à 50 cm du quai.
+- Quai Adosado Prolongacion :
+Dans la partie sud de la Digue del Este, un nouveau quai est en cours de finition. Il est long de 470m et est orienté au 009. Il est équipé de bollards et de grosses défenses cylindriques tous les 20m. Ce quai est très sain mais reste très éloigné du centre ville.
+Un pont est en construction au coin N.E. du mole ADOSADO
+- Le quai  BOSH Y ALSINA :
+Il est réservé aux bâtiments de plaisance et n’est plus accessible aux grands bâtiments.
+- Port de plaisance : Marina Port Vell :
+ Il comporte 400 places. 
+- Quai Muelle Alvarez de la Campa / Muelle de Lepanto : des travaux de grande envergure sur des nouvelles installations portuaire sont en cours (Juin 2019) 
+- Quai Muelle Principe de Espana : Longueur du quai 1 000 mètres, orienté au 006°/186°
+Les bollards sont espacés de 25 mètres, il n’y a pas de marquages régulier sur le quai.
+Aucun ressac n’a été constaté. Fort trafic commercial.
+Au sud de ce quai, un autre quai situé perpendiculairement permet de s’accoster en RoRo (Darse Sud  « Darsena Sur »).
+
+Décembre 2017 – Languedoc : Quai Barcelone Est
+
+
+Juin 2019 – Mistral : Quai Muelle Principe de Espana
+
+
+
+
+
+Juillet 2021 – Acheron : Quai Muelle WTC Este
+
+
+	
+
+Septembre 2021 – Orion : Accosté au Muelle WTC (World Trade Center) Norte
+
+
+
+
+
+
+
+
+
+3.6. Equipement des postes d'amarrage
+Le quai WTC, long de 160m, est parfaitement entretenu. Il est bien défendu par des défenses cylindriques (longueur 1,50m - épaisseur 1m) tous les 10 m, les bollards étant espacés de 20m. La hauteur du quai est d'environ 2m.
+le quai WTC NORTE est très bien défendu par de grosses défenses cylindriques (Long 1,70 mètre, Diam 1,50 mètre) tous les 20 mètres, en alternance sont disposés des bollards de bonnes dimensions et en excellent état. La hauteur du quai est de 02 mètres. Il n’existe pas de moyens de levage sur ce mole autre que par voie routière.
+Une passerelle rétractable surplombe le quai en son milieu, permettant aux passagers des ferries de débarquer directement dans le World Trade Center.
+Un parking clos pouvant accueillir une quarantaine de véhicules occupe l’extrême partie Ouest du quai. Véhicules prévus pour embarquer dans les catamarans transméditerranéens qui s’accostent cul à quai dans cette partie.
+-  Le nouvel immeuble du World Trade Center peut constituer un masque important pour les transmissions syracuse, inmarsat ou HF, si le bâtiment est accosté dans la partie la plus à l’est de ce quai.
+-  Le quai perpendiculaire au quai WTC Norte est ouvert à l’est permet l’accostage à proximité sans souci de masque. En novembre 2003, le CASSARD a été contraint d’avancer de 40 mètres pour s’affranchir de ce masque.
+-  Par ailleurs, le téléphérique passe à l’aplomb de ce quai, ce qui rend le bâtiment vulnérable à une attaque terroriste menée de ce téléphérique. Une menace d’attaque à partir des bâtiments du World Trade Center doit également être prise en compte. De plus, la mise en place d’un périmètre terrestre de sécurité n’est pas possible en raison de la présence très proche de ces bâtiments. Enfin, en haute saison touristique, l’accès au quai est difficile étant donné le grand nombre de ferries qui viennent s’y accoster.
+
+- PHM
+Les PHM souhaitant s’amarrer bâbord à quai doivent s’accoster à l’extrémité Est, plaçant la passerelle au niveau du 5ème bollard en partant du coin Est. En se positionnant plus à l’ouest, la hauteur du World Trade Center interrompt la liaison SYRACUSE.
+
+- FASM
+- Des défenses cylindriques, séparés entre elles de 20m, ainsi que des bollards en bon état permettent la défense du quai BARCELONE NORTE où le Jean de Vienne était accosté.
+
+- Par ailleurs, la vulnérabilité de cet emplacement est due à la présence du téléphérique précédemment cité dont le parcours est illustré ci-dessous.
+
+un patrouilleur est en permanence basé à Barcelone.
+
+Le quai MUELLE est bien défendu par de nombreuses défenses cylindriques montées sur plots et espacées tous les 20m. 
+
+Le quai ADOSADO est très bien protégé.
+
+Le quai WTC Este est bien défendu par des défenses cylindriques espacées de 20m environ.
+Décembre 2017 – Languedoc :
+Le quai Est du môle Barcelona mesure 160m, il est orienté au 031°et est composé de 9 bollards espacés de 20m. Des défenses cylindriques d’1m de diamètre sont disposées sur des blocs bétons débordants de 1,50m le long du quai. La hauteur du quai est de 2m et la hauteur d’eau au moment de l’accostage était de 13,60m. De plus, 2 défenses de types « Yokohamas » de 2.50m de diamètre ont été disposées conformément à notre demande.
+
+
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de PHA
+
+PHA Dixmude – décembre 2015
+Le vent faible (SSE 2) a facilité la manœuvre d’accostage qui ne présente pas de difficulté majeure.
+La darse SAN BELTRAN offre un espace de manœuvre (500 m environ) suffisant pour un BPC.
+La présence d’une passerelle à passagers sur l’avant de notre poste impose un accostage parallèle au quai.
+Le marquage du quai, visible sur sa partie latérale, se fait tout les 50 mètres et débute (chiffre 1) à 25 mètres de l’extrémité EST du quai. Les bollards, en bon état, sont espacés d’un vingtaine de mètres environ.
+Le Dixmude était accosté au quai 18C du WTC (partie sud, voir photos). Quai correctement défendu, par des défenses cylindriques (1,50 m X 1,00 m) à l’identique du NORTE. Certaines défenses étant ovales, le bâtiment n’était pas en appui sur la totalité d’entre elles. Il n’a pas été nécessaire de demander la mise en place de Yokohamas. Hauteur du quai : 2.5m.
+
+PHA Mistral – Juin 2019
+Le PHA Mistral était accosté au quai Muelle Principe de Espana (Partie Sud), l’avant positionné à 25 mètres de l’extrémité Sud du quai et le tableau arrière était positionné au niveau d’un marquage blanc situé entre le 8ème et le 9ème bollard. Trois défenses de type « Yokohamas » ont été disposées le long du quai.
+Aucun problème pour la pose de la coupée et rien n’engage l’ouverture de la porte latérale. La porte arrière peut également être ouverte avec l’amarrage mais le double du traversier doit être choqué pour permettre la fermeture de celle-ci.
+
+Juillet 2021 – Acheron :  Le quai Muelle WTC Este mesure 160 mètres. Il est bien défendu avec une défense sous chaque bollard. Ces derniers sont espacés de 20 mètres. Le bâtiment était accosté sur l’avant du quai en appui sur les deux premières défenses. La coupée était positionnée Pont Teugue au-dessus du 3ème bollard.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Capitaine du port.
+Portal de la PAU, 6
+Port de Barcelone  318 8750
+Port Pilot  93 221 9567
+Port Emergency  900 100 852
+
+4.2. Circulation du personnel
+L’accès aux quais aux abords du World trade center est libre même pour les véhicules.
+La nuit, l’accès au Muelle Norte est fermé par un portail automatique équipé d’un interphone. Contrôles fréquents dans cette zone par la police portuaire lors d’escales de ferries.
+
+Certes, il y a un portail type automatique mais celui-ci est resté ouvert pendant toute la durée de l'escale.
+La police portuaire a effectué des contrôles peu fréquents et aléatoires au quai WTC Norte.
+
+Décembre 2017 – Languedoc :
+Contrôle régulier par une patrouille de la police portuaire.
+
+Juin 2019 – Mistral : 
+Port aux normes ISPS, seule la circulation en véhicule est autorisée à l’intérieur du port.
+Patrouilles motorisées de la police portuaire ainsi que de la police nationale aux alentours du quai.
+Un dispositif de protection (grillages) a été disposé tout le long du poste où était amarré le bâtiment.
+Les taxis sont autorisés à entrer dans l’enceinte du port mais le chemin d’accès au quai Muelle Principe de Espana n’était pas connu des chauffeurs. Le seul moyen d’accès au bord s’est avéré être le bus mis à disposition pour les permissionnaires.
+
+Juillet 2021 – Acheron : Le quai est bien protégé et aux normes ISPS. Le seul accès demeure un portail automatique coulissant au niveau du quai Muelle Norte. Il est équipé d’un interphone et gardé par du personnel civil qui l’ouvre sur présentation de la carte d’escale.
+
+4.3. Consignes locales
+Aucune limitation imposée par les autorités espagnoles.
+Dernière rentrée fixée à 07h30 tous les jours sauf le dernier jour où elle est fixée à 01h00. Découchés autorisés.
+Décembre 2017 – Languedoc : 
+Le quartier du « Raval » n’est pas recommandé par les autorités espagnoles.
+
+Juillet 2021 – Acheron : En raison du COVID-19, la dernière rentrée était fixée à 00h30 et les découchés non autorisés.
+
+Septembre 2021 – Orion : Permissionnaires autorisés uniquement si tout le personnel est vacciné anti - COVID-19 (double dose), la dernière rentrée était fixée à 02h00 et les découchés non autorisés (CECMED).
+
+4.4. Incendie
+En cas d'incendie, téléphoner aux pompiers de la ville : 080 ou 112 ou 253.53.53.
+Des cabines rouges et blanches sont disséminées dans le port et permettent des interventions immédiates. Il suffit d'en fracturer la porte pour disposer d'un extincteur mobile contenant 50 kg de poudre sèche (feux polyvalents).
+Décembre 2017 – Languedoc : 
+En cas d'incendie, téléphoner aux pompiers de la ville : 080 ou 112.
+Pas de dispositif particulier sur le quai.
+
+4.5. Douane – Police
+- Commissariat du port  93 224 06 08 ou  900 100 852 en cas d’urgence.
+- Quai  San Beltran  93 443 07 05 
+- Police locale  092.
+- Police Nationale  091.
+La police espagnole et la garde civil assurent une surveillance du quai. De nombreuses rondes sont effectuées la nuit et un périmètre de sécurité est mis en place à la demande.
+Les services de la douane de l'aéroport sont fermés en HNO et les week-ends. Il est très difficile de sortir des colis de l'étranger pendant ces créneaux. Le déplacement d'un militaire en tenue de sortie est de nature à susciter la bonne volonté des autorités espagnoles.
+Les quais sont équipés d’un système de surveillance vidéo Présence d’une enceinte grillagée autour des postes d’amarrage du « Muelle adosado ».
+
+4.6. Autorisations diverses
+Les plongées sous coques sont autorisées à condition d’en faire la demande aux autorités du port. Un plongeur de la Guardia Civil accompagne les plongeurs. Pour les petits bâtiments, un appel sur VHF 10 avant et après la plongée suffit. Pas de présence de plongeur de la Guardia Civil.
+Suite aux mesures EMT, une plongée sur l’emplacement d’amarrage par le personnel du port est effectuée juste avant l’accostage du bâtiment.
+Les mouvement d’embarcations sont autorisés le jour. Il faut en faire la demande dans la lettre d'escale.
+Vol d'hélicoptère : le décollage et l'atterrissage d'un hélicoptère à partir d'un bâtiment à quai sont soumis à l'autorisation préalable de l'autorité du port ( 318.87.50 : département exploitation) en formulant une demande spécifiant la date, l'heure, le type d'aéronef, le nombre et le lieu exact de stationnement du bâtiment dans le port. 
+
+
+Plongées : Envoi du programme de plongée en avance de l’escale vers l’AD et le Consulat. Organisation sur le quai le premier jour avec la Guarda Civile. Deux plongées effectuées en présence de 2 plongeurs de la Guarda Civile.
+
+Juillet 2021 – Acheron : Trois plongées ont été effectuées au niveau du quai en présence des plongeurs de la Guarda Civile.
+
+Septembre 2021 – Orion : Les plongées sous coques sont autorisées à condition d’en faire la demande aux autorités du port. Un plongeur de la Guardia Civil accompagne les plongeurs.
+
+5. RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Décembre 2017 – Languedoc :
+Monsieur Cyril PIQUEMAL : cyril.piquemal@diplomatie.gouv.fr
+22 bis Ronda Universidad
+08007 Barcelona
+ 93.270.30.00 -  699 30 07 51 (portable)
+E.mail : info@consulfrance-barcelone.org
+Fax : 93 270 30 49
+
+- Consul général adjoint : Mme Isabelle Marques-Gross (2010)
+ domicile 93.204.30.14
+ portable 699 300 752
+- Agent de permanence du consulat : M. José Navarro
+ consulat 93.270.30.00
+ portable 699.300.750
+Site Internet du consulat général : www.consuffrance-barcelone.org
+- Chef de chancellerie : M. Guy-Paul Poupin
+ domicile 93.225.48.44
+ portable 649.898.221
+- Ambassade de France à Madrid :
+ 91 423 89 00
+Officier d’astreinte  606 43 88 76
+Sous-Officier d’astreinte  629 65 79 12
+b) Militaire
+ADA Marine (2021) : 
+CF François-xavier MARTIN de MAROLLES  - 00 34 675 296 255- 
+francois-xavier.martin-de-marolles@intradef.gouv.fr
+Assistant de l’ADA (2021): 
+ADC Yvon LARA – 0034 651 981 120 –yvon.lara@intradef.gouv.fr
+c) Personnalités françaises diverses
+Colonie française assez importante (banques, associations, lycée français de Barcelone, etc...).
+Président de l'association générale des anciens combattants français de Barcelone :M. Emmanuel ESCAMILLA.
+5.2. Autorités locales
+a) Civiles
+- Président de la Généralité de Catalogne,
+- Gouverneur civil,
+- Maire de Barcelone,
+- Président du parlement catalan,
+- Chef Suprême de la police,
+- Sous Délégué du gouvernement en Catalogne.
+b) Militaires
+- Commandant de la 4ème région militaire (général de corps d'armée)
+- Gouverneur de la province militaire de Barcelone
+- Commandant le secteur aérien (général de brigade), ou colonel
+- Chef du secteur naval de Catalogne CV Javier Yusty Garcia
+- Commandant militaire de la Marine à Barcelone (capitaine de Vaisseau) CV Tourino
+- Chef des services territoriaux de la région pyrennées Général José Miguel Alcazar
+- Chef du secteur aérien de Barcelone Colonel Antonio Cabréra Santa Maria
+c) Religieuse
+- Archevêque de Barcelone.
+
+5.3. Visites
+Les visites habituelles organisées par le consulat sont les suivantes :
+- Le chef du secteur naval de Catalogne (Capitaine de Vaisseau),
+- Le chef des services territoriaux de la région Pyrénées et commandant militaire de Barcelone et Tarragone (Général),
+- Le chef du secteur aérien de Catalogne (Colonel)
+
+6. TELEPHONES UTILES
+
+Très bon fonctionnement des réseaux de téléphonie mobile grâce aux accords avec les opérateurs français.
+. Pour appeler la France en PCV ou au moyen d’une carte France Télécom composer le 900 99 00 33 de n’importe quelle cabine.
+Pour consultation d’un numéro de téléphone en Espagne, composer le 11818. Pour consultation d’un numéro de téléphone en France, composer le 11825.
+Numéros de téléphones utiles
+- Mairie BCN (renseignements généraux) :  010
+- Téléfonica (service technique lignes téléphoniques provisoires)  900 30 11 72
+- Otto Schwandt (enlèvement des détritus) :  93 223 40 97 (fax 89 90)
+- Commissariat du port :  93 224 06 08
+- Urgences police du port :  900 10 08 52
+- Amirauté espagnole (secteur naval de Catalogne) :  93 318 02 28
+- Corporacion de Practicos del Puerto de Barcelone (pilote et moyens portuaires) :
+ 93 221 95 67 -  93 221 89 90 – Fax 38 95
+
+- JEAN DE VIENNE 2010 :
+Le bord a disposé de 3 téléphones portables espagnols mais d’aucune ligne filaire.
+
+Décembre 2017 – Languedoc : 
+Le bord a disposé de 4 téléphones portables espagnols. Aucune ligne filaire n’a été installée.
+
+Juin 2019 – Mistral :
+Le bord a disposé de onze téléphones portables espagnols. Aucune ligne filaire n’a été installée.
+Aucun brouillage SYRACUSE n’a été constaté.
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+Toutes  demandes  s'effectuent par l'intermédiaire de  l'attaché au consulat général.
+ bureau 	317.82.08. 
+ domicile	353.36.66.
+Sociétés :
+- Société CAMPSA, adresse télégraphique CAMPSA FACTURIA - BARCELONA.
+- Compagnie logistique des hydrocarbures REPSOL MADRID (possibilité de ravitaillement par citerne flottante (débit 110 m3).
+Appellation locale des produits :
+- GAZOLE ... : MARINE GASOIL
+- MAZOUT ... : MAZOUT INTERMEDIAIRE SIX
+Mode de livraison :
+- par citerne flottante pour les deux produits,
+- par camion de 5 à 20 m3 pour le gazole.
+Tous les accordements sont possibles : national ou OTAN. Avec les camions citernes, il est parfois nécessaire d'utiliser le raccord  adaptateur 150/100 (filetage - bride plate)
+Les bulletins d'analyse des produits ne sont pas remis à la livraison  des produits. Ils doivent être demandés lors de la commande.
+Septembre 2009 – LYRE : livraison de 20 tonnes de gazole par la société REPSOL. Gazole de bonne qualité. Relevé du compteur le dernier jour.
+
+- La livraison par barge automotrice (en excellent état et avec un armement très professionnel) à couple du bâtiment. 205 M3 de gazole ont été approvisionnés par la société DAN BUNKERING. La quantité délivrée était conforme à la demande. Le gazole était de qualité acceptable mais le bulletin d'analyse était très incomplet et le minimum requis dans le message de confirmation n'apparaissait pas. 
+Le raccordement s’est fait comme l’indiquent les photographies suivantes.
+ 
+
+Septembre 2021 – Orion : livraison de 14.5 tonnes de gazole par la société CEPSA. Gazole de bonne qualité.
+
+7.2. Eau
+
+Eau douce 
+Tous les quais sont équipés de nombreuses bouches avec compteur. Le raccordement se fait avec un raccord OTAN. L'alimentation est continue jour et nuit (débit 150 t/j) mais l'eau est  fortement chlorée à la limite de l'utilisation comme eau de boisson.
+A l'arrivée du bâtiment, un représentant du service des eaux (Junte del  Porto  situé  dans  l'immeuble près de la  porte  Sud  du quai national) est présent. Le bâtiment fourni un raccord OTAN. Un compteur fixe est déjà installé.
+Le raccordement en eau douce peut également se faire par un raccord monté sur une manchette de diamètre 70mm adaptable à nos manches de ravitaillement. 
+Eau distillée
+Possibilité d'embarquement à régler par l'intermédiaire du consulat 
+Eau distillée d'excellente qualité.
+Raccordement a été effectué par les techniciens du port. Relevé du compteur effectué le dernier jour de l’escale.
+QUAI BARCELONA NORTE – : Le port a fourni l’adaptation suivante : manche de 45mm (d’un coté raccord OTAN et de l’autre raccord Guillemin de 45mm)
+
+Bâtiment amarré au quai Barcelona Norte. Branchement en eau douce sur le quai. Raccord fourni par les services portuaires. L’agent maritime a facturé l’utilisation d’un compteur. La pression de refoulement était d’environ 5,5 bars.
+
+Juin 2019 – Mistral :
+Bâtiment à l’autonomie en eau douce durant l’escale
+
+Juillet 2021 – Acheron : Bâtiment branché en eau douce sur le quai durant toute la durée de l’escale.
+
+Septembre 2021 – Orion : Bâtiment relié au quai grâce à l’utilisation d’un groupe électrogène 440V – 60Hrz - 200KW durant toute la durée de l’escale. Le bord n’a pas eu besoin de faire le plein de carburant du GE (réservoir de 3000 litres).  Le G.E s’est néanmoins stoppé par manque d’additif AD BLUE. La durée de la coupure a été d’environ 10 minutes, bonne réactivité des équipes locales de maintenance.
+
+
+Eaux usées
+La mise à disposition d'une citerne le long du bord pendant toute l'escale a parfaitement répondu au besoin du bord.
+
+7.3. Electricité
+Le quai Barcelona Norte n’est pas équipé pour une alimentation des bâtiments  par la terre.
+Le quai Muelle Principe de España n’est pas équipé pour une alimentation des bâtiments  par la terre.
+
+Juin 2019 – Mistral :
+Bâtiment à l’autonomie en électricité durant l’escale.
+
+Juillet 2021 – Acheron : Bâtiment relié au quai grâce à l’utilisation d’un groupe électrogène durant toute la durée de l’escale. Le bord n’a pas eu besoin de faire le plein de carburant du GE.
+
+
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Shipchandler recommandé par le consulat et offrant de bonnes prestations :
+MLS – Consignataire – ( Méditerranean Logistic Service Itd )
+Mr Alfonso BLANCH
+Avenida Fransesc Cambo 1°
+08003 Barcelona
+ 93.319.63.18 – Portable : 629.464.146 – 24h sur 24h – Privé : 93.721.35.36
+Fax : 93.721.35.36
+Le marché couvert (à gauche en remontant les ramblas) est également très intéressant pour les produits frais.
+
+- FASM  2010 :
+Prestations effectuée par la société « CISAM ship suppliers ». La qualité des produits livrés est excellente pour un rapport qualité/prix tout à fait intéressant. Les horaires de livraison demandés ont été respectés.
+
+- COMMANDANT BIROT 2015 :
+Ship mandaté par l’adjoint de l’attaché de défense:
+Société Marmedsa - Isaac RubioBarcelona OperationsMarmedsa Noatum Shipping Agency 
+M +34 659 386 685 (Isaac)C/ Atlàntic, 112-120 - Edificio Norai08040 Barcelona (Spain)www.marmedsa.com 
+Prestation satisfaisante mais frais de livraison particulièrement élevés (180 EUR par jour pour livraison du pain).
+
+- PHA MISTRAL 2019 :
+Soutien assuré par : GDL GROUP représenté par Mme Cristina SAN MIGUEL
+		        ESTELA SHIPPING représenté par M Romy BOURGUIGNON
+Les services sont de très bonne qualité.
+
+8. POSSIBILITES MEDICALES
+
+8.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+Décembre 2017 – Languedoc : Pas de recommandation spécifique à l’escale
+Septembre 2021 – Orion : Permissionnaires autorisés uniquement si tout le personnel est vacciné anti - COVID-19 (double dose)
+
+8.2. Service sanitaire du port : urgences, ambulances
+Le service d'assistance médicalisée urgente est assuré à Barcelone par la Croix Rouge. Permanence 24 h/24 h :
+- Urgences : composer le 112 pour joindre une permanence d’urgences (ambulance, SAMU, police, pompiers…………).
+- Urgences dans le port de Barcelone (accidents, feu…) : 900 100 852
+Numéro de la croix rouge : 93 300 65 65
+Numéro ambulance/SAMU : 061
+
+8.3. Hôpitaux et formalités d'admission
+En cas d'hospitalisation, prévenir le consulat général de France :
+ 317.81.50 - 317.82.08 - 317.82.58 - 317.20.99 (lignes directes).
+
+Etablissements non spécialisés : 
+Hospital del Mar (le plus proche du port : urgences tout venant)
+Passeign Maritim de la Barceloneta, 25. 
+Tel : 00 34 932 48 30 00
+Hospital Creu Roja de Barcelona (avec caisson hyperbare)Dos de Maig, 30108025 BARCELONA  Tel : 00 34 93 433.15.51 ( ou 00 34 93 440 75 00)
+Clinica Corochan (service d’urgence 93 254 58 07)
+Carrer de Buïgas, 19, BarcelonaTel :00 34 93 254 58 00
+
+9- DISTRACTIONS
+
+Liens internet vers les sites utiles : Sport, Clubs officiers - Foyers du marin, Excursions, Spectacles, Hôtels Restaurants
+
+-Cérémonies et fêtes locales
+
+Nombreuses fêtes populaires. :
+- 5 janvier défilé des Rois Mages.
+- 17 janvier calvacade de Els Tres Tombs.
+- 23 avril fête de Saint-Georges, patron de la Catalogne, cérémonies de la semaine sainte : procession du vendredi saint.
+- Fête Dieu (Corpus Christi) à ne pas manquer.
+Pendant l'été :
+- 23 juin Saint-Jean.
+- 28 juin Saint-Pierre.
+- 15 juillet Vierge de Carmen.
+- 24 juillet Saint-Jacques Apôtre.
+- 11 septembre, fête de la Catalogne
+- Fin septembre, fête de la Merci au programme très varié.
+Foires - Expositions
+- Janvier salon nautique.
+- Avril salon de l'automobile.
+- Juin foire exposition internationale
+Décembre 2017 – Languedoc :
+Parc Port Aventura situé à Salou (compter 1h15 – 1h30 par autoroute)
+Entrée Parc : 47€
+Entrée Parc + Ferrari World : 55€
+Pass illimité : 53€ (donc entrée parc + pass : 100€)
+Horaires d’ouverture : 10h - 19h en décembre (que le week-end)
+Parking payant
+
+Pour louer une voiture, le service SIXT situé proche du monument de Christophe Colomb est très arrangeant. Prix pour la location d’une voiture pour 7 personnes pendant 24h : 150€.
+
+10- CULTES – CIMETIERES
+
+Cimetière français :
+Cimetière principal à côté de Montjuich
+Décembre 2017 – Languedoc :
+Horaires de la cathédrale :
+Messes en catalan:
+	Semaine : 9h, 10h, 11h,19h
+	Dimanche : 9h, 10h30, 13h, 19h
+Messes en Castillan:
+	Semaine : 12h
+	Dimanche : 12h, 18h
+Messes anticipées à 18h en castellan et19h en catalan
+
+Laudes :
+	Semaine : 08h45
+	Dimanche : 10h
+
+Vespres :
+	Semaine : 18h45
+
+Horaires de confession :
+	Semaine : de 09h30 à 12h et de 18h à 19h
+	Samedi : de 10h à 12h et de 17h30 à 19h
+	Dimanche : de 10h30 à 13h et de 17h30 à 19h
+
+### SOURCE: Barcelone (2019).doc
+
+Guide particulier du port de BARCELONE
+(Espagne)
+
+Edition : 1998                                                 
+
+Dernière correction :                                     
+Juin 2019
+
+Derniers bâtiments ayant fait escale dans ce port :  
+FORBIN					Septembre 2015   C.R. Escale
+DIXMUDE					Décembre 2015    C.R. Escale
+LANGUEDOC					Décembre 2017
+MISTRAL					Juin 2019
+
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de PHA
+
+4. CONSIGNES DU PORT 
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Incendie.
+4.4. – Douane – Police.
+4.5. – Autorisations diverses. 
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. POSSIBILITES MEDICALES 
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+09. DISTRACTIONS 
+–  Sites internet pour : le Sport, Clubs officiers – Foyers du Marin,  Excursions, Spectacles.
+Hôtels – Restaurants.
+ – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES 
+Cimetières français
+
+APERÇU GENERAL
+Généralités historiques et géographiques
+Situation géographique de la ville
+Elle est située sur la côte méditerranéenne à 70 km à l'Est de Tarragone et à 140 km au Nord de Majorque. La ville est délimitée par le delta du Llobregat et la colline de Montjuich, Sud-Ouest. Les monts Tibidabo marquent la limite Nord.
+Elle est constituée de trois ensembles de caractères très différents :
+- La vieille ville ou quartier gothique en forme de trapèze est située en bordure du port. On y retrouve les principaux monuments (cathédrale, maison de l'Archidiacre, palais de la députation, église Sainte-Marie de la Mer...). Ce quartier est traversé par de grandes artères appelées Ramblas qui sont les principaux lieux de vie nocturne de la ville.
+- La ville récente appelée Ensanche, construite au XIXème siècle sur un plan quadrangulaire; elle ceinture la vieille ville jusqu'aux flancs des monts Tibidabo, quartier résidentiel.
+- La troisième partie est constituée d'anciennes localités rattachées à la ville de Barcelone.
+Historique : 
+Barcelone est la capitale de la généralité de catalogne, province autonome et également le siège de l’archevéché suffrageant de Tarragone. Ancienne colonie phocéenne, occupée successivement par les Carthaginois (vers 218 av. J.C.) par les Romains qui en firent une ville florissante. Elle devint au Vème siècle, capitale d'un roi Goth, puis connut l'invasion islamique (712). Indépendante à partir de l'an 874, elle fut remise à l'Aragon au XIIème siècle. Le XIIIème siècle et le XIVème siècle marquent la deuxième période de prospérité de la ville qui devient une des premières  places bancaires et commerciales de l'Europe du Sud.
+La découverte de l'Amérique lui coûte sa prospérité et la ville s'endort dans une médiocrité jusqu'au XIXème siècle. Cette renaissance est consacrée par le succès de l'exposition universelle de 1888 et confirmée par celle de 1929. Son histoire récente est bien sûr marquée par la guerre civile, un soulèvement militaire est réprimé en juillet 1936; violemment bombardée par l'aviation italienne en 1938, elle ne fut conquise par les troupes franquistes qu’en 1939.
+
+                      
+ ATTERRISSAGE
+
+	
+
+- Les travaux de comblement dans la partie coudée de la digue Del Este sont toujours en cours.
+
+2.1. Caractéristiques particulières
+De jour pour le navigateur venant de l’Est, les nombreux amers portés sur la carte 7663 depuis le cap San Sébastien sont difficilement identifiables.
+Il faut pour un bon suivi de la navigation optique transiter à moins de trois nautiques de la cote. Cependant le pylône TV (519 mètres) implanté sur le mont Tibidabo (dominant ,la ville) s’aperçoit à plus de 30 nautiques. Le château de Monjuich et les trois cheminées (situées à l’embouchure du Rio Besos – trois nautiques au NNE de Barcelone) offrent également de jour de bons amers à plus de 20 nautiques du port.
+Les deux tours du village olympique constituent d’excellents amers, elles ne sont portées que sur la carte7046.
+Il est difficile d’apercevoir le musoir de la digue Del Este. Par contre les quatre gros réservoirs blancs à 0,75 Nautiques au NE de l’embouchure du Rio Llobregat constituent un excellent amer pour une approche sûre. De nuit cap à l’ouest, les feux du cap San Sébastien, de la pointe Del Molino, du cap De Tossa, de Callela puis les deux principaux feux du port ( Monjuich et Llobregat) sont de précieux amers en raison de leur grande-portée.
+La pointe De Tordera apparaît comme le dernier écho radar fiable, la ligne de cote devenant ensuite trop uniforme. La bouée sierra (Racon) apparaît sur l’image radar à environ 10 Nautiques.
+Un dispositif de séparation de trafic obligatoire permet l’accès au port. Son entrée sud est délimitée  par la marque d’eaux saines (bouée Racon sierra). Large d’environ 900 mètres, il faut laisser cette bouée sur bâbord pour emprunter le rail montant axé au 347°. Ses limites sont à l’Est, la zone de mouillage Sud et à l’Ouest, la zone de navigation interdite.
+Pour accéder à la partie Nord du port de Barcelone, il faut avoir l’autorisation de Barcelona pilot avant de se présenter vers la bouée N (Racon N) et la passe nord et prendre le pilote à 1 nq des passes.
+Les deux tours du téléphérique Torre San Sebastian et Torre San Jame constituent deux excellents amers visibles de loin, même par temps de brume.
+
+L'atterrissage se fait sur les amers remarquables suivants :
+- La Racon N (41°20’053N – 002°12'008 E)
+
+- El Tribidabo  (φ :41°25’3 N – G : 002°06’8 E )
+
+- Le feu de Montjuich (φ : 41°21'600 N – G : 002°09’900E )
+
+- L’entrée des passes : (coin gauche : φ : 41°21’4 N- G : 002°11’0 E)
+                              (coin droit : φ : 41°21’4 N- G : 002°11’1 E)
+
+- Le feu bâbord (φ : 41°22'911 N – G : 002°10'979 E )
+
+- Le téléphérique (φ : 41°22'326 N – G : 002°10'803 E ) 
+et le World Trade Center (φ : 41°22'289 N – G : 002°10'898 E )
+
+- L’hôtel W (φ : 41°22’1 N – G :002°11’4 E )
+
+- Le feu rouge du quai du môle WTC Este (φ : 41°22'296 N – G : 002°10'977 E )
+
+Le feu bâbord (φ : 41°22'224 N – G : 002°10'921 E ) 
+et tribord (φ : 41°22'239 N – G : 002°11'068 E ) de la jetée du port de plaisance 
+
+- Le bureau Marine de Barcelone (φ : 41°22'544 N – G : 002°10'606 E )
+
+- La statue de Christophe Colomb (φ : 41°22'552 N – G : 002°10'669 E )
+
+  
+
+  l’entrée des passes 
+
+2.2. Veille radio
+- 02H00 avant l’arrivée, prendre contact sur VHF 16 puis dégagement sur VHF 10 avec le port (station civile abritant également le MRCC) pour confirmer l’HPA à la bouée sierra ou november (02H30 avant l’accostage).
+Indicatif de la station : BARCELONA TRAFIC
+BARCELONA TRAFIC fait prendre contact avec la station de pilotage qui demande à garder la veille sur VHF 14.
+Indicatif de la station de pilotage : BARCELONA PILOT ou BARCELONA PRACTICOS. 
+30 min et 2 Nq avant l’arrivée à la même bouée reprendre contact avec la station de pilotage, seule habilitée à donner l’autorisation d’embouquer le chenal.
+Décembre 2017 – Languedoc :
+Contact avec  « Barcelona Traffic » en entrant dans les TTW sur VHF 10, nous demandant de contacter sur VHF 14 « Barcelona Pilot ». Trois rolex ont été demandés par « Barcelona Pilot » ce qui a conduit à un accostage 1h plus tard que prévu initialement.
+Juin 2019 – Mistral :
+Appel sur VHF canal 10 avant la bouée « Sierra » (marque d’eau saine) et VHF canal 14 au nord de cette dernière.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+La batterie de salut est située au fort de Montjuich, elle répond coup pour coup au salut.
+L'accord  pour  le salut à la terre est pris par l'intermédiaire  du consul général avec le commandant du secteur naval de Barcelone.
+Salut aux bâtiments :
+Présence assez fréquente de bâtiments de guerre USN et italiens.
+Couleurs :
+08H00 et coucher du soleil (même après 20h00). En l'absence de bâtiments de guerre espagnols, la cérémonie peut être exécutée à 20h00.
+
+3.2. Pilotage
+Le pilotage est obligatoire dans le port. Le pilote monte normalement à bord 01 Nq au Sud del ‘extrémité Sud de la digue Del Este, par beau temps entre 500 et 300 yards des passes Sud ou à 01 Nq des passes Nord et par mauvais temps entre 300 et 500 yards des passes Nord.
+
+	
+
+Les pilotines sont des petites vedettes  à coque noire, pont orange portant une lettre P (blanche) de chaque coté de l’étrave et l’inscription PILOTS et PRACTICOS respectivement sur Bâbord et Tribord des infrastructures .
+A l’accostage, le pilote embarque par pilotine avant de franchir les passes et débarque par la pilotine.
+A l’appareillage, le pilote est présent à bord, il embarque par pilotine, bâtiment à quai. Il débarque avant de franchir les passes. 
+
+Les pilotes sont compétents, habitués à manœuvrer de grands bâtiments, généralement ponctuels, maîtrisant bien les remorqueurs. Ils parlent l’anglais et pour certains le français.
+La vitesse dans le port est limitée à 06 nœuds mais le pilote peut conseiller d’adopter 07 à 08 nœuds.
+A l’issue de l’accostage, le pilote demande que l’heure d’appareillage soit confirmée 30 minutes avant.
+Numéro de téléphone de la station de pilotage: 22 19 567.
+Des courants traversiers estimés de 02 à 03 nœuds peuvent se faire ressentir dans le port, notamment juste après le pont levant, étroitement liés à la nouvelle passe.
+Selon l’EMT en vigueur, une vedette de la guarda civil de couleur blanche et verte accompagne le bâtiment depuis la bouée sierra jusqu’à l’accostage et inversement à l’appareillage.
+L’accès aux quais du môle de barcelona se fait par la passe nord.
+
+l’EMT A était en vigueur. Une vedette de la Guarda civil a accompagné le bâtiment depuis la bouée sierra jusqu’à l’accostage.
+
+Décembre 2017 – Languedoc :
+Bon dialogue avec le pilote, le pilote est arrivé avec 45min de retard sans préavis et en reportant progressivement son heure d’arrivée. Une escorte de la Guardia Civil a accompagné le bâtiment depuis la bouée N jusqu’à l’accostage. Pour l’appareillage, le pilote est arrivé pile à l’heure d’appareillage, mieux vaut donc fixer un horaire 15min plus tôt.
+
+
+Juin 2019 – Mistral : Pilote très compétent et directif en chenalage, vitesse comprise entre 06 et 07 nœuds. La prise et le débarquement du pilote se sont effectués dans les passes.
+Lors de l’appareillage, le pilote a embarqué par la mer, dix minutes avant l’appareillage. 
+
+3.3. Remorquage
+Le port possède 7 remorqueurs et aucun pousseur :
+- 07 remorqueurs de puissance comprise entre 3200 et 5000 ch : JOAQUIM RUIRA, PAU CASUALS, MONTORNES, MONTJOI, MONTGAT, MONTORIOL et JOAN MIRO.
+Les manœuvres sont généralement effectuées remorqueurs en flèche AV et AR pour les gros bâtiments.
+Pour les bâtiments de moindre tonnage un remorqueur est fourni, il suit dans les eaux mais n’intervient qu’à la demande du bord via le pilote.
+A l’appareillage, le pilote est présent à bord, il embarque par pilotine, bâtiment à quai. Il débarque en principe avant de franchir les passes. Suivant le type de bâtiment, les moyens portuaires peuvent ne pas être demandés.
+
+Le MONTORIOL
+
+Le MONTBRIO 
+
+LE SALVADOR DALI
+
+PHM
+Le pilote a souhaité que l’échelle de pilote disposée sur tribord soit relevée à 1 m au dessus de l’eau afin que la pilotine accoste à couple. Le pilote, énervé, n’a pas du tout été  rassuré par la reprise de l’amarrage de l’échelle malgré nos démonstrations d’une bonne tenue. Il s’est finalement décidé à monter à bord par l’échelle disposée sur bâbord. Le reste de la manœuvre s’est déroulée dans une ambiance détendue et courtoise, mais a retardé de plus de 20 minutes notre accostage.
+A l’appareillage, les remorqueurs et le pilote sont arrivés avec du retard, décalant notre appareillage de 20 minutes. Le pilote ne nous a pas informés du mouvement d’un yacht venant du Muelle Nuevo, nous plaçant en situation de proximité avec celui-ci.
+Décembre 2017 – Languedoc :
+Les remorqueurs sont pris en fléchard avant et arrière. Ils sont rapides pour passer les remorques et sont pris juste avant de franchir les passes. La manœuvre a été faite remorque molle de bout en bout, les remorqueurs n’ont pas gêné la manœuvre et se sont tenus parés à intervenir au besoin. Seul point notable, la remorque du remorqueur arrière était en mauvais état.
+
+Juin 2019 – Mistral : 
+Deux remorqueurs pris en fléchards avant et arrière.
+
+
+
+3.4. Conditions d'accostage
+Le  trafic de passagers est assez important. Les mouvements sont constitués par une centaine de plaisanciers, des pêcheurs (sortant notamment au lever du jour), des cargos, des porte-conteneurs et des ferries (nuit et jour). 
+Le port de Barcelone est un port artificiel en évolution constante. Un pont construit entre la digue de l’est et le môle du Ponant réduit à 90m la largeur du chenal. Les deux tableaux du pont se situent à 18,50m au dessus de la mer. 
+Les extrémités des quais sont balisées par des feux rouges ou verts, selon le bord, placés sur des poteaux respectivement peints en rouge et vert. Le port est bien abrité des vents de terre (secteurs NW dominant) par contre ouvert aux vents de secteurs Est pouvant être violents. 
+                      
+Décembre 2017 – Languedoc :
+Accosté au quai Barcelona Est, cap au 031°. Vent du 045° pour 8nd avec un courant portant à l’Est pour moins d’1nd en passage à l’approche du pont. Manœuvre effectuée conformément au briefing. Afin d’éviter des grands changements de route, le dernier virage a été anticipé. Le bâtiment s’est alors présenté avec une pointe plus importante et la barre est restée à droite pour venir coller le cul du bâtiment. Le vent ayant tourné dans le port, il s’est retrouvé dans l’axe du bâtiment en final et a contribué à ralentir le bâtiment. L’ART n’a été utilisé qu’en final pour casser l’erre et coller le nez du bâtiment.
+
+
+Juin 2019 – Mistral : 
+Accosté au quai Muelle Principe de Espana, tribord à quai, cap au 186°. Vent NNE/ 05 à 10 nœuds, aucun courant constaté dans le port et une bonne visibilité.
+
+3.5. Amarrage
+
+Les bâtiments de guerre en escale sont généralement accostés au Môle WTC quai  EST, tribord ou bâbord à quai. 
+
+Les bâtiments de guerre en escale sont généralement accostés au quai ADOSADO, tribord ou bâbord à quai. L’effet de ressac peut y être important.
+- Quai du bassin national : 
+Au  Nord du quai Ouest se trouve le quai d'honneur, les fonds varient entre 8,50 m et 9,50 m au moins.
+L'accès à ce bassin est limité par les câbles du téléphérique aux navires ayant un tirant d'air inférieur à 60 mètres.
+La darse nord du bassin national n’est pas accessible, elle a été condamnée par une digue. 
+- Môle de Rompéolas : 
+Postes  d'amarrage  tout le long du môle pour les cargos - largeur  au sommet 90 m.
+La  nouvelle  contredigue est terminée ; au Nord de celle-ci  se  trouve un appontement de 500 m de long pour les pétroliers (appartient à la Campsa).
+Les môles de la contredigue et de l'Ouest servent au déchargement des cargos et porte-conteneurs.
+- Môle Word Trade Center  dit WTC:
+Les quais Nord et Sud du mole sont les points d’accostage principaux des ferries.
+La partie Nord, quai de 490 mètres orienté au 301° est en parfait état. Les tirants d’eaux maximum sont de 9,50 mètres dans sa partie Est et de 08 mètres dans sa partie Ouest.
+Le quai Est est orienté au 031° et fait 160m de long.
+- Quai de Barcelone partie Est
+Un poste d'embarquement a été construit pour les ferries 
+Septembre 2009 : la Lyre était accostée à ce quai cap au nord.
+- Môle du Levant : 
+Si les conditions d’approches sont aisées et les défenses nombreuses et en bon état, il faut se méfier de la verticalité du quai (celui-ci comporte des décrochements immergés). Malgré de larges défenses (1 m env.), l’aileron arrière du SUFFREN n’était qu’à 50 cm du quai.
+- Quai Adosado Prolongacion :
+Dans la partie sud de la Digue del Este, un nouveau quai est en cours de finition. Il est long de 470m et est orienté au 009. Il est équipé de bollards et de grosses défenses cylindriques tous les 20m. Ce quai est très sain mais reste très éloigné du centre ville.
+Un pont est en construction au coin N.E. du mole ADOSADO
+- Le quai  BOSH Y ALSINA :
+Il est réservé aux bâtiments de plaisance et n’est plus accessible aux grands bâtiments.
+- Port de plaisance : Marina Port Vell :
+ Il comporte 400 places. 
+- Quai Muelle Alvarez de la Campa / Muelle de Lepanto : des travaux de grande envergure sur des nouvelles installations portuaire sont en cours (Juin 2019) 
+- Quai Muelle Principe de Espana : Longueur du quai 1 000 mètres, orienté au 006°/186°
+Les bollards sont espacés de 25 mètres, il n’y a pas de marquages régulier sur le quai.
+Aucun ressac n’a été constaté. Fort trafic commercial.
+Au sud de ce quai, un autre quai situé perpendiculairement permet de s’accoster en RoRo (Darse Sud  « Darsena Sur »).
+
+Décembre 2017 – Languedoc : Quai Barcelone Est
+
+
+Juin 2019 – Mistral : Quai Muelle Principe de Espana
+
+
+
+
+
+3.6. Equipement des postes d'amarrage
+Le quai WTC, long de 160m, est parfaitement entretenu. Il est bien défendu par des défenses cylindriques (longueur 1,50m - épaisseur 1m)  tous les 10 m, les bollards étant espacés de 20m. La hauteur du quai est d'environ 2m.
+le quai WTC NORTE est très bien défendu par de grosses défenses cylindriques (Long 1,70 mètre, Diam 1,50 mètre) tous les 20 mètres, en alternance sont disposés des bollards de bonnes dimensions et en excellent état. La hauteur du quai est de 02 mètres. Il n’existe pas de moyens de levage sur ce mole autre que par voie routière.
+Une passerelle rétractable surplombe le quai en son milieu, permettant aux passagers des ferries de débarquer directement dans le World Trade Center.
+Un parking clos pouvant accueillir une quarantaine de véhicules occupe l’extrême partie Ouest du quai. Véhicules prévus pour embarquer dans les catamarans transméditerranéen qui s’accostent cul à quai dans cette partie.
+-  Le nouvel immeuble du World Trade Center peut constituer un masque important pour les transmissions syracuse, inmarsat ou HF, si le bâtiment est accosté dans la partie la plus à l’est de ce quai.
+-  Le quai perpendiculaire au quai WTC Norte est ouvert à l’est permet l’accostage à proximité sans souci de masque. En novembre 2003, le CASSARD a été contraint d’avancer de 40 mètres pour s’affranchir de ce masque.
+-  Par ailleurs, le téléphérique passe à l’aplomb de ce quai, ce qui rend le bâtiment vulnérable à une attaque terroriste menée de ce téléphérique. Une menace d’attaque à partir des bâtiments du World Trade Center doit également être prise en compte. De plus, la mise en place d’un périmètre terrestre de sécurité n’est pas possible en raison de la présence très proche de ces bâtiments. Enfin, en haute saison touristique, l’accès au quai est difficile étant donné le grand nombre de ferries qui viennent s’y accoster.
+
+- PHM
+Les PHM souhaitant s’amarrer bâbord à quai doivent s’accoster à l’extrémité Est, plaçant la passerelle au niveau du 5ème bollard en partant du coin Est. En se positionnant plus à l’ouest, la hauteur du World Trade Center interrompt la liaison SYRACUSE.
+
+- FASM
+- Des défenses cylindriques, séparés entre elles de 20m, ainsi que des bollards en bon état permettent la défense du quai BARCELONE NORTE où le Jean de Vienne était accosté.
+
+- Par ailleurs, la vulnérabilité de cet emplacement est due à la présence du téléphérique précédemment cité dont le parcours est illustré ci-dessous.
+
+un patrouilleur est en permanence basé à Barcelone.
+
+Le quai MUELLE est bien défendu par de nombreuses défenses cylindriques montées sur plots et espacées tous les 20m. 
+
+Le quai ADOSADO est très bien protégé.
+
+Le quai WTC Este est bien défendu par des défenses cylindriques espacées de 20m environ.
+Décembre 2017 – Languedoc :
+Le quai Est du môle Barcelona mesure 160m, il est orienté au 031°et est composé de 9 bollards espacés de 20m. Des défenses cylindriques d’1m de diamètre sont disposées sur des blocs bétons débordants de 1,50m le long du quai. La hauteur du quai est de 2m et la hauteur d’eau au moment de l’accostage était de 13,60m. De plus, 2 défenses de types « Yokohamas » de 2.50m de diamètre ont été disposées conformément à notre demande.
+
+
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de PHA
+
+PHA Dixmude – décembre 2015
+Le vent faible (SSE 2) a facilité la manœuvre d’accostage qui ne présente pas de difficulté majeure.
+La darse SAN BELTRAN offre un espace de manœuvre (500 m environ) suffisant pour un BPC.
+La présence d’une passerelle à passagers sur l’avant de notre poste impose un accostage parallèle au quai.
+Le marquage du quai, visible sur sa partie latérale, se fait tout les 50 mètres et débute (chiffre 1) à 25 mètres de l’extrémité EST du quai. Les bollards, en bon état, sont espacés d’un vingtaine de mètres environ.
+Le Dixmude était accosté au quai 18C du WTC (partie sud, voir photos). Quai correctement défendu, par des défenses cylindriques (1,50 m X 1,00 m) à l’identique du NORTE. Certaines défenses étant ovales, le bâtiment n’était pas en appui sur la totalité d’entre elles. Il n’a pas été nécessaire de demander la mise en place de Yokohamas. Hauteur du quai : 2.5m.
+
+PHA Mistral – Juin 2019
+Le PHA Mistral était accosté au quai Muelle Principe de Espana (Partie Sud), l’avant positionné à 25 mètres de l’extrémité Sud du quai et le tableau arrière était positionné au niveau d’un marquage blanc situé entre le 8ème et le 9ème bollard. Trois défenses de type « Yokohamas » ont été disposées le long du quai.
+Aucun problème pour la pose de la coupée et rien n’engage l’ouverture de la porte latérale. La porte arrière peut également être ouverte avec l’amarrage mais le double du traversier doit être choqué pour permettre la fermeture de celle-ci.
+
+ 
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Capitaine du port.
+Portal de la PAU, 6
+Port de Barcelone  318 8750
+Port Pilot  93 221 9567
+Port Emergency  900 100 852
+
+4.2. Circulation du personnel
+L’accès aux quais aux abords du World trade center est libre même pour les véhicules.
+La nuit, l’accès au Muelle Norte est fermé par un portail automatique équipé d’un interphone. Contrôles fréquents dans cette zone par la police portuaire lors d’escales de ferries.
+
+Certes, il y a un portail type automatique mais celui-ci est resté ouvert pendant toute la durée de l'escale.
+La police portuaire a effectué des contrôles peu fréquents et aléatoires au quai WTC Norte.
+
+Décembre 2017 – Languedoc :
+Contrôle  régulier par une patrouille de la police portuaire.
+
+Juin 2019 – Mistral : 
+Port aux normes ISPS, seule la circulation en véhicule est autorisée à l’intérieur du port.
+Patrouilles motorisées de la police portuaire ainsi que de la police nationale aux alentours du quai.
+Un dispositif  de protection (grillages) a été disposé tout le long du poste où était amarré le bâtiment.
+Les taxis sont autorisés à entrer dans l’enceinte du port mais le chemin d’accès au quai Muelle Principe de Espana n’était pas connu des chauffeurs. Le seul moyen d’accès au bord s’est avéré être le bus mis à disposition pour les permissionnaires.
+
+4.3. Consignes locales
+Aucune limitation imposée par les autorités espagnoles.
+Dernière rentrée fixée à 07h30 tous les jours sauf le dernier jour où elle est fixée à 01h00. Découchés autorisés.
+Décembre 2017 – Languedoc : 
+Le quartier du « Raval » n’est pas recommandé par les autorités espagnoles.
+
+4.4. Incendie
+En cas d'incendie, téléphoner aux pompiers de la ville : 080 ou 112 ou 253.53.53.
+Des cabines rouges et blanches sont disséminées dans le port et permettent des interventions immédiates. Il suffit d'en fracturer la porte pour disposer d'un extincteur mobile contenant 50 kg de poudre sèche (feux polyvalents).
+Décembre 2017 – Languedoc : 
+En cas d'incendie, téléphoner aux pompiers de la ville : 080 ou 112.
+Pas de dispositif particulier sur le quai.
+
+4.5. Douane – Police
+- Commissariat du port  93 224 06 08 ou  900 100 852 en cas d’urgence.
+- Quai  San Beltran  93 443 07 05 
+- Police locale  092.
+- Police Nationale  091.
+La police espagnole et la garde civil assurent une surveillance du quai. De nombreuses rondes sont effectuées la nuit et un périmètre de sécurité est mis en place à la demande.
+Les services de la douane de l'aéroport sont fermés en HNO et les week-ends. Il est très difficile de sortir des colis de l'étranger pendant ces créneaux. Le déplacement d'un militaire en tenue de sortie est de nature à susciter la bonne volonté des autorités espagnoles.
+Les quais sont équipés d’un système de surveillance vidéo Présence d’une enceinte grillagée autour des postes d’amarrage du « Muelle adosado ».
+
+4.6. Autorisations diverses
+Les plongées sous coques sont autorisées à condition d’en faire la demande aux autorités du port. Un plongeur de la Guardia Civil accompagne les plongeurs. Pour les petits bâtiments, un appel sur VHF 10 avant et après la plongée suffit. Pas de présence de plongeur de la Guardia Civil.
+Suite aux mesures EMT, une plongée sur l’emplacement d’amarrage par le personnel du port est effectuée juste avant l’accostage du bâtiment.
+Les mouvement d’embarcations sont autorisés le jour. Il faut en faire la demande dans la lettre d'escale.
+Vol d'hélicoptère : le décollage et l'atterrissage d'un hélicoptère à partir d'un bâtiment à quai sont soumis à l'autorisation préalable de l'autorité du port ( 318.87.50 : département exploitation) en formulant une demande spécifiant la date, l'heure, le type d'aéronef, le nombre et le lieu exact de stationnement du bâtiment dans le port. 
+
+
+Plongées : Envoi du programme de plongée en avance de l’escale vers l’AD et le Consulat. Organisation sur le quai le premier jour avec la Guarda Civile. Deux plongées effectuées en présence de 2 plongeurs de la Guarda Civile.
+
+5. RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Décembre 2017 – Languedoc :
+Monsieur Cyril PIQUEMAL : cyril.piquemal@diplomatie.gouv.fr
+22 bis Ronda Universidad
+08007 Barcelona
+ 93.270.30.00 -  699 30 07 51 (portable)
+E.mail : info@consulfrance-barcelone.org
+Fax : 93 270 30 49
+
+- Consul général adjoint : Mme Isabelle Marques-Gross (2010)
+ domicile 93.204.30.14
+ portable 699 300 752
+- Agent de permanence du consulat : M. José Navarro
+ consulat 93.270.30.00
+ portable 699.300.750
+Site Internet du consulat général : www.consuffrance-barcelone.org
+- Chef de chancellerie : M. Guy-Paul Poupin
+ domicile 93.225.48.44
+ portable 649.898.221
+- Ambassade de France à Madrid :
+ 91 423 89 00
+Officier d’astreinte  606 43 88 76
+Sous-Officier d’astreinte  629 65 79 12
+b) Militaire
+ADA Marine : CRC2 Dominique BUCAS – 00 34 605 849 236 (portable) – dominique.bucas@intradef.gouv.fr
+Assistant de l’ADA : Major Geneviève PONTONNIER – 00 34 651 981 120 – genevieve.pontonnier@intradef.gouv.fr
+c) Personnalités françaises diverses
+Colonie française assez importante (banques, associations, lycée français de Barcelone, etc...).
+Président de l'association générale des anciens combattants français de Barcelone :M. Emmanuel ESCAMILLA.
+5.2. Autorités locales
+a) Civiles
+- Président de la Généralité de Catalogne,
+- Gouverneur civil,
+- Maire de Barcelone,
+- Président du parlement catalan,
+- Chef Suprême de la police,
+- Sous Délégué du gouvernement en Catalogne.
+b) Militaires
+- Commandant de la 4ème région militaire (général de corps d'armée)
+- Gouverneur de la province militaire de Barcelone
+- Commandant le secteur aérien (général de brigade), ou colonel
+- Chef du secteur naval de Catalogne CV Javier Yusty Garcia
+- Commandant militaire de la Marine à Barcelone (capitaine de Vaisseau) CV Tourino
+- Chef des services territoriaux de la région pyrennées Général José Miguel Alcazar
+- Chef du secteur aérien de Barcelone Colonel Antonio Cabréra Santa Maria
+c) Religieuse
+- Archevêque de Barcelone.
+
+5.3. Visites
+Les visites habituelles organisées par le consulat sont les suivantes :
+- Le chef du secteur naval de Catalogne (Capitaine de Vaisseau),
+- Le chef des services territoriaux de la région Pyrénées et commandant militaire de Barcelone et Tarragone (Général),
+- Le chef du secteur aérien de Catalogne (Colonel)
+
+6. TELEPHONES UTILES
+
+Très bon fonctionnement des réseaux de téléphonie mobile grâce aux accords avec les opérateurs français.
+. Pour appeler la France en PCV ou au moyen d’une carte France Télécom composer le 900 99 00 33 de n’importe quelle cabine.
+Pour consultation d’un numéro de téléphone en Espagne, composer le 11818. Pour consultation d’un numéro de téléphone en France, composer le 11825.
+Numéros de téléphones utiles
+- Mairie BCN (renseignements généraux) :  010
+- Téléfonica (service technique lignes téléphoniques provisoires)  900 30 11 72
+- Otto Schwandt (enlèvement des détritus) :  93 223 40 97 (fax 89 90)
+- Commissariat du port :  93 224 06 08
+- Urgences police du port :  900 10 08 52
+- Amirauté espagnole (secteur naval de Catalogne) :  93 318 02 28
+- Corporacion de Practicos del Puerto de Barcelone (pilote et moyens portuaires) :
+ 93 221 95 67 -  93 221 89 90 – Fax 38 95
+
+- JEAN DE VIENNE 2010 :
+Le bord a disposé de 3 téléphones portables espagnols mais d’aucune ligne filaire.
+
+Décembre 2017 – Languedoc : 
+Le bord a disposé de 4 téléphones portables espagnols. Aucune ligne filaire n’a été installée.
+
+Juin 2019 – Mistral :
+Le bord a disposé de onze téléphones portables espagnols. Aucune ligne filaire n’a été installée.
+Aucun brouillage SYRACUSE n’a été constaté.
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+Toutes  demandes  s'effectuent par l'intermédiaire de  l'attaché au consulat général.
+ bureau 317.82.08. 
+ domicile 353.36.66.
+Sociétés :
+- Société CAMPSA, adresse télégraphique CAMPSA FACTURIA - BARCELONA.
+- Compagnie logistique des hydrocarbures REPSOL MADRID (possibilité de ravitaillement par citerne flottante (débit 110 m3).
+Appellation locale des produits :
+- GAZOLE ... : MARINE GASOIL
+- MAZOUT ... : MAZOUT INTERMEDIAIRE SIX
+Mode de livraison :
+- par citerne flottante pour les deux produits,
+- par camion de 5 à 20 m3 pour le gazole.
+Tous les accordements sont possibles : national ou OTAN. Avec les camions citernes, il est parfois nécessaire d'utiliser le raccord  adaptateur 150/100 (filetage - bride plate)
+Les bulletins d'analyse des produits ne sont pas remis à la livraison  des produits. Ils doivent être demandés lors de la commande.
+Septembre 2009 – LYRE : livraison de 20 tonnes de gazole par la société REPSOL. Gazole de bonne qualité. Relevé du compteur le dernier jour.
+
+- La livraison par barge automotrice (en excellent état et avec un armement très professionnel) à couple du bâtiment. 205 M3 de gazole ont été approvisionnés par la société DAN BUNKERING. La quantité délivrée était conforme à la demande. Le gazole était de qualité acceptable mais le bulletin d'analyse était très incomplet et le minimum requis dans le message de confirmation n'apparaissait pas. 
+Le raccordement s’est fait comme l’indiquent les photographies suivantes.
+ 
+
+7.2. Eau
+
+Eau douce 
+Tous les quais sont équipés de nombreuses bouches avec compteur. Le raccordement se fait avec un raccord OTAN. L'alimentation est continue jour et nuit (débit 150 t/j) mais l'eau est  fortement chlorée à la limite de l'utilisation comme eau de boisson.
+A l'arrivée du bâtiment, un représentant du service des eaux (Junte del  Porto  situé  dans  l'immeuble près de la  porte  Sud  du quai national) est présent. Le bâtiment fourni un raccord OTAN. Un compteur fixe est déjà installé.
+Le raccordement en eau douce peut également se faire par un raccord monté sur une manchette de diamètre 70mm adaptable à nos manches de ravitaillement. 
+Eau distillée
+Possibilité d'embarquement à régler par l'intermédiaire du consulat 
+Eau distillée d'excellente qualité.
+raccordement a été effectué par les techniciens du port. Relevé du compteur effectué le dernier jour de l’escale.
+QUAI BARCELONA NORTE – : Le port a fourni l’adaptation suivante : manche de 45mm (d’un coté raccord OTAN et de l’autre raccord Guillemin de 45mm)
+
+Bâtiment amarré au quai Barcelona Norte. Branchement en eau douce sur le quai. Raccord fourni par les services portuaires. L’agent maritime a facturé l’utilisation d’un compteur. La pression de refoulement était d’environ 5,5 bars.
+
+Juin 2019 – Mistral :
+Bâtiment à l’autonomie en eau douce durant l’escale
+
+Eaux usées
+La mise à disposition d'une citerne le long du bord pendant toute l'escale a parfaitement répondu au besoin du bord.
+
+7.3. Electricité
+Le quai Barcelona Norte n’est pas équipé pour une alimentation des bâtiments  par la terre.
+Le quai Muelle Principe de España n’est pas équipé pour une alimentation des bâtiments  par la terre.
+
+Juin 2019 – Mistral :
+Bâtiment à l’autonomie en électricité durant l’escale.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Shipchandler recommandé par le consulat et offrant de bonnes prestations :
+MLS – Consignataire – ( Méditerranean Logistic Service Itd )
+Mr Alfonso BLANCH
+Avenida Fransesc Cambo 1°
+08003 Barcelona
+ 93.319.63.18 – Portable : 629.464.146 – 24h sur 24h – Privé : 93.721.35.36
+Fax : 93.721.35.36
+Le marché couvert (à gauche en remontant les ramblas) est également très intéressant pour les produits frais.
+
+- FASM  2010 :
+Prestations effectuée par la société « CISAM ship suppliers ». La qualité des produits livrés est excellente pour un rapport qualité/prix tout à fait intéressant. Les horaires de livraison demandés ont été respectés.
+
+- COMMANDANT BIROT 2015 :
+Ship mandaté par l’adjoint de l’attaché de défense:
+Société Marmedsa - Isaac RubioBarcelona OperationsMarmedsa Noatum Shipping Agency 
+M +34 659 386 685 (Isaac)C/ Atlàntic, 112-120 - Edificio Norai08040 Barcelona (Spain)www.marmedsa.com 
+Prestation satisfaisante mais frais de livraison particulièrement élevés (180 EUR par jour pour livraison du pain).
+
+- PHA MISTRAL 2019 :
+Soutien assuré par : GDL GROUP représenté par Mme Cristina SAN MIGUEL
+		        ESTELA SHIPPING représenté par Mr Romy BOURGUIGNON
+Les services sont de très bonne qualité.
+
+8. POSSIBILITES MEDICALES
+
+8.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+Décembre 2017 – Languedoc : Pas de recommandation spécifique à l’escale
+
+8.2. Service sanitaire du port : urgences, ambulances
+Le  service d'assistance médicalisée urgente est assuré à Barcelone  par la Croix Rouge. Permanence 24 h/24 h :
+- Urgences : composer le 112 pour joindre une permanence d’urgences (ambulance, SAMU, police, pompiers…………).
+- Urgences dans le port de Barcelone (accidents, feu…) : 900 100 852
+Numéro de la croix rouge : 93 300 65 65
+Numéro ambulance/SAMU : 061
+
+8.3. Hôpitaux et formalités d'admission
+En cas d'hospitalisation, prévenir le consulat général de France :
+ 317.81.50 - 317.82.08 - 317.82.58 - 317.20.99 (lignes directes).
+
+Etablissements non spécialisés : 
+Hospital del Mar (le plus proche du port : urgences tout venant)
+Passeign Maritim de la Barceloneta, 25. 
+Tel : 00 34 932 48 30 00
+Hospital Creu Roja de Barcelona (avec caisson hyperbare)Dos de Maig, 30108025 BARCELONA  Tel : 00 34 93 433.15.51 ( ou 00 34 93 440 75 00)
+Clinica Corochan (service d’urgence 93 254 58 07)
+Carrer de Buïgas, 19, BarcelonaTel :00 34 93 254 58 00
+
+9- DISTRACTIONS
+
+Liens internet vers les sites utiles : Sport , Clubs officiers - Foyers du marin, Excursions, Spectacles, Hôtels Restaurants
+
+-Cérémonies et fêtes locales
+
+Nombreuses fêtes populaires. :
+- 5 janvier défilé des Rois Mages.
+- 17 janvier calvacade de Els Tres Tombs.
+- 23 avril fête de Saint-Georges, patron de la Catalogne, cérémonies de la semaine sainte : procession du vendredi saint.
+- Fête Dieu (Corpus Christi) à ne pas manquer.
+Pendant l'été :
+- 23 juin Saint-Jean.
+- 28 juin Saint-Pierre.
+- 15 juillet Vierge de Carmen.
+- 24 juillet Saint-Jacques Apôtre.
+- 11 septembre, fête de la Catalogne
+- Fin septembre, fête de la Merci au programme très varié.
+Foires - Expositions
+- Janvier salon nautique.
+- Avril salon de l'automobile.
+- Juin foire exposition internationale
+Décembre 2017 – Languedoc :
+Parc Port Aventura situé à Salou (compter 1h15 – 1h30 par autoroute)
+Entrée Parc : 47€
+Entrée Parc + Ferrari World : 55€
+Pass illimité : 53€ (donc entrée parc + pass : 100€)
+Horaires d’ouverture : 10h - 19h en décembre (que le week-end)
+Parking payant
+
+Pour louer une voiture, le service SIXT situé proche du monument de Christophe Colomb est très arrangeant. Prix pour la location d’une voiture pour 7 personnes pendant 24h : 150€.
+
+10- CULTES – CIMETIERES
+
+Cimetière français :
+Cimetière principal à côté de Montjuich
+Décembre 2017 – Languedoc :
+Horaires de la cathédrale :
+messes en catalan:
+	Semaine : 9h, 10h, 11h,19h
+	Dimanche : 9h, 10h30, 13h, 19h
+Messes en Castillan:
+	Semaine : 12h
+	Dimanche : 12h, 18h
+Messes anticipées à 18h en castellan et19h en catalan
+
+Laudes :
+	Semaine : 08h45
+	Dimanche : 10h
+
+Vespres :
+	Semaine : 18h45
+
+Horaires de confession :
+	Semaine : de 09h30 à 12h et de 18h à 19h
+	Samedi : de 10h à 12h et de 17h30 à 19h
+	Dimanche : de 10h30 à 13h et de 17h30 à 19h

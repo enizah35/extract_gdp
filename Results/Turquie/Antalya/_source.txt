@@ -1,0 +1,2064 @@
+### SOURCE: GDP Antalya - LRN.doc
+ 
+Guide particulier du port de ANTALYA
+(Turquie)
+
+Edition : 1999      
+                                           
+Dernière correction :                                     
+Novembre 2024
+
+Derniers Bâtiments ayant fait escale dans ce port :     
+DUPLEIX:                                                   	Septembre 2005   
+CDT DUCUING :				Novembre 2005
+LA MOTTE-PICQUET :			Mai 2006
+JEAN DE VIENNE				Septembre 2012 
+LV LAVALLEE				Juillet 2013    
+LANGUEDOC                                          	Janvier 2019
+AUVERGNE					Mai 2022
+LORRAINE 					Novembre 2024
+
+Sommaire
+
+1. APERCU GENERAL
+Généralités historiques et géographiques. 
+
+2. ATTERRISSAGE 
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/PHA.
+
+4. CONSIGNES DU PORT 
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone. 
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+6.6. – Agent maritime.
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles. 
+7.2. – Eau. 
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES 
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS 
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   		-  Biographies
+II 		-  Cartes – Plans
+III 		– Fiches de manœuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– PHA
+III.V. 		– BRF
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+A la jonction de la côte lycienne et de la plaine de Pamphylie, célèbre depuis l'antiquité pour ses orangeraies et ses plantations de coton, la ville d'Antalya, en pleine croissance démographique avec plus d’un million d’habitants, est l'une des trois escales possibles en Turquie pour les bâtiments de la Marine Nationale (avec Istanbul et Izmir). Canakkalé est moins facile dans le courant des Dardanelles, Golcuk rarement pratiquée en mer de Marmara).
+La ville est séduisante, au fond d'un golfe dominé à l'Ouest par la chaîne lycienne du Taurus, de laquelle émerge le mont Olympe de Lycie (Tahtail dagi 2 366 m).
+La ville elle-même connaît un essor rapide provoqué par le développement du tourisme et du secteur tertiaire. Une zone franche est en cours d'aménagement dans le port. Celui-ci achevé en 1983 est situé à 9 Km à l'Ouest de la ville. Ville universitaire, elle est le coeur d'une " rivièra" qui attirera en toutes saisons de nombreux touristes européens et russes. C'est le point de départ idéal pour de nombreuses excursions vers des sites antiques remarquables, en Lycie (Phaselis, Olympos, Myra) et en Pamphylie (Pergé, Aspendos et Sidé). Le port d'Antalya reçoit régulièrement des bâtiments de la 6ème Flotte américaine, en particulier des porte-avions nucléaires (mouillage de l’USS Eisenhower en 2011).
+Depuis quelques années, Antalya connaît un développement exceptionnel. La région accueille plus de 10 millions de touristes par an dont beaucoup d’allemands, de plus en plus de russes et des français (présence de 3 Club Med). De nombreux congrès internationaux se déroulent à Antalya.
+Un port destiné à accueillir les grands navires de croisière est en cours de construction à l’ouest d’Antalya. 
+En bref, il apparaît en 2012 que l’escale d’Antalya est toujours particulièrement intéressante tant du point de vue technique que sécuritaire et touristique.
+
+Janvier 2019 – Languedoc : Pas d’informations complémentaires aux éléments de l’Aconit de décembre 2018.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Les I.N. (D 6) page 223 et la carte 6993 de Kas à Anamar Buruv ne donnent pas de renseignements très détaillés. Ce guide du port fournit une photocopie de la carte turque n° 322 de la baie d'Antalya Armalya Korfezi déjà plus précise ainsi qu'un schéma du port.
+Cartes utilisées :
+- cartes turques 3221 et 3222, 3653, 3652 et 3651
+Janvier 2019 – Languedoc : Idem Aconit
+
+Mai 2022 – FREMM Auvergne :
+Carte anglaise GB242 (commande en hors portefeuille au SHOM)
+ENC : TR403222, TR503221, TR63221A (port Antalya Limani)
+Novembre 2024 – FREMM DA Lorraine :
+Idem FREMM Auvergne en Mai 2022
+
+2.2. Caractéristiques particulières
+Vaste golfe ouvert sur 117 M entre Taslikburuv (Cap Kelidonia) et Anamur Burnu, en bordure d'une plaine flanquée de montagnes à l'Ouest et à l'Est, il est profond et clair de dangers. L'ancien et le nouveau port d'Antalya sont situés dans l'angle N.W. du golfe.
+L’atterrissage radar est aisé, l’atterrissage optique est plus difficile en raison du peu d’amers remarquables.
+Le mât TV sur les hauteurs de Sançinar Dagi est un amer remarquable qui se voit de très loin.
+Courant
+Porte généralement à l'Ouest, mais est irrégulier près de Taslik Burnu. Sur la côte Est du golfe, il s'infléchit vers le Nord.
+Côtes et amers (L.F DE p.144)
+- Taslik Burnu (Cap Kadidonia) - Tourelle blanche à 227 m. L’extrémité du cap est marquée par un feu auxiliaire.
+- Tahtaliday (Mont Taktalu) - 2 366 m.
+- Ile de Besadalar - 140 et 150 m.
+- Kücük Cavus Burnu - Pylône blanc et maison 10 cm (MO (A) B. l5S.).
+- Koca Burnu - Falaise abrupte et blanchâtre marquée par les pylônes d'un phare 
+(E.B. lO s).
+- Chaîne de montagnes élevée longue de 12 m vers le Nord.
+- Baba Burnu - Cap remarquable par ses falaises en surplomb porte une tour blanche d'un phare (E.B. 6s).
+L'atterrissage est facile. Même s'il n'existe pas de nombreux feux (uniquement les feux des jetées du port de plaisance, du port militaire et de commerce), l'image radar due aux sommets élevés en bordure de mer est excellente.
+- Le restaurant panoramique (Casino) est un excellent amer. 
+Cet amer se situe au sommet du mont TUMECK (618 mètres), sa position est 36°49'300 N - 030°35'021 E. La carte mentionne seulement un casino au sommet.
+
+Septembre 2012 – FASM Jean de Vienne : Les feux de jetée d’entrée du port sont peu visibles, leur couleur se confond avec les grues situées en arrière plan quand on arrive du sud.
+L’hôpital indiqué sur SENIN et sur les cartes est un immeuble de couleur marron avec une cheminée bien visible à proximité. Cet amer peut servir de relèvement constant pour la présentation sur le port.
+
+Janvier 2019 – FREMM Languedoc : Dans le chenal d’accès, il faut prendre de préférence le hangar blanc en relèvement constant car bien visible.
+
+Mai 2022 – FREMM Auvergne :
+Un restaurant panoramique ainsi d’une antenne téléphonique sont situés à l’Est du port et est remarquable de loin.
+
+Novembre 2024 – FREMM DA Lorraine :
+
+2.3. Mouillages extérieurs
+Les mouillages extérieurs pratiqués par les marines occidentales pour les bâtiments à propulsion classique sont situés en trois zones distinctes depuis le 30 octobre 1993 :
+- à 1750 yards du quai du port de plaisance, un mouillage est situé en 36°52'29" N - 30°41'23" E.
+- à 1300 yards du port de plaisance, un mouillage situé au 36°52'29" N - 30°41'53" E par fond de 37 à 42 m est utilisé par les porte-avions nucléaires américains.
+- un mouillage en 36°49'29" N - 30°40'53".
+Le gouverneur d'Antalya a interdit les mouillages face au port de plaisance en principe pendant la saison touristique (1er juin au 31 octobre).
+Mouillage sud du feu rouge de la jetée d'ANTALYA 1000 m. à 2600m, fond de sable et vase, de bonne tenue.
+Mai 2022 – FREMM Auvergne :
+
+2.4. Heure en service
+L'heure légale turque est toujours en avance d'une heure sur l'heure légale française "Bravo en hiver et Charlie en été".
+L’heure en vigueur est le fuseau « CHARLIE » (UTC+3) toute l’année.
+Mai 2022 – FREMM Auvergne :
+La Turquie est toute l’année au fuseau « Charlie » (UTC +3h)
+2.5. Veille radio
+La veille radio est assurée par le port de commerce sur le canal VHF 16.
+Mai 2006 : Le pilote a demandé de prendre contact avec les garde-côtes sur VHF 8 qui assuraient la protection du bâtiment.  
+Septembre 2012 – FASM Jean de Vienne : la fréquence de travail est le canal 12.
+Mai 2022 – FREMM Auvergne :
+Liaison avec « Antalya Pilot » sur VHF 12 ou 16
+Novembre 2024 – FREMM DA Lorraine :
+Tentative de contact avec « Antalya Port Control » et « Antalya Pilot Station » sur VHF 12 ou 16 infructueuse avant 07h00 C. 
+Contact établi à 07h05 C avec « Antalya Pilot Station ». 
+Le veille radio ne serait possiblement qu’assurée à compter de 07h00 du matin. 
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+En cas de visite officielle, il est possible de faire, conformément aux usages internationaux un salut de 21 coups de canon.
+Mai 2022 – FREMM Auvergne :
+Escorte effectuée par deux embarcations de patrouille. Contact effectuée sur VHF16 puis canal de travail 8.
+
+Novembre 2024 – FREMM DA Lorraine :
+Accompagnement effectué par un patrouilleur « TGCS 105 » qui est venus à la rencontre de la Lorraine à environ 6nq de l’entrée du port d’Antalya. Pas de contact VHF établi. Idem pour l’appareillage le 11/11/2024.
+
+3.2. Pilotage
+Le pilote est obligatoire. Il embarque à près de 500 yards des passes (pilotine rouge). Il a 1 ou 2 remorqueurs à ses ordres. Une équipe de quai est prête pour l'amarrage.
+Contact avec le pilote peut être pris sur canal VHF 16. La fréquence de travail est sur le canal VHF 12.
+Ils donnent des indications sans intervenir par eux-mêmes.
+Septembre 2005 – FASM Dupleix : Pilote embarqué à 1000 yds des passes. La pratique de l’anglais par les pilotes reste aléatoire.
+Mai 2006 – FASM La Motte-Picquet : la manœuvre a été effectuée sans les remorqueurs la première fois. Les deux pilotes employés étaient compétents, coopératifs et leur anglais correct (compréhensible). Ils ont réussi à se faire obéir des remorqueurs sauf un largage sous tension lors du deuxième appareillage.
+Septembre 2012 – FASM Jean de Vienne : Pilote embarqué à la bouée de prise de pilote. Pilote anglophone compétent et qui adhère facilement à l’idée de manœuvre du commandant.
+Un premier contact radio (VHF 16 dégagement 12) a eu lieu deux heures avant l’accostage (indicatif « Antalya Port Control »). Un deuxième contact avec les autorités portuaires a eu lieu 3 nq avant le point de prise de pilote (confirmation des moyens et de l’heure d’accostage).
+Janvier 2019 – FREMM Languedoc : Prise de contact à 07h00C (pour une prise de pilote à 08h30C) afin de confirmer l’heure de prise de pilote ainsi que notre demande de moyens puis 20min avant la prise de pilote. Pilote, pris à l’heure convenu, calme et compétent. Il s’est conformé à l’idée de manœuvre du LGC et n’est jamais intervenu dans sa réalisation. Il a préféré utiliser la remorque du remorqueur AR plutôt que celle du bord. Il a très bien guidé le bâtiment pour son positionnement le long du quai. A débarqué par la porte de bordée.
+Mai 2022 – FREMM Auvergne :
+Prise de contact établit à 07h45C pour une prise de pilote à 08h30C afin de confirmer les horaires ainsi que les moyens. Le pilote est anglophone et professionnel. Il n’est pas intervenu dans la manœuvre. 
+
+Novembre 2024 – FREMM DA Lorraine :
+Accostage 05/11/2024 : Pilote professionnel possédant un très bon niveau d’anglais.
+Conseillé judicieux, il indiquait en cours de manœuvre, les repères visuels pratiques pour naviguer en eaux saines. La manœuvre proposée par la Lorraine lui convenait et celui-ci ne s’est pas montré intrusif. En contact avec les équipes de quai par téléphone, il a contribué au repositionnement des défenses Yokohamas avant de coller le bâtiment au quai. Une caméra GO PRO® était fixée sur son casque. Celle-ci ne paraissait pas en fonction. Le personnel en passerelle a tout de même retiré sa bande patronymique.
+
+Appareillage 11/11/2024 :
+Pilote nommé Yusuf ONEN, très agréable, professionnel et parlant très bien anglais. 
+Il a été assez directif durant la manœuvre et de bon conseil.
+Celui-ci a embarqué à bord muni d’une caméra GO PRO® en fonctionnement fixée sur son casque. 
+La GO PRO était en fonction de son embarquement à bord jusqu’à la fin du briefing manœuvre Pilote/CDT/OFFFMAN en passerelle. Le pilote l’a arrêtée au moment où il s’est délesté de son casque durant la manœuvre. Le personnel en passerelle a retiré sa bande patronymique.
+Son débarquement s’est fait sur l’axe de sortie du port au 042° a été légèrement compliqué. 
+La pilotine « ATLAS 2020 » c’est tout d’abord présenté sans prévenir sur bâbord (au vent) pour réembarquer le pilote (bâbord au lieu de tribord). Une fois repositionnée sur Tribord, après que le pilote ait débarqué, malgré une vitesse de 03nd, celle-ci a eu des difficultés à se décoller du bâtiment (dévers de coque). L’OFFMAN a demandé à réduire en allure afin d’aider la pilotine.
+
+
+3.3. Remorquage
+Septembre 2005 – FASM Dupleix :  Remorqueurs utilisés en fléchards à l’accostage et à l’appareillage. Pas de remarques particulières pour l’accostage. A l’appareillage, le remorqueur arrière a largué sous tension après s’être fait surprendre par la reprise d’erre en avant du bâtiment.
+Mai 2006 : Les remorqueurs manœuvrent mal : ils se présentent loin et veulent une remorque longue. Ils ne connaissent pas la position « pousseur-tireur » qui est moins dangereuse pour les lignes d’arbres. Ils peuvent pousser sans bosse si la vitesse est inférieure à 2-3 nds. Les deux pilotes ont cependant su les canaliser et obtenir ce qui était prévu, l’un en pousseur (AV) et l’autre en fléchard (AR) sauf lors du dernier appareillage, le fléchard AR a largué sous tension lors de la reprise d’erre en avant sans ordre du pilote. La remorque était celle du bord (longueur : 35 m). 
+ 
+Septembre 2012 - JEAN DE VIENNE : les remorqueurs (puissance 2200CV) sont apparemment de très bonne qualité et bien employés par le pilote. A l’accostage, ils ont simplement accompagné la manœuvre en se tenant prât à pousser. A l’appareillage, ils ont travaillé avec remorques longues fournies par le bord et larguées ensuite sous légère tension ; ils obéissent immédiatement.
+
+Janvier 2019 – Languedoc : Le remorqueur AV est resté libre en voltigeur et n’a jamais été utilisé. Le remorqueur AR a été utilisé en pousseur-tireur (première à Antalya) et a fourni sa remorque. Il n’a jamais été utilisé. En revanche il a fallu l’intervention du pilote pour qu’il se présente sur le bon chaumard (zone de poussée pour les remorqueurs).
+Mai 2022 – FREMM Auvergne :
+Deux remorqueurs de type classique était paré pour notre arrivée. Un remorqueur a été pris en pousseur tireur sur l’ARR TD sur l’axe au 222, avant le franchissement des passes. La remorque a été fournie par le remorqueur, elle est restée molle durant toute la manœuvre. L’autre remorqueur est resté en voltigeur sur l’AV. Aucune manœuvre dangereuse des remorqueurs à souligner.
+
+Novembre 2024 – FREMM DA Lorraine :
+
+Accostage 05/11/2024 : 
+Deux remorqueurs ont été demandés (remorqueur ALEXANDRE THE GREAT à l’avant et l’IXUS à l’arrière). Seul celui de l’arrière a été pris en fléchard. Il a fourni la remorque. 
+Le remorqueur avant est quant à lui resté en voltigeur et n’a pas servi durant la manœuvre.
+
+Appareillage 11/11/2024 : 
+Deux remorqueurs ont été demandés et mis à disposition (remorqueur ALEXANDRE THE GREAT à l’avant et l’IXUS à l’arrière). Seul le remorqueur arrière a été pris en fléchard. Le bord a fourni la remorque. L’IXUS a à plusieurs reprises laissé trainé la remorque à l’eau.
+Le remorqueur avant est quant à lui resté en voltigeur et a accompagné le bâtiment jusqu’au franchissement des passes du port d’Antalya. Il n’a pas servi durant la manœuvre
+3.4. Conditions d'accostage
+Le port est protégé par deux jetées brise lames de 1440 m et de 650 m. La passe fait environ 200 mètres de large et la zone de manoeuvre environ 200 de diamètre. La hauteur d'eau dans la zone d'approche est de 14 mètres. Dans le port, la hauteur d'eau moyenne est de 10 mètres.
+A 5 M au S.W. de la ville, le nouveau port est protégé par deux môles courbes de 1 500 m et 700 m. L'entrée ouverte au N.E. est large de 130 m. Un schéma détaillé du port est joint.
+Demander à accoster dans le port civil, de préférence au port militaire. L'accès à la ville en est facilité et il est possible d'accéder aux deux cabines téléphoniques à carte situées près du quai passager.
+Les équipes de quai, très militaires, sont d'une remarquable efficacité. Chaque binôme, en face de chaque bollard, était équipé d'une gaffe lors de l'accostage de la " RANCE".
+Le JEAN BART a accosté au quai T.M.O. dans la partie Nord. Il est important de laisser une place suffisante pour l’accostage de ferries dans la partie sud. Une grille disposée perpendiculairement au quai sépare le quai T.M.O. en deux.
+Les postes 9 et 10 sont défendus par de nombreux pneus (véhicules) mais l’emploi de nos défenses reste nécessaire. 
+Juin 2000 : au poste 9 (quai des passagers). La longueur est environ 130 mètres et est défendu par des pneus espacés d’un mètre. Néanmoins, le bâtiment a utilisé ses deux défenses type « pronal ». 
+Juin 2000 – FAA Cassard : Accosté bâbord à quai au poste 09. L’extrémité du quai était occupée par une barge gigantesque et au cul de la barge un petit bâtiment de transport de loisir. L’espace restant était de 160 mètres. Le vent dominant était de Nord pour une dizaine de nœuds pendant toute la journée.
+
+Septembre 2012 – FASM Jean de Vienne: Bâtiment accosté bâbord à quai au poste 09.  Le quai était libre lors de l’accostage, un yacht était accosté poste 8.  Les postes 9 et 10 sont défendus par de nombreux pneus (véhicules) mais l’emploi de défenses reste nécessaire Vent légèrement collant lors de l’accostage, les moyens ont été pris dans la darse d’évitement à la hauteur du feu nord de la jetée. Accostage effectué en douceur, les remorqueurs (puissance 2200CV) sont de très bonne qualité et très bien employés par le pilote. Appareillage avec les remorqueurs car un yacht de croisière de plus de 200m et de 40 m de large empêchait une manœuvre en marche arrière sans l’aide des moyens. L’espace de manœuvre reste restreint au niveau du poste 9 et ne permet pas un retournement.
+Janvier 2019 – FREMM Languedoc : Bâtiment accosté quai n°8. Peu de bollards sont présents sur le quai (4) mais de nombreux anneaux sont disponibles pour effectuer un amarrage classique. Attention : il n’est pas possible d’étaler sur les anneaux.
+Les lamaneurs sont réactifs et suivent les ordres.
+Mai 2022 – FREMM Auvergne :
+Bâtiment accosté quai n°8. Mêmes éléments que pour la FREMM Languedoc. Manœuvre réalisée conformément au BFG. Le point d’ordre pour débuter la giration a été respecté, BD AV1-TD STOP la barre 35 à droite, avec emploi immédiat de l’ART TD090 à 20% puis 40% en cours de giration pour tenir le rayon de 200 mètres briefé. L’Auvergne s’est stoppée parallèlement au quai, à 30 mètres environ, puis a crabé. 
+Les Yokohama étaient trop espacées. Celle de l’avant a été reculée de 5 mètres, il aurait fallu 5 mètres supplémentaires. En conséquence, le franc bord venait en appui contre deux défenses fixes du quai. 
+La coupée demandée a été mise en place par « Fenwick », manœuvre pour le moins délicate. Il est conseillé de mettre en place la coupée « bord ».
+
+
+
+Novembre 2024 – FREMM DA Lorraine :
+Bâtiment accosté au quai n°07 (quai de transbordement de minerai d’aluminium), il comporte une installation mobile de transbordement d’aluminium. Celle-ci impacte l’accostage du bâtiment car elle serait susceptible d’engager les brouilleurs et/ou ailerons.
+Les moyens d’amarrage sont placés à des intervalles irréguliers, surtout les mains de fer dont certaines ont été remplacées et replacées à une position différentes (traces d’arrachement sur le quai). 
+Des marquages en mètre sont visible à l’extrémité Nord mais s’efface peu à peu.
+Des tampons sont disposés à un intervalle régulier de 9 mètres tout au long du quai et sont globalement en bon état.
+
+
+3.5. Amarrage
+Port militaire
+L'écartement des 6 bollards et des 10 anneaux est bon et permet un bon positionnement. Les défenses du quai, une rangée de pneus, sont insuffisantes et nécessite la mise en place de défenses Gibraltar.
+Le fond est de 9 à 10 m en vase. La visibilité pour d'éventuelles plongées est mauvaise.
+Quai TMO : le quai est peu défendu. Deux grosses défenses peuvent être prêtées par le port.
+Quai passagers (poste 9)
+D’une longueur d’environs 130m il n'y a que 4 bollards sur le quai passager et des anneaux entre les bollards. Au milieu du quai, une dépression matérialise le poser de porte des Ferries.
+Le quai est bien défendu; le système de triple anneaux remplace efficacement les bollards.
+Quai agricole (poste 10) 
+Orienté au 301°. Les défenses de ce quai ne sont constituées que d'une rangée de pneus, ce qui se révèle insuffisant.
+Le quai dispose de trois bollards et d’anneaux doubles dans lesquels se glissent l’œil des aussières.
+
+Septembre 2012 – Jean de Vienne : Quai 9 axé au 302. Le quai est défendu par des pneus, mais une demande de défenses type Gibraltar supplémentaire a été initiée afin de minimiser le risque d’endommagement de la coque. Le poste 9 comporte 4 bollards séparés par des anneaux doubles. L’amarrage reste de bonne qualité.
+Janvier 2019 – FREMM Languedoc :
+Retex accostage FREMM
+
+
+
+
+Mai 2022 – FREMM Auvergne :
+Mise en place d’un barrage flottant par les équipes du port dès l’accostage terminé.
+
+
+
+Novembre 2024 – FREMM DA Lorraine :
+
+Le plan du quai envoyé par l’agent maritime n’était pas bon. Après avoir vérifié sur GOOGLE MAPS, un plan a été réalisé. Celui-ci n’était pas bon également, car les points visibles sur GOOGLE étaient des bornes SOS et non les bollards. Le plan d’amarrage briefé a tout de même pu être réalisé en final avec le réel emplacement des bollards.
+
+La coupée proposée n’était pas adaptée à un bâtiment de notre taille. 
+Les marches de celle-ci se retrouvaient presque à la verticale (dû au faible angle formé avec le quai notre PLH n’étant pas assez haute. 
+Par ailleurs, le bord a dû demander à faire déplacer la structure de transbordement de minerai pour poser notre coupée. Cette structure ne peut pas se déplacer d’elle-même et doit être poussée par un « Fenwick » identique à celui qui a déposé la coupée turc (voir photo ci-dessous). 
+
+3.6. Equipement des postes d'amarrage
+Prolongement Nord-Ouest du quai passager. La darse a été draguée à 9 m. Il n'y a que 3 bollards et des anneaux sur les 150 premiers mètres. A 40 m du coin Sud-Est du quai, une dépression matérialise le poser de porte des Ferries.
+Liste des quais du port de commerce :
+Quai n° 1         : 150 m
+Quai n° 2         : 80 m
+Quai n° 3         : 82 m
+Quai n° 4         : 35 m (quai RO-RO - Hauteur de quai de 1 m)
+Quai n° 5         : 140 m
+Quai n° 6         : 150 m
+Quai n° 7         : 172 m (quai de déchargement du minerai d’aluminium)
+Quai n° 8         : 170 m (quai passagers)
+Quai n° 9 et 10 : 450 m (prolongement du quai passager (dragué à 9 m) et quai agricole).
+La hauteur des quais est de 2 mètres excepté le quai n° 4. Le marnage est normalement de 15 cm et peut parfois atteindre 30 cm.
+Résistance des quais :
+Postes 1, 2, 3, 5, 6, 7 et 8 au m2 : 3 tonnes
+Poste 4 au m2 : 4 tonnes
+Equipements de manutention :
+5 grues de 5 tonnes Postes 1, 5 et 6 
+2 grues de 10 tonnes Postes 1, 5 et 6 
+1 grue de 25 tonnes Située à l'angle des postes 6 et 7 
+En outre, le port de commerce possède quatre grues mobiles pour charges lourdes (3 de 10 tonnes et 1 de 25 tonnes) et une grue flottante de 60 tonnes.
+Différents chariots élévateurs sont disponibles : 8 x 3 tonnes, 2 x 5 tonnes et 2 x 10 tonnes.
+Deux barges de 100 et 150 tonnes de portée étaient au port en octobre 1989.
+Outre ces équipements de manutention, le port de commerce possède différents entrepôts pour matières dangereuses, pour stockage réfrigéré et pour divers.
+Une zone franche isolée du reste du port par une enceinte grillagée a été créée en 1989 et comprend différents entrepôts
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/PHA
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+L'autorité portuaire militaire est le commandant du centre d’entraînement des COASTS GUARDS de la marine turque (depuis septembre 1997) et qui assure également la fonction de (COMAR ANTALYA). 
+Le poste de commandement est situé sur le quai Sud du port militaire. Le poste est généralement tenu par un capitaine de frégate ou un capitaine de corvette ancien. Les coordonnées en langue turque se lisent : ANTALYA DENIZ KOMUTANI - ANTALYA LIMANI - Tel 248.14.86, 248.14.50 et 248.14.51.
+Patrouilles aléatoires sur le plan d’eau de garde-côtes turcs.
+Janvier 2019 – FREMM Languedoc : Le service portuaire a de bonnes prestations mais à un tarif exorbitant : 102 000€ pour une escale de quatre jours. Le shipchandler est francophone.
+
+4.2. Circulation du personnel
+Mai 2006 : Un factionnaire à la barrière de sécurité permet le libre passage du personnel à toute heure de la journée.
+Septembre 2012 – FASM Jean de Vienne : présence d’un civil du port non armé à la barrière de sécurité, doublé d’un factionnaire du bord.
+Janvier 2019 – FREMM Languedoc : Des navettes entre le port et le centre-ville ont été mises en place pour les permissionnaires. Le point de départ des bus est situé à 100m de l'entrée du port. Il faut prévoir un bus toutes les deux heures compte tenu des conditions de circulation. Lieu de dépose : place de la République, en plein centre-ville. Tarif élevé (105€ par rotation A/R) mais service indispensable car le port est très éloigné centre-ville.
+Novembre 2024 – FREMM DA Lorraine :
+Circulation du personnel interdite dans le port. Des navettes horaires ont été mis en place durant toute la durée de l’escale.
+A l’entrée du port, des contrôles stricts ont été effectués par les douanes turques :
+- mise à terre des marins au niveau du poste des douanes ; 
+- passage au portique détecteur à métaux et contrôles des sacs au scanner ; 
+- contrôle d’identité de chaque personne (carte d’escale).
+La liste a été diffusée auprès du poste de douanes à l’entrée et mis à jour à plusieurs reprises compte tenu du ralliement depuis la métropole de personnels durant l’escale.
+
+4.3. Horaire des permissionnaires
+Septembre 2005 – FASM Dupleix : Aucune contrainte imposée par les autorités locales.
+Septembre 2012 – FASM Jean de Vienne : Pas de contraintes imposées par les autorités locales.
+Novembre 2024 – FREMM DA Lorraine : Pas de contraintes imposées par les autorités locales.
+
+4.4. Tenue des permissionnaires
+Tenue civile adoptée pour tout le personnel.
+
+4.5. Patrouilles - Lieux interdits
+Pas de lieu interdit. 
+
+Novembre 2024 – FREMM DA Lorraine :
+Des patrouilles nautiques ont été remarquées tout au long de l’escale avec des moyens légers (zodiacs pneumatiques ou petit patrouilleur). Les patrouilles ont lieu à des horaires aléatoires.
+
+
+4.6. Consignes locales
+Le Port d’Antalya et sa région sont très touristiques et très surs. Ils n’appellent aucune consigne et précautions particulière.
+
+4.7. Incendie
+Le bâtiment est responsable de la veille incendie. Si les possibilités de lutte propres du bâtiment lors d'un éventuel sinistre sont insuffisantes, un concours peut être demandé à COMAR ANTALYA qui diligente l'arrivée des pompiers municipaux.
+
+4.8. Douane – Police
+Aucun contrôle douanier n'est effectué dans l'enceinte du port militaire. Par contre, les douanes exercent un contrôle poussé des camions de ravitaillement gazole, ce qui génère des retards (voir paragraphe 7.1) 
+
+Police - Urgences : 241 16 01 et le 155
+Commissariat central : 345 41 03
+Permanence de surveillance en ville : 345 41 10
+Directeur de la police (ligne directe) : 345 41 00/01
+Directeur de la police municipale : 241 19 41
+Standard police militaire (AZIZ) : 243 11 37 (dirigée par le colonel NUSRET CAKIR, prononcer NUSRET TCHAKEUR)
+Novembre 2024 – FREMM DA Lorraine :
+Port aux normes ISPS.
+Contrôle d’identité au poste de douanes situé à l’entrée du port d’Antalya (Antalya Terminals) ;
+Passage au scanner des bagages des marins.
+
+4.9. Autorisations diverses
+Demande de plongée soumise à l’accord des autorités turques. Présence de plongeurs turcs exigée.
+
+Septembre 2012 – FASM Jean de Vienne : Demande de plongée sous coque refusée par les autorités car aucun plongeur turc n’était disponible à Antalya pendant l’escale. Des plongées quai et fond ont été réalisées par les Turcs avant notre accostage.
+
+Novembre 2024 – FREMM DA Lorraine :
+Les plongées se font obligatoirement accompagnées d’un binôme de plongeurs turcs.
+Les jours et horaires de présence des plongeurs turcs ont été précisés dès notre accostage 
+(1er jour et veille d’appareillage, les deux plongées à 14h).
+Ils ont toujours été ponctuels et les échanges ont été très professionnels et cordiaux.
+En revanche, les turcs souhaitaient filmer via des caméras GOPRO® les plongées : le bord a dû insister pour que le plongeur turc laisse sa GOPRO® sur le quai avant de plonger.
+Ils n’ont pas accepté de faire une plongée de nuit tôt le matin, seulement possible le soir après 18h.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Antalya se trouve dans la circonscription du consul d'Ankara (540 km). En hiver, les routes sont fréquemment enneigées. Le poste d'A.D. et le consultât peuvent être retardés sur l'itinéraire pour rejoindre le port d'Antalya. Toutefois le climat méditerranéen de cette région fait que la neige et le gel y sont rares.
+Ambassadeur de France (2005), SEM Paul Poudade.
+Consul honoraire (2006): M. Ahmet EROL
+Tel : 532 414 74 50
+Premier conseiller : Mme Françoise GOUYETTE
+Chancellerie diplomatique : 312.455.45.45
+Il est demandé aux bâtiments de ne plus avoir recours aux services de Monsieur Barel pour 
+l’organisation de leur escale.
+b) Militaire
+Attaché de défense: Patrice Moyeuvre 
+Tel : 00 90 312 455 46 20
+c) Personnalités françaises diverses
+L’association des anciens élèves du collège de langue française de GALATASARAY d’ISTANBUL est très bien représentée à Antalya.
+Deux hôtels français sont désormais ouverts à SIDE (60 km Est d'Antalya depuis l'été 1988 :
+- NOVOTEL TURQUOISE - Tél. (32.11) 4321 - 4722 - Directeur Monsieur Stéphane BARAS.
+- MERIDIEN SIDE.
+
+5.2. Autorités locales
+Civiles
+- Gouverneur de la province d'Antalya (aussi appelé préfet, et " Vali" en turc) : M. Altiparmak  - Tel: 0 242 243 18 80 / 83
+- Vice gouverneur : M. Yüksen.- Tél. : bureau : 259 13 75 (direct) central : 259 13 76
+- Maire d’Antalya : M. Akaydin - Bureau du maire : 241 22 81 ou 241 28 66
+- Secrétaire général du maire M. Taskim GURUNOMEZ (2006).
+Militaires
+- Le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+Tél. : bureau : 321.53.55 - domicile : 321.53.56
+- commandant de la base navale d’Antalya : capitaine de vaisseau Sirin 
+- Le commandant du régiment de gendarmerie : colonel G. LTEKIN BAYBARA 
+Tél. : bureau : 345.61.41 - domicile : 345.61.43
+- Le directeur du tourisme : M. Cemal DILMEN 
+Bureau : 242.18.33
+- permanence surveillance en ville : bureau :345.41.10
+- bureau de police (tourisme) bureau : 242.10.61
+
+5.3. Visites
+- Gouverneur de la province d'Antalya (2006)
+- Maire d’Antalya (2006)
+- Le commandant de garnison (2006)
+En 2005 - Un repas officiel, réunissait SEM l’ambassadeur Paul POUDADE, M. Aladdin YKSEL (préfet), M. Menderes TUREL (maire), COL Jean-Pierre ARBOD (AD), M. Mahmut ERBIL (consul honoraire) et M. Ahmet EROL, assistant du consul
+Le soir était organisé un coquetel à bord en présence de l’ambassadeur et de 80 invités, civils et militaires turcs pour la plupart.
+
+Septembre 2012 – FASM Jean de Vienne : 
+Le commandant du « Jean de Vienne » a rencontré les personnalités suivantes : 
+- le gouverneur adjoint de la province d'Antalya M. Yüksen 
+- le Maire adjoint d’Antalya : M. Akaydin 
+- le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+- le commandant de la base navale d’Antalya : capitaine de vaisseau Sirin 
+Aucun coquetel n’a été organisé pendant cette escale.
+Novembre 2024 – FREMM DA Lorraine :
+Visite protocolaire le 05 novembre 2024 auprès de Monsieur Mustafa Hulusi Arat, gouverneur adjoint d'Antalya.)
+Déjeuner officiel le 05 novembre 2024 en présence de : 
+- Monsieur Bugra Berberoglu, consul honoraire à Antalya 
+- CV Nora Zelazli, attaché défense 
+- CDT Hubert Michon, attaché de défense adjoint
+
+5.4. Presse et information
+Quatre titres locaux (ANTALYA EXPRESS, SELALE, HURES et YENI ILERI) ont un tirage confidentiel. Le seul disponible en kiosque est le YENI ILERI (1000 ex/jour) les autres sont distribués sur abonnement. En revanche, la presse nationale turque est distribuée quotidiennement à Antalya et les grands titres HURRIYET (centre droit, paragouvernemental) MILLIYET (libéral) CUMHURIYET (gauche) et TERCUMAN (droite) disposent de correspondants locaux.
+A noter que le correspondant local de CUMHURIYET dénonce régulièrement les escales à Antalya de porte-avions de la VIème Flotte US à propulsion nucléaire.
+Des quotidiens français (le Figaro, le Monde datant de la veille, Paris Match) sont vendus dans un kiosque à l'entrée du souk.
+ 2005 : Présence de journalistes turcs au coquetel organisé à bord.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La livre turque (TL) est divisée en 100 kurus (piastres). Compte tenu de la faiblesse du taux de change de la TL, le kurus est pratiquement inutilisé.
+La Nouvelle Livre Turc (YTL) a été adoptée au 1er janvier 2005. 
+1 YTL = 1 000 000 TL = 0,442E (1er septembre 2012)
+
+6.2. Postes – Courrier
+La valise diplomatique quitte ANKARA tous les vendredis.
+La poste en timbres locaux fonctionne bien.
+
+6.3. Téléphone
+Disposition de lignes (en 2005-3) téléphoniques avec accès international et téléphones portable par l’intermédiaire du shipchandler.
+Janvier 2019 – FREMM Languedoc : Disposition de 5 téléphones portables par l’intermédiaire du shipchandler.
+
+6.4. Transports locaux
+Septembre 2005 – FASM Dupleix : Le bord n’a pas loué de bus pour les permissionnaires. Les taxis sont nombreux à la sortie du port mais la course pour se rendre en centre ville (15 km) est chère : environ 20 €. Les marins ont dû dépenser une bonne part de leur avance pour se rendre en ville.
+Cinq voitures ont été louées par le bord. Les véhicules étaient en très bon état et les tarifs raisonnables (A noter qu’ils sont livrés sans essence et doivent être rendus de même.)
+
+Septembre 2012 – FASM Jean de Vienne : a loué un bus avec chauffeur (8 rotations par jour pendant 3 jours entre le bâtiment et le centre-ville) après accord de l’EMO N8 et du bureau ACTM, pour une somme de 4400 euros. Le parking du port étant payant, les permissionnaires ont été embarqués à la sortie du port distante de 200 mètres. 
+Un véhicule a été prêté par l’agent maritime au commandant.   
+
+6.5. Ramassage des ordures et vidange des eaux usées
+
+Septembre 2012 – FASM Jean de Vienne : Vidange des eaux usées matin et soir par camion ; pas de difficultés.
+ 
+6.6. – Agent maritime.
+Novembre 2024 – FREMM DA Lorraine :
+Monsieur Cem Ismen, agent maritime (société GEDON) s’est particulièrement impliqué dans la préparation et la conduite de l’escale.
+Il a largement facilité les démarches auprès des autorités portuaires et a constitué un excellent relai pour ce point d'appui logistique. Toutefois, il est à noter des tarifs pratiqués particulièrement élevés.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Septembre 2005 – FASM Dupleix : ravitaillement gazole de 108 m3 par camion.
+
+Septembre 2012 – FASM Jean de Vienne : ravitaillement de 300 m3 par camions. Les camions ont une capacité de 30 m3 environ. L’embarquement a commencé très tardivement, dans l’après midi, du fait du blocage des camions à la douane pendant plusieurs heures. Avant l’embarquement, le bord a été dans l’obligation de payer la mise en place d’un barrage antipollution : obligatoire pour tout ravitaillement dans les ports de Turquie, il est souvent négocié avec le ravitaillement. 
+Au lieu des 24 heures annoncées après l’accostage, l’embarquement a finalement duré 7 heures, en dépit de pompistes peu organisés (noria de camions sans aucune coordination, diamètres des raccords différents selon les camions) et peu respectueux de l’environnement, qui ont versé à plusieurs reprises les fonds de manches sur le quai voire à la mer. Soulignons que l’intervention du shipchandler local a permis d’accroître notablement l’efficience des pompistes.
+La quantité délivrée est conforme à la quantité sondée dans les soutes et le gazole embarqué semble de bonne qualité.
+Janvier 2019 – FREMM Languedoc : Ravitaillement par camions (7 camions d’environ 30m3, débit moyen 40m3/h, TCF du gazole acceptable: 1,23) conforme à la quantité attendue (210m3). Début de soutage tardif à 15h30 (accostage 9h) causé par la douane (fin de soutage 20h30). Raccordement par raccord double (confectionné par Aconit) avec 2 camions branchés en permanence. Ravalement par les camions en fin d'opération. Des fuites des camions ainsi que de mauvaises manipulations, lors du ravalement des manches de branchement inter camions, ont conduit à un épandage de gazole sur le quai qui s'est ensuite déversé dans la mer en raison des pluies.
+Attention à la grande sensibilité des Turcs en matière de pollution. En cas d'écoulement dans le port, prendre des photos et tracer les faits précisément pour conserver l'historique de l'incident.
+Novembre 2024 – FREMM DA Lorraine :
+Un barrage flottant a été mis en place durant toute l’escale en complément du cordon de bouées anti-intrusion.
+
+7.2. Eau
+Branchement en eau douce sur le quai. Qualité de l’eau bactériologiquement satisfaisante au regard du test de dosage du chlore libre de Merck.
+
+Septembre 2012 – FASM Jean de Vienne : Branchement en eau douce sur le quai avec mise en place de compteur. Pas de délivrance directe car ne répondant pas au critère EDCH (pas de bulletin d’analyse et teneur en chlore nulle – le bord a procédé à une surchloration)
+
+Janvier 2019 – FREMM Languedoc : Plein des soutes par le quai sans délivrance directe avec compteur d'eau. Pas de certificat de potabilité délivré
+Novembre 2024 – FREMM DA Lorraine :
+Eau non-potable, le bord a dû procéder à une commande d’eau en bouteille.
+
+7.3. Electricité
+Pas de possibilité d'alimentation en 440V/60 Hz.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Mai 2006 : approvisionnement très bien réalisé par la société ANTMARIN. Problème pour les viandes, seul l'import est autorisé (surtout depuis la grippe aviaire) et les prix sont prohibitifs.
+Septembre 2012 : les prix sont très élevés.
+Janvier 2019 – Languedoc : Les vivres sont de bonnes qualités.
+
+7.5. Fournitures diverses
+Le shipchandler peut mettre le bord en relation avec une blanchisserie, une teinturerie et une cordonnerie. 
+La teinturerie BOWE (Kalekapisi lasa Camii Karsisi n° 2 - Tél. 12.78.96 - 12.68.31) a rendu de bons services.
+Septembre 2005 – FASM Dupleix : 
+Le shipchandler ANTMARIN a répondu avec diligence à tous les besoins du bord. Cinq voitures ont été loués par son intermédiaire. 
+Septembre 2012 – FASM Jean de Vienne : 
+Les prix pratiqués à tous les niveaux (frais portuaires, frais liés à la sécurité…) dans le port d’Antalya et par la société Gédon sont prohibitifs ; Antalya est réputé comme étant le port le plus cher de Turquie. 
+Par ailleurs, en dépit de ses promesses, le shipchandler n’a obtenu que quelques-uns des articles demandés au titre de la FIN03. 
+
+REPARATIONS
+
+Il existe un slipway de 1000 tonnes de capacité de hissage dans le bassin des pêcheurs.
+En 2006 : un diesel de propulsion a été réparé avec le concours de DCN. A noter l’efficacité du shipchandler : obtention de moyens industriels (grue routière, bouteille argon...) en quelques heures, emmenant les personnes en ville dans divers magasins pour trouver des matériels spécifiques (pompe à eau douce).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Absence de pathologie spécifique à ce pays, en dehors d'une endémie d'hydatidose.
+Il est conseillé par ailleurs d'éviter la consommation de lait et produits laitiers ovins de production artisanale (risque de brucellose).
+Quelques cas de rage animale sont à signaler autour d'Antalya. Aucun cas de rage humaine n'a été rencontré en raison de mesures draconiennes. Tout animal responsable de griffure ou morsure est systématiquement abattu, une séroprophylaxie est automatiquement instituée vis à vis du blessé.
+Il est donc recommandé de ne pas caresser les animaux, voire de ne pas s’en approcher.
+Le pays connaît, dans le sud-est, des cas sporadiques de transmission de paludisme (Şanlıurfa, Mardin, Diyarbakır). Les mesures classiques de protection contre les moustiques sont recommandées selon la saison.
+
+A Antalya, l'eau du robinet n’a pas été consommée. Dans les restaurants, de l’eau minérale est servie. Dès que l’on sort de la ville, en excursion par exemple, l’eau minérale devient rare, voire inexistante, en dehors des chemins battus par les touristes.
+Il n’y a pas de pathologie spécifique. Il existe en Turquie, comme sur toute la partie sud de la Méditerranée, une endémie d’hydatidose. Cette maladie se contracte en consommant de la viande et des abats d’ovins contaminés, peu ou mal cuits.
+Concernant le risque de brucellose avec les productions fromagères artisanales, la remarque s’applique aussi en métropole...
+En 2006 : Du fait de la présence du virus de la grippe aviaire, il nous a été conseillé d'éviter de consommer des oeufs crus (tartares), et de la volaille peu cuite. Ces mesures se fondent probablement plus sur le principe de précaution que sur des réels arguments scientifiques. Aucun problème médical n'a été à signaler.
+
+9.2. Règlement de santé
+Aucune vaccination ou chimioprohylaxie spécifique n'est nécessaire.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pompiers : 110
+Service des ambulances : 112
+9.4. Hôpitaux et formalités d'admission
+
+Janvier 2019 – FREMM Languedoc :
+Les centres hospitaliers semblent nombreux. Il y a un hôpital universitaire, un hôpital d’état et de nombreux hôpitaux privés.
+ Nous ne traitons plus avec l’hôpital public. L’hôpital de référence est désormais un hôpital privé : OLIMPOS Hospital à 15-20mn en taxi (Adresse : Ögretmen Evleri Mh. 460. Sk No:48, 07070 Konyaaltı/Antalya Tel: +90 242 228 0909).
+ Le médecin s’est rendu dans cet hôpital qui semble bien équipé (Service d’urgence, chirurgie, cardio interventionnelle et chirurgie spinale qui semble être réalisé par des chirurgiens orthopédiques). Nous n’avons pas d’information sur la neurochirurgie « cérébrale », bien que l’hôpital semble prendre en charge les polytraumatisés. 
+Les bilans sanguins sont rapides, avec un retour de résultats en 4h (avec sérologies) dans notre cas. 
+Le service de radiologie comprend IRM, scanner 64 barrettes, échographie et radiologie conventionnelle.
+D’après nos sources, il y aurait 2 caissons hyperbares à Antalya, l’un sur l’hôpital d’état, l’autre dans un centre spécialisé privé de médecine hyperbare (HIPEROX : +90 242 322 0099, Demircikara Mah. Avni Tolunay Cad  N°46) a priori joignable 24h/24.
+
+Novembre 2024 – FREMM DA Lorraine :
+Liste des établissements ayant été validés par l’antenne consulaire :
+Hôpitaux : 
+Hôpital public Olympos Hastanesi / tél : (+90) 242 228 09 09 ; 
+Hôpital public Eğitim ve Araştirma Hastanesi / tél : (+90) 242 249 44 00 ; 
+Hôpital privé Medical Park Hastanesi / tél : (+90) 242 314 34 34. 
+Caissons hyperbare : 
+Public : Hôpital Eğitim ve Araştirma Hastanesi / tél : (+90) 242 249 44 00 ; 
+Privé (multiplace) : Hiperox / tél : (+90) 242 322 00 99.
+
+9.5. Drogue
+Aucune circulation de drogue n'a été signalée à Antalya au début de l'année 2006. Compte-tenu de certains trafics de drogue dont les réseaux s’étendent à la Turquie, il convient cependant d'être vigilant.
+
+DISTRACTIONS
+
+10.1. Sport
+Un court de tennis d’accès libre se trouve dans l’enceinte de la marina, face au quai.
+Des matches de volley et de foot peuvent être organisés avec le COMAR ANTALYA.
+Les footings sont autorisés dans et hors de l'enceinte de la base.
+La station de SKLIKENT (50 kms d'ANTALYA, 1800 m d'altitude) permet de skier jusqu'à fin mai 
+(2 remontées mécaniques - location de matériel et restaurants sur place).
+ Une piste de kart se trouve non loin du port en direction d’Antalya.
+
+10.2. Clubs officiers - Foyers du marin
+La cravate y est de rigueur.
+Le mess de garnison n'est pas autorisé aux cadres des marines étrangères.
+10.3. Excursions
+Le site de TERMESSOS à 30km dans l’ouest d’ANTALYA est vraiment surprenant. Il s’agit des vestiges d’une ville perchée au bout d’une vallée, en pleine nature. Ce site qui demande une marche de deux heures mérite largement que l’on y consacre une demi journée
+Septembre 2012 – FASM JEAN DE VIENNE : Les sites archéologiques de Perge et d’Aspendos sont très intéressants. Le guide a imposé un arrêt chez un vendeur de cuir avec défilé de mannequins et visite du magasin. Une sortie 4x4 dans les monts Taurus a été appréciée par les excursionnistes. 
+
+10.4. Spectacles
+De nombreux spectacles sont donnés dans le théâtre d’Aspendos et le programme est varié, les informations peuvent être prises avant l’escale.
+
+10.5. Hôtels Restaurants
+Les bonnes adresses se trouvent dans la vieille ville, près du port de plaisance.
+RESTAURANTS :
+- GAZANTIEP - Restaurant (Bazaar) typique cuisine turque. Très copieux, service et accueil très chaleureux.
+- BELVUE - Restaurant sortie de la ville direction Liman sur la plage. Dîner spectacle par personne, à partir de 2lh30.
+- TALYA HOTEL ***** - piscine - Tennis Dîner spectacle.
+- YAT RESTORAN - Tél. 12 48 55 (en ville) - Cuisine turque et internationale. Très bon rapport qualité prix.
+- HISAR RESTAURANT - Terrasse dominant le port-vue unique, le propriétaire, descendant d'un des derniers sultans, parle français.
+- KRAL SOFRASI - Dans le port de plaisance, terrasse et salle - Cuisine turque.
+- BLUE PARROT CAFE : au coeur de la vieille ville, à proximité du port de plaisance. Cuisine turque et internationale de bonne qualité.
+- La marina située à 500m du poste d’accostage possède un restaurant offrant de très bonnes prestations dans un cadre “ marine à voile ”. Une petite supérette se trouve aussi à proximité ainsi qu’un magasin d’accastillage. 
+HOTELS :
+- DEDEMAN OTELI (5 étoiles) -  Réserver par l'attaché de défense qui peut obtenir le "discount diplomatique".
+Les hôtels "touristiques" sont chers.
+Il existe de nombreux petits hôtels et pensions de très bonne qualité dans la vieille ville. Il s'agit d'anciennes constructions rénovées, pleines de charme et disposant de tout le confort moderne à des tarifs abordables.
+BARS:
+Le GEGE BAR, très typique avec un orchestre turc excellent et une ambiance sympathique.
+CABARETS :
+- SANZELISE pavillon.
+- OLYMPIA pavillon.
+- ROMA pavillon.
+Dans la vieille ville, de nombreux bars proposent des concerts de groupes locaux avec une très bonne ambiance, à l’image du pub « Tudor ».
+
+HAMMAMS : ONAY HAMAMI – Recommandé
+
+10.6. Cérémonies et fêtes locales
+Le festival du film d'Antalya se déroule la première quinzaine d'octobre.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’informations.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires
+Pas d’information
+b) Cimetière français
+Pas de tombes répertoriées au consulat.
+
+Annexe - I -
+Biographies
+Pas d’information
+
+Annexe - II -
+Cartes - Plans
+Pas d’information
+
+Annexe - III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: Antalya.doc
+ 
+Guide particulier du port de ANTALYA
+(Turquie)
+
+Edition : 1999      
+                                           
+Dernière correction :                                     
+Mai 2022
+
+Derniers Bâtiments ayant fait escale dans ce port :     
+ DUPLEIX:                                                   	Septembre 2005   
+ CDT DUCUING :				Novembre 2005
+ LA MOTTE-PICQUET :			Mai 2006
+ JEAN DE VIENNE				Septembre 2012 
+LV LAVALLEE				Juillet 2013    
+ LANGUEDOC                                          	Janvier 2019
+AUVERGNE					Mai 2022
+
+Sommaire
+
+1. APERCU GENERAL
+Généralités historiques et géographiques. 
+
+2. ATTERRISSAGE 
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT 
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT 
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES 
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone. 
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT 
+7.1. – Combustibles. 
+7.2. – Eau. 
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES 
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS 
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+A la jonction de la côte lycienne et de la plaine de Pamphylie, célèbre depuis l'antiquité pour ses orangeraies et ses plantations de coton, la ville d'Antalya, en pleine croissance démographique avec plus d’un million d’habitants, est l'une des trois escales possibles en Turquie pour les bâtiments de la Marine Nationale (avec Istanbul et Izmir). Canakkalé est moins facile dans le courant des Dardanelles, Golcuk rarement pratiquée en mer de Marmara).
+La ville est séduisante, au fond d'un golfe dominé à l'Ouest par la chaîne lycienne du Taurus, de laquelle émerge le mont Olympe de Lycie (Tahtail dagi 2 366 m).
+La ville elle-même connaît un essor rapide provoqué par le développement du tourisme et du secteur tertiaire. Une zone franche est en cours d'aménagement dans le port. Celui-ci achevé en 1983 est situé à 9 Km à l'Ouest de la ville. Ville universitaire, elle est le coeur d'une " rivièra" qui attirera en toutes saisons de nombreux touristes européens et russes. C'est le point de départ idéal pour de nombreuses excursions vers des sites antiques remarquables, en Lycie (Phaselis, Olympos, Myra) et en Pamphylie (Pergé, Aspendos et Sidé). Le port d'Antalya reçoit régulièrement des bâtiments de la 6ème Flotte américaine, en particulier des porte-avions nucléaires (mouillage de l’USS Eisenhower en 2011).
+Depuis quelques années, Antalya connaît un développement exceptionnel. La région accueille plus de 10 millions de touristes par an dont beaucoup d’allemands, de plus en plus de russes et des français (présence de 3 Club Med). De nombreux congrès internationaux se déroulent à Antalya.
+Un port destiné à accueillir les grands navires de croisière est en cours de construction à l’ouest d’Antalya. 
+En bref, il apparaît en 2012 que l’escale d’Antalya est toujours particulièrement intéressante tant du point de vue technique que sécuritaire et touristique.
+Janvier 2019 – Languedoc : Pas d’informations complémentaires aux éléments de l’Aconit de décembre 2018.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Les I.N. (D 6) page 223 et la carte 6993 de Kas à Anamar Buruv ne donnent pas de renseignements très détaillés. Ce guide du port fournit une photocopie de la carte turque n° 322 de la baie d'Antalya Armalya Korfezi déjà plus précise ainsi qu'un schéma du port.
+Cartes utilisées :
+- cartes turques 3221 et 3222, 3653, 3652 et 3651
+Janvier 2019 – Languedoc : Idem Aconit
+Mai 2022 – FREMM Auvergne :
+Carte anglaise GB242 (commande en hors portefeuille au SHOM)
+ENC : TR403222, TR503221, TR63221A (port Antalya Limani)
+
+2.2. Caractéristiques particulières
+Vaste golfe ouvert sur 117 M entre Taslikburuv (Cap Kelidonia) et Anamur Burnu, en bordure d'une plaine flanquée de montagnes à l'Ouest et à l'Est, il est profond et clair de dangers. L'ancien et le nouveau port d'Antalya sont situés dans l'angle N.W. du golfe.
+L’atterrissage radar est aisé, l’atterrissage optique est plus difficile en raison du peu d’amers remarquables.
+Le mât TV sur les hauteurs de Sançinar Dagi  est un amer remarquable qui se voit de très loin.
+Courant
+Porte généralement à l'Ouest, mais est irrégulier près de Taslik Burnu. Sur la côte Est du golfe, il s'infléchit vers le Nord..
+Côtes et amers (L.F DE p.144)
+- Taslik Burnu (Cap Kadidonia) - Tourelle blanche à 227 m. L’extrémité du cap est marqué par un feu auxiliaire.
+- Tahtaliday (Mont Taktalu) - 2 366 m.
+- Ile de Besadalar - 140 et 150 m.
+- Kücük Cavus Burnu - Pylône blanc et maison 10 cm (MO (A) B. l5S.).
+- Koca Burnu - Falaise abrupte et blanchâtre marquée par les pylônes d'un phare 
+(E.B. lO s).
+- Chaîne de montagnes élevée longue de 12 m vers le Nord.
+- Baba Burnu - Cap remarquable par ses falaises en surplomb porte une tour
+blanche d'un phare (E.B. 6s).
+L'atterrissage est facile. Même s'il n'existe pas de nombreux feux (uniquement les feux des jetées du port de plaisance, du port militaire et de commerce), l'image radar due aux sommets élevés en bordure de mer est excellente.
+- Absence de positionnement sur la carte du restaurant panoramique qui est pourtant un excellent amer. Ce restaurant se situe au sommet du mont TUMECK (618 mètres), sa position est 36°49’35’’N - 030°35’02’’E. La carte mentionne seulement un casino au sommet du mont TUMECK mais le positionnement est incorrect.
+
+Septembre 2012 – Jean de Vienne : Les feux de jetée d’entrée du port sont peu visibles, leur couleur se confond avec les grues situées en arrière plan quand on arrive du sud.
+L’hôpital indiqué sur Senin et sur les cartes est un immeuble de couleur marron avec une cheminée bien visible à proximité. Cet amer peut servir de relèvement constant pour la présentation sur le port.
+Janvier 2019 – Languedoc : Dans le chenal d’accès, il faut prendre de préférence le hangar blanc en relèvement constant car bien visible.
+
+Mai 2022 – FREMM Auvergne :
+Un restaurant panoramique ainsi d’une antenne téléphonique sont situés à l’Est du port et est remarquable de loin.
+
+2.3. Mouillages extérieurs
+Les mouillages extérieurs pratiqués par les marines occidentales pour les bâtiments à propulsion classique sont situés en trois zones distinctes depuis le 30 octobre 1993 :
+- à 1750 yards du quai du port de plaisance, un mouillage est situé en 36°52'29" N - 30°41'23" E.
+- à 1300 yards du port de plaisance, un mouillage situé au 36°52'29" N - 30°41'53" E par fond de 37 à 42 m est utilisé par les porte-avions nucléaires américains.
+- un mouillage en 36°49'29" N - 30°40'53".
+Le gouverneur d'Antalya a interdit les mouillages face au port de plaisance en principe pendant la saison touristique (1er juin au 31 octobre).
+Mouillage sud du feu rouge de la jetée d'ANTALYA 1000 m. à 2600m, fond de sable et vase, de bonne tenue.
+Mai 2022 – FREMM Auvergne :
+
+2.4. Heure en service
+L'heure légale turque est toujours en avance d'une heure sur l'heure légale française "Bravo en hiver et Charlie en été".
+Mai 2022 – FREMM Auvergne :
+La Turquie est toute l’année au fuseau « Charlie » (UTC +3h)
+2.5. Veille radio
+La veille radio est assurée par le port de commerce sur le canal VHF 16.
+Mai 2006 : Le pilote a demandé de prendre contact avec les garde-côtes sur VHF 8 qui assuraient la protection du bâtiment.  
+Septembre 2012 : la fréquence de travail est le canal 12.
+Mai 2022 – FREMM Auvergne :
+Liaison avec « Antalya Pilot » sur VHF 12 ou 16
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+En cas de visite officielle, il est possible de faire, conformément aux usages internationaux un salut de 21 coups de canon.
+Mai 2022 – FREMM Auvergne :
+Escorte effectuée par deux embarcations de patrouille. Contact effectuée sur VHF16 puis canal de travail 8.
+
+3.2. Pilotage
+Le pilote est obligatoire. Il embarque à près de 500 yards des passes (pilotine rouge). Il a 1 ou 2 remorqueurs à ses ordres. Une équipe de quai est prête pour l'amarrage.
+Contact avec le pilote peut être pris sur canal VHF 16. La fréquence de travail est sur le canal VHF 12.
+Ils donnent des indications sans intervenir par eux-mêmes.
+Septembre 2005 – DUPLEIX - Pilote embarqué à 1000 yds des passes. La pratique de l’anglais par les pilotes reste aléatoire.
+LA MOTTE-PICQUET Mai 2006 : la manœuvre a été effectuée sans les remorqueurs la première fois. Les deux pilotes employés étaient compétents, coopératifs et leur anglais correct (compréhensible). Ils ont réussi à se faire obéir des remorqueurs sauf un largage sous tension lors du deuxième appareillage.
+Septembre 2012 – Jean de Vienne : Pilote embarqué à la bouée de prise de pilote. Pilote anglophone compétent et qui adhère facilement à l’idée de manœuvre du commandant.
+Un premier contact radio (VHF 16 dégagement 12) a eu lieu deux heures avant l’accostage (indicatif « Antalya Port Control »). Un deuxième contact avec les autorités portuaires a eu lieu 3 nq avant le point de prise de pilote (confirmation des moyens et de l’heure d’accostage).
+Janvier 2019 – Languedoc : Prise de contact à 07h00C (pour une prise de pilote à 08h30C) afin de confirmer l’heure de prise de pilote ainsi que notre demande de moyens puis 20min avant la prise de pilote. Pilote, pris à l’heure convenu, calme et compétent. Il s’est conformé à l’idée de manœuvre du LGC et n’est jamais intervenu dans sa réalisation. Il a préféré utiliser la remorque du remorqueur AR plutôt que celle du bord. Il a très bien guidé le bâtiment pour son positionnement le long du quai.
+A débarqué par la porte de bordée.
+Mai 2022 – FREMM Auvergne :
+Prise de contact établit à 07h45C pour une prise de pilote à 08h30C afin de confirmer les horaires ainsi que les moyens. Le pilote est anglophone et professionnel. Il n’est pas intervenu dans la manœuvre. 
+
+
+3.3. Remorquage
+Septembre 2005 – DUPLEIX - Remorqueurs utilisés en flèchards à l’accostage et à l’appareillage. Pas de remarques particulières pour l’accostage. A l’appareillage, le remorqueur arrière a largué sous tension après s’être fait surprendre par la reprise d’erre en avant du bâtiment.
+Mai 2006 : Les remorqueurs manœuvrent mal : ils se présentent loin et veulent une remorque longue. Ils ne connaissent pas la position « pousseur-tireur » qui est moins dangereuse pour les lignes d’arbres. Ils peuvent pousser sans bosse si la vitesse est inférieure à 2-3 nds. Les deux pilotes ont cependant su les canaliser et obtenir ce qui était prévu, l’un en pousseur (AV) et l’autre en flêchard (AR) sauf lors du dernier appareillage, le flêchard AR a largué sous tension lors de la reprise d’erre en avant sans ordre du pilote. La remorque était celle du bord (longueur : 35 m). 
+ 
+Septembre 2012 : les remorqueurs (puissance 2200CV) sont apparemment de très bonne qualité et bien employés par le pilote. A l’accostage, ils ont simplement accompagné la manœuvre en se tenant prât à pousser. A l’appareillage, ils ont travaillé avec remorques longues fournies par le bord et larguées ensuite sous légère tension ; ils obéissent immédiatement.
+
+Janvier 2019 – Languedoc : Le remorqueur AV est resté libre en voltigeur et n’a jamais été utilisé. Le remorqueur AR a été utilisé en pousseur-tireur (première à Antalya) et a fourni sa remorque. Il n’a jamais été utilisé. En revanche il a fallu l’intervention du pilote pour qu’il se présente sur le bon chaumard (zone de poussée pour les remorqueurs).
+Mai 2022 – FREMM Auvergne :
+Deux remorqueurs de type classique était paré pour notre arrivée. Un remorqueur a été pris en pousseur tireur sur l’ARR TD sur l’axe au 222, avant le franchissement des passes. La remorque a été fournie par le remorqueur, elle est restée molle durant toute la manœuvre. L’autre remorqueur est resté en voltigeur sur l’AV. Aucune manœuvre dangereuse des remorqueurs à souligner.
+
+3.4. Conditions d'accostage
+Le port est protégé par deux jetées brise lames de 1440 m et de 650 m. La passe fait environ 200 mètres de large et la zone de manoeuvre environ 200 de diamètre. La hauteur d'eau dans la zone d'approche est de 14 mètres. Dans le port, la hauteur d'eau moyenne est de 10 mètres.
+A 5 M au S.W. de la ville, le nouveau port est protégé par deux môles courbes de 1 500 m et 700 m. L'entrée ouverte au N.E. est large de 130 m. Un schéma détaillé du port est joint.
+Demander à accoster dans le port civil, de préférence au port militaire. L'accès à la ville en est facilité et il est possible d'accéder aux deux cabines téléphoniques à carte situées près du quai passager.
+Les équipes de quai, très militaires, sont d'une remarquable efficacité. Chaque binôme, en face de chaque bollard, était équipé d'une gaffe lors de l'accostage de la " RANCE" .
+Le JEAN BART a accosté au quai T.M.O. dans la partie Nord. Il est important de laisser une place suffisante pour l’accostage de ferries dans la partie sud. Une grille disposée perpendiculairement au quai sépare le quai T.M.O. en deux .
+Les postes 9 et 10 sont défendus par de nombreux pneus (véhicules) mais l’emploi de nos défenses reste nécessaire. 
+Juin 2000 au poste 9 (quai des passagers). La longueur est environ 130 mètres et est défendu par des pneus espacés d’un mètre. Néanmoins, le bâtiment a utilisé ses deux défenses type « pronal ». Juin 2000 - CASSARD - a accosté bâbord à quai au poste 09. L’extrémité du quai était occupé par une barge gigantesque et au cul de la barge un petit bâtiment de transport de loisir. L’espace restant était de 160 mètres. Le vent dominant était de Nord pour une dizaine de nœuds pendant toute la journée.
+
+Septembre 2012 : Jean de Vienne accosté bâbord à quai au poste 09.  Le quai était libre lors de l’accostage, un yacht était accosté poste 8.  Les postes 9 et 10 sont défendus par de nombreux pneus (véhicules) mais l’emploi de  défenses reste nécessaire Vent légèrement collant lors de l’accostage, les moyens ont été pris dans la darse d’évitement à la hauteur du feu nord de la jetée. Accostage effectué en douceur, les remorqueurs (puissance 2200CV) sont de très bonne qualité et très bien employés par le pilote. Appareillage avec les remorqueurs car un yacht de croisière de plus de 200m et de 40 m de large empêchait une manœuvre en marche arrière sans l’aide des moyens. L’espace de manœuvre reste restreint au niveau du poste 9 et ne permet pas un retournement.
+Janvier 2019 – Languedoc : Bâtiment accosté quai n°8. Peu de bollards sont présents sur le quai (4) mais de nombreux anneaux sont disponibles pour effectuer un amarrage classique. Attention : il n’est pas possible d’étaler sur les anneaux.
+Les lamaneurs sont réactifs et suivent les ordres.
+Mai 2022 – FREMM Auvergne :
+Bâtiment accosté quai n°8. Mêmes éléments que pour la FREMM Languedoc. Manœuvre réalisée conformément au BFG. Le point d’ordre pour débuter la giration a été respecté, BD AV1-TD STOP la barre 35 à droite, avec emploi immédiat de l’ART TD090 à 20% puis 40% en cours de giration pour tenir le rayon de 200 mètres briefé. L’Auvergne s’est stoppée parallèlement au quai, à 30 mètres environ, puis a crabé. 
+Les Yokohama étaient trop espacées. Celle de l’avant a été reculée de 5 mètres, il aurait fallu 5 mètres supplémentaires. En conséquence, le franc bord venait en appui contre deux défenses fixes du quai. 
+La coupée demandée a été mise en place par « Fenwick », manœuvre pour le moins délicate. Il est conseillé de mettre en place la coupée « bord ».
+
+3.5. Amarrage
+Port militaire
+L'écartement des 6 bollards et des 10 anneaux est bon et permet un bon positionnement. Les défenses du quai, une rangée de pneus, sont insuffisantes et nécessite la mise en place de défenses Gibraltar.
+Le fond est de 9 à 10 m en vase. La visibilité pour d'éventuelles plongées est mauvaise.
+Quai TMO : le quai est peu défendu. Deux grosses défenses peuvent être prêtées par le port.
+Quai passagers (poste 9)
+D’une longueur d’environs 130m il n'y a que 4 bollards sur le quai passager et des anneaux entre les bollards. Au milieu du quai, une dépression matérialise le poser de porte des Ferries.
+Le quai est bien défendu; le système de triple anneaux remplace efficacement les bollards.
+Quai agricole (poste 10) 
+Orienté au 301°. Les défenses de ce quai ne sont constituées que d'une rangée de pneus, ce qui se révèle insuffisant.
+Le quai dispose de trois bollards et d’anneaux doubles dans lesquels se glissent l’œil des aussières.
+
+Septembre 2012 – Jean de Vienne : Quai 9 axé au 302. Le quai est défendu par des pneus, mais une demande de défenses type Gibraltar supplémentaire a été initiée afin de minimiser le risque d’endommagement de la coque. Le poste 9 comporte 4 bollards séparés par des anneaux doubles. L’amarrage reste de bonne qualité.
+Janvier 2019 – Languedoc :
+Retex accostage FREMM
+
+
+
+
+
+Mai 2022 – FREMM Auvergne :
+Mise en place d’un barrage flottant par les équipes du port dès l’accostage terminé.
+
+
+
+3.6. Equipement des postes d'amarrage
+Prolongement Nord-Ouest du quai passager. La darse a été draguée à 9 m. Il n'y a que 3 bollards et des anneaux sur les 150 premiers mètres. A 40 m du coin Sud-Est du quai, une dépression matérialise le posé de porte des Ferries.
+Liste des quais du port de commerce :
+Quai n° 1         : 150 m
+Quai n° 2         : 80 m
+Quai n° 3         : 82 m
+Quai n° 4         : 35 m (quai RO-RO - Hauteur de quai de 1 m)
+Quai n° 5         : 140 m
+Quai n° 6         : 150 m
+Quai n° 7         : 170 m (quai de déchargement du minerai d’aluminium)
+Quai n° 8         : 170 m (quai passagers)
+Quai n° 9 et 10 : 450 m (prolongement du quai passager (dragué à 9 m) et quai agricole).
+La hauteur des quais est de 2 mètres excepté le quai n° 4. Le marnage est normalement de 15 cm et peut parfois atteindre 30 cm.
+Résistance des quais :
+Postes 1, 2, 3, 5, 6, 7 et 8 au m2 : 3 tonnes
+Poste 4 au m2 : 4 tonnes
+Equipements de manutention :
+5 grues de 5 tonnes Postes 1, 5 et 6 
+2 grues de 10 tonnes Postes 1, 5 et 6 
+1 grue de 25 tonnes Située à l'angle des postes 6 et 7 
+En outre, le port de commerce possède quatre grues mobiles pour charges lourdes (3 de 10 tonnes et 1 de 25 tonnes) et une grue flottante de 60 tonnes.
+Différents chariots élévateurs sont disponibles : 8 x 3 tonnes, 2 x 5 tonnes et 2 x 10 tonnes.
+Deux barges de 100 et 150 tonnes de portée étaient au port en octobre 1989.
+Outre ces équipements de manutention, le port de commerce possède différents entrepôts pour matières dangereuses, pour stockage réfrigéré et pour divers.
+Une zone franche isolée du reste du port par une enceinte grillagée a été créée en 1989 et comprend différents entrepôts
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+L'autorité portuaire militaire est le commandant du centre d’entraînement des COASTS GUARDS de la marine turque (depuis septembre 1997) et qui assure également la fonction de (COMAR ANTALYA). 
+Le poste de commandement est situé sur le quai Sud du port militaire. Le poste est généralement tenu par un capitaine de frégate ou un capitaine de corvette ancien. Les coordonnées en langue turque se lisent : ANTALYA DENIZ KOMUTANI - ANTALYA LIMANI - Tel 248.14.86, 248.14.50 et 248.14.51.
+Patrouilles aléatoires sur le plan d’eau de gardes-côtes turcs.
+Janvier 2019 – Languedoc : Le service portuaire a de bonnes prestations mais à un tarif exorbitant : 102 000€ pour une escale de quatre jours. Le shipchandler est francophone.
+
+4.2. Circulation du personnel
+Mai 2006 : Un factionnaire à la barrière de sécurité permet le libre passage du personnel à toute heure de la journée.
+Septembre 2012 – Jean de Vienne : présence d’un civil du port non armé à la barrière de sécurité, doublé d’un factionnaire du bord.
+Janvier 2019 – Languedoc : : Des navettes entre le port et le centre ville ont été mises en place pour les permissionnaires. Le point de départ des bus est situé à 100m de l'entrée du port. Il faut prévoir un bus toutes les deux heures compte tenu des conditions de circulation. Lieu de dépose : place de la République, en plein centre ville. Tarif élevé (105€ par rotation A/R) mais service indispensable car le port est très éloigné centre ville.
+
+4.3. Horaire des permissionnaires
+Septembre 2005 : FASM DUPLEIX. Aucune contrainte imposée par les autorités locales.
+Septembre 2012 – Jean de Vienne : pas de contraintes imposées par les autorités locales.
+
+4.4. Tenue des permissionnaires
+Tenue civile adoptée pour tout le personnel.
+
+4.5. Patrouilles - Lieux interdits
+Pas de lieu interdit. 
+
+4.6. Consignes locales
+Le Port d’Antalya et sa région sont très touristiques et très surs. Ils n’appellent aucune consigne et précautions particulière.
+
+4.7. Incendie
+Le bâtiment est responsable de la veille incendie. Si les possibilités de lutte propres du bâtiment lors d'un éventuel sinistre sont insuffisantes, un concours peut être demandé à COMAR ANTALYA qui diligente l'arrivée des pompiers municipaux.
+
+4.8. Douane – Police
+Aucun contrôle douanier n'est effectué dans l'enceinte du port militaire. Par contre, les douanes exercent un contrôle poussé des camions de ravitaillement gazole, ce qui génère des retards (voir paragraphe 7.1) 
+
+Police - Urgences : 241 16 01 et le 155
+Commissariat central : 345 41 03
+Permanence de surveillance en ville : 345 41 10
+Directeur de la police (ligne directe) : 345 41 00/01
+Directeur de la police municipale : 241 19 41
+Standard police militaire (AZIZ) : 243 11 37 (dirigée par le colonel NUSRET CAKIR, prononcer NUSRET TCHAKEUR)
+
+4.9. Autorisations diverses
+Demande de plongée soumise à l’accord des autorités turques. Présence de plongeurs turcs exigée.
+
+Septembre 2012 : Demande de plongée sous coque refusée par les autorités car aucun plongeur turc n’était disponible à Antalya pendant l’escale. Des plongées quai et fond ont été réalisées par les Turcs avant notre accostage.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Antalya se trouve dans la circonscription du consul d'Ankara (540 km). En hiver, les routes sont fréquemment enneigées. Le poste d'A.D. et le consultât peuvent être retardés sur l'itinéraire pour rejoindre le port d'Antalya. Toutefois le climat méditerranéen de cette région fait que la neige et le gel y sont rares.
+Ambassadeur de France (2005), SEM Paul Poudade.
+Consul honoraire (2006): M. Ahmet EROL
+Tel : 532 414 74 50
+Premier conseiller : Mme Françoise GOUYETTE
+Chancellerie diplomatique : 312.455.45.45
+Il est demandé aux bâtiments de ne plus avoir recours aux services de Monsieur Barel pour 
+l’organisation de leur escale.
+b) Militaire
+Attaché de défense: Patrice Moyeuvre 
+Tel : 00 90 312 455 46 20
+c) Personnalités françaises diverses
+L’association des anciens élèves du collège de langue française de GALATASARAY d’ISTANBUL est très bien représentée à Antalya.
+Deux hôtels français sont désormais ouverts à SIDE (60 km Est d'Antalya depuis l'été 1988 :
+- NOVOTEL TURQUOISE - Tél. (32.11) 4321 - 4722 - Directeur Monsieur Stéphane BARAS.
+- MERIDIEN SIDE.
+
+5.2. Autorités locales
+Civiles
+- Gouverneur de la province d'Antalya (aussi appelé préfet, et " Vali" en turc) : M. Altiparmak  - Tel: 0 242 243 18 80 / 83
+- Vice gouverneur : M. Yüksen.- Tél. : bureau : 259 13 75 (direct) central : 259 13 76
+- Maire d’Antalya : M. Akaydin - Bureau du maire : 241 22 81 ou 241 28 66
+- Secrétaire général du maire M. Taskim GURUNOMEZ (2006).
+Militaires
+- Le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+Tél. : bureau : 321.53.55 - domicile : 321.53.56
+- commandant de la base navale d’Antalya : capitaine de vaisseau Sirin 
+- Le commandant du régiment de gendarmerie : colonel G. LTEKIN BAYBARA 
+Tél. : bureau : 345.61.41 - domicile : 345.61.43
+- Le directeur du tourisme : M. Cemal DILMEN 
+Bureau : 242.18.33
+- permanence surveillance en ville : bureau :345.41.10
+- bureau de police (tourisme) bureau : 242.10.61
+
+5.3. Visites
+
+- Gouverneur de la province d'Antalya  (2006)
+- Maire d’Antalya  (2006)
+- Le commandant de garnison (2006)
+En 2005 - Un repas officiel , réunissait SEM l’ambassadeur Paul POUDADE, M. Aladdin YKSEL (préfet), M. Menderes TUREL (maire), COL Jean-Pierre ARBOD (AD), M. Mahmut ERBIL (consul honoraire) et M. Ahmet EROL, assistant du consul
+Le soir était organisé un coquetèle à bord en présence de l’ambassadeur et de 80 invités, civils et militaires turcs pour la plupart.
+
+En 2012, le commandant du « Jean de Vienne » a rencontré les personnalités suivantes : 
+- le gouverneur adjoint de la province d'Antalya  M. Yüksen 
+- le Maire adjoint d’Antalya : M. Akaydin 
+- le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+- le commandant de la base navale d’Antalya : capitaine de vaisseau Sirin 
+
+Aucun coquetel n’a été organisé pendant cette escale.
+
+5.4. Presse et information
+Quatre titres locaux (ANTALYA EXPRESS, SELALE, HURES et YENI ILERI) ont un tirage confidentiel. Le seul disponible en kiosque est le YENI ILERI (1000 ex/jour) les autres sont distribués sur abonnement. En revanche, la presse nationale turque est distribuée quotidiennement à Antalya et les grands titres HURRIYET (centre droit, paragouvernemental) MILLIYET (libéral) CUMHURIYET (gauche) et TERCUMAN (droite) disposent de correspondants locaux.
+A noter que le correspondant local de CUMHURIYET dénonce régulièrement les escales à Antalya de porte-avions de la VIème Flotte US à propulsion nucléaire.
+Des quotidiens français (le Figaro, le Monde datant de la veille, Paris Match) sont vendus dans un kiosque à l'entrée du souk.
+ 2005 : Présence de journalistes turcs au coquetèle organisé à bord.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La livre turque (TL) est divisée en 100 kurus (piastres). Compte tenu de la faiblesse du taux de change de la TL, le kurus est pratiquement inutilisé.
+La Nouvelle Livre Turc (YTL) a été adoptée au 1er janvier 2005. 
+1 YTL = 1 000 000 TL = 0,442E (1er septembre 2012)
+
+6.2. Postes – Courrier
+La valise diplomatique quitte ANKARA tous les vendredi.
+La poste en timbres locaux fonctionne bien.
+
+6.3. Téléphone
+Disposition de lignes (en 2005-3) téléphoniques avec accès international et téléophones portable par l’intermédiaire du  shipchandler.
+Janvier 2019 – Languedoc : Disposition de 5 téléphones portables par l’intermédiaire du shipchandler.
+
+6.4. Transports locaux
+.Septembre 2005 : Le DUPLEIX n’a pas loué de bus pour les permissionnaires. Les taxis sont nombreux à la sortie du port mais la course pour se rendre en centre ville (15 km) est chère : environ 20 €. Les marins ont du dépenser une bonne part de leur avance pour se rendre en ville.
+Cinq voitures ont été louées par le bord. Les véhicules étaient en très bon état et les tarifs raisonnables (A noter qu’ils sont livrés sans essence et doivent être rendus de même.)
+Le Jean de Vienne en 2012 a loué un bus avec chauffeur (8 rotations par jour pendant 3 jours entre le bâtiment et le centre-ville) après accord de l’EMO N8 et du bureau ACTM, pour une somme de 4400 euros. Le parking du port étant payant, les permissionnaires ont été embarqués à la sortie du port distante de 200 mètres. 
+Un véhicule a été prêté par l’agent maritime au commandant.   
+
+6.5. Ramassage des ordures et vidange des eaux usées
+
+Septembre 2012 – Jean de Vienne : Vidange des eaux usées matin et soir par camion ; pas de difficultés. 
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Septembre 2005 – DUPLEIX : ravitaillement gazole de 108 m3 par camion.
+Septembre 2012  - Jean de Vienne : ravitaillement de 300 m3 par camions. Les camions ont une capacité de 30 m3 environ. L’embarquement a commencé très tardivement, dans l’après midi, du fait du blocage des camions à la douane pendant plusieurs heures. Avant l’embarquement, le bord a été dans l’obligation de payer la mise en place d’un barrage antipollution : obligatoire pour tout ravitaillement dans les ports de Turquie, il est souvent négocié avec le ravitaillement. 
+Au lieu des 24 heures annoncées après l’accostage, l’embarquement a finalement duré 7 heures, en dépit de pompistes peu organisés (noria de camions sans aucune coordination, diamètres des raccords différents selon les camions) et peu respectueux de l’environnement, qui ont versé à plusieurs reprises les fonds de manches sur le quai voire à la mer. Soulignons que l’intervention du shipchandler local a permis d’accroître notablement l’efficience des pompistes.
+La quantité délivrée est conforme à la quantité sondée dans les soutes et le gazole embarqué semble de bonne qualité.
+Janvier 2019 – Languedoc : Ravitaillement par camions (7 camions d’environ 30m3, débit moyen 40m3/h, TCF du gazole acceptable: 1,23) conforme à la quantité attendue (210m3). Début de soutage tardif à 15h30 (accostage 9h) causé par la douane (fin de soutage 20h30). Raccordement par raccord double (confectionné par Aconit) avec 2 camions branchés en permanence. Ravalement par les camions en fin d'opération. Des fuites des camions ainsi que de mauvaises manipulations, lors du ravalement des manches de branchement inter camions, ont conduit à un épandage de gazole sur le quai qui s'est ensuite déversé dans la mer en raison des pluies.
+Attention à la grande sensibilité des Turcs en matière de pollution. En cas d'écoulement dans le port, prendre des photos et tracer les faits précisément pour conserver l'historique de l'incident.
+
+7.2. Eau
+Branchement en eau douce sur le quai. Qualité de l’eau bactériologiquement satisfaisante au regard du test de dosage du chlore libre de Merck.
+
+Septembre 2012 – Jean de Vienne : Branchement en eau douce sur le quai avec mise en place de compteur. Pas de délivrance directe car ne répondant pas au critère EDCH (pas de bulletin d’analyse et  teneur en chlore nulle – le bord a procédé à une surchloration)
+Janvier 2019 – Languedoc : Plein des soutes par le quai sans délivrance directe avec compteur d'eau. Pas de certificat de potabilité délivré
+
+7.3. Electricité
+Pas de possibilité d'alimentation en 440V/60 Hz.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Mai 2006 : approvisionnement très bien réalisé par la société ANTMARIN. Problème pour les viandes, seul l'import est autorisé (surtout depuis la grippe avaire) et les prix sont prohibitifs.
+Septembre 2012 : les prix sont très élevés.
+Janvier 2019 – Languedoc : Les vivres sont de bonnes qualités.
+
+7.5. Fournitures diverses
+Le shipchandler peut mettre le bord en relation avec une blanchisserie, une teinturerie et une cordonnerie. 
+La teinturerie BOWE (Kalekapisi lasa Camii Karsisi n° 2 - Tél. 12.78.96 - 12.68.31) a rendu de bons services.
+Septembre 2005 – DUPLEIX - Le shipchandler ANTMARIN a répondu avec diligence à tous les besoins du bord. Cinq voitures ont été loués par son intermédiaire . 
+Septembre 2012- JEAN DE VIENNE – les prix pratiqués à tous les niveaux (frais portuaires, frais liés à la sécurité…) dans le port d’Antalya et par la société Gédon sont prohibitifs ; Antalya est réputé comme étant le port le plus cher de Turquie. 
+Par ailleurs, en dépit de ses promesses, le shipchandler n’a obtenu que quelques-uns des articles demandés au titre de la FIN03. 
+
+REPARATIONS
+
+Il existe un slipway de 1000 tonnes de capacité de hissage dans le bassin des pêcheurs.
+En 2006 :   un diesel de propulsion a été réparé avec le concours de DCN. A noter l’efficacité du shipchandler : obtention de moyens industriels (grue routière, bouteille argon...) en quelques heures, emmenant les personnes en ville dans divers magasins pour trouver des matériels spécifiques (pompe à eau douce).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Absence de pathologie spécifique à ce pays, en dehors d'une endémie d'hydatidose.
+Il est conseillé par ailleurs d'éviter la consommation de lait et produits laitiers ovins de production artisanale (risque de brucellose).
+Quelques cas de rage animale sont à signaler autour d'Antalya. Aucun cas de rage humaine n'a été rencontré en raison de mesures draconiennes. Tout animal responsable de griffure ou morsure est systématiquement abattu, une séroprophylaxie est automatiquement instituée vis à vis du blessé.
+Il est donc recommandé de ne pas caresser les animaux, voire de ne pas s’en approcher.
+Le pays connaît, dans le sud-est, des cas sporadiques de transmission de paludisme (Şanlıurfa, Mardin, Diyarbakır). Les mesures classiques de protection contre les moustiques sont recommandées selon la saison.
+
+A Antalya, l'eau du robinet n’a pas été consommée. Dans les restaurants, de l’eau minérale est servie. Dès que l’on sort de la ville, en excursion par exemple, l’eau minérale devient rare, voire inexistante, en dehors des chemins battus par les touristes.
+Il n’y a pas de pathologie spécifique. Il existe en Turquie, comme sur toute la partie sud de la Méditerranée, une endémie d’hydatidose. Cette maladie se contracte en consommant de la viande et des abats d’ovins contaminés, peu ou mal cuits.
+Concernant le risque de brucellose avec les productions fromagères artisanales, la remarque s’applique aussi en métropole...
+En 2006 : Du fait de la présence du virus de la grippe aviaire, il nous a été conseillé d'éviter de consommer des oeufs crus (tartares), et de la volaille peu cuite. Ces mesures se fondent probablement plus sur le principe de précaution que sur des réels arguments scientifiques. Aucun problème médical n'a été à signaler.
+
+9.2. Règlement de santé
+Aucune vaccination ou chimioprohylaxie spécifique n'est nécessaire.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pompiers : 110
+
+Service des ambulances : 112
+
+9.4. Hôpitaux et formalités d'admission
+
+Janvier 2019 – Languedoc :
+Les centres hospitaliers semblent nombreux. Il y a un hôpital universitaire, un hôpital d’état et de nombreux hôpitaux privés.
+ Nous ne traitons plus avec l’hôpital public. L’hôpital de référence est désormais un hôpital privé : OLIMPOS Hospital à 15-20mn en taxi(Adresse : Ögretmen Evleri Mh. 460. Sk No:48, 07070 Konyaaltı/Antalya Tel: +90 242 228 0909).
+ Le médecin s’est rendu dans cet hôpital qui semble bien équipé (Service d’urgence, chirurgie, cardio interventionnelle et chirurgie spinale qui semble être réalisé par des chirurgiens orthopédiques). Nous n’avons pas d’information sur la neurochirurgie « cérébrale », bien que l’hôpital semble prendre en charge les polytraumatisés. 
+Les bilans sanguins sont rapides, avec un retour de résultats en 4h (avec sérologies) dans notre cas. 
+Le service de radiologie comprend IRM, scanner 64 barrettes, échographie et radiologie conventionnelle.
+D’après nos sources, il y aurait 2 caissons hyperbares à Antalya, l’un sur l’hôpital d’état, l’autre dans un centre spécialisé privé de médecine hyperbare (HIPEROX : +90 242 322 0099, Demircikara Mah. Avni Tolunay Cad  N°46) a priori joignable 24h/24.
+
+9.5. Drogue
+Aucune circulation de drogue n'a été signalée à Antalya au début de l'année 2006. Compte-tenu de certains trafics de drogue dont les réseaux s’étendent à la Turquie, il convient cependant d'être vigilant.
+
+DISTRACTIONS
+
+10.1. Sport
+Un court de tennis d’accès libre se trouve dans l’enceinte de la marina, face au quai.
+Des matches de volley et de foot peuvent être organisés avec le COMAR ANTALYA.
+Les footings sont autorisés dans et hors de l'enceinte de la base.
+La station de SKLIKENT (50 kms d'ANTALYA, 1800 m d'altitude) permet de skier jusqu'à fin mai 
+(2 remontées mécaniques - location de matériel et restaurants sur place).
+ Une piste de kart se trouve non loin du port en direction d’Antalya.
+
+10.2. Clubs officiers - Foyers du marin
+La cravate y est de rigueur.
+Le mess de garnison n'est pas autorisé aux cadres des marines étrangères.
+
+10.3. Excursions
+Le site de TERMESSOS à 30km dans l’ouest d’ANTALYA est vraiment surprenant. Il s’agit des vestiges d’une ville perchée au bout d’une vallée, en pleine nature. Ce site qui demande une marche de deux heures mérite largement que l’on y consacre une demi journée
+Septembre 2012 – Jean de Vienne : Les sites archéologiques de Perge et d’Aspendos sont très intéressants. Le guide a imposé un arrêt chez un vendeur de cuir avec défilé de mannequins et visite du magasin. Une sortie 4x4 dans les monts Taurus a été appréciée par les excursionnistes. 
+
+10.4. Spectacles
+De nombreux spectacles sont donnés dans le théâtre d’Aspendos et le programme est varié, les informations peuvent être prises avant l’escale.
+
+10.5. Hôtels Restaurants
+Les bonnes adresses se trouvent dans la vieille ville, près du port de plaisance.
+RESTAURANTS :
+- GAZANTIEP - Restaurant (Bazaar) typique cuisine turque . Très copieux, service et accueil très chaleureux.
+- BELVUE - Restaurant sortie de la ville direction Liman sur la plage. Dîner spectacle par personne, à partir de 2lh30.
+- TALYA HOTEL ***** - piscine - Tennis Dîner spectacle.
+- YAT RESTORAN - Tél. 12 48 55 (en ville) - Cuisine turque et internationale. Très bon rapport qualité prix.
+- HISAR RESTAURANT - Terrasse dominant le port-vue unique, le propriétaire, descendant d'un des derniers sultans, parle français .
+- KRAL SOFRASI - Dans le port de plaisance, terrasse et salle - Cuisine turque.
+- BLUE PARROT CAFE : au coeur de la vieille ville, à proximité du port de plaisance. Cuisine turque et internationale de bonne qualité.
+- La marina située à 500m du poste d’accostage possède un restaurant offrant de très bonnes prestations dans un cadre “ marine à voile ”. Une petite supérette se trouve aussi à proximité ainsi qu’un magasin d’accastillage. 
+HOTELS :
+- DEDEMAN OTELI (5 étoiles) -  Réserver par l'attaché de défense qui peut obtenir le "discount diplomatique".
+Les hôtels "touristiques" sont chers.
+Il existe de nombreux petits hôtels et pensions de très bonne qualité dans la vieille ville. Il s'agit d'anciennes constructions rénovées, pleines de charme et disposant de tout le confort moderne à des tarifs abordables.
+BARS:
+Le GEGE BAR, très typique avec un orchestre turc excellent et une ambiance sympathique.
+CABARETS :
+- SANZELISE pavillon.
+- OLYMPIA pavillon.
+- ROMA pavillon.
+Dans la vieille ville, de nombreux bars proposent des concerts de groupes locaux avec une très bonne ambiance, à l’image du pub « Tudor ».
+
+HAMMAMS : ONAY HAMAMI – Recommandé
+
+10.6. Cérémonies et fêtes locales
+Le festival du film d'Antalya se déroule la première quinzaine d'octobre.
+.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’informations.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires
+Pas d’information
+b) Cimetière français
+Pas de tombes répertoriées au consulat.
+
+Annexe - I -
+Biographies
+Pas d’information
+
+Annexe - II -
+Cartes - Plans
+Pas d’information
+
+Annexe - III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: BRF_JQR_MAJ_GDP_ANTALYA.pdf
+Guide particulier du port de ANTALYA
+(Turquie)
+Edition : 1999
+Dernière correction :
+Mars 2026
+Derniers Bâtiments ayant fait escale dans ce port :
+DUPLEIX: Septembre 2005
+CDT DUCUING : Novembre 2005
+LA MOTTE-PICQUET : Mai 2006
+JEAN DE VIENNE Septembre 2012
+LV LAVALLEE Juillet 2013
+LANGUEDOC Janvier 2019
+AUVERGNE Mai 2022
+JACQUES CHEVALLIER Mars 2026
+Sommaire
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+a) Diplomatique et consulaire.
+b) Militaire.
+c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+8. REPARATION
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception,
+langues utilisées).
+11. CULTES – CIMETIERES
+ANNEXES
+I - Biographies
+II - Cartes – Plans
+III – Fiches de manoeuvre
+III.I. – PA
+III.II. – FAA – FLM
+III.III. – FASM
+III.IV. – TCD
+III.V. – BCR – PR
+III.VI. – FLF
+III.VII. – A69
+III.VIII. – FS
+III.IX. – CMT
+III.X. – PSP – P 400
+III.XI. – Bâtiments hydrographiques / océanographiques
+III.XII. – BATRAL
+III.XIII. – Bâtiments plongeurs
+III.XIV. – EDIC – CDIC
+III.XV. – Remorqueurs
+III.XVI. – SNA
+III.XVII. – Autres
+APERÇU GENERAL
+Généralités historiques et géographiques
+A la jonction de la côte lycienne et de la plaine de Pamphylie, célèbre depuis l'antiquité pour ses
+orangeraies et ses plantations de coton, la ville d'Antalya, en pleine croissance démographique avec
+plus d’un million d’habitants, est l'une des trois escales possibles en Turquie pour les bâtiments de la
+Marine Nationale (avec Istanbul et Izmir). Canakkalé est moins facile dans le courant des Dardanelles,
+Golcuk rarement pratiquée en mer de Marmara).
+La ville est séduisante, au fond d'un golfe dominé à l'Ouest par la chaîne lycienne du Taurus, de
+laquelle émerge le mont Olympe de Lycie (Tahtail dagi 2 366 m).
+La ville elle-même connaît un essor rapide provoqué par le développement du tourisme et du secteur
+tertiaire. Une zone franche est en cours d'aménagement dans le port. Celui-ci achevé en 1983 est situé à
+9 Km à l'Ouest de la ville. Ville universitaire, elle est le coeur d'une " rivièra" qui attirera en toutes
+saisons de nombreux touristes européens et russes. C'est le point de départ idéal pour de nombreuses
+excursions vers des sites antiques remarquables, en Lycie (Phaselis, Olympos, Myra) et en Pamphylie
+(Pergé, Aspendos et Sidé). Le port d'Antalya reçoit régulièrement des bâtiments de la 6ème Flotte
+américaine, en particulier des porte-avions nucléaires (mouillage de l’USS Eisenhower en 2011).
+Depuis quelques années, Antalya connaît un développement exceptionnel. La région accueille plus de
+10 millions de touristes par an dont beaucoup d’allemands, de plus en plus de russes et des français
+(présence de 3 Club Med). De nombreux congrès internationaux se déroulent à Antalya.
+Un port destiné à accueillir les grands navires de croisière est en cours de construction à l’ouest
+d’Antalya.
+En bref, il apparaît en 2012 que l’escale d’Antalya est toujours particulièrement intéressante tant du
+point de vue technique que sécuritaire et touristique.
+Janvier 2019 – Languedoc : Pas d’informations complémentaires aux éléments de l’Aconit de
+décembre 2018.
+ATTERRISSAGE
+2.1. Documentation à utiliser
+Les I.N. (D 6) page 223 et la carte 6993 de Kas à Anamar Buruv ne donnent pas de renseignements très
+détaillés. Ce guide du port fournit une photocopie de la carte turque n° 322 de la baie d'Antalya
+Armalya Korfezi déjà plus précise ainsi qu'un schéma du port.
+Cartes utilisées :
+- cartes turques 3221 et 3222, 3653, 3652 et 3651
+Janvier 2019 – Languedoc : Idem Aconit
+Mai 2022 – FREMM Auvergne :
+Carte anglaise GB242 (commande en hors portefeuille au SHOM)
+ENC : TR403222, TR503221, TR63221A (port Antalya Limani)
+2.2. Caractéristiques particulières
+Vaste golfe ouvert sur 117 M entre Taslikburuv (Cap Kelidonia) et Anamur Burnu, en bordure d'une
+plaine flanquée de montagnes à l'Ouest et à l'Est, il est profond et clair de dangers. L'ancien et le
+nouveau port d'Antalya sont situés dans l'angle N.W. du golfe.
+L’atterrissage radar est aisé, l’atterrissage optique est plus difficile en raison du peu d’amers
+remarquables.
+Le mât TV sur les hauteurs de Sançinar Dagi est un amer remarquable qui se voit de très loin.
+Courant
+Porte généralement à l'Ouest, mais est irrégulier près de Taslik Burnu. Sur la côte Est du golfe, il
+s'infléchit vers le Nord..
+Côtes et amers (L.F DE p.144)
+- Taslik Burnu (Cap Kadidonia) - Tourelle blanche à 227 m. L’extrémité du cap est marqué par un feu
+auxiliaire.
+- Tahtaliday (Mont Taktalu) - 2 366 m.
+- Ile de Besadalar - 140 et 150 m.
+- Kücük Cavus Burnu - Pylône blanc et maison 10 cm (MO (A) B. l5S.).
+- Koca Burnu - Falaise abrupte et blanchâtre marquée par les pylônes d'un phare
+(E.B. lO s).
+- Chaîne de montagnes élevée longue de 12 m vers le Nord.
+- Baba Burnu - Cap remarquable par ses falaises en surplomb porte une tour
+blanche d'un phare (E.B. 6s).
+L'atterrissage est facile. Même s'il n'existe pas de nombreux feux (uniquement les feux des jetées du
+port de plaisance, du port militaire et de commerce), l'image radar due aux sommets élevés en bordure
+de mer est excellente.
+- Absence de positionnement sur la carte du restaurant panoramique qui est pourtant un excellent amer.
+Ce restaurant se situe au sommet du mont TUMECK (618 mètres), sa position est 36°49’35’’N -
+030°35’02’’E. La carte mentionne seulement un casino au sommet du mont TUMECK mais le
+positionnement est incorrect.
+Septembre 2012 – Jean de Vienne : Les feux de jetée d’entrée du port sont peu visibles, leur couleur se
+confond avec les grues situées en arrière plan quand on arrive du sud.
+L’hôpital indiqué sur Senin et sur les cartes est un immeuble de couleur marron avec une cheminée
+bien visible à proximité. Cet amer peut servir de relèvement constant pour la présentation sur le port.
+Janvier 2019 – Languedoc : Dans le chenal d’accès, il faut prendre de préférence le hangar blanc en
+relèvement constant car bien visible.
+Mai 2022 – FREMM Auvergne :
+Un restaurant panoramique ainsi d’une antenne téléphonique sont situés à l’Est du port et est
+remarquable de loin.
+Mars 2026 – Jacques Chevallier : la quantité d’antennes et leur inégale représentation sur SENIN rend
+peu pertinente leur utilisation comme amer
+Courant : sur l’axe de présentation vers les passes, le BRF navigant à 2.5 a observé une dérive de 12° à
+15° droite correspondant à une composante traversière de 0.5 nd de courant. Interrogé sur ce point, le
+pilote qui avait pris soin de nous avertir qu’il y avait un « strong current » juste avant les passe a
+indiqué que ce courant était habituel avec un régime de vent de sud, ce qui était notre cas.
+2.3. Mouillages extérieurs
+Les mouillages extérieurs pratiqués par les marines occidentales pour les bâtiments à propulsion
+classique sont situés en trois zones distinctes depuis le 30 octobre 1993 :
+- à 1750 yards du quai du port de plaisance, un mouillage est situé en 36°52'29" N - 30°41'23" E.
+- à 1300 yards du port de plaisance, un mouillage situé au 36°52'29" N - 30°41'53" E par fond de 37 à
+42 m est utilisé par les porte-avions nucléaires américains.
+- un mouillage en 36°49'29" N - 30°40'53".
+Le gouverneur d'Antalya a interdit les mouillages face au port de plaisance en principe pendant la
+saison touristique (1er juin au 31 octobre).
+Mouillage sud du feu rouge de la jetée d'ANTALYA 1000 m. à 2600m, fond de sable et vase, de bonne
+tenue.
+Mai 2022 – FREMM Auvergne :
+2.4. Heure en service
+L'heure légale turque est toujours en avance d'une heure sur l'heure légale française "Bravo en hiver et
+Charlie en été".
+Mai 2022 – FREMM Auvergne :
+La Turquie est toute l’année au fuseau « Charlie » (UTC +3h)
+2.5. Veille radio
+La veille radio est assurée par le port de commerce sur le canal VHF 16.
+Mai 2006 : Le pilote a demandé de prendre contact avec les garde-côtes sur VHF 8 qui assuraient la
+protection du bâtiment.
+Septembre 2012 : la fréquence de travail est le canal 12.
+Mai 2022 – FREMM Auvergne :
+Liaison avec « Antalya Pilot » sur VHF 12 ou 16
+Mars 2026 – BRF Jacques Chevallier : Prise de contact avec le pilote sur VHF 12 1h avant la prise de
+pilote, puis 3nq avant le PPP.
+ENTREE AU PORT
+3.1. Salut et honneurs
+En cas de visite officielle, il est possible de faire, conformément aux usages internationaux un salut de
+21 coups de canon.
+Mai 2022 – FREMM Auvergne :
+Escorte effectuée par deux embarcations de patrouille. Contact effectuée sur VHF16 puis canal de
+travail 8.
+3.2. Pilotage
+Le pilote est obligatoire. Il embarque à près de 500 yards des passes (pilotine rouge). Il a 1 ou 2
+remorqueurs à ses ordres. Une équipe de quai est prête pour l'amarrage.
+Contact avec le pilote peut être pris sur canal VHF 16. La fréquence de travail est sur le canal VHF 12.
+Ils donnent des indications sans intervenir par eux-mêmes.
+Septembre 2005 – DUPLEIX - Pilote embarqué à 1000 yds des passes. La pratique de l’anglais par les
+pilotes reste aléatoire.
+LA MOTTE-PICQUET Mai 2006 : la manœuvre a été effectuée sans les remorqueurs la première fois.
+Les deux pilotes employés étaient compétents, coopératifs et leur anglais correct (compréhensible). Ils
+ont réussi à se faire obéir des remorqueurs sauf un largage sous tension lors du deuxième appareillage.
+Septembre 2012 – Jean de Vienne : Pilote embarqué à la bouée de prise de pilote. Pilote anglophone
+compétent et qui adhère facilement à l’idée de manœuvre du commandant.
+Un premier contact radio (VHF 16 dégagement 12) a eu lieu deux heures avant l’accostage (indicatif
+« Antalya Port Control »). Un deuxième contact avec les autorités portuaires a eu lieu 3 nq avant le
+point de prise de pilote (confirmation des moyens et de l’heure d’accostage).
+Janvier 2019 – Languedoc : Prise de contact à 07h00C (pour une prise de pilote à 08h30C) afin de
+confirmer l’heure de prise de pilote ainsi que notre demande de moyens puis 20min avant la prise de
+pilote. Pilote, pris à l’heure convenu, calme et compétent. Il s’est conformé à l’idée de manœuvre du
+LGC et n’est jamais intervenu dans sa réalisation. Il a préféré utiliser la remorque du remorqueur AR
+plutôt que celle du bord. Il a très bien guidé le bâtiment pour son positionnement le long du quai.
+A débarqué par la porte de bordée.
+Mai 2022 – FREMM Auvergne :
+Prise de contact établit à 07h45C pour une prise de pilote à 08h30C afin de confirmer les horaires ainsi
+que les moyens. Le pilote est anglophone et professionnel. Il n’est pas intervenu dans la manœuvre.
+Mars 2026- BRF Jacques Chevallier :
+Pilote efficace et compétent. Relativement directif, a imposé son idée de manœuvre pour le
+retournement à l'accostage
+3.3. Remorquage
+Septembre 2005 – DUPLEIX - Remorqueurs utilisés en flèchards à l’accostage et à l’appareillage. Pas
+de remarques particulières pour l’accostage. A l’appareillage, le remorqueur arrière a largué sous
+tension après s’être fait surprendre par la reprise d’erre en avant du bâtiment.
+Mai 2006 : Les remorqueurs manœuvrent mal : ils se présentent loin et veulent une remorque longue.
+Ils ne connaissent pas la position « pousseur-tireur » qui est moins dangereuse pour les lignes d’arbres.
+Ils peuvent pousser sans bosse si la vitesse est inférieure à 2-3 nds. Les deux pilotes ont cependant su
+les canaliser et obtenir ce qui était prévu, l’un en pousseur (AV) et l’autre en flêchard (AR) sauf lors du
+dernier appareillage, le flêchard AR a largué sous tension lors de la reprise d’erre en avant sans ordre
+du pilote. La remorque était celle du bord (longueur : 35 m).
+Septembre 2012 : les remorqueurs (puissance 2200CV) sont apparemment de très bonne qualité et bien
+employés par le pilote. A l’accostage, ils ont simplement accompagné la manœuvre en se tenant prât à
+pousser. A l’appareillage, ils ont travaillé avec remorques longues fournies par le bord et larguées
+ensuite sous légère tension ; ils obéissent immédiatement.
+Janvier 2019 – Languedoc : Le remorqueur AV est resté libre en voltigeur et n’a jamais été utilisé. Le
+remorqueur AR a été utilisé en pousseur-tireur (première à Antalya) et a fourni sa remorque. Il n’a
+jamais été utilisé. En revanche il a fallu l’intervention du pilote pour qu’il se présente sur le bon
+chaumard (zone de poussée pour les remorqueurs).
+Mai 2022 – FREMM Auvergne :
+Deux remorqueurs de type classique était paré pour notre arrivée. Un remorqueur a été pris en pousseur
+tireur sur l’ARR TD sur l’axe au 222, avant le franchissement des passes. La remorque a été fournie par
+le remorqueur, elle est restée molle durant toute la manœuvre. L’autre remorqueur est resté en voltigeur
+sur l’AV. Aucune manœuvre dangereuse des remorqueurs à souligner.
+Mars 2026 – BRF Jacques Chevallier :
+Moyens : 2 remorqueurs civils. Pour l'accostage, les remorqueurs ont été pris en pousseurs-tireurs. A
+l'appareillage, les remorqueurs n'ont pas été employés.
+Lamanage : 2 lamaneurs par plage.
+3.4. Conditions d'accostage
+Le port est protégé par deux jetées brise lames de 1440 m et de 650 m. La passe fait environ 200 mètres
+de large et la zone de manoeuvre environ 200 de diamètre. La hauteur d'eau dans la zone d'approche est
+de 14 mètres. Dans le port, la hauteur d'eau moyenne est de 10 mètres.
+A 5 M au S.W. de la ville, le nouveau port est protégé par deux môles courbes de 1 500 m et 700 m.
+L'entrée ouverte au N.E. est large de 130 m. Un schéma détaillé du port est joint.
+Demander à accoster dans le port civil, de préférence au port militaire. L'accès à la ville en est facilité
+et il est possible d'accéder aux deux cabines téléphoniques à carte situées près du quai passager.
+Les équipes de quai, très militaires, sont d'une remarquable efficacité. Chaque binôme, en face de
+chaque bollard, était équipé d'une gaffe lors de l'accostage de la " RANCE" .
+Le JEAN BART a accosté au quai T.M.O. dans la partie Nord. Il est important de laisser une place
+suffisante pour l’accostage de ferries dans la partie sud. Une grille disposée perpendiculairement au
+quai sépare le quai T.M.O. en deux .
+Les postes 9 et 10 sont défendus par de nombreux pneus (véhicules) mais l’emploi de nos défenses
+reste nécessaire.
+Juin 2000 au poste 9 (quai des passagers). La longueur est environ 130 mètres et est défendu par des
+pneus espacés d’un mètre. Néanmoins, le bâtiment a utilisé ses deux défenses type « pronal ». Juin
+2000 - CASSARD - a accosté bâbord à quai au poste 09. L’extrémité du quai était occupé par une
+barge gigantesque et au cul de la barge un petit bâtiment de transport de loisir. L’espace restant était de
+160 mètres. Le vent dominant était de Nord pour une dizaine de nœuds pendant toute la journée.
+Septembre 2012 : Jean de Vienne accosté bâbord à quai au poste 09. Le quai était libre lors de
+l’accostage, un yacht était accosté poste 8. Les postes 9 et 10 sont défendus par de nombreux pneus
+(véhicules) mais l’emploi de défenses reste nécessaire Vent légèrement collant lors de l’accostage, les
+moyens ont été pris dans la darse d’évitement à la hauteur du feu nord de la jetée. Accostage effectué
+en douceur, les remorqueurs (puissance 2200CV) sont de très bonne qualité et très bien employés par le
+pilote. Appareillage avec les remorqueurs car un yacht de croisière de plus de 200m et de 40 m de large
+empêchait une manœuvre en marche arrière sans l’aide des moyens. L’espace de manœuvre reste
+restreint au niveau du poste 9 et ne permet pas un retournement.
+Janvier 2019 – Languedoc : Bâtiment accosté quai n°8. Peu de bollards sont présents sur le quai (4)
+mais de nombreux anneaux sont disponibles pour effectuer un amarrage classique. Attention : il n’est
+pas possible d’étaler sur les anneaux.
+Les lamaneurs sont réactifs et suivent les ordres.
+Mai 2022 – FREMM Auvergne :
+Bâtiment accosté quai n°8. Mêmes éléments que pour la FREMM Languedoc. Manœuvre réalisée
+conformément au BFG. Le point d’ordre pour débuter la giration a été respecté, BD AV1-TD STOP la
+barre 35 à droite, avec emploi immédiat de l’ART TD090 à 20% puis 40% en cours de giration pour
+tenir le rayon de 200 mètres briefé. L’Auvergne s’est stoppée parallèlement au quai, à 30 mètres
+environ, puis a crabé.
+Les Yokohama étaient trop espacées. Celle de l’avant a été reculée de 5 mètres, il aurait fallu 5 mètres
+supplémentaires. En conséquence, le franc bord venait en appui contre deux défenses fixes du quai.
+La coupée demandée a été mise en place par « Fenwick », manœuvre pour le moins délicate. Il est
+conseillé de mettre en place la coupée « bord ».
+3.5. Amarrage
+Port militaire
+L'écartement des 6 bollards et des 10 anneaux est bon et permet un bon positionnement. Les défenses
+du quai, une rangée de pneus, sont insuffisantes et nécessite la mise en place de défenses Gibraltar.
+Le fond est de 9 à 10 m en vase. La visibilité pour d'éventuelles plongées est mauvaise.
+Quai TMO : le quai est peu défendu. Deux grosses défenses peuvent être prêtées par le port.
+Quai passagers (poste 9)
+D’une longueur d’environs 130m il n'y a que 4 bollards sur le quai passager et des anneaux entre les
+bollards. Au milieu du quai, une dépression matérialise le poser de porte des Ferries.
+Le quai est bien défendu; le système de triple anneaux remplace efficacement les bollards.
+Quai agricole (poste 10)
+Orienté au 301°. Les défenses de ce quai ne sont constituées que d'une rangée de pneus, ce qui se révèle
+insuffisant.
+Le quai dispose de trois bollards et d’anneaux doubles dans lesquels se glissent l’œil des aussières.
+Septembre 2012 – Jean de Vienne : Quai 9 axé au 302. Le quai est défendu par des pneus, mais une
+demande de défenses type Gibraltar supplémentaire a été initiée afin de minimiser le risque
+d’endommagement de la coque. Le poste 9 comporte 4 bollards séparés par des anneaux doubles.
+L’amarrage reste de bonne qualité.
+Janvier 2019 – Languedoc :
+Retex accostage FREMM
+Mai 2022 – FREMM Auvergne :
+Mise en place d’un barrage flottant par les équipes du port dès l’accostage terminé.
+Mars 2026 – BRF Jacques Chevallier :
+Bâtiment accosté au quai n°8 :
+Quai :
+- Longueur : 170 m. Plus court que le bâtiment, le quai est oblique, ce qui permet d'établir un amarrage
+incomplet (pas de pointe avant) mais suffisant. ;
+- Défenses : défenses tampons tous les 10 mètres, non utilisées. Le bâtiment était en appui sur 2
+défenses Yokohama disposées sur le quai.
+- Bollards : Quatre type d'apparaux sont répartis le long du quai : bollards fixes, anneaux, bittes simples
+avec paille de bitte et cornes articulées. Tous ont été utilisés à l'exception des anneaux. Il est nécessaire
+d'employer les bollards des quais adjacents pour compléter l'amarrage (pointe arrière et traversiers
+avant).
+3.6. Equipement des postes d'amarrage
+Prolongement Nord-Ouest du quai passager. La darse a été draguée à 9 m. Il n'y a que 3 bollards et des
+anneaux sur les 150 premiers mètres. A 40 m du coin Sud-Est du quai, une dépression matérialise le
+posé de porte des Ferries.
+Liste des quais du port de commerce :
+Quai n° 1 : 150 m
+Quai n° 2 : 80 m
+Quai n° 3 : 82 m
+Quai n° 4 : 35 m (quai RO-RO - Hauteur de quai de 1 m)
+Quai n° 5 : 140 m
+Quai n° 6 : 150 m
+Quai n° 7 : 170 m (quai de déchargement du minerai d’aluminium)
+Quai n° 8 : 170 m (quai passagers)
+Quai n° 9 et 10 : 450 m (prolongement du quai passager (dragué à 9 m) et quai agricole).
+La hauteur des quais est de 2 mètres excepté le quai n° 4. Le marnage est normalement de 15 cm et
+peut parfois atteindre 30 cm.
+Résistance des quais :
+Postes 1, 2, 3, 5, 6, 7 et 8 au m2 : 3 tonnes
+Poste 4 au m2 : 4 tonnes
+Equipements de manutention :
+5 grues de 5 tonnes Postes 1, 5 et 6
+2 grues de 10 tonnes Postes 1, 5 et 6
+1 grue de 25 tonnes Située à l'angle des postes 6 et 7
+En outre, le port de commerce possède quatre grues mobiles pour charges lourdes (3 de 10 tonnes et 1
+de 25 tonnes) et une grue flottante de 60 tonnes.
+Différents chariots élévateurs sont disponibles : 8 x 3 tonnes, 2 x 5 tonnes et 2 x 10 tonnes.
+Deux barges de 100 et 150 tonnes de portée étaient au port en octobre 1989.
+Outre ces équipements de manutention, le port de commerce possède différents entrepôts pour matières
+dangereuses, pour stockage réfrigéré et pour divers.
+Une zone franche isolée du reste du port par une enceinte grillagée a été créée en 1989 et comprend
+différents entrepôts
+3.7. Escales de SNA
+Pas d’information.
+3.8. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+4.1. Autorités du port
+L'autorité portuaire militaire est le commandant du centre d’entraînement des COASTS GUARDS de la
+marine turque (depuis septembre 1997) et qui assure également la fonction de (COMAR ANTALYA).
+Le poste de commandement est situé sur le quai Sud du port militaire. Le poste est généralement tenu
+par un capitaine de frégate ou un capitaine de corvette ancien. Les coordonnées en langue turque se
+lisent : ANTALYA DENIZ KOMUTANI - ANTALYA LIMANI - Tel 248.14.86, 248.14.50 et
+248.14.51.
+Patrouilles aléatoires sur le plan d’eau de gardes-côtes turcs.
+Janvier 2019 – Languedoc : Le service portuaire a de bonnes prestations mais à un tarif exorbitant : 102
+000€ pour une escale de quatre jours. Le shipchandler est francophone.
+4.2. Circulation du personnel
+Mai 2006 : Un factionnaire à la barrière de sécurité permet le libre passage du personnel à toute heure
+de la journée.
+Septembre 2012 – Jean de Vienne : présence d’un civil du port non armé à la barrière de sécurité,
+doublé d’un factionnaire du bord.
+Janvier 2019 – Languedoc : : Des navettes entre le port et le centre ville ont été mises en place pour les
+permissionnaires. Le point de départ des bus est situé à 100m de l'entrée du port. Il faut prévoir un bus
+toutes les deux heures compte tenu des conditions de circulation. Lieu de dépose : place de la
+République, en plein centre ville. Tarif élevé (105€ par rotation A/R) mais service indispensable car le
+port est très éloigné centre ville.
+Mars 2026 Jacques Chevallier : des navettes ont été prévues pour l’équipage, il faut compter une grosse
+demi-heure pour atteindre le centre-ville. Le tarif est très élevé (336€ par rotation) et le nombre d’A/R
+minimum, bien qu’imposé par le ship, doit être négocié.
+4.3. Horaire des permissionnaires
+Septembre 2005 : FASM DUPLEIX. Aucune contrainte imposée par les autorités locales.
+Septembre 2012 – Jean de Vienne : pas de contraintes imposées par les autorités locales.
+4.4. Tenue des permissionnaires
+Tenue civile adoptée pour tout le personnel.
+4.5. Patrouilles - Lieux interdits
+Pas de lieu interdit.
+4.6. Consignes locales
+Le Port d’Antalya et sa région sont très touristiques et très surs. Ils n’appellent aucune consigne et
+précautions particulière.
+4.7. Incendie
+Le bâtiment est responsable de la veille incendie. Si les possibilités de lutte propres du bâtiment lors
+d'un éventuel sinistre sont insuffisantes, un concours peut être demandé à COMAR ANTALYA qui
+diligente l'arrivée des pompiers municipaux.
+4.8. Douane – Police
+Aucun contrôle douanier n'est effectué dans l'enceinte du port militaire. Par contre, les douanes
+exercent un contrôle poussé des camions de ravitaillement gazole, ce qui génère des retards (voir
+paragraphe 7.1)
+Police - Urgences : 241 16 01 et le 155
+Commissariat central : 345 41 03
+Permanence de surveillance en ville : 345 41 10
+Directeur de la police (ligne directe) : 345 41 00/01
+Directeur de la police municipale : 241 19 41
+Standard police militaire (AZIZ) : 243 11 37 (dirigée par le colonel NUSRET CAKIR, prononcer
+NUSRET TCHAKEUR)
+Mars 2026 Jacques Chevallier : contrôles douaniers (passage X-ray et portique) à chaque sortie
+d’équipage en passant dans le bâtiment du terminal.
+4.9. Autorisations diverses
+Demande de plongée soumise à l’accord des autorités turques. Présence de plongeurs turcs exigée.
+Septembre 2012 : Demande de plongée sous coque refusée par les autorités car aucun plongeur turc
+n’était disponible à Antalya pendant l’escale. Des plongées quai et fond ont été réalisées par les Turcs
+avant notre accostage.
+Mars 2026 Jacques Chevallier : Organisation de plongées avec présence obligatoire de plongeurs turcs.
+Interdiction de mise à l’eau des embarcations.
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Antalya se trouve dans la circonscription du consul d'Ankara (540 km). En hiver, les routes sont
+fréquemment enneigées. Le poste d'A.D. et le consultât peuvent être retardés sur l'itinéraire pour
+rejoindre le port d'Antalya. Toutefois le climat méditerranéen de cette région fait que la neige et le gel y
+sont rares.
+Ambassadeur de France (2005), SEM Paul Poudade.
+Consul honoraire (2006): M. Ahmet EROL
+Tel : 532 414 74 50
+Premier conseiller : Mme Françoise GOUYETTE
+Chancellerie diplomatique : 312.455.45.45
+Il est demandé aux bâtiments de ne plus avoir recours aux services de Monsieur Barel pour
+l’organisation de leur escale.
+b) Militaire
+Attaché de défense: Patrice Moyeuvre
+Tel : 00 90 312 455 46 20
+c) Personnalités françaises diverses
+L’association des anciens élèves du collège de langue française de GALATASARAY d’ISTANBUL
+est très bien représentée à Antalya.
+Deux hôtels français sont désormais ouverts à SIDE (60 km Est d'Antalya depuis l'été 1988 :
+- NOVOTEL TURQUOISE - Tél. (32.11) 4321 - 4722 - Directeur Monsieur Stéphane BARAS.
+- MERIDIEN SIDE.
+5.2. Autorités locales
+Civiles
+- Gouverneur de la province d'Antalya (aussi appelé préfet, et " Vali" en turc) : M. Altiparmak - Tel: 0
+242 243 18 80 / 83
+- Vice gouverneur : M. Yüksen.- Tél. : bureau : 259 13 75 (direct) central : 259 13 76
+- Maire d’Antalya : M. Akaydin - Bureau du maire : 241 22 81 ou 241 28 66
+- Secrétaire général du maire M. Taskim GURUNOMEZ (2006).
+Militaires
+- Le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+Tél. : bureau : 321.53.55 - domicile : 321.53.56
+- commandant de la base navale d’Antalya : capitaine de vaisseau Sirin
+- Le commandant du régiment de gendarmerie : colonel G. LTEKIN BAYBARA
+Tél. : bureau : 345.61.41 - domicile : 345.61.43
+- Le directeur du tourisme : M. Cemal DILMEN
+Bureau : 242.18.33
+- permanence surveillance en ville : bureau :345.41.10
+- bureau de police (tourisme) bureau : 242.10.61
+5.3. Visites
+- Gouverneur de la province d'Antalya (2006)
+- Maire d’Antalya (2006)
+- Le commandant de garnison (2006)
+En 2005 - Un repas officiel , réunissait SEM l’ambassadeur Paul POUDADE, M. Aladdin YKSEL
+(préfet), M. Menderes TUREL (maire), COL Jean-Pierre ARBOD (AD), M. Mahmut ERBIL (consul
+honoraire) et M. Ahmet EROL, assistant du consul
+Le soir était organisé un coquetèle à bord en présence de l’ambassadeur et de 80 invités, civils et
+militaires turcs pour la plupart.
+En 2012, le commandant du « Jean de Vienne » a rencontré les personnalités suivantes :
+- le gouverneur adjoint de la province d'Antalya M. Yüksen
+- le Maire adjoint d’Antalya : M. Akaydin
+- le commandant de la garnison d’Antalya : Général de brigade Korkmaz
+- le commandant de la base navale d’Antalya : capitaine de vaisseau Sirin
+Aucun coquetel n’a été organisé pendant cette escale.
+5.4. Presse et information
+Quatre titres locaux (ANTALYA EXPRESS, SELALE, HURES et YENI ILERI) ont un tirage
+confidentiel. Le seul disponible en kiosque est le YENI ILERI (1000 ex/jour) les autres sont distribués
+sur abonnement. En revanche, la presse nationale turque est distribuée quotidiennement à Antalya et les
+grands titres HURRIYET (centre droit, paragouvernemental) MILLIYET (libéral) CUMHURIYET
+(gauche) et TERCUMAN (droite) disposent de correspondants locaux.
+A noter que le correspondant local de CUMHURIYET dénonce régulièrement les escales à Antalya de
+porte-avions de la VIème Flotte US à propulsion nucléaire.
+Des quotidiens français (le Figaro, le Monde datant de la veille, Paris Match) sont vendus dans un
+kiosque à l'entrée du souk.
+2005 : Présence de journalistes turcs au coquetèle organisé à bord.
+RENSEIGNEMENTS PRATIQUES
+6.1. Monnaie
+La livre turque (TL) est divisée en 100 kurus (piastres). Compte tenu de la faiblesse du taux de change
+de la TL, le kurus est pratiquement inutilisé.
+La Nouvelle Livre Turc (YTL) a été adoptée au 1er janvier 2005.
+1 YTL = 1 000 000 TL = 0,442E (1er septembre 2012)
+6.2. Postes – Courrier
+La valise diplomatique quitte ANKARA tous les vendredi.
+La poste en timbres locaux fonctionne bien.
+6.3. Téléphone
+Disposition de lignes (en 2005-3) téléphoniques avec accès international et téléophones portable par
+l’intermédiaire du shipchandler.
+Janvier 2019 – Languedoc : Disposition de 5 téléphones portables par l’intermédiaire du shipchandler.
+6.4. Transports locaux
+.Septembre 2005 : Le DUPLEIX n’a pas loué de bus pour les permissionnaires. Les taxis sont
+nombreux à la sortie du port mais la course pour se rendre en centre ville (15 km) est chère : environ 20
+€. Les marins ont du dépenser une bonne part de leur avance pour se rendre en ville.
+Cinq voitures ont été louées par le bord. Les véhicules étaient en très bon état et les tarifs raisonnables
+(A noter qu’ils sont livrés sans essence et doivent être rendus de même.)
+Le Jean de Vienne en 2012 a loué un bus avec chauffeur (8 rotations par jour pendant 3 jours entre le
+bâtiment et le centre-ville) après accord de l’EMO N8 et du bureau ACTM, pour une somme de 4400
+euros. Le parking du port étant payant, les permissionnaires ont été embarqués à la sortie du port
+distante de 200 mètres.
+Un véhicule a été prêté par l’agent maritime au commandant.
+6.5. Ramassage des ordures et vidange des eaux usées
+Septembre 2012 – Jean de Vienne : Vidange des eaux usées matin et soir par camion ; pas de
+difficultés.
+RAVITAILLEMENT
+7.1. Combustible
+Septembre 2005 – DUPLEIX : ravitaillement gazole de 108 m3 par camion.
+Septembre 2012 - Jean de Vienne : ravitaillement de 300 m3 par camions. Les camions ont une
+capacité de 30 m3 environ. L’embarquement a commencé très tardivement, dans l’après midi, du fait
+du blocage des camions à la douane pendant plusieurs heures. Avant l’embarquement, le bord a été
+dans l’obligation de payer la mise en place d’un barrage antipollution : obligatoire pour tout
+ravitaillement dans les ports de Turquie, il est souvent négocié avec le ravitaillement.
+Au lieu des 24 heures annoncées après l’accostage, l’embarquement a finalement duré 7 heures, en
+dépit de pompistes peu organisés (noria de camions sans aucune coordination, diamètres des raccords
+différents selon les camions) et peu respectueux de l’environnement, qui ont versé à plusieurs reprises
+les fonds de manches sur le quai voire à la mer. Soulignons que l’intervention du shipchandler local a
+permis d’accroître notablement l’efficience des pompistes.
+La quantité délivrée est conforme à la quantité sondée dans les soutes et le gazole embarqué semble de
+bonne qualité.
+Janvier 2019 – Languedoc : Ravitaillement par camions (7 camions d’environ 30m3, débit moyen
+40m3/h, TCF du gazole acceptable: 1,23) conforme à la quantité attendue (210m3). Début de soutage
+tardif à 15h30 (accostage 9h) causé par la douane (fin de soutage 20h30). Raccordement par raccord
+double (confectionné par Aconit) avec 2 camions branchés en permanence. Ravalement par les camions
+en fin d'opération. Des fuites des camions ainsi que de mauvaises manipulations, lors du ravalement
+des manches de branchement inter camions, ont conduit à un épandage de gazole sur le quai qui s'est
+ensuite déversé dans la mer en raison des pluies.
+Attention à la grande sensibilité des Turcs en matière de pollution. En cas d'écoulement dans le port,
+prendre des photos et tracer les faits précisément pour conserver l'historique de l'incident.
+7.2. Eau
+Branchement en eau douce sur le quai. Qualité de l’eau bactériologiquement satisfaisante au regard du
+test de dosage du chlore libre de Merck.
+Septembre 2012 – Jean de Vienne : Branchement en eau douce sur le quai avec mise en place de
+compteur. Pas de délivrance directe car ne répondant pas au critère EDCH (pas de bulletin d’analyse et
+teneur en chlore nulle – le bord a procédé à une surchloration)
+Janvier 2019 – Languedoc : Plein des soutes par le quai sans délivrance directe avec compteur d'eau.
+Pas de certificat de potabilité délivré
+7.3. Electricité
+Pas de possibilité d'alimentation en 440V/60 Hz.
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Mai 2006 : approvisionnement très bien réalisé par la société ANTMARIN. Problème pour les viandes,
+seul l'import est autorisé (surtout depuis la grippe avaire) et les prix sont prohibitifs.
+Septembre 2012 : les prix sont très élevés.
+Janvier 2019 – Languedoc : Les vivres sont de bonnes qualités.
+7.5. Fournitures diverses
+Le shipchandler peut mettre le bord en relation avec une blanchisserie, une teinturerie et une
+cordonnerie.
+La teinturerie BOWE (Kalekapisi lasa Camii Karsisi n° 2 - Tél. 12.78.96 - 12.68.31) a rendu de bons
+services.
+Septembre 2005 – DUPLEIX - Le shipchandler ANTMARIN a répondu avec diligence à tous les
+besoins du bord. Cinq voitures ont été loués par son intermédiaire .
+Septembre 2012- JEAN DE VIENNE – les prix pratiqués à tous les niveaux (frais portuaires, frais liés
+à la sécurité…) dans le port d’Antalya et par la société Gédon sont prohibitifs ; Antalya est réputé
+comme étant le port le plus cher de Turquie.
+Par ailleurs, en dépit de ses promesses, le shipchandler n’a obtenu que quelques-uns des articles
+demandés au titre de la FIN03.
+Mars 2026 Jacques Chevallier : le ship est un habitué des bâtiments français et sait répondre
+rapidement aux demandes. Néanmoins, les prix pratiqués sont exorbitants et non justifiés
+(principalement les frais portuaires). La MDD pourrait challenger le ship ainsi que les autorités.
+REPARATIONS
+Il existe un slipway de 1000 tonnes de capacité de hissage dans le bassin des pêcheurs.
+En 2006 : un diesel de propulsion a été réparé avec le concours de DCN. A noter l’efficacité du
+shipchandler : obtention de moyens industriels (grue routière, bouteille argon...) en quelques heures,
+emmenant les personnes en ville dans divers magasins pour trouver des matériels spécifiques (pompe à
+eau douce).
+POSSIBILITES MEDICALES
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Absence de pathologie spécifique à ce pays, en dehors d'une endémie d'hydatidose.
+Il est conseillé par ailleurs d'éviter la consommation de lait et produits laitiers ovins de production
+artisanale (risque de brucellose).
+Quelques cas de rage animale sont à signaler autour d'Antalya. Aucun cas de rage humaine n'a été
+rencontré en raison de mesures draconiennes. Tout animal responsable de griffure ou morsure est
+systématiquement abattu, une séroprophylaxie est automatiquement instituée vis à vis du blessé.
+Il est donc recommandé de ne pas caresser les animaux, voire de ne pas s’en approcher.
+Le pays connaît, dans le sud-est, des cas sporadiques de transmission de paludisme (Şanlıurfa, Mardin,
+Diyarbakır). Les mesures classiques de protection contre les moustiques sont recommandées selon la
+saison.
+A Antalya, l'eau du robinet n’a pas été consommée. Dans les restaurants, de l’eau minérale est servie.
+Dès que l’on sort de la ville, en excursion par exemple, l’eau minérale devient rare, voire inexistante,
+en dehors des chemins battus par les touristes.
+Il n’y a pas de pathologie spécifique. Il existe en Turquie, comme sur toute la partie sud de la
+Méditerranée, une endémie d’hydatidose. Cette maladie se contracte en consommant de la viande et des
+abats d’ovins contaminés, peu ou mal cuits.
+Concernant le risque de brucellose avec les productions fromagères artisanales, la remarque s’applique
+aussi en métropole...
+En 2006 : Du fait de la présence du virus de la grippe aviaire, il nous a été conseillé d'éviter de
+consommer des oeufs crus (tartares), et de la volaille peu cuite. Ces mesures se fondent probablement
+plus sur le principe de précaution que sur des réels arguments scientifiques. Aucun problème médical
+n'a été à signaler.
+9.2. Règlement de santé
+Aucune vaccination ou chimioprohylaxie spécifique n'est nécessaire.
+9.3. Service sanitaire du port : urgences, ambulances
+Pompiers : 110
+Service des ambulances : 112
+9.4. Hôpitaux et formalités d'admission
+Janvier 2019 – Languedoc :
+Les centres hospitaliers semblent nombreux. Il y a un hôpital universitaire, un hôpital d’état et de
+nombreux hôpitaux privés.
+Nous ne traitons plus avec l’hôpital public. L’hôpital de référence est désormais un hôpital privé :
+OLIMPOS Hospital à 15-20mn en taxi(Adresse : Ögretmen Evleri Mh. 460. Sk No:48, 07070
+Konyaaltı/Antalya Tel: +90 242 228 0909).
+Le médecin s’est rendu dans cet hôpital qui semble bien équipé (Service d’urgence, chirurgie, cardio
+interventionnelle et chirurgie spinale qui semble être réalisé par des chirurgiens orthopédiques). Nous
+n’avons pas d’information sur la neurochirurgie « cérébrale », bien que l’hôpital semble prendre en
+charge les polytraumatisés.
+Les bilans sanguins sont rapides, avec un retour de résultats en 4h (avec sérologies) dans notre cas.
+Le service de radiologie comprend IRM, scanner 64 barrettes, échographie et radiologie
+conventionnelle.
+D’après nos sources, il y aurait 2 caissons hyperbares à Antalya, l’un sur l’hôpital d’état, l’autre dans
+un centre spécialisé privé de médecine hyperbare (HIPEROX : +90 242 322 0099, Demircikara Mah.
+Avni Tolunay Cad N°46) a priori joignable 24h/24.
+9.5. Drogue
+Aucune circulation de drogue n'a été signalée à Antalya au début de l'année 2006. Compte-tenu de
+certains trafics de drogue dont les réseaux s’étendent à la Turquie, il convient cependant d'être vigilant.
+DISTRACTIONS
+10.1. Sport
+Un court de tennis d’accès libre se trouve dans l’enceinte de la marina, face au quai.
+Des matches de volley et de foot peuvent être organisés avec le COMAR ANTALYA.
+Les footings sont autorisés dans et hors de l'enceinte de la base.
+La station de SKLIKENT (50 kms d'ANTALYA, 1800 m d'altitude) permet de skier jusqu'à fin mai
+(2 remontées mécaniques - location de matériel et restaurants sur place).
+Une piste de kart se trouve non loin du port en direction d’Antalya.
+10.2. Clubs officiers - Foyers du marin
+La cravate y est de rigueur.
+Le mess de garnison n'est pas autorisé aux cadres des marines étrangères.
+10.3. Excursions
+Le site de TERMESSOS à 30km dans l’ouest d’ANTALYA est vraiment surprenant. Il s’agit des
+vestiges d’une ville perchée au bout d’une vallée, en pleine nature. Ce site qui demande une marche de
+deux heures mérite largement que l’on y consacre une demi journée
+Septembre 2012 – Jean de Vienne : Les sites archéologiques de Perge et d’Aspendos sont très
+intéressants. Le guide a imposé un arrêt chez un vendeur de cuir avec défilé de mannequins et visite du
+magasin. Une sortie 4x4 dans les monts Taurus a été appréciée par les excursionnistes.
+Mars 2026 Jacques Chevallier : Des excursions ont été proposées par le ship mais les tarifs étaient plus
+élevés que la norme et le règlement ne se faisait qu’en espèces à la montée du bus. Les marins ont
+intérêt à réserver en ville ou sur internet à des tarifs bien plus avantageux.
+10.4. Spectacles
+De nombreux spectacles sont donnés dans le théâtre d’Aspendos et le programme est varié, les
+informations peuvent être prises avant l’escale.
+10.5. Hôtels Restaurants
+Les bonnes adresses se trouvent dans la vieille ville, près du port de plaisance.
+RESTAURANTS :
+- GAZANTIEP - Restaurant (Bazaar) typique cuisine turque . Très copieux, service et accueil très
+chaleureux.
+- BELVUE - Restaurant sortie de la ville direction Liman sur la plage. Dîner spectacle par personne, à
+partir de 2lh30.
+- TALYA HOTEL ***** - piscine - Tennis Dîner spectacle.
+- YAT RESTORAN - Tél. 12 48 55 (en ville) - Cuisine turque et internationale. Très bon rapport
+qualité prix.
+- HISAR RESTAURANT - Terrasse dominant le port-vue unique, le propriétaire, descendant d'un des
+derniers sultans, parle français .
+- KRAL SOFRASI - Dans le port de plaisance, terrasse et salle - Cuisine turque.
+- BLUE PARROT CAFE : au coeur de la vieille ville, à proximité du port de plaisance. Cuisine turque
+et internationale de bonne qualité.
+- La marina située à 500m du poste d’accostage possède un restaurant offrant de très bonnes prestations
+dans un cadre “ marine à voile ”. Une petite supérette se trouve aussi à proximité ainsi qu’un magasin
+d’accastillage.
+HOTELS :
+- DEDEMAN OTELI (5 étoiles) - Réserver par l'attaché de défense qui peut obtenir le "discount
+diplomatique".
+Les hôtels "touristiques" sont chers.
+Il existe de nombreux petits hôtels et pensions de très bonne qualité dans la vieille ville. Il s'agit
+d'anciennes constructions rénovées, pleines de charme et disposant de tout le confort moderne à des
+tarifs abordables.
+BARS:
+Le GEGE BAR, très typique avec un orchestre turc excellent et une ambiance sympathique.
+CABARETS :
+- SANZELISE pavillon.
+- OLYMPIA pavillon.
+- ROMA pavillon.
+Dans la vieille ville, de nombreux bars proposent des concerts de groupes locaux avec une très bonne
+ambiance, à l’image du pub « Tudor ».
+HAMMAMS : ONAY HAMAMI – Recommandé
+10.6. Cérémonies et fêtes locales
+Le festival du film d'Antalya se déroule la première quinzaine d'octobre.
+.
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception,
+langues utilisées)
+Pas d’informations.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Pas d’information
+b) Cimetière français
+Pas de tombes répertoriées au consulat.
+Annexe - I -
+Biographies
+Pas d’information
+Annexe - II -
+Cartes - Plans
+Pas d’information
+Annexe - III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: Fiche manoeuvre Accostage - Appareillage Antalya Septembre 2012.doc
+Fiche de manœuvre
+
+ACCOSTAGE
+
+ANTALYA
+Quai 9, bâbord à quai
+
+11 septembre 2012 – 08h00 C
+
+METEO
+Vent faible secteur NW – visibilité > 5 nq, temps ensoleillé
+
+SITUATION DU BATIMENT
+2 DP 
+
+MOYENS PORTUAIRES
+2 Remorqueurs classiques (2200CV) – 1 pilote
+
+OFFICIER QUI MANŒUVRE
+CDT
+
+DESCRIPTION DE LA MANŒUVRE
+Idm initiale : Prendre les remorqueurs en fléchard, remorque molle, dès le franchissement des passes et se présenter avec 10 degrés de pointe par rapport à l’axe du quai. Se tenir paré à étaler sur la garde en final et se faire éventuellement coller par les remorqueurs.
+Manœuvre réalisée : Le franchissement des passes s’est effectué AV1 sans les moyens. La manœuvre d’évitement a été lancée à hauteur du feu nord des passes et a été exécutée sans difficulté (Bd AV2 – Td STOP/AR1) avec un remorqueur en appui contre la coque afin de maintenir le nez le temps de la giration. Les remorqueurs ont ensuite été pris sur bosse (hanche Td arrière et latéral avant Td au niveau du brise-lames) et ont accompagné sans action le bâtiment jusqu’à l’accostage. La manœuvre s’est effectuée en douceur avec 5 degrés de pointe.
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Atterrissage effectué sans difficulté à plus de 3nq des côtes
+Peu d’amers mais les traits de côtes se détachent très bien au radar
+Pilote parlant anglais, très présent et de très bons conseils, a adhéré sans difficulté à l’idée de manœuvre du Commandant
+
+OBSERVATIONS DU COMMANDANT
+Avis conforme. Pilote de qualité, parlant parfaitement anglais et entretenant un dialogue permanent avec le commandant. Il n’est pas intervenu mais a gardé un excellent niveau de vigilance. 
+Manœuvre franche (Bd AV2 – Td STOP/AR1)  avec la barre tout à droite nécessaire pour rechercher l’axe de présentation du quai ; aisée dans ces conditions météorologiques mais qui peut se compliquer dans ce petit port encombré où l’espace de manœuvre est restreint. (pas de possibilité  de se retourner sur place). Si l’on a plus de 15/20 nœuds de vent collant ou décollant à l’intérieur, on atteint le critère d’abandon de la manœuvre. 
+15/09/2012
+CV GRENTE
+
+
+
+
+
+APPAREILLAGE
+
+ANTALYA
+Quai 9, bâbord à quai
+
+14 septembre 2012 – 09h00 C
+
+METEO
+Vent NW1 – visibilité > 5 nq, temps ensoleillé
+
+SITUATION DU BATIMENT
+2 DP 
+
+MOYENS PORTUAIRES
+2 Remorqueurs classiques (2200CV) – 1 pilote
+
+OFFICIER QUI MANŒUVRE
+CDT
+
+DESCRIPTION DE LA MANŒUVRE
+Les deux remorqueurs ont été pris en fléchard remorque longue pour décoller le bâtiment du quai (léger vent collant). Le remorqueur AV a été pris au niveau du brise-lame au lieu du chaumard axial.
+Les deux remorqueurs ont manœuvré franchement et de manière coordonnée pour amener le bâtiment dans le bassin d’évitage sud. Le positionnement final sur l’axe de sortie s’est effectué sans difficulté. Les moyens ont été libérés dès que le bâtiment était en route stable sur l’axe de sortie. Le pilote a été débarqué avant le franchissement des passes. 
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Le pilote était de bon conseil et a manœuvré efficacement ses remorqueurs. Prenant en compte les caractéristiques du bâtiment et les demandes du bord, la manœuvre s’est réalisée en toute sécurité ;
+L’encombrement du quai 8 (présence d’un ferry de 240m de long et 38m de large) a naturellement imposé l’utilisation des moyens ; 
+Malgré la demande du bord, les remorqueurs ont largué les remorques sous faible tension et sans préavis.
+
+OBSERVATIONS DU COMMANDANT
+Avis conforme. Pilote de qualité, parlant parfaitement anglais et entretenant un dialogue permanent avec le commandant. 
+Manœuvre aisée dans ces conditions météorologiques mais qui peut se compliquer dans ce petit port encombré où l’espace de manœuvre est restreint. (pas de possibilité  de se retourner sur place). Si l’on a plus de 15/20 nœuds de vent collant ou décollant à l’intérieur, on atteint critère d’abandon de la manœuvre. 
+15/09/2012
+CV GRENTE
+
+
+
+
+### SOURCE: Fiche manoeuvre Appareillage Antalya Septembre 2012.doc
+Fiche de manœuvre
+
+APPAREILLAGE
+
+ANTALYA
+Quai 9, bâbord à quai
+
+14 septembre 2012 – 09h00 C
+
+METEO
+Vent NW1 – visibilité > 5 nq, temps ensoleillé
+
+SITUATION DU BATIMENT
+2 DP 
+
+MOYENS PORTUAIRES
+2 Remorqueurs classiques (2200CV) – 1 pilote
+
+OFFICIER QUI MANŒUVRE
+CDT
+
+DESCRIPTION DE LA MANŒUVRE
+Les deux remorqueurs ont été pris en fléchard remorque longue pour décoller le bâtiment du quai (léger vent collant). Le remorqueur AV a été pris au niveau du brise-lame au lieu du chaumard axial.
+Les deux remorqueurs ont manœuvré franchement et de manière coordonnée pour amener le bâtiment dans le bassin d’évitage sud. Le positionnement final sur l’axe de sortie s’est effectué sans difficulté. Les moyens ont été libérés dès que le bâtiment était en route stable sur l’axe de sortie. Le pilote a été débarqué avant le franchissement des passes. 
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Le pilote était de bon conseil et a manœuvré efficacement ses remorqueurs. Prenant en compte les caractéristiques du bâtiment et les demandes du bord, la manœuvre s’est réalisée en toute sécurité ;
+L’encombrement du quai 8 (présence d’un ferry de 240m de long et 38m de large) a naturellement imposé l’utilisation des moyens ; 
+Malgré la demande du bord, les remorqueurs ont largué les remorques sous faible tension et sans préavis.
+
+OBSERVATIONS DU COMMANDANT
+Avis conforme. Pilote de qualité, parlant parfaitement anglais et entretenant un dialogue permanent avec le commandant. 
+Manœuvre aisée dans ces conditions météorologiques mais qui peut se compliquer dans ce petit port encombré où l’espace de manœuvre est restreint. (pas de possibilité  de se retourner sur place). Si l’on a plus de 15/20 nœuds de vent collant ou décollant à l’intérieur, on atteint critère d’abandon de la manœuvre. 
+15/09/2012
+CV GRENTE
+
+
+
+
+
+### SOURCE: environnement (NXPowerLite).ppt
+Entrée du port
+Antenne TV Sanclimar Dagi
+Quai des passagers

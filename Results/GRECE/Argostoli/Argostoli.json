@@ -1,0 +1,162 @@
+{
+  "port": {
+    "nom": "Argostoli",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 38.1764,
+    "lon": 20.4606
+  },
+  "quais": [
+    {
+      "nom": "Quai de la capitainerie",
+      "axe": "",
+      "type": "plein",
+      "longueur": "214",
+      "hauteur": "",
+      "bollards": "Tous les 30 m",
+      "defenses": "Vieux pneus de tracteurs et défenses en caoutchouc de faible diamètre",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CHEVREUIL",
+      "Avril 2005"
+    ]
+  ],
+  "photos": [
+    "photos/batiments-lointains-port-argostoli.jpeg",
+    "photos/eglise-cotiere-argostoli-arriere-plan.jpeg",
+    "photos/paysage-cotier-port-argostoli.jpeg",
+    "photos/paysage-marin-port-argostoli.jpeg",
+    "photos/phare-entree-port-argostoli-paysage.jpeg",
+    "photos/tableau-electrique-quai-argostoli-2.jpeg",
+    "photos/tableau-electrique-quai-argostoli.jpeg",
+    "photos/voilier-baie-argostoli-fond-montagneux.jpeg",
+    "photos/vue-cotiere-argostoli-port-ville-2.jpeg",
+    "photos/vue-cotiere-argostoli-port-ville.jpeg",
+    "photos/vue-cotiere-argostoli-port.jpeg",
+    "photos/vue-generale-port-argostoli.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.1764, 20.4606",
+    "port_apercu": "Argostoli est le chef-lieu de Céphalonie, la plus grande île de la mer Ionienne, située à l'ouest de la Grèce. L'île est marquée par une histoire riche et une topographie variée, avec des sites remarquables comme la grotte Drogorati et le lac Melissani. Le climat est méditerranéen, avec des vents thermiques en été et des vents forts en hiver.",
+    "att_carac": "L'entrée dans le golfe d'Argostoli est marquée par des amers remarquables comme le phare de Theodoron, l'obélisque sur le pont au sud de la baie et l'église Belfry. Les vents dominants sont des vents thermiques de secteur NW en été et des vents de NE en hiver, pouvant être forts.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Capitainerie"
+      ],
+      [
+        "12",
+        "156.600",
+        "Capitainerie"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Pas de service de pilotage organisé. Le maître du port communique le poste à quai par VHF.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Présence de 2 remorqueurs de puissance inconnue dans le port.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Branchement de type tuyau d'arrosage utilisé pour le dessalage.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/50Hz, limité à 32A",
+    "rav_elec_obs": "Branchement au compteur situé sur la façade du poste de police.",
+    "med_ssp": "Urgences : 22 515 ou 24 641. SAMU : 166. Ambulance : 23230.",
+    "med_hopitaux": "Hôpital d'Argostoli, rue Souidias. Dr Pascal Gavrielidis (francophone) : 69778262253.",
+    "telephones": [
+      [
+        "Capitainerie",
+        "(0671) 22224",
+        "Permanence 24/24"
+      ],
+      [
+        "Ambassade de France",
+        "(00 30 210) 339 10 00",
+        "Athènes"
+      ],
+      [
+        "Agent consulaire",
+        "",
+        "Mme Lise-Marie Tsitselis, 1, rue Ithaki"
+      ],
+      [
+        "AD",
+        "(00 30 210) 724 02 57",
+        "Athènes"
+      ],
+      [
+        "Secrétariat",
+        "(00 30 210) 724 44 68",
+        "Athènes"
+      ],
+      [
+        "Urgences",
+        "22 515 ou 24 641",
+        "Argostoli"
+      ],
+      [
+        "SAMU",
+        "166",
+        "Argostoli"
+      ],
+      [
+        "Ambulance",
+        "23230",
+        "Argostoli"
+      ],
+      [
+        "Hôpital",
+        "26710, 24641",
+        "Rue de Suède, Argostoli"
+      ],
+      [
+        "Dr Pascal Gavrielidis",
+        "69778262253",
+        "Francophone, Argostoli"
+      ]
+    ],
+    "cp_autorites": "Capitainerie : \"Harbour Master\" (0671) 22224. Préfet, Maire, Chef de police, Commandant du port.",
+    "cp_circulation": "Libre circulation du personnel.",
+    "cp_locales": "",
+    "cp_incendie": "S'adresser directement à la capitainerie.",
+    "cp_douane": "Hôtel de police situé à proximité immédiate du quai principal.",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.75,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "cp_locales",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      }
+    ]
+  }
+}

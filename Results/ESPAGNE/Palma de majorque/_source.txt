@@ -1,0 +1,996 @@
+### SOURCE: Palma de  Majorque.doc
+
+Guide particulier du port de Palma de Majorque
+(Espagne)
+
+Edition : 2001     
+
+Dernière correction :                                       
+Septembre 2019
+
+Derniers bâtiments ayant fait escale dans ce port :
+GREBE :				           Avril 2008
+VERSEAU :			                Avril / Mai 2008
+MONTCALM :				          Juillet 2008
+RAPIERE :				       Octobre 2008
+CAPRICORNE :			   	  Avril / Mai 2009
+PRIMAUGUET :			              Mai 2009
+RAPIERE :				       Octobre 2009
+LYRE :					       Octobre 2010
+ARAGO :				   Novembre 2010
+ORION :				            Avril 2011
+CDT BIROT :				             Juin 2011
+JEAN BART :				   Septembre 2011
+CAPRICORNE				     Novembre2011
+MONTCALM / FORBIN : 		            Juillet 2012
+EV JACOUBET :			   Mars / Juin  2013
+LA PEROUSE					Mai 2013
+THETIS						Mai 2013
+ORION						Juin 2013
+CDT BOUAN 				     Décembre 2013
+FDA CHEVALIER PAUL                                 Septembre 2014
+MONTCALM				      Décembre 2014
+LANGUEDOC				     Septembre 2019
+LYRE 						Mai 2023
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+     Tour  à tour grecques, phéniciennes, carthaginoises, romaines ou byzantines les  Iles Baléares ont gardé l'empreinte de leurs possesseurs ou occupants.
+Art  et culture ont fait fleurir poètes, écrivains et  philosophes (Raymond LULL,  philosophe  mystique, Fray, Juniperro Serra...). George  SAND visita MAJORQUE en 1838 et y vécut une idylle avec Frédéric CHOPIN.
+     En  dépit de leur proximité, chacune des îles possède son caractère propre. Majorque  est l'île la plus cosmopolite, la plus riche et la  plus visitée. Minorque  est plus tranquille tandis qu'Ibiza, développée plus tardivement, plus retirée des contacts, est restée plus primitive. Toutes jouissent d'un climat et d'un ciel privilégiés.
+Bref historique de Majorque :
+     En l'an 123 avant J.C., les Romains se lancèrent à la conquête de l'île, et en  firent,  avec ses îles soeurs, une colonie de l'empire Romain.  Au Vème siècle, elle fut envahie par les Vandales et, au VIème siècle, elle fut rattachée  à l'empire byzantin de Constantinople. Au VIIème siècle, elle tomba aux  mains des Arabes, et après une série de vicissitudes, fut conquise en 1229  par le roi Jacques I, qui la rattacha au royaume d'Aragon puis en  fit un  royaume  indépendant.  Rattachée à nouveau à la  couronne  d'Aragon  par Pierre  IV, le Cérémonieux, au XIVème siècle, elle fut englobée dans la  monarchie  espagnole par le mariage de Ferdinand 1er d'Aragon et  Isabelle  de Castille, artisans de l'unité nationale.
+Aperçu géographique de Majorque :
+     La  plus  grande des îles. Elle s'étend sur 3640 km2 et  sa  population est d'environ 720 000 habitants. De dimensions équilibrées, 90 km d'Est en Ouest et 76 km du Nord au Sud, l'île offre 300 km de côtes aux plus de 7  millions de  touristes qui la visitent chaque année. Cette richesse  touristique  est complétée  par  une   production   agricole   importante (olives,  amandes, fruits...).
+PALMA :
+     La grande ville de l'île, qui regroupe 315 000 habitants, est constituée de deux  parties  très  distinctes, l'une entourant l'autre.  Au  premier coup d'oeil jeté sur un plan de PALMA, on distingue la "vieille ville", entourée par les avenues qui ont remplacé les remparts (Paséo Mallorca, via Portugal, via Alémania, Avenidas Juan March, Alejandro...).
+Autour de ce noyau pittoresque où il faut flâner à pied, la "ville moderne" s'est  étendue  en particulier à l'Ouest, le long de la baie bordée  par le PASEO  MARITIMO, au pied du château de Bellver. Un peu en retrait du Paséo, la Plaza Gomila est un des centres de la vie nocturne.
+De  l'autre  côté, à l'Est, à quelques kilomètres, on trouve les  plages et hôtels de "Cour Pastilla" et "El Arenal".
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D1. (Détroit de Gibraltar – Espagne)
+- Livre des feux : volume DC. (Méditerranée Occidentale)
+- Ouvrage 93.1. _ radiocommunication pour le pilotage _
+- Cartes françaises  : 6775 - Port de PALMA au 1/10 000ème 
+                                7118 - Baie de PALMA.
+- Cartes espagnoles : 4212 - Port de PALMA _au 1/5000ème ;
+Il est possible d'acheter des cartes nautiques à l'adresse suivante : 
+LIBERIA FONDEVILA
+Costa de la Polo, 18  
+07003 PALMA de MALLORCA 
+tél : 72.56.16
+Septembre 2019 – Languedoc : carte ENC ES504211
+
+2.2. Caractéristiques particulières
+La  baie est parfaitement saine et la navigation ne pose aucun problème. Les enrochements de l'extrémité Nord de la digue de l'Ouest (Digue del Oeste) ne débordent pas à plus de 10 mètres sous l'eau, de la partie visible de la jetée.
+Amers
+Les amers suivants les plus visibles du large : Le phare Cala figuera à rayures noires et blanches (PSN 39°27,4 N – 002°31,3 E) le Monument (haute tour carrée PSN 39°34 ,45 N – 002°35,75 E), qui domine la ville de PALMA à l'ouest, la cheminée (PSN 39°33 ,4 N – 002°41,9 E ) située à 0,5 nautique au nord de PUNTA d'en Pau, la Cathédrale (PSN 39°34 N – 002°38 ,8 E), le Chateau de Bellver  (PSN 39°33,9 N – 002°37,21 E), l'extrémité de la Digue Del Oeste, Porto PI qui est la tour du port (PSN 39°32,9 N – 002°37,4 E) .
+Les 2 cheminées a l'est de la ville ne sont pas visibles.
+Météo
+Il n'y  a pas de secteur dominant pour les vents, qui  faiblissent souvent pendant la nuit.
+Par vent faible (~10 nds), la digue de l'Ouest semble modifier l'orientation du vent, axe à l'Ouest.
+Par flux de nord-ouest modéré à assez fort, compte tenu du relief, le vent dans le port est inférieur à une dizaine de noeuds par rapport au vent synoptique.
+Septembre 2019 – Languedoc :
+
+
+L’antenne rouge et blanche (en bas à gauche de l’image ecdis ci-dessus) se situe à la position « 39°32,750’N – 002°37,466’E » et constitue un amer pour l’entrée dans le port.
+
+2.3. Mouillages extérieurs
+- Le mouillage est interdit, devant le port de PALMA, à l'ouest du méridien 2°30 E, jusqu'à la côte (présence de câbles sous-marins).
+- A l'ouest de ce méridien, le fond est constitué de sable vaseux.
+- La tenue du mouillage est excellente dans tout l'avant port, au nord et à l'est de la Digue del Oeste ainsi que dans le prolongement de la digue du Levante.
+- Le  point le plus favorable pour l'accostage des embarcations assurant la liaison avec la terre se situe dans l'angle nord-est du port, face à l'immeuble "Commandement de la Marine".
+Baie de Santa Ponza et d'Alcudia : les fonds sont de bonne tenue.
+Devant le port de CAIN PASTILLA : les fonds sont de très bonne tenue
+Septembre 2019 – Languedoc : Une zone de mouillage se situe au SE de l’entrée du port. La profondeur varie de 14 à 28m. Le fond est constitué de sable et d’algues.
+
+2.4. Heure en service
+L’heure en service est l’heure d’hiver (UTC+1) du dernier dimanche d’octobre au dernier dimanche de mars et l’heure d’été (UTC+2) du dernier dimanche de mars au dernier dimanche d’octobre.
+
+2.5. Veille radio
+Se reporter au MEMORANDUM FREQ FR/ESP 89.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut au canon peut être rendu par le Castillo SAN CARLOS.
+
+3.2. Pilotage
+Le port de Palma dispose de trois pilotes, qui ne parlent pas tous le Français.
+L’appel de la station se fait sur VHF 16, indicatif « PALMA PRACTICOS », les canaux de conversation étant 06 et 14.
+La présence du pilote pour la première entrée au port est obligatoire. La Pilotine se présente dans les passes ou dans l’Est de la digue Del Oeste pour les grands bâtiments (de nuit elle allume un gyrophare de couleur orange). Les pilotes sont disponibles 24/24 heures avec un préavis d’une heure.
+A l’arrivée d’un groupe de bâtiment, il arrive qu’un seul pilote embarque sur le bâtiment guide. Les autres mouvements d’entrée et de sortie du port peuvent être effectuées sans pilote après accord de la capitainerie. Cependant, les frais de pilotage sont facturés forfaitairement que le pilote soit utilisé ou non.
+Ev JACOUBET mars 2013 : Pilotes ponctuels et directifs, ayant bien compris l'idée de manœuvre du commandant.
+Septembre 2019 – Languedoc : La prise de contact avec « Palma practicos » se fait sur VHF canal 16 puis 14, 1h30 avant l’heure de prise de pilote. Le point de prise de pilote est conforme à la cartographie.
+
+3.3. Remorquage
+Il y a trois remorqueurs au port de palma qui sont immatriculés à Vigo:
+- le remorqueur Manacor  de couleur orange avec cabine blanche et d'une puissance de 1000 chevaux. Il possède une propulsion classique avec une hélice en tuyère.                     
+- le remorqueur Remol Canosa Cuatro de couleur orange d'une puissance de 2000 chevaux. Il possède une propulsion classique avec une hèlice sans tuyère.
+- un troisième remorqueur (non observé) de 6000 chevaux.
+Attention au largage sous tension.
+novembre 2004
+Les remorqueurs sont assez anciens et les pilotes ne leur font pas entière confiance. Il n'est cependant pas prévu de les remplacer par des plus récents. Lorsqu'un bâtiment important vient en escale, (cas du queen mary par exemple) le port de palma loue des remorqueurs qui viennent de barcelone. Le pilote a estime qu'avec les remorqueurs dont il dispose, il n'aurait pas été capable de sortir une frégate de la darse de porto pi - primera alineacion si le vent avait été supérieur a 20 nds.
+Septembre 2019 – Languedoc : Les remorqueurs ont été pris avant de franchir les passes. Ils sont restés en remorque molle et n’ont pas gêné la manœuvre. Ils fournissent la remorque.
+
+
+
+Mai 2023 – Lyre : Le pousseur n’a pas été pris, il est resté entre les dangers et la Lyre durant toute la manœuvre 
+
+3.4. Conditions d'accostage
+La marine espagnole dispose d'un espace réservé à l'enracinement de la Digue de l'Ouest. Chaque fois qu'un bâtiment isolé de moyen tonnage se présente, c'est à ce poste qu'il est amarré.
+Pour s'introduire dans le créneau par vent décollant, il est prudent d'avoir prévu  au moins un remorqueur paré à pousser. Etant donné la hauteur de la digue, les petits bâtiments sont relativement bien protégés des vents décollants.
+Les grands bâtiments sont également amarrés à la digue  de  l'Ouest, mais l'emplacement dépend des postes disponibles.
+Le  port  ne dispose pas de radeaux débordoirs pour les sous-marins. Si la lettre d'escale le demande, la base navale peut en fournir (location extérieure).
+Muelles de poniente :
+L'accostage dans le port de commerce, près du PASEO MARITIMO, semble exclu et réservé aux ferrys.
+Les services du port sont vites dépassés, et en cas d'arrivée d'une force de plusieurs bâtiments sur les Baléares, avec des accostages et appareillages fréquents, il est préférable de demander une équipe de quai à une unité déjà accostée.
+Les frais de lamanage sont inclus dans les frais de port et facturés forfaitairement, même si les lamaneurs n'ont pas été utilisés.
+En mars 2005, de nombreux changements étaient prévus dans le port notamment le sud de la jetée et la digue de levante doivent être complètement réaménagés.
+
+3.5. Amarrage
+Les quais sont insuffisamment défendus, pour des bâtiments de la taille d'un PA, par des défenses Gibraltar disposées tous les 20 mètres environ. Par vent collant de 20 nds (fort mistral en mer) elles s'écrasent de façon très marquée.
+darse de la base navale de PORTO PI en face du phare
+ - quai nord: quai plein de 190m de long, 2m de haut, oriente au 260. Défenses cylindriques au niveau de chaque bollard, tous les 25m. Chaque bollard est numéroté : le plus a l'est porte la marque 37. La roche immerge au niveau de la marque 32 et annonce par la carte a 4,5m, a été pétardée et se situe maintenant a 6m.
+- quai Sud de la base navale de PORTO PI est protégé par des défenses gibraltar. Il est préférable de disposer des défenses type "Gibraltar" lors de l'accostage. Les bollards d'amarrage sont espacés tous les 10 m. environ. La profondeur avant le coude, est de 9 m. d'eau.
+- quai Nord de la base navale de PORTO PI « Ribera Norte » est protégé par des défenses de type Gibraltar placé sous chaque bollard (numérotés) espacé chacun d’une vingtaine de mètres. Au niveau du bollard 32 le fond est de 5,5 mètres. Poste à quai bien abrité, hauteur du quai 1,50m.
+Dique Del Oeste (quai oriente est-ouest, le plus proche de la péninsule san carlos).
+ - 1er  tronçon  (primera aline acion )(25m de fond) ). Il jouxte un slipway pour ferry (a l'ouest), les bollards y sont numérotés: les deux premiers, situes a proximité du slipway, sont en amont du slpiway. Ces bollards espaces d'une quinzaine de mètres sont de petite taille mais nombreux (20 en tout).
+- 3ème tronçon, à l'avant des silos. Le quai est bien défendu mais les bollards (numéros 22 et 23) sont très espacés pour un bâtiment de taille inférieure à 70 mètres.
+ - nouveau quai roro de la digue Del Oeste.
+Des défenses à amortisseurs espacées de 25 mètres assurent une très bonne protection avec des bollards à la même hauteur. 
+Ev JACOUBET, Mars 2013 :Le quai «Dique del Oste, secundo alineaçion », long de 430 m et orienté au 227° est bien défendu par des défenses cylindriques en caoutchouc. JCB était amarré entre les bollards numérotés de 19 à 23. L’espacement entre les bollards est de 40 m.
+
+Septembre 2014 : Muelle de Ribera – San Carlos : Quai plein orienté au 356° : Quai plein et sain parfaitement adapté à l’accostage d’une FDA sous réserve de la mise en place de YOKOHAMA de 2,5 m de diamètre espacées de 50 m. 
+
+
+
+
+
+
+
+Septembre 2019 – Languedoc :
+
+
+3.6. Equipement des postes d'amarrage
+Base Navale de Porto pi :
+Le quai est équipé d’une alimentation en eau douce avec compteur.
+Digue Del Oeste :
+Les nouveaux quais de la digue Del Oeste sont achevés. Ils offrent d’excellentes conditions pour l’accostage, la protection et l’accessibilité routière.
+Novembre 2014 / Montcalm : des travaux d'extension de l'un des épis sont en cours pour permettre l'accueil de plus grands navires de croisière. Le chantier est balisé par des bouées.
+L’agence maritime « MARITMA DEL MADITERRANEO SA » se charge régulièrement, avec efficacité, de la coordination des services du port, tels que :
+- pilotage, remorquage, amarrage
+- coupée
+- téléphone
+- eau
+- ordures et eaux usées
+- transport de fret de l’aéroport
+- location de véhicule
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Civiles :
+Capitainerie  du  port  (JEFERIA) dans un immeuble récent  du  MUELLE VIEJO (971 713 013).
+La station de pilotage (PRACTICOS DEL PUERTO) se trouve dans le même immeuble, au deuxième étage. 
+Pour contacter un pilote ou demander un remorqueur téléphoner au : 971 711 937
+Militaires :
+- Commandant militaire de la Marine à MAJORQUE : Tél. 71.13.71
+Avenida Muelle Viejo - PALMA - Voir plan in fine du guide du port.
+Officier de garde secteur naval : Tél. 71.03.49
+- Base navale de PORTO PI : Tél. 40.06.12 - 40.03.02
+
+4.2. Circulation du personnel
+Aucune restriction imposée par les autorités espagnoles.
+
+4.3. Horaire des permissionnaires
+Aucune restriction imposée  par  les  autorités espagnoles.
+Base Navale :
+La porte est ouverte à la libre circulation de 5 heures à 1 heure. De 1 heure à 5 heures, un factionnaire assure la permanence à l'aubette, où il dort. Une sonnerie permet de le réveiller. Le COURBET avait suspendu les mouvements de permissionnaires de 1 heure à 5 heure.
+Une liste d’équipage ainsi qu’une photocopie de carte d’identité militaire, servant de spécimen, doivent être fournies au service d’ordre contrôlant l’accès à la base navale. Chaque membre d’équipage doit être muni d’une photocopie  de sa carte d’identité militaire pour entrer et sortir de l’enceinte.
+Novembre 2011 : Il a suffi au CMT Capricorne de donner les noms de personnes désirant visiter le bâtiment pour que celles ci puissent rentrer sans difficulté dans la base navale.
+Septembre 2014 / Chevalier Paul : Port ouvert H24. Pas de liste d’équipage fournie à la police du port. Liste des invités au cocktail fournie par le consul honoraire.
+ Novembre 2014 / Montcalm : Port ouvert H24. Liste d’équipage fournie à la police du port, carte d’escale parfois demandée pour autoriser l’accès. Pas de cocktail organisé.
+
+4.4. Tenue des permissionnaires
+La tenue des permissionnaires est la tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Les zones déconseillées sont le « barrio chino » (SINDICATO, PLAZA SAN ANTONIO) et les petites rues donnant sur le Paseo del Borne. La nuit, Plaza Gomila et les alentours de la cathédrale sont également déconseillés.
+Septembre 2014 / Chevalier Paul : Pas de consignes données par le consul honoraire outre la présence de pickpockets autour de la cathédrale. 
+
+4.6. Consignes locales
+Ordures.
+Base Navale :
+Les bâtiments disposent d’un camion citerne ou d’une barge pour les eaux grises et eaux noires sur demande à la société FERRIOL. Un conteneur à poubelles est mis en place sur le quai, les ordures étant ramassées tous les matins à 09h00 (pas de tri sélectif).
+Digue Del OESTE :
+Quatre conteneurs vides, trois fois par jour, sont été mis à disposition pour le tri sélectif des déchets.
+Septembre 2014 / Chevalier Paul : Présence de trois conteneurs pour effectuer le tri sélectif des déchets. 
+Septembre 2019 – Languedoc : Deux containers ont été disposés sur le quai pour les déchets. Tri entre déchets ménagers, cartons et verre (aucun container mis en place pour le verre). Facturation à la journée (mise en place des containers) et selon la quantité de déchets (volume précisé sur la facture a posteriori).
+
+4.7. Incendie
+Pompier Dep. 085
+
+4.8. Douane – Police
+- Commissaire du port : 28.85.64.
+- La  douane  se  trouve   dans   le   même  immeuble  que  la capitainerie (MUELLOVIEJO).
+- Police : Tél. : 091 - 092 ou 28.04.00.
+  Ruiz de Alda, 1 (28.89.50).
+- Protection civile : 22.23.52.
+4.9. Autorisations diverses
+Utilisation d'un hélicoptère (octobre 1990) ;
+LYNX du "JEAN DE VIENNE" a effectué un vol sur Majorque le jour de l'appareillage dans les conditions suivantes : 
+- clearance diplomatique déposée par l'attaché naval 48 heures avant le vol. Toutes démarches effectuées par l'attaché naval.
+- plan de vol déposé la veille par un pilote 31F à l'aéroport.
+- décollage de l'hélicoptère hors du port mais dans les eaux territoriales.
+Les plongées sous coque quotidiennes, dont la demande doit figurer dans la lettre d’escale, sont généralement accordées sans aucune difficulté. Elles doivent être confirmées à la base navale une heure avant le début de la plongée. La présence de plongeurs Espagnols est parfois imposée dans la base navale de Porto Pi.
+JCB mars 2013 : 2 plongées de jours organisées pour visite de coque et entrainement. Le contact se fait au préalable auprès de la capitainerie (VHF 14) et de l’officier de liaison pour chaque créneau.
+Septembre 2019 – Languedoc : Aucune difficulté pour obtenir l’autorisation d’effectuer des plongées sous coque. Les autorités espagnoles ont néanmoins demandé au bord de fournir une attestation précisant l’identité des plongeurs et leur niveau de qualification. Coordination sur VHF14. L’autorisation de mettre à l’eau des embarcations est limitée aux opérations de plongée.
+(Les fonds sont d'une profondeur moyenne de 18 m et la visibilité est de moyenne à bonne).	
+
+RELATIONS EXTERIEURES 
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Le consulat général de France à PALMA est définitivement fermé depuis le 31 octobre 1993.
+Maître Michel MAGNIER assure les fonctions de Consul Honoraire, tout particulièrement disponible et efficace, à ce titre prévoir un après cocktail afin d'honorer la qualité de ses prestations.
+Agence consulaire de France
+Avenida Argentina - n° 45.1
+07013 PALMA DE MAJORQUE
+Numéros de téléphone (secrétariat) : 971.73.03.01 ou 971.73.03.02
+Agent de permanence : 971.73.92.60
+b) Militaire
+Attaché de défense à Madrid : ( 00 34) 91 423 89 70
+c) Personnalités françaises diverses
+-Président de l'Alliance Française :     
+C/EUSEBIO ESTADA, 67.8
+-Directeur du Collège français :
+Calle Salud, 4
+  07014 PALMA
+Septembre 2019 – Languedoc : N° portable de M. Michel MAGNIER (consul) : 00.34.610.217.749.
+
+5.2. Autorités locales
+- Délégué  du  gouvernement de MADRID auprès de la communauté  autonome Baléares :
+Calle constitucion, 07001 PALMA.
+- Président du conseil Insulaire : Palan Reial, 1 - 07001 PALMA.
+- Général gouverneur Militaire de MALLORCA - PALAN REIAL, 20 - 07001 PALMA.
+- Commandant général des BALEARES : PALAN REIAL, 20 - 07001 PALMA.
+- Contre - Amiral ou Capitaine de Vaisseau,  chef du secteur naval des BALEARES : PASEO  SAGRERA 07012 PALMA.
+- Commandant  Militaire  de la Marine à MAJORQUE : 
+Avda MUELLE  VIEJO 07001 PALMA.
+JETE DE ORDENES SECTEUR NAVAL PALMA: 71.03.49
+COMMANDANCIA DE MARINA PALMA : 71.13.71.
+- Colonel, chef du Secteur aérien des BALEARES et de la base aérienne de SAN JUAN :  Antonio Planas Franch, 9 - 07001 PALMA.
+Septembre 2019 – Languedoc : Général de division (terre) JUAN CIFUENTES ALVAREZ, commandant général des Baléares.
+
+5.3. Visites
+Elles sont  fixées par le Consul en fonction de la présence à  PALMA des différentes  personnalités,  du caractère de l'escale, de la  fréquence du passage  de  bâtiments français et de la taille du bâtiment.
+La visite officielle au Commandant de Marine est systématique, la visite aux autorités civiles ne l'est pas.
+Le nombre de ces visites peut varier de 1 à 7.
+En septembre 1996, les commandants du MONTCALM et du CDT BLAISON ont rendu visite au colonel Rodirguez Vilena, chef du secteur aérien des Baléares et ont été reçus par le capitaine de frégate Caridad, adjoint au commandant naval de Majorque. Un déjeuner a été donné à bord du MONTCALM le jour de l'arrivée en présence de : 
+- maître Magnier, consul honoraire de France, et son épouse,
+- madame Riera, député du parlement national, 
+- colonel Amador, représentant le général commandant la zone militaire des Baléares,
+- capitaine de corvette Mora, représentant le commandant militaire de la marine aux Baléares.
+Novembre 2003 – Foudre – Les visites officielles se font en compagnie du consul honoraire de France à Palma. Le commandant à rendu visite à :
+- Mme Cirer Catalina (maire de Palma)
+- Général en chef Pelaez Campomanes Luis (commandant général de la zone militaire aux Baléares)
+- Capitaine de vaisseau Fernandez Folgado Ricardo (chef du secteur naval).
+En novembre 2011,  le commandant du CMT Capricorne a rendu visite au CV Lavilla Llano, commandant des forces maritimes des Baléares.
+Juin 2012 – Montcalm/Forbin : 
+Visites officielles des commandants accompagnés du consul aux autorités suivantes :
+- Mme Irene San Gil, adjointe au maire de Palma, 
+- M. Jose Maria Rodriguez, délégué du gouvernement, 
+- général Adolfo Orozco, commandant général des Baléares, 
+- capitaine de vaisseau Jose Maria Lavilla, chef du secteur naval des Baléares.
+Un déjeuner a été organisé sur le Montcalm le lendemain de l’arrivée en présence de :
+- Monsieur Michel Magnier – consul honoraire
+- Colonel Cristobal Sbert - Délégué du Ministère de Défense aux Baléares.
+- Monsieur Antonio Terrasa - Président du Tribunal Supererior de Justicia des Baléares.
+- C.V. José Mª Lavilla -  Jefe Sector Naval Baleares
+- Colonel  Basilio Sánchez      - Responsable de la Gendarmerie (Guardia Civil) aux Baleares.
+- Monsieur Antonio Jarabo- Prefet de Police des Baleares (Jefe Superior de Policía Baleares).
+- Monsieur  Evelio Antich - Secretaire  Gral de la  Delegación Gobierno des Baleares.
+- Monsieur Miquel Bernat - Responsable du  Parc Bit des Baleares.
+Un coquetèle a été organisé sur le Forbin.
+Septembre 2014 / Chevalier Paul : 
+- Venue à bord d'une délégation des maires et du corps consulaire des Baléares conduite par Monsieur Michel Magnier, consul honoraire de France à Palma ; - cocktail réunissant 175 invités extérieurs ; 
+- venue à bord d'une délégation de commissaires de police de la préfecture de police de Majorque ; - venue à bord d'élèves et parents d'élèves du lycée français de Palma.
+Novembre 2014 / Montcalm : le directeur de l'école hôtelière accueille mensuellement des repas organisés par le consul honoraire pour faire rayonner les entrepreneurs français. Ce directeur est très intéressé par la visite des bâtiments et notamment l'organisation de la restauration à bord. En novembre 2014, sans que l'invitation n'ait pu être honorée, une visite de l'école a été proposée.
+Septembre 2019 – Languedoc : Visite officielle du commandant LGC au commandant général des Baléares (GDI Juan Cifuentes Alvarez) organisée par la mission de défense.
+
+5.4. Presse et information
+Journaux : Les quotidiens suivants sont en vente :
+-"BALEARES" 
+-"ULTIMA HORA" (journal à scandales) 
+-"DIARIO DE MALLORCA" (journal de bonne qualité) 
+- "EL DIA"
+La presse française est disponible dans les kiosques le jour même à  partir de 18 heures
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’Euro.
+
+6.2. Postes – Courrier
+Les bureaux de poste « CORREOS » se trouvent aux adresses suivantes dans Palma
+- Constitucio, 6 (tel 971 228 882)
+- Paraires, 26
+- Pau Piferrer, 12
+- Quarter, 27
+Ouverture du lundi au vendredi de 8h30 à 14h30 et le samedi de 9h30 à 13h
+Les timbres sont également en vente dans les bureaux de tabac.
+Courrier aérien : une liaison aérienne avec la France par jour.
+Courrier maritime : deux fois par semaine avec Marseille.
+
+6.3. Téléphone
+Pour appeler la FRANCE : 00 33 + numéro français en omettant le premier zéro (9 chiffres uniquement).
+Pour se faire appeler de FRANCE : 00 34 + numéro espagnol.
+Le téléphone est peu onéreux et les communications avec la France sont facilement établies. La carte France Telecom est utilisable.
+De nombreuses cabines téléphoniques sont disponibles sur Palma. Elles fonctionnent avec des pièces ou des cartes téléphoniques (tarjetas telefonicas) qui sont en vente dans les bureaux de poste et dans les « estancos ».
+Il existe au centre ville des agences permettant de téléphoner directement et de payer à la fin de la communication.
+Il est possible de contacter en PVC la France à partir des cabines de téléphone en faisant le : 900.99.00.33 et en demandant à l'opérateur le n° désiré. C'est pratique et également possible avec une carte téléphonique sans avoir recours à l'opérateur en faisant suivre le n° de téléphone. 
+Numéros importants :
+Septembre 2019 – Languedoc :
+Attaché de défense : 00.34.91.423.89.70 / 00.34.605.849.235Attaché naval : 00.34.91.423.89.73 / 00.34.675.296.255Assistant de l’attaché naval : 00.34.91.423.89.78 / 00.34.651.981.120Consul honoraire : 00.34.97.173.03.01
+Aéroport civil 
++34 971 789000 
+
+Aéroport militaire 
++34 971 429142 
+
+Pompiers 
+112 
+
+Pilotes 
++34 971 711937 ou +34 610 717876 ou VHF14 
+
+Police municipale 
++34 971 281600 ou 092 
+
+Police (Guardia Civil) 
++34 971 713151 ou 091 
+
+Balearic Islands Port Authority (Josep Aubareda PBIP Figueras Official) 
++34 971 715100 ou +34 971 728460 
+
+Capitainerie du port 
++34 971 713013 
+
+Daytime Company Taxi Driver (Pepe) 
++34 647 654152 
+
+Taxi Service 
++34 971 401414/755440/298200/400004 
+
+
+6.4. Transports locaux 
+Distance Digue del Oeste – Centre ville : 6 kilomètres environ
+Distance Darse Porto Pi – Centre ville : 3 kilomètres environ
+Location de voiture :
+Les agences de location sont très nombreuses en ville et des pré-réservations peuvent être faites quelques jours avant l’arrivée (Logreq ou message vers Milfrance Madrid).
+- JUMBO : Monsenor Palmer, 3 - 07014 PALMA - Tél. : 971 23.36.94
+- AVIS  : P° Maritimo, 16 (Edificio TROPIC) - Tél. : 971 23.07.20 – 971 23.07.35
+- HERTZ : P° Maritimo, 13 - Tél. : 971 23.47.37
+- ATIVE rent a car : P° Maritimo, 28 L6 (Hôtel Palas Atenea) – Tél : 971 45 62 62 
+En 2004, une idée de tarif : 116 euros pour 4 jours pour un véhicule type Opel Corsa, Citroën Saxo.
+Il s’avère cependant presque impossible en plein mois d’août de trouver une voiture à louer. De plus, les conditions de stationnement en centre ville sont particulièrement contraignantes (01h30 maximum à la même place).
+Septembre 2014 / Chevalier Paul : 
+Location de voiture auprès de la société OK Rent recommandée par le consul honoraire. Tarifs des locations pour un véhicule type Seat Ibiza : 65€/1 jour – 80€/2jours – 100€/3 jours. 
+Location de motos :
+- Sociedad  Espanola  de Motocicletas S.A., Rambla de la  Marina  472, 476.
+  L'HOSPITALET DE LLOBREGAT.
+- Plusieurs possibilités de location sur la CALA MAJOR (Demander un taxi).
+Taxis : 
+Les  taxis sont nombreux et disponibles rapidement, une fois qu'il  ont été commandés. Ils ne sont pas très chers, le montant d’une course le soir entre la base navale et la cathédrale s’élevant à cinq euros.
+Quelques numéros de téléphone :
+Radio taxi : 971 75 54 40
+Palma radio : 971 40 14 14
+Fono taxi : 971 72 80 81 »
+Autobus :
+La ligne N° 1 permet d'accéder facilement et à peu de frais (1,5 euros le billet) au centre ville, à partir de la Digue del Oest (un départ tous les ¼ heures de 05h30 à 01h30).
+La location de bus pour la journée est possible pour déplacement de   groupe : s'adresser à la société FRAM.
+Des lignes d'autobus desservent :
+- PORTO CRISTO : départ de la gare (25.22.45).
+- PUERTO DE ALCUDIA : départ de la gare (25.22.44).
+- PUERTO DE POLLENSA : départ de la gare (25.22.44).
+- ELARENAL : départ de la gare (25.22.45).
+- FELLANITX : départ de la gare (25.22.45).
+- AUDRAITX : départ de la Via Roma (21.03.86).
+- SANTANJI, CALA FIGUERA : départ de Avenida Alejandra Rossello (22.10.47).
+- VALLDEMOSSA,  DEYA,  PUERTO  SOLLET : départ de  la  via  Archiduque Luis
+  Salvador (25.10.44).
+- ESTELLENDO : départ de la Via Archiduque Luis Salvador (25.50.49).
+- GALLINEA : départ de la Via Archiduque Luis Salvador (25.50.49).
+Trains : 
+deux gares :        - place d'Espagne (25.22.45) desservant Inca, La Puebla, Sineu, Petra,                                         Marracor, Son Servera, Arta.
+                                      - rue Eusebio Estado à côté de la place  d'Espagne  (25.20.21)
+                                       desservant Alfabia, Soller.
+Compagnies aériennes :
+AIR FRANCE        : Av Jaime III, 80 - Tél. : 21.59.00
+AVIACO               : Conquistador, 18 - Tél. : 21.76.81
+IBERIA                : Po Général France, 24 - Tél. : 21.01.40
+Aéroport militaire           :26.42.70
+Aéroport civil                 :26.41.62
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Un  poste  de  ravitaillement en gazole se trouve sur la  Digue  Del Oeste, utilisable  par  les  ferries et les  gros bâtiments  (Société CAMPSA - tél. 40.12.12).
+Il n'est pas obligatoire de se déplacer pour ravitailler. Le ravitaillement en gazole par camion citerne est possible. Dans ce cas, il est nécessaire de procéder à une évaluation précise de la quantité de gazole désirée, pour ne pas avoir à refuser le surplus de carburant éventuel. Raccordement par bride plate.
+Septembre 2019 – Languedoc : Ravitaillement par camions, débit observé à 40m3/h.Gazole délivré par Repsol de couleur verte différente de la couleur annoncée dans le bulletin (jaune).
+
+7.2. Eau
+Les raccords Espagnol / Français utilisés sont des raccords guillemin de diamètre 45.
+Les pressions de ravitaillement en eau douce sont très variables, dépendent de la saison, elles peuvent être très fortes.
+Le quai de la base navale de Porto Pi est équipé de bouches à eau potable, dotées de compteurs et de raccords OTAN diamètre 45. La pression délivrée est de 3,5 bars. L’eau est de bonne qualité.
+Le quai de la digue Del Oeste dispose de bouches d’alimentation en eau douce tous les 200 mètres.
+
+7.3. Electricité
+Aucune alimentation électrique par le quai n'est possible.
+En novembre 2011 : La location d’un générateur électrique est possible si elle est demandée en amont via la lettre d’escale. Le CMT Capricorne a loué, par l’intermédiaire du consignataire, un GE durant trois jours pour 1470 euros, hors carburant. Caractéristiques du GE : 60Hz – 440V -300Kvas
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+- Antonio  VIZCAINO  - Andréa Doria 22 (Tél. 73.36.98), recommandé par le consulat. Les  délais de livraison sont fantaisistes chez VIZCAINO, qui  par ailleurs modifie ses prix, entre la commande et la livraison. Néanmoins, ses produits sont de bonne qualité. 
+- Olivier RAFAEL / Ingeneno Gabiel ROGA : tél. 70.20.50 ou 90 86 31 145 (24h/24) : les délais sont le plus souvent respectés et la marchandise est de bonne qualité à des prix raisonnables.
+- SOCIETE LANTIMAR: 8-7 planta, despacho D -Edificio reina Constanza - 07014 Palma de Mallorca (tel: 70.20.50, fax: 70.04.15).
+- La société FERRIOL fournit les vivres au bord. Le pain est relativement cher (1,05 euros la baguette), mais les produits et le service sont de bonne qualité. Bien insister pour avoir un catalogue de prix dès l’arrivée. 
+- En 2011 : le CMT Capricorne s’est ravitaillé auprès de la société SERVIPORT BALEAR : prix corrects, bonne qualité des denrées achetées.
+- Le prestataire SERVIPORT BALEAR fournit des vivres d’excellente qualité à un prix raisonnable.
+- MARMEDSA SHIPPING AGENCY (Tim Klein) : consignataire très disponible et réactif aux demandes diverses.
+Septembre 2014 / Chevalier Paul : 
+Agent maritime : Marmedsa Noatum Maritime (Tim KLEIN) 
+Port : +34 669 888932
+Tel : +34 971 455026
+tklein@mdmpma.marmedsa.com
+
+Agent maritime disponible et très réactif. 
+
+Shipchandler : Fruites Caimari Maritime (Teo ALVAREZ)
+Port: +34 607 085 671 
+Tel: +34 871 716 975 
+teo@fruitescaimari.com
+Produits de très bonne qualité. Prix compétitifs (en particulier sur le tabac). 
+
+7.5. Fournitures diverses
+On  trouve  de l'alcool (Gin, Vodka, Cognac, apéritifs anisés ou à  base de vins) à très bas prix dans les supermarchés. Leur goût est légèrement différent de celui des produits français.
+Quelques adresses : CONTINENTE,  à  la sortie de la ville, sur la  route de l'aéroport  ;  PRICA, à la sortie de la  ville,  sur la route de VALDEMOSSA.
+Supermarché  Carrefour au centre commercial PORTO PI.
+
+REPARATIONS
+Novembre 1993 : le PLUTON, en avarie de grue hydraulique, a pu être réparé avec le concours efficace de la Marine espagnole.
+Grâce à l’importance de la marine de plaisance à Majorque, de nombreux travaux (mécanique, hydraulique, électrique, chaudronnerie, peinture, électronique, etc. ) peuvent être réalisés dans le port.
+Il est possible de s’adresser
+Il est possible de s’adresser à la consulting compagny seayard : MR ANTONIO RAMON 0034 634 748 427 , aramon@metill.com
+Le détail de la plupart des services de réparation navale peut être trouvé sur le site  www.apeam.com
+APEAM est une association de petits industriels dans le domaine maritime.
+Le chantier le plus important de Palma est l’astilleros de Mallorca site WEB : www.astilleros de mallorca.com  .
+Limitation des capacité d’échouage des navires : 500 tonnes.
+Limitation des grues de quai : 25 tonnes.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Mai 1994 : l'eau de ville est très calcaire, salée et très javellisée. PALMA est l'un des ports d'Europe où le nombre des maladies vénériennes est le plus important.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+En cas  d'accident, prévenir le gouverneur militaire (Tél.46.36.54) qui contacte l'hôpital militaire pour envoyer une ambulance.
+Centre médical d'urgence : Paséo Maritimo 16 - (23.77.55).
+Ambulances : J. MENDEZ - Tél. 23.83.83.
+Médecin agréé par le consulat de France : docteur Maria Apolonia GIL PALMER 
+(tél. : 71.66.23)
+Février 1990 : en cas d'urgence, appeler : 
+- Secteur naval (tél. 71.03.49),
+- commandant militaire de la Marine (tél. 71.13.71).
+Bureau de consultation tous les matins au détachement naval de Porto-Pi :
+Dispensaire du détachement naval de Porto Pi
+Teniente Medico D. Joaquim GONZALEZ
+DEVESA Tél. : 40.06.12.
+Service d'ambulance : 73.00.23
+
+9.4. Hôpitaux et formalités d'admission
+* Hôpital militaire : 
+Clinique Navale
+Rue San Miguel
+Tél. 71.71.07
+Cet  hôpital  ne  peut  recevoir que  des  malades  militaires.  Toutes les spécialités sont représentées. Malgré l'aspect extérieur désuet  des bâtiments et structures, le personnel mixte (médecins civils et militaires) est très accueillant et parfaitement compétent.
+* Hôpitaux publics :
+- HOPITAL SON DURETA : Rue Andréa DORIA, 55 - Tél. 971.17.50.00.
+- Hôpital Général : Place MISERICORDIA - Tél. 17.35.01
+- CASA de SOCORRO : Place Santa EULALIA - Tél. 22.21.79
+- CENTRO MEDICO   : 18 Paséo MARITIMO - Tél. 23.00.23
+La  résidence  sanitaire dispose d'une structure moderne et  d'un personnel compétent, offrant les spécialités suivantes (Traumatologie, ORL, Ophtalmologie, Chirurgie générale, Rhumatologie, Neurologie...).
+Les autres établissements sont beaucoup moins récents et s'apparentent plus à des dispensaires.
+Les cas très graves sont en général transférés à la Policlinica MIRAMAR ou à l'hôpital SON DURETA (tél.17.50.00)
+CROIX ROUGE : rue Arquitecto BENASSAR - Tél. 75.14.45
+* Hôpitaux privés :
+- CLINICA ROTGER (anciennement MARE NOSTRUM) : C/ SANTIAGO RUSSINAL, 9 -
+ Tél. 40.41.12
+- POLICLINICA MIRAMAR : CAMINO VECINAL de la VILETA - Tél. 45.02.12
+- CLINICA JUANEDA : Tél. 73.16.47. (Caisson hyperbare )
+- CLINICA ROTGER : Général PIERA, 7 - Tél.71.66.00.
+- CLINICA FEMENIA : C/C. JOSE CELA, 20 - Tél. 45.23.23.
+Les deux premières sont très cotées, possèdent des équipements modernes et du personnel qualifié, mais les tarifs sont prohibitifs.
+Les deux dernières sont également très chères et font l'objet de nombreuses critiques.
+Divers : médecin du consulat : docteur Maria Apolonia GIL PALMER; tél. 71.66.23.
+Juin 2012 : le ship était disponible et efficace. Il fait appel à la Clinica Palmaplanas, assez réputée, semble-t-il. Les services rendus ont été de qualité (traumatologie,  1 hospitalisation).
+
+Mai 2023 – Lyre  : Prise en charge d’un blessé par l’hôpital universitaire de SON ESPASES. Le blessé a été amené par le ship avec sa voiture personnelle puis ramené par une ambulance. Le blessé a bien été pris en charge à l’hôpital. 
+
+9.5. Drogue
+La drogue se trouve facilement  sur certaines places de PALMA.
+
+DISTRACTIONS
+
+10.1. Sport
+Base navale :
+L'accès aux terrains de sports de la base navale de PALMA est autorisé.
+Une carte d'identité militaire est exigée à l'entrée. La marine espagnole y dispose de courts de tennis, d'un terrain de basket et d'un terrain de handball (utilisable pour le football à six).
+Des terrains de sport peuvent être mis à la disposition des équipages (Marine PORTO LI près des quais au Club "ES FORTI" au centre ville). Mais depuis le départ des unités du détachement naval de PALMA vers la péninsule, il n'y a plus d'équipe de sport disponible dans la Marine espagnole à PALMA.
+Piscines - Clubs nautiques :
+Il  existe plusieurs piscines couvertes et chauffées ou clubs de natation à PALMA,  ainsi  qu'une  piscine en plein air et des  plongeoirs  au complexe sportif  municipal.  Par ailleurs, on trouve plus de 200 piscines  dans les principaux hôtels, la plupart d'entre elles étant chauffées.
+Il  existe  30  clubs nautiques à MAJORQUE ; le  Club  Nautique  de l'Ecole Nationale de voile se trouve à Cala Mayor.
+Football :
+Il existe un stade : le stade de Luis Sitjar.
+Tennis :
+On trouve des courts de tennis dans la plupart des hôtels.
+Il  est  possible de jouer gratuitement sur le court de la  base  navale de
+PALMA : il suffit de se procurer la clef à l'aubette, en échange d'une carte d'identité.
+Le Réal Tennis Club  Colisea Balear est ouvert tous les jours en été.
+Quelques autres clubs de tennis :
+- Marques de la Cenia.
+- Mallorca tennis Club (compter environ 2000 Pesetas par personne de l'heure).
+- Club sportif militaire El Forty Avenidor de Argentina Gromila (8 courts).
+Pelote basque :
+Fronton Pasea de Mallorca.
+Corridas :
+Arène Plaza del Toros, Coliseo Balear (25.16.39) 
+(tous les dimanches en été).
+Golf :
+On  trouve  7 parcours de golf à MAJORQUE : 3 de 18 trous et 4  de  9 trous
+(golf de Peniente 680148 - Golf de Sante Ponsa 680520).
+Aéro Club : Aéroport San Bonet.
+Pêche : 
+S'adresser au Club Nautique ou à Fishing Sport (Place de la Lonja).
+Plages :
+Majorque  possède  de nombreuses plages de sable fin, bordées de forêts de pins, et d'accès facile :
+- Calamayor  à  6 Km  de  PALMA
+- Illetas à  8 Km  de  PALMA
+- El Arenal à 12 km  de  PALMA
+- Palma Nova  à 14 Km  de  PALMA
+- Magaluff  à 15 Km  de  PALMA
+- Santa Ponsa  à 20 Km  de  PALMA
+- Peguera  à 23 Km  de  PALMA
+- Camp de Mar  à 25 Km  de  PALMA
+- San Telmo  à 37 Km  de  PALMA
+- Alcudia  à 54 Km  de  PALMA
+- Cala Santanyi  à 55 Km  de  PALMA
+- Cala San Vicente  à 56 Km  de  PALMA
+- Sas Salinas à 60 Km  de  PALMA
+- Canyamel à 62 Km  de  PALMA
+- Porto Cristo à 63 Km  de  PALMA
+- Formentor  à 70 Km  de  PALMA
+- Cala Milor  à 71 Km  de  PALMA
+- Cala d'or à 78 Km  de  PALMA
+- Cala Ratjada  à 80 Km  de  PALMA
+- Cala Mesquida à 84 Km  de  PALMA
+- Calla Fomells à 26 Km  de  PALMA
+- Cala Musada à 76 Km  de  PALMA
+- Ca'n Pastilla à  6 Km  de  PALMA
+- Ca'n Picafort à 60 Km  de  PALMA
+- La Colobra à 70 Km  de  PALMA
+- Mal Pas à 57 Km  de  PALMA
+- Playa Romantica  à 73 Km  de  PALMA
+- Porto Cristo  à 63 Km  de  PALMA
+- S'Illot à 68 Km  de  PALMA
+- Puerto de Soller  à 35 Km  de  PALMA
+- Es trene à 56 Km  de  PALMA
+Ne  rien  laisser sans surveillance, les vols sont très  fréquents, surtout pendant l'été.
+
+10.2. Clubs officiers - Foyers du marin
+Septembre 1994 : D'ENTRECASTEAUX - Accès gratuit au club des officiers mariniers (sur simple présentation d'une carte d'identité militaire). Ces clubs disposent de terrains de sport et d'une plage privée (club officier).
+Octobre 2000 : Accès gratuit pour le commandant du SABRE au carré des officiers.
+
+10.3. Excursions
+- Syndicat  d'initiative  (Fomento  del   Turismo)  1,  AV  José  Antoni (22.45.37) (24.53.10)
+entrée entre deux terrasses de cafés au 1er étage - TELEX 68832 FOMA.
+- Bureau  d'information  de  la direction du tourisme  AV  JAIME  III  10 (21.11.16).
+- Les agences de tourisme sont groupées dans le centre ville.
+- Paseo del Generalissimo, AV José Antonio, Av JAIME III, Plaza Pio XII.
+- Voyages  FRAM  Juan  Segui GARCIAS, Réal 6 - 1 Puerta  4  (22.96.96  ou 21.00.46).
+- Informacion  Touristica  Juan Roya BOSCH, Estacion  Maritimas  (sur  la jetée).
+- Le  bimensuel "étranger Majorca Toursit Info" peut fournir des  indications intéressantes (Manuel Borobria, 3 - Portals Nova - 67.54.57).
+Manacor - Portor Cristo :
+- Visite des grottes de HAMS et du DRACH (avec le lac souterrain le  plus grand  d'Europe.  Possibilité  d'assister à  des  concerts  de  musique classique tous les jours à 10, 11, 14 et 15 heures dans la grande salle souterraine du DRACH).
+- Visite  de  la fabrique de perles artificielles à MANACOR.  Acheter  de préférence,  les  perles de la marque MAJORICA, réputées à  travers  le monde.  Les perles de culture vendues chez MAJORICA sont  importées  du Japon.
+- Visite de l'aquarium de Manacor et du musée archéologique.
+Formentor - Puerto Pollensa :
+Plage de sable de 3,5 Km de long, eau claire, baie idéale pour la  voile, la planche et le surf.
+Possibilité  de  faire le trajet en mer de FORMENTOR  à  Puerto  Pollensa (départ quotidien à 10 heures).
+Valldemosa - Puerto de Soller :
+- Visite de la célèbre chartreuse de Valldemosa où CHOPIN et Georges SAND vécurent une idylle en 1838.
+- Très jolie baie circulaire de Puerto de Soller, abritée au nord par  le Monte de San Catalina (zone militaire, fermée au public).
+Ne pas manquer le départ des pêcheurs, à l'aube, ni le tour de veille sur la punta Garossa.
+Algaida :
+- Visite de la fabrique de verre "GODIALA" : démonstration des souffleurs de verre tous les jours de 15 à 18 heures.
+Agences recommandées :
+- Agence de voyage FRAM : excursions sous la forme de visites guidées en car de 45 places
+Société GRUPO STAR VIAJES, SIRIUS TOUR : représentant : Mr Villalonga.
+
+10.4. Spectacles
+Théâtres   : Baléares Zanoguera (21.12.55).
+                  Principal Navarra (21.33.46).
+Musique   : Auditorium, Pasea Maritimo (23.47.35).
+Casino      : 68 00 00, on y trouve restaurant  de luxe,  boîte,  salle  de jeux.
+
+10.5. Hôtels Restaurants
+Il  existe  1221 hôtels sur Majorque (avril 1988) soit  quelques  177.517 chambres, 2000 restaurants (119.437 places) et 180 boîtes de nuit.
+Toutes les catégories d'établissements sont rencontrées.
+L'ABACO près de la LLORCA à l'extrémité Est du Paséo Maritimo mérite  une visite en soirée. Il s'agit d'une veille demeure patricienne, entièrement ouverte au public, transformée en bistrot baroque.
+L'ABACANTO situé en périphérie de Palma à proximité de la rocade menant sur la route d'Inca à 4km de la gare de train, place d'Espagne.
+Restaurant "SES PORXERES" au Km 17, sur la route de SOLLER (Carretera de Soller, 17, jardines de Alfabia). Restaurant typiquement espagnol où l'on mange bien et pour un prix raisonnable. L'accueil y est sympathique et le maître d'hôtel par le français.
+Téléphone du restaurant ''SES PORXERES'' : 971.61.37.62
+TITOS ET PACHA (sur le front de mer) sont particulièrement recommandés.
+TXAKOLI : restaurant de viande (C/Fabrica, 14, rue parallèle à l’avenida argentina
+
+10.6. Cérémonies et fêtes locales
+- Semaine  sainte  :  célébrée avec grande  solennité  dans  toute  l'île (procession de Palerme, Pollensa, Simen).
+- 17 janvier : fête de St Antoine Albad à Anta et à la Puebla.
+A PALMA, cavalcade et bénédiction des animaux.
+- 1er  et  2ème  dimanche de mai : fête de la victoire à  Soller  avec  des commémorations pittoresques des batailles entre Maures  et chrétiens.
+- 28 juillet : procession  et  défilé  à Valdemosa du  char  triomphal  de Sainte Catherine Thomas.
+- 8 septembre : Nativité de Notre Dame - Concours de chansons populaires  à Galileo.
+- Foire des Rameaux : à PALMA pendant la semaine Sainte.
+- Foire Dijous BO à INCA : Jeudi suivant le 2ème dimanche de novembre.
+Janvier 2001 : Le mois de janvier est propice aux festivités notamment les 19/20/21 où les habitants de Palma fêtent la " San Sebastian ", le Saint Patron de la ville. A cette occasion, tous se retrouvent le soir autour de barbecues dans les rues et festoient au son d'orchestres locaux.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+Cathédrale : messe à 09h00 et 10h30 les dimanches et jours fériés.
+Messe en français :
+- Eglise Las Teresianas (12, La Rambla) : samedi 18H00
+- Eglise Santa Ponsa : dimanche 11H00
+Messe en anglais et français :
+- Eglise Sta Brigida (18, Miguel Ronsello Alemany) 
+  dimanche et jours fériés à 13H00
+- Eglise San Fernando (308, Carretera Arenal)
+  dimanche et jours fériés à 11H30
+Cathedrale:
+capistolat, 2 -1r- 07001 palma de mallorca www.catedraldemallorca-org-(arobase)catedraldemallorca-org
+messe tous les jours a 09h00 dimanche et jours fériés: 
+10h30 messe chantée, 12h00, 13h00, 19h00
+aumônerie des francophones de Mallorca
+mr le chanoine Laurent Alcina campaner, 5a, 4-c
+07003 palma de mallorca
+tel: 971-7165 92
+assure des messes en français et peut être aussi contacte a la cathédrale ou il confesse tous les dimanches matins
+b) Cimetière français
+Pas d’information.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Accostage du Capricorne quai « Ribera norte »
+
+Annexe – III –PALMA – accostage à Porto Pi ribera Norte
+
+Type de manœuvre 
+:
+Accostage à Porto Pi
+
+Date /heure   
+:
+le 25 novembre 2011
+
+Moyens portuaires 
+:
+Equipe de quai fournie par le port (une personne)
+Un remorqueur en stand by
+
+METEO
+:
+NE- 10 nds.
+
+Documentation 
+:
+Carte 6775
+
+
+Dispositions 
+
+Au personnel : 
+Au matériel
+
+Manœuvre : CC Taillefer, CDT Capricorne
+OCDQ : SM Petit – SM Bueno en double
+Plage Av : EV1 Chataigner - MT Thébeaud
+Plage Ar : SMS Grenier - SM Garcia
+GA/PE – MP paré à lancer
+TAG sur GA/PE
+DA sur le bord
+Une TAG à vide
+
+
+Idée de manœuvre
+On vient chercher l’entrée de la darse, réglé GA AV2, avec 10° de pointe pour arriver à 10 m travers au quai et deux bollards  soit 40 m , GA stop puis GA AR2. En finale, jouer avec le PE et les GA pour coller le bt.
+Traversier en premier puis gardes et enfin les pointes.
+
+Manœuvre réalisée 
+Lorsque le pilote embarque, il n’y a pas de bâtiment sur le quai à l’est de la position qui nous est attribuée. 
+En approche finale, le vent est parallèle au quai et nous pousse légèrement et donc je bats GA AR 3, la barre étant à 0° pour casser l’erre. 
+Les aussières sont passées comme prévu.
+Le remorqueur n’aura finalement pas servi. Il était en stand by.
+Le pilote a servi essentiellement à diriger les lamaneurs sur le positionnement de nos aussières.
+Une plongée à l’issue de l’accostage a permis de constater que : quai plein. Le long du quai au niveau de l’étrave : 5,5 m d’eau. Sous le bateau, il y a au moins 6 m.
+
+Schéma de la manœuvre prévue et trace SENIN.
+Route prévue en rouge, trace SENIN en vert
+
+
+Annexe III - PALMA – FDA “Chevalier Paul” - RETEX
+
+Lieu
+:
+Palma de Majorque 
+
+Date
+:
+26 septembre au 29 septembre 2014
+
+Quai
+: 
+Muelle de Ribera
+
+Position bâtiment
+:
+BD à quai
+
+Accostage – 26 septembre 2014
+
+METEO
+:
+Vent NE 5 à 10 Nds
+
+Moyens  
+:
+1 pilote + 2 remorqueurs type VOIGHT (bosse TD AV / AR)
+
+Contrainte
+:
+Propulseur étrave HS
+
+Appareillage – 29 septembre 2014
+
+METEO
+:
+Vent E 0 à 5 Nds
+
+Moyens  
+:
+1 pilote + 2 remorqueurs type VOIGHT (bosse TD AV / AR)
+
+Contrainte
+:
+Propulseur étrave HS
+
+
+1. Service de pilotage et soutien
+- Pilote : très bon contact dans la phase de préparation de la manœuvre comme en conduite. Les caractéristiques du bâtiment et l’idée de manœuvre avaient été transmises et évoquées en amont Le service de pilotage est joignable :
+- par téléphone : 0034 971 711 937
+	- par mail : pracpalm@gmail.com
+	- par VHF : 16/06/14
+
+- Remorqueur: très bonne qualité des services rendus par les remorqueurs. Travail souple et en parfaite coordination avec les besoin du bâtiment. Remorqueurs de type VOIGHT qui fournissent leur remorque.
+
+
+- Lamanage et préparation du quai: Quai et défenses YOKOHAMA non parées par le shipchandler à l’arrivée du bâtiment. Les YOKOHAMA ont dû être positionnées par les équipes de pilote alors que le bâtiment était en présentation. Meilleure coordination avec le shipchandler à prévoir.
+
+- Quai « Muelle Ribera » : Quai plein et sain parfaitement adapté à l’accostage d’une FDA sous réserve de la mise en place de YOKOHAMA de 2,5 m de diamètre espacées de 50 m. Les caractéristiques du quai ont été mises à jour dans le guide du port.
+
+2. Manœuvre d’accostage
+
+- Idée de manœuvre / manœuvre réalisée : Manœuvre réalisée conformément à l’idée de manœuvre initiale sans propulseur d’étrave (HS) avec l’aide des remorqueurs pour la phase de mise à quai (mouvement longitudinal géré par le bord – mouvement latéral géré par les remorqueurs).
+
+
+
+3. Poste à quai
+
+
+
+4. Manœuvre d’appareillage
+
+- Idée de manœuvre / manœuvre réalisée : Manœuvre réalisée conformément à l’idée de manœuvre initiale sans propulseur d’étrave (HS) avec l’aide des remorqueurs pour la phase d’écartement du quai. Travail du remorqueur AV comme propulseur d’étrave associé à la différenciation LA pour l’écartement du cul. Pas résiduel AV ayant eu pour conséquence un déplacement vers l’avant plus que prévu. Giration sur place pour orienter le bâtiment au 070° avec coup de fouet Bd AV 3 + barre toute à droite + remorqueur AV à tirer.
+
+5. Remarques officier de manœuvre :
+
+Manœuvres réalisées conformément à ce qui avait été prévu. Service de pilotage de qualité avec capacité des remorqueurs à travailler en souplesse et en parfaite coordination avec l’officier qui manœuvre.
+
+### SOURCE: port de Palma (NXPowerLite).ppt
+Port de Palma de Majorque
+Phare
+Diapo 3
+Diapo 4
+Diapo 5
+Quai sans grue  (accueille Ro-Ro et cargos)
+Diapo 6
+Diapo 7
+Quais des 
+ferries
+PHARE
+Grues sur rail
+Camion-grue
+Passerelle d’accès piétons pour embarquer / débarquer des ferries
+GRUES
+GRUES
+Cathédrale
+Port militaire de « Porto Pi »
+(délimité par clôtures)
+Diapo 9
+Diapo 10
+Diapo 11
+Aubette du port civil
+Aubette base navale
+Yacht royal ?
+Bâtiment abritant les démineurs 
+PATROUILLEURS DE LA GUARDIA CIVIL
+Zodiac à coque rigide 2 moteurs (type Etraco pour commandos marine)
+PATROUILLEURS DE LA GUARDIA CIVIL
+MUELLE RIBERA. LE QUAI EST BIEN DEFENDU
+ET POSSEDE DES BOLLARDS TOUS LES 20 METRES ENVIRON.
+CF 2 Diapos suivantes.
+
+### SOURCE: amer (NXPowerLite).ppt
+Zodiac à coque rigide 2 moteurs (type Etraco pour commandos marine)
+PATROUILLEURS DE LA GUARDIA CIVIL
+Quais des ferries
+Quai sans grue  (accueille Ro-Ro et cargos)
+Phare
+Port militaire de « Porto Pi »
+(délimité par clôtures)
+Aubette base navale
+Aubette du port civil
+Cathédrale
+Phare
+Cathédrale
+Feu racon
+Feu de la digue del oeste
+Monument
+Château de bellver
+Tour de contrôle
+Nouveau quai RoRo

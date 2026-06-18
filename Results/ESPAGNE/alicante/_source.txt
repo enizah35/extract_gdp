@@ -1,0 +1,677 @@
+### SOURCE: Alicante.doc
+Guide particulier du port de ALICANTE 
+(Espagne)
+
+Edition : 2004                                                  
+
+Dernière correction :                                      
+Mai 2011
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA MOTTE PICQUET – MEUSE:                              Juin 2000
+BOUGAINVILLE :                                            Novembre 2004
+SABRE : 					  Mai 2005
+ACHERON :					Avril 2006
+CARANGUE : 					  Mai 2007
+BELLE POULE :                                                       Juillet 2007
+BEAUTEMPS BEAUPRE :                   Août – Septembre 2008
+ACHERON :                                                       Novembre 2008
+CHEVREUIL :                                                         Janvier 2009
+BEAUTEMPS BEAUPRE :		     Septembre 2009
+BEAUTEMPS BEAUPRE :			Août 2010
+CAPRICORNE-ORION :			      Avril/Mai 2011
+BEAUTEMPS BEAUPRE :			Août 2011
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Historique :
+Les restes de la première présence humaine connue à Alicante, remontent au XIXème siècle avant J.C. Longtemps sous domination musulmane, l'ancienne "Lucentum" romaine fut reconquise en 1248 par Alfonse X puis reperdue et reprise en 1248 et 1265 par Jacques Ier et Jacques II, passant de la couronne de Castille à la couronne d'Aragon.
+    La ville prospéra notablement durant le XVIème siècle grâce à son commerce maritime qui connut une diminution à partir de 1609 à la suite de l'expulsion des Maures d'ESPAGNE.
+En juillet 1691, elle fut bombardée par l'escadre française commandée par d'Estrées. Pendant la guerre de succession d'Espagne, elle fut occupée par les forces anglaises qui soutenaient l'archiduc Carlos contre Philippe V envers qui la ville était restée fidèle. Epargnée par l'invasion napoléonienne, elle devint capitale provisoire du royaume de Valence et en 1833 fut nommée capitale de la province d'Alicante. Cette position lui fit vivre un essor économique et social important grâce notamment à la construction, en  1858, de la première voie de chemin de fer entre la capitale et la mer : Madrid - Alicante. Se rangeant du côté républicain pendant la guerre civile, Alicante subit ses derniers bombardements en 39.
+Au début des années 60 de nombreux français d'Algérie (en particulier de la région d'Oran) sont venus s'établir à Alicante portant le nombre de résidents à 50 000 environ. Un lycée français a été créé à cette époque. Au fil des années une grande partie de cette communauté est repartie en France, il ne reste plus actuellement que 7 à 8 000 résidents.
+Aujourd'hui
+Très connue pour son climat d'une appréciable douceur en hiver et d'une agréable chaleur en été, Alicante a une population fixe de 300 000 personnes, qui se multiplie considérablement pendant les vacances. Bien que faisant partie d'une région riche en cultures (amandes, dattes, riz...) et bénéficiant d'un port de pêche, la principale ressource de la ville est maintenant le tourisme. Elle profite ainsi de son intégration presque totale au complexe touristique urbain qui s'est élevé tout le long de la "Costa Blanca" et qui n'a rien à envier à notre "Côte d'Azur".
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D1.
+- Ouvrage de radio signaux 93.1.
+- Cartes 4719, 7304 et 6515 (port d'ALICANTE).
+
+2.2. Caractéristiques particulières
+
+Généralités
+Les bâtiments arrivant du SSE atterrissent au radar sur la carte 4719 à environ 11 Nq des côtes. Il faut attendre d’être passé  sur la carte 7304 et de disposer des amers remarquables (difficilement visibles sur la carte 4719) pour atterrir à l’optique.
+
+Côtes et amers
+La côte entourant la baie d’Alicante est assez montagneuse au Nord.
+Les amers remarquables sont :
+-	le feu  du Cabo de la Huerta (maison blanche surmontée d’un phare).
+le Castillo de Santa Barbara 
+les feux de jetée Est et des différents moles 
+le pylône mât treillis Aéro de l’aéroport, visible de loin 
+
+Il n’y a pas d’alignement d’entrée, le Bougainville sur conseil du pilote s’est présenté route au 320 sur le feu rouge extrémité sud du terminal vraquier. 
+
+2.3. Mouillages extérieurs
+Les trois zones de mouillage sont conformes aux instructions nautiques.
+
+2.4. Heure en service
+L’heure en service en Espagne est la même qu’en France.
+
+2.5. Veille radio
+- Station côtière d'Alicante, veille radio de 06h00 à 23h00, chenal 16 (dégagement chenal 14 ou 6).
+- Indicatif : "ALICANTE PRACTICOS", “ ALICANTE port control ” indicatif préféré.
+- Emplacement : extrémité Ouest du quai B.
+- Fréquence du travail : 1690 KHz A 3
+- Veille optique : aucun sémaphore ou mât de signaux.
+
+Fréquences d'émission : conformes au protocole d'accord France/Espagne.
+Réf. : Mémorandum Fréq FR/SP 89
+Lettre n° 130 EMM/OPS/TRANS/CD du 1er février 1990
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Le pilotage est obligatoire pour entrer dans le port, il est assuré 24h/24h. Contact sur chenal 16 puis dégagement chenal 14, une heure avant l’entrée dans le port ; la station demande par la suite de rappeler 3 nautiques avant la prise de pilote; indicatif ‘’Alicante practicos’’. La station de pilotage se situe au quai n° 10.
+Le Capricorne n’a pas eu besoin de pilote pour les appareillages mais il a été obligatoire pour les accostages. Les lamaneurs sont arrivés 3 minutes avant les appareillages effectifs.
+La pilotine reste en attente à l'ouvert du port et attend que le bâtiment s'approche suffisamment. Le pilote embarque à environ 1 nautique au SE de la jetée Est.
+Les pilotes embarqués à l’accostage et à l’appareillage sont compétents, sûrs et à l’écoute de la manœuvre du Commandant ; ils dirigent correctement leurs remorqueurs.
+
+3.3. Remorquage
+Le port possède 3 remorqueurs (de couleur bleu marine et blanc en 2011), 2 de 700 ch et 1 de 1000 ch en bon état. Leur étrave est munie d’un bouclier en métal, protégé par un pneu, à une hauteur de 1.5m environ au dessus de la flottaison. Ils ne sont pas adaptés à un sous-marin.
+Les remorqueurs étaient de bonne qualité et manœuvraient correctement sous les ordres du pilote même si leur état extérieur laissait présager de difficultés. Ce sont eux qui fournissent les remorques de gros diamètre et de bonne qualité.
+Les manœuvres d’accostage et d’appareillage peuvent se faire sans remorqueur. A l’appareillage, le pilote et les remorqueurs peuvent cependant se montrer efficaces pour réaliser l’évitage du bâtiment. 
+
+3.4. Conditions d'accostage
+Présence de défenses type Gibraltar le long de tous les quais (tous les 17m au quai 14 et au quai 7). Nombreuses bittes d'amarrage tout le long des quais, de couleur jaune et numérotées pour le quai n°7 
+Il est à signaler un trafic régulier de bâtiments civils dans le port (Ferry algérien entre Alger et Alicante). Il convient de demander des barrières de sécurité autour du bâtiment afin de dégager le quai pour plus de sûreté.
+
+3.5. Amarrage
+Les quais peuvent être encombrés de conteneurs qui ne sont toutefois pas gênants pour l’amarrage car disposés assez loin du bord du quai.
+Les bâtiments militaires sont généralement accostés au quai 14, tribord ou bâbord à quai), mais peuvent l’être également aux quais 7 et 10 plus proches du centre ville.
+En 1996, le port a été réaménagé et de nombreux appontements de plaisance ont été construits. Les quais N°1, 2, 3, 4, 5, 6 et 8 ne peuvent plus recevoir que des bâtiments de plaisance. 
+
+3.6. Equipement des postes d'amarrage
+Le ravitaillement en eau potable est possible au quai 14 et au quai n°7 avec des raccords OTAN. Pas d’information pour les autres quais.
+
+3.7. Escales de SNA
+Pas d’informations.
+
+3.8. Escales de TCD/BPC
+Pas d’informations.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le port est sous l'autorité d'un Capitaine de Vaisseau de la marine royale. La capitainerie est à l'emplanture de la grande jetée Esplana de Espana.
+( : 520.76.01
+	       521.15.31
+
+4.2. Circulation du personnel
+Selon le quai la circulation semble être différente : au terminal passager (quai 14 par exemple) les contrôles se font la nuit (20h00 – 08h00) par un simple pointage, tandis que pour les quais plus proches du centre ville (quai 7) aucun contrôle n’est effectué.
+
+4.3. Horaire des permissionnaires
+Aucune restriction n'est imposée par les autorités locales.
+
+4.4. Tenue des permissionnaires
+La plus entière liberté est laissée aux Commandants par les autorités locales quant à la tenue et aux horaires des permissionnaires. Les usages en Espagne (MILFRANCE MADRID) et l'accueil à Alicante (forte colonie française), conseillent cependant d'adopter pour le premier jour la tenue militaire pour tout le personnel jusqu'au grade de Maître inclus.
+Le personnel sortant en tenue civile doit être muni d'une pièce d'identité.
+
+4.5. Patrouilles - Lieux interdits
+La surveillance et la garde du port sont assurées par un détachement spécialisé de gardes civils dépendant en partie du Commandant du port, en coopération avec la police de la ville. Aucune patrouille n’est demandée aux bâtiments en escale. Une liste du personnel embarqué à bord des bâtiments peut être réclamée pour le poste de garde, à l'entrée principale.
+Quand le poste de garde n’est pas armé, l’accès au port est libre, mais les patrouilles de police municipale sont alors fréquentes, surtout la nuit.
+Pour tous les problèmes d'ordre disciplinaire en ville ou dans le port, le Commandant local de la marine peut-être d'une aide précieuse. (Bureau situé près de la porte principale).
+Tous les quartiers d’Alicante sont sécurisés, et malgré la présence visible de haschich (toléré en Espagne) aucun comportement agressif envers les marins français n’a été observé (bien au contraire !) Les quartiers les plus animés sont ceux de la cathédrale en début de soirée puis le port de plaisance (partie Est) jusqu’à 06h30.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Incendie : Alerter le Commandant de la marine pour obtenir l'intervention des pompiers de la ville.
+( : 
+
+BOMBEROS (Fuego) ALICANTE
+C/ Italia, 21
+( : 080 / 112 / 965 982 222
+
+BOMBEROS (Playa de San Juan)
+Avenida de la Costa Blanca
+( : 
+4.8. Douane - Police
+Aucun contrôle, aucune formalité pour les bâtiments de guerre et de plus, la présence physique de douaniers semble très occasionnelle. En cas de besoin, le concours de la police peut être demandé au Commandant de la marine
+
+GUARDIA CIVIL
+CALLE SAN VINCENTE, 52
+( : 965 145 660
+
+Commissariat de Police : 
+CALLE Medico Pascual PEREZ, 33
+( (urgences) : 091
+( : 965 148 888
+
+POLICIA MUNICIPAL
+CALLE JULIAN BESTEIRO, S/N
+( : 965 107 200
+
+4.9. Autorisations diverses
+Plongées avec l'accord du Commandant de la marine, obtenu sans difficulté.
+Il convient de prévenir « Alicante port control » par VHF canal 14 au début et à la fin de chaque plongée.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+
+Civiles et consulaires
+Consulats et agences consulaires représentées : Carthagène, Javéa, Valence, Bénidorm.
+M. Christian ASSENSI 
+Agent consulaire de France à Alicante
+
+Consul général de France à Alicante :
+M. Georges SANCHEZ
+Consul honoraire de France à Alicante (en 2009)
+
+Militaires
+Attaché Militaire à Madrid:
+
+5.2. Autorités locales
+- Gobernador Civil de la Provincia de Alicante.
+- Gobernador Militar de la Provincia de Alicante. (Col. armée de terre en 97).
+- Présidente de la Audiencia Provincial de Alicante.
+- Présidente de la députacion provincial de Alicante.
+- Maire d'Alicante (Mme Sonia Castedo Ramos en 2009).
+- Commandant du port (commandant militaire de la marine).
+- Délégué de défense (CV en 97).
+
+5.3. Visites
+Juin 2000 - LA MOTTE PIQUET
+Un déjeuner a été offert à bord en présence de M. SIEFFER-GAILLARDIN, Ambassadeur de France à Madrid. Etaient présents :
+- M. Gilles Montagnier, Consul Général de France à Madrid,
+- CV Alvarez Ordonez, COMAR Alicante,
+- M. Seva Martinez, Sénateur- 2ème adjoint au Maire,
+- CV Alain Delbury, AD français à Madrid
+- CF Lopez Rodriguez, CDT FF ANDALUCIA (ESP).
+Réception dans le cadre de l’EUROMARFOR (exercice EOLO 2000).
+
+Janvier 2009-BSR CHEVREUIL
+Accompagné du consul, le commandant a rendu visite à :
+LV Javier Camacho, commandant en second de la marine à Alicante ;
+Mme Sonia Agrio Polo, première adjointe au maire de la ville d’Alicante ;
+Mme Encarnacion Llinares, sous-préfet du gouvernement à Alicante.
+Un déjeuner a été offert à bord en présence du consul et du commandant en second de la marine.
+Une visite guidée du château Santa Barbara a été organisée gracieusement par la mairie au profit de l’équipage.
+
+5.4. Presse et information
+Un seul journal local : "INFORMATION". Il est facile de se procurer des journaux français dans les kiosques (Paris-Match, Le Monde, Le Figaro...).
+
+Janvier 2009 : CHEVREUIL
+Une vingtaine de chaînes télévisées numériques peuvent être captées.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie nationale est l’Euro.
+Banques ouvertes tous les jours y compris le samedi à partir de 15H00.
+On trouve de nombreux distributeurs de billets acceptant les cartes VISA et EUROCARD ou American Express.
+
+6.2. Postes – Courrier (CORREOS Y TELEGRAFOS)
+BONO GUARNER ,1
+( : 965 121 686
+ouvert les jours ouvrables de 09H00 à 13H00 et de 16H00 à 18H00.
+Les dimanches et fêtes : de 10H00 à 12H00.
+
+6.3. Téléphone
+Plusieurs lignes internationales sont installées. Les téléphones cellulaires GSM fonctionnent sur les réseaux mobiles espagnols.
+Indicatifs : 
+France / Espagne : 00 (34) 6 + numéro à 7 chiffres.
+Espagne / France : 00 (33) + préfixe région sans le zéro + numéro à 9 chiffres. 
+
+Les télécartes sont en vente dans les kiosques à journaux.
+Central téléphonique (Centre ville) :
+10 avenue de José Antonio
+ouverture : de 10H00 à 13H00 de 17H00 à 21H00.
+Un central téléphonique privé ouvert de 07H00 à 23H00 tous les jours se trouve sur la Plaza Puerta del Mar à la sortie du port. Le tarif pratiqué est presque le double du tarif en vigueur.
+
+6.4. Transports locaux
+Autobus : (ESTACION CENTRAL AUTOBUSES : 965 130 700)
+Un autobus pour la plage San Juan à la sortie de l'enceinte du port, à droite : 20 minutes.
+Une navette régulière fonctionne entre ESTACION MARITIMA à l'extrémité ouest du quai 14 et la porte d'accès au port. Départ de la ESTACION vers la ville à H+15 et H+45. Départ de la porte vers la ESTACION à H et H+30.
+
+Trains : ( informacion RENFE :902 240 202)
+Une liaison desservant toute la Costa Blanca est assurée toutes les heures : Alicante - San Juan - Benidorm - Denia. Tarifs bon marché.
+
+Locations de voitures
+AVIS
+Avda salamanca 1 . T 965 136 258 / 965 144 466
+HERTZ
+Avda de elche 174. T 965 111 714 /  965 113 236
+EUROPCAR 
+Hotel melia alicante. T 965 210 227 / 902 504 880
+
+Taxis Alicante :      Tele-Taxi 965 10 16 11
+                                    Radio-Taxi 965 25 25 11
+
+Aéroport : (INFORMACION AEROPUERTO: 966 919 000)
+
+Communications routières :
+Bon réseau routier et autoroutes en ce qui concerne les liaisons principales.
+Lignes directes d'autobus avec Madrid et Grenade, Valence, Almeria, Malaga et Barcelone.
+Locations de voitures et taxis comme dans toutes les agglomérations.
+Le réseau de tramway (2004) est en cours d’extension. De la station desservant le port, il est possible de gagner les villes de Benidorm et Dénia de 06h00 à 22h00.
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement en gazole possible par camion citerne., manches de diamètre 80 et raccord fileté fournis par le ravitailleur. Se méfier des indications données par le compteur du camion (il est préférable de vider entièrement les citernes sinon il faut accompagner le camion au dépôt où la quantité excédentaire sera vidée et décomptée.
+Société COMPAGNIA DE LOGISTICA DE HIDROCARBUROS CLH SA.
+
+7.2. Eau
+Nombreuses bouches d'eau par poste d'amarrage. Les cols de cygne utilisés sont équipés d'un compteur. La pression est de 3 bars. Nos manches de 40 mm se branchent à l'aide d'un raccord fileté. L’eau fournie est traitée avec du Javel. Bien vérifier le fonctionnement du compteur sinon la quantité forfaitaire demandée sera facturée.
+Fournisseur : Agnas Municipalizadas de Alicante - Servicio en el Puerto.
+    Quai Mole 14 équipé en raccordement eau douce. Branchement  sur réseau d’eau à la sortie compteur avec raccord de 45 mm, tout type de raccord OTAN disponible par le fournisseur (photos du raccordement en annexe III).
+Fournisseur : Aguas de Alicante
+
+7.3. Electricité
+Pas de possibilité de raccordement au secteur électrique (quais équipés uniquement en 220 V - 50 Hz)
+    Quai Mole 14 non équipé en raccordement électrique, possibilité de location d’un groupe électrogène (Chevreuil janvier 2009 : location d’un G.E. de 80 Kw 380V/50Hz au tarif de 110 € / jour sans le carburant, gasoil fourni par le bord à raison de 7 litres/ heure, photos du raccordement électrique en annexe III).
+Capricorne mai 2011 : location d’un GE au tarif de 315 € par jour sans le carburant et 170 € de transport A/R).
+
+7.4. Vivres - Coopératives - Coquerons - Fournisseurs
+Grand marché couvert de la rue Alfonso el Sabio (légumes, viandes, charcuterie, poissons, fruits, fleurs). Ouvert tous les jours de 08h00 à 14h00 sauf le dimanche. L'achat de vivres peut se faire au marché ou en passant par un fournisseur.
+
+Fournisseurs agréés par le consulat :
+Shipchandlers L.CAMPELLO Escolano
+Poeta vila y blanco, 4
+03003 ALICANTE
+Office : 34-965 203 833
+Fax : 34-965 203 833
+Mobile : 608 364 750
+Numéro Privé : 965 212 011 (Ext 470)
+Les prestations ainsi que la qualité des fruits légumes et poissons sont très bonnes. Les prix sont satisfaisants, voire un peu élevés le shipchandler étant le seul sur la place. Grande disponibilité mais horaires de livraison fluctuants, notamment le matin pour le pain.
+
+Agent maritime : Mr Robert Arthur (Directeur)
+
+MARMEDSA Agencia Maritima
+Muelle 6, zona de Levante, s/n
+Office : + 34 965 142 330
+Mobile : +34 629 758 452
+Fax : +34 965 144 599
+Mail : rarthur@mdmalc.marmedsa.com
+7.5. Fournitures diverses
+Blanchisserie :
+El Tumboito-1 rue Padre Mariana
+La Valenciana - Despacho Central - San Gorgo 22
+(moyens réduits convenant à des blanchissages isolés qui ne peuvent assurer l'entretien de l'équipage d'un bâtiment).
+
+Poubelles :
+L’agent maritime fait disposer sur le quai des bacs de tri sélectif. Il est nécessaire de se faire préciser le code couleur qui est différent de celui employé en France.
+REPARATIONS
+
+Le port dispose de moyens de levage et de transport à la disposition des bâtiments et activés par l’Agent.
+
+Le BTS Bougainville a fait appel à la société ABB Madrid pour effectuer une intervention sur un turbo compresseur d’un moteur principal. Cet industriel dispose de moyens importants centrés sur des systèmes industriels. Il possède une division spécialisée dans les turbos compresseurs et sans doute des compétences diverses sur les moteurs diesels. La qualité des prestations et leur réactivité sont remarquables. L’efficacité de la société BERGE (agent) et la présence d’un industriel de grande qualité à Madrid (400 Km d’Alicante) sont des arguments de choix pour une escale technique dans le port d’Alicante dans le cas ou l’avarie du bâtiment concerne les moteurs de propulsion.
+
+Les coordonnées des contacts précieux sont les suivantes :
+
+BERGE Maritima S.A – José Luis Carretero (Agent) – Tel : 965133874 
+Mobile : 660477270 – Fax : 965134589 – Email : jcarretero@berge-m.es
+
+ABB SISTEMAS INDUSTRIALES, S.A. DIV TURBOCOMPRESORES
+Cronos, 57, 28037 Madrid
+TEL : 915819377 – 915819393
+FAX : 915815680
+Mobile technicien : 609680558
+Mobile chef du service technique : 605018390
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Satisfaisante.
+Maladies vénériennes et nombreux cas de séropositivité HIV chez les prostituées.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Un transport médicalisé peut être obtenu 24h/24 par les ambulances de la Croix Rouge en téléphonant.
+
+9.4. Hôpitaux et formalités d'admission
+Les hôpitaux publics ont mauvaise réputation et sont à éviter (Hôpital Civil Provincial, Hôpital Civil Résidence, hôpital Général d’Alicante).
+
+Seul l’hôpital universitaire de San Juan est réputé.
+- Hôpital de San Juan de Alicante
+Ctra Nacional, 332
+Carretera Alicante - Valencia, s/n
+03550 San Juan de Alicante
+( : 965 938 700
+
+- Hôpital général de Alicante
+Avenida Maestro Alonso,109
+03010 Alicante
+( : 965 938 300
+
+Cliniques privées
+-Clinica de Vistahermosa/Alicante
+	avenida de Denia,103
+	03013 Alicante
+( : 
+
+-Sanatorio perpertuo socorro de Alicante
+	Plaza Doctor Gomez Ulla,15
+	03013 Alicante
+( : 965 201 100
+(Très bon accueil. Une consultation d’urgence avec radiologies et venue d’un chirurgien orthopédique s’est parfaitement déroulée. Soins rapides et efficaces.)
+
+Croix rouge : 
+( : 
+Si des problèmes d'admission se posent, téléphoner au docteur SENDRA BARBE  - Tel : 
+Médecins du Consulat Général de France à Alicante
+- Dr Josée Gonzalez
+C/Duque de Zaragoza 4,9°A
+03002 Alicante	
+( : 965 217 593
+
+- Dr Alain Eche (homéopathe)
+Avenida Condomina 13
+03016 Alicante
+( : 965 264 878
+
+- Dr Stéphane Serrano
+    Avda Alfonso Puchades 21
+03500 Benidorm
+( : 966 807 371
+
+- Dr Alejandro SENDRA BARBE
+Alfonso EL SABIO 1
+Alicante
+( : 
+
+- Dr Antoine SOLER
+Immeuble "HELIOS" 16è
+ALBUFERETA
+( : 
+
+Dentistes :
+De nombreuses cliniques dentaires se trouvent en centre ville. Deux d’entre elles ont une convention avec l’ambassade, ce qui facilite les consultations et exonère de toute avance de frais (taxi, soins, matériel et médicaments).
+
+Le Dr Manuel Luna Caballero a accepté une consultation dans l’heure. Ses soins se sont révélés efficaces, ainsi que ses conseils en hygiène bucco-dentaire. Cependant, il faut prévoir un interprète car la consultation se pratique uniquement en espagnol.
+Navas, 8
+Alicante
+( :  
+
+-Clinique dentaire
+Edificio Marina
+Avenida  Maisonnave,41 - 1°H
+03003 Alicante
+( : 
+
+Docteur Juan ARSENIO
+C / Alcale Alfonso de rojas 4
+03004 Alicante
+( : 965 250 069 
+
+Docteur Juan CANIZARES
+Instituto dental,
+C / Isabel la catolica 20
+03007 Alicante
+( : 965  131 520
+
+9.5. Drogue
+Propositions fréquentes de haschisch et marijuana dans la rue ("chocolate"). La consommation de haschisch semble courante, le soir, sur les promenades longeant le port de plaisance.(tolérée par la législation espagnole). Apparition de cocaïne et d'héroïne.
+
+DISTRACTIONS
+
+10.1. Sport
+Complexe sportif moderne
+Av de Doctor Rico
+( : 
+
+- Golf : Terrain de Villamartin (18 trous) à Torrevieja 
+Terrain du club DON CAYO (9 trous) à Altea 
+
+Des filets de volley-ball sont disponibles à la plage d’El Portiguet.
+Un centre sportif, le Club Atletico Montemar 55 km au nord d’alicante), propose des terrains de tennis pour un prix correct.
+
+Des rencontres sportives ont été organisées par les militaires au camp d'instruction CEFIVE
+
+10.2. Clubs officiers - Foyers du marin
+Clubs officiers :
+- Real-Club de Regatas
+Muelle del Levante.
+Invitation sur carte - cadre agréable - soirées dansantes.
+( : 
+
+Club Atletico Montemar
+Av pocta Zorilla 108
+Invitation permanente
+( : 
+
+Foyer du marin
+Club Atletico Montemar.
+
+10.3. Excursions
+Office du tourisme : 85 (OFICINA MUNICIPAL DE TURISMO)
+Portugal, 17
+( : 965 929 802
+E-mail : turismo@alicanteturismo.com
+Web : www.alicanteturismo.com
+
+Quelques monuments méritent une attention particulière :
+- Château Santa Barbara : domine la ville (200 m). On y trouve des restes ibériques et romains. Une partie date du XVIème siècle. L’entrée est gratuite mais un ascenseur  (2,40 euros) en facilite l’accès.
+- Cathédrale de Saint Nicolas : terminée en 1662. Chapelle de la communion baroque et cloître du XVème siècle.
+- Hôtel de ville : du XVIIIème siècle.
+- La vieille ville sur les flancs de la colline derrière la cathédrale.
+- Eglise Santa-Maria (façade baroque du 18ème siècle).
+- Le musée archéologique « MARQ » : 3 euros l’entrée, possibilité de location de casque audio.Elche est une ville de 125.000 habitants, fameuse par ses palmeraies et par la représentation du mystère d'Elche. Au milieu des terres fertiles une route sinueuse, jalonnée par les champs d'orangers et de citronniers, relie Benidorm au château de Guadalest. C'est une forteresse importante au milieu d'un paysage magnifique de montagne.
+
+Isla de Tabarca :
+Réserve marine au large d’Alicante. Navette régulière depuis le port de plaisance, c’est une très belle destination pour la journée (de 11h à 17h.)
+
+Cuevas de Canaldore :
+A Buset, à 24 km d'Alicante se trouve la caverne de Canaldore, dans la montagne du Cabezo d'Or. C'est la plus riche en stalactites et en stalagmites (quittant la forme de Candelabres grandioses) du levant Espagnol, elle constitue un des meilleurs centres spéléologiques européens.
+
+Produits typiques :
+- TURRON (sorte de nougat, pâte d'amande).
+- Lomo et autres produits charcutiers.
+- Liqueurs de toutes sortes et en particulier liqueur de pomme (liqueur de Manzana).
+- Corridas.
+
+10.4. Spectacles
+Donana : San Fernando, 57
+( : 
+Spectacles de Sevillanas : danses typiques espagnoles.
+
+Alicante dispose de nombreux atouts pour faire la fête : les restaurants à tapas sont nombreux (Lizarran près du « Corte Inglés ») principalement dans le centre ville. Les bars sont surtout regroupés vers la cathédrale et sont très animés de 1h à 4h du matin. Les discothèques, gratuites, ne se remplissent que vers 3h et ferment à 6h30. Toutes les fins de semaines sont très agitées à Alicante.
+Très bon Pub : "The auld Dublin", avenue Rambla de Mendez Nunez
+Discothèques géantes à BENIDORM et à SAN JUAN (été).
+
+10.5. Hôtels Restaurants
+Nombreux hôtels et restaurants sur le port. Restaurants à tapas dans la vieille ville. Bars très animés le soir dans le quartier de la cathédrale. Ambiance agréable sur le port de plaisance de 22h00 à 06h00.
+Quelques conseils :
+« Darsena » : excellent restaurant à riz et produits de la mer sur le port de plaisance ;
+« Ibericos » : restaurant typique (une centaine de jambons pendus au plafond) dans la vieille ville proposant une grande variété de produits charcutiers de qualité supérieure.
+
+10.6. Cérémonies et fêtes locales
+Nombreuses fêtes religieuses ou historiques :
+Fin avril :
+Fête des maures et des chrétiens dans les villages.
+
+Juin :
+Saint Jean : programmée le week-end proche du 21 juin cette fête donne lieu à de grandes festivités mettant à contribution toute la ville et dure quatre jours du vendredi au lundi (défilés costumés, concerts et bals dans les rues, vie nocturne intense, feux de la Saint Jean, corridas chaque jour). Elle peut justifier à elle seule l'escale d'un bâtiment.
+
+Juillet :
+16 juillet : Vierge de Carmen (patronne des marins).
+
+Août : 
+3 au 6 août : Vierge et reconquête du pays par les Chrétiens sur les Maures.
+
+CULTES - CIMETIERES
+
+- Cathédrale de San Nicolas : messes toutes les heures de 08H00 à 11H00 et soir à 18h00, 20h00 et 21h00.
+- Eglise de Santa Maria : messe à 19H30.
+- Chapelle de Los Mongas de la Sangre (en français) : messe à 19H00.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: environnement (NXPowerLite).ppt
+Santa Barbara
+Panoramique du port d’Alicante
+Chenal d’entrée
+Entrée du port de plaisance
+JETEE
+Moyens de levage
+Quai des conteneurs
+Grilles de protection PRODEF 
+BOUCHE D’EAU DOUCE 
+RACCORDEMENT EAU DOUCE 
+GROUPE ELECTROGENE 
+BRANCHEMENT ELECTRIQUE
+
+### SOURCE: amers (NXPowerLite).ppt
+1
+2
+3
+1
+2
+Fort Santa Barbara
+Hôtel (pointé sur la carte)
+Capitainerie
+3
+Feu tribord de l’entrée
+
+### SOURCE: quai (NXPowerLite).ppt
+1
+2
+1
+2
+QUAI RORO
+Défenses môle 14
+Angle du quai des containers
+
+### SOURCE: MOYENS (NXPowerLite).ppt
+Remorqueurs
+PILOTINE
+REMORQUEUR
+GUARDIA CIVIL

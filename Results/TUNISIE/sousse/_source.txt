@@ -1,0 +1,447 @@
+### SOURCE: Sousse.doc
+
+Guide particulier du port de Sousse
+(Tunisie)
+
+Edition : 1989                                                  
+
+Dernière correction :                                      
+Mai 2005                                                                     
+
+Derniers bâtiments ayant fait escale dans ce port :
+JEAN BART :                                                                Mai 2004
+PLUTON : 				              Juillet 2004
+MONTCALM:                                                                Mai 2005
+MONTCALM :				    	   Juin 2009
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+- Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Ancienne  cité  punique, romaine, puis musulmane, Sousse est la troisième ville de Tunisie (180 000 habitants) et le plus ancien port de la Méditerranée (créé il y a 3 000 ans). Ses ressources, outre la pêche, le tissage et la culture de l'olivier, sont surtout axées sur le tourisme. La région s'y prête bien, avec ses plages immenses, son climat agréable et l'importante infrastructure hôtelière : 48 hôtels répartis entre Port  El Kantaoui et Monastir.
+Sousse et ses environs connaissent un climat modéré et doux ; les températures moyennes varient entre 11° en janvier et 26° en juillet.
+Le port de Sousse ne comporte pas d'installation navale proprement dite seul un emplacement au port de commerce est réservé à la Marine Tunisienne lors d'exercices  de déploiement. Ce port est bien abrité quelles que soient les conditions météorologiques, avec un chenal bien balisé et aisé d'accès.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques
+Livre des feux
+Cartes : 
+- françaises : 4102 - 4226.
+Annuaire de l'office des ports nationaux tunisiens.
+
+2.2. Caractéristiques particulières
+Le coffre porté sur les cartes à la position 36°01.0 N - 010°52.5 E n'existe plus.
+Les moles des épis nord et sud qui bordent la passe d’entrée du port de Sousse portent chacun une marque latérale. Ces marques, tours coniques de 4 mètres de haut, sont aisément identifiables de loin et par temps clair.
+L'accès  au port de Sousse se fait par un chenal de 1000 m de long dragué à 8,5 m et orienté Est-Ouest. Une passe d'entrée large de 65 m est ménagée entre les deux épis Nord et Sud aux dimensions respectives de 185 m X 68 m et 340 m X 50 m.
+
+2.3. Mouillages extérieurs
+Le  mouillage d'attente est par fond de sable supérieur à 9 mètres dans les environs de la bouée extérieure.
+
+2.4. Heure en service
+L’heure en usage en Tunisie est l’heure « A » en hiver et l’heure « B » en été. La date du changement d’horaire n’est pas la même qu’en France, il faut se renseigner avant d’arriver en escale. 
+	
+2.5. Veille radio
+La direction du port veille le chenal 16 conformément  aux instructions nautiques. Dégagement sur chenal 12.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Depuis plusieurs années, aucun bâtiment militaire n’a salué au canon (source : direction du port).
+
+3.2. Pilotage
+Le pilotage est obligatoire pour tout navire de plus de 100 tonneaux. Contact avec le port de Sousse sur VHF chenal 16, dégagement chenal 14..
+La pilotine est un canot de 8 m, à coque noire et superstructures orange. Le pilote embarque à la bouée d'entrée du chenal. Les pilotes parlent français. La qualité du pilotage aléatoire.
+En 2005 les deux pilotes qui ont prêté leur concours lors des manœuvres du Montcalm ont bien dirigé l’action du remorqueur discrets mais efficaces, ils étaient parfaitement à l’écoute des demandes du bâtiment et se sont révélés être de bonne qualité. En 2005 ils étaient 5 à exercer a Sousse.
+
+3.3. Remorquage
+Le port dispose d’un remorqueur de 1200cv à propulsion classique, qui ne fournit pas de remorque.
+L’embarcation de lamanage n’aide pas à la manoeuvre. Leur action est correcte mais assez lente.
+L’embarcation des lamaneurs a été louée pour assurer des travaux de peintures le long de la coque
+En 2005, le remorqueur a été utilisé en pousseur sur l’arrière lors de l’accostage, puis en flèche arrière pour l’appareillage. Son action a toujours été douce, et la remorque n’a pas été larguée sous tension.
+
+3.4. Conditions d'accostage
+Il n'existe aucun coffre dans le port.
+Une jetée abri dite "jetée Nord" ou "Grande jetée" de 670 m de long complète la protection du port contre la mer.
+Le plan d'eau du bassin principal est suffisant pour y permettre la manoeuvre et l'évolution des navires de 170 m de long.
+L'amplitude maximum du marnage est de 0,6 m en fonction du vent et de la pression barométrique.
+Le port de Sousse comporte un bassin principal (24 ha), un bassin de voilier (1 ha) et un petit bassin de pêche. La digue Sud relie l'épi Sud à la terre.
+Le bassin principal comporte :
+- Le  quai  "du commerce" bordant le côté Nord du bassin long de  322  m et sondé à 9 m (3 postes) est bien défendu par des défenses cylindriques de caoutchouc enchaînées sur le tombant du quai.
+- Le quai "des Alfas", ou quai de l'épi Nord, de 170 m de long, sondé à 8 m (1 poste réservé à l'embarquement de l'alfa et de la cellulose) ;
+- Un  môle perpendiculaire à l'extrémité Ouest du quai de commerce  sondé à 8 m côté Est et à 4 m côté Ouest, longueur 130 m, largeur 16 m, délimitant le bassin des voiliers (1 poste d'accostage côté est) (cet emplacement est réservé  plus particulièrement aux bâtiments de la Marine Nationale tunisienne) ; Le quai est protégé par des défenses cylindriques de caoutchouc enchaînées sur le tombant du quai.
+Des bollards sont disposés tous les 15 mètres.
+Le quai est droit jusqu’au fond. Le côté Est constitue le poste n°1.
+- Un poste à quai de 70 m situé à la passe d'entrée côté Sud et réservé aux marchandises dangereuses
+- Un  perré  continu de 560 m de long adossé à l'épi Sud et  la digue Sud, sondé à 8 m devant l'épi Sud et à 4 m seulement devant la digue  Sud (4 postes) ;
+- Un  poste  sur ducs d'Albe par 8 m de fonds réservé en principe  pour les navires chargeant le sel
+- Un poste à quai de 100 m de long à -8 m desservant les terre-pleins sud.
+L'état  de  saleté des eaux et du fond du port  nécessite  une surveillance accrue des circuits eau de mer des installations en fonctionnement, en particulier au poste de manœuvre.
+
+3.5. Amarrage
+Des bittes d’amarrage réparties tous les 25mètres environ, équipent le quai du commerce ainsi que les quais est et ouest du nord de la darse.
+Epi Sud : Les défenses y sont de mauvaise qualité, les ducs d’Albe n’existent plus.
+
+3.6. Equipement des postes d'amarrage
+Pas d’information.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+La  Direction du port de SOUSSE se trouve à proximité du quai  du commerce, vers  la grande jetée (à côté de l'Ecole de la Marine Marchande).  Elle est civile et dépend de l'OPNT (Office des Port Nationaux Tunisiens).
+
+4.2. Circulation du personnel
+L'accès du port ne pose aucune difficulté pour le personnel en civil muni de sa carte d'identité. Cette dernière est indispensable car systématiquement exigée à l'entrée par la police du port qui applique à la lettre le règlement.
+En 1998,  une liste du personnel (grade, nom, prénom) a dû être déposée à l’entrée du port. Pas de problème pour entrer dans l’enceinte du port.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Aucune exigence de la part des autorités.
+
+4.5. Patrouilles - Lieux interdits
+Il n'y a pas en ville de quartier réputé dangereux ou interdit, cependant il est vivement conseillé de ne jamais circuler seul la nuit.
+
+4.6. Consignes locales
+Il  est interdit de photographier les enceintes militaires et  de photographier la ville depuis le phare de CASBAH.
+
+4.7. Incendie
+Téléphoner à la Capitainerie du Port : 27755 ou 24401 (en dehors des heures ouvrables).
+La Capitainerie se charge d'appeler les pompiers municipaux.
+Les moyens de lutte contre l’incendie présents dans le port ne sont pas connus.
+
+4.8. Douane – Police
+Le  bureau de la police des frontières se trouve dans l'enceinte du port au niveau du poste de garde à l'entrée.  : 27285.
+Le bureau de la douane se situe à droite immédiatement à la sortie du port.  : 24191.
+Commissariat de Police : Av. H. BOURGUIBA -  : 25566.
+
+4.9. Autorisations diverses
+Pas d’information.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique
+Aucune représentation française à Sousse.
+Ambassade de France en Tunisie
+2 Place de l’Indépendance - 1000 TUNIS 
+ : (00 216 71) 358 111 (depuis la France).
+Consulat général de France
+1 rue de Hollande - 1025 TUNIS
+1025 TUNIS R.P.
+ : 253.866
+b) Militaire
+Attaché de Défense : COL Michel THIRIET 
+EMAIL : michel.thiriet@diplomatie.gouv.fr
+Attaché de défense adjoint : CC Jean RAMEIL
+TEL: (00 216 71) 105 160 – (00216 97)654 363
+EMAIL : jean.rameil@diplomatie.gouv.fr
+c) Personnalités françaises diverses
+- Paroisse Saint-Félix 4001 - SOUSSE CORNICHE
+- Monsieur SALLEI - Directeur du CNRS.
+- Directeur du Collège Français (Collège Français Rue Sœur Joséphine 4000 SOUSSE).
+- Directeur de l'Ecole Française (Ecole Française Jacques Prévert 5000 MONASTIR).
+
+5.2. Autorités locales
+Gouverneur de SOUSSE
+Boulevard Aboul Kalem Echabbi
+ : 31800
+Garnison de Sousse
+Colonel commandant la place de Sousse -  Route de Kala-Srira
+ : 32730 - 32611
+Président de la Municipalité de Sousse
+Avenue Mohamed V
+ : 36058, 25010, 25211, 26058.
+
+5.3. Visites
+Mai 2005-montcalm
+- Visite du commandant au directeur du port de SOUSSE (M LAMIRI) et au président de ma municipalité ( M.AYACH).
+- Visite du bord par les attachés de défense étrangers.
+- Lors du coquetèle à bord, une dizaine d’anciens combattants tunisiens de la deuxième guerre mondiale étaient présents. 
+
+5.4. Presse et information
+Nombreux  journaux d'informations locales en langue française ("Le Temps" ; "La Presse de Tunisie" ; "Le Renouveau").
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie nationale est le Dinar.
+Les devises peuvent être échangées dans les banques, les grands hôtels et au bureau des Douanes.
+L'importation et l'exportation de Dinars tunisiens sont interdites. D'autre part,  les  bureaux  de change ne sont autorisés à  changer  des  dinars en devises, que jusqu'à concurrence de 30 % de la somme initialement convertie, ceci  avec un plafond de 100 dinars. Il est donc indispensable de conserver les récépissés de change.
+Ces banques s'accordent pour assurer une permanence journalière (planning affiché à la banque de Tunisie, face à la sortie du port). L'été, elles ne sont ouvertes que le matin.
+
+6.2. Postes – Courrier
+Le  bureau de poste est un grand bâtiment qui se situe près du rond-point à gauche de la sortie du port. Il est ouvert toute la journée  du  lundi au vendredi et le samedi matin.
+On  peut  également  se  procurer des timbres  dans  la  quasi-totalité des kiosques vendant des cartes postales.
+Les  dépêches  postales  en provenance de France peuvent  être  retirées au centre de tri de Tunis-Carthage par un fonctionnaire de l'Ambassade à Tunis.
+
+6.3. Téléphone
+Les numéros sont à 8 chiffres. Pour appeler de l’étranger, composer le 00 216 puis les 8 chiffres. Pour appeler la France, faire le 00 33 puis le numéro du correspondant sans le 0.
+Des cabines situées dans les centres de téléphone, permettent d'appeler directement  l'étranger.  Deux de ces centres se trouvent près du  port, l'un derrière le bureau de poste, ouvert jusqu'à 19h, l'autre, 3ème rue à droite en remontant  la rue ALI BELHOUANE à partir du rond-point de la  sortie  du port, ouvert jusqu'à 23h.
+Prix : environ 1 dinar par minute pour la France. Le paiement s’effectue en liquide.
+Quelques grands hôtels comme l'hôtel JUSTINIA sur le front de mer, possèdent une cabine internationale.
+Mai 2005 : Le Montcalm a bénéficié de 5 téléphones portables prêtés par l’ambassade.
+
+6.4. Transports locaux
+ - Le  taxi, très pratique et peu onéreux, est omniprésent.  Les tarifs sont majorés de 50 % la nuit. Veiller à fixer le prix avant de partir.
+ - Les bus sont nombreux et desservent aussi bien Sousse que les villes avoisinantes. Stations à la sortie du port, et le long de la médina.
+ - Les  trains sont confortables et climatisés, ils desservent  l'ensemble des grandes villes et sont très peu onéreux. Les heures d'arrivées  sont moins respectées que les heures de départs.
+ - Locations de véhicules :
+- AVIS : Boulevard de la Corniche.
+- EUROPCAR : Route de la Corniche.
+- HERTZ : Avenue H. Bourguiba.
+Dans l'ensemble les prix sont assez élevés (en moyenne 100 dinars/jour - kilométrage illimité + assurance tous risques) et les véhicules proposés mal entretenus. Vérifier l'état des pneumatiques et les différents niveaux avant de prendre la route.
+Mai 2005-Montcalm : Déplacements officiels du commandant pris en charge par les autorités tunisiennes. Pas de location de voiture pour le service courant (Médina a 5 MN à pied du quai du commerce).
+RAVITAILLEMENT
+
+7.1. Combustible
+Le ravitaillement en gazole se fait par camions citernes de 33m3 de la société nationale de distribution de pétroles (SNDP). Il n’y a pas de problème de raccord. Le débit est d’environ 40m3/h. L’heure de livraison était aléatoire, les camions venant de Tunis.
+Le gazole est de bonne qualité ; un bulletin d’analyse est fourni. Les bâtiments effectuent la prise d’échantillon.
+Mai 2005 – Les ravitaillements a SOUSSE sont déconseillés par DIRCOMIS Paris (lOGCOMB) en raison des coûts prohibitifs affichés.
+
+7.2. Eau
+Branchement en eau douce sur le quai (raccord GUILLEMIN DN45 avec compteur fourni). Pression correcte, une seule coupure à déplorer pendant les 3 jours d’escale.
+ Au poste n°1 il faut environ 200 mètres de manches pour pouvoir se brancher sur la bouche de raccordement. La vanne d’alimentation sur le quai était en mauvaise état. Il est conseillé d’effectuer un remplissage des ballasts une fois par jour pour ne pas garder le circuit sous pression en permanence.
+
+7.3. Electricité
+Branchement possible mais limité à 60A à 380V.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Mai 2005 Montcalm : Schipchandler ABBAS TEL : (216)71 738 198
+Email: monotn@yahoo.fr
+Prix raisonnables, denrées de qualité correcte, bonne r&activité et respect des délais (fournit également les fleurs pour le coquetèle et s’occupe des rechanges navales ou réparation de maériel avec dans ce domaine des prix nettement moins interessants).
+
+7.5. Fournitures diverses
+Magasin duty free à l'aéroport de Monastir.
+Formalités  à remplir : demande d'embarquement signée du CDT à  adresser 48 heures avant embarquement au receveur des douanes à l'aéroport.
+REPARATIONS
+Les capacités de réparations sont réduites.
+Il existe un petit chantier de carénage et de réparation pour embarcation en bois jusqu'à 50 tonnes disposant d'un slip (berceau de 20 m). Les travaux de réparation  aux  machines et aux coques métalliques peuvent être effectués dans des ateliers privés de la place.
+Mai 2005 – Montcalm
+ZERAMDINI SALAH (Deck and engines stores, ravitailleur de navires) rue 	ALI B ABBES cité el Riadh – Sousse.
+TEL ET FAX : (216) 73 305 457
+PTBL            : (216) 98 451 607
+Rebobinage  de deux moteurs électriques (TYPEMN132N440V – 60HZ – 5.5 KW – 10.4A) EN TROIS et réparation d’une durite sur circuit de réfrigération du DRBV 15. Travail de bonne qualité. Très bonne réactivité.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Nette amélioration de l'hygiène générale du pays. Néanmoins, il persiste un risque d'amibiase avec l'eau de ville surtout dans les terres. Préférer l'eau minérale (SAHFIA).
+
+9.2. Règlement de santé
+Les vaccins obligatoires sont les mêmes qu’en France.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Le SAMU ( : 190) fonctionne 24h/24.
+
+9.4. Hôpitaux et formalités d'admission
+Deux hôpitaux à Sousse :
+Le CHU FARHAT HACHED  Av. Farhat Hached  : 03.21.411
+et l’hôpital SALHOUL travaillant en complémentarité distant de 5 km
+Disposent de services de équivalents à un CHU français dont:
+- urgence - réanimation (couplé au SAMU),
+- chirurgie (orthopédique, némologique, cardiaque),
+- médecine (cancérologie, ophtalmo, cardio, gastro-entéro, stomato, gynéco,
+  pédiatrie,dermato),
+- radiologie (échographie, scanner).
+Personnel nombreux et compétent (avec présence de coopérants français). Par contre, important manque de matériel : néanmoins les soins de 1ère urgence sont bien assurés.
+La clinique "Les Oliviers"
+Clinique privée située à 2 km au nord de Sousse. Bonne infrastructure.
+
+9.5. Drogue
+En 1998, de la drogue a été proposée à certains membres de l’équipage.
+DISTRACTIONS
+
+10.1. Sport
+Le complexe touristique PORT EL KANTAOUI, à 10 km au nord de Sousse, permet la pratique de tous les sports nautiques : planche à voile, voile, plongée, jet-ski, parachute ascensionnel.
+Exemple : location de planches à voiles pour 4 dinars l'heure.
+Par ailleurs, possibilité de tennis, golf, équitation et promenades sur dromadaire.
+Le C.N.R.O. (Caisse Nationale de Retraite des Ouvriers du bâtiment) implanté à SKANES à 10 km au sud de SOUSSE propose pour 17 dinars tunisiens, la pension complète, tennis, planche à voile, voile, piscine, cinéma. La prestation est de très bonne qualité.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Visite de la ville
+- le RIBAT : forteresse du VIIIème siècle,
+- le  MUSEE : célèbre pour sa richesse en mosaïques. Vue remarquable sur le port.
+- Les  SOUKS  : spécialisés en cuir, cuivre et tapis. Pour en  connaître le prix véritable, adressez vous à l'office National de l'Artisanat Tunisien. De toutes façons, ne pas hésiter à marchander (jusqu'au 1/4 du prix demandé).
+Excursions à partir de SOUSSE
+- Dougga (une journée) : Les plus importantes ruines romaines de Tunisie
+- Nabeul - Hammamet (une demi-journée) : poterie, artisanat, ville d'Hammamet (cité balnéaire)
+- Kairouan (une demi-journée) : Ville célèbre pour sa mosquée (la plus ancienne d’Afrique) et le tissage de tapis. Pour la vente, éviter les Souks et s’adresser directement à l’office Kairouannais du Tapis pour un meilleurs prix.
+- Kairouan - El Jem (une journée) : célèbre pour son théâtre romain, remarquablement conservé.
+- Gabès – Matmata (une journée) : Oasis et village troglodyte
+- Le Sud (deux jours) : Circuit des oasis
+- Le Sud (trois jours) : Circuit des oasis et Sahara
+- Sousse touristique (demi-journée)
+- Promenade en Mer (demi-journée) : vers Hergla ou vers Monastir
+- Soirée bédouine - soirée à Sidi Bou Ali ou à Bellaoum - spectacle folklorique.
+- Mahdia : joli petit port de pêche.
+
+10.4. Spectacles
+Festival  International  de Sousse du 26 juin au 30 juillet :  théâtre et danse.
+Festival de Baba Aoussou en août : folklore, défilés de char, carnaval.
+
+10.5. Hôtels Restaurants
+Restaurants
+- Le Lido - en face du port : spécialité de poissons et de couscous.
+- Les Arcades : Petit restaurant très typique, menus corrects et simples.
+- Les Remparts : Un restaurant d'une classe supérieure, un peu plus cher.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+église St Félix devant la gare routière tel :73 224 596
+- Culte catholique tous les jours a 18h15 et le dimanche a 09h30.
+- Culte protestant le dimanche à 11h00.
+b) Cimetière français
+Cimetière français rue du Kairouanet.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Mai 2005 – Montcalm
+Les deux manœuvres se sont déroulées par des conditions météorologiques particulièrement clémentes (vent ENE à  l’accostage, puis WNW à l’appareillage inférieur à 10 nds. Mais l’exiguité de la darse et les moyens portuaires disponibles peuvent rendre cette manœuvre délicate pour des bâtiments de la taille des frégates.
+Le pilote affirme que la manœuvre était réalisable pour des bâtiments allant jusqu’à 160 mètres.
+Les fonds sont conformes aux informations données par les cartes d’approche et de détail d’arrivée à Sousse.
+L’accostage au quai du commerce, même en arrondissant vers le nord au franchissement des passes, se fait avec une pointe forte (20 deg)qui oblige de passer rapidement les traversiers pour travailler aux aussières  sans chercher à accoster directement le quai.
+A l’appareillage, le remorqueur a été pris en flèche à l’arrière sur babord. Une pointe a été passée par le chaumard axial sur bâbord et capelée sur la deuxième bitte du quai est de la darse des voiliers. Passée au guindeau elle a eu pour role d’écarter le nez (et donc le bulbe sonar) mais aussi d’empecher l’ étrave de revenir sur le quai en cas de traction trop brutale du remorqueur. La garde avant a été conservée jusqu’à ce que l’arrière du Montcalm ait paré le cargo amarré au quai du commerce poste est.
+Le bâtiment s’est ainsi écarté parallèlement au quai jusqu’à une distance suffisante pour tout larguer. Le remorqueur a conduit l’évitement du bâtiment vers le centre de la darse puis vers la sortie en amenant le cul dans l’ouest, très lentement et très calmement. Le Montcalm a franchi les passes en AV1.
+
+### SOURCE: 9 Port Sousse.pdf
+PORTS
+SOUSSE – SIDI YOUSSEF
+9
+Informations :
+- Tirant d’eau : 09 mètres - Type navire : Navire de 170m
+- Remorqueurs : 1 (1760 CV) - Type d’amarrage : A quai - Latitude / Longitude : 36° 01’ N – 010° 52’ E

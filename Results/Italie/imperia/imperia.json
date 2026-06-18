@@ -1,0 +1,182 @@
+{
+  "port": {
+    "nom": "imperia",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 43.8833,
+    "lon": 8.0333
+  },
+  "quais": [
+    {
+      "nom": "Quai CALATA G.B CUNEO",
+      "axe": "Nord/Sud",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2.5",
+      "bollards": "50 tonnes, espacés de 15 mètres",
+      "defenses": "Défenses Gibraltar, espacées de 15 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Molo Aicardi",
+      "axe": "Nord/Sud",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BELIER",
+      "Avril 2014"
+    ],
+    [
+      "VCSM VESUBIE",
+      "Mai 2009"
+    ],
+    [
+      "TIANEE",
+      "Avril 1998"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-belier-quai-imperia-port.jpeg",
+    "photos/bittes-belier-quai-imperia.jpeg",
+    "photos/quai-belier-port-imperia-personnel.jpeg",
+    "photos/quai-industriel-port-imperia-bollards.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "43.8833, 8.0333",
+    "port_apercu": "Imperia est une ville côtière italienne située dans la baie entre le Cap Berta et la Tour de la Prarola. Elle est protégée par des collines et bénéficie d'un climat clément avec environ 3000 heures de soleil par an. La ville possède deux ports équipés pour recevoir des yachts et offre diverses activités sportives.",
+    "att_carac": "Aucune caractéristique particulière mentionnée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Capitainerie"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Capitainerie"
+      ],
+      [
+        "2182",
+        "2.182 MHz",
+        "Urgence HF"
+      ]
+    ],
+    "ep_salut": "Aucun salut rendu avant l'arrivée à quai.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "3 pilotes se relaient pour assurer le pilotage vers Porto Maurizio.",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Alimentation par le quai avec robinet d'eau douce type plaisance. Débit très faible.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V 50Hz 125A",
+    "rav_elec_obs": "Prise 380 volts disponible sur le quai.",
+    "med_ssp": "Capitainerie (666 333), N° vert : 167 0900 90, Pompiers : 115, Police : 113, Carabiniers : 112",
+    "med_hopitaux": "Hôpital rue Santa Agata (0183 79 41), Médecin de garde : 167 55 44 00 (N° vert), Urgences : 118",
+    "telephones": [
+      [
+        "Capitainerie",
+        "666 333",
+        ""
+      ],
+      [
+        "Urgences",
+        "118",
+        ""
+      ],
+      [
+        "Pompiers",
+        "115",
+        "Caserne à 5 minutes du port de plaisance"
+      ],
+      [
+        "Police",
+        "113",
+        ""
+      ],
+      [
+        "Carabiniers",
+        "112",
+        ""
+      ],
+      [
+        "Médecin de garde",
+        "167 55 44 00",
+        "N° vert"
+      ],
+      [
+        "Ambassade de France à Rome",
+        "06.68.60.11",
+        ""
+      ],
+      [
+        "Vice-consul",
+        "03 47 48 66 300",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port, commandée par le Capitaine de frégate Ruffini.",
+    "cp_circulation": "",
+    "cp_locales": "Les permissionnaires doivent être prudents en cas d'infractions, car la justice italienne engage systématiquement des poursuites.",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.594,
+    "champs_absents": [
+      "att_senin",
+      "ep_remor_oblig",
+      "ep_remor_nb",
+      "ep_remor_obs",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "cp_circulation",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 2.182)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+### SOURCE: environnement (NXPowerLite).ppt
+KHIOS
+PORT DE KHIOS
+       KHIOS,
+    vue du ciel
+
+### SOURCE: QUAI ET AMARRAGE (NXPowerLite).ppt
+Quai nord
+Quai ouest
+Quai Khios
+Quai 3
+Quai 4
+Quai 5
+Quai 6
+Quai 7
+Bollard avant
+Défense
+Bites
+Amarrage
+Barriere EMT
+
+### SOURCE: amers (NXPowerLite).ppt
+Cathédrale
+Eglise nord
+Feu rouge de la jetée
+Feu vert de la jetée
+Feu a secteur
+Minaret
+Phare d’entrée khios

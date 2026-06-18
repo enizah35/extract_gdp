@@ -1,0 +1,333 @@
+{
+  "port": {
+    "nom": "Palma de majorque",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 39.5626,
+    "lon": 2.6489
+  },
+  "quais": [
+    {
+      "nom": "Quai Nord de la base navale de PORTO PI",
+      "axe": "260°",
+      "type": "plein",
+      "longueur": "190",
+      "hauteur": "2",
+      "bollards": "Tous les 25m",
+      "defenses": "Défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Sud de la base navale de PORTO PI",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 10m",
+      "defenses": "Défenses Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Nord de la base navale de PORTO PI « Ribera Norte »",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "1,50",
+      "bollards": "Tous les 20m",
+      "defenses": "Défenses de type Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "1er tronçon de la Digue Del Oeste (primera alineacion)",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Nombreux, espacés d'une quinzaine de mètres",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "3ème tronçon de la Digue Del Oeste",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Numéros 22 et 23",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Nouveau quai roro de la digue Del Oeste",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses à amortisseurs espacées de 25 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Dique Del Oste, secundo alineaçion",
+      "axe": "227°",
+      "type": "plein",
+      "longueur": "430",
+      "hauteur": "",
+      "bollards": "Espacés de 40m",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Ribera – San Carlos",
+      "axe": "356°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "JEAN BART",
+      "Septembre 2011"
+    ],
+    [
+      "CDT BIROT",
+      "Juin 2011"
+    ],
+    [
+      "ORION",
+      "Avril 2011"
+    ],
+    [
+      "ARAGO",
+      "Novembre 2010"
+    ],
+    [
+      "LYRE",
+      "Octobre 2010"
+    ],
+    [
+      "RAPIERE",
+      "Octobre 2009"
+    ],
+    [
+      "PRIMAUGUET",
+      "Mai 2009"
+    ],
+    [
+      "CAPRICORNE",
+      "Avril / Mai 2009"
+    ],
+    [
+      "RAPIERE",
+      "Octobre 2008"
+    ],
+    [
+      "MONTCALM",
+      "Juillet 2008"
+    ],
+    [
+      "VERSEAU",
+      "Avril / Mai 2008"
+    ],
+    [
+      "GREBE",
+      "Avril 2008"
+    ]
+  ],
+  "photos": [
+    "photos/accostage-jetee-nord-palma-majorque.jpeg",
+    "photos/bateaux-conteneurs-quai-palma-majorque.jpeg",
+    "photos/bateaux-et-batiments-port-palma.jpeg",
+    "photos/bateaux-et-vue-port-palma.jpeg",
+    "photos/bateaux-quai-port-palma-majorque.jpeg",
+    "photos/batiment-militaire-quai-d621-palma.jpeg",
+    "photos/batiment-militaire-quai-palma-majorque.jpeg",
+    "photos/batiments-commerciaux-porto-pi-bateaux.jpeg",
+    "photos/batiments-port-et-montagnes-palma.jpeg",
+    "photos/batiments-portaires-palma-vue-mer.jpeg",
+    "photos/bouee-amarre-quai-palma-majorque.jpeg",
+    "photos/carte-nautique-port-palma-majorque-2.jpeg",
+    "photos/carte-nautique-port-palma-majorque.jpeg",
+    "photos/cathedrale-palma-vue-mer.jpeg",
+    "photos/cranes-et-remparts-port-palma.jpeg",
+    "photos/cruiser-quai-port-palma-majorque.jpeg",
+    "photos/defenses-quai-port-palma-majorque.jpeg",
+    "photos/fiche-technique-installations-portuaires-majorque.png",
+    "photos/navire-port-palma-vue-large.jpeg",
+    "photos/panorama-cotier-palma-majorque-2.jpeg",
+    "photos/panorama-cotier-palma-majorque.jpeg",
+    "photos/panorama-cotier-port-palma-majorque-2.jpeg",
+    "photos/panorama-cotier-port-palma-majorque-3.jpeg",
+    "photos/panorama-cotier-port-palma-majorque.jpeg",
+    "photos/panorama-port-palma-majorque-mer.jpeg",
+    "photos/patrouilleur-maritime-eaux-palma-majorque.jpeg",
+    "photos/phare-entree-jetee-port-palma.jpeg",
+    "photos/pictogrammes-services-pont-portuaire.png",
+    "photos/plan-amarrage-dique-ouest-palma.jpeg",
+    "photos/plan-amarrage-muelle-san-carlos.jpeg",
+    "photos/plan-amarrage-port-palma-majorque-2.jpeg",
+    "photos/plan-amarrage-port-palma-majorque.jpeg",
+    "photos/plan-detaille-amarrages-porto-pi.png",
+    "photos/plan-detroit-ports-maritimes-majorque.png",
+    "photos/plan-muelle-transport-banda-san-carlos.png",
+    "photos/plan-navigation-amers-port-palma-majorque.jpeg",
+    "photos/plan-port-amers-palma-majorque.jpeg",
+    "photos/remorqueur-port-palma-majorque.jpeg",
+    "photos/remorqueur-rouge-baie-palma-majorque.jpeg",
+    "photos/remorqueurs-port-languedoc-septembre-2019.jpeg",
+    "photos/schema-amarrage-muelle-ribera-fregate.jpeg",
+    "photos/tour-phare-vieux-port-palma.jpeg",
+    "photos/tugboats-assistance-port-palma-majorque.jpeg",
+    "photos/ville-collinaire-monument-panoramique.jpeg",
+    "photos/vue-aerienne-port-palma-amers.jpeg",
+    "photos/vue-lointaine-port-palma-majorque.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "39.5626, 2.6489",
+    "port_apercu": "Palma de Majorque est située sur l'île de Majorque, la plus grande des îles Baléares. La ville est divisée en deux parties distinctes : la vieille ville, entourée d'avenues, et la ville moderne, s'étendant à l'ouest le long de la baie. Le climat est méditerranéen, avec des étés chauds et des hivers doux.",
+    "att_carac": "La baie de Palma est saine et la navigation ne pose aucun problème. Les enrochements de l'extrémité Nord de la digue de l'Ouest ne débordent pas à plus de 10 mètres sous l'eau. Les amers visibles incluent le phare Cala Figuera, le Monument, la cheminée, la Cathédrale, le Château de Bellver et l'extrémité de la Digue Del Oeste.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Appel pilote"
+      ],
+      [
+        "06",
+        "156.3",
+        "Conversation pilote"
+      ],
+      [
+        "14",
+        "156.7",
+        "Conversation pilote"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16, indicatif \"PALMA PRACTICOS\"",
+    "ep_pilotage_obs": "La présence du pilote pour la première entrée au port est obligatoire. Les pilotes sont disponibles 24/24 heures avec un préavis d'une heure.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont assez anciens et les pilotes ne leur font pas entière confiance. Il est possible de louer des remorqueurs plus récents si nécessaire.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Un poste de ravitaillement en gazole se trouve sur la Digue Del Oeste. Le ravitaillement en gazole par camion citerne est possible.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Les raccords Espagnol / Français utilisés sont des raccords guillemin de diamètre 45. Les pressions de ravitaillement en eau douce sont très variables.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucune alimentation électrique par le quai n'est possible. La location d’un générateur électrique est possible si elle est demandée en amont via la lettre d’escale.",
+    "med_ssp": "En cas d'accident, prévenir le gouverneur militaire (Tél.46.36.54) qui contacte l'hôpital militaire pour envoyer une ambulance. Centre médical d'urgence : Paséo Maritimo 16 - (23.77.55). Ambulances : J. MENDEZ - Tél. 23.83.83.",
+    "med_hopitaux": "Hôpital militaire : Rue San Miguel, Tél. 71.71.07; HOPITAL SON DURETA : Rue Andréa DORIA, 55 - Tél. 971.17.50.00; Hôpital Général : Place MISERICORDIA - Tél. 17.35.01; CASA de SOCORRO : Place Santa EULALIA - Tél. 22.21.79; CENTRO MEDICO : 18 Paséo MARITIMO - Tél. 23.00.23; CLINICA ROTGER : C/ SANTIAGO RUSSINAL, 9 - Tél. 40.41.12; POLICLINICA MIRAMAR : CAMINO VECINAL de la VILETA - Tél. 45.02.12; CLINICA JUANEDA : Tél. 73.16.47; CLINICA ROTGER : Général PIERA, 7 - Tél.71.66.00; CLINICA FEMENIA : C/C. JOSE CELA, 20 - Tél. 45.23.23",
+    "telephones": [
+      [
+        "Attaché de défense",
+        "00.34.91.423.89.70",
+        ""
+      ],
+      [
+        "Attaché naval",
+        "00.34.91.423.89.73",
+        ""
+      ],
+      [
+        "Assistant de l’attaché naval",
+        "00.34.91.423.89.78",
+        ""
+      ],
+      [
+        "Consul honoraire",
+        "00.34.97.173.03.01",
+        ""
+      ],
+      [
+        "Aéroport civil",
+        "+34 971 789000",
+        ""
+      ],
+      [
+        "Aéroport militaire",
+        "+34 971 429142",
+        ""
+      ],
+      [
+        "Pompiers",
+        "112",
+        ""
+      ],
+      [
+        "Pilotes",
+        "+34 971 711937 ou +34 610 717876 ou VHF14",
+        ""
+      ],
+      [
+        "Police municipale",
+        "+34 971 281600 ou 092",
+        ""
+      ],
+      [
+        "Police (Guardia Civil)",
+        "+34 971 713151 ou 091",
+        ""
+      ],
+      [
+        "Balearic Islands Port Authority",
+        "+34 971 715100 ou +34 971 728460",
+        ""
+      ],
+      [
+        "Capitainerie du port",
+        "+34 971 713013",
+        ""
+      ],
+      [
+        "Taxi Service",
+        "+34 971 401414/755440/298200/400004",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port (JEFERIA) dans un immeuble récent du MUELLE VIEJO (971 713 013). Commandant militaire de la Marine à MAJORQUE : Tél. 71.13.71. Commandant général des BALEARES : PALAN REIAL, 20 - 07001 PALMA.",
+    "cp_circulation": "Aucune restriction imposée par les autorités espagnoles.",
+    "cp_locales": "Les zones déconseillées sont le « barrio chino » (SINDICATO, PLAZA SAN ANTONIO) et les petites rues donnant sur le Paseo del Borne. La nuit, Plaza Gomila et les alentours de la cathédrale sont également déconseillés.",
+    "cp_incendie": "Pompier Dep. 085",
+    "cp_douane": "La douane se trouve dans le même immeuble que la capitainerie (MUELLOVIEJO). Commissaire du port : 28.85.64. Police : Tél. : 091 - 092 ou 28.04.00.",
+    "cp_autorisations": "Les plongées sous coque quotidiennes, dont la demande doit figurer dans la lettre d’escale, sont généralement accordées sans aucune difficulté. Utilisation d'un hélicoptère (octobre 1990) : clearance diplomatique déposée par l'attaché naval 48 heures avant le vol.",
+    "cultes_lieux": "Cathédrale : messe à 09h00 et 10h30 les dimanches et jours fériés. Messe en français : Eglise Las Teresianas (12, La Rambla) : samedi 18H00. Eglise Santa Ponsa : dimanche 11H00.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "cultes_cimetiere",
+      "quais[3].type",
+      "quais[4].type",
+      "quais[5].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.3)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      }
+    ]
+  }
+}

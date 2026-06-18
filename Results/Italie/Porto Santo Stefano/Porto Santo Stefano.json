@@ -1,0 +1,276 @@
+{
+  "port": {
+    "nom": "Porto Santo Stefano",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 42.4389,
+    "lon": 11.1278
+  },
+  "quais": [
+    {
+      "nom": "Molo Garibaldi",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Scalo Colombo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Via Maré",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontillé del Vallé",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Darsena",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Toscana",
+      "axe": "",
+      "type": "plein",
+      "longueur": "120",
+      "hauteur": "",
+      "bollards": "1 toutes les 24 mètres",
+      "defenses": "Défenses Gibraltar montées sur armature métallique, espacées de 12 mètres",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "GREBE",
+      "Octobre 2005"
+    ],
+    [
+      "SABRE.",
+      "Novembre 2003"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-pilotage-porto-santo-stefano.jpeg",
+    "photos/batiments-cote-port-bateaux-amarrage.jpeg",
+    "photos/panorama-port-montagnes-nuages.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "42.4389, 11.1278",
+    "port_apercu": "Porto Santo Stefano est situé sur la presqu'île de Monte Argentario en Italie. C'est un port civil orienté vers la pêche et le tourisme, avec deux ports de plaisance. La ville est connue pour son climat doux et ses paysages attractifs, attirant de nombreux touristes.",
+    "att_carac": "Le port est divisé en trois zones : port de pêche à l'ouest, port de plaisance au sud-ouest et port de commerce à l'est. Le vent dominant est le vent du Nord, tandis que le vent du Sud peut sauter rapidement au Nord-Est, provoquant une mer hachée dans le port.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Contact capitainerie"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Le port dispose d'un seul pilote pouvant dialoguer en français. La pilotine est une embarcation type plaisance à bandes horizontales bleues.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Le port ne dispose pas de remorqueurs mais peut en faire venir un de Civitavecchia ou de Livourne si les dispositions sont prises suffisamment à l'avance.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Essence, Gasoil",
+    "rav_comb_obs": "Présence de 3 camions citernes.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Disponible sur le quai.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Disponible sur le quai.",
+    "med_ssp": "N° d’urgence : 118",
+    "med_hopitaux": "Centre de soins (Poliambulatorio), Lungomare dei Navigatori, tél : 818 585",
+    "telephones": [
+      [
+        "Capitainerie",
+        "812 529",
+        ""
+      ],
+      [
+        "Pompiers",
+        "115",
+        ""
+      ],
+      [
+        "Douanes",
+        "812 797",
+        "Via Barellai, 46"
+      ],
+      [
+        "Police municipale",
+        "812 520",
+        "Lungomare dei Navigatori, 18"
+      ],
+      [
+        "Carabiniers",
+        "812 526",
+        "Via Barellai"
+      ],
+      [
+        "Guardia di Finanzia",
+        "812 542",
+        "Via della Vittoria"
+      ],
+      [
+        "Urgence Carabinier",
+        "112",
+        ""
+      ],
+      [
+        "Police",
+        "113",
+        ""
+      ],
+      [
+        "Billetterie TOREMAR",
+        "818 506",
+        ""
+      ],
+      [
+        "Billetterie MAREGIGLIO",
+        "812 920",
+        ""
+      ],
+      [
+        "Poste",
+        "812 584",
+        "Lungomare dei Navigatori"
+      ],
+      [
+        "Syndicat d’initiative",
+        "814 208",
+        "Lungomare dei Navigatori, 1er étage"
+      ],
+      [
+        "Location de véhicules",
+        "0337 / 704 361",
+        "Piazzale CANDI"
+      ],
+      [
+        "Hôtel Week-End",
+        "0564 / 812 580",
+        "Via Martini d’Ungheria, 3"
+      ],
+      [
+        "Hôtel La Lucciola",
+        "812 976",
+        "Via Panoramica"
+      ],
+      [
+        "Hôtel Alfiero",
+        "814 067",
+        "Via Cunibati, 12"
+      ],
+      [
+        "Hôtel La Caletta",
+        "812 939",
+        "Via G. Civinini, 10"
+      ],
+      [
+        "Chambres d’hôtes Don I. BRUNI",
+        "812 939",
+        ""
+      ],
+      [
+        "Docteur FANELLI",
+        "814 734, 813 713",
+        ""
+      ],
+      [
+        "Docteur BIRARDI",
+        "812 966",
+        ""
+      ],
+      [
+        "Docteur PISANI",
+        "813 215",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du Port, Tenente di Vascello RATTO VAQUER",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "Lances à incendie prédisposées sur tous les quais. Téléphone des pompiers : 115.",
+    "cp_douane": "Douanes : Via Barellai, 46 ; tél : 812 797. Police municipale, Lungomare dei Navigatori, 18 ; tél : 812 520. Carabiniers, Via Barellai ; tél : 812 526. Guardia di Finanzia, Via della Vittoria ; tél : 812 542.",
+    "cp_autorisations": "La capitainerie était contactée, sur VHF Marine, par le SABRE avant chaque plongée.",
+    "cultes_lieux": "Eglise Santo Stefano, Piazza Anselmi. Eglise type « Le Corbusier », Via Baschieri Salvatori, 55.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.812,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_elec_spec",
+      "cp_circulation",
+      "cp_locales",
+      "cultes_cimetiere",
+      "quais[4].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      }
+    ]
+  }
+}

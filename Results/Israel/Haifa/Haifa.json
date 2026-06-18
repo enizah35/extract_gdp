@@ -1,0 +1,372 @@
+{
+  "port": {
+    "nom": "HAIFA",
+    "pays": "Israel",
+    "zone": "MEDOR",
+    "lat": 32.8219,
+    "lon": 34.9983
+  },
+  "quais": [
+    {
+      "nom": "Main Passenger n°2",
+      "axe": "140°/320°",
+      "type": "plein",
+      "longueur": "756",
+      "hauteur": "1,60",
+      "bollards": "35 bollards espacés de 15m",
+      "defenses": "Défenses cylindriques en caoutchouc fixes tous les 3m",
+      "coupee": ""
+    },
+    {
+      "nom": "Cargo Jetty",
+      "axe": "293° / 113°",
+      "type": "plein",
+      "longueur": "290",
+      "hauteur": "2,30",
+      "bollards": "Bollards tous les 10 mètres",
+      "defenses": "Défenses de caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Western Passenger",
+      "axe": "293°",
+      "type": "plein",
+      "longueur": "850",
+      "hauteur": "",
+      "bollards": "Bollards tous les 16 mètres",
+      "defenses": "Défenses fixes tampon peu espacées",
+      "coupee": ""
+    },
+    {
+      "nom": "Carmel",
+      "axe": "290° / 110°",
+      "type": "plein",
+      "longueur": "250",
+      "hauteur": "",
+      "bollards": "Bollards tous les 20 mètres",
+      "defenses": "Défenses cylindriques fixes, non espacées",
+      "coupee": ""
+    },
+    {
+      "nom": "West Container Terminal",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Base des plongeurs",
+      "axe": "290° / 110°",
+      "type": "plein",
+      "longueur": "100",
+      "hauteur": "",
+      "bollards": "Bollards tous les 20 mètres",
+      "defenses": "Défenses cylindriques fixes, non espacées",
+      "coupee": ""
+    },
+    {
+      "nom": "Eastern n°1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LANGUEDOC",
+      "Mars 2023"
+    ],
+    [
+      "LANGUEDOC",
+      "Août 2022"
+    ],
+    [
+      "LA FAYETTE",
+      "Octobre 2019"
+    ],
+    [
+      "DUPUY DE LOME",
+      "Juin 2019"
+    ],
+    [
+      "LANGUEDOC",
+      "Février 2019"
+    ],
+    [
+      "AUVERGNE",
+      "Octobre 2018"
+    ],
+    [
+      "LANGUEDOC",
+      "Juin 2018"
+    ],
+    [
+      "AMETHYSTE ROUGE",
+      "Mai 2018"
+    ],
+    [
+      "GUEPRATTE",
+      "Septembre 2017"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2017"
+    ],
+    [
+      "MONTCALM",
+      "Janvier 2017"
+    ],
+    [
+      "JEAN BART",
+      "Avril 2016"
+    ],
+    [
+      "SURCOUF",
+      "Février 2016"
+    ],
+    [
+      "COURBET",
+      "Janvier 2016"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-numerote-port-haifa.jpeg",
+    "photos/amers-et-points-cotiers-haifa.jpeg",
+    "photos/amers-poste-deux-passagers-haifa.jpeg",
+    "photos/amers-quai-main-passager-languedoc.jpeg",
+    "photos/bateau-amarre-quai-port-haifa.jpeg",
+    "photos/bateau-militaire-quai-port-haifa.jpeg",
+    "photos/bateau-pilotage-entree-port-haifa-2.jpeg",
+    "photos/bateau-pilotage-entree-port-haifa.jpeg",
+    "photos/bateau-pilotage-port-haifa-personnel.jpeg",
+    "photos/bateau-pilote-vert-entree-port-haifa.jpeg",
+    "photos/bateau-police-israelien-haifa.jpeg",
+    "photos/bateaux-militaires-patrouille-port-haifa.jpeg",
+    "photos/batiment-militaire-quai-haifa-auvergne.jpeg",
+    "photos/batiment-militaire-quai-port-haifa.jpeg",
+    "photos/batiment-militaire-vieux-port-haifa.jpeg",
+    "photos/batiment-projection-quai-haifa-l9015.jpeg",
+    "photos/batiments-historiques-mont-carmel-haifa.jpeg",
+    "photos/boitiers-otan-passerelles-cables-port.jpeg",
+    "photos/bollards-amarrage-quai-haifa-navires.jpeg",
+    "photos/bollards-fenders-amarrage-haifa.jpeg",
+    "photos/carte-approche-aerienne-alr-haifa.jpeg",
+    "photos/carte-maritime-amers-approche-haifa.jpeg",
+    "photos/carte-navigation-amers-entree-port-haifa.jpeg",
+    "photos/carte-routiere-region-haifa.gif",
+    "photos/conteneurs-portuaires-haifa-zone-quai.jpeg",
+    "photos/detail-infrastructure-portuaire-haifa.png",
+    "photos/fenders-protection-quai-haifa.jpeg",
+    "photos/gros-navire-accoste-port-haifa.jpeg",
+    "photos/groupes-electrogenes-gazole-port-haifa.jpeg",
+    "photos/installations-portuaires-haifa-vue-large.jpeg",
+    "photos/manuvres-accostage-poste-languedoc-haifa.jpeg",
+    "photos/navire-amarre-quai-port-haifa.jpeg",
+    "photos/navire-militaire-amarre-quai-haifa.jpeg",
+    "photos/navire-militaire-quai-port-haifa.jpeg",
+    "photos/navires-amarres-port-haifa-grimaldi.jpeg",
+    "photos/panorama-port-haifa-amers-reperes-maritimes.jpeg",
+    "photos/patrouille-maritime-inflatable-haifa-port.jpeg",
+    "photos/patrouille-maritime-port-haifa.jpeg",
+    "photos/patrouille-maritime-securite-port-haifa.jpeg",
+    "photos/paysage-industriel-port-haifa.jpeg",
+    "photos/paysage-port-haifa-cranes-montagnes.jpeg",
+    "photos/plan-amarrage-alsace-vraquier-roro.jpeg",
+    "photos/plan-amarrage-amers-port-haifa.jpeg",
+    "photos/plan-amarrage-defenses-kairouan-haifa.jpeg",
+    "photos/plan-amarrage-port-haifa-amers-097.jpeg",
+    "photos/plan-amarrage-prevu-navire-haifa.jpeg",
+    "photos/plan-amarrage-quai-carmel-ha8.jpeg",
+    "photos/plan-amarrage-quai-haifa.jpeg",
+    "photos/plan-approche-port-haifa-amers-balises.png",
+    "photos/plan-giration-entree-port-haifa.png",
+    "photos/plan-hydro-port-haifa-amers-chenal.png",
+    "photos/plan-navigation-amers-port-haifa.jpeg",
+    "photos/plan-navigation-chenal-port-haifa.jpeg",
+    "photos/plan-navigation-port-haifa-amers.jpeg",
+    "photos/poulie-levage-cables-diesel-port-haifa.jpeg",
+    "photos/quai-accostage-navire-haifa-fenders.jpeg",
+    "photos/quai-cargo-jetty-haifa-2013-acces.jpeg",
+    "photos/quai-carmel-services-navette-portuaire.jpeg",
+    "photos/quai-western-passager-haifa-details-acces.jpeg",
+    "photos/raccordement-hydraulique-francaise-israelienne-haifa.jpeg",
+    "photos/raccords-comptage-carburant-port-haifa.jpeg",
+    "photos/remorqueur-approchant-quai-haifa.jpeg",
+    "photos/remorqueur-assistance-port-haifa.jpeg",
+    "photos/remorqueur-devant-containers-haifa.jpeg",
+    "photos/remorqueur-port-haifa-journee-brumeuse.jpeg",
+    "photos/remorqueurs-port-haifa-poussage-tirage.jpeg",
+    "photos/remorqueurs-port-haifa-vue-jour.jpeg",
+    "photos/remorqueurs-portuaires-haifa-assistance.jpeg",
+    "photos/schema-acces-quais-port-haifa.jpeg",
+    "photos/schema-amarrage-tuyaux-port-haifa.png",
+    "photos/sousmarin-quai-port-haifa.jpeg",
+    "photos/structure-fixee-remorque-port-haifa.jpeg",
+    "photos/submarin-quai-port-haifa.jpeg",
+    "photos/transfert-carburant-quai-port-haifa.jpeg",
+    "photos/vue-aerienne-conteneurs-haifa-eastern-1.jpeg",
+    "photos/vue-aerienne-et-carte-amarrage-port-haifa.jpeg",
+    "photos/vue-aerienne-port-haifa-containers-2.jpeg",
+    "photos/vue-aerienne-port-haifa-containers.jpeg",
+    "photos/vue-aerienne-port-haifa-conteneurs.jpeg",
+    "photos/vue-panoramique-quai-conteneurs-haifa.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "32.8219, 34.9983",
+    "port_apercu": "Haïfa est situé en Israël, à environ 160 km de Jérusalem et 100 km de Tel-Aviv. C'est le principal port du pays, avec un trafic marchand varié et international. La ville est entourée de reliefs comme le Mont Carmel et est proche de la frontière libraise, ce qui influence son climat méditerranéen et son contexte géopolitique.",
+    "att_carac": "L'approche du port nécessite de suivre une route recommandée à partir du point 33°02N - 034°00E. La navigation radar est facilitée par la découpe caractéristique de la côte, avec des amers comme le phare du cap Carmel et les cheminées du port de Kishon. La brume matinale peut retarder le repérage optique des amers.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact initial et urgences"
+      ],
+      [
+        "14",
+        "156.7",
+        "Pilotage"
+      ],
+      [
+        "12",
+        "156.6",
+        "Travail avec les remorqueurs"
+      ],
+      [
+        "74",
+        "156.725",
+        "Marine israélienne"
+      ],
+      [
+        "8291",
+        "8.291",
+        "Liaison avec l'ambassade (F1B simplex)"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16 puis dégagement sur canal 12 ou 14",
+    "ep_pilotage_obs": "Le pilote embarque entre 0,5 et 1,5 nautiques au nord du musoir du brise-lames. Les pilotes sont généralement ponctuels et professionnels, mais des retards peuvent survenir.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2 remorqueurs de 3500cv disponibles",
+    "ep_remor_obs": "Les remorqueurs sont de type Voith-Schneider et manœuvrent bien. Ils peuvent être pris en fléchard ou en pousseur/tireur.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76, GO",
+    "rav_comb_obs": "Le ravitaillement en combustible peut se faire par barge ou par camion. Les sociétés comme Island Petroleum ou United Petroleum Export Co. Ltd. sont réputées pour leur ponctualité et la qualité de leur carburant.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est disponible sur les quais et est potable. Un compteur est branché sur la bouche pour mesurer la consommation.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Il n'y a pas d'électricité sur les quais, mais des groupes électrogènes peuvent être fournis sur demande.",
+    "med_ssp": "Service comparable au '15' français, organisé par l'Etoile Rouge MAGEN DAVID ADOM. Numéro d'urgence : 101.",
+    "med_hopitaux": "{'nom': 'Hôpital RAMBAM', 'coordonnées': '32°48.98’N – 035°00.17’E', 'téléphone': '04 854 3111', 'remarque': \"Grand hôpital de la région nord, dispose d'un service d'urgence et de tous les services nécessaires, dont un caisson hyperbare.\"}; {'nom': 'BNEI ZION Hospital', 'coordonnées': '', 'téléphone': '05 24 70 32 55', 'remarque': 'Hôpital moderne disposant de l’ensemble des spécialités chirurgicales et de médecine, ainsi que d’un plateau technique et d’imagerie complet.'}",
+    "telephones": [
+      [
+        "Direction du port",
+        "04/51.83.75",
+        ""
+      ],
+      [
+        "Officier responsable de la sécurité du port",
+        "04 851 8551",
+        ""
+      ],
+      [
+        "Centre d’opération et sécurité du port",
+        "04 851 8442",
+        ""
+      ],
+      [
+        "Département de police du port",
+        "04 868 625/6",
+        ""
+      ],
+      [
+        "Ambulance",
+        "101",
+        ""
+      ],
+      [
+        "Pompiers",
+        "102",
+        ""
+      ],
+      [
+        "Police",
+        "100",
+        ""
+      ],
+      [
+        "Haïfa Port Emergency",
+        "+972 4 851 82 30",
+        "Parlent anglais"
+      ],
+      [
+        "Renseignements",
+        "144",
+        ""
+      ],
+      [
+        "Aide médicale (anglais)",
+        "177 022 9110",
+        ""
+      ],
+      [
+        "SOS Médecin (anglais, 24/24)",
+        "800 225005",
+        ""
+      ]
+    ],
+    "cp_autorites": "Les autorités du port peuvent être contactées via l'agent maritime ou directement sur VHF canal 16.",
+    "cp_circulation": "Les installations militaires sont formellement interdites. Un contrôle rigoureux est effectué aux différents accès du port par du personnel en armes.",
+    "cp_locales": "Interdiction de fumer sur certains quais, en particulier le quai des cargos. Pas d’interdiction de fumer sur le quai Carmel.",
+    "cp_incendie": "Certains quais bénéficient d'infrastructures fixes de lutte contre les incendies. Numéro d'urgence : 102.",
+    "cp_douane": "Les portes d'accès au port sont gardées par des militaires ou des civils armés. Une pièce d'identité militaire est nécessaire pour pénétrer ou sortir du port.",
+    "cp_autorisations": "Les plongées et les mises à l'eau des embarcations doivent être coordonnées avec la marine israélienne et l'autorité civile du port.",
+    "cultes_lieux": "{'nom': 'Stella Maris', 'adresse': 'Mont Carmel', 'remarque': 'Messes en anglais et italien.'}; {'nom': 'St Joseph Parish church', 'adresse': '', 'remarque': 'Messes en arabe.'}",
+    "cultes_cimetiere": "Petit cimetière regroupant les corps du Général Caffarelli et de quelques uns de ses soldats tombés au cours de la campagne napoléonienne d'Egypte, situé à l'entrée de Saint Jean d'Acre."
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_elec_spec"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.725)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 8.291)"
+      }
+    ]
+  }
+}

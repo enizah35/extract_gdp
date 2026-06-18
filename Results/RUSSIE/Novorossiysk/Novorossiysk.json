@@ -1,0 +1,161 @@
+{
+  "port": {
+    "nom": "Novorossiysk",
+    "pays": "Russie",
+    "zone": "MERNOIRE",
+    "lat": 44.7244,
+    "lon": 37.7678
+  },
+  "quais": [
+    {
+      "nom": "Poste 34",
+      "axe": "242/062",
+      "type": "plein",
+      "longueur": "200",
+      "hauteur": "2 m au-dessus de l'eau",
+      "bollards": "Espacés de 28 m environ",
+      "defenses": "Gros pneus maintenus par des chaînes",
+      "coupee": "Pass bâbord pour la cérémonie de bienvenue puis plage AR"
+    },
+    {
+      "nom": "Passenger terminal",
+      "axe": "",
+      "type": "",
+      "longueur": "425",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "JEAN BART",
+      "Avril 2013"
+    ],
+    [
+      "MONTCALM",
+      "Juillet 2009"
+    ],
+    [
+      "CDT BOUAN",
+      "Avril 2007"
+    ],
+    [
+      "CDT DUCUING",
+      "Octobre 2005"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-navires-port-militaire-novorossiysk.jpeg",
+    "photos/amers-alignement-entree-port-novorossiysk.jpeg",
+    "photos/batiment-militaire-francais-a-quai.jpeg",
+    "photos/carte-maritime-amers-novorossiysk-vent-fond.jpeg",
+    "photos/carte-maritime-amers-port-novorossiysk.jpeg",
+    "photos/carte-maritime-port-novorossiysk-chenal-acces.jpeg",
+    "photos/carte-maritime-vent-port-reyd.jpeg",
+    "photos/ceremonie-port-navire-novorossiysk-maritime.jpeg",
+    "photos/marins-francais-port-novorossiysk-operation.jpeg",
+    "photos/marins-sur-bateau-port-novorossiysk.jpeg",
+    "photos/panorama-montagne-observatoires-novorossiysk.jpeg",
+    "photos/phare-colline-novorossiysk-vue-large.jpeg",
+    "photos/plan-amarrage-poste-34-novorossiysk.jpeg",
+    "photos/remorqueur-novorossiysk-en-mer.jpeg",
+    "photos/remorqueur-port-novorossiysk-mer.jpeg",
+    "photos/remorqueurs-port-novorossiysk-vue-large.jpeg",
+    "photos/usine-cheminee-port-novorossiysk-vue.jpeg",
+    "photos/vue-aerienne-port-novorossiysk-detail-quai.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "44.7244, 37.7678",
+    "port_apercu": "Novorossiysk est situé sur la côte est de la mer Noire, en Russie. C'est le principal port russe de cette mer, bénéficiant d'une baie profonde et bien abritée. La ville, fondée en 1838, compte environ 20 000 habitants et est un centre économique majeur pour le commerce du pétrole, du bois et des céréales. Le climat est subtropical, avec des hivers doux et des étés chauds et humides.",
+    "att_carac": "Le port de Novorossiysk est caractérisé par une bonne image radar et plusieurs amers visibles, dont sept radômes blancs et un phare octogonal blanc. Un vent violent local, le 'Bora', peut être dangereux pour les navires. La côte donne une bonne image radar à environ 30 nautiques.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "156.6 MHz",
+        "Capitainerie"
+      ]
+    ],
+    "ep_salut": "Aucun salut",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 puis canal 9",
+    "ep_pilotage_obs": "Le pilote embarque dans le 240°/phare de Doobskiy/6 Nq. La pilotine a une coque orange et des superstructures blanches.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Le port dispose de nombreux remorqueurs civils de 600 à 5000 chevaux. Certains à propulsion 'tuyère', d'autres 'Voith'.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Tous types",
+    "rav_comb_obs": "Les combustibles fournis présentent en général une très forte teneur en eau.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Le ravitaillement en eau est effectué par camion d'une contenance de 10 m3. Deux rotations de camion par jour (20 m3/jour) durant toute l'escale.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de courant sur le quai. La tension n'est pas adaptée en Russie (220V-380V, 50Hz).",
+    "med_ssp": "Urgences : tel 03",
+    "med_hopitaux": "La ville possède 3 hôpitaux militaires et une polyclinique des marins (civils).",
+    "telephones": [
+      [
+        "Urgences",
+        "03",
+        ""
+      ],
+      [
+        "Officier de liaison",
+        "007 903 454 01 90",
+        ""
+      ],
+      [
+        "Officier de liaison",
+        "007 918 398 00 61",
+        ""
+      ],
+      [
+        "Attaché naval",
+        "007 905 582 44 78",
+        ""
+      ],
+      [
+        "Assistant attaché naval",
+        "007 910 459 2735",
+        ""
+      ],
+      [
+        "Ambassade de France",
+        "00 7 095 937 15 00",
+        ""
+      ],
+      [
+        "Shipchandler",
+        "VHF 72",
+        "Société POMME/AVERS"
+      ]
+    ],
+    "cp_autorites": "CV Serguey Pintchouk (commandant de la base navale), LV Denis Gunkov (officier de liaison), Capitaine Mourat Latinov (officier de liaison).",
+    "cp_circulation": "Aucune zone de la ville n'est interdite. Il est recommandé de circuler en groupe la nuit.",
+    "cp_locales": "Tenue civile de 08h00 à 18h00 et tenue 22 de 18h00 à 08h00. Pas de lieux interdits mais des recommandations pour éviter les lieux sombres la nuit.",
+    "cp_incendie": "Numéro de téléphone pour les pompiers : 01.",
+    "cp_douane": "Pas de formalités douanières à l'arrivée ni au départ. Une photocopie de la carte d'identité militaire est suffisante pour sortir.",
+    "cp_autorisations": "Plongées sous coque interdites par les autorités portuaires.",
+    "cultes_lieux": "Cathédrale orthodoxe, avenue Zngepbsa.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "cultes_cimetiere",
+      "quais[1].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

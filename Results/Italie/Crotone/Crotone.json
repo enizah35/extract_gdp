@@ -1,0 +1,156 @@
+{
+  "port": {
+    "nom": "Crotone",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 39.0833,
+    "lon": 17.1333
+  },
+  "quais": [
+    {
+      "nom": "Poste N° 14",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "1.5",
+      "bollards": "Espacés tous les 20m",
+      "defenses": "Grosses défenses en caoutchouc",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "RHIN",
+      "Septembre 1974"
+    ]
+  ],
+  "photos": [
+    "photos/amers-jetee-nord-port-crotone.jpeg",
+    "photos/bateau-pilotage-port-crotone-mer.jpeg",
+    "photos/bouee-rouillee-quai-port-crotone.jpeg",
+    "photos/fregate-francaise-quai-crotone-f796.jpeg",
+    "photos/installations-portuaires-crotone-jetee-arriere.jpeg",
+    "photos/navire-militaire-quai-crotone-ville.jpeg",
+    "photos/passager-bus-gare-crotone-ville.jpeg",
+    "photos/paysage-industriel-port-crotone-eoliennes.jpeg",
+    "photos/plan-accostage-appareillage-port-crotone.jpeg",
+    "photos/plan-amarrage-ancrages-banchines-port-crotone.jpeg",
+    "photos/quais-pecheurs-port-crotone-cote-mer.jpeg",
+    "photos/remorqueur-port-crotone-mer.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "39.0833, 17.1333",
+    "port_apercu": "Crotone est une ville de 60 000 habitants située en Calabre, à l'entrée du golfe de Tarente. Elle dispose d'un port commercial bien équipé et d'un complexe métallurgique et chimique au nord-est. La ville possède également des établissements balnéaires le long d'une plage s'étendant jusqu'au Cap Colonne.",
+    "att_carac": "Approche sans difficulté de jour avec des fonds sains. Les amers remarquables incluent le vieux sémaphore, des silos à grains, une cheminée rouge et blanche, des feux d'entrée, un phare et un observatoire.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Capitainerie"
+      ],
+      [
+        "14",
+        "156.7 MHz",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "Aucun salut.",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF canal 16",
+    "ep_pilotage_obs": "Le pilote est compétent et dispose d'une carte des sondes du port. Présence de hauts fonds dans l'espace de manœuvre.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Remorqueur civil à propulsion classique avec propulseurs avant et arrière.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Difficile d'obtenir de l'eau en abondance. Ravitaillement par un seul camion citerne de 5 tonnes.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital civil ultra-moderne, via Cutzo, téléphone : 25901",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "21581",
+        ""
+      ],
+      [
+        "Carabinieri",
+        "21769",
+        ""
+      ],
+      [
+        "Hôtel Costa Tiziana",
+        "25601",
+        ""
+      ],
+      [
+        "Hôtel Casa Rossa",
+        "25601",
+        ""
+      ],
+      [
+        "Bella Romzagna",
+        "21943",
+        ""
+      ],
+      [
+        "Costa Tiziana",
+        "25601",
+        ""
+      ],
+      [
+        "Trattoria Pizzeria",
+        "22591",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le commandant du port assure les fonctions d'officier de liaison. La capitainerie du port est située dans un bâtiment en briques rouges au bout du quai Beuchina di Riva.",
+    "cp_circulation": "Libre",
+    "cp_locales": "Les permissionnaires doivent être prudents face aux risques d'infractions (ivresse, tapage) constatées par les forces de l'ordre italiennes.",
+    "cp_incendie": "",
+    "cp_douane": "Le bureau des douanes est situé à l'angle sud-est du port neuf. La police du port est assurée par la capitainerie.",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "cp_incendie",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "quais[0].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Poste N° 14: 1.5)"
+      }
+    ]
+  }
+}

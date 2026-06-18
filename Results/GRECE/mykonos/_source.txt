@@ -1,0 +1,395 @@
+### SOURCE: Mykonos.doc
+
+Guide particulier du port de Mykonos
+(Grèce)
+
+Edition : 1994   
+                                               
+Dernière correction :                                      
+Septembre 1997
+
+Derniers bâtiments ayant fait escale dans ce port :
+CDT BIROT:                                                     Septembre 1997
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERA
+
+Généralités historiques et géographiques
+Granitique et aride, exiguë, faiblement peuplée, Mykonos est pourtant devenue l’île vedette des Cyclades et son nom seul personnifie tout le charme des îles grecques. La proximité de Délos, perle archéologique de l’Egée, l’éclat immaculé de ses demeures, si souvent blanchies à la chaux qu’elles ont acquis une étonnante douceur de contours, le labyrinthe de ses ruelles impeccables, la silhouette trapue de ses moulins à vent qui se découpe dans un ciel d’azur, les dômes bigarrés de la multitude de ses chapelles, édifiées par les marins de l’île avec les produits de leur pêche ou de leurs pirateries, afin d’obtenir protection contre les périls de la mer, la présence singulière de magnifiques pélicans, mascottes paresseuses qui embarrassent parfois le touriste au détour d’une étroite ruelle, font de Mykonos l’île peut être la plus typique des Cyclades ; certainement  la plus commerciale, la plue vue en tout cas.
+La vie y est chère, la place y est comptée, et pourtant, chaque année, la belle saison voit affluer des touristes de tous les horizons, qui peuplent le plages le jour et envahissent les ruelles et les terrasses des cafés du port la nuit.
+En effet, avec ses 75 km2 pour 3500 habitants, son port pratiquement réservé aux ferries, à six heures de navigation du Pirée, son aéroport international, à 4h15 de Paris en vol direct ou 1 h d’Athènes, l’île est entièrement tournée vers le tourisme dont c’est l’unique activité. 
+Une base de l’armée de l’air est néanmoins implantée à 4km à l’Est de Ano Méra. Un capitaine de corvette commande la cinquantaine de basiers qui ont pour mission exclusive de surveiller l’espace aérien.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques volume D5.
+Livre des feux volume DE.
+Cartes d’atterrissage 7263, 5568. 
+- françaises n° 7263, 5568 (atterrissage) et 1547 (détail)
+- britannique n° GB 1833 (détail)
+
+2.2. Caractéristiques particulières
+- Eaux territoriales
+Les eaux territoriales grecques sont de 6 Nq.
+- Navigation
+Entre les îles, les fonds sont sains et la navigation se fait toujours en vue de terre. Néanmoins, en juin 1994, un feu sur quatre environ était éteint. De plus, on croise un important trafic de ferries et de caïques qui font la liaison entre les îles. 
+A MYKONOS, les chutes de terre franches, les moulins à vent du Sud de la baie ainsi que le nombreuses chapelles, de jour, le phare du cap d’Arménistis et les feux d’entrée du port, de nuit, offrent un large choix  d’amers, radars ou optiques. 
+- Météo
+Durant l’été, le vent souffle le plus souvent du Nord au Nord Est pour une force comprise entre 4  et 6 Beaufort. En juin 1994, le GEORGES LEYGUES a rencontré un vent moyen du 355 pour 20 nds.
+En septembre 1997, le COMMANDANT BIROT a rencontré un vent moyen du Nord de 25 nœuds établis avec des rafales à 40 nœuds.
+
+2.3. Mouillages extérieurs
+La baie Nord de MYKONOS (Ormos Tourlos) est très fréquentée par les paquebots qui arrivent habituellement au milieu de l’après-midi et partent dans la soirée. Il est donc recommandé d’arriver avant midi pour avoir le choix du point de mouillage. 
+- Mouillages pratiqués 
+En juin 1994, le GEORGES LEYGUES a mouillé dans le 315 du feu rouge de la jetée Nord du port pour 100 yards, par 40 mètres de fond. Cette position a été proposée par l’autorité du port, pour ne gêner ni le trafic de ferries dans le port, ni l’arrivée au mouillage de paquebots dans l’après-midi. En ce point, en présence d’un fort vent du NNW, le clapot reste faible, et le fonds de sable offre une très bonne tenue. D’après l’agent consulaire, les paquebots mouillaient en général à 300 yards plus à l’Est pour profiter d’une protection meilleure encore de la côte. 
+En septembre 1997, le COMMANDANT BIROT a mouillé dans le 288 du feu rouge de la jetée Nord du port pour 700 yards, par 40 mètres de fond. En ce point, en présence d’un fort vent du Nord, le clapot est modéré et le fond de sable offre une bonne tenue.
+- Mouillages recommandés
+- Vent de Nord à l’Est: mouillage en baie de Tourlos, au Nord du port (CF. §2.3.1.)
+- Vent d’Est, de Sud et d’Ouest: mouillage en baie de Korfos
+- Vent d’Ouest à Nord-Nord-Ouest: quand le vent souffle de cette direction, il n’existe pas de mouillage protégé devant le port de MYKONOS. D’après l’agent consulaire, le vent ne souffle dans cette direction à une force suffisante pour être inquiétante qu’une fois l’an en moyenne. Les paquebots vont alors mouiller dans le détroit de Dili, à l’Ouest de Délos.
+- Sécurité des mouillages
+Les mouillages indiqués sont tous de fond de sable de très bonne tenue et sont d’ailleurs utilisés quotidiennement par les paquebots et les ferries.
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+2.5. Veille radio
+Pour contacter le port, utiliser la VHF ch. 12 (dégagement ch.07), appeler « Mykonos Harbourmaster ».
+Pour contacter le consul honoraire, appeler sur VHF Ch.06 à son agence de voyage:  « Délia ».
+
+ENTREE AU PORT 
+
+3.1. Salut et honneurs
+Pas de salut.
+
+3.2. Pilotage
+Les autorités du port n’imposent pas de pilote. Il existe une station de pilotage, mais qui n’est pas armée. Un pilote privé loue néanmoins ses services aux bâtiments qui le souhaitent.
+
+3.3. Remorquage
+Il n’existe pas de possibilité de remorquage à Mykonos.
+
+3.4. Conditions d'accostage
+Le port de Mykonos ne comprend qu’une darse fermée au Nord par une jetée longue de 180 mètres, orientée Est-Ouest, et au Sud par une jetée orientée Nord-Sud.
+La jetée Nord est divisée en deux quais. La partie Ouest, réservée aux ferries, comporte un plan incliné pour les mouvements de véhicule. Les bateaux y accostent soit seuls le long du quai, soit en tableau. Le temps d’accostage y est limité à quelques heures en fonction de l’arrivée des ferries. La partie Est est longue de 60 mètres. Tout  le long de cette jetée, le fond minimum est de 6 mètres 50.
+A la base de cette jetée, un quai orienté au Sud Est sert à l’accostage des unités de plaisance. 
+La base de la jetée Sud ainsi qu’un petit môle situé au fond du port où le niveau de l’eau est plus faible, sont réservés aux embarcations de pêche. Les caïques assurant les rotations vers Délos partent de la partie Nord de cette jetée.
+Par fort vent  d’Est, certains ferries, pour éviter une manœuvre délicate dans la darse, accostent en tableau à l’extérieur de la jetée Sud, dans sa partie Nord.
+
+3.5. Amarrage
+Pas d’information.
+
+3.6. Equipement des postes d'amarrage
+Il n’y a ni eau, ni électricité sur les quais.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie du port: située à l’étage du bâtiment de la « National Bank of Greece »  , sur les quais au centre du port.
+Port Authority of Mykonos
+84600 Mykonos - GREECE
+ : 289 222 18
+
+4.2. Circulation du personnel
+Aucune restriction imposée par les autorités.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+En juin 1994, il n’a pas été constitué de patrouille à bord du GEORGES LEYGUES. Le piquet de quai, un officier marinier accompagné de deux quartiers maîtres, a satisfait les autorités locales. Il n’y avait pas de lieux interdits aux permissionnaires.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+Il n’existe pas de caserne de pompiers sur l’île.
+
+4.8. Douane – Police
+Douane : situé sur le port à la base de la jetée Sud: 22 492
+Police touristique : au débarcadère de la jetée Nord. : 22 482
+Police municipale: « City police » Laka square - 84600 Mykonos : 22 235 - 22 716
+
+4.9. Autorisations diverses
+Plongée : en juin 1994, les plongeurs du GEORGES LEYGUES ont obtenu l’autorisation de plonger pour inspecter la coque et la ligne de mouillage sous la seule surveillance du bord. 
+Survols: en principe, un préavis de 10 jours pour vols dans l’espace aérien grec (la Grèce revendique le souveraineté jusqu’à 10 Nq des côtes) 48 heures pour vols en FIR hors espace aérien national.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul honoraire de France à Mykonos : M. YANNIS ZOUGANELIS, natif de l’île, est propriétaire d’une agence de voyage située sur le port à côté de la capitainerie : 
+DELIA TRAVEL LTD - 84600 Mykonos
+ : (0289) 22 322 / 22 422 - Télex : 293160 Câble Délia - Fax : 0289.24400
+ personnel : 26.322 / 26.416
+Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+ : (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : COL (Air
+ : 724 02 57 - 
+Secrétariat : 724 44 68
+c) Personnalités françaises diverses
+A Délos, une équipe d’archéologues de l’école française d’Athènes effectue des fouilles aux mois de juillet et août.
+
+5.2. Autorités locales
+Civiles :
+- Maire de Mykonos: la mairie  est située à la base de la jetée Sud. 
+- Chef de la police.
+Militaires :
+- Commandant du port.
+- Commandant de la base aérienne.
+
+5.3. Visites
+En juin 1994, le commandant du GEORGES LEYGUES a dîné en tenue civile avec le consul honoraire et le commandant du port.
+
+5.4. Presse et information
+Internationale: on trouve toute la presse internationale chez un libraire situé dans la première ruelle, derrière les cafés du port, juste avant une banque.
+Locale: il existe trois mensuels locaux dont un se nomme « Néa Mykonos ».
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+Les banques ferment à 13h00. En été, il faut attendre près d’une heure pour changer de la monnaie.
+La « National Bank of Greece », située sur le port, ouvre l’été de 08h00 à 14h00 et de 18h00 à 20h00.
+Il est possible de retirer de l’argent avec les cartes VISA et EUROCARD dans les points suivants : 
+- derrière la poste, dans la ruelle parallèle au port,
+- dans les rues des bijoutiers, en face de la mairie. 
+- à côté de Délia Travel.
+
+6.2. Postes – Courrier
+La poste est située sur le port. Elle ouvre de 08h00 à 14h00. Le courrier part tous les jours vers la centrale d’Athènes.
+Juin 1994 : une dépêche est parvenue au « GEORGES LEYGUES » par le consul honoraire.
+
+6.3. Téléphone
+Il n’existe aucune possibilité de branchement à bord.
+L’agence OTE se trouve à l’entrée du port en venant de la jetée Nord. Elle est ouverte de 7h30 à 00h00 en semaine, de09h00 à 00h00 le week-end.
+Tous les kiosques vendent des cartes téléphoniques, mais en ville, les cabines en état de fonctionnement sont peu nombreuses.
+
+6.4. Transports locaux
+-Taxis
+Une station près de la jetée Nord, à l’embarcadère des ferries, une autre sur la place du port.
+-Bus:
+ - vers les plages de l’Est: station derrière la poste, 
+- vers les plages de l’Ouest et Ano Méra: au dessus des moulins, à droite, dos à la mer.
+-Location de voiture
+Possibilité de louer voitures, motos,  vélomoteur et bicyclettes à l’entrée de la ville, tous les deux roues étant à déconseiller pour éviter les accidents
+.
+RAVITAILLEMENT
+
+7.1. Combustible
+Possible par camion citerne.
+En 1997, il n’existait pas de moyens portuaires pour un bâtiment au mouillage (citerne flottante…) permettant le ravitaillement en combustible.
+
+7.2. Eau
+Aucun ravitaillement en eau possible, mis à part en bouteille en faibles quantités.
+
+7.3. Electricité
+Pas de branchement possible
+.
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Il n’y a pas de shipchandler sur l’île, mais le consul assure pouvoir honorer toutes les demandes en mettant le bord en rapport avec les fournisseurs locaux.
+
+7.5. Fournitures diverses
+Poubelles:  aucune possibilité n’est normalement offerte au mouillage. 
+Septembre 1997 - CDT BIROT s’est défait de ses ordures par des rotations quotidiennes de ses embarcations vers les bennes principales.
+Il existe une laverie dans la rue qui descend de l’arrêt de bus vers le port, une autre dans la rue qui mène à la petite « Venise ».
+
+REPARATIONS
+Pas d’information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucune recommandation particulière.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Centre de santé : pour un bâtiment ayant un médecin embarqué, le centre de santé de Mykonos, situé sur le port, à la base de la jetée Sud, n’offre aucune possibilité supplémentaire.
+ : 23 994 / 23 996 - Fax : 22 274.
+Dentiste: dans la rue qui descend de l’arrêt de bus vers le port. Sous réserve, n’a pas été visité.
+Evacuation: la présence sur l’île d’un aéroport international offre de bonnes possibilités d’évacuations, par avion civil (Olympic Airways -  : 22 490 / 22 495). En cas d’extrême urgence. 
+Le centre de santé organise l’évacuation sanitaire vers Athènes par avion ou hélicoptère militaire ( : 23 994 / 23 996).
+
+9.4. Hôpitaux et formalités d'admission
+La ville de Mykonos dispose d’un dispensaire. Celui-ci ne comporte aucun spécialiste. Le sas d’accueil d’urgence est très mal équipé. Il y a toutefois possibilité de faire des radios mais pas de scanners.
+Septembre 1997 : Pour consulter un spécialiste, le COMMANDANT BIROT s’est dirigé vers un cabinet privé associatif. Ils sont en général très bien équipés, avec des médecins compétents dans leur domaine.
+Dr Geoge G. TSEKOURAS, orthopédiste et traumatologiste
+Mykonos, Cyclades
+ : 27 407 / 27 464.
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Pas d’information.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Toute l’île est un remarquable lieu d’excursions, à noter toutefois le monastère d’Ano Méra.
+A 40 minutes de caïque de Mykonos, l’île de Délos possède une ville antique, sans doute parmi les plus importantes de l’époque, et un sanctuaire religieux  aussi important que Delphes.
+Départ quotidien jetée Sud, rotations régulières à partir d’environ 08h00 le matin jusqu’à 15h00 l’après-midi (dernier bateau quittant Délos). Les horaires changent chaque saison, il faut se renseigner dans le agences, mais prendre son billet sur le quai, ils sont plus chers dans les premières ; et ne pas oublier de se couvrir la tête car l’île n’offre aucune ombre.
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+En saison, tous les hôtels sont complets, et il est difficile de trouver une chambre chez l’habitant. En tous cas, les nuits sont chères et bruyantes.
+A Mykonos, les restaurants et les cafés sont bien à la mesure de la fréquentation touristique de l’île.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+La multitude de chapelles orthodoxes fait ici partie du paysage.
+Il existe une église de rite catholique romain place Alefkandra, près de la « petite Venise ».
+b) Cimetière français
+Néant.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

@@ -1,0 +1,2333 @@
+### SOURCE: Istanbul - Mod CMT Lyre.doc
+
+Guide particulier du port de Istanbul
+(Turquie)
+
+Edition : 1991  
+                                                 
+Dernière correction :                                       
+Avril 2025 
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA FAYETTE :                                                          Avril 2003
+JEAN BART   :                                                          Avril 2006
+CDT BIROT :					Novembre 2011        
+ JEAN BART   :                                                          Avril 2013
+ FORBIN					Juillet 2015        
+ALSACE :                                                                   Janvier 2023
+LANGUEDOC :					Juin 2023
+LYRE						Mars 2025
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage/appareillage
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+3.9 -  Escales des BCR
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. Eaux noires – eaux usées – ordures ménagères
+7.4. – Electricité.
+7.5. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.6. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+L'historique de la Turquie et de sa capitale, Istanbul, n'est pas à faire, l'histoire de cette région étant liée à l'histoire même du monde et aux origines mêmes de la civilisation. De cette contrée qui a vu passer diverses civilisations plus ou moins longues, les souvenirs célèbres ont duré jusqu'à nous, à travers les siècles, à travers les pays, le long des îles et des côtes ; ils lui ont donné son incomparable richesse touristique.
+Contentons-nous de voir surtout dans la Turquie sa situation exceptionnelle de plate-forme reliant le monde occidental et le monde oriental, jetant un pont sur l'Europe par les Dardanelles, la mer de Marmara et le Bosphore, voie d'eau célèbre qui relie la mer Egée à la mer Noire.
+Superficie totale : 770 000 km² dont 3 % en Europe. 
+Longueur totale des frontières : 2 640 km répartis comme suit : avec la Russie 590 km, avec l'Iran 470 km, avec l'Irak 378 km, la Syrie 790 km, la Grèce 205 km et la Bulgarie 200 km. La partie européenne de la Turquie est un peu plus grande que la moitié de la Suisse, la partie asiatique plus grande que la France et la Tunisie réunies.
+La population compte plus de 57 millions d'habitants dont 50% vivent à la campagne. L'ancienne capitale est Istanbul (environ 11 millions d'habitants) tandis qu'Ankara, la capitale actuelle, est le symbole de la Turquie émancipée.
+Istanbul, qui rayonna de la gloire où se refondit le monde chrétien après la décadence de Rome, Istanbul dont la chute en 1453 marqua la fin du Moyen-Age pendant que les Turcs envahissaient de plus en plus l'Europe, Istanbul est restée la plus grande ville de la Turquie : elle est la seule ville au monde assise sur deux continents. De son passé, elle a gardé l'ancienne ville enfermée dans les murailles ottomanes où se trouvent tous les monuments et édifices byzantins (forteresse, mosquée du sultan Ahmet, pavillon aux faïences du vieux sérail, mosquée de Syleymaniye, Sainte Sophie, mosquée de Fatia, de Rayazio, fontaines etc..).
+Quant à la ville nouvelle, elle se divise en deux parties ; la partie basse ou Galata ; la partie haute Beyoglu, ville des magasins modernes et des divertissements.
+Quelques indications pratiques
+La Turquie est une "puissance européenne". On ne devrait pas dire "Turquie d'Europe", ni "Turquie d'Asie" mais Thrace et Anatolie.
+Ce que certains géographes appellent Arménie et Kurdistan se dit les "Vilayets orientaux".
+Le Kurdistan seul est appelé "la rive gauche de l'Euphrate".
+Les Kurdes sont appelés les "Turcs de la Montagne".
+Les Turcs sont Musulmans mais ne sont pas des Arabes.
+Istanbul n’est pas qu’un musée en plein air. Quelques promenades dans les allées parfumées du bazar égyptien ou dans les ruelles de quartiers anonymes permettent de s’en persuader. L’agitation, les sollicitations et le bruit se calment le soir venu, mais la cité n’en est pas moins fascinante.
+Depuis l’élection du candidat islamiste M. NECMETTIN ERBAKAN comme premier ministre en mars 1996, les signes ostentatoires de la pratique de l’Islam sont de plus en plus visibles : les foulards islamistes inexistants il y a deux ans sont maintenant légion. Ces nouvelles pratiques représentent une rupture majeure avec la tradition de société laïque voulue par Mustapha KEMAL.
+
+Note Historique :
+Mars 1915, la France, alliée à l’Angleterre et à la Russie, est en guerre contre l’Allemagne, l’Autriche et leur alliée, la Turquie. Le plan de bataille franco-anglais est de franchir le détroit des Dardanelles pour prendre Istanbul qu’on appelait encore Constantinople, et opérer ainsi la jonction avec la flotte russe de la mer Noire.
+Le 18 mars, la flotte franco-anglaise forte de quatorze bâtiments dont les quatre cuirassés Suffren, Bouvert, Gaulois et Charlemagne, sous les ordres de l’Amiral Guépratte, s’engage dans le détroit et ouvre le feu sur les forts turcs qui le bordent. A 13H58, alors qu’il a réussi à faire taire les batteries de Nazanieh après trente minutes de violents combats, et que sévèrement endommagé, il se retire pour laisser la place à une division de bâtiments britanniques le Bouvet heurte une mine dérivante mouillée par les Turcs. En quelques secondes, le cuirassé se couche sur tribord et coule. Il y aura 47 survivants, mais 643 marins disparaissent avec leur commandant, le capitaine de vaisseau Rageot de la Touche.
+La bataille continuera, mais malgré le courage et la ténacité des marins de l’Amiral Guépratte, le détroit des Dardanelles ne pourra pas être franchi. Il faudra encore 43 mois d’âpres combats avant que ne vienne la victoire du 11 novembre 1918.
+Lorsqu’ils franchissent le détroit des Dardanelles, les bâtiments français commémorent solennellement le sacrifice de ceux qui, ici même, sont morts en combattant pour la France, le 18 mars 1915.
+Position du naufrage : 40° 02'10" N - 026° 18' 00" E
+
+Pour information, le 5 avril 1953 vers deux heures du matin, le sous-marin turc Dumlupinare et ses 81 membres d’équipage sombraient dans la même zone, après avoir été abordé par le cargo suédois Naboland par mauvaise visibilité.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques : NP 24 : Black sea and sea of Azov 
+- Livre des feux et Radio signaux : ADLL et ADRS6 
+- Cartes : GB1015, GB1198 et GB1159 (cette dernière ne fait pas partie du portefeuille de complément). 
+
+2.2. Caractéristiques particulières
+Le port d'ISTANBUL
+Le port d'ISTANBUL est divisé en :
+- port intérieur : Corne d'Or jusqu'au port de KARAKOY ;
+- avant port : du pont de KARAKOY aux lignes qui relient, au nord, la tour de l'horloge de DOLMABAHCE et KIZKULESI, au Sud, le phare AHIRKAPI et le musoir Sud de HAYDARPASA.
+- HAYDARPASA
+- port extérieur : Bosphore et zone des mouillages d'attente au Sud.
+L’absence de carte détaillé sur la zone mouillage face au palais de DOLMABAHCE est pénalisante.
+Amers
+- Feu de Merkesi (trafic control Merkezi)
+- mosquée bleu
+- Sainte Sophie
+- Tour trafic control Istsyonu
+- vigie Cali
+- Pilot station
+- Feu kizkulesi
+
+Janvier 2023 – Alsace : Principaux amers dans le secteur d’Istanbul
+
+
+
+		
+
+	
+
+Météo
+Les vents dominants sont orientés N-E. La visibilité est souvent réduite le matin.
+La température croit rapidement avec le soleil : maximum diurne 28° - minimum nocturne 14 en moyenne.
+Il a été constaté un vent très variable de 0 à 32 nœuds. Au tombé du jour ainsi qu’au petit matin, brume fréquente .
+Marées - courants 
+Le courant général du BOSPHORE est orienté Mer Noire - Mer de Marmara et peut atteindre en fonction des saisons jusqu'à 4 Nds. En septembre/octobre le courant observé est généralement faible, mais très sensible au vent.
+Au mouillage devant DOLMABAHCE, les instructions nautiques signalent un contre courant côtier et variable, qu'on observe jusqu’à 550 m. de la rive. Sa force et sa direction sont difficiles à apprécier et il rend l’évitage des bâtiments très aléatoire selon leur position. Il faut en tenir compte pour le mouillage. Deux bâtiments à quelques centaines de mètres l’un de l’autre peuvent avoir des caps d’évitage différents de 180°.3 Les mouillages doivent donc être choisis de façon telle que les cercles ne se chevauchent pas.
+
+2.3. Mouillages extérieurs
+Les bâtiments de guerre sont mouillés devant le palais de DOLMABAHCE. Avec un ras débordoir
+Ce mouillage par fonds pierreux et vaseux de 30 à 45 m est de bonne tenue.
+Un point de mouillage est annoncé mais, dans la pratique, le pilote fait mouiller sans le respecter, en fonction de la présence d'autres bâtiments au mouillage.
+La présentation au mouillage se fait à contre courant en longeant la côte européenne, mais à contresens dans le dispositif de séparation de trafic du Bosphore.
+Pour l'appareillage, l'évitage sur place ne pose pas de problème.
+Les pilotes du port ne sont pas très regardants sur l'endroit de mouillage précis. Des amers recommandés et bien visibles par bonne visibilité sont :
+- tour de l'horloge ;
+- pile ouest du pont par le minaret d'ORTAKOY.
+Le monument signalé, sur la carte 7082, à l'est de DOMALBAHCE n'est pas visible.
+Les pilotes n'aiment pas les solutions qui ne respecteraient pas les chenaux de trafic à l'entrée du port.
+En 1997 le  QM Anquetil - A pris le coffre n°1 qu’il avait demandé dans le message d’escale. 
+De nombreux bacs et embarcations traversent, mais ils laissent en principe la priorité aux bâtiments.
+Position GPS (Europe 50) du coffre n°1 : 41°02,373N-029°00,717E.
+Le coffre est une grosse tonne blanche de 4m x 2 m et dépasse de l’eau d’environ 2,5 m. Le croc CFA de la verrine se capelle sans problème sur l’organeau. Le personnel peut être mis en déséquilibre par les nombreux passages d’embarcations. Le QM Anquetil a pris le coffre sur un maillon.
+La tenue du mouillage sur coffre est excellente et autorise un allègement du tiers de service (passerelle désarmée). Cependant deux inconvénients ont été constatés :
+- par vent et courant faible, l’étrave vient s’appuyer sur le coffre rendant nécessaire la mise en place de défenses sur le coffre
+- le coffre est situé sur un axe de navettes maritimes entre les deux rives stanbouilottes. Les vagues importantes générées par ce trafic incessant rendent pratiquement impossible l’utilisation de la drome de l’aviso.
+La situation était aggravée par la forme du ponton mis à couple de l’Anquetil (bords en « V »).
+
+2.4. Heure en service
+L'heure en service en Turquie est en avance de deux heures sur l'heure en France : 
+- DELTA : l'été jusqu'à fin octobre.
+- CHARLIE : l’hiver
+
+2.5. Veille radio
+- ISTANBUL RADIO (TAH) sur 500 KHz - A1 (nomenclature des stations côtières) ;
+- ANADOLU KAVAK (Istanbul) TBC 6255 kHz - A1 A (MEDCOMPLAN).
+
+ENTREE AU PORT
+
+Janvier 2023 – Alsace :
+A l’approche comme au départ d’Istanbul, une escorte est mise en place
+
+LANGUEDOC – JUIN 2023 : 
+L’approche d’Istanbul a été marquée par l’arrivé d’une vedette en radial à 50 nd sans annonce ni gyrophare. Elle s’est ensuite positionnée sur l’arrière pour escorte. 
+Malgré de nombreux amers, la brume matinale a rendu l’atterrissage tardif.  
+
+
+
+3.1. Salut et honneurs
+Le salut est échangé lors des escales officielles, le bâtiment se tenant à 1,5 Nq environ de la batterie de SELEMITE (batterie mobile).
+Salut aux autorités : il se fait au moment des échanges de visites :
+- Gouverneur (VALI) : 17 coups de canon ;
+- Général, commandant la première armée : 17 coups de canon
+- Vice-Amiral d'Escadre, commandant la région maritime nord (COMSARNORTH) : 17 coups de canon.
+
+3.2. Pilotage
+La station de pilotage se situe à HAYDARPASA.
+Les navires de guerre entrant ont la priorité. Les problèmes sont réglés cas par cas par le pilote sur VHF.
+Les bateaux-pilotes sont en attente 1 000 m dans l'Ouest de la jetée d'HAYDARPASA.
+L'appel se fait sur VHF 16 dégagement 71 "ISTANBUL PILOT STATION".
+Le pilote embarque à l'entrée du détroit, échelle de pilote sur tribord.
+La valeur des pilotes est bonne : ils parlent tous anglais.
+Le règlement des frais de pilotage est assuré par le consulat.
+Le pilote peut être pris au niveau de la jetée d’HAREM ANATOLIAN  BUSTEZMINAL.
+A l’appareillage du point de mouillage, le pilote est contacté sur VHF 14/71, indicatif HARBOUR PILOT.
+
+Janvier 2023 – FREMM DA Alsace :
+
+Accostage :  
+- 06h50C : prise de contact avec « Istanbul pilot station » sur VHF 16 puis dégagement VHF 71 pour s’identifier et confirmer la prise de pilote à 08h50C. 
+- 08h33C : prise de pilote 2,3Nq plus au Nord de la bouée de prise de pilote par la porte de bordée, à la position 40°57,5’N/028°59,5’E et à la vitesse de 5nds.
+
+Appareillage : 
+- 08h00C : prise de contact avec « Istanbul pilot station » sur VHF 74 pour confirmer l’appareillage à 09h00C. Celui-ci prévient qu’il arrivera par le quai à 09h00C. Il arrivera finalement avec la pilotine, débarquera sur le quai puis embarquera sur l‘Alsace par la coupée à 08h57C.
+- 09h27C : le pilote débarque, aussitôt la manœuvre d’appareillage effectuée.
+
+RETEX : les manœuvres ont été réalisées en sécurité avec le soutien de pilotes turcs anglophones.
+Accostage : les défenses Yokohama n'étaient pas correctement positionnées et ont pu être replacées avant que l'Alsace ne se présente sur le quai. Le pilote s'est montré de bon conseil et coopératif. Il a laissé l'Alsace manœuvrer par ses propres moyens et a sollicité les remorqueurs uniquement à la demande de l'équipage (pour pousser l’Alsace vers le quai pour gagner du temps en milieu de manœuvre).
+Appareillage : malgré un briefing explicite, le pilote a décollé l'Alsace du quai à l'aide des remorqueurs sans concerter l'équipage. Il a fait cesser l'action des remorqueurs à la demande du bord et les remorqueurs ont été largués rapidement.
+
+LANGUEDOC – JUIN 2023 : 
+Le « Sector Marmara » nous a contacté plusieurs fois pour être sûr que nous ayons bien un pilote de prévu.
+Séquence d’accostage décalée de 40 minutes en raison d’un retard du pilote, conséquence de l’accostage d’un bâtiment de croisière avant le Languedoc. 
+Le pilote a été contacté sur VHF CH 74.
+
+LYRE –Avril 2025 :
+Pilote doté d’une parfaite connaissance de son environnement au point de vue trafic et courant. Bonne communication avec le bord. La pilotine effectue bien son rôle de police du plan d’eau avec les autres bâtiments et pêcheurs (trafic très chargé).
+Néanmoins, il faut être vigilant lors des présentations de la pilotine le long du bord. En-effet lors du débarquement du pilote, cette dernière s’est appuyée fortement sur l’arrière Td du bâtiment en cours d’amarrage provoquant ainsi le rapprochement rapide de l’arrière vers le quai. Impact évité à quelques centimètres près grâce à la défense mobile.
+
+3.3. Remorquage
+De nombreux remorqueurs (500 à 800 CV) sont disponibles et peuvent être utilisés sans difficulté.
+
+Janvier 2023 – FREMM DA Alsace :
+
+RETEX : les remorqueurs fournissent la remorque.
+Accostage : les deux remorqueurs ont été pris en fléchard assez tardivement suite à la demande du pilote, dans le Nord-Ouest du quai, dans l’espace de manœuvre entre le DST (Est) et le pont de Galata (Ouest), où le courant est relativement faible, à vitesse très faible (quasiment stoppé).  
+Appareillage : les deux remorqueurs ont été pris sur bosse côté mer, par le chaumard AR Bd pour la plage AV, et AV Bd pour la plage AR. Ils ont été libérés très rapidement, avant même que l’Alsace n’ait rejoint le DST. 
+
+Avril 2025 - CMT Lyre
+Deux remorqueurs ont été utilisés en fléchard pour l’appareillage (remorques fournies par les moyens). 
+En raison de la fragilité de la coque en CVR des chasseurs de mines, le pilote a été sensibilisé sur la nécessité d’utiliser les remorqueurs avec « douceur ». Ces derniers ont très bien manœuvré sur ordre du pilote et ont été libérés en sécurité après le retournement.
+
+3.4. Conditions d'accostage
+Pour les mouvements des permissionnaires, le consulat loue un bateau (150 passagers). Pour son accostage le long du bord, il est nécessaire de mettre en place une barge ras débordoir sur lequel repose la coupée. La hauteur des ras débordoirs interdit l’emploi des coupées de mer.
+La mise à terre se fait entre la tour de l'horloge et la mosquée où un grand ras débordoir est installé. A cet endroit, le long du quai, il y a moins d'un mètre d'eau
+Avril 2006 : Jean Bart accosté Td à quai aux postes 3 et 4 quai Salipazari (une frégate type 23 était accosté Td à quai au poste 1 en mars 2006). La très grande majorité des bâtiments s’accoste tribord à quai à Salipazari (facilité de présentation et contre-courant possible de face).
+Juillet 2015 : Le Forbin est accosté au quai n°2 de Sarayburnu, situé à l’est du port situé à l’extrémité NE de la rive Sud.
+Janvier 2023 : la FREMM DA Alsace est accostée au quai n°1 de Sarayburnu.
+Juin 2023 : La FREMM Languedoc s’est accostée au quai n°1 de Sarayburnu.
+Avril 2025 - CMT Lyre est accosté au quai n°2 de Sarayburnu Bd à quai.
+
+Janvier 2023 – FREMM DA Alsace :
+Accostage :
+
+En rouge : manœuvre préparée / En vert : trace SENIN de la manœuvre réalisée.
+
+Idée de manœuvre : 
+Prendre un axe de présentation le plus long possible (500m) avec le moins de pointe possible compte-tenu du courant (9° de pointe) – pour cela, réduction du rayon de giration habituel de 250 à 200m pour passer du 236 au 088, il faudra donc employer l’ART en complément de la barre.
+Passage au plus près à 100m des dangers en latéral.
+Passer les droits sur l’aileron Td avant de lancer la dernière giration
+Pour les étapes 6 et 7, conservation des réglages de barre et d’ART qui s’appliquent lorsque les éléments extérieurs sont « non facteurs » - le courant devrait néanmoins aider le bâtiment à s’arrêter –si le courant prend le bâtiment de travers, il faut s’attendre à subir une dérive droite sur l’axe de présentation, et il faudra alors craber « à l’envers ».
+Concernant l’amarrage, le traversier AR du Forbin (2015) s’étant rapidement transformé en garde sous l’effet du courant, volonté de passer en priorité garde à l’AR, et traversier à l’AV.
+Si l’ART tombe en avarie, solliciter les moyens pour aider le bâtiment à virer du 236 au 088, puis passer Bd STOP / Td AR2 au franchissement du bollard n°10 (150m pour s’arrêter, sans doute un peu moins avec le courant).
+
+RETEX : 
+Sur le premier axe au 357, le pilote a demandé de poursuivre davantage au Nord dans le DST avant de venir par la gauche dans la mesure où il pensait que le courant allait fortement dépaler l’Alsace à l’intérieur de la giration.
+Constatant que les défenses Yokohama n'étaient pas correctement positionnées, l’Alsace s’est mise en phase d’attente dans la partie Nord de la zone délimitée par le DST (Est) et le pont de Galata (Ouest) et en a profité pour prendre les remorqueurs.
+NOTA : le quai des « transrades » ne figurent pas sur la cartographie SENIN et restreint légèrement l’espace de manœuvre au Nord-Ouest. Durant cette phase, le vent alors de secteur ESE pour 20 nd a provoqué une dérive vers le quai Galataport dès que l’Alsace a réduit sa vitesse.
+Réglages « moyens » en position d’attente : cap secteur Sud-Ouest – AD 30 – Bd STOP / Td AV1 – ART Bd 210 50% (volonté de conserver Td propulsif pour la suite de la manœuvre).  
+Une fois les défenses Yokohama replacées, les droits sont passés sur l’aileron Td et le pilote conseille de viser directement le quai (pointe de l’ordre de 30°) dans la mesure où il s’attend à ce que le courant, censé provoquer une dérive droite à l’approche du quai, fasse faire une sorte de « courbe du chien » au bâtiment. Néanmoins le courant est moins fort que ce qu’il prévoyait. La distance par rapport au quai ne permettant pas la réalisation d’une baïonnette, le bâtiment initie une manœuvre de crabe en direction du quai.
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Alternance entre Td AV1 – ART Td 150 50% et Td AV2 – ART Td 150 90% pour avancer/culer (manœuvre de la « feuille morte ») et faire venir le cul.  
+NOTA : lorsque l’ART est réglé « pleine puissance », vu 100% par l’OALM, il s’avère que l’ART se règle en fait entre 100 et 110%, le plaçant en surpuissance. Il a donc été décidé de se restreindre à une puissance maximale de 90% afin de ne pas provoquer une perte de l’ART.
+La manœuvre a bien fonctionné, mais le temps de remontée au vent pour atteindre le quai a été estimé à 30 minutes. Il est alors décidé de faire pousser les remorqueurs en direction du quai pour gagner du temps. A proximité du quai, après s’être mis parallèle au quai, le bâtiment poursuit son rapprochement sans l’aide des remorqueurs (bonne coordination avec le pilote).
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Td AV1 – ART Td 135 50%.
+A quelques mètres du quai, la tendance latérale du bâtiment augmente sans toucher aux réglages (possiblement une diminution locale du vent et/ou du courant). La barre et l’ART sont donc recentrés pour réduire la vitesse de rapprochement vis-à-vis du quai, puis ouverts à nouveau une fois en appui sur les défenses Yokohama. 
+
+Appareillage :
+
+ 
+
+Idée de manœuvre :
+L’idée est, dans un premier temps, d’écarter le cul (pointe max 6° qui équivaut à un écartement du cul de 10yd / du nez de 6yd), avant d’« arracher » le nez dans un second temps. Il s’agira bien d’«arracher » le nez puisqu’il faudra surpasser l’effet du courant qui appuiera sur le bulbe sonar, c’est pour cela qu’il conviendra de positionner l’ART Bd 240 (en conservant la même composante à culer).
+Une fois la divergence acquise, il s’agira de la conserver puisqu’elle aura pour effet d’écarter le bâtiment du quai. 
+Lorsque le bâtiment commencera à prendre de l’erre en avant, le nez aura tendance à vouloir remonter dans le lit du courant : vers la droite à proximité du quai, puis vers la gauche une fois dans le Bosphore.
+
+RETEX : 
+15 minutes avant l’appareillage, comme les lamaneurs ne sont toujours pas présents sur le quai, les aussières sont dédoublées par deux équipiers PLH (équipés de leurs EPI dont la brassière).
+Lorsque les pointes ont été larguées, le bâtiment s’est mis à bouger davantage, en appui sur les défenses Yokohama. Voyant le traversier avant mollir, le lamaneur turc a commencé à vouloir le retirer avant d’être hélé par le Bosco qui a ainsi prévenu un largage intempestif.
+Le pilote a demandé que les remorqueurs soient pris sur bosse sur bâbord plutôt qu’en fléchard axial : les remorqueurs ont donc été pris par le chaumard AR Bd pour la plage AV et AV Bd pour la plage AR. 
+A peine la dernière aussière était à bord, et malgré la réalisation d’un briefing explicite stipulant que l’Alsace souhaitait manœuvrer en autonomie, le pilote a pris l’initiative de décoller le bâtiment du quai pour une trentaine de mètres. Après lui avoir demandé de faire cesser l’action des remorqueurs, il a demandé à ce que nous les libérions, ce qui a été fait. Le bâtiment a ensuite rejoint le DST puis débarqué le pilote.
+
+LANGUEDOC – JUIN 2023 : 
+Accostage : Prise du pilote avant l’entrée en NAVRES avec 30 minutes de retard par la porte de bordée. 
+Le pilote est proactif sur l’utilisation des moyens et est bon conseiller pour l’évaluation des courants.
+Il ne faut pas chercher à se retourner en fond de darse (refus du pilote), mais au plus tôt et ensuite contrôler sa dérive sur le quai. 
+
+Languedoc –Juin 2023
+
+Avril 2025 - CMT Lyre
+Appareillage
+L’idée de manœuvre initiale était de venir se retourner en fond de darse pour s’accoster Bd à quai avec de l’erre en arrière dans le but de maitriser au mieux l’effet du courant. Après échange avec le pilote et transmission des éléments du courant faiblissant à un nœud maximum et parallèle à l’approche du quai, la Lyre est finalement venue s’accoster directement Bd à quai après le chenal d’accès (vent de secteur NE10nd).
+Accostage
+Les conditions météorologiques pour l’appareillage ont nécessité l’emploi de deux remorqueurs pris en fléchard (vent de secteur NE 20 à 30nd –sous averses orageuses). 
+
+3.5. Amarrage
+Le port de KARAKOY est essentiellement commercial. Profondeurs : toutes suffisantes, pour très gros bâtiments.
+Anciens quais - 600 m, avec grues de 2 à 8 tonnes de capacité, profondeur d'eau au pied de 4 à 6 brasses.
+Nouveau quai - (Salipazari) en service depuis 1958. Prolonge vers le Nord et vers le Bosphore les anciens quais. Un quai de 310 m de long dans 10,50 m d'eau. Entrepôts de 16 000 m² de surface utile. Capacité du nouveau quai : 2 X 10000 T type Victory, soit annuellement : 250 000 T.
+Grues : ce nouveau quai est pourvu de :
+- 6 grues de 3 tonnes
+- 2 grues de 5 tonnes
+Postes d'amarrage commodes pour un long séjour.
+Les postes à quai sont réservés aux paquebots jusqu'à 10 m de tirant d'eau.
+Le débarcadère de Dolmabahçe est très commode et libre d'embarcations. On peut également aller aux quais de Galata, mais ils sont très encombrés et vivement déconseillés.
+Compte tenu du nombre très important de méduses et de sacs en plastique en suspension dans l'eau du port, les crépines d'aspiration des circuits de réfrigération se bouchent et les filtres se colmatent.
+Il est déconseillé de rester sous les feux Il est souhaitable de disposer les circuits de réfrigération en service sur secours (collecteur incendie), et de faire effectuer une ronde des crépines par les plongeurs de bord avant l'appareillage. Les plongées étant normalement interdites, cette opération ne peut se faire qu'après une autorisation des autorités turques qui est obtenue assez facilement.
+
+3.6. Equipement des postes d'amarrage
+Quai Sarayburnu : 
+Juillet 2015 : Les quais de Sarayburnu sont protégés sur leurs longueurs de défenses cylindriques de 50cm de diamètre. Ces défenses ont été renforcées de 2 défenses Yokohama pour l’accostage du Forbin. Les quais sont bien protégés.
+Leurs longueurs sont de 120 m avec un axe au 68° pour le quai n°1 et 79 pour le quai n°2. La longueur du quai 2 n’a pas pu permettre l’accostage complet du Forbin dont l’arrière dépassait sur le quai 1. Les bollards disposés sur le quai sont numérotés.
+Les slips qui existaient auparavant ont été comblés récemment. Ces travaux n’apparaissent pas encore sur les cartes.
+
+
+
+Quai Sarayburnu : 
+Janvier 2023 – FREMM DA Alsace :
+
+Quai
+120m
+Hauteur du quai
+Env. 1.5m
+
+Bollards
+14 bollards espacés entre 10 et 30 m
+Défenses demandées
+2 Yokohamas
+
+Défenses
+Défenses « pneu » tout le long du quai
+
+
+
+
+
+
+
+LANGUEDOC – JUIN 2023 : 
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+3.9. Escales de BCR
+Attention, l’escale des BCR à quai n’est pas autorisée (seulement au mouillage).
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port.
+
+4.2. Circulation du personnel
+Forbin 2015 : Le "Forbin" était accosté seul au quai Sarayburnu. Le quai est équipé d'un centre d'accueil où des vigiles et policiers sont stationnés. Ce centre, à environ 30 mètre du bâtiment assure le contrôle des entrées et sorties. Pour entrer et sortir du port, il est nécessaire d'être équipé d'un badge fourni par les autorités portuaires. Il est également nécessaire de passer sous un portique de détection de métaux et de passer à chaque fois les sacs au contrôle.  
+Sans le badge, qui est scanné systématiquement, il n'est pas possible d'entrer ou de sortir du port. Les autorités de police ne font preuve d'aucune souplesse voire d'excès de zèle.
+
+Janvier 2023 - Alsace : 
+Les dispositions sont identiques à celles du Forbin en 2015, si ce n’est que le badge turc n’est plus scanné mais simplement vérifié par un vigile.
+
+LANGUEDOC – JUIN 2023 : 
+Dispositions identiques, un badge magnétique est fourni pour tout le personnel, mais seules les cartes d’escales sont demandées pour entrer et sortir du port. 
+
+LYRE – AVRIL 2025 :
+Entrées et sorties sans restrictions H24 avec cartes d’escale et passage sous portique (pas de badge magnétique).  
+
+4.3. Horaire des permissionnaires
+Bâtiment au mouillage : mise à terre des permissionnaires par embarcations civils toutes les heures de 09H15 à 00H15. Dernière rentrée des permissionnaires par embarcations à 00H15 au départ du quai DOMALBAHCE. Découchées autorisées lors des journées en service du dimanche (pointage en matinées vers téléphone portable à la coupée).
+Dernière rentrée des permissionnaires 07H30 le jour de l’appareillage pour les personnes ayant de la famille, 01H15 pour les autres.
+Piquet de quai constitué par un officier marinier durant toute la durée de l’escale.
+
+4.4. Tenue des permissionnaires
+Tenue civile pour les permissionnaires.
+
+4.5. Patrouilles - Lieux interdits
+- Un piquet de quai composé d'un OM et d'un QM est en place, à la requête des Turcs, chaque jour, de l'heure des permissionnaires à 01H00 du matin.
+Septembre 1999 - QM Anquetil – Aucune patrouille n’a été imposée ; un piquet de quai composé d’un binôme (1 OM, 1QMM) entre 07H00 et 01H00 ; une personne de l’ambassade filtrait les invités au coquetel avant qu’ils ne montent dans l’embarcation ; permanence de la marine turque (avec véhicules) au poste de police du quai avec présence de l’officier de liaison tous les matins.
+
+Janvier 2023 - Alsace : 
+Une vedette maritime est restée pendant toute la durée de l’escale, de jour comme de nuit, à proximité de l’Alsace, et a alterné entre patrouilles dynamiques et périodes d’accostage au quai sur l’arrière du bâtiment.
+
+LANGUEDOC – JUIN 2023 : 
+Idem. Une VHF portable a été disposée à la coupée pour maintenir un contact éventuel avec la vedette. 
+
+LYRE – Avril 2025 :
+Surveillance permanente du plan d’eau effectuée par une vedette. Pas de factionnaire bord demandé pour assurer le filtrage à la porte.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+a) Organisation
+Il n'y a pas à proprement parler d'organisation pour la prévention ou la lutte contre les incendies dans le port d'Istanbul. C'est la direction du port, assistée au besoin par la brigade des pompiers de la municipalité, qui prend en charge la direction de la lutte en armant des remorqueurs avec son personnel. Elle dispose de moyens fixes, renforcés le cas échéant par les moyens mobiles des pompiers.
+b) Moyens 
+- Mobiles : chaque secteur (Egée - Méditerranée - Marmara - Mer Noire) dispose d'une flottille de remorqueurs équipés spécialement pour la lutte contre l'incendie.
+Istanbul possède un remorqueur de construction allemande assez âgé, en réparation en décembre 91. Il est simplement équipé d'une pompe d'extinction capable de projeter un jet d'eau jusqu’à 15 mètres. Pour sa propre protection, le remorqueur dispose de rampes qui diffusent de l'eau pour former un écran thermique.
+- Fixes : des pompes fixes sont disposées le long des quais de transbordement. L'état de ces pompes, laissées aux soins de la DP qui en a la charge, est vétuste. Ces moyens sont complétés par les citernes et les manches de la brigade municipale des pompiers.
+c) Conclusion : la précarité de ces moyens rend quasi inefficace toute intervention : aucun support organique, si ce n'est la DP dont le personnel n'est pas formé à la sécurité, et peu de moyens, lesquels sont déjà bien vétustes. Ceci permet de penser qu'Istanbul n'a que peu de soucis pour la sécurité de son port, et compte plutôt sur les installations propres à chaque navire pour se prémunir d'éventuels sinistres. Un incendie s'est déclaré il y a trois ans sur un navire à quai. Ce navire a été débordé et s'est consumé en entier au milieu du Bosphore sans que rien n'ait pu être tenté.
+Pompiers tel. 110
+
+4.8. Douane – Police
+- Pas de douane au débarcadère de DOLMABAHCE.
+- Le cloisonnement du débarcadère est assuré par la police militaire (ASIZ) et la sûreté civile.
+- Douane : tél. : 143.21.49
+- Police : adresse  Turizm polisi - Alemdar Karakolu Yerebatan Cad - Sulthanahmet (près de Sainte Sophie). tél. : 528.53.69.
+
+Mai 1996 - LA FAYETTE - L’équipe de quai turque au quai de Dolmabahce était composée :
+- de jour de 3 officiers et 2 QMM
+- de nuit d’un officier et de 2 QMM.
+En outre, une voiture de police était présente en permanence à proximité du quai.
+Police tel. 155
+
+Janvier 2023 – Alsace : 
+Un véhicule de police était stationné en permanence et un bâtiment avec dispositif de contrôle des sacs et personnel (type aéroport) était en place ainsi qu’une équipe effectuant un contrôle visuel du badge d’accès fourni par les autorités locales ainsi que de la carte de permissionnaire.
+
+LANGUEDOC – JUIN 2023 : 
+Idem.
+
+4.9. Autorisations diverses
+Manœuvres AVIA - Les autorités refusent généralement les vols d'entraînement et de liaison. En tout état de cause, il est impératif, pour les vols demandés :
+- qu'ils aient lieu pendant l'escale et non le transit ;
+- qu'ils se fassent au-dessus de la mer et non de la terre ;
+- que le plan de vol avec indicatif, type, nom du chef de bord, date, heure soit déposé à au moins J- 5;
+- qu'il n'y ait pas d'appareil photo à bord de l'aéronef.
+Plongée : Il est possible d’effectuer des plongées mais avec un plongeur turc systématiquement.
+Mai 1995 - L’utilisation des fréquences suivantes n’a pas été autorisée : 263.8 Mhz, 2847 Khz, 2259 Khz, 4204 Khz, 16791 Khz.
+2015 : Lors de l’escale du Forbin, l’organisation des plongées a été délicate.
+les Turcs ont accordé l’autorisation de plongée, sous réserve de la présence de plongeurs turcs (confirmation d’autorisation par les turcs, mise en alerte de l’hôpital militaire avec caisson) ;
+à la première plongée, les plongeurs turcs ont exigé de disposer d’une embarcation, ce qui avait été refusé au Forbin lors du briefing avec les autorités. La plongée a donc été retardée le temps que les plongeurs turcs acceptent une mise à l’eau par le quai.
+le DP turc a exigé de passer en revue les dispositions préalables à la plongée (pavillon A, immobilisation des LA, présence d’O2 avec le DP, etc. Pour éviter toute perte de temps, il a fallu le convaincre de faire confiance au DP Forbin.
+Le quai Sarayburnu est très mal équipé pour les plongeurs. Pas d’échelle, les slips ont été comblés au béton. Le ravitaillement du Forbin par barges (gasoil, poubelles) a empêché la mise à l’eau le premier jour, lorsque l’autorisation a enfin été obtenue.
+A retenir : prévoir la mise à l’eau d’une embarcation, en insistant sur l’aspect « sécurité » et le fait que les plongeurs turcs en auront également besoin.
+
+Janvier 2023 - Alsace : 
+Les autorisations pour réaliser des plongées sous coque ont été facilement obtenues mais un accompagnement par des plongeurs militaires turcs a été imposé. Ces derniers ont été arrangeants, compréhensifs et ponctuels. Ils n’ont pas imposé la mise à l’eau d’une embarcation et ont assumé les échanges avec les autorités portuaires et la chaîne santé. La visibilité est bonne, en revanche un courant pouvant aller jusqu’à 1,5 nd et variable en fonction de la profondeur a été observé.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassadeur de France (en poste à ANKARA) M.Paul Poudade 
+Enis Behic Koryurek - SOKAK 8/4 - CANKAYA - ANKARA
+(mission militaire)
+- Consul Général de France à ISTANBUL (en février 2023) : 
+M. Olivier Gauvin – olivier.gauvin@diplomatie.gouv.fr 
+Le Consul Général réside au palais de France, 22 Nuri Ziya Sohagi.
+Tel.: (0212) 334 87 11
+Tel.: 0 (212) 243 18 53
+Les services du consulat sont installés : 8 Istiklal Caddesi.Quartier Taksim. Istanbul.
+Tél. :(0212)243.18.52 ou 53 (heures de bureau)
+        (0212)243.43.87 ou 88 ou 89 (HNO).
+En cas d’urgence, une permanence est assurée 24h/24, 7 jours sur 7.
+b) Militaire
+- Attaché de Défense près l'Ambassade de France en Turquie (en février 2023) : un capitaine de vaisseau, assisté par un adjudant-chef de l’Armée de terre.
+Il existe également un LCL Attaché de Gendarmerie et un ICETA Attaché d’armement.
+La mission militaire est installée à ANKARA : Enis Behic Koryurek, 8/4 - Cankaya - Ankara.
+Tel : + 90 312 455 46 20 (fixe) - + 90 533 438 86 94 (portable).
+Fax : 19 90 312 441 12 44.
+c) Personnalités françaises diverses
+Nombreux cadres et industriels français.
+- Associations nationales
+Association Démocratique des Français à l’Etranger (ADFE)
+Istaikal Caddesi n°8 Taskim
+Président : M. Yves Joël MERDRIGNAC
+Tel. : (0212)243.37.17
+- Fédération Nationale des Anciens Combattants Résidant hors de France
+Président : M. Eugène ROCCA
+Tel. : (0212)248.42.58
+- Le Souvenir Français
+Délégué général : M. Eugène ROCCA
+Tel. (0212)248.42.58
+Délégué général adjoint : M. Claude MALFROID
+Tel. : (0216)338.79.99
+- Union des Français de l’Etranger
+Istiklal Caddesi n°8 Taksim - 80090 ISTANBUL
+Président : M. Yves-Marie LAOUËNAN
+Tel. : (0212)248.89.18
+- Amicale ‘’La Passerelle’’ (Association des familles franco-turques)
+Istiklal Caddesi n°8 Taskim
+Présidente : Mme. Geneviève GÜNEY
+Tel. : (0216)339.54.58
+- Association amicale franco-turque d’ingénieurs
+Ihlamur, Nisantasi SK. KARAN apt, N° 53 :8
+80200SISLI-ISTANBUL
+Président : M. Azat Can ISKENDER
+Tel. (0212)240.71.56
+- Association culturelle ‘’Turquie-France’’
+22 Nuru Ziya Sokak Beyoglü
+Président : Me. Sahir Talat AKEV
+Tel. (0212)246.01.22/23 
+- Istambul accueil (Accueil et information des nouveaux arrivants)
+Présidente : Mme. Anita GUILBOT
+Tel. (0212)257.34.10
+- Union des Français d’Istambul (Association de sports et loisirs) c/o SOFRA
+Tophanelioglu Caddesi
+Arduman is Merkesi A Blot Kat 1
+Altunizade
+Président : M. Denis ANDRE
+Tel. (0212)223.93.26
+Tel. du siège de l’Union : (0212)224.18.65
+- Institut français d’Istanbul
+Centre culturel et de coopération linguistique situés à la même adresse que l’union des français d’Istanbul.
+Tèl : (0212) 244 44 95
+Fax : (0212) 249 48 95.
+- Lycée francophone M.Michel GOUPIL
+Directeur du lycée St Benoît 
+PK 330 KARAKOY
+80003  ISTANBUL
+Tél : (0212) 244 10 26 - 244 30 36
+Fax : (0212) 249 45 38
+
+5.2. Autorités locales
+Civiles :
+- Gouverneur d'Istanbul (Préfet), 
+- Maire d'Istanbul.
+- Ambassadeur, délégué du ministre des affaires étrangères à Istanbul ;
+- Secrétaire général de la Marine du Grand Istanbul,
+- Représentant du ministre des affaires étrangères à Istanbul.
+Militaires :
+- Vice-Amiral d'Escadre, Commandant la région maritime nord (COMSARNORTH) ;
+- Vice-Amiral, Commandant la Flotte - réside à GOLCUK ;
+- Vice-Amiral, Commandant les Ecoles Navales ;
+- Contre-Amiral, Commandant l'Ecole Supérieure de Guerre Navale ;
+- Contre-Amiral, Commandant le groupe de patrouilleurs de surveillance rapide ;
+- Contre-Amiral, Commandant les détroits du Bosphore ;
+- Capitaine de Vaisseau, officier OPS près COMSARNORTH ;
+- Capitaine de Corvette, chef du protocole, préfecture maritime Nord ;
+- Général d'Armée, Chef d'état-major du commandement des forces terrestres,
+- Général de Corps d'Armée, commandant du 3ème corps d'armée ;
+- Général de division, commandant de l'académie militaire de l'air ;
+- Commandant des Académies de guerre.
+
+5.3. Visites
+a) Visites :
+- Un officier du protocole de COMSARNORTH monte à bord dès l'arrivée au mouillage. Il sert de guide pour les visites protocolaires.
+- Remarque : il est d'usage en Turquie d'utiliser toujours le prénom avec le nom.
+- Bien que les Turcs accordent une grande importance aux relations protocolaires, les visites en retour sont généralement faites par des personnes de rang nettement subalternes.
+- une visite particulière du musée de la marine a été organisée par l’officier de liaison pour le commandant
+
+b) Déjeuner officiel
+Août 1999 - CDT BIROT : un déjeuner a eu lieu le premier jour d’escale en présence de:
+                                      - CA HASSAN NOSGIT, CEM et représentant de COMSARNORTH
+                                      - officier de protocole (rang CC)
+                                      - officier de liaison (rang CC)
+                                      - M. Eric Lebel, consul général.
+
+Forbin - Juillet 2015 : Un déjeuner officiel a été organisé le premier jour en présence uniquement d'invités militaires de la TNSAC (Turkish North Sea Aera command). Le deuxième jour, un déjeuner a été organisé dans l'un des cercles des officiers turcs au profit quatre officiers du bord.
+
+c) Coquetèles
+- Même si l'escale n'est pas officielle, un coquetèle a généralement lieu à bord.
+- La seule réception éventuellement donnée par les Turcs est un coquetèle pour une vingtaine d'officiers présidée par le COMSARNORTH au club des officiers de Kalendar (nord d'Istanbul).
+Juin 1999 : CHAMPLAIN : un coquetèle a été offert à bord le premier soir d’escale pour 120 personnes. Une cérémonie de remise de médaille a eu lieu au palais de France en l’honneur d’un général turc.
+Juillet 2015 : dans le cadre d'une action de soutien aux exportations, des visites du bord et des présentations dynamiques et un cocktail ont été organisés à bord. L'activité se déroulant pendant la période du Ramadan. Le cocktail n'a commencé qu'au coucher du soleil. Il est de tradition que la rupture du jeune s'effectue par une soupe de lentilles chaude. Le bord a accueilli notamment l'amiral commandant la TNSAC. 
+Visite officielle : le commandant a rendu visite au chef d'Etat major de l'amiral commandant la TNSAC.
+
+LANGUEDOC – JUIN 2023 : 
+
+d) Cérémonies
+Lors des escales à Istanbul, trois cérémonies sont traditionnelles :
+- Jet de gerbes à la mer à la mémoire du Bouvet coulé en 1915 ;
+- Dépose de gerbe au monument d'Ataturk, place Taksim, au centre d'Istanbul. Cette cérémonie, franco-turque, implique l'envoi préalable d'une banderole de gerbe à l'attaché de défense par la valise. Y participent une section en armes (avec clairon) et l'attaché de défense, qui proposera une mention à inscrire au livre d'or du monument.
+- Dépose de deux gerbes au cimetière de Férikoy aux mémorials des soldats français de la guerre de Crimée et de la guerre de 14-18 ; la cérémonie est purement française.
+
+5.4. Presse et information
+Visite du bâtiment
+- La nécessité des conférences de presse est laissée à l'appréciation de l'attaché de défense, assisté par l'attaché de presse au consulat général. 
+- Il est recommandé de limiter les visites du bâtiment :
+- aux cadres et écoles de la Marine turque ; 
+- aux groupes et écoles françaises désignés par le consulat avec préavis donné aux autorités turques.
+Recommandations aux personnes en relation avec les Turcs 
+Principes :
+- Les Turcs sont Musulmans mais n'aiment pas être pris pour des Arabes. Leur origine est l'Asie centrale (Turkménistan), ils se considèrent Européens depuis 1923.
+- Ils sont patriotes ardents jusqu'à être ombrageux.
+- Ils sont rigoureux à l'excès sur le secret militaire.
+- La police n'est pas brutale mais intransigeante sur le règlement.
+- Les relations franco-turques sont en nette amélioration. La France, pour certains, demeure toutefois suspecte de préférer la Grèce à la Turquie, et de nourrir des sympathies pour la rébellion Kurde dans le Sud-Est.
+Application :
+- Respecter absolument tous les symboles nationaux et l'effigie d'Ataturk (monuments, drapeaux, insignes, photos, cartes postales ou billets de banque).
+- Si on demande "comment trouvez-vous la Turquie ?" la réponse doit être élogieuse. C'est simple et souvent vrai.
+- Respecter la police et les militaires. Toute insulte, même pour affaire privée, vaut la prison ; tout geste déplacé, de graves ennuis.
+- Se déchausser dans les mosquées et y conserver de la retenue. Les vêtements religieux sont interdits sur la voie publique.
+- Eviter d'évoquer les questions arménienne, kurde, grecque.
+- S'il y a déprédation, c'est l'addition ou la prison.
+- Si en conduisant, vous avez un accident corporel, adressez-vous tout de suite à un policier (uniforme bleu avec casquette bleue) (1). Il n'en manque pas.
+- Les "dealers" de "hash-hash" peuvent être des provocateurs.
+- Bien se rappeler que l'uniforme est une sécurité supplémentaire.
+(1) La police militaire est en treillis kaki avec casque blanc lettres rouges "AS-IZ".
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Nouvelle Livre turque. 1 TRY = 0.05017 euro (2023). Attention : l’état des monnaies demandé est rarement respecté par la banque. L'acheminement à bord des devises a été assurée par le trésorier - payeur du consulat général de France à Istanbul.
+Le change en ville est légèrement plus avantageux que le taux de chancellerie. 
+
+Janvier 2023 - Alsace : L’état des monnaies a été respecté. Un déplacement au Consulat de France à Istanbul a cependant été nécessaire. Une livraison le long du bord par convoyeur de fonds aurait été préférable.
+
+6.2. Postes – Courrier
+La poste centrale (ouverte 24/24) se trouve sur la YENI POSTAHANE CADDESI entre la gare de SIRKECI et la mosquée YENI CAMII. D'autres bureaux de poste existent :
+- à BETOGLU : face au consulat britannique près du carrefour de GALATASARAY (8h-20h sf dim)
+- à TAKSIM : CUMHYRIYET CADDESI.
+Le bureau de poste le plus proche de Dolmabahce se trouve à Ismet Inonu Caddesi, près de l’université. Il n’est pas ouvert en permanence (fermé le week-end).
+Attention : il y a deux sortes de timbres locaux. N’utilisez pas les timbres ayant un T ou un M. Ils sont réservés au régime postal intérieur turc.
+Le courrier en timbres locaux s’expédie très facilement à partir des bureaux de poste ou hôtels (il y a peu de boîtes aux lettres). On trouve les timbres dans tous les bureaux de poste.
+Forbin – juillet 2015 : Le retour d'expérience de l'escale fait apparaître que la réception des dessertes postales courrier est possible à condition de transmettre à la mission militaire et à l'agent maritime la date, le numéro de vol d'arrivée de la dépêche mais également tous les codes barres figurant sur les sacs postaux. 
+L'envoi des dépêches postales au départ d'Istanbul est compliqué. L'agence postale de l'aéroport d'Istanbul refuse de respecter la convention de l'Union postale universelle et exige l'ouverture de tous les sacs scellés. Ce qui n'est pas acceptable. Par conséquent, après avoir du MAE, la dépêche postale a été envoyée par valise diplomatique.
+
+Janvier 2023 – Alsace : 
+Aucune dépêche n’a été réceptionnée. Le SPID considère toujours que la destination n’est pas fiable.
+
+LANGUEDOC – JUIN 2023 : 
+Aucune dépêche.
+
+LYRE – Avril 2025 :
+Dépêche postale effectuée. Pas de difficultés rencontrées.
+
+6.3. Téléphone
+Bon système de télécommunication dans l’ensemble. 
+Il faut se procurer des jetons (grande taille : BUYUK BOY JETON) ou une télécarte (60 ou 100 unités) pour appeler d’une cabine.
+Le prix des cartes téléphoniques est plus cher chez les commerçants qu’à la poste (Les cellulaires Français en norme GSM sont utilisables en Turquie grâce à des accords signés avec Turcell et Turktél GSM.
+Les cabines téléphoniques de DOLMABAHCE sont à cartes. 
+Mise à dispositions du bord des l’arrivée de quatre portables et de leurs chargeurs respectifs par le ship. Chacun des téléphones a accès à l’international. Le ship a relevé avant de les remettre et à la restitution le compteur d’unités des quatre portables.
+Les portables ont été distribués comme suit :
+- un pour le commandant
+- un à la coupée comme téléphone d’urgence pour l’Officier de Garde et le pointage du personnel en NRP.
+- deux à la coupée pour les appels venant des familles (numéros transmis par message par le bord).
+Malgré la position du bâtiment au mouillage, pour l’ensemble, les liaisons étaient de bonne qualité à condition, de se trouver sur les extérieurs.
+Il est à noter qu’il n’a pas été possible d’obtenir auprès du ship les numéros d’urgence, invoquant les difficultés linguistiques, tous les problèmes rencontrés devant gérés par son intermédiaire.
+Procédures d’appel :
+- vers la France – 0033 + numéros à neuf chiffres,
+- de la France – 00 90 536 pour un portable ou 00 90 212 pour un fixe à Istanbul + numéros à sept chiffres.
+- indicatif local pour les usagers de la carte France Télécom – 00 800 33 11 77.
+
+Janvier 2023 - Alsace : 
+L’agent maritime a fourni au bord cinq téléphones portables attribués au commandant, au commandant en second, à madame le médecin, au commandant adjoint « Equipage », au commissaire et à l’officier de garde.
+Il a été proposé aux marins d’acquérir des cartes SIM via l’agent maritime. Le coût de ces cartes a ensuite été retranché de l’avance de sole en devises. Il est néanmoins compliqué d’obtenir un grand volume de cartes SIM. Une pièce d’identité doit être fournie pour chaque carte achetée. L’agent maritime a pu passer par des intermédiaires mais peine à répondre à la demande.
+
+LANGUEDOC – JUIN 2023 : 
+Il a été proposé aux marins d’acquérir des cartes SIM via l’agent maritime. Le coût d’une carte était de 30€ pour 20Go de data.
+
+6.4. Transports locaux
+Dans Istanbul
+- Les taxis (taksi) sont peu onéreux. En ville, privilégier un taxi avec taximètre en prenant garde au tarif programmé : "Gunduz" (jour) jusqu'à minuit et "gece" (nuit) au-delà.
+Les taxis sont de couleur jaune. Il faut exiger qu’ils démarrent le compteur. La taxe est majorée de 50% la nuit.
+- Les bus sont également bon marché : tickets en vente aux principaux arrêts.
+- Les "dolmus" (prononcer "DOLMOUCHE") sont des taxis collectifs, souvent bondés, dont il est difficile de connaître l'itinéraire.
+- Le métro (8 stations) de la place Aksaray au quartier d'Eyup en passant par Kariye Camii.
+- Les bateaux (steamers) qui traversent le Bosphore :
+Départ de Kadikoy Iskelesi vers la gare d'Asie de Haydarpasa ; 
+Départ de Sirkesi Iskelesi (pont de Galata côté Eminonu) vers la rive d'Asie (Yalova).
+- La voiture de location : fortement déconseillée en raison du trafic anarchique à Istanbul et du fait qu'en cas d'accident, un étranger a toujours tort. Ne louer que dans des compagnies internationales et de préférence un véhicule avec chauffeur.
+Agences:
+Avis 
+Cumhuriyet Caddesi
+Elmadag
+Tel.: (0212)241.29.17
+Fax: (0212)246.52.56
+Budget
+Cumhuriyet Caddesi 13/1
+Taskim
+Tel.: (0212)253.92.00
+Fax: (0212)256.26.11.
+Compagnies aériennes :
+Air France
+Cumhuriyet Caddesi n°1 Taskim
+Tel.: (0212)254.31.93
+Fax: (0212)249.43.34
+Turkish Airlines
+Cumhuriyet Caddesi n°10 Taskim
+Tel. : (0212)252.11.06
+Fax : (0212)249.44.46.
+Liaisons internationales :
+- AIR FRANCE : Cumhuriger Caddesi 6 - près de Taksim - Tel : 143.24.24.
+- Terminal Aéroport de Yasilkoy : 573.73.60.
+- Gare de Sirkea (lignes européennes) : 527.00.50
+- Gare de Haydarpasa (lignes asiatiques) : 336.04.75.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Mazout 
+La livraison s'effectue par l'intermédiaire du shipchandler qui prend contact avec la société agréée qui s'approvisionne directement aux raffineries.
+- La délivrance est effectuée par chalands uniquement (pas de possibilité sur le quai) qui peuvent avoir une capacité de 50 à 200 m3 maximum et un débit moyen de 50 m3.
+- Le mazout a les mêmes caractéristiques que les 50/50 marine ou F 77.
+Gazole
+Juillet 2002 - Courbet - A ravitaillé en gazole au mouillage. La barge, fournie par la société BAYTUR TRADING, est arrivée très rapidement, le pilote ayant eu un contact avec la société pour confirmer l’heure de mouillage. Barge de 40 m de long, bien défendue par des pneus. Gazole coloré en rouge, débit 100 m3/h, prestation de qualité.
+
+Janvier 2023 – Alsace : Ravitaillement par barge (UNERCO Petrol). Certificat d’analyse conforme. 
+Barge très ponctuelle, bien défendue avec des pneus. Débit max de ravitaillement 100m3/h, prestation de qualité. Communication difficile (anglais approximatif du personnel de la barge). L’ensemble des documents est signé avant le ravitaillement. Attention : peut inclure la signature de la facture. Néanmoins la quantité facturée correspondait à la quantité demandée par le bord : le pompage est stoppé par l’équipage de la barge lorsque que la quantité demandée par le bord est atteinte.  Gasoil de couleur rouge. 
+
+LANGUEDOC – JUIN 2023 : 
+Ravitaillement par barge. Débit moyen 80m3/h
+
+CMT LYRE – AVRIL 2025 :
+Ravitaillement par barge, certificat en anglais avec bouteilles d’échantillon, raccord en tape à visser 4 trous fournis par la barge, absence de raccord OTAN. Seul le capitaine parle anglais, la barge fournit un arrêt d’urgence portatif pour stopper leurs pompes. Présence d’un compteur sortie pompe. 
+
+7.2. Eau
+La livraison est effectuée par chaland affrété par le shipchandler, l'eau fournie par la compagnie d'état. La livraison minimale est de cinquante tonnes, le bord signe un récépissé. Pas de difficulté rencontrée dans le branchement (raccord mixte OTAN vissé/Guillemin 45 ou raccord Otan diamètre 70) ou le respect des horaires convenus. 
+L’eau est délivrée par barge de 50 tonnes ou par bateau citerne d’environ 400 tonnes sur demande du bord. Le débit est d’environ 30 tonnes/heure.
+Les compteurs sont relevés avant et après chaque mouvement.
+Pour les CMT, un document établi par le bord permet de limiter le nombre de mouvement (2 pour 5 jours) et les frais engagés.
+La livraison est systématiquement facturée pour 50 tonnes, quelque soit la quantité effectivement livrée.
+Lors de la délivrance d'eau douce, le personnel du bateau citerne délivre des bons avec les valeurs du compteur avant et après délivrance. Il demande au personnel du bord de contrôler le compteur et de signer les bons. Le prix de la Tonne est de 14.6 dollars
+Entreprise:
+YUSUF REIS DENIZCILIK
+Izzettin sok No: 1/7 Kadiköy-Istanbul 81320
+Tel: 0216-349 88 68. Fax 0216- 349 88 75
+La compagnie délivrancière REISSU est aussi très ponctuelle.
+L’eau peut être également fournie par barge tous les deux jours via la société GEDON, dont le shipchandler, Mr CEM ISMEN, parle Français.
+Un récépissé d’embarquement d’eau, ou figure la quantité exacte délivrée, est signé à la fin de chaque livraison. L’eau n’est pas potable et a nécessité une surchloration à 9 mg/tonne. Le raccord utilisé a été un raccord Guillemin de DN 70.
+Forbin – juillet 2015 : Branchement sur le quai. Eau de ville, certificat de potabilité demandé à la ville mais non reçu. 
+
+Janvier 2023 – Alsace : 
+Le raccordement se fait directement sur le quai. Pas de difficulté de branchement (raccord mixte OTAN vissé/Guillemin 45 ou raccord Otan 70). Le débit permet un raccordement direct au réseau du bord, et de dessaler la coque en parallèle (Y directement sur le quai).
+Le certificat d’analyse est rédigé en langue turque, pas de possibilité d’obtenir un certificat en anglais.  Suite analyse du bord, l’eau présente une turbidité élevée ainsi qu’un fort taux de chlore. Eau déclarée impropre à la consommation (mise à disposition de bouteilles d’eau pour l’équipage). 
+Les quantités ont été relevées avant la mise en distribution et à la fin de l’escale. 
+
+LANGUEDOC – JUIN 2023 : 
+Alimentation en continu par le quai durant l’escale avec l’utilisation d’un raccord OTAN. 
+Eau non potable (chlore libre : 081mg/l ; chlore total : 0.95mg/l ;ph : 7.63 ; turbidité : 0.33 NFU ; dureté : 15.95 μS/cm ; T° : 23.7 °C).
+
+
+7.3. Eaux noires – eaux usées – ordures ménagères
+
+Eaux usées :
+Vidange par barge 
+Nota - la pollution dans la ville est énorme, 80% des habitation sont chauffés au charbon, installation du gaz en cours. Les bâtiments doivent fournir un certificat MARPOL pour ne pas prendre de barges à eaux usées sinon un prélèvement sera effectué aux abords du bâtiment et le test se révélera toujours être positif car le Bosphore est très pollué. Il est donc préférable de louer les services d’une barge car l’amende est disproportionnée par rapport à la location.
+
+Eaux noires :
+Compte tenu de la réglementation en vigueur à Istanbul concernant le rejet des eaux noires et usées, le bâtiment vidange tous les jours ses caisses à eaux noires dans des barges affrétées par le shipchandler.
+
+LANGUEDOC – JUIN 2023 : 
+L’évacuation des déchets a été effectuée par barge. Aucun tri sélectif n’est fait.  
+
+LYRE – Avril 2025
+Les vidanges des ordures ménagères et de la caisse à eaux usées ont été effectuées par barge à couple du bord (barge identique). Intervenants très réactifs. Bonne communication. 
+
+7.4. Electricité
+Pas d’information.
+
+7.5. Vivres - Coopératives - Coquerons – Fournisseurs
+La Sté GEDON S.A prend en charge toutes les questions logistiques (vivres, eau, citernes, téléphones, fuel, excursions...). Son agent, M. CEM ISMEN est francophone, disponible et efficace.
+Ponctualité dans les livraisons et bonne qualité des produits, factures claires et détaillées, accepte un paiement en euros, en dollars ou en livres Turques.
+Cet agent portuaire est imposé par le consul général.
+Société GEDON
+6 GAZETECILER SITESI MENEKSE SOKAK A 1 – 3 ISTANBUL
+Tél : 19 20 (212) 281 04 51
+Fax : 19 90 (212) 281 13 63
+Le shipchandler a déjà offert gracieusement un yacht pour une dizaine de personnes pour effectuer la remontée du Bosphore.
+Forbin 2015 : Les marchandises sont de bonne qualité, mais compte tenu de l'excès de zèle des autorités portuaires, douanières et portuaires, il est difficile de faire respecter les horaires de livraison demandés.
+
+LYRE – Avril 2025
+
+Contacts par mail :
+To: cem@gedon.comCc: steve.gylphe@diplomatie.gouv.fr
+
+Les commandes ont dû être passées très en avance dû aux week-ends et à la fin du ramadan.
+Ponctuels, livraison cohérente et produits de très bonne qualité. 
+Ne pas hésiter à demander et commander du pain et des viennoiseries chaque jour de l’escale.
+Attention, bien vérifier les factures (erreur de prix).
+
+7.6. Fournitures diverses
+Pas d’information.
+
+REPARATIONS
+
+Il existe trois chantiers navals de réparations :
+Arsenal militaire sur le Corne d'Or (rive Nord) :
+- 2 docks flottants (pour navires de faible tonnage)
+- 3 ou 4 slips
+- 4 grues.
+Chantier naval civil sur le Corne d'Or (rive Nord) :
+3 bassins de radoub.
+Chantier de réparations navales à Istinye dans le Bosphore :
+2 docks flottants.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+A Istanbul, l’eau du robinet est considérée comme potable, cependant dans tous les restaurants et les hôtels, de l’eau minérale est servie. Les Turcs consomment eux mêmes de l’eau minérale. Nous n’avons pas rencontré de problème particulier sur le plan sanitaire.
+Il n’y a pas de prostitution sur la voie publique, mais le racolage par des rabatteurs est fréquent.
+
+Janvier 2023 – Alsace :
+ Recommandation de l’attaché de défense : ne consommer que de l’eau embouteillée.
+
+LANGUEDOC – JUIN 2023 : 
+Idem
+
+9.2. Règlement de santé
+- Le certificat d'exemption de dératisation et la déclaration maritime de santé n'ont pas été demandés.
+- Aucune vaccination n'est exigée.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pour obtenir l'évacuation d'un malade ou d'un blessé vers un hôpital, il faut s'adresser aux militaires turcs de l'embarcadère (hôpital militaire) ou au shipchandler présent sur le quai en journée (hôpital civil).
+Un QM a du être hospitalisé en urgence au « ALMAN HASTASI DEUTSCHES KRANKENHAUS HOSPITAL » tèl : (0212) 293 21 50. L’évacuation ainsi que les formalités d’admission ont été totalement gérées par le shipchandler de la société GEDON bien que le bâtiment se trouvait en transit dans le Bosphore.
+Un écho Doppler membre inférieur droit et un avis spécialisé ont été demandés à l’hôpital Allemand ALMAN HASTASI au profit d’un SM et un bilan radio au profit d’un QM. Les examens ont été programmés par l’intermédiaire du shipchandler et de l’équipe médicale Allemande.
+Le niveau d’équipement de la structure est bon mais elle fonctionne sur le mode d’une clinique donc pousse un peu à la consommation d’examens et de consultations, par ailleurs très peu de personnel parle l’anglais et aucun le français. Pour des raisons de continuité de soins et de suivi, l’urgence différable du SM nécessitant un geste chirurgical a été rapatrié. Deux Rapasan (sans rapport avec l’escale) ont été effectués par voie aérienne, les modalités de transport à Istanbul ont été réglées sans problème par le ship.
+
+9.4. Hôpitaux et formalités d'admission
+Possibilités de soins dans des hôpitaux turcs (civils et militaires) et dans des hôpitaux étrangers. La qualité des soins dispensés dans les hôpitaux turcs reste inférieure à celle des hôpitaux étrangers où le plateau technique est plus développé.
+
+- Hôpitaux militaires turcs :
+Hôpital naval turc : hôpital Deniz Hasthanesi dans le quartier Kasim Pasa ;
+Hôpital interarmées régional : Haydarpasa, Eyitim Hastanesi 
+(tel: 346.26.OO) situé à 25 mn du débarcadère. Bon plateau technique avec la plupart des spécialités. A préférer à l'hôpital naval. S'adresser aux autorités militaires turques pour l'admission.
+- Hôpital civil turc : PASTEUR dans le quartier TAKSIM à 500 m du débarcadère. Qualité des soins moyenne.
+- Hôpitaux étrangers :
+AMERICAN HASTANESI : (1) 231-40-50
+ALMAN HASTANESI (1) 151-71-00
+ITALYAN HASTANESI : (1) 149-97-51
+Le rapatriement pour les cas nécessitant de la durée reste conseillé ; il s'effectue par l'intermédiaire du consulat (tel : 143-18-52) qui fait viser le passeport de l'intéressé.
+Avril 1995 : CDT BIROT : il a été nécessaire de réaliser un bilan radiographique et une TDM cérébrale pour un marin du bord à 04h30. Par l’intermédiaire du shipchandler, il a été possible d’avoir très rapidement une embarcation et une camionnette pour le transport à l’hôpital américain d’Istanbul (choisi par le médecin du bord). Le bilan a été très rapide avec de très bonnes conditions techniques.
+-SAMU : 112.
+-SOS Médecin : Société Eurasis
+Elmadag
+Tel.: (0212)227.90.95.
+-Hôpital internationnal
+Istambul Caddesi n°82
+Yesilkoy
+Tel.: (0212)663.30.00.
+-Hôpital allemand (Alman Hastanesi)
+Siraselviver Caddesi n°119/A
+Taskim
+Tel. : (0212) 293 21 50
+Fax : (0212) 244 30 50
+Organisme d’assistance :
+Mondial Assistance Turquie (correspondant MAF et FSIA)
+Büyükdere Caddesi n°116/6
+Tel. : (0212)288.37.34 ou 26.47
+Fax : (0212)266.19.12.
+Europe Assistance
+Karabas Caddesi Deniz Ishani 1/7 
+Karakoy
+Tel. : (0212)245.61.75 ou 67.30
+Fax : (0212)252.26.77.
+Les pompiers locaux ont très mauvaise presse auprès des expatriés français, leurs techniques de brancardage et de désincarcération sont des plus rustiques.
+
+Janvier 2023 – Alsace :
+Structures recommandées par l’attaché de défense. Absence de RETEX sur cette escale.
+
+Numéros d’urgence - Ambulance : 112 - Gendarmerie : 156 - Police : 155 - Pompiers : 110 
+Hôpitaux conventionnés avec le groupe Inter Mutuelles Assistance (IMA)
+Hôpitaux du groupe ACIBADEM :  ACIBADEM TAKSIM : 0212 273 4444  ACIBADEM INTERNATIONAL : 0212 468 44 44  ACIBADEM ALTUNIZADE : 0216 649 44 44  ACIBADEM MASLAK : 0212 304 44 44  ACIBADEM KADIKOY : 0216 544 4444
+Hôpitaux MEDICAL PARK : 0212 453 1000 
+9.5. Drogue
+Juillet 1998 – MONTCALM - Un membre de l’équipage a été agressé et dépouillé de ses biens sous l’emprise de drogues administrées à son insu par un turc avec lequel il avait sympathisé. Et ce malgré une mise en garde qui avait été faite à l’encontre de certains turcs francophones, qui offrent des confiseries (gommes à mâcher...), dont les effets sont semblables à ceux des drogues.
+Octobre 1998 - BERRY - Avertissement du consulat, se méfier des maghrébins francophones qui lient amitié puis offrent des boissons ou yaourts avec de la drogue puis dépouillent les marins.
+
+DISTRACTIONS
+
+10.1. Sport
+La pratique d'activités sportives est chère à Istanbul (propos recueillis auprès de Français résidant à Istanbul).
+Il y a un stade (Inönü Stadyumu) en face du quai Dolmabahçe.
+Piscines avec transats à l’hôtel HYATT, au club « LE MIX ». Prix : 1 million (23 Frs).
+En dehors d'Istanbul, il est possible de faire :
+- de la plongée sous-marine,
+- de la pêche.
+Plongée sous-marine : la plongée sous-marine à l'aide de bouteilles à oxygène et la pêche sous-marine sont actuellement interdites dans les eaux turques.
+Il existe pour les étrangers des battues organisées par les agences de voyages turques spécialement agréées par le Ministre de l'agriculture. Une liste des agences peut être obtenue auprès de l'Union des Agences de Voyages : Cumhyriyet Caddesi 187, Elmadag Istanbul.
+La pêche : la pêche sportive, avec un équipement d'amateur, est autorisée sans permis spécial, en mer ou en rivière, dans les zones non prohibées.
+Il est possible de courir dans YILDIZ PARK situé à environ deux kilomètres du mouillage du palais DOLMABAHCE (entrée : 500 livres turques).
+
+10.2. Clubs officiers - Foyers du marin
+Il existe à Istanbul l'UNION FRANCAISE, qui est un club "privé", susceptible de donner des soirées en l'honneur des marins français, regroupant des Français travaillant en Turquie et de Turcs (ou autres nationalités) parlant le français. Les locaux sont ouverts aux marins à l'adresse : Mesrutnyet Caddesi 233 - Beyoglu - Istanbul.
+
+10.3. Excursions
+Visite guidée d’Istanbul et de ses principaux centres d’intérêts (Topkapi - Mosquée Bleue - Sainte Sophie - Grand Bazar).
+Quelques conseils :
+- Topkapi : ouvert tous les jours, sauf le mardi, de 09H30 à 17H00. Entrée payante,
+- Mosquée bleue : ouverte de 08H00 à 18H00 tous les jours. Entrée gratuite,
+- Sainte Sophie : ouverte tous les jours, sauf le lundi, de 09H30 à 16H30. Entrée payante,
+- Musée archéologique : ouvert tous les jours, sauf le lundi, de 09H30 à 17H00. Entrée payante,
+- Grand bazar : fermé le dimanche,
+- Kariye Camii : ancienne église Saint-Sauveur in Chora, transformée en mosquée après la prise de la ville. Les peintures murales et les fresques, considérées comme les plus belles du monde. Fermé le mercredi.
+Croisière sur le Bosphore : départ tous les jours à 10h30 devant le marché égyptien - retour 16h30 - repas (prix non compris) lors d’un arrêt sur une des deux rives de la Mer Noire.
+Août 1999 - CDT BIROT - La liste des excursions a été reçue par message de l’attaché de défense. Deux types d’excursions ont été retenus : l’une durant la journée entière, l’autre d’une demi-journée. La plus longue permettait de découvrir le circuit dit « La Favorite », incluant la visite de Topkapi, Saint-Sauveur, Sainte-Sophie, la Mosquée Bleue, la citerne ; le déjeuner était compris. L’organisateur était l’agence Pacha-Tours proposée par le shipchandler. Très bonne organisation, guide intéressant pour un prix raisonnable.
+
+10.4. Spectacles
+- Les cabarets en ville offrent des spectacles de qualité très moyenne.
+- Le GALATA TOWER, restaurant situé au sommet de la tour Galata du XIVème siècle, qui offre une vue panoramique sur la ville, un menu copieux, ainsi qu’un spectacle de danses du ventre. 
+- Le Kervansaray, près du Hilton, organise des spectacles pour touristes avec danseuses du ventre, groupes folkloriques.
+- Les cinémas de l'Istaklal caddesi passent souvent des films français.
+- Les militaires en uniforme sont peu admis dans les discothèques.
+- Se méfier des bars à entraîneuses où les tarifs appliqués relèvent de l'escroquerie.
+
+10.5. Hôtels Restaurants
+Nombreux hôtels et restaurants en ville, à tous les prix. L'hôtel SHERATON, à 10 minutes à pied de l'embarcadère dans le quartier TAKSIM, propose une cuisine internationale ou locale de bonne qualité.
+A noter dans la vieille ville :
+- le VITAMIN (à gauche de Sainte-Sophie - Hilaliahmer Cad.) : cuisine simple, prix modiques.
+- le YENGEC (Kumkapi, Telli Odular Sokak n° 6) : accueil agréable, poisson très frais, orchestre folklorique.
+- hôtel FESTIVAL (Pyerloti Caddesi) : très bon rapport qualité/prix - Equivalent 2-3 étoiles en France. A 5 mn à pied de la basilique Sainte Sophie et du Grand Bazar. Chbre climat. - s.d.b. - WC - tél. - TV – 
+A BEYOGLU : Les 4 saisons (Isktikiul Cad. n° 509) cuisine européenne ou turque dans un cadre agréable - qualité et prix modiques.
+- le CENNET (Hilaliohner Caddeci) : cuisine anatolienne typique avec groupe musical tous les soirs. Prix modiques
+HALI BABA (Istiklâl Cad. n°49) cuisine typiquement turque d’excellente qualité pour un prix défiant toute concurrence. A l’avantage de posséder une terrasse.
+SHERLOCK HOLMES : Pub très animé, à la clientèle jeune et internationale connu de tous les chauffeurs de taxi.
+Elmadag
+Tel.: (0212)231.46.46
+MARMARA 
+Taskim
+Tel.: (0212)251.46.96
+SWISSHÔTEL 
+Bayildim Caddesi 2 Macka Besiktas
+Tel.: (0212)259.01.01
+SAVOY 
+Taksim
+Tel.: (0212)252.93.26
+RICHMOND 
+Istiklal Caddesi n°445 Beyoglu
+Tel. : (0212)252.54.60
+VARDAR 
+Serasel viver Caddesi n°54/56 Taskim
+Tel. : (0212)252.88.88
+GRAND HÔTEL DE LONDRES (Buyuk Londra Oteli) 
+Tepelasi Mestrutiyet Caddesi 117
+80050 Beyoglu-Istambul
+Tel. 90(212)245.06.70 ou 293.16.19 ou 20
+HOTEL MACKA
+Tél. : (0212) 234 32 00
+HOTEL DEDEMAN
+Tél. : (0212) 274 88 00
+HOTEL RAMADA
+Tél. : (0212) 513 93 00
+HOTEL PRESIDENT
+Tél. : (0212) 516 69 89
+HOTEL ETAP
+Tél. : (0212) 251 46 46
+HOTEL DILSON
+Tél. : (0212) 252 13 05
+Restaurant TIKE dans le quartier LEVENT, cadre très agréable, cuisine traditionnelle, réservation recommandée.
+
+10.6. Cérémonies et fêtes locales
+- 23 avril : fête de la souveraineté nationale et des enfants.
+- 19 mai : fête de la jeunesse et du sport ainsi que la commémoration de l'appel à la défense de l'unité nationale par Atatürk le 19 mai 1919.
+- 30 août : fête de la Victoire
+- 29 octobre : fête de la République
+- Fête du mouton (KURBAN BAYRAMI) : date variable.
+Nombreux magasins et banques fermés pendant 4 jours.
+- Fête du sucre (SEKER BAYRAMI) : à la fin du ramadan
+- 10 novembre : commémoration de la mort de Mustapha Kemal Pacha alias Atatürk (10/11/38), on observe alors une minute de silence dans tout le pays.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - horaires
+DESIGNATION                     ADRESSE                             HORAIRES             
+Eglise Saint-Louis                   Ambassade de France          Samedi 19HOO (français)           
+Nouri Ziya Sokak                   Semaine : 07H30 (français)
+Tél. 92.22.24.   
+Saint Antoine                         N° 331 Rue des Pera              07H00/08H00/09H00/09H30 
+Cathédrale du                         Face à l'accès                         Dimanche : 09H00/11H15
+Saint Esprit                           de l'hôtel Hilton                       Samedi 18H30 (français)           
+Eglise catholique                                                                   Dimanche : 11h00
+du palais de France                      
+Catholique : Eglise Saint Antoine
+327, Istiklal Caddesi, dimache 10h00 (anglais)
+11h00 (italien)
+12h15 (polonais)
+18h00 (turc)
+en semaine 19h00 (italien).
+Eglise Saint Louis des Français
+Postacilar Sokak n°11 (Palais de France)
+Beyoglu Istambul, samedi 19h00 
+dimanche 11h00     (toutes ces messes sont en français)
+semaine 07h30
+Protestant : Temple (anglican)
+Serdar Ekrem Sokak n°12 
+Tunel Istambul
+Temple (Eglise évangélique allemande)
+Emin Cami Caddesi n°40/42
+Beygolu Istambul
+Orthodoxe : Patriarcat oecuménique
+Sadrazam Ali Pasa Caddesi n°35
+Fener Istambul
+Arménien : Patriarcat arménien apostolique
+Sarapnel Sokak n°20
+Kumkapi Istambul
+Israèlite : Grand Rabbinat de turquie
+Yemenici Sokak n°23
+Beyoglu Istambul.
+b) Cimetière français
+FERIKOY : 
+Tombes de Crimée de la guerre 14-18 et de l'occupation. Le monument français est une pyramide blanche au N-W, à 1500 mètres du monument turc.
+
+Orthographe et phonétique de la langue turque
+L'essentiel de l'alphabet est identique à celui de la langue française.
+La lecture est aisée car la prononciation est phonétique, et les lettres conservent toujours la même valeur.
+1. Les lettres différentes sont :
+c : toujours "DJ" comme djebel
+ç : toujours "TCH" comme Tchad
+e : vaut un "é" français
+g : dur comme dans "garder"
+g : avec accent grave, ne se prononce pas. Il double la voyelle précédente. Il apparaît dans de nombreux patronymes, au suffixe "oglu" (fils de ...)
+h : toujours aspiré
+i : sans point. Seule lettre assez difficile. Prononcez "cousin" à l'américaine : 
+le i en restitue le son semblable à un "oeu" guttural.
+ö : avec tréma, comme "eu" français
+s : toujours dur comme dans "surtout", jamais équivalent au z.
+s : avec cédille, se prononce comme un "ch" français.
+u : vaut "ou"
+ü : vaut "u" en français
+y : est toujours une consonne : bayran (fête) se prononce "baillerame".
+
+2. Quelques essais sur des mots pris du français :
+pötibör, salamanje, vapör, tuvalet, sanzelize, konkuriprik, otobüs, ganyan, alman, bisiklet, bulvar.
+3. Dans l'autre sens
+Pasa, basi-bozuk, baksis, saray.
+4. Quelques grands noms
+OZAL, URUG (urou-ou), EMIROGLU (ELIRO-O-LOU), HALEFOGLU, GOKSAN, OZTORUN, CUHA.
+
+### SOURCE: Istanbul.doc
+
+Guide particulier du port de Istanbul
+(Turquie)
+
+Edition : 1991  
+                                                 
+Dernière correction :                                       
+Juin 2023
+
+Derniers bâtiments ayant fait escale dans ce port :
+LA FAYETTE :                                                          Avril 2003
+JEAN BART   :                                                          Avril 2006
+CDT BIROT :					Novembre 2011        
+ JEAN BART   :                                                          Avril 2013
+ FORBIN					Juillet 2015        
+ALSACE :                                                                   Janvier 2023
+LANGUEDOC :					Juin 2023
+ 
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+3.9 -  Escales des BCR
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+L'historique de la Turquie et de sa capitale, Istanbul, n'est pas à faire, l'histoire de cette région étant liée à l'histoire même du monde et aux origines mêmes de la civilisation. De cette contrée qui a vu passer diverses civilisations plus ou moins longues, les souvenirs célèbres ont duré jusqu'à nous, à travers les siècles, à travers les pays, le long des îles et des côtes ; ils lui ont donné son incomparable richesse touristique.
+Contentons-nous de voir surtout dans la Turquie sa situation exceptionnelle de plate-forme reliant le monde occidental et le monde oriental, jetant un pont sur l'Europe par les Dardanelles, la mer de Marmara et le Bosphore, voie d'eau célèbre qui relie la mer Egée à la mer Noire.
+Superficie totale : 770 000 km² dont 3 % en Europe. 
+Longueur totale des frontières : 2 640 km répartis comme suit : avec la Russie 590 km, avec l'Iran 470 km, avec l'Irak 378 km, la Syrie 790 km, la Grèce 205 km et la Bulgarie 200 km. La partie européenne de la Turquie est un peu plus grande que la moitié de la Suisse, la partie asiatique plus grande que la France et la Tunisie réunies.
+La population compte plus de 57 millions d'habitants dont 50% vivent à la campagne. L'ancienne capitale est Istanbul (environ 11 millions d'habitants) tandis qu'Ankara, la capitale actuelle, est le symbole de la Turquie émancipée.
+Istanbul, qui rayonna de la gloire où se refondit le monde chrétien après la décadence de Rome, Istanbul dont la chute en 1453 marqua la fin du Moyen-Age pendant que les Turcs envahissaient de plus en plus l'Europe, Istanbul est restée la plus grande ville de la Turquie : elle est la seule ville au monde assise sur deux continents. De son passé, elle a gardé l'ancienne ville enfermée dans les murailles ottomanes où se trouvent tous les monuments et édifices byzantins (forteresse, mosquée du sultan Ahmet, pavillon aux faïences du vieux sérail, mosquée de Syleymaniye, Sainte Sophie, mosquée de Fatia, de Rayazio, fontaines etc..).
+Quant à la ville nouvelle, elle se divise en deux parties ; la partie basse ou Galata ; la partie haute Beyoglu, ville des magasins modernes et des divertissements.
+Quelques indications pratiques
+La Turquie est une "puissance européenne". On ne devrait pas dire "Turquie d'Europe", ni "Turquie d'Asie" mais Thrace et Anatolie.
+Ce que certains géographes appellent Arménie et Kurdistan se dit les "Vilayets orientaux".
+Le Kurdistan seul est appelé "la rive gauche de l'Euphrate".
+Les Kurdes sont appelés les "Turcs de la Montagne".
+Les Turcs sont Musulmans mais ne sont pas des Arabes.
+Istanbul n’est pas qu’un musée en plein air. Quelques promenades dans les allées parfumées du bazar égyptien ou dans les ruelles de quartiers anonymes permettent de s’en persuader. L’agitation, les sollicitations et le bruit se calment le soir venu, mais la cité n’en est pas moins fascinante.
+Depuis l’élection du candidat islamiste M. NECMETTIN ERBAKAN comme premier ministre en mars 1996, les signes ostentatoires de la pratique de l’Islam sont de plus en plus visibles : les foulards islamistes inexistants il y a deux ans sont maintenant légion. Ces nouvelles pratiques représentent une rupture majeure avec la tradition de société laïque voulue par Mustapha KEMAL.
+
+Note Historique :
+Mars 1915, la France, alliée à l’Angleterre et à la Russie, est en guerre contre l’Allemagne, l’Autriche et leur alliée, la Turquie. Le plan de bataille franco-anglais est de franchir le détroit des Dardanelles pour prendre Istanbul qu’on appelait encore Constantinople, et opérer ainsi la jonction avec la flotte russe de la mer Noire.
+Le 18 mars, la flotte franco-anglaise forte de quatorze bâtiments dont les quatre cuirassés Suffren, Bouvert, Gaulois et Charlemagne, sous les ordres de l’Amiral Guépratte, s’engage dans le détroit et ouvre le feu sur les forts turcs qui le bordent. A 13H58, alors qu’il a réussi à faire taire les batteries de Nazanieh après trente minutes de violents combats, et que sévèrement endommagé, il se retire pour laisser la place à une division de bâtiments britanniques le Bouvet heurte une mine dérivante mouillée par les Turcs. En quelques secondes, le cuirassé se couche sur tribord et coule. Il y aura 47 survivants, mais 643 marins disparaissent avec leur commandant, le capitaine de vaisseau Rageot de la Touche.
+La bataille continuera, mais malgré le courage et la ténacité des marins de l’Amiral Guépratte, le détroit des Dardanelles ne pourra pas être franchi. Il faudra encore 43 mois d’âpres combats avant que ne vienne la victoire du 11 novembre 1918.
+Lorsqu’ils franchissent le détroit des Dardanelles, les bâtiments français commémorent solennellement le sacrifice de ceux qui, ici même, sont morts en combattant pour la France, le 18 mars 1915.
+Position du naufrage : 40° 02'10" N - 026° 18' 00" E
+
+Pour information, le 5 avril 1953 vers deux heures du matin, le sous-marin turc Dumlupinare et ses 81 membres d’équipage sombraient dans la même zone, après avoir été abordé par le cargo suédois Naboland par mauvaise visibilité.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques D 5
+- Livre des feux DE
+- Cartes 3978 - 7215 - 7231 - ainsi que le livre des feux DE ne sont (non à jour des dernières modifications apportées au balisage),
+- Cartes Française 7074 et GB 1159 ainsi que le libre des feux DE sont à jour balisage,
+- Cartes Françaises 7074 et 7082 (fac-similé des cartes internationales éditées par le SH Turcs,
+- Carte Turque 29*21 INT 3756 (commandé auprès du shipchandler) sur laquelle figure deux cartouches, ainsi que les numéros d’autres cartes.
+- Instructions nautiques : NP 24 : Black sea and sea of Azov 
+- Livre des feux et Radio signaux : ADLL et ADRS6 
+- Cartes : GB1015, GB1198 et GB1159 (cette dernière ne fait pas partie du portefeuille de complément). 
+
+2.2. Caractéristiques particulières
+Le port d'ISTANBUL
+Le port d'ISTANBUL est divisé en :
+- port intérieur : Corne d'Or jusqu'au port de KARAKOY ;
+- avant port : du pont de KARAKOY aux lignes qui relient, au nord, la tour de l'horloge de DOLMABAHCE et KIZKULESI, au Sud, le phare AHIRKAPI et le musoir Sud de HAYDARPASA.
+- HAYDARPASA
+- port extérieur : Bosphore et zone des mouillages d'attente au Sud.
+L’absence de carte détaillé sur la zone mouillage face au palais de DOLMABAHCE est pénalisante.
+Amers
+- Feu de Merkesi (trafic control Merkezi)
+- mosquée bleu
+- Sainte Sophie
+- Tour trafic control Istsyonu
+- vigie Cali
+- Pilot station
+- Feu kizkulesi
+
+Janvier 2023 – Alsace : Principaux amers dans le secteur d’Istanbul
+
+
+
+		
+
+	
+
+Météo
+Les vents dominants sont orientés N-E. La visibilité est souvent réduite le matin.
+La température croit rapidement avec le soleil : maximum diurne 28° - minimum nocturne 14 en moyenne.
+Il a été constaté un vent très variable de 0 à 32 nœuds. Au tombé du jour ainsi qu’au petit matin, brume fréquente .
+Marées - courants 
+Le courant général du BOSPHORE est orienté Mer Noire - Mer de Marmara et peut atteindre en fonction des saisons jusqu'à 4 Nds. En septembre/octobre le courant observé est généralement faible, mais très sensible au vent.
+Au mouillage devant DOLMABAHCE, les instructions nautiques signalent un contre courant côtier et variable, qu'on observe jusqu’à 550 m. de la rive. Sa force et sa direction sont difficiles à apprécier et il rend l’évitage des bâtiments très aléatoire selon leur position. Il faut en tenir compte pour le mouillage. Deux bâtiments à quelques centaines de mètres l’un de l’autre peuvent avoir des caps d’évitage différents de 180°.3 Les mouillages doivent donc être choisis de façon telle que les cercles ne se chevauchent pas.
+
+2.3. Mouillages extérieurs
+Les bâtiments de guerre sont mouillés devant le palais de DOLMABAHCE. Avec un ras débordoir
+Ce mouillage par fonds pierreux et vaseux de 30 à 45 m est de bonne tenue.
+Un point de mouillage est annoncé mais, dans la pratique, le pilote fait mouiller sans le respecter, en fonction de la présence d'autres bâtiments au mouillage.
+La présentation au mouillage se fait à contre courant en longeant la côte européenne, mais à contresens dans le dispositif de séparation de trafic du Bosphore.
+Pour l'appareillage, l'évitage sur place ne pose pas de problème.
+Les pilotes du port ne sont pas très regardants sur l'endroit de mouillage précis. Des amers recommandés et bien visibles par bonne visibilité sont :
+- tour de l'horloge ;
+- pile ouest du pont par le minaret d'ORTAKOY.
+Le monument signalé, sur la carte 7082, à l'est de DOMALBAHCE n'est pas visible.
+Les pilotes n'aiment pas les solutions qui ne respecteraient pas les chenaux de trafic à l'entrée du port.
+En 1997 le  QM Anquetil - A pris le coffre n°1 qu’il avait demandé dans le message d’escale. 
+De nombreux bacs et embarcations traversent, mais ils laissent en principe la priorité aux bâtiments.
+Position GPS (Europe 50) du coffre n°1 : 41°02,373N-029°00,717E.
+Le coffre est une grosse tonne blanche de 4m x 2 m et dépasse de l’eau d’environ 2,5 m. Le croc CFA de la verrine se capelle sans problème sur l’organeau. Le personnel peut être mis en déséquilibre par les nombreux passages d’embarcations. Le QM Anquetil a pris le coffre sur un maillon.
+La tenue du mouillage sur coffre est excellente et autorise un allègement du tiers de service (passerelle désarmée). Cependant deux inconvénients ont été constatés :
+- par vent et courant faible, l’étrave vient s’appuyer sur le coffre rendant nécessaire la mise en place de défenses sur le coffre
+- le coffre est situé sur un axe de navettes maritimes entre les deux rives stanbouilottes. Les vagues importantes générées par ce trafic incessant rendent pratiquement impossible l’utilisation de la drome de l’aviso.
+La situation était aggravée par la forme du ponton mis à couple de l’Anquetil (bords en « V »).
+
+2.4. Heure en service
+L'heure en service en Turquie est en avance de deux heures sur l'heure en France : 
+- DELTA : l'été jusqu'à fin octobre.
+- CHARLIE : l’hiver
+
+2.5. Veille radio
+- ISTANBUL RADIO (TAH) sur 500 KHz - A1 (nomenclature des stations côtières) ;
+- ANADOLU KAVAK (Istanbul) TBC 6255 kHz - A1 A (MEDCOMPLAN).
+
+ENTREE AU PORT
+
+Janvier 2023 – Alsace :
+A l’approche comme au départ d’Istanbul, une escorte est mise en place
+
+LANGUEDOC – JUIN 2023 : 
+L’approche d’Istanbul a été marquée par l’arrivé d’une vedette en radial à 50 nd sans annonce ni gyrophare. Elle s’est ensuite positionnée sur l’arrière pour escorte. 
+Malgré de nombreux amers, la brume matinale a rendu l’atterrissage tardif.  
+
+
+
+3.1. Salut et honneurs
+Le salut est échangé lors des escales officielles, le bâtiment se tenant à 1,5 Nq environ de la batterie de SELEMITE (batterie mobile).
+Salut aux autorités : il se fait au moment des échanges de visites :
+- Gouverneur (VALI) : 17 coups de canon ;
+- Général, commandant la première armée : 17 coups de canon
+- Vice-Amiral d'Escadre, commandant la région maritime nord (COMSARNORTH) : 17 coups de canon.
+
+3.2. Pilotage
+La station de pilotage se situe à HAYDARPASA.
+Les navires de guerre entrant ont la priorité. Les problèmes sont réglés cas par cas par le pilote sur VHF.
+Les bateaux-pilotes sont en attente 1 000 m dans l'Ouest de la jetée d'HAYDARPASA.
+L'appel se fait sur VHF 16 dégagement 71 "ISTANBUL PILOT STATION".
+Le pilote embarque à l'entrée du détroit, échelle de pilote sur tribord.
+La valeur des pilotes est bonne : ils parlent tous anglais.
+Le règlement des frais de pilotage est assuré par le consulat.
+Le pilote peut être pris au niveau de la jetée d’HAREM ANATOLIAN  BUSTEZMINAL.
+A l’appareillage du point de mouillage, le pilote est contacté sur VHF 14/71, indicatif HARBOUR PILOT.
+
+Janvier 2023 – FREMM DA Alsace :
+
+Accostage :  
+- 06h50C : prise de contact avec « Istanbul pilot station » sur VHF 16 puis dégagement VHF 71 pour s’identifier et confirmer la prise de pilote à 08h50C. 
+- 08h33C : prise de pilote 2,3Nq plus au Nord de la bouée de prise de pilote par la porte de bordée, à la position 40°57,5’N/028°59,5’E et à la vitesse de 5nds.
+
+Appareillage : 
+- 08h00C : prise de contact avec « Istanbul pilot station » sur VHF 74 pour confirmer l’appareillage à 09h00C. Celui-ci prévient qu’il arrivera par le quai à 09h00C. Il arrivera finalement avec la pilotine, débarquera sur le quai puis embarquera sur l‘Alsace par la coupée à 08h57C.
+- 09h27C : le pilote débarque, aussitôt la manœuvre d’appareillage effectuée.
+
+RETEX : les manœuvres ont été réalisées en sécurité avec le soutien de pilotes turcs anglophones.
+Accostage : les défenses Yokohama n'étaient pas correctement positionnées et ont pu être replacées avant que l'Alsace ne se présente sur le quai. Le pilote s'est montré de bon conseil et coopératif. Il a laissé l'Alsace manœuvrer par ses propres moyens et a sollicité les remorqueurs uniquement à la demande de l'équipage (pour pousser l’Alsace vers le quai pour gagner du temps en milieu de manœuvre).
+Appareillage : malgré un briefing explicite, le pilote a décollé l'Alsace du quai à l'aide des remorqueurs sans concerter l'équipage. Il a fait cesser l'action des remorqueurs à la demande du bord et les remorqueurs ont été largués rapidement.
+
+LANGUEDOC – JUIN 2023 : 
+Le « Sector Marmara » nous a contacté plusieurs fois pour être sûr que nous ayons bien un pilote de prévu.
+Séquence d’accostage décalée de 40 minutes en raison d’un retard du pilote, conséquence de l’accostage d’un bâtiment de croisière avant le Languedoc. 
+Le pilote a été contacté sur VHF CH 74.
+
+3.3. Remorquage
+De nombreux remorqueurs (500 à 800 CV) sont disponibles et peuvent être utilisés sans difficulté.
+
+Janvier 2023 – FREMM DA Alsace :
+
+RETEX : les remorqueurs fournissent la remorque.
+Accostage : les deux remorqueurs ont été pris en fléchard assez tardivement suite à la demande du pilote, dans le Nord-Ouest du quai, dans l’espace de manœuvre entre le DST (Est) et le pont de Galata (Ouest), où le courant est relativement faible, à vitesse très faible (quasiment stoppé).  
+Appareillage : les deux remorqueurs ont été pris sur bosse côté mer, par le chaumard AR Bd pour la plage AV, et AV Bd pour la plage AR. Ils ont été libérés très rapidement, avant même que l’Alsace n’ait rejoint le DST. 
+
+3.4. Conditions d'accostage
+Pour les mouvements des permissionnaires, le consulat loue un bateau (150 passagers). Pour son accostage le long du bord, il est nécessaire de mettre en place une barge ras débordoir sur lequel repose la coupée. La hauteur des ras débordoirs interdit l’emploi des coupées de mer.
+La mise à terre se fait entre la tour de l'horloge et la mosquée où un grand ras débordoir est installé. A cet endroit, le long du quai, il y a moins d'un mètre d'eau
+Avril 2006 : Jean Bart accosté Td à quai aux postes 3 et 4 quai Salipazari (une frégate type 23 était accosté Td à quai au poste 1 en mars 2006). La très grande majorité des bâtiments s’accoste tribord à quai à Salipazari (facilité de présentation et contre-courant possible de face).
+Juillet 2015 : Le Forbin est accosté au quai n°2 de Sarayburnu, situé à l’est du port situé à l’extrémité NE de la rive Sud.
+Janvier 2023 : la FREMM DA Alsace est accostée au quai n°1 de Sarayburnu.
+Juin 2023 : La FREMM Languedoc s’est accostée au quai n°1 de Sarayburnu.
+
+Janvier 2023 – FREMM DA Alsace :
+Accostage :
+
+En rouge : manœuvre préparée / En vert : trace SENIN de la manœuvre réalisée.
+
+Idée de manœuvre : 
+Prendre un axe de présentation le plus long possible (500m) avec le moins de pointe possible compte-tenu du courant (9° de pointe) – pour cela, réduction du rayon de giration habituel de 250 à 200m pour passer du 236 au 088, il faudra donc employer l’ART en complément de la barre.
+Passage au plus près à 100m des dangers en latéral.
+Passer les droits sur l’aileron Td avant de lancer la dernière giration
+Pour les étapes 6 et 7, conservation des réglages de barre et d’ART qui s’appliquent lorsque les éléments extérieurs sont « non facteurs » - le courant devrait néanmoins aider le bâtiment à s’arrêter –si le courant prend le bâtiment de travers, il faut s’attendre à subir une dérive droite sur l’axe de présentation, et il faudra alors craber « à l’envers ».
+Concernant l’amarrage, le traversier AR du Forbin (2015) s’étant rapidement transformé en garde sous l’effet du courant, volonté de passer en priorité garde à l’AR, et traversier à l’AV.
+Si l’ART tombe en avarie, solliciter les moyens pour aider le bâtiment à virer du 236 au 088, puis passer Bd STOP / Td AR2 au franchissement du bollard n°10 (150m pour s’arrêter, sans doute un peu moins avec le courant).
+
+RETEX : 
+Sur le premier axe au 357, le pilote a demandé de poursuivre davantage au Nord dans le DST avant de venir par la gauche dans la mesure où il pensait que le courant allait fortement dépaler l’Alsace à l’intérieur de la giration.
+Constatant que les défenses Yokohama n'étaient pas correctement positionnées, l’Alsace s’est mise en phase d’attente dans la partie Nord de la zone délimitée par le DST (Est) et le pont de Galata (Ouest) et en a profité pour prendre les remorqueurs.
+NOTA : le quai des « transrades » ne figurent pas sur la cartographie SENIN et restreint légèrement l’espace de manœuvre au Nord-Ouest. Durant cette phase, le vent alors de secteur ESE pour 20 nd a provoqué une dérive vers le quai Galataport dès que l’Alsace a réduit sa vitesse.
+Réglages « moyens » en position d’attente : cap secteur Sud-Ouest – AD 30 – Bd STOP / Td AV1 – ART Bd 210 50% (volonté de conserver Td propulsif pour la suite de la manœuvre).  
+Une fois les défenses Yokohama replacées, les droits sont passés sur l’aileron Td et le pilote conseille de viser directement le quai (pointe de l’ordre de 30°) dans la mesure où il s’attend à ce que le courant, censé provoquer une dérive droite à l’approche du quai, fasse faire une sorte de « courbe du chien » au bâtiment. Néanmoins le courant est moins fort que ce qu’il prévoyait. La distance par rapport au quai ne permettant pas la réalisation d’une baïonnette, le bâtiment initie une manœuvre de crabe en direction du quai.
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Alternance entre Td AV1 – ART Td 150 50% et Td AV2 – ART Td 150 90% pour avancer/culer (manœuvre de la « feuille morte ») et faire venir le cul.  
+NOTA : lorsque l’ART est réglé « pleine puissance », vu 100% par l’OALM, il s’avère que l’ART se règle en fait entre 100 et 110%, le plaçant en surpuissance. Il a donc été décidé de se restreindre à une puissance maximale de 90% afin de ne pas provoquer une perte de l’ART.
+La manœuvre a bien fonctionné, mais le temps de remontée au vent pour atteindre le quai a été estimé à 30 minutes. Il est alors décidé de faire pousser les remorqueurs en direction du quai pour gagner du temps. A proximité du quai, après s’être mis parallèle au quai, le bâtiment poursuit son rapprochement sans l’aide des remorqueurs (bonne coordination avec le pilote).
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Td AV1 – ART Td 135 50%.
+A quelques mètres du quai, la tendance latérale du bâtiment augmente sans toucher aux réglages (possiblement une diminution locale du vent et/ou du courant). La barre et l’ART sont donc recentrés pour réduire la vitesse de rapprochement vis-à-vis du quai, puis ouverts à nouveau une fois en appui sur les défenses Yokohama. 
+
+Appareillage :
+
+ 
+
+Idée de manœuvre :
+L’idée est, dans un premier temps, d’écarter le cul (pointe max 6° qui équivaut à un écartement du cul de 10yd / du nez de 6yd), avant d’« arracher » le nez dans un second temps. Il s’agira bien d’«arracher » le nez puisqu’il faudra surpasser l’effet du courant qui appuiera sur le bulbe sonar, c’est pour cela qu’il conviendra de positionner l’ART Bd 240 (en conservant la même composante à culer).
+Une fois la divergence acquise, il s’agira de la conserver puisqu’elle aura pour effet d’écarter le bâtiment du quai. 
+Lorsque le bâtiment commencera à prendre de l’erre en avant, le nez aura tendance à vouloir remonter dans le lit du courant : vers la droite à proximité du quai, puis vers la gauche une fois dans le Bosphore.
+
+RETEX : 
+15 minutes avant l’appareillage, comme les lamaneurs ne sont toujours pas présents sur le quai, les aussières sont dédoublées par deux équipiers PLH (équipés de leurs EPI dont la brassière).
+Lorsque les pointes ont été larguées, le bâtiment s’est mis à bouger davantage, en appui sur les défenses Yokohama. Voyant le traversier avant mollir, le lamaneur turc a commencé à vouloir le retirer avant d’être hélé par le Bosco qui a ainsi prévenu un largage intempestif.
+Le pilote a demandé que les remorqueurs soient pris sur bosse sur bâbord plutôt qu’en fléchard axial : les remorqueurs ont donc été pris par le chaumard AR Bd pour la plage AV et AV Bd pour la plage AR. 
+A peine la dernière aussière était à bord, et malgré la réalisation d’un briefing explicite stipulant que l’Alsace souhaitait manœuvrer en autonomie, le pilote a pris l’initiative de décoller le bâtiment du quai pour une trentaine de mètres. Après lui avoir demandé de faire cesser l’action des remorqueurs, il a demandé à ce que nous les libérions, ce qui a été fait. Le bâtiment a ensuite rejoint le DST puis débarqué le pilote.
+
+LANGUEDOC – JUIN 2023 : 
+Accostage : Prise du pilote avant l’entrée en NAVRES avec 30 minutes de retard par la porte de bordée. 
+Le pilote est proactif sur l’utilisation des moyens et est bon conseiller pour l’évaluation des courants.
+Il ne faut pas chercher à se retourner en fond de darse (refus du pilote), mais au plus tôt et ensuite contrôler sa dérive sur le quai. 
+
+Appareillage : 
+SOP 
+
+3.5. Amarrage
+Le port de KARAKOY est essentiellement commercial. Profondeurs : toutes suffisantes, pour très gros bâtiments.
+Anciens quais - 600 m, avec grues de 2 à 8 tonnes de capacité, profondeur d'eau au pied de 4 à 6 brasses.
+Nouveau quai - (Salipazari) en service depuis 1958. Prolonge vers le Nord et vers le Bosphore les anciens quais. Un quai de 310 m de long dans 10,50 m d'eau. Entrepôts de 16 000 m² de surface utile. Capacité du nouveau quai : 2 X 10000 T type Victory, soit annuellement : 250 000 T.
+Grues : ce nouveau quai est pourvu de :
+- 6 grues de 3 tonnes
+- 2 grues de 5 tonnes
+Postes d'amarrage commodes pour un long séjour.
+Les postes à quai sont réservés aux paquebots jusqu'à 10 m de tirant d'eau.
+Le débarcadère de Dolmabahçe est très commode et libre d'embarcations. On peut également aller aux quais de Galata, mais ils sont très encombrés et vivement déconseillés.
+Compte tenu du nombre très important de méduses et de sacs en plastique en suspension dans l'eau du port, les crépines d'aspiration des circuits de réfrigération se bouchent et les filtres se colmatent.
+Il est déconseillé de rester sous les feux Il est souhaitable de disposer les circuits de réfrigération en service sur secours (collecteur incendie), et de faire effectuer une ronde des crépines par les plongeurs de bord avant l'appareillage. Les plongées étant normalement interdites, cette opération ne peut se faire qu'après une autorisation des autorités turques qui est obtenue assez facilement.
+
+3.6. Equipement des postes d'amarrage
+Quai Sarayburnu : 
+Juillet 2015 : Les quais de Sarayburnu sont protégés sur leurs longueurs de défenses cylindriques de 50cm de diamètre. Ces défenses ont été renforcées de 2 défenses Yokohama pour l’accostage du Forbin. Les quais sont bien protégés.
+Leurs longueurs sont de 120 m avec un axe au 68° pour le quai n°1 et 79 pour le quai n°2. La longueur du quai 2 n’a pas pu permettre l’accostage complet du Forbin dont l’arrière dépassait sur le quai 1. Les bollards disposés sur le quai sont numérotés.
+Les slips qui existaient auparavant ont été comblés récemment. Ces travaux n’apparaissent pas encore sur les cartes.
+
+
+
+Quai Sarayburnu : 
+Janvier 2023 – FREMM DA Alsace :
+
+Quai
+120m
+Hauteur du quai
+Env. 1.5m
+
+Bollards
+14 bollards espacés entre 10 et 30 m
+Défenses demandées
+2 Yokohamas
+
+Défenses
+Défenses « pneu » tout le long du quai
+
+
+
+
+
+
+
+LANGUEDOC – JUIN 2023 : 
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+3.9. Escales de BCR
+Attention, l’escale des BCR à quai n’est pas autorisée (seulement au mouillage).
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Directeur du port.
+
+4.2. Circulation du personnel
+Forbin 2015 : Le "Forbin" était accosté seul au quai Sarayburnu. Le quai est équipé d'un centre d'accueil où des vigiles et policiers sont stationnés. Ce centre, à environ 30 mètre du bâtiment assure le contrôle des entrées et sorties. Pour entrer et sortir du port, il est nécessaire d'être équipé d'un badge fourni par les autorités portuaires. Il est également nécessaire de passer sous un portique de détection de métaux et de passer à chaque fois les sacs au contrôle.  
+Sans le badge, qui est scanné systématiquement, il n'est pas possible d'entrer ou de sortir du port. Les autorités de police ne font preuve d'aucune souplesse voire d'excès de zèle.
+
+Janvier 2023 - Alsace : 
+Les dispositions sont identiques à celles du Forbin en 2015, si ce n’est que le badge turc n’est plus scanné mais simplement vérifié par un vigile.
+
+LANGUEDOC – JUIN 2023 : 
+Dispositions identiques, un badge magnétique est fourni pour tout le personnel, mais seules les cartes d’escales sont demandées pour entrer et sortir du port. 
+
+4.3. Horaire des permissionnaires
+Bâtiment au mouillage : mise à terre des permissionnaires par embarcations civils toutes les heures de 09H15 à 00H15. Dernière rentrée des permissionnaires par embarcations à 00H15 au départ du quai DOMALBAHCE. Découchées autorisées lors des journées en service du dimanche (pointage en matinées vers téléphone portable à la coupée).
+Dernière rentrée des permissionnaires 07H30 le jour de l’appareillage pour les personnes ayant de la famille, 01H15 pour les autres.
+Piquet de quai constitué par un officier marinier durant toute la durée de l’escale.
+
+4.4. Tenue des permissionnaires
+Tenue civile pour les permissionnaires.
+
+4.5. Patrouilles - Lieux interdits
+- Un piquet de quai composé d'un OM et d'un QM est en place, à la requête des Turcs, chaque jour, de l'heure des permissionnaires à 01H00 du matin.
+Septembre 1999 - QM Anquetil – Aucune patrouille n’a été imposée ; un piquet de quai composé d’un binôme (1 OM, 1QMM) entre 07H00 et 01H00 ; une personne de l’ambassade filtrait les invités au coquetel avant qu’ils ne montent dans l’embarcation ; permanence de la marine turque (avec véhicules) au poste de police du quai avec présence de l’officier de liaison tous les matins.
+
+Janvier 2023 - Alsace : 
+Une vedette maritime est restée pendant toute la durée de l’escale, de jour comme de nuit, à proximité de l’Alsace, et a alterné entre patrouilles dynamiques et périodes d’accostage au quai sur l’arrière du bâtiment.
+
+LANGUEDOC – JUIN 2023 : 
+Idem. Une VHF portable a été disposée à la coupée pour maintenir un contact éventuel avec la vedette. 
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+a) Organisation
+Il n'y a pas à proprement parler d'organisation pour la prévention ou la lutte contre les incendies dans le port d'Istanbul. C'est la direction du port, assistée au besoin par la brigade des pompiers de la municipalité, qui prend en charge la direction de la lutte en armant des remorqueurs avec son personnel. Elle dispose de moyens fixes, renforcés le cas échéant par les moyens mobiles des pompiers.
+b) Moyens 
+- Mobiles : chaque secteur (Egée - Méditerranée - Marmara - Mer Noire) dispose d'une flottille de remorqueurs équipés spécialement pour la lutte contre l'incendie.
+Istanbul possède un remorqueur de construction allemande assez âgé, en réparation en décembre 91. Il est simplement équipé d'une pompe d'extinction capable de projeter un jet d'eau jusqu’à 15 mètres. Pour sa propre protection, le remorqueur dispose de rampes qui diffusent de l'eau pour former un écran thermique.
+- Fixes : des pompes fixes sont disposées le long des quais de transbordement. L'état de ces pompes, laissées aux soins de la DP qui en a la charge, est vétuste. Ces moyens sont complétés par les citernes et les manches de la brigade municipale des pompiers.
+c) Conclusion : la précarité de ces moyens rend quasi inefficace toute intervention : aucun support organique, si ce n'est la DP dont le personnel n'est pas formé à la sécurité, et peu de moyens, lesquels sont déjà bien vétustes. Ceci permet de penser qu'Istanbul n'a que peu de soucis pour la sécurité de son port, et compte plutôt sur les installations propres à chaque navire pour se prémunir d'éventuels sinistres. Un incendie s'est déclaré il y a trois ans sur un navire à quai. Ce navire a été débordé et s'est consumé en entier au milieu du Bosphore sans que rien n'ait pu être tenté.
+Pompiers tel. 110
+
+4.8. Douane – Police
+- Pas de douane au débarcadère de DOLMABAHCE.
+- Le cloisonnement du débarcadère est assuré par la police militaire (ASIZ) et la sûreté civile.
+- Douane : tél. : 143.21.49
+- Police : adresse  Turizm polisi - Alemdar Karakolu Yerebatan Cad - Sulthanahmet (près de Sainte Sophie). tél. : 528.53.69.
+
+Mai 1996 - LA FAYETTE - L’équipe de quai turque au quai de Dolmabahce était composée :
+- de jour de 3 officiers et 2 QMM
+- de nuit d’un officier et de 2 QMM.
+En outre, une voiture de police était présente en permanence à proximité du quai.
+Police tel. 155
+
+Janvier 2023 – Alsace : 
+Un véhicule de police était stationné en permanence et un bâtiment avec dispositif de contrôle des sacs et personnel (type aéroport) était en place ainsi qu’une équipe effectuant un contrôle visuel du badge d’accès fourni par les autorités locales ainsi que de la carte de permissionnaire.
+
+LANGUEDOC – JUIN 2023 : 
+Idem.
+
+4.9. Autorisations diverses
+Manœuvres AVIA - Les autorités refusent généralement les vols d'entraînement et de liaison. En tout état de cause, il est impératif, pour les vols demandés :
+- qu'ils aient lieu pendant l'escale et non le transit ;
+- qu'ils se fassent au-dessus de la mer et non de la terre ;
+- que le plan de vol avec indicatif, type, nom du chef de bord, date, heure soit déposé à au moins J- 5;
+- qu'il n'y ait pas d'appareil photo à bord de l'aéronef.
+Plongée : Il est possible d’effectuer des plongées mais avec un plongeur turc systématiquement.
+Mai 1995 - L’utilisation des fréquences suivantes n’a pas été autorisée : 263.8 Mhz, 2847 Khz, 2259 Khz, 4204 Khz, 16791 Khz.
+2015 : Lors de l’escale du Forbin, l’organisation des plongées a été délicate.
+les Turcs ont accordé l’autorisation de plongée, sous réserve de la présence de plongeurs turcs (confirmation d’autorisation par les turcs, mise en alerte de l’hôpital militaire avec caisson) ;
+à la première plongée, les plongeurs turcs ont exigé de disposer d’une embarcation, ce qui avait été refusé au Forbin lors du briefing avec les autorités. La plongée a donc été retardée le temps que les plongeurs turcs acceptent une mise à l’eau par le quai.
+le DP turc a exigé de passer en revue les dispositions préalables à la plongée (pavillon A, immobilisation des LA, présence d’O2 avec le DP, etc. Pour éviter toute perte de temps, il a fallu le convaincre de faire confiance au DP Forbin.
+Le quai Sarayburnu est très mal équipé pour les plongeurs. Pas d’échelle, les slips ont été comblés au béton. Le ravitaillement du Forbin par barges (gasoil, poubelles) a empêché la mise à l’eau le premier jour, lorsque l’autorisation a enfin été obtenue.
+A retenir : prévoir la mise à l’eau d’une embarcation, en insistant sur l’aspect « sécurité » et le fait que les plongeurs turcs en auront également besoin.
+
+Janvier 2023 - Alsace : 
+Les autorisations pour réaliser des plongées sous coque ont été facilement obtenues mais un accompagnement par des plongeurs militaires turcs a été imposé. Ces derniers ont été arrangeants, compréhensifs et ponctuels. Ils n’ont pas imposé la mise à l’eau d’une embarcation et ont assumé les échanges avec les autorités portuaires et la chaîne santé. La visibilité est bonne, en revanche un courant pouvant aller jusqu’à 1,5 nd et variable en fonction de la profondeur a été observé.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassadeur de France (en poste à ANKARA) M.Paul Poudade 
+Enis Behic Koryurek - SOKAK 8/4 - CANKAYA - ANKARA
+(mission militaire)
+- Consul Général de France à ISTANBUL (en février 2023) : 
+M. Olivier Gauvin – olivier.gauvin@diplomatie.gouv.fr 
+Le Consul Général réside au palais de France, 22 Nuri Ziya Sohagi.
+Tel.: (0212) 334 87 11
+Tel.: 0 (212) 243 18 53
+Les services du consulat sont installés : 8 Istiklal Caddesi.Quartier Taksim. Istanbul.
+Tél. :(0212)243.18.52 ou 53 (heures de bureau)
+        (0212)243.43.87 ou 88 ou 89 (HNO).
+En cas d’urgence, une permanence est assurée 24h/24, 7 jours sur 7.
+b) Militaire
+- Attaché de Défense près l'Ambassade de France en Turquie (en février 2023) : un capitaine de vaisseau, assisté par un adjudant-chef de l’Armée de terre.
+Il existe également un LCL Attaché de Gendarmerie et un ICETA Attaché d’armement.
+La mission militaire est installée à ANKARA : Enis Behic Koryurek, 8/4 - Cankaya - Ankara.
+Tel : + 90 312 455 46 20 (fixe) - + 90 533 438 86 94 (portable).
+Fax : 19 90 312 441 12 44.
+c) Personnalités françaises diverses
+Nombreux cadres et industriels français.
+- Associations nationales
+Association Démocratique des Français à l’Etranger (ADFE)
+Istaikal Caddesi n°8 Taskim
+Président : M. Yves Joël MERDRIGNAC
+Tel. : (0212)243.37.17
+- Fédération Nationale des Anciens Combattants Résidant hors de France
+Président : M. Eugène ROCCA
+Tel. : (0212)248.42.58
+- Le Souvenir Français
+Délégué général : M. Eugène ROCCA
+Tel. (0212)248.42.58
+Délégué général adjoint : M. Claude MALFROID
+Tel. : (0216)338.79.99
+- Union des Français de l’Etranger
+Istiklal Caddesi n°8 Taksim - 80090 ISTANBUL
+Président : M. Yves-Marie LAOUËNAN
+Tel. : (0212)248.89.18
+- Amicale ‘’La Passerelle’’ (Association des familles franco-turques)
+Istiklal Caddesi n°8 Taskim
+Présidente : Mme. Geneviève GÜNEY
+Tel. : (0216)339.54.58
+- Association amicale franco-turque d’ingénieurs
+Ihlamur, Nisantasi SK. KARAN apt, N° 53 :8
+80200SISLI-ISTANBUL
+Président : M. Azat Can ISKENDER
+Tel. (0212)240.71.56
+- Association culturelle ‘’Turquie-France’’
+22 Nuru Ziya Sokak Beyoglü
+Président : Me. Sahir Talat AKEV
+Tel. (0212)246.01.22/23 
+- Istambul accueil (Accueil et information des nouveaux arrivants)
+Présidente : Mme. Anita GUILBOT
+Tel. (0212)257.34.10
+- Union des Français d’Istambul (Association de sports et loisirs) c/o SOFRA
+Tophanelioglu Caddesi
+Arduman is Merkesi A Blot Kat 1
+Altunizade
+Président : M. Denis ANDRE
+Tel. (0212)223.93.26
+Tel. du siège de l’Union : (0212)224.18.65
+- Institut français d’Istanbul
+Centre culturel et de coopération linguistique situés à la même adresse que l’union des français d’Istanbul.
+Tèl : (0212) 244 44 95
+Fax : (0212) 249 48 95.
+- Lycée francophone M.Michel GOUPIL
+Directeur du lycée St Benoît 
+PK 330 KARAKOY
+80003  ISTANBUL
+Tél : (0212) 244 10 26 - 244 30 36
+Fax : (0212) 249 45 38
+
+5.2. Autorités locales
+Civiles :
+- Gouverneur d'Istanbul (Préfet), 
+- Maire d'Istanbul.
+- Ambassadeur, délégué du ministre des affaires étrangères à Istanbul ;
+- Secrétaire général de la Marine du Grand Istanbul,
+- Représentant du ministre des affaires étrangères à Istanbul.
+Militaires :
+- Vice-Amiral d'Escadre, Commandant la région maritime nord (COMSARNORTH) ;
+- Vice-Amiral, Commandant la Flotte - réside à GOLCUK ;
+- Vice-Amiral, Commandant les Ecoles Navales ;
+- Contre-Amiral, Commandant l'Ecole Supérieure de Guerre Navale ;
+- Contre-Amiral, Commandant le groupe de patrouilleurs de surveillance rapide ;
+- Contre-Amiral, Commandant les détroits du Bosphore ;
+- Capitaine de Vaisseau, officier OPS près COMSARNORTH ;
+- Capitaine de Corvette, chef du protocole, préfecture maritime Nord ;
+- Général d'Armée, Chef d'état-major du commandement des forces terrestres,
+- Général de Corps d'Armée, commandant du 3ème corps d'armée ;
+- Général de division, commandant de l'académie militaire de l'air ;
+- Commandant des Académies de guerre.
+
+5.3. Visites
+a) Visites :
+- Un officier du protocole de COMSARNORTH monte à bord dès l'arrivée au mouillage. Il sert de guide pour les visites protocolaires.
+- Remarque : il est d'usage en Turquie d'utiliser toujours le prénom avec le nom.
+- Bien que les Turcs accordent une grande importance aux relations protocolaires, les visites en retour sont généralement faites par des personnes de rang nettement subalternes.
+- une visite particulière du musée de la marine a été organisée par l’officier de liaison pour le commandant
+
+b) Déjeuner officiel
+Août 1999 - CDT BIROT : un déjeuner a eu lieu le premier jour d’escale en présence de:
+                                      - CA HASSAN NOSGIT, CEM et représentant de COMSARNORTH
+                                      - officier de protocole (rang CC)
+                                      - officier de liaison (rang CC)
+                                      - M. Eric Lebel, consul général.
+
+Forbin - Juillet 2015 : Un déjeuner officiel a été organisé le premier jour en présence uniquement d'invités militaires de la TNSAC (Turkish North Sea Aera command). Le deuxième jour, un déjeuner a été organisé dans l'un des cercles des officiers turcs au profit quatre officiers du bord.
+
+c) Coquetèles
+- Même si l'escale n'est pas officielle, un coquetèle a généralement lieu à bord.
+- La seule réception éventuellement donnée par les Turcs est un coquetèle pour une vingtaine d'officiers présidée par le COMSARNORTH au club des officiers de Kalendar (nord d'Istanbul).
+Juin 1999 : CHAMPLAIN : un coquetèle a été offert à bord le premier soir d’escale pour 120 personnes. Une cérémonie de remise de médaille a eu lieu au palais de France en l’honneur d’un général turc.
+Juillet 2015 : dans le cadre d'une action de soutien aux exportations, des visites du bord et des présentations dynamiques et un cocktail ont été organisés à bord. L'activité se déroulant pendant la période du Ramadan. Le cocktail n'a commencé qu'au coucher du soleil. Il est de tradition que la rupture du jeune s'effectue par une soupe de lentilles chaude. Le bord a accueilli notamment l'amiral commandant la TNSAC. 
+Visite officielle : le commandant a rendu visite au chef d'Etat major de l'amiral commandant la TNSAC.
+
+LANGUEDOC – JUIN 2023 : 
+
+d) Cérémonies
+Lors des escales à Istanbul, trois cérémonies sont traditionnelles :
+- Jet de gerbes à la mer à la mémoire du Bouvet coulé en 1915 ;
+- Dépose de gerbe au monument d'Ataturk, place Taksim, au centre d'Istanbul. Cette cérémonie, franco-turque, implique l'envoi préalable d'une banderole de gerbe à l'attaché de défense par la valise. Y participent une section en armes (avec clairon) et l'attaché de défense, qui proposera une mention à inscrire au livre d'or du monument.
+- Dépose de deux gerbes au cimetière de Férikoy aux mémorials des soldats français de la guerre de Crimée et de la guerre de 14-18 ; la cérémonie est purement française.
+
+5.4. Presse et information
+Visite du bâtiment
+- La nécessité des conférences de presse est laissée à l'appréciation de l'attaché de défense, assisté par l'attaché de presse au consulat général. 
+- Il est recommandé de limiter les visites du bâtiment :
+- aux cadres et écoles de la Marine turque ; 
+- aux groupes et écoles françaises désignés par le consulat avec préavis donné aux autorités turques.
+Recommandations aux personnes en relation avec les Turcs 
+Principes :
+- Les Turcs sont Musulmans mais n'aiment pas être pris pour des Arabes. Leur origine est l'Asie centrale (Turkménistan), ils se considèrent Européens depuis 1923.
+- Ils sont patriotes ardents jusqu'à être ombrageux.
+- Ils sont rigoureux à l'excès sur le secret militaire.
+- La police n'est pas brutale mais intransigeante sur le règlement.
+- Les relations franco-turques sont en nette amélioration. La France, pour certains, demeure toutefois suspecte de préférer la Grèce à la Turquie, et de nourrir des sympathies pour la rébellion Kurde dans le Sud-Est.
+Application :
+- Respecter absolument tous les symboles nationaux et l'effigie d'Ataturk (monuments, drapeaux, insignes, photos, cartes postales ou billets de banque).
+- Si on demande "comment trouvez-vous la Turquie ?" la réponse doit être élogieuse. C'est simple et souvent vrai.
+- Respecter la police et les militaires. Toute insulte, même pour affaire privée, vaut la prison ; tout geste déplacé, de graves ennuis.
+- Se déchausser dans les mosquées et y conserver de la retenue. Les vêtements religieux sont interdits sur la voie publique.
+- Eviter d'évoquer les questions arménienne, kurde, grecque.
+- S'il y a déprédation, c'est l'addition ou la prison.
+- Si en conduisant, vous avez un accident corporel, adressez-vous tout de suite à un policier (uniforme bleu avec casquette bleue) (1). Il n'en manque pas.
+- Les "dealers" de "hash-hash" peuvent être des provocateurs.
+- Bien se rappeler que l'uniforme est une sécurité supplémentaire.
+(1) La police militaire est en treillis kaki avec casque blanc lettres rouges "AS-IZ".
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Nouvelle Livre turque. 1 TRY = 0.05017 euro (2023). Attention : l’état des monnaies demandé est rarement respecté par la banque. L'acheminement à bord des devises a été assurée par le trésorier - payeur du consulat général de France à Istanbul.
+Le change en ville est légèrement plus avantageux que le taux de chancellerie. 
+
+Janvier 2023 - Alsace : L’état des monnaies a été respecté. Un déplacement au Consulat de France à Istanbul a cependant été nécessaire. Une livraison le long du bord par convoyeur de fonds aurait été préférable.
+
+6.2. Postes – Courrier
+La poste centrale (ouverte 24/24) se trouve sur la YENI POSTAHANE CADDESI entre la gare de SIRKECI et la mosquée YENI CAMII. D'autres bureaux de poste existent :
+- à BETOGLU : face au consulat britannique près du carrefour de GALATASARAY (8h-20h sf dim)
+- à TAKSIM : CUMHYRIYET CADDESI.
+Le bureau de poste le plus proche de Dolmabahce se trouve à Ismet Inonu Caddesi, près de l’université. Il n’est pas ouvert en permanence (fermé le week-end).
+Attention : il y a deux sortes de timbres locaux. N’utilisez pas les timbres ayant un T ou un M. Ils sont réservés au régime postal intérieur turc.
+Le courrier en timbres locaux s’expédie très facilement à partir des bureaux de poste ou hôtels (il y a peu de boîtes aux lettres). On trouve les timbres dans tous les bureaux de poste.
+Forbin – juillet 2015 : Le retour d'expérience de l'escale fait apparaître que la réception des dessertes postales courrier est possible à condition de transmettre à la mission militaire et à l'agent maritime la date, le numéro de vol d'arrivée de la dépêche mais également tous les codes barres figurant sur les sacs postaux. 
+L'envoi des dépêches postales au départ d'Istanbul est compliqué. L'agence postale de l'aéroport d'Istanbul refuse de respecter la convention de l'Union postale universelle et exige l'ouverture de tous les sacs scellés. Ce qui n'est pas acceptable. Par conséquent, après avoir du MAE, la dépêche postale a été envoyée par valise diplomatique.
+
+Janvier 2023 – Alsace : 
+Aucune dépêche n’a été réceptionnée. Le SPID considère toujours que la destination n’est pas fiable.
+
+LANGUEDOC – JUIN 2023 : 
+Aucune dépêche.
+
+6.3. Téléphone
+Bon système de télécommunication dans l’ensemble. 
+Il faut se procurer des jetons (grande taille : BUYUK BOY JETON) ou une télécarte (60 ou 100 unités) pour appeler d’une cabine.
+Le prix des cartes téléphoniques est plus cher chez les commerçants qu’à la poste (Les cellulaires Français en norme GSM sont utilisables en Turquie grâce à des accords signés avec Turcell et Turktél GSM.
+Les cabines téléphoniques de DOLMABAHCE sont à cartes. 
+Mise à dispositions du bord des l’arrivée de quatre portables et de leurs chargeurs respectifs par le ship. Chacun des téléphones a accès à l’international. Le ship a relevé avant de les remettre et à la restitution le compteur d’unités des quatre portables.
+Les portables ont été distribués comme suit :
+- un pour le commandant
+- un à la coupée comme téléphone d’urgence pour l’Officier de Garde et le pointage du personnel en NRP.
+- deux à la coupée pour les appels venant des familles (numéros transmis par message par le bord).
+Malgré la position du bâtiment au mouillage, pour l’ensemble, les liaisons étaient de bonne qualité à condition, de se trouver sur les extérieurs.
+Il est à noter qu’il n’a pas été possible d’obtenir auprès du ship les numéros d’urgence, invoquant les difficultés linguistiques, tous les problèmes rencontrés devant gérés par son intermédiaire.
+Procédures d’appel :
+- vers la France – 0033 + numéros à neuf chiffres,
+- de la France – 00 90 536 pour un portable ou 00 90 212 pour un fixe à Istanbul + numéros à sept chiffres.
+- indicatif local pour les usagers de la carte France Télécom – 00 800 33 11 77.
+
+Janvier 2023 - Alsace : 
+L’agent maritime a fourni au bord cinq téléphones portables attribués au commandant, au commandant en second, à madame le médecin, au commandant adjoint « Equipage », au commissaire et à l’officier de garde.
+Il a été proposé aux marins d’acquérir des cartes SIM via l’agent maritime. Le coût de ces cartes a ensuite été retranché de l’avance de sole en devises. Il est néanmoins compliqué d’obtenir un grand volume de cartes SIM. Une pièce d’identité doit être fournie pour chaque carte achetée. L’agent maritime a pu passer par des intermédiaires mais peine à répondre à la demande.
+
+LANGUEDOC – JUIN 2023 : 
+Il a été proposé aux marins d’acquérir des cartes SIM via l’agent maritime. Le coût d’une carte était de 30€ pour 20Go de data.
+
+6.4. Transports locaux
+Dans Istanbul
+- Les taxis (taksi) sont peu onéreux. En ville, privilégier un taxi avec taximètre en prenant garde au tarif programmé : "Gunduz" (jour) jusqu'à minuit et "gece" (nuit) au-delà.
+Les taxis sont de couleur jaune. Il faut exiger qu’ils démarrent le compteur. La taxe est majorée de 50% la nuit.
+- Les bus sont également bon marché : tickets en vente aux principaux arrêts.
+- Les "dolmus" (prononcer "DOLMOUCHE") sont des taxis collectifs, souvent bondés, dont il est difficile de connaître l'itinéraire.
+- Le métro (8 stations) de la place Aksaray au quartier d'Eyup en passant par Kariye Camii.
+- Les bateaux (steamers) qui traversent le Bosphore :
+Départ de Kadikoy Iskelesi vers la gare d'Asie de Haydarpasa ; 
+Départ de Sirkesi Iskelesi (pont de Galata côté Eminonu) vers la rive d'Asie (Yalova).
+- La voiture de location : fortement déconseillée en raison du trafic anarchique à Istanbul et du fait qu'en cas d'accident, un étranger a toujours tort. Ne louer que dans des compagnies internationales et de préférence un véhicule avec chauffeur.
+Agences:
+Avis 
+Cumhuriyet Caddesi
+Elmadag
+Tel.: (0212)241.29.17
+Fax: (0212)246.52.56
+Budget
+Cumhuriyet Caddesi 13/1
+Taskim
+Tel.: (0212)253.92.00
+Fax: (0212)256.26.11.
+Compagnies aériennes :
+Air France
+Cumhuriyet Caddesi n°1 Taskim
+Tel.: (0212)254.31.93
+Fax: (0212)249.43.34
+Turkish Airlines
+Cumhuriyet Caddesi n°10 Taskim
+Tel. : (0212)252.11.06
+Fax : (0212)249.44.46.
+Liaisons internationales :
+- AIR FRANCE : Cumhuriger Caddesi 6 - près de Taksim - Tel : 143.24.24.
+- Terminal Aéroport de Yasilkoy : 573.73.60.
+- Gare de Sirkea (lignes européennes) : 527.00.50
+- Gare de Haydarpasa (lignes asiatiques) : 336.04.75.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Mazout 
+La livraison s'effectue par l'intermédiaire du shipchandler qui prend contact avec la société agréée qui s'approvisionne directement aux raffineries.
+- La délivrance est effectuée par chalands uniquement (pas de possibilité sur le quai) qui peuvent avoir une capacité de 50 à 200 m3 maximum et un débit moyen de 50 m3.
+- Le mazout a les mêmes caractéristiques que les 50/50 marine ou F 77.
+Gazole
+Juillet 2002 - Courbet - A ravitaillé en gazole au mouillage. La barge, fournie par la société BAYTUR TRADING, est arrivée très rapidement, le pilote ayant eu un contact avec la société pour confirmer l’heure de mouillage. Barge de 40 m de long, bien défendue par des pneus. Gazole coloré en rouge, débit 100 m3/h, prestation de qualité.
+
+Janvier 2023 – Alsace : Ravitaillement par barge (UNERCO Petrol). Certificat d’analyse conforme. 
+Barge très ponctuelle, bien défendue avec des pneus. Débit max de ravitaillement 100m3/h, prestation de qualité. Communication difficile (anglais approximatif du personnel de la barge). L’ensemble des documents est signé avant le ravitaillement. Attention : peut inclure la signature de la facture. Néanmoins la quantité facturée correspondait à la quantité demandée par le bord : le pompage est stoppé par l’équipage de la barge lorsque que la quantité demandée par le bord est atteinte.  Gasoil de couleur rouge. 
+
+LANGUEDOC – JUIN 2023 : 
+Ravitaillement par barge. Débit moyen 80m3/h
+
+7.2. Eau
+La livraison est effectuée par chaland affrété par le shipchandler, l'eau fournie par la compagnie d'état. La livraison minimale est de cinquante tonnes, le bord signe un récépissé. Pas de difficulté rencontrée dans le branchement (raccord mixte OTAN vissé/Guillemin 45 ou raccord Otan diamètre 70) ou le respect des horaires convenus. 
+L’eau est délivrée par barge de 50 tonnes ou par bateau citerne d’environ 400 tonnes sur demande du bord. Le débit est d’environ 30 tonnes/heure.
+Les compteurs sont relevés avant et après chaque mouvement.
+Pour les CMT, un document établi par le bord permet de limiter le nombre de mouvement (2 pour 5 jours) et les frais engagés.
+La livraison est systématiquement facturée pour 50 tonnes, quelque soit la quantité effectivement livrée.
+Lors de la délivrance d'eau douce, le personnel du bateau citerne délivre des bons avec les valeurs du compteur avant et après délivrance. Il demande au personnel du bord de contrôler le compteur et de signer les bons. Le prix de la Tonne est de 14.6 dollars
+Entreprise:
+YUSUF REIS DENIZCILIK
+Izzettin sok No: 1/7 Kadiköy-Istanbul 81320
+Tel: 0216-349 88 68. Fax 0216- 349 88 75
+La compagnie délivrancière REISSU est aussi très ponctuelle.
+L’eau peut être également fournie par barge tous les deux jours via la société GEDON, dont le shipchandler, Mr CEM ISMEN, parle Français.
+Un récépissé d’embarquement d’eau, ou figure la quantité exacte délivrée, est signé à la fin de chaque livraison. L’eau n’est pas potable et a nécessité une surchloration à 9 mg/tonne. Le raccord utilisé a été un raccord Guillemin de DN 70.
+Forbin – juillet 2015 : Branchement sur le quai. Eau de ville, certificat de potabilité demandé à la ville mais non reçu. 
+
+Janvier 2023 – Alsace : 
+Le raccordement se fait directement sur le quai. Pas de difficulté de branchement (raccord mixte OTAN vissé/Guillemin 45 ou raccord Otan 70). Le débit permet un raccordement direct au réseau du bord, et de dessaler la coque en parallèle (Y directement sur le quai).
+Le certificat d’analyse est rédigé en langue turque, pas de possibilité d’obtenir un certificat en anglais.  Suite analyse du bord, l’eau présente une turbidité élevée ainsi qu’un fort taux de chlore. Eau déclarée impropre à la consommation (mise à disposition de bouteilles d’eau pour l’équipage). 
+Les quantités ont été relevées avant la mise en distribution et à la fin de l’escale. 
+
+LANGUEDOC – JUIN 2023 : 
+Alimentation en continu par le quai durant l’escale avec l’utilisation d’un raccord OTAN. 
+Eau non potable (chlore libre : 081mg/l ; chlore total : 0.95mg/l ;ph : 7.63 ; turbidité : 0.33 NFU ; dureté : 15.95 μS/cm ; T° : 23.7 °C).
+
+
+Eaux usées :
+Vidange par barge 
+Nota - la pollution dans la ville est énorme, 80% des habitation sont chauffés au charbon, installation du gaz en cours. Les bâtiments doivent fournir un certificat MARPOL pour ne pas prendre de barges à eaux usées sinon un prélèvement sera effectué aux abords du bâtiment et le test se révélera toujours être positif car le Bosphore est très pollué. Il est donc préférable de louer les services d’une barge car l’amende est disproportionnée par rapport à la location.
+
+Eaux noires :
+Compte tenu de la réglementation en vigueur à Istanbul concernant le rejet des eaux noires et usées, le bâtiment vidange tous les jours ses caisses à eaux noires dans des barges affrétées par le shipchandler.
+
+LANGUEDOC – JUIN 2023 : 
+L’évacuation des déchets a été effectuée par barge. Aucun tri sélectif n’est fait.  
+
+7.3. Electricité
+Pas d’information.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+La Sté GEDON S.A prend en charge toutes les questions logistiques (vivres, eau, citernes, téléphones, fuel, excursions...). Son agent, M. CEM ISMEN est francophone, disponible et efficace.
+Ponctualité dans les livraisons et bonne qualité des produits, factures claires et détaillées, accepte un paiement en euros, en dollars ou en livres Turques.
+Cet agent portuaire est imposé par le consul général.
+Société GEDON
+6 GAZETECILER SITESI MENEKSE SOKAK A 1 – 3 ISTANBUL
+Tél : 19 20 (212) 281 04 51
+Fax : 19 90 (212) 281 13 63
+Le shipchandler a déjà offert gracieusement un yacht pour une dizaine de personnes pour effectuer la remontée du Bosphore.
+Forbin 2015 : Les marchandises sont de bonne qualité, mais compte tenu de l'excès de zèle des autorités portuaires, douanières et portuaires, il est difficile de faire respecter les horaires de livraison demandés.
+
+7.5. Fournitures diverses
+Pas d’information.
+
+REPARATIONS
+
+Il existe trois chantiers navals de réparations :
+Arsenal militaire sur le Corne d'Or (rive Nord) :
+- 2 docks flottants (pour navires de faible tonnage)
+- 3 ou 4 slips
+- 4 grues.
+Chantier naval civil sur le Corne d'Or (rive Nord) :
+3 bassins de radoub.
+Chantier de réparations navales à Istinye dans le Bosphore :
+2 docks flottants.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+A Istanbul, l’eau du robinet est considérée comme potable, cependant dans tous les restaurants et les hôtels, de l’eau minérale est servie. Les Turcs consomment eux mêmes de l’eau minérale. Nous n’avons pas rencontré de problème particulier sur le plan sanitaire.
+Il n’y a pas de prostitution sur la voie publique, mais le racolage par des rabatteurs est fréquent.
+
+Janvier 2023 – Alsace :
+ Recommandation de l’attaché de défense : ne consommer que de l’eau embouteillée.
+
+LANGUEDOC – JUIN 2023 : 
+Idem
+
+9.2. Règlement de santé
+- Le certificat d'exemption de dératisation et la déclaration maritime de santé n'ont pas été demandés.
+- Aucune vaccination n'est exigée.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pour obtenir l'évacuation d'un malade ou d'un blessé vers un hôpital, il faut s'adresser aux militaires turcs de l'embarcadère (hôpital militaire) ou au shipchandler présent sur le quai en journée (hôpital civil).
+Un QM a du être hospitalisé en urgence au « ALMAN HASTASI DEUTSCHES KRANKENHAUS HOSPITAL » tèl : (0212) 293 21 50. L’évacuation ainsi que les formalités d’admission ont été totalement gérées par le shipchandler de la société GEDON bien que le bâtiment se trouvait en transit dans le Bosphore.
+Un écho Doppler membre inférieur droit et un avis spécialisé ont été demandés à l’hôpital Allemand ALMAN HASTASI au profit d’un SM et un bilan radio au profit d’un QM. Les examens ont été programmés par l’intermédiaire du shipchandler et de l’équipe médicale Allemande.
+Le niveau d’équipement de la structure est bon mais elle fonctionne sur le mode d’une clinique donc pousse un peu à la consommation d’examens et de consultations, par ailleurs très peu de personnel parle l’anglais et aucun le français. Pour des raisons de continuité de soins et de suivi, l’urgence différable du SM nécessitant un geste chirurgical a été rapatrié. Deux Rapasan (sans rapport avec l’escale) ont été effectués par voie aérienne, les modalités de transport à Istanbul ont été réglées sans problème par le ship.
+
+9.4. Hôpitaux et formalités d'admission
+Possibilités de soins dans des hôpitaux turcs (civils et militaires) et dans des hôpitaux étrangers. La qualité des soins dispensés dans les hôpitaux turcs reste inférieure à celle des hôpitaux étrangers où le plateau technique est plus développé.
+
+- Hôpitaux militaires turcs :
+Hôpital naval turc : hôpital Deniz Hasthanesi dans le quartier Kasim Pasa ;
+Hôpital interarmées régional : Haydarpasa, Eyitim Hastanesi 
+(tel: 346.26.OO) situé à 25 mn du débarcadère. Bon plateau technique avec la plupart des spécialités. A préférer à l'hôpital naval. S'adresser aux autorités militaires turques pour l'admission.
+- Hôpital civil turc : PASTEUR dans le quartier TAKSIM à 500 m du débarcadère. Qualité des soins moyenne.
+- Hôpitaux étrangers :
+AMERICAN HASTANESI : (1) 231-40-50
+ALMAN HASTANESI (1) 151-71-00
+ITALYAN HASTANESI : (1) 149-97-51
+Le rapatriement pour les cas nécessitant de la durée reste conseillé ; il s'effectue par l'intermédiaire du consulat (tel : 143-18-52) qui fait viser le passeport de l'intéressé.
+Avril 1995 : CDT BIROT : il a été nécessaire de réaliser un bilan radiographique et une TDM cérébrale pour un marin du bord à 04h30. Par l’intermédiaire du shipchandler, il a été possible d’avoir très rapidement une embarcation et une camionnette pour le transport à l’hôpital américain d’Istanbul (choisi par le médecin du bord). Le bilan a été très rapide avec de très bonnes conditions techniques.
+-SAMU : 112.
+-SOS Médecin : Société Eurasis
+Elmadag
+Tel.: (0212)227.90.95.
+-Hôpital internationnal
+Istambul Caddesi n°82
+Yesilkoy
+Tel.: (0212)663.30.00.
+-Hôpital allemand (Alman Hastanesi)
+Siraselviver Caddesi n°119/A
+Taskim
+Tel. : (0212) 293 21 50
+Fax : (0212) 244 30 50
+Organisme d’assistance :
+Mondial Assistance Turquie (correspondant MAF et FSIA)
+Büyükdere Caddesi n°116/6
+Tel. : (0212)288.37.34 ou 26.47
+Fax : (0212)266.19.12.
+Europe Assistance
+Karabas Caddesi Deniz Ishani 1/7 
+Karakoy
+Tel. : (0212)245.61.75 ou 67.30
+Fax : (0212)252.26.77.
+Les pompiers locaux ont très mauvaise presse auprès des expatriés français, leurs techniques de brancardage et de désincarcération sont des plus rustiques.
+
+Janvier 2023 – Alsace :
+Structures recommandées par l’attaché de défense. Absence de RETEX sur cette escale.
+
+Numéros d’urgence - Ambulance : 112 - Gendarmerie : 156 - Police : 155 - Pompiers : 110 
+Hôpitaux conventionnés avec le groupe Inter Mutuelles Assistance (IMA)
+Hôpitaux du groupe ACIBADEM :  ACIBADEM TAKSIM : 0212 273 4444  ACIBADEM INTERNATIONAL : 0212 468 44 44  ACIBADEM ALTUNIZADE : 0216 649 44 44  ACIBADEM MASLAK : 0212 304 44 44  ACIBADEM KADIKOY : 0216 544 4444
+Hôpitaux MEDICAL PARK : 0212 453 1000 
+9.5. Drogue
+Juillet 1998 – MONTCALM - Un membre de l’équipage a été agressé et dépouillé de ses biens sous l’emprise de drogues administrées à son insu par un turc avec lequel il avait sympathisé. Et ce malgré une mise en garde qui avait été faite à l’encontre de certains turcs francophones, qui offrent des confiseries (gommes à mâcher...), dont les effets sont semblables à ceux des drogues.
+Octobre 1998 - BERRY - Avertissement du consulat, se méfier des maghrébins francophones qui lient amitié puis offrent des boissons ou yaourts avec de la drogue puis dépouillent les marins.
+
+DISTRACTIONS
+
+10.1. Sport
+La pratique d'activités sportives est chère à Istanbul (propos recueillis auprès de Français résidant à Istanbul).
+Il y a un stade (Inönü Stadyumu) en face du quai Dolmabahçe.
+Piscines avec transats à l’hôtel HYATT, au club « LE MIX ». Prix : 1 million (23 Frs).
+En dehors d'Istanbul, il est possible de faire :
+- de la plongée sous-marine,
+- de la pêche.
+Plongée sous-marine : la plongée sous-marine à l'aide de bouteilles à oxygène et la pêche sous-marine sont actuellement interdites dans les eaux turques.
+Il existe pour les étrangers des battues organisées par les agences de voyages turques spécialement agréées par le Ministre de l'agriculture. Une liste des agences peut être obtenue auprès de l'Union des Agences de Voyages : Cumhyriyet Caddesi 187, Elmadag Istanbul.
+La pêche : la pêche sportive, avec un équipement d'amateur, est autorisée sans permis spécial, en mer ou en rivière, dans les zones non prohibées.
+Il est possible de courir dans YILDIZ PARK situé à environ deux kilomètres du mouillage du palais DOLMABAHCE (entrée : 500 livres turques).
+
+10.2. Clubs officiers - Foyers du marin
+Il existe à Istanbul l'UNION FRANCAISE, qui est un club "privé", susceptible de donner des soirées en l'honneur des marins français, regroupant des Français travaillant en Turquie et de Turcs (ou autres nationalités) parlant le français. Les locaux sont ouverts aux marins à l'adresse : Mesrutnyet Caddesi 233 - Beyoglu - Istanbul.
+
+10.3. Excursions
+Visite guidée d’Istanbul et de ses principaux centres d’intérêts (Topkapi - Mosquée Bleue - Sainte Sophie - Grand Bazar).
+Quelques conseils :
+- Topkapi : ouvert tous les jours, sauf le mardi, de 09H30 à 17H00. Entrée payante,
+- Mosquée bleue : ouverte de 08H00 à 18H00 tous les jours. Entrée gratuite,
+- Sainte Sophie : ouverte tous les jours, sauf le lundi, de 09H30 à 16H30. Entrée payante,
+- Musée archéologique : ouvert tous les jours, sauf le lundi, de 09H30 à 17H00. Entrée payante,
+- Grand bazar : fermé le dimanche,
+- Kariye Camii : ancienne église Saint-Sauveur in Chora, transformée en mosquée après la prise de la ville. Les peintures murales et les fresques, considérées comme les plus belles du monde. Fermé le mercredi.
+Croisière sur le Bosphore : départ tous les jours à 10h30 devant le marché égyptien - retour 16h30 - repas (prix non compris) lors d’un arrêt sur une des deux rives de la Mer Noire.
+Août 1999 - CDT BIROT - La liste des excursions a été reçue par message de l’attaché de défense. Deux types d’excursions ont été retenus : l’une durant la journée entière, l’autre d’une demi-journée. La plus longue permettait de découvrir le circuit dit « La Favorite », incluant la visite de Topkapi, Saint-Sauveur, Sainte-Sophie, la Mosquée Bleue, la citerne ; le déjeuner était compris. L’organisateur était l’agence Pacha-Tours proposée par le shipchandler. Très bonne organisation, guide intéressant pour un prix raisonnable.
+
+10.4. Spectacles
+- Les cabarets en ville offrent des spectacles de qualité très moyenne.
+- Le GALATA TOWER, restaurant situé au sommet de la tour Galata du XIVème siècle, qui offre une vue panoramique sur la ville, un menu copieux, ainsi qu’un spectacle de danses du ventre. 
+- Le Kervansaray, près du Hilton, organise des spectacles pour touristes avec danseuses du ventre, groupes folkloriques.
+- Les cinémas de l'Istaklal caddesi passent souvent des films français.
+- Les militaires en uniforme sont peu admis dans les discothèques.
+- Se méfier des bars à entraîneuses où les tarifs appliqués relèvent de l'escroquerie.
+
+10.5. Hôtels Restaurants
+Nombreux hôtels et restaurants en ville, à tous les prix. L'hôtel SHERATON, à 10 minutes à pied de l'embarcadère dans le quartier TAKSIM, propose une cuisine internationale ou locale de bonne qualité.
+A noter dans la vieille ville :
+- le VITAMIN (à gauche de Sainte-Sophie - Hilaliahmer Cad.) : cuisine simple, prix modiques.
+- le YENGEC (Kumkapi, Telli Odular Sokak n° 6) : accueil agréable, poisson très frais, orchestre folklorique.
+- hôtel FESTIVAL (Pyerloti Caddesi) : très bon rapport qualité/prix - Equivalent 2-3 étoiles en France. A 5 mn à pied de la basilique Sainte Sophie et du Grand Bazar. Chbre climat. - s.d.b. - WC - tél. - TV – 
+A BEYOGLU : Les 4 saisons (Isktikiul Cad. n° 509) cuisine européenne ou turque dans un cadre agréable - qualité et prix modiques.
+- le CENNET (Hilaliohner Caddeci) : cuisine anatolienne typique avec groupe musical tous les soirs. Prix modiques
+HALI BABA (Istiklâl Cad. n°49) cuisine typiquement turque d’excellente qualité pour un prix défiant toute concurrence. A l’avantage de posséder une terrasse.
+SHERLOCK HOLMES : Pub très animé, à la clientèle jeune et internationale connu de tous les chauffeurs de taxi.
+Elmadag
+Tel.: (0212)231.46.46
+MARMARA 
+Taskim
+Tel.: (0212)251.46.96
+SWISSHÔTEL 
+Bayildim Caddesi 2 Macka Besiktas
+Tel.: (0212)259.01.01
+SAVOY 
+Taksim
+Tel.: (0212)252.93.26
+RICHMOND 
+Istiklal Caddesi n°445 Beyoglu
+Tel. : (0212)252.54.60
+VARDAR 
+Serasel viver Caddesi n°54/56 Taskim
+Tel. : (0212)252.88.88
+GRAND HÔTEL DE LONDRES (Buyuk Londra Oteli) 
+Tepelasi Mestrutiyet Caddesi 117
+80050 Beyoglu-Istambul
+Tel. 90(212)245.06.70 ou 293.16.19 ou 20
+HOTEL MACKA
+Tél. : (0212) 234 32 00
+HOTEL DEDEMAN
+Tél. : (0212) 274 88 00
+HOTEL RAMADA
+Tél. : (0212) 513 93 00
+HOTEL PRESIDENT
+Tél. : (0212) 516 69 89
+HOTEL ETAP
+Tél. : (0212) 251 46 46
+HOTEL DILSON
+Tél. : (0212) 252 13 05
+Restaurant TIKE dans le quartier LEVENT, cadre très agréable, cuisine traditionnelle, réservation recommandée.
+
+10.6. Cérémonies et fêtes locales
+- 23 avril : fête de la souveraineté nationale et des enfants.
+- 19 mai : fête de la jeunesse et du sport ainsi que la commémoration de l'appel à la défense de l'unité nationale par Atatürk le 19 mai 1919.
+- 30 août : fête de la Victoire
+- 29 octobre : fête de la République
+- Fête du mouton (KURBAN BAYRAMI) : date variable.
+Nombreux magasins et banques fermés pendant 4 jours.
+- Fête du sucre (SEKER BAYRAMI) : à la fin du ramadan
+- 10 novembre : commémoration de la mort de Mustapha Kemal Pacha alias Atatürk (10/11/38), on observe alors une minute de silence dans tout le pays.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - horaires
+DESIGNATION                     ADRESSE                             HORAIRES             
+Eglise Saint-Louis                   Ambassade de France          Samedi 19HOO (français)           
+Nouri Ziya Sokak                   Semaine : 07H30 (français)
+Tél. 92.22.24.   
+Saint Antoine                         N° 331 Rue des Pera              07H00/08H00/09H00/09H30 
+Cathédrale du                         Face à l'accès                         Dimanche : 09H00/11H15
+Saint Esprit                           de l'hôtel Hilton                       Samedi 18H30 (français)           
+Eglise catholique                                                                   Dimanche : 11h00
+du palais de France                      
+Catholique : Eglise Saint Antoine
+327, Istiklal Caddesi, dimache 10h00 (anglais)
+11h00 (italien)
+12h15 (polonais)
+18h00 (turc)
+en semaine 19h00 (italien).
+Eglise Saint Louis des Français
+Postacilar Sokak n°11 (Palais de France)
+Beyoglu Istambul, samedi 19h00 
+dimanche 11h00     (toutes ces messes sont en français)
+semaine 07h30
+Protestant : Temple (anglican)
+Serdar Ekrem Sokak n°12 
+Tunel Istambul
+Temple (Eglise évangélique allemande)
+Emin Cami Caddesi n°40/42
+Beygolu Istambul
+Orthodoxe : Patriarcat oecuménique
+Sadrazam Ali Pasa Caddesi n°35
+Fener Istambul
+Arménien : Patriarcat arménien apostolique
+Sarapnel Sokak n°20
+Kumkapi Istambul
+Israèlite : Grand Rabbinat de turquie
+Yemenici Sokak n°23
+Beyoglu Istambul.
+b) Cimetière français
+FERIKOY : 
+Tombes de Crimée de la guerre 14-18 et de l'occupation. Le monument français est une pyramide blanche au N-W, à 1500 mètres du monument turc.
+
+Orthographe et phonétique de la langue turque
+L'essentiel de l'alphabet est identique à celui de la langue française.
+La lecture est aisée car la prononciation est phonétique, et les lettres conservent toujours la même valeur.
+1. Les lettres différentes sont :
+c : toujours "DJ" comme djebel
+ç : toujours "TCH" comme Tchad
+e : vaut un "é" français
+g : dur comme dans "garder"
+g : avec accent grave, ne se prononce pas. Il double la voyelle précédente. Il apparaît dans de nombreux patronymes, au suffixe "oglu" (fils de ...)
+h : toujours aspiré
+i : sans point. Seule lettre assez difficile. Prononcez "cousin" à l'américaine : 
+le i en restitue le son semblable à un "oeu" guttural.
+ö : avec tréma, comme "eu" français
+s : toujours dur comme dans "surtout", jamais équivalent au z.
+s : avec cédille, se prononce comme un "ch" français.
+u : vaut "ou"
+ü : vaut "u" en français
+y : est toujours une consonne : bayran (fête) se prononce "baillerame".
+
+2. Quelques essais sur des mots pris du français :
+pötibör, salamanje, vapör, tuvalet, sanzelize, konkuriprik, otobüs, ganyan, alman, bisiklet, bulvar.
+3. Dans l'autre sens
+Pasa, basi-bozuk, baksis, saray.
+4. Quelques grands noms
+OZAL, URUG (urou-ou), EMIROGLU (ELIRO-O-LOU), HALEFOGLU, GOKSAN, OZTORUN, CUHA.
+
+### SOURCE: 20230119_NP_ALS_MAN_RETEX_Istanbul.pdf
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+Date Du 10 au 15/01/2023 Fuseau C
+Pays Turquie Port Istanbul
+Quai Sarayburnu n°1 Axe 079° / 259°
+Tribord à quai
+ENVIRONNEMENT
+Acc. : ESE 20 nd (décollant) Hauteur
+Vent 9 m au sondeur
+App. : ENE 10 nd RAF 20 nd (collant) d’eau
+Courant
+Hors DST : s’enroule dans le sens horaire 8 à 10 Nq
+(voir ci- Visibilité
+2 à 3 nd dans l’axe du quai Brume au lever/coucher du soleil
+dessous)
+Marées Néant Situation Jour
+Quai Sarayburnu
+Courants issus des IN D5
+LV Rousseau – Officier de manœuvre Page 1
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+QUAI
+Quai 120m Hauteur du quai Env. 1.5m
+Bollards 14 bollards espacés entre 10 et 30 m
+Défenses
+2 Yokohama
+demandées
+Défenses Défenses « pneu » tout le long du quai
+LV Rousseau – Officier de manœuvre Page 2
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+Photos transmises par le shipchandler – vue du quai par le NE, depuis le DST.
+Le slip visible entre les quais n°1 et n°2 est désormais comblé.
+L’accès au poste de contrôle se fait désormais par l’Est.
+Poste de contrôle le 10 janvier 2023
+LV Rousseau – Officier de manœuvre Page 3
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+LV Rousseau – Officier de manœuvre Page 4
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+PILOTE
+Accostage :
+Pilotine Oui
+- 06h50C : prise de contact avec « Istanbul pilot station » sur
+VHF 16 puis dégagement VHF 71 pour s’identifier et
+confirmer la prise de pilote à 08h50C ;
+- 08h33C : prise de pilote 3Nq plus au Nord de la bouée de
+prise de pilote par la porte de bordée, à la position
+40°57,5’N/028°59,5’E et à la vitesse de 5nd.
+Accostage :
+Contacts
+Appareillage : porte de bordée.
+Embarquement
+- 08h00C : prise de contact avec « Istanbul pilot station » sur
+VHF 74 pour confirmer l’appareillage à 09h00C. Celui-ci Appareillage :
+prévient que le pilote arrivera par le quai à 09h00C. Il par le quai.
+arrivera finalement avec la pilotine, débarquera sur le quai
+puis embarquera sur l‘Alsace par la coupée à 08h57C.
+-09h27C : Le pilote débarque, aussitôt la manœuvre
+d’appareillage effectuée.
+RETEX : les manœuvres ont été réalisées en sécurité avec le soutien de pilotes turcs anglophones.
+Accostage : les défenses Yokohama n'étaient pas correctement positionnées et ont pu être replacées
+avant que l'Alsace ne se présente sur le quai. Le pilote s'est montré de bon conseil et coopératif. Il a laissé
+l'Alsace manœuvrer par ses propres moyens et a sollicité les remorqueurs uniquement à la demande de
+l'équipage (pour pousser l’Alsace vers le quai et gagner du temps en milieu de manœuvre).
+Appareillage : malgré un briefing explicite, le pilote a décollé l'Alsace du quai à l'aide des remorqueurs
+sans concerter l'équipage. Il a fait cesser l'action des remorqueurs à la demande du bord et les
+remorqueurs ont été largués rapidement.
+ RETEX : bien faire comprendre la volonté de manœuvrer en autonomie.
+LV Rousseau – Officier de manœuvre Page 5
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+REMORQUEURS
+Probable Voigth pour l’un,
+Moyens 2 remorqueurs Propulsion
+probable classique pour l’autre.
+RETEX : les remorqueurs fournissent la remorque.
+Accostage : les deux remorqueurs ont été pris en fléchard assez tardivement suite à la demande du pilote,
+dans le Nord-Ouest du quai, dans l’espace de manœuvre entre le DST (Est) et le pont de Galata (Ouest),
+où le courant est relativement faible, à vitesse très faible (quasiment stoppé).
+Appareillage : les deux remorqueurs ont été pris sur bosse côté mer, par le chaumard AR Bd pour la
+plage AV, et AV Bd pour la plage AR. Ils ont été libérés très rapidement, avant même que l’Alsace n’ait
+rejoint le DST.
+LV Rousseau – Officier de manœuvre Page 6
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+ACCOSTAGE – MANŒUVRE BRIEFEE
+LV Rousseau – Officier de manœuvre Page 7
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+Idée de manœuvre :
+ Prendre un axe de présentation le plus long possible (500m) avec le moins de pointe possible compte-
+tenu du courant (9° de pointe) – pour cela, réduction du rayon de giration habituel de 250 à 200m
+pour passer du 236 au 088, il faudra donc employer l’ART en complément de la barre.
+ Passage au plus près à 100m des dangers en latéral.
+ Passer les droits sur l’aileron Td avant de lancer la dernière giration.
+ Pour les étapes 6 et 7, conservation des réglages de barre et d’ART qui s’appliquent lorsque les
+éléments extérieurs sont « non facteurs » - le courant devrait néanmoins aider le bâtiment à s’arrêter
+- si le courant prend le bâtiment de travers, il faut s’attendre à subir une dérive droite sur l’axe de
+présentation, et il faudra alors craber « à l’envers ».
+ Concernant l’amarrage, le traversier AR du Forbin (en 2015) s’étant rapidement transformé en garde
+sous l’effet du courant, volonté de passer en priorité garde à l’AR et traversier à l’AV.
+ Si l’ART tombe en avarie, solliciter les moyens pour aider le bâtiment à virer du 236 au 088, puis
+passer Bd STOP / Td AR2 au franchissement du bollard n°10 (150m pour s’arrêter, sans doute un
+peu moins avec le courant).
+LV Rousseau – Officier de manœuvre Page 8
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+ACCOSTAGE – MANŒUVRE REALISEE
+Zone de prise
+Embarcadère non
+des moyens
+répertorié sur carte
+ENC et carte papier
+En rouge : manœuvre préparée / En vert : trace SENIN de la manœuvre réalisée.
+LV Rousseau – Officier de manœuvre Page 9
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+RETEX :
+ Sur le premier axe au 357, le pilote a demandé de poursuivre davantage au Nord dans le DST avant
+de venir par la gauche dans la mesure où il pensait que le courant allait fortement dépaler l’Alsace à
+l’intérieur de la giration.
+ Constatant que les défenses Yokohama n'étaient pas correctement positionnées, l’Alsace s’est mise
+en phase d’attente dans la partie Nord de la zone délimitée par le DST (Est) et le pont de Galata
+(Ouest) et en a profité pour prendre les remorqueurs. Durant cette phase, le vent alors de secteur ESE
+pour 20 nd a provoqué une dérive vers le quai Galataport dès que l’Alsace a réduit sa vitesse.
+NOTA : le quai des « transrades » ne figure pas sur la cartographie SENIN et restreint légèrement
+l’espace de manœuvre au Nord-Ouest (voir figure ci-dessous).
+Réglages « moyens » en position d’attente : cap secteur Sud-Ouest – AD 30 – Bd STOP / Td AV1 –
+ART Bd 210 50% (volonté de conserver Td propulsif pour la suite de la manœuvre).
+ Une fois les défenses Yokohama replacées, les droits sont passés sur l’aileron Td et le pilote conseille
+de viser directement le quai (pointe de l’ordre de 30°) dans la mesure où il s’attend à ce que le
+courant, censé provoquer une dérive droite à l’approche du quai, fasse faire une sorte de « courbe du
+chien » au bâtiment. Néanmoins le courant est moins fort que ce qu’il prévoyait. La distance par
+rapport au quai ne permettant pas la réalisation d’une baïonnette, le bâtiment initie une manœuvre
+de crabe en direction du quai.
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Alternance entre Td AV1 – ART Td
+150 50% et Td AV2 – ART Td 150 90% pour avancer/culer (manœuvre de la « feuille morte ») et
+faire venir le cul.
+NOTA : lorsque l’ART est réglé « pleine puissance », vu 100% par l’OALM, il s’avère que l’ART
+se règle en fait entre 100 et 110%, le plaçant en surpuissance. Il a donc été décidé de se restreindre
+à une puissance maximale de 90% afin de ne pas provoquer une perte de l’ART.
+ La manœuvre de crabe a bien fonctionné, mais le temps de remontée au vent pour atteindre le quai
+a été estimé à 30 minutes. Il est alors décidé de faire pousser les remorqueurs en direction du quai
+pour gagner du temps. A proximité du quai, après s’être mis parallèle au quai, le bâtiment poursuit
+son rapprochement sans l’aide des remorqueurs (bonne coordination avec le pilote).
+Réglages « moyens » : cap secteur Est – AG 30 – Bd STOP – Td AV1 – ART Td 135 50%.
+ A quelques mètres du quai, la tendance latérale du bâtiment augmente sans toucher aux réglages
+(possiblement une diminution locale du vent et/ou du courant). La barre et l’ART sont donc recentrés
+pour réduire la vitesse de rapprochement vis-à-vis du quai, puis ouverts à nouveau une fois en appui
+sur les défenses Yokohama.
+LV Rousseau – Officier de manœuvre Page 10
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+Quai des « transrades » non répertorié sur carte ENC et carte papier
+Horloge – relèvement constant au 357
+LV Rousseau – Officier de manœuvre Page 11
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+APPAREILLAGE – MANŒUVRE BRIEFEE
+LV Rousseau – Officier de manœuvre Page 12
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+Idée de manœuvre :
+ L’idée est, dans un premier temps, d’écarter le cul (pointe max 6° qui équivaut à un écartement du
+cul de 10yd / du nez de 6yd), avant d’« arracher » le nez dans un second temps. Il s’agira bien
+d’« arracher » le nez puisqu’il faudra surpasser l’effet du courant qui appuiera sur le bulbe sonar,
+c’est pour cela qu’il conviendra de positionner l’ART Bd 240 (en conservant la même composante
+à culer).
+ Une fois la divergence acquise, il s’agira de la conserver puisqu’elle aura pour effet d’écarter le
+bâtiment du quai.
+ Lorsque le bâtiment commencera à prendre de l’erre en avant, le nez aura tendance à vouloir
+remonter dans le lit du courant : vers la droite à proximité du quai, puis vers la gauche une fois dans
+le Bosphore.
+LV Rousseau – Officier de manœuvre Page 13
+RETEX manœuvre FREMM DA Alsace Du 10 au 15 janvier 2023
+Istanbul – quai Sarayburnu n°1
+APPAREILLAGE – MANŒUVRE REALISEE
+Libération
+des moyens
+RETEX :
+ 15 minutes avant l’appareillage, comme les lamaneurs ne sont toujours pas présents sur le quai, les
+aussières sont dédoublées par deux équipiers PLH (équipés de leurs EPI dont la brassière).
+ Lorsque les pointes ont été larguées, le bâtiment s’est mis à bouger davantage, en appui sur les
+défenses Yokohama. Voyant le traversier avant mollir, le lamaneur turc a commencé à vouloir le
+retirer avant d’être hélé par le bosco qui a ainsi prévenu un largage intempestif.
+ Le pilote a demandé que les remorqueurs soient pris sur bosse sur bâbord plutôt qu’en fléchard axial :
+les remorqueurs ont donc été pris par le chaumard AR Bd pour la plage AV et AV Bd pour la plage
+AR.
+ A peine la dernière aussière remontée à bord, et malgré la réalisation d’un briefing explicite stipulant
+que l’Alsace souhaitait manœuvrer en autonomie, le pilote a pris l’initiative de décoller le bâtiment
+du quai pour une trentaine de mètres. Après lui avoir demandé de faire cesser l’action des
+remorqueurs, il a demandé à ce que nous les libérions, ce qui a été fait. Le bâtiment a ensuite rejoint
+le DST puis débarqué le pilote.
+LV Rousseau – Officier de manœuvre Page 14
+
+### SOURCE: quais (NXPowerLite).ppt
+Quai Salizapari
+Ras débordoir
+
+### SOURCE: moyens (NXPowerLite).ppt
+Remorqueur
+Pilotine
+
+### SOURCE: amers (NXPowerLite).ppt
+Vue générale
+Dolmabahce
+Kizkulesi
+Mosquée bleue
+Pilot station
+Ste Sophie
+Trafic control Istasyonu
+Trafic control Merkesi 
+Feu
+Vigie Cali

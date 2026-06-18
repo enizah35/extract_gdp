@@ -1,0 +1,294 @@
+{
+  "port": {
+    "nom": "Durres",
+    "pays": "Albanie",
+    "zone": "MEDOR",
+    "lat": 41.3167,
+    "lon": 19.45
+  },
+  "quais": [
+    {
+      "nom": "Poste 4",
+      "axe": "320°",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2m au-dessus de l'eau",
+      "bollards": "Tous les 20m",
+      "defenses": "Mal défendu, mise en place de défenses fixes",
+      "coupee": "Coupée passe Bb"
+    },
+    {
+      "nom": "Poste 5",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 15m",
+      "defenses": "Grosses défenses fixes de 1,5m tous les 10m",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 9",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 30m",
+      "defenses": "Bien défendu",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Novembre 2024"
+    ],
+    [
+      "PLUTON",
+      "Juillet 2022"
+    ],
+    [
+      "LYRE",
+      "Octobre 2016"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Mars 2013"
+    ],
+    [
+      "ACHERON",
+      "Juin 2010"
+    ],
+    [
+      "CDT BIROT",
+      "Avril 2009"
+    ],
+    [
+      "ORION",
+      "Juin 2008"
+    ],
+    [
+      "PLUTON",
+      "Avril 2007"
+    ],
+    [
+      "CDT BOUAN",
+      "Mai 2004"
+    ]
+  ],
+  "photos": [
+    "photos/activites-industrielles-port-durres-cranes.jpeg",
+    "photos/activites-portuaires-durres-cranes-bateaux.jpeg",
+    "photos/balise-solaire-rouge-port-durres.png",
+    "photos/balise-verte-entree-port-durres.png",
+    "photos/bateau-amarre-quai-durres.jpeg",
+    "photos/bateau-patrouille-port-durres-personnel.jpeg",
+    "photos/bateau-pecheur-navigant-pres-durres.jpeg",
+    "photos/bateau-pilote-port-durres-mer.jpeg",
+    "photos/bateau-pilote-port-durres-navigation.jpeg",
+    "photos/bateaux-et-grues-port-durres.jpeg",
+    "photos/bateaux-pilotes-quai-port-durres.png",
+    "photos/bateaux-port-durres-brume-matin.jpeg",
+    "photos/bateaux-port-durres-paysage-urbain.jpeg",
+    "photos/bateaux-quai-port-durres-ville.jpeg",
+    "photos/batiment-militaire-quai-port-durres.jpeg",
+    "photos/batiments-colline-ville-cote-albanise.jpeg",
+    "photos/batiments-portuaires-durres-eglise-ancienne.jpeg",
+    "photos/bitt-amarrage-quai-durres.jpeg",
+    "photos/boitier-electrique-quai-port-durres.png",
+    "photos/bouee-isolee-port-durres-brume.jpeg",
+    "photos/bouee-maritime-avec-goeland-durres.png",
+    "photos/bouee-maritime-orange-port-durres.png",
+    "photos/bouee-maritime-port-durres.png",
+    "photos/bouee-maritime-signalisation-port-durres.jpeg",
+    "photos/bouee-orange-jaune-port-durres.png",
+    "photos/bouee-rouge-entree-port-durres.png",
+    "photos/bouee-signal-port-durres-brume.jpeg",
+    "photos/bouee-signalement-port-durres-mer.jpeg",
+    "photos/bouee-signalisation-mer-durres-brumeux.jpeg",
+    "photos/bouee-signalisation-port-durres-2.jpeg",
+    "photos/bouee-signalisation-port-durres.jpeg",
+    "photos/bouee-solaire-oiseau-port-durres.jpeg",
+    "photos/bouee-triangulaire-port-durres.png",
+    "photos/bouee-usee-quai-port-durres.jpeg",
+    "photos/bouee-verte-port-durres-eau.png",
+    "photos/capitainerie-port-durres-comparaison-constructions.jpeg",
+    "photos/carte-bathymetrique-port-durres.jpeg",
+    "photos/carte-maritime-balises-port-durres.png",
+    "photos/carte-nautique-port-durres-amers.png",
+    "photos/carte-nautique-port-durres-bancs.png",
+    "photos/carte-nautique-port-durres-details.png",
+    "photos/carte-satellite-port-durres-routes.jpeg",
+    "photos/chantier-naval-port-durres-crepuscule.jpeg",
+    "photos/conteneurs-cranes-port-durres-vue-globale.jpeg",
+    "photos/conteneurs-et-batiments-port-durres.png",
+    "photos/cranes-bateaux-quai-port-durres.png",
+    "photos/cranes-et-jetee-port-durres-2.jpeg",
+    "photos/cranes-et-jetee-port-durres.jpeg",
+    "photos/cranes-et-ville-port-durres.jpeg",
+    "photos/cranes-port-et-ville-durres.jpeg",
+    "photos/debarquement-quai-port-durres-conteneurs.jpeg",
+    "photos/equipement-portuaire-rouille-durres-dechets.jpeg",
+    "photos/equipement-portuaire-rouille-quai-durres.png",
+    "photos/ferries-port-durres-vue-large.png",
+    "photos/grues-conteneurs-quai-port-durres.jpeg",
+    "photos/grues-portuaires-durres-fond-urbain.jpeg",
+    "photos/installations-portuaires-durres-quai-containers.png",
+    "photos/panorama-cotier-port-durres.png",
+    "photos/panorama-industriel-port-durres.jpeg",
+    "photos/panorama-port-durres-bateaux-ville.jpeg",
+    "photos/panorama-port-durres-cranes-batiments.png",
+    "photos/panorama-port-durres-depuis-eau.jpeg",
+    "photos/plan-port-durres-amarrage-maritime-2017.png",
+    "photos/plan-port-durres-details-amarrages.png",
+    "photos/port-durres-brume-bateaux-quai.jpeg",
+    "photos/profondeurs-amarrage-quais-port-durres.png",
+    "photos/remorqueurs-port-durres-albanie.png",
+    "photos/remorqueurs-port-durres-equipement.png",
+    "photos/tour-controle-port-durres.jpeg",
+    "photos/tugboat-et-navires-port-durres.jpeg",
+    "photos/tugboat-port-durres-fond-industriel.jpeg",
+    "photos/ville-cotiere-durres-brumeux-coucher.jpeg",
+    "photos/vue-aerienne-port-durres-amers.jpeg",
+    "photos/vue-aerienne-port-durres-installations-maritimes.jpeg",
+    "photos/vue-mer-port-durres-ville.png",
+    "photos/vue-panoramique-port-durres-ville.jpeg",
+    "photos/vue-satellite-port-durres-acces-maritime.jpeg",
+    "photos/vue-urbaine-port-durres.png"
+  ],
+  "guide_port": {
+    "port_coords": "41.3167, 19.4500",
+    "port_apercu": "Durres est le principal port d'Albanie, situé sur la côte adriatique. C'est un port historique avec des infrastructures en développement, offrant des services maritimes et touristiques. Le climat est méditerranéen avec des étés chauds et secs. La ville est en développement constant, avec des projets hôteliers et une station balnéaire.",
+    "att_carac": "Le chenal d'accès est bien balisé et dragué à 15m. La station radar de Durres est un amer visible de loin. Les bouées du chenal sont peu visibles sur radar. Les feux du chenal sont faibles mais visibles de nuit. L'atterrissage se fait sur une antenne en relèvement constant au 017°.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Contact pilote et capitainerie"
+      ],
+      [
+        "11",
+        "156.550",
+        "Contact pilote"
+      ],
+      [
+        "17",
+        "156.850",
+        "Contact pilote"
+      ],
+      [
+        "15",
+        "156.750",
+        "Contact pilote et capitainerie"
+      ],
+      [
+        "12",
+        "156.600",
+        "Contact pilote"
+      ]
+    ],
+    "ep_salut": "Le port n'est pas équipé pour rendre le salut au canon. Cette pratique n'est pas en vigueur dans les traditions maritimes albanaises.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canaux 16, 11, 17, 15, 12 ou téléphone au 22.844",
+    "ep_pilotage_obs": "Les pilotes parlent anglais et italien et sont accompagnés d'un officier de la marine albanaise. La pilotine est de très faible dimension. Les pilotes travaillent de 06h00 à 22h00.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs ont une puissance de l'ordre de 1000 CV. Ils n'ont pas été pris pour la manœuvre d'accostage et sont restés en attente dans la darse.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76",
+    "rav_comb_obs": "Ravitaillement possible par camion ou barge. Qualité inconnue et prix élevé. Le DLSEA déconseille vivement de ravitailler en Albanie.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Ravitaillement par camion ou barge. Eau de qualité douteuse, non utilisée pour la boisson.",
+    "rav_elec_dispo": "Partiel",
+    "rav_elec_spec": "380V / 50Hz",
+    "rav_elec_obs": "Branchement électrique possible au poste 5. Pas de branchement électrique au poste 4.",
+    "med_ssp": "Téléphone des urgences médicales : 127",
+    "med_hopitaux": "Hôpital de Durres, rue Aleksander Goga, tel : 00355 52 22222 (ou 42 22235). Deux hôpitaux à Tirana (civil et militaire).",
+    "telephones": [
+      [
+        "Capitainerie",
+        "22.268",
+        "Bureaux situés à la Capitainerie"
+      ],
+      [
+        "Urgences médicales",
+        "127",
+        ""
+      ],
+      [
+        "Police",
+        "126",
+        ""
+      ],
+      [
+        "Pompiers",
+        "128",
+        ""
+      ],
+      [
+        "Ambassade de France",
+        "00 355 4 234 054",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "0039 335 75 69 727",
+        ""
+      ],
+      [
+        "Premier conseiller près l'Ambassade de France",
+        "00 355 4 238 97 00",
+        ""
+      ],
+      [
+        "Consul adjointe",
+        "355 4 238 97 20",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le district naval de Durres est placé sous l'autorité d'un capitaine de vaisseau. Le major est commandant de la capitainerie du port de Durres et également commandant général de tous les ports albanais. Le directeur du port est un cadre civil.",
+    "cp_circulation": "L'accès au port est possible jour et nuit et est surveillé par la police albanaise. Les permissionnaires doivent avoir une carte d'escale. Le contrôle à l'aubette est laxiste en journée.",
+    "cp_locales": "La circulation nocturne en ville est déconseillée après 22h00 en raison de l'absence d'éclairage urbain.",
+    "cp_incendie": "Numéro des pompiers : 128",
+    "cp_douane": "En début d'escale, un papier signé du chef de la police et contresigné par le bord fixe les modalités du système de surveillance mis en place. Présence permanente sur le quai d'une voiture de police.",
+    "cp_autorisations": "Plongées sous coque autorisées après avoir prévenu les autorités portuaires. Plongées autorisées où bon semble sauf dans le chenal d'accès au port.",
+    "cultes_lieux": "Mosquées à Durres et Tirana. Eglises catholique et orthodoxe à Tirana.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.550)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.850)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.750)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      }
+    ]
+  }
+}

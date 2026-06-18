@@ -1,0 +1,931 @@
+### SOURCE: Batoumi.doc
+
+Guide particulier du port de BATOUMI
+(Géorgie)
+*
+
+Edition : 1998  
+                                                 
+Dernière correction : 
+Novembre 2019
+                                                                            
+Derniers bâtiments ayant fait escale dans ce port :
+EV JACOUBET:                                                               Octobre 2004
+CDT BOUAN	:				 Avril 2007
+MONTCALM :				   	   Juin 2009
+JEAN DE VIENNE :			                Juillet 2010
+DUPUY DE LOME 				 Avril 2014
+SURCOUF					Juillet 2014
+CDT BIROT				       Septembre  2014
+DUPUY DE LOME :	       Août, septembre et octobre 2014
+GUEPRATTE				           Novembre 2017
+CDT BIROT                                                      Novembre 2019
+
+Sommaire
+
+1. APERCU GENERAL
+
+2. ATTERRISSAGE
+
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales.
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES 
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES 
+
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+
+9.1. – Liens internet vers les sites utiles : sport, clubs officiers, foyers du marin, excursions, spectacles, hôtel, restaurants 
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+
+La République de Géorgie
+Ancienne république socialiste soviétique de Géorgie de l'URSS, la Géorgie est indépendante depuis 1991. Elle comprend sur son territoire une république autonome, l'Abkhazie (8 600 km2) , l' Adjarie ayant perdu son autonomie relative en 2004, et une région autonome, l'Ossétie-du-Sud (3 900 km2). La superficie totale du pays est de 69 700 km2. Sa capitale est Tbilissi.
+
+Le pays et ses ressources 
+La Géorgie possède un relief très varié. Le paysage est dominé par des chaînes de montagnes aux cimes découpées et dont plus du tiers est couvert de forêts. La chaîne principale, le Grand Caucase, forme l'essentiel de la frontière nord et compte les plus hauts sommets du pays. Le mont Kazbek, le plus élevé, culmine à 5 047 m. Il est entouré de nombreux autres sommets d'altitude moyenne de 4 500 m. Les montagnes du Petit Caucase, situées au sud de la Géorgie, dépassent rarement 3 000 m. La région qui s'étend entre ces deux chaînes de montagnes est généralement beaucoup moins élevée, en particulier dans les vallées et sur la côte de la mer Noire, où l'altitude ne dépasse pratiquement pas 100 m. L'Adjarie, ouverte sur la mer Noire, se trouve au sud-ouest du pays, à la frontière turque; l'Abkhazie, également bordée par la mer Noire, est située au nord-ouest, à la frontière russe. L'Ossétie-du-Sud, au centre-nord de la Géorgie, est enclavée dans le Grand Caucase, à la frontière russe (républiques autonomes de Kabardino-Balkarie et d'Ossétie-du-Nord). Les deux plus grands fleuves du pays, la Koura et le Rioni, coulent dans des directions opposées. La Koura, qui prend sa source en Turquie, coule d'ouest en est, traversant la Géorgie et l'Azerbaïdjan pour se jeter dans la mer Caspienne, alors que le Rioni se jette dans la mer Noire, à l'ouest. De nombreuses autres rivières arrosent la plaine fertile de Colchide, qui occupe la majeure partie de la région côtière, sur les rives géorgiennes de la mer Noire.
+Le climat est marqué par des variations régionales considérables, allant d'un climat humide, subtropical dans les plaines de Colchide, jusqu'à un climat plus sec et continental dans les hautes terres de l'Est.
+
+Population et société 
+La population de Géorgie, forte de 4,4 millions d’habitants sans compter l’Ossétie du Sud ni l’Abkhazie en 2014, est constituée d'une centaine de groupes ethniques. Les Géorgiens constituent le plus important, représentant 70 % de la population, suivis des Arméniens (8,1 %), des Russes (6,3 %) et des Azéris (6 %). D'importants groupes d'Ossètes, de Grecs et d'Abkhazes résident également dans le pays.
+La principale religion est le christianisme orthodoxe, bien que certaines minorités adhèrent à l'islam, notamment les Azéris, les Kurdes et les Adjars, des Géorgiens qui furent convertis à l'islam pendant la domination turque. 
+
+Le géorgien, qui fait partie du groupe des langues caucasiennes, est la langue officielle du pays, bien qu'elle ne soit pas parlée par de nombreuses minorités ethniques telles que les Ossètes. Le russe reste la langue la plus répandue.
+
+Environ 56 % des habitants vivent dans les villes. Tbilissi, la capitale, est le plus grand centre urbain avec 1 268 000 habitants en 1990. La deuxième ville du pays, Koutaïssi, située sur le cours supérieur du Rioni, compte 235 000 habitants. Les autres centres urbains de plus de 100 000 habitants sont Batoumi et Soukhoumi, capitales respectives de l'Adjarie et de l'Abkhazie, et Roustavi, située en aval de Tbilissi, qui abrite des aciéries géantes.
+
+Politique
+En octobre 1990, les premières élections libres virent la victoire du parti nationaliste de Zviad Gamsakhourdia sur le parti communiste géorgien. Sous son impulsion, le Soviet géorgien vota, le 9 avril 1991, le rétablissement de l'indépendance et, la semaine suivante, élut président de la République à main levée Zviad Gamsakhourdia. Ce dernier fut cependant révoqué en janvier 1992. La présidence fut abolie et le Soviet suprême, organisme législatif du pays, fut dissous. Un conseil militaire prit le pouvoir et le confia à un conseil d’état, corps législatif unilatéral de 234 membres élus au suffrage universel direct à représentation proportionnelle. Le président du conseil d’état joue le rôle de chef de l’Etat et nomme le Premier Ministre qui, à son tour, forme le gouvernement. Edouard Chevardnadze, ancien ministre des Affaires étrangères soviétique, fut choisi pour être président par intérim du conseil d’état en 1992, avant d'être régulièrement élu au suffrage universel, malgré ses heurts fréquents avec le Parlement. En novembre 2003, Edouard Chevarnadze est chassé du pouvoir par Mikhail Saakachvili, meneur du mouvement de contestation que les Georgiens ont appelé révolution de la rose (rose que tenait mikhail saakachvili a la main lorsqu'il força les portes du parlement pour exiger la démission du chef de l'état).les élections du 4 janvier 2004 ont été remportées haut la main par ce réformiste radical et pro-occidental. Sa volonté de rétablir pleinement la souveraineté géorgienne sur l'ensemble du territoire s'est traduite en mai 2004 par l'éviction du président adjare et la pleine réintégration de l'Adjarie dans le giron georgien. Aslan abachidze régnait, avec son clan, depuis 1991, sur cette petite république qui avait de facto acquis son autonomie  sans toutefois faire sécession.
+
+Economie 
+Pendant longtemps, la Géorgie fut la république la plus prospère de l'URSS. Mais, depuis son accession à l'indépendance, sa situation économique n'a cessé de se détériorer en raison des troubles politiques et des dépenses occasionnées par son engagement militaire dans les régions autonomes. Le pays, encore très dépendant de Moscou, semble s'enfoncer dans le sous-développement et renoncer à la libéralisation de l'économie.
+
+L'agriculture est un secteur important de l'économie géorgienne (agrumes, thé, raisin) , en association avec l'industrie forestière.
+
+L'industrie a pris de plus en plus d'importance en Géorgie grâce au potentiel électrique du pays. On n'y trouve guère de ressources énergétiques, hormis de très faibles réserves de charbon, mais il existe d'importants gisements de minerais (manganèse, fer, molybdène et or). Bénéficiant du passage d'un important oléoduc, l'industrie géorgienne est spécialisée dans le raffinage pétrolier, mais aussi dans la fabrication de biens d'équipement : tubes d'acier, constructions électriques, matériel informatique. Elle produit également du ciment, du matériel de transport et du textile.
+
+La côte géorgienne de la mer Noire attire des touristes de toutes les régions de l'ex-URSS, voire de l'étranger. Néanmoins, des tensions ethniques et politiques à proximité ont fortement réduit le nombre de touristes au début des années 1990. Par ailleurs, la valeur de la monnaie géorgienne, le lari, a chuté de façon spectaculaire depuis sa création officielle en 1993. L'instabilité politique et les difficultés de normalisation des relations avec la Russie nuisent aux investissements étrangers, malgré la suppression des lois économiques dissuasives et la mise en place d'une législation libérale.
+
+Histoire 
+Des origines à la domination russe. 
+Peuplée dès l'époque paléolithique, la région de la Géorgie était, entre les VIe et IVe siècles av. J.-C., divisée en deux régions : à l'ouest, la Colchide, terre mythique de la légende de la Toison d'or, colonisée par les Grecs de Milet, puis par Mithridate le Grand, roi du Pont; à l'est, l'Ibérie. La zone fut conquise par Pompée en 65 av. J.-C. La Colchide tomba alors sous la suzeraineté de Rome, tandis que l'Ibérie était dominée par les Perses. Le christianisme fut introduit au IVe siècle, permettant, à travers les nombreuses écoles et monastères, un essor et une diffusion de la culture géorgienne. Jusqu'au VIIe siècle, les Byzantins et les Perses se disputèrent la domination de la Géorgie, conquise par les Arabes au VIIe siècle, puis par les Turcs Seldjoukides au XIe. La renaissance nationale commença au IXe siècle avec la dynastie des Bagratides qui reconquit progressivement des territoires sur les occupants arabes. Au début du XIIe siècle, David III chassa les Turcs et restaura le royaume de Géorgie, qui atteignit son apogée sous le règne de la reine Thamar (1184-1213). Cette dernière poussa ses armées jusqu'à Trébizonde, étendant son royaume de la mer Noire à la mer Caspienne et du Caucase à l'Azerbaïdjan, et fut à l'origine d'une véritable renaissance culturelle. Le pays fut ravagé par les invasions mongoles de Tamerlan, à la fin du XIIe siècle, et se retrouva isolé du monde chrétien après la prise de Constantinople par les Turcs en 1553. Dès lors, la Géorgie connut une période de déclin, et passa sous le contrôle de la Perse et de l'Empire ottoman jusqu'au XVIIIe siècle. En 1783, la Russie prit le contrôle des affaires étrangères du royaume géorgien, grâce à un accord de protectorat, et, en 1801, le dernier roi géorgien abdiqua. La Géorgie intégra alors l'Empire russe d'Alexandre Ier, et les nombreux soulèvements qui éclatèrent localement n'empêchèrent pas la Russie d'étendre son influence sur toute la région.
+
+De l'orbite soviétique à l'indépendance retrouvée.
+En 1917, suite à la révolution russe, la Géorgie proclama son indépendance et se rangea sous la protection de l'Allemagne. En 1921, les troupes soviétiques envahirent le pays qui fut incorporé à l'URSS, pour former, avec l'Arménie et l'Azerbaïdjan, la république fédérative socialiste soviétique (RFSS) de Transcaucasie. Après la dissolution de la RFSS de Transcaucasie en 1936, consécutivement à la réorganisation administrative de l'Asie centrale, la Géorgie devint une république de l'union soviétique.
+
+La Géorgie a souffert d'importants conflits internes depuis le déclin de l'URSS. Avec l'arrivée de la glasnost, introduite par l'ancien numéro un soviétique Mikhaïl Gorbatchev, les Abkhazes et les Ossètes commencèrent, à la fin des années 1980, à réclamer leur autonomie. Les tensions entre le gouvernement géorgien et les enclaves ethniques augmentèrent en 1989, lorsque le Soviet suprême soviétique eut voté une loi donnant à la langue géorgienne un statut supérieur aux autres. Après que l'Ossétie-du-Sud se fut déclarée république souveraine en 1990, le Soviet suprême géorgien supprima le statut administratif de la région. Des combats entre les Géorgiens et les Ossètes s'ensuivirent et ne se calmèrent que lorsqu'une force de maintien de la paix composée de quatre parties (russe, géorgienne, ossète du Sud et ossète du Nord) fut déployée.
+
+La Géorgie se déclara indépendante le 9 avril 1991. Un deuxième conflit éclata peu de temps après l'élection du premier président du pays, Zviad Gamsakhourdia, en mai 1991. Accusé de corruption, de violation des droits de l'homme et d'abus de pouvoir, il fut chassé du pouvoir en janvier 1992. Gamsakhourdia et ses partisans montèrent plusieurs opérations pour tenter de reprendre Tbilissi par la force et, en octobre 1993, menacèrent Koutaissi. La révolte prit fin après la mort, apparemment par suicide, de Gamsakhourdia à la fin de l'année 1993.
+
+Un troisième conflit éclata entre les forces géorgiennes et abkhazes, après que le Soviet suprême abkhaze eut déclaré l'indépendance de l'Abkhazie en juillet 1992. Les autorités géorgiennes envoyèrent des troupes en Abkhazie sous couvert de protéger les voies d'approvisionnement et pour poursuivre les forces soutenant Gamsakhourdia. D'intenses combats eurent lieu bientôt, les Abkhazes recevant le soutien des peuples caucasiens de Russie. Les forces géorgiennes perdirent énormément de terrain jusqu'à ce qu'un cessez-le-feu fût déclaré en juillet 1993. Les Abkhazes violèrent l'accord de cessez-le-feu et expulsèrent la milice géorgienne, ainsi qu'environ 200 000 résidents géorgiens en octobre 1993. Le même mois, le gouvernement géorgien devint membre de la Communauté des Etats indépendants afin de gagner le soutien de l'armée russe. Un accord fut conclu, en février 1994, autorisant la Russie à maintenir trois de ses bases militaires sur le territoire géorgien en échange d'entraînement et de fournitures militaires.
+
+En 1994, la Géorgie devint membre d'un programme de partenariat pour la paix, accord de coopération militaire limitée avec l'Organisation du traité de l'Atlantique Nord. Aujourd'hui, l'équilibre du pays apparaît très fragile; les conséquences économiques et politiques des conflits internes hypothèquent un redressement durable.
+
+L'arrivée au pouvoir en janvier 2004 de Mikhail Saakachvili a largement modifie l'état d'esprit. L’ouverture sur l'occident est pleinement affichée et la volonté de restaurer la souveraineté géorgienne sur l'ensemble du territoire s'est traduite par la pleine réintégration en mai 2004 de l'Adjarie dans la communauté géorgienne et ce sans violence.
+Conflit Géorgie – Russie en Ossétie du sud (2008).
+Dans la nuit du 7 au 8 août, la Géorgie donnait l’assaut en Ossétie du sud. Un cessez-le-feu avait été négocié en 1992 afin de mettre un terme au conflit armé consécutif à l’effondrement de l’Union Soviétique. Il avait alors déjà opposé les Géorgiens aux sud-Ossètes, qui avait d’abord octroyé à leur région le statut de République autonome de Géorgie, avant de proclamer son indépendance face au refus de Tbilissi. En moins de vingt-quatre heures, les unités blindées de la 58ème armée de la Fédération de Russie, stationnées en République autonome d’Ossétie du Nord, sont arrivées sur le terrain. Elles visaient «  à contraindre la Géorgie à la paix », selon les propres mots du président russe Dmitri Medvedev. Du côté de l’Abkhazie, des bâtiments de guerre russes de la flotte de la mer Noire sont arrivés le 10 août au large de la Géorgie, en provenance de la base russe de Sébastopol dans le sud de la Crimée en Ukraine et du port russe de Novorossiisk. Depuis mors, l’armée géorgienne a essuyé des revers successifs, bien que des avions de transport militaire américains aient rapatrié une partie des troupes géorgiennes stationnées en Irak. Lundi 11 août, les russes prenaient le contrôle de la capitale dévastée d’Ossétie du Sud, Tskhinvali. Mardi 12, le président Medvedev annonçait la fin des opérations militaires russes en Ossétie du Sud. Mercredi 13, les autorités de la République autoproclamée d’Abkhazie annonçaient avoir chassé les troupes géorgiennes de la haute gorge de la rivière Kodori, que Tbilissi occupait depuis juillet 2006.
+La marine géorgienne ayant été détruite par la marine russe, elle a cessé d’exister. Les patrouilleurs géorgiens appartiennent dorénavant aux garde-côtes qui sont une division de la police des frontières.
+
+BATOUMI
+
+Ville du sud-ouest de la Géorgie, capitale de l’Adjarie, située dans le sud du pays sur les rives de la mer Noire. Batoumi sert de terminal pour le pétrole acheminé par train et par oléoduc depuis Bakou, en Azerbaïdjan. Les principales industries de la ville sont le raffinage du pétrole, les constructions navales et mécaniques et les productions alimentaires. Grâce à son climat subtropical, à ses plages et à ses paysages pittoresques, Batoumi est un lieu de villégiature apprécié.
+
+Population : 160 000 habitants en 2013.
+
+La ville, construite sur l'emplacement d'une ancienne colonie grecque (Bathys), fut longtemps disputée par les Géorgiens et les Turcs. En 1878, après la guerre des Balkans, elle passa sous domination de la Russie au traité de San Stefano. C’est à Batoumi que Joseph Djougachvili (Staline) se fit remarquer en 1902, en participant au mouvement de grève des ouvriers des raffineries et en lançant un appel à l’union des ouvriers et des paysans contre le régime tsariste. Le pouvoir soviétique y fut instauré le 18 mars 1921.
+
+ATTERRISSAGE
+
+2.1. Caractéristiques particulières 
+Cartes anglaises à utiliser : n° 2236, 3313 et 3317.
+Les espars à proximité de la bouée de rencontre n’existent plus. Par contre, deux autres sont situées plus au sud, entre la bouée et le coin nord - ouest de la zone 426.
+
+Les 3 coffres situés entre la zone 426 et l'axe de présentation au 172.5 n'existent pas. Il en est de même pour les 2 coffres indiqués au nord du quai 11. 
+La bouée cardinale ouest initialement positionnée en 41°40’N / 041°38.94’E est maintenant positionnée en 41°40’N / 041°38.75’E. 
+
+Atterrissage à Batoumi :
+
+
+
+En 2014, De nombreux amers sont présents sur la carte mais n’existent plus (correction en rouge). Par ailleurs, une multitude de building ont été construits mais ne sont pas répertoriés sur la carte (Hôtel Sheraton, Tour Alphabet, Tour en pointe, …)
+
+En 2019, les prises de vue faites à l’accostage permettent d’observer la myriade de nouveaux bâtiments. Ils ne sont toujours pas répertoriés sur les cartes. 
+
+ 
+
+ 
+
+L’alignement au 166,3° n’existe plus. De plus, sur la carte ENC GE 410110, cet alignement est au 159° alors que sur la carte ARCS 3317, il est au 166,3°.
+
+L’alignement au 172,5 se voit mal de jour, même avec une bonne visibilité. De nuit, l’amer le plus loin (une barre qui flash rouge) se voit mieux. 
+
+
+
+Zones de mouillages extérieurs :
+
+Il existe 2 zones de mouillages : n°425 et 426.
+La zone n°425 est réputée de mauvaise tenue par gros temps.
+
+Heure en service :
+En Géorgie et ce pendant toute l’année, l’heure en service est l’heure D
+
+2.2. Veille radio
+La capitainerie du port veille le chenal VHF canal 16 en permanence. Son indicatif d'appel est « Batoumi port control » ; le dégagement se fait sur VHF canal 13. Les bâtiments sont tenus de prévenir de leur arrivée 2 heures avant par contact (ce qui est cohérent avec la portée VHF).
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre pour une escale de routine.
+
+3.2. Pilotage
+Le pilotage du port de Batoumi est assuré par 4 pilotes.
+Lors des manœuvres, il peut être nécessaire de contrôler leur ardeur afin d'éviter des actions intempestives des remorqueurs et des lamaneurs. Le pilote embarque à 1,2 nq du port. Leur niveau d’anglais est disparate. Qualité douteuse. Probablement habitués à travailler avec de grands bâtiments de commerce, ils ont pu paraitre par le passé fébriles à l’idée de diriger le pilotage d'un bâtiment de guerre. 
+Le pilote monte traditionnellement à bord sur l’axe au 172°. On le contact sur VHF16 « Batoumi Pilot », tout comme le port indicatif « Batoumi port control ». Un pilote sur de précédentes manœuvre a commencé à vouloir prendre la manœuvre comme sur un bâtiment de commerce, puis après explications, est resté en retrait mais assez directif et insistant dans ses recommandations dans la phase de présentation. Il se met ensuite plus en retrait lors de la manœuvre finale d’accostage
+ 
+
+Retour d’expérience :
+Surcouf - Juillet 2014: 
+Deux pilotes sont montés à bord. Le pilote en titre parle bien anglais et a été réactif lors du premier accostage. Il a également été en mesure de briefer les lamaneurs qui ont bien raccompagné les aussières. Le pilote est attentif au briefing sur les capacités manœuvrières du bâtiment et pré-positionne habilement les remorqueurs.
+
+Dupuy de Lôme - Août, septembre et octobre 2014
+Les garde-côtes nous ont accompagnés à partir du point suivant : (41°43.5’N / 041°21.4’E)  Prise de contact initial sur VHF canal 16. Les trois manœuvres d’accostage et d’appareillage ont été conduites avec les remorqueurs en stand by, le pilote laissant le commandant manœuvrer sans intervenir, le premier accostage tribord à quai, les deux autres bâbords à quai. Pour les deux derniers appareillages, le pilote à débarqué dès que le DPL s’est écarté de 40 m du quai.
+
+Guépratte – Novembre 2017
+Présence de quatre pilotes à Batumi. Les deux que nous avons rencontré parlent bien anglais et ont un bon sens marin. Dans le cas d’un appareillage d’urgence (dans notre cas, due au Tyagun), les moyens portuaires ainsi que les pilotes étaient d’astreinte à 30 min pendant 24 heures.
+
+PHM Commandant Birot – Novembre 2019
+Escorte des garde-côtes aux abords des côtes géorgiennes. 
+Montée à bord d’un seul pilote parlant anglais. Pilote professionnel et discret, a très peu participé. Manœuvre d’accostage et d’appareillage effectuée avec les remorqueurs en standby.  
+
+3.3. Remorquage
+
+EV Jacoubet - 2004 :
+Les remorqueurs obéissent avec rapidité aux ordres du pilote.
+En 2004, le Jacoubet a disposé d'un remorqueur de 1200cv et d'un pousseur à l'accostage comme à l'appareillage. Les moyens peuvent larguer les aussières sans ordres et paraissent incontrôlables. Le bord fournit les remorques. Le remorqueur ne voulait pas être pris en flèche arrière, ce même remorqueur s'est appuyé fermement sur la coque au point de l'enfoncer sur une surface de 2 m2.
+ 
+Jean de Vienne - Juillet 2010 :
+Deux remorqueurs en pousseur à l’accostage (n’ont pas été utilisés). Deux remorqueurs pris en flèche à l’appareillage par des remorques bord.
+
+Surcouf - Juillet 2014 :
+Présence de 2 remorqueurs Voights restés en voltigeurs (TAMARA 1 et 2).
+
+Guépratte – Novembre 2017 :
+Quatre moyens sont disponibles à Batumi : 2x 3000 CV 'Tamara 1' et 'Tamara 2', 1x 1200CV et 1 500 CV.
+Durant nos manœuvres portuaires, nous avons pu constater que les moyens manœuvrent conformément aux consignes du pilote. En revanche, lors de notre appareillage, les remorqueurs ont largué les remorques sous tension et sans prévenir. 
+Les lamaneurs sont peu professionnels : ils ne raccompagnent pas les aussières et partent avant le passage des doubles à l'accostage.
+
+PHM Commandant Birot – Novembre 2019
+Les manœuvres d’appareillage et d’accostage ont été réalisées avec les moyens en standby. 
+
+3.4. Conditions d'accostage
+
+CDT Bouan – Avril 2007 :
+Accostage au quai K10.
+Le chenalage est très court et il faut rappeler au poste de manœuvre suffisamment tôt pour permettre la mise en place sur les plages des aussières. Les lamaneurs sont efficaces.
+
+Jean de Vienne - Juillet 2010 :
+Accostage poste 11 en face du terminal à passager du port de commerce de Batumi. Le quai est orienté au 194°. Le positionnement final du bâtiment s’est fait de manière à placer la coupée en face de la porte du terminal. Manœuvre sans difficulté particulière avec des conditions météo clémentes. Le quai est assez vieux et délabré dans  sa partie basse (au dessus de l’eau). Des défenses type yokohama ont été placées le long du quai. Elles sont suffisantes pour assurer un bon accostage.
+Appareillage : Les remorqueurs ont agi sur ordre du pilote de manière parfois surprenante. Alors qu’il faisait avant sur la garde, le Jean de Vienne a ainsi été surpris par l’écartement rapide de son étrave, provoqué par un ordre non sollicité du pilote au remorqueur avant, tandis que le remorqueur arrière tardait a tirer arrière, qui tombait rapidement sur le quai. La manœuvre d’évitage par les remorqueurs a ensuite été entreprise sans demande particulière du bord. Il a fallu que l’officier de manœuvre demande quatre fois au pilote de faire stopper la traction du remorqueur arrière en fin de giration. Le remorqueur avant, une fois largué, est venu pousser l’étrave sans ordre. L’ordre de larguer le remorqueur arrière a été donné simultanément à la plage arrière et au pilote. Les lamaneurs du remorqueur ont alors largué la remorque sans attendre que le mou soit repris plage arrière. Au final, le pilote et les remorqueurs ayant agi sans coordination suffisante avec le JDV, il aurait probablement été souhaitable de ne pas les prendre en flèche (ils ont plus perturbé la manœuvre), en les utilisant uniquement en pousseurs pour l’évitage devant le quai après l’appareillage.
+
+Dupuy de Lôme - Avril 2014:
+Accostage au quai NR11 comme le Jean de Vienne. DPL seul sur le quai. Les deux yokohama demandées ont été placées au milieu du quai. Présentation au 205 sur le bout du quai. Condition d’accostage : pas de vent. 
+
+Surcouf - Juillet 2014: 
+Le vent est changeant au niveau du quai 11 en particulier le matin. Les 2 mats de pavillon du quai 11 permettent de bien estimer les éléments.
+Il avait été conseillé d’accoster bâbord à quai au quai 11. Le SCF a fait le choix d’aller tribord à quai pour faciliter l’accostage. Toutes les manœuvres d’accostage et d’appareillage se sont faites sans encombre. Il est à noter qu’à l’appareillage, le retournement se fait à proximité de la plage et à 200 yd des baigneurs.
+
+Dupuy de Lôme - Aout 2014:
+Accostage tribord à quai, présentation au 194 puis translation vers le quai.
+
+Dupuy de Lôme – Septembre et octobre 2014:
+Présentation au 194 à 200 yds du quai, puis évitage pour venir perpendiculaire au quai, l’avant à 50-70 m du quai, puis évitage cap au 014 et translation pour un accostage bâbord à quai. Vent nul, courant nul, remorqueurs en standby.
+
+Guépratte – Novembre 2017 :
+Accostage tribord à quai au quai 10 par fort vent décollant (20/30Nd) et présence de Tyagun. Le pilote a fait prendre les remorqueurs en pousseur/tireur au dernier moment (50 m du quai). Les remorqueurs ne voulaient pas être pris avant à cause de la houle. La manœuvre a malgré tout été effectuée en sécurité avec des remorqueurs travaillant en douceur aux ordres du pilote.Les Yokohama ne semblent pas non nécessaires pour FLF (quai creux, tampons bien entretenus).Pour le plan d’amarrage : 2 pointes ont été mises en place à l'avant et à l'arrière. Le traversier AR a été triplé (le simple a rompu à cause du Tyagun). Toutes autres aussières doublées.
+
+
+
+Appareillage par vent collant (5/10 Nd de SE). Le Guépratte a été décollé du quai par les remorqueurs pris en pousseurs/tireurs. On s’est fait éviter près du quai par la gauche pour nous retrouver sur l’axe de sortie du port. Manœuvre effectuée en sécurité.
+
+PHM Commandant Birot – Novembre 2019 :
+Escale effectuée au quai numéro 10 amarré tribord à quai. L’accostage a été réalisé avec un petit vent collant, en sécurité et sans assistance des remorqueurs.  Le rappel au PDMG doit être suffisamment anticipé car le chenalage est relativement court (1,5 nautique). 
+
+3.5. Amarrage
+Le quai est en béton sur pilotis. Le quai est haut de 2 mètres, son état général est moyen, par endroit des tiges de fer sont apparentes, sur toute sa longueur le quai est très abrasif. 
+Les bollards sont disposés tous les 20 mètres. Les défenses, cylindriques et horizontales, sont tenues par des chaînes. De dimensions insuffisantes pour une frégate, elles risquent de s'effacer sous le quai.
+Les postes 10 et 11 présentent l'avantage d'être situes en centre-ville cependant ils restent très exposés à la houle liée au phénomène du tyagun (cf. instructions nautiques). en octobre 2004 le Jacoubet a été oblige d'appareiller prématurément après avoir perdus 3 défenses et casse 3 aussières a cause du ressac.
+
+Jean de Vienne - Juillet 2010
+
+                                                          
+
+←Quai 10
+
+                                                            
+
+          Quai 11→
+
+Dupuy de Lôme - Avril 2014:
+Pour le quai NR11 : les bollards sont aussi espacés de 30 mètres et en bon état. Attention à la présence d'une margelle au bord du quai qui peut endommager les aussières selon la hauteur des plages. 
+
+Guépratte – Novembre 2017 : 
+Mauvaise météo lors de notre accostage. La présence du phénomène de Tyagun a créé un fort ressac qui s'exerce aux quais 10/11 comme à l'intérieur du port. Cela rend difficile l'équilibrage des aussières, et après 24h accosté, une aussière à cassée.
+
+PHM Commandant Birot – Novembre 2019 :
+Le quai numéro 10 est en excellent état et très bien défendu. Refait à neuf, il s’agit d’un quai sur pilotis de 220m de long.
+
+
+
+3.6. Equipement des postes d'amarrage
+
+Jean de Vienne - Juillet 2010 
+Même observations qu’en 2007. Des défenses type yokohama ont été placées le long du quai. Lamaneurs de niveau moyen (aussière coincée dans une défense au largage).
+
+Surcouf - Juillet 2014: 
+Le quai numéro 11 est mal défendu et a nécessité la location de Yokohama (2 à la 1ère escale puis 4 à la 2ème escale). Le descriptif du quai est donné en PJ.
+En octobre 2014, le pilote a demandé à ne pas coller trop violemment sur le quai pour ne pas faire passer les défenses Yokohama sous le quai.
+
+PHM Commandant Birot – Novembre 2019 :
+Le quai numéro 10 est équipé de bollards espacés de 20 m. Pour l’occasion, deux Gibraltars de 1 m de diamètre étaient disposées à 35 m d’écart. 
+
+
+
+
+
+Plan d’amarrage du PHM Commandant Birot durant son escale au quai numéro 10 de Batoum
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie du port : monsieur Roland Tevzadze 
+20 rue Goguebashvili
+Tél. : 767 - 93 ou 767 - 92 
+P.C. Géorgien
+20 rue Goguebashvili (rue longeant le quai de la gare maritime dans le même bâtiment que la direction et la capitainerie du port)
+Téléphone : 763 82
+Fax : 748 50
+
+4.2. Circulation du personnel
+Libre en Adjarie. Il est interdit de se rendre en Abkhazie et en Ossétie du Sud.
+
+Septembre 2014 : 
+La zone Sud de l’Adjarie, frontalière avec la Turquie est contrôlée et son accès est réglementé (sur environ 3 km sauf route principale). Cette réglementation n’est toutefois pas matérialisée sur la route mais la police des frontières en assure le contrôle. Il y est donc nécessaire de posséder un passeport avec un visa d’entrée pour éviter les incompréhensions.
+
+4.3. Consignes locales
+Les permissionnaires sont libres de leur mouvement. Il n’y a pas de dernière rentrée des permissionnaires imposée par les autorités géorgiennes. La ville est bien éclairée la nuit.
+Pas de zone interdite. Libre circulation en Adjarie.
+
+4.4. Incendie
+Guépratte – Novembre 2017 :
+En cas de sinistre, prévenir « Batumi Port Control » ou « Coast Guard » sur canal 16. Les autorités sont réactives et efficaces, parlent un anglais très correct.
+
+4.5. Douane – Police
+La ville de Batoumi semble calme et paisible. Les bâtiments officiels sont surveillés par les membres de la garde personnelle du président Aslan Abashidze (béret noir et tenue sombre). Fortement surveillée, la résidence du président adjare se trouve derrière le quai de la gare maritime.
+
+Jean de Vienne - Juillet 2010
+En complément des mesures prises par le bord pour l’EMT A, de nombreux moyens de protection ont été mis en place par les autorités géorgiennes
+Moyens passifs: mise en place de barrières anti-émeute. Portique de sécurité à l'intérieur du terminal maritime. Moyens actifs: présence de 4 gardes armés sur le quai H24, réparti, en binôme de part et d'autre du terminal. Filtrage dans le terminal par 2 agents (a priori non armés) en journée et 1 agent de nuit. 
+Lors des créneaux de visite du Jean de Vienne, le bord a mis en place un binôme à l'intérieur du terminal afin de tenir un vestiaire (seuls les sacs à mains étaient autorisés à bord). Moyen nautique: présence permanente d’un patrouilleur des gardes côtes sur le plan d'eau.
+
+Dupuy de Lôme - Août, septembre et octobre 2014: 
+Une patrouille locale était parée à intervenir sur demande des responsables géorgiens, qui assuraient une permanence à proximité du quai n°10 au P.C. géorgien.
+Un périmètre de sécurité est mis en place par les autorités géorgiennes autour de la gare maritime. Les gardes cotes géorgiens patrouillent en permanence autour du bâtiment. La surveillance est assurée 24h/24
+
+Guépratte - Novembre 2017: 
+Installé quai 10, le Guépratte a été protégé par des barrières et deux patrouilles de police de chaque côté du quai en permanence
+
+PHM Commandant Birot – Novembre 2019 :
+Quai numéro 10 ceinturé de barrières avec des agents de sécurités permanents ; un poste de garde pour accéder au bateau avec contrôle des cartes d’escales ; présence permanente d’une voiture de police en travers de l’accès véhicule du quai.
+
+4.6. Autorisations diverses
+EV Jacoubet  - 2004 : 
+La mise à l'eau des embarcations n'a pas été autorisée. Les plongées ont été autorisées sans accompagnement géorgien après accord personnel du CEMM durant le coquetel.
+
+Jean de Vienne - Juillet 2010 :
+Les plongées sont gérées par la Capitainerie. Les plongées sous coque ont été autorisées. Une plongée avec des Géorgiens a été réalisée. Les plongeurs dans sont principalement issus des Coast-Guards. Leur niveau a été évalué à un paddy niveau 1 (profondeur max 20m, équipement civil vétuste). Ils n’effectuent que des entraînements épisodiques et ne semblent pas habitués aux plongées sous coque. Pas de directeur de plongée pour la sécurité. Il faut bien penser à les briefer sur les cas non-conformes au moyen d’un dessin et à réviser les gestes simples de communication. Aucun des plongeurs géorgiens ne parlaient anglais.
+
+Surcouf - Juillet 2014:
+Un Passex plongée a été organisé avec les Coast-Guards. Une première plongée au quai 11 a été l’occasion d’effectuer une circulaire et un relevage sous vache (gradient de profondeur très important et visibilité réduite à 1 mètre).
+Une deuxième plongée sur « épave » a eu lieu après un long transit (7nq). L’épave n’a jamais été trouvée.
+
+Dupuy de Lôme - Août, septembre et octobre 2014: 
+Le point de contact relatif à l'organisation de la plongée dans le port de Batoumi est l’officier plongée des garde-côtes : (+995) 577 62 73 59 (Mr LEVAN)
+Il n'existe pas de caisson hyperbare en Géorgie. En cas d'accident, il faut évacuer le plongeur vers le "Batumi refferal hospital" : (+995) 599 93 86 77 / (+995) 422 25 09 34
+La procédure de demande d'autorisation est la suivante :
+sauf cas exceptionnel, toutes les plongées sont effectuées avec les plongeurs des garde-côtes qui sont très ponctuels ;
+la planification des plongées se déroule au cours de l'entretien suivant l'accostage ;
+en cas de plongée inopinée, essayer de contacter l'officier plongée. Sinon, prendre contact avec un des factionnaires sur le quai qui contactera les plongeurs de son unité.
+
+PHM Commandant Birot – Novembre 2019 :
+Plongées autorisées. Nécessite de prévenir le port au début et à la fin de la visite de coque.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+Octobre 2014 : Monsieur Xavier Rouard, premier conseiller de l’ambassade de France
+LA MMD est à Tbilissi, à 6 heures de route
+Lieutenant-colonel (T) Andrée Evrard (AD à Tbilissi), 
+Adjudant Sandrine Rumiel (T) : Assistant de l’attaché de défense :
+L’annuaire des MMD est consultable sur le site SIC 21 du COM Toulon
+
+5.2. Autorités locales
+M. Archil Khabadze, Président du gouvernement de la République autonome d’Adjarie
+CDR Temur Kvantaliani, adjoint au chef de la police des frontières, directeur des garde-côtes (à Poti)
+
+5.3. Visites
+
+Excursions et visites officielles :
+Jean de Vienne - Juillet 2010 :
+Le bâtiment a été accueilli par une cérémonie sur le quai rassemblant le maire de Batoumi, de jeunes danseurs géorgiens et une délégation de la population de la ville. Les hymnes nationaux français et géorgiens ont été joués. Le 8 juillet, le Commandant a effectué une visite officielle auprès des personnalités suivantes :
+Monsieur Varshalomidze, chef du gouvernement de la République autonome d’Adjarie ;
+Monsieur Chkhaidze, Maire de Batoumi 
+Le commandant a participé à une rencontre avec les gardes-côtes géorgiens à l’hôtel Alik de Batoumi, accompagné d’un officier supérieur et de deux officiers subalternes du Jean de Vienne. Il s’est également rendu, accompagné de 16 officiers, à un dîner offert par les garde-côtes géorgiens.
+Le commandant a reçu à bord à l’occasion d’un déjeuner officiel les personnalités suivantes :
+Mr Eric Fournier, ambassadeur de France en Géorgie
+Le LCL Jean Luc Theus, attaché de défense
+Melle Nino Bakhtadze, interprète 
+Mr Levan Varshalomidze, chef du gouvernement de la république autonome d’Adjarie
+Mr Robert Chkhaidze, maire de Batoumi
+Mr Mikheil Mikharadze, président du conseil suprême
+Le CV Besik Shenguellia, commandant le département des garde-côtes
+Le CNE Ramaz Papidze, chef de la division politique du département des garde-côtes
+Le CNE Giorgi Kveselava, chef de la division opérations du département des garde-côtes
+Le commandant, accompagné de 35 marins du Jean de Vienne, s’est également rendu à un dîner offert par le chef du gouvernement de la République d’Adjarie, présidé par le ministre de la santé d’Adjarie.
+Il a reçu à bord, à l’occasion d’un coquetèle pont d’envol, une centaine d’invités comprenant des autorités civiles et militaires locales, dont deux vice-ministres et le CEMA géorgiens.
+Deux créneaux de visite de la population ont permis d’accueillir environ 330 personnes ainsi qu’une quarantaine de cadets de l’académie navale (civile) de Batumi.
+Nombreux échanges avec les garde-côtes géorgiens : exercice sécurité à bord du JDV, plongée commune, visites, PASSEX le jour de l’appareillage avec deux vedettes (EVOLEX, VISITEX, treuillage).
+Vol de navigation côtière par Al III du bord effectué à l’appareillage.
+
+Dupuy de Lôme - Août, septembre et octobre 2014: 
+Le commandant du Dupuy-de-Lôme a rendu visite aux autorités locales suivantes :
+M. Archil Khabadze, Président du gouvernement de la République autonome d’Adjarie ;
+LT-CDR Ramaz Tedoradze, chef de la division opérations des garde-côtes de Batumi.
+Il n’y a pas eu de visites en retour, ni de visites aux escales suivantes.
+
+Guépratte – Novembre 2017 :
+Visites officielles à M. Zurab Pataradze, chef du gouvernement de la République autonome d'Adjarie, à M. Lasha Komakhisze, maire de Batoumi et au capitaine de vaisseau Temur Kvantaliani, directeur des garde-côtes. Déjeuner officiel pour les mêmes personnes.
+Par ailleurs 12 personnes du bord ont  été invitées à un dîner offert par les garde-côtes.
+Un cocktail à bord (hangar hélicoptère) a permis d’accueillir 70 invités dont le ministre de la Défense.
+Des créneaux divers de visites ont permis d’accueillir environ 80 personnes.
+
+Point presses :
+Jean de Vienne - Juillet 2010 :
+Cette escale a fait l’objet d’une couverture médiatique importante, notamment lors des activités officielles menées à bord, et selon un rythme soutenu (deux fois par jour) :
+- 3 chaînes nationales : IMEDI/ ROUSTAVI 2/ CHAINE N°1 - 2 chaînes régionales : CHAINE N° 25/ ADJARA TV - 3 journaux locaux : ARSENALI (PRESSE MILITAIRE)/ ADJARA NEWS/ BATOUMELEBI - 3 agences de presse : CAUCASUS PRESSE/ INTER PRESS/ INHVA(AGENCE DE PRESSE CHINOISE)
+
+Guépratte – Novembre 2017 :
+L’accostage et la cérémonie d’accueil ont été suivis par les télévisions locales, de même  que  le cocktail (et principalement les discours). Le ministre de la Défense, présent au cocktail, ne se déplace jamais sans son service de presse. Sur demande du ministère de la Défense, les mêmes journalistes ont été autorisés à suivre l’exercice sécurité assuré avec les Géorgiens, de façon à pouvoir réaliser un reportage sur le sujet.
+
+PHM Commandant Birot – Novembre 2019 :
+Excellent accueil avec présence des cadres des gardes côtes, de l’ambassadeur de France en Géorgie, et de plusieurs responsables politiques géorgiens ; spectacle de danse locale réalisée à l’accostage.
+Réalisation d’un cocktail le soir même pour un peu plus de 100 personnes dans la salle du restaurant attenant au quai au deuxième étage : présence de madame la présidente de Géorgie ainsi que de nombreux cadres et officiers. Après réflexion, possibilité également de réaliser ce cocktail sur le roof top en face du quai de l’autre côté de la route (avec vue sur le bateau).
+
+Par ailleurs, le bord a participé à un repas traditionnel (Cf : DISTRACTION - 9.2 cérémonie et fêtes locales) avec les gardes côtes géorgiens qui pour l’occasion avait réservé une table dans un bon restaurant : buffet gargantuesque et comme de coutume un nombre de toast faramineux … expérience néanmoins à ne surtout pas rater ! 
+
+TELEPHONES UTILES
+
+Adresses utiles.
+Poste
+Bureau de poste n°10
+4, rue Melashvili, 6010 Batumi
+
+Bureau de poste n°15
+38, rue Tb Abuseridze, 6015 Batumi
+Heures d'ouverture : 09h00 à 17h00.
+Les cartes postales, timbres et enveloppes s'achètent à la poste ou dans les magasins de souvenirs. Les timbres sont peu disponibles
+Boites aux lettres à la poste et dans certains magasins.
+Jean de Vienne - Juillet 2010
+Pas de réception de courrier à cette escale.
+Aucune desserte n’est assurée par la poste aux armées. Lu bureau de poste géorgien n’est pas très loin du quai 11 et le courrier affranchi localement est acheminé, sans difficulté apparente.
+
+Téléphones
+Code international de la Georgie : 995
+Code régional de l'Adjarie       : 222 
+
+Dupuy de Lôme - Août, septembre et octobre 2014: 
+La mission militaire de défense est en mesure de fournir 3 téléphones. Le tarif de location des téléphones mobiles via le shipchandler est peu élevé. 
+Le wifi gratuit est très présent dans les restaurants et les bars.
+
+Location de voitures
+Dupuy de Lôme - Août, septembre et octobre 2014: 
+La location de véhicules peut apporter les surprises suivantes : 
+type de voiture non conforme à la demande ;
+entretien de la voiture qui laisse à désirer.
+
+PHM Commandant Birot – Novembre 2019 :
+
+Numéros utiles pour une escale à Batoumi.
+
+RAVITAILLEMENT
+
+Le shipchandler pour l'escale du Jacoubet était la société Solar Georgia ltd Tero. Ses prestations étaient excellentes : tant au niveau des prix et de la qualité des services que de la disponibilité. Le contraste avec la société Gedon qui s'occupe de la plupart des bâtiments français en escale en mer noire s'est surtout ressenti au  niveau du prix qui est nettement plus raisonnable.
+Avril 07 – CDT Bouan - tous les moyens de servitudes à Batumi arrivent par barge.
+Juillet 2010 – JDV- Servitudes uniquement par barge. Enlèvement des déchets par camion benne.
+ Août, septembre et octobre 2014 – DUPUY-DE-LÔME : schipchandler SEATRANS GEORGIA Co. Ltd.
+
+7.1. Combustible
+Gazole (barge automotrice de 70 mètres de long qui nécessite un remorqueur pour sa mise en place). La société livreuse ne procède à des ravitaillements de bâtiments (civils ou militaires) que depuis 2 mois.
+En 2014, sur les conseils du SEA, le « Dupuy de Lôme » n’a effectué aucun ravitaillement en gazole à Batumi.
+
+Guépratte – Novembre 2017 :
+Ravitaillement de 167 m3 de GO par le biais de 9 camions. Fournisseur local : BAT PETROL
+Mise en place d’un raccord pour accueillir le branchement de 5 manches. 
+Débit moyen du ravitaillement : 31 m3/h – Durée : 05h20
+Bulletin d’analyse conforme aux caractéristiques DMA ; TCF mesuré = 1.07
+Echanges cordiaux et professionnels avec le responsable du ravitaillement.
+Gestion administrative rigoureuse, sondages bord/ravitailleur en adéquation.
+
+
+Figure 1 – Batoumi - Raccord pour 5 manches
+
+Commandant Birot – Novembre 2019 :
+Ravitaillement de 110 m3 de GO par le biais de 6 camions. Fournisseur local : METROPOL LLC.
+Mise en place, comme pour le Guépratte, du raccord permettant d’accueillir 5 manches (uniquement 2 manches étaient branchées simultanément au cours du ravitaillement).
+
+Débit moyen du ravitaillement : 35 m3/h.
+Bulletin d’analyse conforme aux caractéristiques DMA. 
+Gazole d’aspect clair et limpide / Absence d’eau détectée à la pâte Mensurac.
+Echanges cordiaux et professionnels avec le responsable du ravitaillement.
+Pas de problème pour effectuer le contrôle des camions et la prise d’échantillons. 
+Dossier administratif complet.
+
+7.2. Eau
+L'embarquement d'eau est déconseillé par l'ambassade. Restrictions d'eau pendant l'escale.
+Installation fixe en très mauvais état (rouille). L'embarquement se fait par barge.
+
+Jean de Vienne - Juillet 2010 
+
+Enlèvement des eaux usées par barge automotrice 2 fois par jour. Les horaires ont été respectés, le personnel de la barge était coopératif. 
+Eau douce livrée par barge, pas de raccordement sur le quai. Raccord utilisé : raccord Otan diamètre 45 (2 ergots à pousser-tourner), avec adaptateur fourni par la barge. Pas d'adaptateur sur la barge pour raccords Guillemin 45 ou 70. Raccord de la barge: raccord à 3 ergots de diamètre 70 (non présent à bord) de type pousser-tourner. Pression délivrée par la barge sup à 5 bar, débit estimé à 20m³/h. Eau douce paraissant de bonne qualité (claire), traitement (javellisation) effectué par le bord.
+
+Surcouf-  juillet 2014 : 
+Le branchement en eau ce fait à partir d’une barge à eau qui se trouve amarré à quai. L’eau a été testée avec la mallette et elle présente toutes les qualités d’une eau potable :
+Le bord a traité l’eau par javellisation de celle-ci.
+Par ailleurs des analyses d’eau effectuées par un laboratoire agréé « LEPL laboratory and research center » nous ont été remises. Ces analyses physico-chimique et bactériologique effectués sur un échantillon d’eau de la barge le 18/06/2014 sont bonnes.
+
+Nota : A noter que la barge est remplie par une arrivée d’eau sur le quai (photos ci-dessous), et qu’elle nous délivre l’eau une fois qu’elle est pleine. Nous n’avons pas réussi à avoir d’explication à cet « aller-retour » de l’eau sur la barge. 
+
+Guépratte - novembre 2017 :
+L’eau embarquée, selon le même procédé que le Surcouf, présente un aspect médiocre. Une fois traitée, les caractéristiques sont conformes malgré une turbidité un peu haute mais néanmoins dans les tolérances.
+
+Commandant Birot - Novembre 2019 :
+Eau douce embarquée par barge. Les analyses faites via la mallette EDCH sont conformes. 
+Délivrance en avance de phase par mail d’un certificat d’analyse physico chimique et bactériologique de l’eau douce de la barge datant du 08/11/2019 : résultats conformes.
+Seule contrainte observée : la barge étant à une distance de 200m du bâtiment, il a fallu ajouter quelques longueurs de manche sur le quai pour pouvoir assurer le ravitaillement.
+
+7.3. Electricité
+La production se fait grâce aux DA du bord. Aucune installation visible.
+
+Vivres - Coopératives - Coquerons – Fournisseurs
+Montcalm - Juin 2009 :
+On s'est approvisionné auprès de la société ORION qui a livré, avec ponctualité, des denrées de bonne qualité. Les services rendus sont très bons mais les tarifs pratiqués très élevés. Il semblerait que cette société ait été imposée par l'ambassade. Il est nécessaire de ne pas se laisser "envahir" par l'agent de cette société qui sollicite le bord pour tous les services rendus.
+Juillet 2010 – Jean de Vienne – Le shipchandler était M. Bogdan Zelenski qui peut être contacté à l’adresse suivante : bz@alncc.com. Facture de vivres laissée à la charge de l’ambassade. La facture laissée à la charge du poste consulaire mérite d’être vérifiée. Les services de l’agent maritime ont été satisfaisants. Néanmoins, la certification des services rendus a été gênée par un manque de publicité des tarifs appliqués, notamment en ce qui concerne la facture de vivre. 
+Dupuy de Lome-  2014 :
+On s’est approvisionné auprès de la société Seatrans Georgia, représenté par Monsieur Roman Nakashidze. Ce dernier parle anglais ; il est disponible mais pas trop ponctuel :
+son catalogue est peu diversifié en légumes et fruits frais ;
+certains conditionnements sont trop lourds (tomates, salades en caisse de 20kg…) ;
+le pain est de bonne qualité mais n’est pas livré avant 10h30 ;
+Les prix facturés pour les vivres sont convenables ;
+en revanche, les prix peuvent être prohibitifs selon le matériel demandé. Il ne faut pas hésiter à demander des échantillons ou d’apporter le matériel avant de le commander pour s’assurer que le matériel livré correspond bien à la commande :
+les factures ont été payées en espèce par le bord.
+
+Guépratte – Novembre 2017 
+L’approvisionnement s’est fait auprès de la société Seatrans Georgia, représenté par Monsieur Roman Nakashidze SeaTrans Georgia LLC Maritime agency 22, Gogebashvili str. Batumi 6003, Georgia
+rnakashidze@seatransgeorgia.com
+Tel/Fax: +995 422 27 55 80
+Mobile: +995 593 98 71 74
+Webpage: www.seatransgeorgia.com
+. Ce dernier parle anglais ; il est disponible et très sympathique mais il n’est pas trop ponctuel (horaire « géorgien »):
+- son catalogue est diversifié en légumes et en fruits frais et les produits sont d’excellente qualité ;
+- les yaourts géorgiens sont diversifiés aussi mais il faut lui demander pour les obtenir.
+- les différents conditionnements se sont améliorés à part les oignons et les pommes de terre en sac de 30 kgs ;
+- le pain et les croissants sont de bonne qualité (pris à Carrefour) et ils sont livrés à 06h30 à la demande du commis ;
+- les vins géorgiens sont à goûter car ils sont de bonne qualité. De même pour la bière locale « Argo ».
+Les prix facturés pour les vivres sont très convenables et il faut demander de payer la facture en monnaie locale (Georgian Lari GEL).
+
+Fournitures diverses
+Eaux usées : 2 fois par jour, embarquement par barge de la capitainerie, sans rendez-vous préalable. Attention aux prix prohibitifs proposés.
+Jean de Vienne - juillet 2010 :
+Déoxage autorisé à quai sur présentation des caractéristiques du produit.
+
+INFRASTRUCTURES MEDICALES : 
+
+8.1. Service sanitaire du port : urgences, ambulances 
+L’hygiène assez précaire de la ville tient plus à la paupérisation qu’à un réel manque d’hygiène individuel.
+10 cas de gastro-entérites ont été à déplorer.
+Quelques cas d’alcoolisation aiguë ont été rencontrés, du fait de la forte propension des géorgiens à porter des toasts avec de la vodka.
+Aucun approvisionnement en eau « potable » n’a été fait à Batoumi, du fait de l’insalubrité supposée de l’eau et du risque de contamination des soutes et des canalisations.
+Malgré l’existence d’une prostitution à Batoumi, aucun cas de M.S.T. n’a été rencontré.
+Surcouf - Juillet 2014 :
+Réalisation d'un bilan sanguin à l'hôpital général organisé par le shipchandler. Les résultats sont obtenus dans la journée en anglais.
+10 cas d’intoxication alimentaire ont été constatés.
+Dupuy de Lome - Août, septembre et octobre 
+La ville de Batumi est très hétérogène, il y a deux villes qui cohabitent : la première qui se veut un station balnéaire moderne avec ses hôtels de luxe et son architecture avant-gardiste qui se révèle propre et sans problème d’hygiène apparent, et la seconde qui se cache deux rue derrière le front de mer qui ne peut occulter le fait que la Géorgie est un pays sortant d’une période de troubles avec un niveau sanitaire très faible.
+Les salmonelloses et autres toxi-infections alimentaires sont particulièrement fréquentes à Batumi+++.
+Précautions : 
+se laver les mains au savon +++ ou gel hydro alcoolique avant et après les repas ;
+consommer viandes et poissons bien cuits ;
+consommer fruits et légumes pelés ;
+éviter crudités, laitages, buffets froids ;
+boire de l’eau en bouteille scellée ;
+éviter les glaçons et glaces artisanales ;
+Prévention des cas secondaire sur le bord +++.
+Avec une augmentation de 266% des cas de séropositivité au VIH depuis 2003 en Europe de l’Est (plus forte augmentation dans le monde) la prévention est indispensable.
+La Géorgie n’a pas la même tolérance vis-à-vis de la détention ou la consommation de certains médicaments. En 2014, deux françaises se sont vues emprisonner et dans l’obligation de payer une amende de 2500€ chacune pour possession de Dafalgan Codéiné… Il convient de bien sensibiliser l’équipage à ce sujet.
+Les pharmacies en ville sont très bien gréées.
+Le Ministère des affaires étrangères met en garde les voyageurs vis-à-vis de cas de Rage rapportés en Géorgie. Il n’est donc pas recommandé de caresser les très nombreux animaux errants (en particulier les nombreux chiens et chats qui trainent dans et en dehors des villes). En cas de morsures par un animal, contacter l’Institut Pasteur.
+Aucun approvisionnement en EDCH n’a été effectué à Batoumi.
+
+Règlement de santé
+- Aucune vaccination n’est exigée.
+- Le certificat d’exemption de dératisation et la déclaration maritime de santé n’ont pas été demandés.
+
+Service sanitaire du port : urgences, ambulances
+Pour l'évacuation d’un patient vers une structure médicale, il faut s’adresser au P.C. Géorgien pour l’escale - permanence H24, 20 rue Goguebashvili (bâtiment de la capitainerie du port, face au quai), tél.: 7-63-82.
+L’hôpital militaire de Batoumi, situé à proximité du port, était en alerte pendant l’escale.
+
+8.2. Hôpitaux et formalités d'admission
+La visite de l’hôpital militaire, de l’hôpital central de la ville et de l’infirmerie de l’académie navale a été dirigée par un médecin militaire géorgien, responsable de l’organisation des structures médicales militaires de la Marine géorgienne (hôpitaux de Batoumi et de Poti, infirmeries de Poti et de Batoumi).
+La recommandation de ne pas faire appel aux hôpitaux locaux s’avère tout à fait justifiée.
+L’hôpital militaire comprend 100 lits, répartis sur deux étages; le premier niveau constitue le service de médecine, le deuxième celui de chirurgie.
+La vétusté des infrastructures, la précarité de l’hygiène et la pénurie en matériels et en médicaments sont déplorées par l’ensemble des médecins, qui attendent beaucoup d’une aide extérieure. Tous les médecins militaires ont suivis leurs études à Saint Pétersbourg (8 ans pour les spécialistes).
+60 médecins exercent dans cet hôpital, dont 3 chirurgiens. 
+Il y a un seul bloc opératoire, qui semble dater des années 50, avec un seul jeu d’instruments chirurgicaux et un système d’anesthésie par gaz obsolète. Le seul appareil de radiologie n’a pu être vu.
+L’hôpital central de la ville comprend 75 lits répartis dans plusieurs services de chirurgie, dont un service de neurochirurgie avec 3 neurochirurgiens. Malgré un meilleur état sanitaire, l’hygiène reste faible et le matériel ancien et difficile à maintenir en état. Il existe  quatre blocs opératoires, deux appareils de radiologie conventionnelle de modèle ancien et un appareil d’échographie, mais pas de scanner. Une nouvelle aile est en cours de restauration.
+L’infirmerie de l’académie navale dispose d’un cabinet dentaire moderne et d’une modeste salle de soins.
+
+Jean de Vienne - Juillet 2010 :
+Demande de visite d'un hôpital-clinique accueillant les urgences.
+Lieu de la visite : Clinica Medicina à Khelvatchaouri : établissement en fin de construction, donc neuf, situé à 5-6 kms du centre de Batumi en direction du sud-est. Mise en service prévue pour septembre 2010.
+Equipement médical : moderne, matériel fourni par l'Allemagne :
+Chirurgie : 5 blocs opératoires + 1 bloc obstétrique
+Réanimation : 1 réa générale (16 lits) et post-opératoire, avec monitoring
+Cardiologie : Unité de Soins Intensifs + réa. Table de coronarographie.
+Endoscopie : digestive, pulmonaire et ORL
+Néphrologie : table avec lithotriteur
+Obstétrique : salles de travail moderne.
+Pédiatrie : réa néonatale + pédiatrie dans établissement existant au centre de Batumi
+Imagerie : IRM, scanner, radiologie numérique, échographie
+Biologie + anatomo-pathologie
+URGENCES : accueil avec tri initial puis orientation vers des box de soins + box urgences vitales. Petit bloc opératoire attenant polyvalent
+Commentaires : 
+Il existe en centre-ville une clinique Medicina en fonction, plus petite qui conservera une activité spécialisée.
+Des spécialistes étrangers (USA, Allemagne, ...) viennent par période pour réaliser des interventions programmées plus complexes.
+L'établissement visité correspond du point de vue hôtelier et plateau technique aux normes actuelles européennes. 
+
+Hôpitaux (aout –septembre – octobre 2014)
+Numéro unique pour toute urgence : 122
+Batumi Referral Hospital
+« Clinique de ma famille – hôpital de Batumi »
+125, rue Bagrationi, Batumi
+Tél. : +995 422 25 09 34
+Lika (réception) : + 995 599 93 86 77
+
+Centre médical « Medina »
+237, rue Pridon Khalvashi
+Tél. : +995 422 25 85 13
+Contact : Shorena (Administration) + 995 577 14 13 20
+
+DISTRACTIONS
+
+9.1. Liens internet vers les sites utiles : Sport, clubs officiers, foyers du marin, excursions, spectacles, hotels, restaurants.
+Tennis : un club avec huit cours de tennis en parfait état se trouve à proximité des plages et de la gare maritime. 
+Plages de galets pour la baignade.
+Il est possible de faire de la course à pieds le long de la mer.
+EV Jacoubet – Octobre 2004 :
+Pas d'infrastructures disponibles pour le sport. un match de football a été organise contre une équipe georgienne. le transport s'est fait en minibus (shipchandler) escorte par la police. Pas de consignes particulières pour le sport en ville.
+Jean de Vienne - Juillet 2010 :
+Un match de football a été organisé contre l’équipe des gardes-côtes géorgiens, suivi d’une interview en anglais pour les capitaines des deux équipes, retransmise à la télévision local. Transport en minibus fournit par le ship.
+
+Clubs officiers - Foyers du marin
+Pas d’information.
+
+Excursions
+Visiter Batoumi et ses environs
+.
+Le boulevard de la Mer borde le rivage sur 2 km. C’est une promenade animée en été plantée de palmiers, de bananiers, de cyprès, de dragonniers et de magnolias, de buissons de thuyas, de buis ainsi que de massifs de roses et d’orchidées. On y trouve des courts de tennis hauts de gamme, un théâtre en plein air, des restaurants, des kiosques et de nombreux bars le long de la plage.
+A l’extrémité sud du boulevard, rue Ninochvili, l’aquarium présente aux visiteurs des dizaines d’espèces marines, dont différentes sortes d’esturgeons qui produisent le caviar. Juste à coté se trouve un delphinarium présentant des spectacles et la possibilité de nager avec les dauphins.
+A voir aussi, l’édifice moderne du Théâtre dramatique, plaqué de marbre rose et le musée d’Etat d’Adjarie (4 rue Djintcharadze), consacré à l’histoire de Batoumi et de l’Adjarie.
+Le Cap Vert et le jardin botanique (9 km au N de Batoumi) : le Cap Vert, à la végétation luxuriante, est une avancée rocheuse pénétrant dans la mer. Le long de la plage et à flanc de colline, sanatoriums, maisons de repos, base touristique sont noyés dans la verdure. Le jardin botanique, s’étendant sur 110 ha, a été créé en 1912. Chacune de ses sections est un micro-paysage reproduisant la flore spécifique d’une région du globe. Plus de 2 000 espèces y sont représentées (jardin japonais, séquoias immenses, cactus etc.).
+La forteresse - camp romain de Gonio (10 km au S de Batoumi).
+Le pont médiéval, la cascade et les installations hydroélectriques de Makhuntseti (30 km au SE de Batoumi). Jean de Vienne –
+ Trois excursions ont été proposées. Une seule a été retenue et fortement appréciée par les 20 personnes du bord qui y ont participé : visite dans les montagnes d’Adjarie.
+DUPUY-DE-LÔME  Août, septembre et octobre 2014:
+2 excursions ont été retenues : « Mtirala park » (randonnée et baignade dans une cascade) et « mixed tour » (forteresse de Gonio, montagnes d’adjarie, pont médiéval, cascade, la maison du vin). Excursions très appréciées par l’équipage. Réservation par mail auprès de l’agence de Batumi, (info@gobatumi.com)  Site www.gobatumi.com ou www.welcomebatumi.com
+Delphinarium (nage avec les dauphins), plusieurs groupes ont pu bénéficier de cette attraction. Les personnels étaient très satisfaits par cette activité. Réservation par mail en anglais.(sophikochakhvadzezo@gmail.com), un soigneur parlait un peu français
+L’idéal étant de faire des groupes de 5 personnes maximum pour pouvoir en profiter. Le coût est de 150 Laris par personne.
+
+Spectacles
+Quelques spectacles de danse peuvent être organisés avec l’aide du vice-consul.
+
+Hôtels Restaurants
+Hotel CHAO
++995 591 62 62 77 ; + 995 599 55 50 75
+info@hotelchao.ge
+
+Hotel PIAZZA Rue Parnavaz Mere /Piazza Square :
+www.piazza.ge
++ 995 322 61 15 13
+Standard 320GEL
+Hotel PIAZZA FOUR COLOURS/Piazza Square
+175GEL Standard confort
+
+Hotel Piazza Inn/Piazza Square
+175GEL standard
+Batumi World Palace
+Melasvhili Street
+www.batumiworldpalace.com
+info@batumiworldpalace.com
+246GEL la nuit (près du port)
+
+Hotel Light House
+Rue Yasbegi
+www.lighthouse.ge
+hotel-lighthouse@rambler.ru
+120 à 140 GEL (chamber spacieuse)
+Hotel VOYAGE
+
+Rue Abashideze (près du cirque)
+80GEL standard + 7GEL petit dej
+www.hotel-voyage.ge
+batumihotelvoyage@yahoo.com
+Hotel Louxor
+
+Rue Jincharadze
+120GEL single
+Luxor.Batumi@gmail.com
++995 570 70 60 00
++955 422 276 286
+
+Hotel de luxe:
+Hotel RADISSON
+Radissonblu.com
+Rue Nonoshvili
++995 422 25 55
+(Près du port)
+
+Hotel SHERATON
+Sheratonbatumi.com
+28, rue Rustaveli
++995 422 229 000
+
+Restaurants : 
+De nombreux restaurants existent près des plages ou dans la ville.
+Mimino
+Ouvert en 2013. Implanté sur une place piétonne, il n’est pas très éloigné du port. Ce restaurant sert des repas traditionnels géorgiens dans un environnement moderne d’hotesses de l’air. Il est possibilité de ne prendre qu’un café ou de boire un jus de fruits ou une bière
+Bonne qualité de wifi 
+Ouvert de 12:00 à 02:00. 
+Adresse: Mazniashvili 27  - Batumi
+Téléphone:  +995 577 51 01 50
+Café Rennes
+Lounge. Sert des menus européens (français, italiens)
+Ouvert de 10:00 à 00:30. 
+Adresse: K.Gamsakhurdia 6, entrance from Rustaveli Av – Batumi 
+Téléphone: (+995) 422 22 85 23
+Quiet woman
+Pub à tendance irlandaise. Simple et agréable. Musique anglosaxonne. Grand choix de bière. Possibilité de prendre un repas.
+Bonne qualité de wifi 
+Ouvert de 11:00 à 02:00. 
+Adresse: Mazniashvili 27 – Batumi
+Téléphone:  (+995) 577 78 65 65
+
+9.2. Cérémonies et fêtes locales
+Fête de la Marine géorgienne le 7 juillet. Nota : La marine géorgienne a cessé d’exister en 2008 au cours de la guerre contre la Russie. 
+
+LES TOASTS
+Le texte et les expressions courantes sont tirés du livre "Parlons géorgien" paru aux éditions de l'Harmattan.
+Dans les grandes occasions, pour les noces, les anniversaires et les enterrements ou pour la visite de personnalités, les Géorgiens organisent de somptueux et interminables repas. Ceux-ci sont l'objet d'un véritable culte dont le grand maître est le chef de table, appelé tamada.
+Le tamada est préalablement désigné par les convives ou par le maître de maison pour sa respectabilité, ses qualités d'orateur... et ses capacités de solide buveur.
+L'autorité du tamada est omniprésente: il décide à quel moment on doit apporter de nouveaux plats ou quand on doit chanter.  C'est lui aussi qui organise les toasts.  Un toast consiste à boire en l'honneur de quelqu'un ou à formuler un vœu. L'ordre et le nombre des toasts dépendent de la nature du banquet.
+Pour la visite d'hôtes étrangers ou de délégations officielles on peut proposer des toasts à la paix, à l'amitié et à la coopération entre les peuples etc. Au cours du repas, le tamada suggère à divers convives de prononcer aussi des toasts.  A chaque fois, le tamada passe la parole en disant: alaverdi shentan ou alaverdi tkventan.  Alaverdi est une formule consacrée par l'usage qui a perdu sa signification précise: "Dieu a donné" en turc.
+Dans tous les cas, le tamada annonce la fin du repas en portant un toast à son adjoint et celui-ci, en retour, en propose un pour le tamada.  Ce dernier clôt la série en portant un toast à .... tous les Saints.
+Notons que toast se dit sadregrdzelo
+Grand merci pour l'invitation: didi madioba dapatyebisatvis
+Je propose un toast à notre amitié : minda shemogtavazot tchveni megobrobis sadregrdzelo
+Beaucoup plus simplement, vous pouvez former des vœux en employant le mot "vive!": GAUMARDJOS
+- à notre amitié: tchvens megobrobas gaumardjos
+- à notre rencontre : tchvens gatsnobas gaumardjos
+- à nos amis: tchvens megobrebs gaumardjos
+- à vous tous: kvelas gagimardjot
+- à nous tous: kvelas gagvimardjos
+
+SALUTATIONS
+Bonjour                                    GAMARDJOBAT
+Salut                                       SALAMI
+Comment ca va?                        ROGOR KHART
+Merci                                      GMADLOBT
+Au revoir                                 NAKHVAMDIS
+REMERCIEMENTS
+Grand merci                             DIDI MADLOBA
+De rien                                    ARAPERS
+LES PRESENTATIONS
+Je suis                                     MIE VAR
+Enchanté                                  DZALIAN SASIAMOVNOA
+AU RESTAURANT
+Apportez-moi                           MOMITANET
+le menu                                    MENIU
+de l'eau froide                         TSIVI TZKALI
+du café noir                             SHAVI KAVA
+du thé                                      TCHAI
+une bouteille de vin rouge          ERTI BITLI RVINO
+du vin rouge                             TZITELI RVINO
+EXPRESSIONS COURANTES
+Oui                                          DIAKH ou HO (familier)
+Avec plaisir                             SIAMOVNEBIT
+Bien                                         KARGAD
+Non                                         AR_A
+Pardon                                     BODISHI
+Je suis désolé                           VTZU KHVAR
+S'il vous plaît                           GETAKVA
+Où se trouve                            SAD ARIS
+A droit                                    MARGJIVNIV
+A gauche                                  MARTSKHNIV
+Tout droit                                PIRDAPIR
+ici – là                                     AK - IK
+Devant                                     TZIN
+Derrière                                 eUKAN
+stop                                         SDEK
+Allez moins vite                        UPRO NELA IARET
+Attendez moi                            DAMITSADET
+Combien ?                                RAMDENI
+Je voudrais                              MINDODA
+C'est trop cher                         DZALIAN DZVIRIA
+Aujourd'hui                              DRES
+Hier                                        GUSHIN
+Demain                                     KHVAL
+Je ne comprends pas                 VER VIGEBT
+Une visite de la ville et du jardin botanique a été organisée pour 20personnes du bord. Cette visite a été appréciée du bord.
+
+11.CULTES – CIMETIERES
+Pas d’information.
+
+### SOURCE: app batumi 190407.doc
+DATE / HEURE		Jeudi 16 avril 07, à 09H00 D
+				
+
+LIEU				Batumi
+ 
+
+TYPE DE MANŒUVRE	Appareillage tribord à quai, quai K10
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent SSW2, pas de houle
+
+ENVIRONNEMENT
+
+Quai K10, axé au 158/338, longueur 220 m. Quai sur pilotis.
+
+Quai à 2,5 m au-dessus de l’eau
+
+Quai défendu par des tubes en caoutchouc maintenus par des chaînes. Il est utile de positionner nos défenses à 1,5 m au-dessus du quai.
+
+Les bittes d’amarrage sont espacées de 20 m environ. Voir schéma de positionnement.
+
+Aucun bâtiment accosté sur les quai K10 et K 11. 
+
+1 bâtiment de commerce (Olympia) au mouillage de l’autre côté de l’axe d’entrée du port.
+
+MOYENS PORTUAIRES
+1 pilote, 1 remorqueur et 1 pousseur.
+
+Au départ, l’idée de manœuvre du pilote est de prendre le bâtiment en flèche à l’avant et à l’arrière pour s’écarter du quai. Puis de l’aider à s’éviter par la gauche toujours avec les moyens.
+Le pilote accepte sans difficulté le souhait du commandant d’effectuer la manœuvre de manière autonome en gardant les moyens en stand-by pour nous pousser si nécessaire.
+
+IDEE DE MANŒUVRE
+Appareillage
+S’appuyer sur la garde AV en différenciant légèrement (Bd pas+2, Td pas +1/0) pour prendre 20 ° de pointe (route au 175°). Culer Td AR 0, la barre à gauche et observer la tendance.
+Si l’arrière revient dans le vent, différencier sur Td pour s’éviter par la gauche. Sinon différencier sur Bd pour culer jusque l’axe d’entrée du chenal en s’évitant par la droite.
+Mettre un pousseur sur Td arrière et l’autre sur bâbord avant.
+
+
+
+
+ROLES 	Appareillage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MP Chollet
+Asp Morel 
+MT Gigon
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+MANŒUVRE
+
+Appareillage : 
+
+Le bâtiment prend 15° de pointe sans forcer sur la garde AV (différencier légèrement Bd pas+2, Td pas +1/0). Lorsque l’extrémité nord du quai K11 apparaît sur tribord, on cule Td AR 0, la barre à gauche.
+Des à-coups Bd AV0 sont donnés pour accentuer la pointe, quitte à casser l’erre en arrière.
+Une fois bien dégagé des quais K10 et K11, Td AR1/ Bd AV0 puis Td AR2 / Bd AV1 pour s’éviter par la droite.
+Réglé Td AR1/ Bd AV0 la giration n’est pas franche, le bâtiment a tendance à culer droit et il faut passé Td AR2 / Bd AV1 pour observer une giration plus franche.
+Arrivé sur l’axe de sortie au 353°, l’erre est cassée Bd AV1 / Td AR0 en continuant la giration.
+
+Une forte erre en arrière accentue l’effet de safran du dôme sonar et par conséquent ne facilite pas cette tendance à virer. S’il avait été nécessaire de venir plus tôt sur l’axe de sortie, il aurait fallu alors jouer davantage sur les machines pour augmenter la tendance à venir sur droite en ayant moins d’erre en arrière.
+
+
+OBSERVATIONS DU CDT
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: moyens (NXPowerLite).ppt
+Pilotine 
+Pousseur 
+Remorqueur
+
+### SOURCE: quai (NXPowerLite).ppt
+Port plaisance
+2 : Quai n° 10 (fig 5)
+
+1 : Quai n°11 (fig 2, 3 et 4)
+
+Port Marchand
+QUAI 10
+QUAI 11
+Figure 3 et 4 : Bollard et Banane quai 11 :
+Ravitaillement

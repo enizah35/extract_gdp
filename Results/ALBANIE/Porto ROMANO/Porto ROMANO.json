@@ -1,0 +1,104 @@
+{
+  "port": {
+    "nom": "Porto ROMANO",
+    "pays": "Albanie",
+    "zone": "MEDOR",
+    "lat": 41.4,
+    "lon": 19.45
+  },
+  "quais": [
+    {
+      "nom": "Quai d'accostage",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 20 m",
+      "defenses": "Tampons espacés de 10 m",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/bateau-militaire-quai-porto-romano.jpeg",
+    "photos/bateau-securite-port-porto-romano.jpeg",
+    "photos/carte-amers-positions-reelles-porto-romano.png",
+    "photos/carte-meteorologique-maritime-previsions-vent.png",
+    "photos/chargement-colis-lourd-port-romano.jpeg",
+    "photos/chargement-fret-port-romano-coucher-soleil.jpeg",
+    "photos/navire-militaire-quai-porto-romano.jpeg",
+    "photos/plan-amarrage-port-dyrrah-albania.png",
+    "photos/radar-navigation-port-zones-dangereuses.jpeg",
+    "photos/remorqueur-port-chargement-navires.jpeg",
+    "photos/vue-entree-port-militaire.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "41.4000, 19.4500",
+    "port_apercu": "Porto Romano est un complexe portuaire en développement situé à 10 km au nord de Durrës, en Albanie. Il est destiné à devenir un hub commercial majeur avec un terminal de croisière. Le port peut déjà recevoir des vraquiers, des tankers et des cargos, et dispose d'un terminal pétrolier opérationnel.",
+    "att_carac": "Le secteur est marqué par des travaux permanents au niveau des jetées et des infrastructures portuaires. Les éléments observés sur zone ne correspondent pas aux informations des cartes ENC, nécessitant une navigation à la vue et au radar.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Contact initial"
+      ],
+      [
+        "17",
+        "",
+        "Dégagement"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 puis 17",
+    "ep_pilotage_obs": "Le pilote est arrivé avec un retard d'environ 20 minutes. La Loire a manœuvré en autonomie.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Remorqueurs à propulsion ASD (50 tonnes) et Voith-Schneider (80 tonnes) en excellent état. Un ASD (50 t.) était à disposition.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Remplissage en eau douce avec l’assistance des techniciens de quai. Raccord type OTAN DN 70. Tests réalisés à bord conformes, avec une présence de chlore très modérée.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Autorisation de plongée obtenue auprès des autorités portuaires.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.469,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": []
+  }
+}

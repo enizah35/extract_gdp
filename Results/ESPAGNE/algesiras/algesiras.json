@@ -1,0 +1,234 @@
+{
+  "port": {
+    "nom": "algesiras",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 36.1277,
+    "lon": -5.4506
+  },
+  "quais": [
+    {
+      "nom": "Muelle de Isla Verde",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 20 mètres",
+      "defenses": "Défenses Gibraltar espacées de 15 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Dique Norte",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2 mètres",
+      "bollards": "",
+      "defenses": "Défenses circulaires d’environ 70 cm de large",
+      "coupee": "Coupée mixte pont milieu"
+    }
+  ],
+  "passages": [
+    [
+      "DUQUESNE",
+      "Mai 2006"
+    ],
+    [
+      "DUQUESNE",
+      "Juin 2005"
+    ],
+    [
+      "DUQUESNE",
+      "Octobre 2004"
+    ],
+    [
+      "DETROYAT",
+      "Octobre 1994"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-accostant-quai-algesiras.jpeg",
+    "photos/bateau-garde-civile-algesiras-mer.jpeg",
+    "photos/bateau-pilote-port-algeciras-navigation.jpeg",
+    "photos/bouee-signalisation-port-algesiras.jpeg",
+    "photos/cargo-jetee-port-algesiras.jpeg",
+    "photos/cargo-monte-anaga-port-algesiras.jpeg",
+    "photos/carte-navigation-amers-port-algesiras.jpeg",
+    "photos/coucher-soleil-jetee-port-algesiras.jpeg",
+    "photos/cranes-conteneurs-navire-port-algesiras.jpeg",
+    "photos/ferries-port-algesiras-montagne-ville.jpeg",
+    "photos/paysage-port-algesiras-montagne-bateau.jpeg",
+    "photos/pilotine-port-algesiras-vue-mer.jpeg",
+    "photos/plan-amarrage-bollards-93-et-87.jpeg",
+    "photos/plan-amarrage-port-algesiras-amers.jpeg",
+    "photos/plan-amarrage-securite-algesiras-jetee-nord.jpeg",
+    "photos/plan-port-algesiras-amers-numerotes.png",
+    "photos/plan-port-algesiras-zones-amarrage.png",
+    "photos/quai-bollards-route-port-algesiras.jpeg",
+    "photos/remorqueur-port-algeciras-vb-albeciras.jpeg",
+    "photos/remorqueur-port-algesiras-vb-andalucia.jpeg",
+    "photos/schema-distances-amarrage-port-algesiras.jpeg",
+    "photos/usine-port-et-montagnes-algesiras.jpeg",
+    "photos/vue-urbaine-port-algesiras.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.1277, -5.4506",
+    "port_apercu": "Algésiras, située en Espagne, est un port stratégique entre l'Europe et l'Afrique. Avec un trafic de 4 millions de passagers en 1992, c'est l'un des ports principaux du pays. La ville, bien que peu touristique, offre des possibilités d'excursions vers des sites comme Tarifa.",
+    "att_carac": "La baie d'Algésiras est bien balisée avec des feux sur les pointes Carméro et Europa. Le port, artificiel, est facile d'accès avec un plan d'eau large. Le trafic est important avec des ferries et des porte-conteneurs.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Appel général"
+      ],
+      [
+        "13",
+        "156.65 MHz",
+        "Pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF canal 13",
+    "ep_pilotage_obs": "Les pilotes sont compétents et parlent anglais. Ils sont réactifs et respectent les horaires annoncés.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "11",
+    "ep_remor_obs": "Le port dispose de remorqueurs de différentes puissances, allant jusqu'à 8000 chevaux.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole, Mazout",
+    "rav_comb_obs": "Le gazole est teinté en rouge. Le ravitaillement en F76 se fait par barges.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Distribution d'eau douce à partir du quai sans coupure.",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "{'nom': 'Hôpital Panta Europa', 'coordonnées': 'Tél: 60 04 09 - 60 57 22'}; {'nom': 'Central médical de Tarifa', 'coordonnées': 'Tél: 68 15 15 - 68 17 32'}",
+    "telephones": [
+      [
+        "Capitainerie du port Bahia",
+        "956 63 34 83",
+        ""
+      ],
+      [
+        "Capitainerie du port Bahia",
+        "956 60 58 34",
+        ""
+      ],
+      [
+        "Guardia civile d'Algésiras",
+        "66 17 50",
+        ""
+      ],
+      [
+        "Guardia civile de Tarifa",
+        "68 44 00",
+        ""
+      ],
+      [
+        "Guardia civile de Tarifa",
+        "68 42 63",
+        ""
+      ],
+      [
+        "Guardia civil du port d'Algésiras",
+        "65 03 03",
+        ""
+      ],
+      [
+        "Commissariat de police d'Algésiras",
+        "66 04 00",
+        ""
+      ],
+      [
+        "Commissariat de police d'Algésiras",
+        "66 04 04",
+        ""
+      ],
+      [
+        "Agence consulaire de France à Algésiras",
+        "956 68 02 39",
+        ""
+      ],
+      [
+        "Hotel Reina Cristina",
+        "956 60 26 22",
+        ""
+      ],
+      [
+        "Hotel Octavio",
+        "956 65 27 00",
+        ""
+      ],
+      [
+        "Hotel Al-Mar",
+        "956 65 46 61",
+        ""
+      ],
+      [
+        "Delegacion de turismo",
+        "956 65 39 22",
+        ""
+      ],
+      [
+        "Europcar",
+        "956633067",
+        ""
+      ],
+      [
+        "Bus Comes",
+        "65 34 56",
+        ""
+      ],
+      [
+        "Maritima del Mediterraneo",
+        "956 60 39 30",
+        "Agent maritime"
+      ],
+      [
+        "INTERSHIP.SL LOS BARRIOS",
+        "956 67 50 78",
+        "Shipchandler"
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port Bahia, Place de la conférence S/M - 11207 Algésiras",
+    "cp_circulation": "Le personnel doit détenir une photocopie de sa carte d'identité militaire. Accès à Gibraltar interdit.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Guardia civile d'Algésiras, Plaza de Toro, Tél: 66 17 50",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.656,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "cp_locales",
+      "cp_incendie",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[0].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.65)"
+      }
+    ]
+  }
+}

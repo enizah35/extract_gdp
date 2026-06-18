@@ -1,0 +1,794 @@
+### SOURCE: 23 - Fiche RETEX MAN 23 - Accostage - Appareillage Malte.doc
+RETEX MANŒUVRE – MALTE
+
+	
+ACCOSTAGE
+
+DATE ET HEURE
+Le jeudi 20 mars 2014
+
+LIEU
+Malte – Pinto Wharf numéro 1
+
+METEO
+Vent au large NNE 5 nds – Vent dans le port nul
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+CDT
+
+PRISE  DES MOYENS
+
+Les remorqueurs ont été pris à l’extérieur des passes, réglé AV0 la prise des moyens n’a présenté aucune difficulté. 
+
+Commentaires officier de manœuvre :
+Les remorqueurs « Lini » et « Sea Slavor » sont équipés d’une propulsion azimutale (Z drive Lini et Aquamaster Sea Slavor). 
+
+- Lini : 32 tonnes 
+- Sea Slavor : 55 tonnes 
+
+Ces deux remorqueurs modernes sont très manoeuvrant et suffisamment puissant pour conduire des manœuvres avec 30 nds de vent sans aucune difficulté.  Les remorqueurs ont été pris avant les passes sur demande du CDT. La prise des moyens n’a présenté aucune difficulté. Une fois pris les remorqueurs ont accompagné le mouvement remorque molle. 
+
+Nota : Malgré nos intentions annoncées, le pilote n’a jamais transmis les évolutions du bâtiment aux patrons des remorqueurs. Très professionnels ils ont manœuvré leur remorqueur pendant tout le chenalage sans gêner les évolutions du bâtiment.
+
+PRESENTATION SUR LA PASSE D’ENTREE  
+
+
+Le pilote a été embarqué à la position : 35° 54.6N – 014° 32.7E
+
+Les points de giration, sur les conseils du pilote, sont anticipés (cf trace SENIN), et peu ou pas respectés. Il suffit de rester au centre du chenal. Pour franchir la passe d’entrée, les machines étaient réglées Bd Av1 Td AV0. Le bord intérieur à la giration plus fort que le bord extérieur permet d’augmenter le taux de giration en envoyant directement les filets d’eau sur le safran. 
+
+                                                                                                        Bd AV1 Td AV0  6 nds
+
+                                                                                                      AV1 6nds
+
+                                                                                                    Bd AV2 Td AV0 vitesse 5.5 nds
+
+Commentaires officier de manœuvre :
+
+Une grande attention doit être apportée au point tournant vers la route au sud qui permet de franchir les passes et d’entrée dans le port de Malte. En cas d’avarie de barre, étant donné que les moyens se prennent généralement à l’intérieur, les marges de manœuvre seraient fortement réduites. La prise de fléchards à l’extérieur, à négocier avec le pilotage,  est une garantie pour diminuer les risques.
+
+
+MANŒUVRE DE RETOURNEMENT 
+
+
+La manœuvre de retournement a exécutée conformément au briefing en utilisant les moyens. Cependant la vitesse élevée à l’entrée de l’espace de manœuvre n’a pas permis de réaliser une différenciation optimum pour obtenir le meilleur taux de giration. Du a la vitesse importante le CDT a du casser l’erre en réglant les machines Td AR2 et BdAV1 puis les deux machines AR2 avant de faire travailler les moyens. 
+
+En retex il faut retenir qu’il est préférable d’avoir une vitesse inférieure à 3 nds avant tout retournement. Une vitesse réduite avant de lancer la giration permet de mettre le bord extérieur à la giration en avant plus fort que le bord intérieur en arrière. Ex Bd AV2 Td AR1 
+
+Commentaires officier de manœuvre :
+Le pilote s’est montré très compétent en dirigeant parfaitement ses moyens tout en indiquant ses intentions.  
+
+AMARRAGE – DEFENSES - COUPEE 
+
+Le quai est très bien défendu (ne pas demander la mise en place de défenses Yokohama). Voir plan du quai. Demander la mise en place d’un brown stair pour faciliter la mise en place de la coupée. 
+
+
+
+APPAREILLAGE
+
+DATE ET HEURE
+Le lundi 24 mars 2014
+
+LIEU
+Malte  – Pinto Wharf 
+
+METEO
+Vent dans le port NNW 10 nds – Vent NW 15 nds au large
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+CSD
+
+PRISE  DES MOYENS
+
+
+
+Commentaires officier de manœuvre : Néant
+
+
+MANŒUVRE D’APPAREILLAGE  
+
+Les moyens ont écarté le bâtiment pour gagner le centre de l’espace de manœuvre. Puis le remorqueur avant a été largué. Le fléchard arrière a été largué seulement les passes de sortie franchies. Pas de difficulté rencontrée. 
+
+Commentaires officier de manœuvre : 
+
+Le port est un très bon abri par vent de NW. Le jour de l’appareillage le vent soufflait aux alentours de 28 nds à l’extérieur des passes pour seulement une 8 nds (rafales à 10nds) dans le port de Malte.
+
+
+
+
+COMMENTAIRES CDT
+
+Les pilotes de Malte sont très compétents, ils manoeuvrent parfaitement les moyens tout expliquant leurs intentions. 
+
+
+
+### SOURCE: 20260306_NP_GPE_RETEX ACCOSTAGE MALTE PINTO 4-5.pdf
+FLF Guépratte RETEX MANOEUVRE 06/03/2026
+MALTE - LA VALETTE
+Accostage PINTO 4-5
+ENVIRONNEMENT
+VENT NE 10nds MAREES Négligeables
+MER 1 VISIBILITE Bonne
+COURANT Négligeable SITUATION Jour
+QUAI
+Simples*2 au niveau de
+AXE 235°/055° BOLLARDS
+chaque défense fixe
+5 cylindriques fixes + 2
+TYPE Creux DEFENSES
+Yokohama 2,0m
+LONGUEUR 230m HAUTEUR 1,5m
+MOYENS
+NOMBRE/TYPE 2 VOIGHT REMORQUES Fournies
+APPRECIATION Deux remorqueurs puissants, ont été pris sur bosse mais non utilisés.
+PILOTAGE
+LIEU DE
+EMBARQUEMENT Par la coupée Quai du port OTAN
+RECUPERATION
+PILOTINE Oui CONTACT Via Souda port control (16)
+Pilote embarqué directement à quai avant d’appareiller du port OTAN, pas de
+APPRECIATION changement avant l’accostage au port civil. Discret et compétent, a utilisé ses
+moyens comme demandé par le bord.
+AMARRAGE
+ Deux Yokohama ont été positionnées sur les défenses fixes déjà présentes, ce qui a entrainé un
+léger désaxement du navire en raison du glissement de la Yoko avant sur la défense fixe.
+ Le diamètre des défenses fixes et leur hauteur par rapport au quai n’auraient pas permis de
+s’accoster sans Yokohama.
+ Amarrage doublé : pour une FLF, l’emplacement des bollards par rapport aux défenses ne permet
+pas d’avoir deux traversiers bien perpendiculaires au quai.
+MANOEUVRE
+ La dévente dans le port est de 10nds par rapport aux conditions extérieures, ce qui a facilité la
+manœuvre de retournement notamment (les moyens ont été pris mais pas utilisés).
+ L’absence de bâtiment accosté au Pinto 3 (dans l’ouest) a permis d’arrondir « confortablement » pour
+venir chercher un axe de présentation avec une pointe de 10 à 15 degrés en final.
+REMARQUES
+ L’accostage cap à l’Est simplifie grandement la manœuvre d’appareillage, mais il nécessite de
+disposer de moyens pris sur bosse pour aider au retournement en cas de conditions météo
+défavorables, et plus encore si un bâtiment est accosté au quai oblique dans l’Ouest.
+ Le quai Pinto 4 vient d’être refait à neuf, et son extrémité Est est encore en travaux.
+CC LHOMMELET Emmanuel – OFFMAN FLF Guépratte
+
+### SOURCE: 20230221_NP_ALS_MAN_RETEX_LaValette.pdf
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+DATE Du 17 au 21/02/2023 Fuseau A
+Pays Malte Port La Valette
+Quai Pinto n°3 Axe 014° / 194°
+Tribord à quai
+ENVIRONNEMENT
+Accostage : SW 0-5 nd Hauteur
+Vent 14.7m
+Appareillage : SSW 5 nd d’eau
+Courant Néant Visibilité 15 Nq
+Marées Néant Situation Jour
+QUAI
+Quai 171 m Hauteur du quai 2.2 m
+Bollards B1  B8, espacés de 20 m
+Défenses 2 Yokohama
+demandées B4 et B6
+Défenses Défenses type A tout le long du quai
+Vue Google Maps
+LV Rousseau – Officier de manœuvre Page 1
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Vue aérienne
+Quai Pinto n°3 avec mise en place des Yokohama
+LV Rousseau – Officier de manœuvre Page 2
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+PILOTE
+Accostage : Pilotine Oui
+0510A : 1er contact avec « La Valette Port Control » pour
+confirmer la prise de pilote.
+0610A : 2ème contact – « La Valette Port Control » demande
+à l’Alsace de les recontacter 5 Nq avant la bouée de prise de
+Accostage :
+pilote.
+0640A : 3ème contact – L’Alsace doit continuer sa Porte de bordé Bd
+Contacts progression vers la bouée de prise de pilote.
+Embarquement
+0710A : embarquement du pilote.
+Appareillage :
+Appareillage :
+Coupée
+1200A : contact avec « La Valette Port Control » pour
+confirmer l’appareillage à 1300A. Celui-ci confirme les
+moyens et nous informe que le pilote arrivera par le quai à
+1245A.
+Pilotine
+RETEX :
+Accostage :
+Le pilote est très serein et parle un anglais parfait. Il aurait déjà embarqué sur une FREMM, probablement le
+Languedoc en juin 2022. Il a donné quelques conseils pour la phase de NAVRES, notamment sur l’impact du vent
+sur les différentes girations du bâtiment.
+Pour la phase de manœuvre, il a accepté sans difficulté la demande de l’équipage de manœuvrer par lui-même
+et est globalement resté en retrait, prêt à faire agir les remorqueurs à la demande. Le remorqueur avant ayant
+LV Rousseau – Officier de manœuvre Page 3
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+du mal à se positionner sans mettre en tension la remorque, il a proposé, après lui avoir demandé plusieurs fois
+de faire détendre la remorque, de le larguer et de l’employer, en cas de besoin, en pousseur, ce qui a été fait.
+Il confortait même l’équipage dans la manœuvre qui était en train d’être effectuée, indiquant que le bâtiment
+était bien positionné et la vitesse maîtrisée. Le pilote a débarqué côté mer par la porte de bordé Bd.
+Appareillage :
+Le pilote a embarqué par la coupée 30 minutes avant l’appareillage. Il s’est montré particulièrement
+professionnel. Ecoutant avec attention le briefing, il a très bien accueilli le fait que l’Alsace souhaitait manœuvrer
+en autonomie. Il n’est quasiment pas intervenu pendant la manœuvre. Avant de débarquer, il a averti le chef de
+quart de la présence d’un bâtiment en entrée du port, encore hors de la vue de la passerelle. Prenant contact
+avec l’autre pilote, il a clarifié la situation en priorisant la sortie de l’Alsace. Il a débarqué dans le port, une fois
+les moyens largués après la manœuvre de retournement.
+REMORQUEURS
+Moyens 2 remorqueurs Propulsion Voight
+Remorqueurs
+RETEX :
+Accostage :
+Les remorqueurs ont été pris avant d’entrer dans le port de La Valette, à une vitesse de l’ordre de 2nd. Ils n’ont
+entravé la manœuvre ni pendant la NAVRES, ni pendant la phase finale de la manœuvre, à l’exception du
+remorqueur avant qui avait du mal à se positionner sans mettre sa remorque sous tension. Il a été largué comme
+indiqué au paragraphe précédent.
+Appareillage :
+Les remorqueurs ont été pris avant l’appareillage. Ils n’ont pas entravé la manœuvre et sont restés remorques
+molles. Ils ont été libérés à l’intérieur du port, une fois le retournement effectué.
+Les moyens ainsi que la pilotine ont accompagné l’Alsace jusqu’à la sortie des passes.
+LV Rousseau – Officier de manœuvre Page 4
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+ACCOSTAGE – MANŒUVRE BRIEFEE
+Idée de manœuvre :
+ Dans le mesure où le bâtiment arrivera avec une pointe de 40°, se régler directement AV1 du bord intérieur,
+en compensant la composante axiale avec l’ART, de manière à ramener le cul plus facilement.
+ L’axe au 234 est parallèle au quai Pinto 4-5 et fait passer le bordé à 65m de la ligne de sonde des 10m.
+ Sont prévus des points de réduction d’allure progressive (jaune 2nd - orange 1.5nd – rouge 1nd – marron
+0.5nd) suivis de tronçons de 3 minutes à la vitesse prévue - étant prévu à 08h30 au point 2, l’Alsace sera à
+08h42 au point de giration (point 3) – à chaque point de réduction d’allure sont associés un POR et un repère
+optique (bouée, alignement du quai ou POO).
+ Au point de giration, situé à 60m du quai, le nez se situera à 40m du quai Pinto 3 – ouvrir si besoin l’ART sur
+Bd de manière à aider le cul à venir, avant de l’ouvrir sur Td une fois parallèle au quai pour craber (50m à
+parcourir).
+ Au début de la manœuvre de crabe, le cul sera à 36m du quai Pinto 4-5, pour finir à 17m une fois accosté.
+LV Rousseau – Officier de manœuvre Page 5
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Si ART en avarie :
+Idée de manœuvre en cas d’avarie de l’ART :
+ Présentation avec une pointe de 10° par rapport au quai (cela permet de ne pas frôler le quai Pinto 1-2 où
+des bâtiments militaires sont également attendus – passage à 50m, 40m du bordé) et un point visé à 30m en
+latéral du quai (avec 10° de pointe, cela met le bordé du cul à 10m du quai et le bordé de la passerelle à 20m)
+– il faudra se remettre parallèle au quai à l’aide de la barre en final avant de se faire coller par les moyens.
+ Bâtiment à 110m du point visé lorsque remise de la propulsion en avant, ce qui sera sans doute trop mais
+possibilité d’arrêter 1 LA si besoin.
+LV Rousseau – Officier de manœuvre Page 6
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Séquence d’accostage briefée
+LV Rousseau – Officier de manœuvre Page 7
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+ACCOSTAGE – MANŒUVRE REALISEE
+En orange : manœuvre préparée / En vert : trace SENIN de la manœuvre réalisée
+RETEX :
+ Manœuvre réalisée conformément au briefing, à l’exception de la propulsion sur Td qui a été réglée AV0
+plutôt qu’AV1 compte-tenu des excellentes conditions météorologiques.
+ Bâtiment au nord de l’axe de présentation suite à un mauvais passage des droits sur l’aileron, tendance droite
+maîtrisée par la suite avec de la barre à droite et l’ouverture de l’ART sur Bd (Bd 200 max).
+ Une fois le Cassar paré (bâtiment barge qui participe aux travaux sur le quai Pinto n°4-5), lancement de la
+giration à une vitesse quasiment nulle pour venir parallèle au quai.
+ Bonne efficacité de la manœuvre de crabe, 10m sur l’avant du poste souhaité, 10m qui ont été récupérés
+juste avant de venir en appui sur les Yokohama.
+LV Rousseau – Officier de manœuvre Page 8
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Amarrage plage avant conforme au briefing : traversier/garde sur bollard n°2, pointe sur bollard n°1
+Positionnement nominal des Yokohama : AR au bollard n°6, AV au bollard n°4
+LV Rousseau – Officier de manœuvre Page 9
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Coupée positionnée Bollard n°3 encombré par l’amarrage
+au-dessus du bollard n°7 des Yokohama (comme les n°5 et n°7)
+LV Rousseau – Officier de manœuvre Page 10
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Amarrage plage arrière non conforme au briefing : traversier/pointe sur bollard n°8 mais garde sur bollard n°6
+(en raison de l’encombrement du bollard n°7 où est amarrée la Yokohama de l’arrière)
+LV Rousseau – Officier de manœuvre Page 11
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Le Cassar (bâtiment barge) qui conduit les travaux sur le quai Pinto 4-5
+LV Rousseau – Officier de manœuvre Page 12
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+ACCOSTAGE - FOCUS SUR LA COUPEE
+La coupée industrielle du port de La Valette ne présentait pas de crochet sur sa partie reposant sur la PLH afin
+de la retenir. Une fois posée sur la PLH, la coupée est donc retenue uniquement par les sangles qui la saisinent
+sur la PLH et son poids sur le panier Makarov. Le personnel du port attendait que le bord mette les saisines pour
+poser la coupée sur le quai. Les barrières de la coupée étant creuses, les sangles ont dû être accrochées sur les
+anneaux. Les crochets des sangles étant trop petits, il a fallu utiliser des manilles pour accrocher les sangles. Le
+secteur SECU ne possédant pas de manilles, elles ont été empruntées au secteur MAN.
+Absence de crochet de retenue sur la coupée
+Mise en place de manilles pour accrocher les sangles
+LV Rousseau – Officier de manœuvre Page 13
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+APPAREILLAGE – MANŒUVRE BRIEFEE
+Séquence d’appareillage briefée
+LV Rousseau – Officier de manœuvre Page 14
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+Idée de manœuvre :
+ Manœuvre de crabe sur 50m de manière à prendre une marge vis-à-vis de l’USS Trenton (accosté au quai
+Pinto 1-2). Si, en conduite, on perçoit visuellement que le bâtiment est suffisamment écarté, alors possibilité
+de rallier la zone de retournement sans forcément attendre les 50m (d’autant plus que le bâtiment sera sous
+le vent du Trenton).
+ Il faudra aussi ne pas prendre d’erre en arrière, compte-tenu de la présence du Cassar sur l’arrière (bâtiment
+barge qui participe aux travaux sur le quai Pinto n°4-5).
+ La zone de retournement prévoit une distance de 125m vis-à-vis des dangers : 90m pour le cul et 35m de
+marge, permettant de garder 15m vis-à-vis d’un bâtiment accosté qui ferait 20m de large).
+LV Rousseau – Officier de manœuvre Page 15
+RETEX manœuvre FREMM DA Alsace Du 17 au 21 février 2023
+La Valette – quai Pinto n°3
+APPAREILLAGE – MANŒUVRE REALISEE
+En orange : manœuvre préparée / En vert : trace SENIN de la manœuvre réalisée
+RETEX :
+ Manœuvre réalisée conformément au briefing, à l’exception de la propulsion sur Td qui a été réglée AV1
+plutôt qu’AV0 lors du mouvement de retournement pour favoriser la giration (et donc l’ART employé avec
+une composante à culer et de la puissance pour maîtriser la vitesse).
+ Bon fonctionnement de la manœuvre de crabe, pour laquelle l’ART a surtout été employé pour sa
+composante latérale (entre Bd 240 et Bd 270) dans la mesure où le vent contrait quasiment la propulsion,
+alors réglée Bd AV0.
+ Bon fonctionnement de la manœuvre de retournement, pour laquelle l’ART a été employé entre Bd 270 et
+Bd 210 90% et la propulsion réglée Td AV1.
+ Largage des moyens et débarquement du pilote une fois le retournement effectué, réglé AV0.
+ Accompagnement par la pilotine jusqu’à la sortie du port.
+LV Rousseau – Officier de manœuvre Page 16
+
+### SOURCE: Appareillage La valette quai Boiler Wharf.pdf
+Appareillage quai Boiler Wharf– bâbord à quai
+Manœuvre : le commandant
+Officier de manœuvre : SM Millot
+Manœuvre prévue :
+Prise de pilote : sur le quai à 06h50
+Vent : NE 5 nds avec rafales à 10 nds
+Remorqueurs : manœuvre sans les moyens. Un pousseur reste sur l’avant bâbord, un sur l’arrière
+tribord
+Remorques : fournie par le remorqueur
+HPA : 07h00 locale
+IDM : voir les trois slides
+Manœuvre réalisée :
+Prise de pilote : Par pilotine sur tribord à 06h45
+Vent : conforme aux prévisions
+Remorqueurs : conforme à l’idée de manœuvre
+Remorques : fournie par le remorqueur
+HPA : 06h59 local
+Manœuvre : Conforme au briefing. A l’issue de l’évitage, on vient directement viser la route au 038°.
+A cause d’un blocage de l’indicateur de d’angle de barre, on repasse sur le pupitre central ce qui
+conduit à un léger écart du bâtiment sur la droite.
+Manœuvre prévue :
+On fait avant sur la garde pour écarter le cul du quai. On prend 10 degrés de pointe avant de
+larguer la garde
+
+Manœuvre réalisée :
+A l’issue de l’évitage, on vise directement la route au 038°
+Le cercle correspond au moment où l’on passe les commandes de barre sur le
+pupitre central.
+
+### SOURCE: Accostage La valette quai Boiler Wharf.pdf
+Accostage quai Boiler Wharf– bâbord à quai
+Manœuvre : le commandant
+Officier de manœuvre : SM Millot
+Manœuvre prévue :
+Prise de pilote : à la bouée d’eaux saines. Prévue à 8h10
+Vent : NW 15nds, rafales à 25 nds car protégé du vent par la citadelle
+Remorqueurs : en remorque molle avant la giration. Le deux sur bosses sur tribord
+Remorques : fournie par le remorqueur
+HPA : 09h00 locale
+IDM : voir la slide
+Manœuvre réalisée :
+Prise de pilote : à l’entrée du port à cause de l’état de mer (mer5). Le pilote monte à bord à 8h20. Pilote sûr de lui
+Vent : zones de vent faible (moins de 5nds) et rafales allant jusqu’à 40nds dans les zones non protégées
+Remorqueurs : Le remorqueur de l’avant est pris avant la giration. Celui de l’arrière est pris après car occupé avec un
+commerce
+Remorques : fournie par le remorqueur
+HPA : 08h46 locale
+Manœuvre : conforme au briefing
+Amarrage prévu et réalisé
+Manœuvre prévue
+Manœuvre réalisée
+Amarrage effectué
+La maisonnette servant de guide, vu de la passerelle et du quai
+Les défenses de quai. Pas de Yokohama nécessaire même si les défenses de
+l’arrière sont faiblardes
+
+### SOURCE: Fiche manoeuvre La Valette - 2012 - accostage.pdf
+Fiche de manœuvre
+ACCOSTAGE
+LA VALETTE Dwarf Deep Water 1, tribord à quai
+JDV - 04 février 2012 – 09h00
+METEO
+Vent W 2
+SITUATION DU BATIMENT
+MOYENS PORTUAIRES
+2 DP
+2 Remorqueurs – 1 pilote
+OFFICIER QUI MANŒUVRE
+CC Rey - COMOPS
+DESCRIPTION DE LA MANŒUVRE
+Idm initiale : Se présenter avec 20° de pointe. Casser l’erre avec bâbord et se tenir paré à étaler sur la garde.
+Manœuvre réalisée : Manœuvre conforme à l’idm. Les remorqueurs ont accompagné le bâtiment et ont poussé en
+final pour le coller au quai. Le positionnement sur le quai a été ajusté sur demande du pilote pour se placer 10 m
+derrière le chalutier accosté au poste New Quay et ainsi libérer un maximum de place sur l’arrière.
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+(cid:1) Le pilote s’est montré particulièrement calme. Dirigeant bien ses moyens, il a travaillé en accord avec le
+bord.
+(cid:1) Les remorqueurs ont été pris en pousseur-tireur suffisamment tôt. Ils ont suivi le bâtiment en douceur en
+restant à 1 m de la coque
+(cid:1) Le quai est défendu par des défenses cylindriques minces tous les 5 m et des défenses plus importantes de
+diam 60 cm tous les 20 m. Les défenses de RAM prévues n’ont pas été utiles, la coque reposant sur les
+défenses de diam 60 cm. Les bollards espacés de 10 m permettent de prendre un amarrage de très bonne
+qualité. Il faut veiller à l’engagement possible des bollards au cours de l’escale par les commerces accostés
+aux postes voisins.
+OBSERVATIONS DU COMMANDANT
+Très bonne gestion des moyens par le pilote.
+
+### SOURCE: Fiche manoeuvre La Valette -2012-Appareillage.pdf
+Fiche de manœuvre
+APPAREILLAGE
+LA VALETTE Wharf Deep Water 1, tribord à quai
+JDV-08 février 2012 – 09h00
+METEO
+Vent W 1
+SITUATION DU BATIMENT
+MOYENS PORTUAIRES
+2 DP
+2 Remorqueurs – 1 pilote
+OFFICIER QUI MANŒUVRE
+EV1 Obriot – LSM3
+DESCRIPTION DE LA MANŒUVRE
+Idm initiale : Se faire écarter par les remorqueurs pris en fléchard puis se faire retourner par bâbord. .
+Manœuvre réalisée : Manœuvre globalement conforme à l’idm initiale. Le retournement a été réalisé au niveau du
+wharf Deep Water. Cependant, les pousseurs ont fait prendre de l’erre en avant lors de la manœuvre de
+retournement. Le bord a battu AR0 puis AR1 pour que l’étrave ne dépasse pas l’isobathe des 10 m.
+Les remorqueurs ont été libérés très rapidement à l’issue du retournement.
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+(cid:1) Le pilote était assez tendu et a éprouvé des difficultés pour ordonner à ses remorqueurs de tirer à 90°. Le
+fléchard avant a tiré à 60°, décalant le bâtiment dans le SW.
+(cid:1) Le pilote donnait des directives pour ajuster la position avec la propulsion, mais systématiquement avec un
+temps de retard.
+OBSERVATIONS DU COMMANDANT
+Gestion moyenne des moyens par le pilote. Sans utilisation de la propulsion, le pilote aurait conduit le bâtiment vers
+les hauts-fonds situés au SW.
+
+### SOURCE: 20110716_NP_LVL_LA VALETTE - MALTE.pdf
+LV LAVALLEE Fiche manœuvre
+LA VALETTE - MALTE
+ACCOSTAGE : 14 JUILLET 2011
+APPAREILLAGE : 16 JUILLET 2011
+ACCOSTAGE
+Marees / Coeff : Vent: NW 10nd Nebu: 2 Soleil : /
+négligeable Courant: nul Mer : / Visi: bonne
+Lieu: Heure : Quai : Moyens :
+LA VALETTE 15H30B PINTO 3 WHARF 1 pilote - 2 remorqueurs
+CDQ : MT DERBERCOURT Manœuvre : CC BRAVIN
+Moyens : 2 pousseurs et 1 pilote embarqués 1 Nq avant le passage des passes.
+Bon dialogue avec le pilote, manœuvre très douce et maîtrisée des moyens pour nous coller au quai.
+5
+6 7 8
+4
+2
+3
+1
+170 m
+Quai PINTO 3 Wharf très bien défendu avec des bollards numérotés et espacés de 20m.
+Hauteur du quai d’environ 1m.
+Manœuvre sans prise des moyens, aide en douceur pour faciliter la
+manœuvre d’évitage dans le milieu du port.
+La pilotine
+Les remorqueurs (ils fournissent la remorque)
+Idée de manœuvre :
+Chenaler sans les moyens (en soutien sur l’arrière du bâtiment) jusqu’au milieu du port à l’endroit le
+plus large (face au quai des ferry PINTO 1&2). Réduire largement la vitesse et se retourner en
+différenciant et avec de la barre pour se mettre bâbord à quai. Si le vent est défavorable, ne pas
+hésiter à demander le concours des pousseurs qui exécutent les ordres du pilote avec douceur.
+Visé l’avant du quai avec 15 à 20° de pointe puis arrondir en cassant l’erre pour finir parallèle au quai.
+Amarrage :
+Quai axé au 013
+Bollard n° 03
+Exécution : S/O
+APPAREILLAGE
+Marees / Coeff : Vent: WSW 5 nd Nebu: 2 Soleil : /
+négligeable Courant: nul Mer : / Visi: bonne
+Lieu: Heure : Quai : Moyens :
+LA VALETTE 11H30B PINTO 3 WHARF 1 pilote - 2 remorqueurs
+CDQ : MT DERBERCOURT Manœuvre : LV GODARD
+Idée de manœuvre :
+Mettre du pas pour maintenir la garde avant raide (on l’aura repris auparavant) et contrer le pas
+résiduel en arrière. Au paré à manœuvrer, conserver garde avant, et traversier arrière. Choqué le
+traversier arrière à la demande.
+Mettre pas + 1 (cf pas +2) sur LA Td pour prendre 10° de pointe – Défense à l’avant.
+Battre des deux bords en arrière AR0, barre à 0.
+Au point d’évitage, Bd AV1 pour casser l’erre et prendre l’axe au 050.
+Exécution :
+Le danger sur la manœuvre est de venir s’appuyer non pas sur les défenses plates, mais plutôt sur le
+quai en dur. Une manœuvre en douceur et surveillée par le chef de plage permet de maîtriser le
+risque.
+ATTENTION AU
+POINT D’APPUI
+Retex :
+Les quai PINTO WHARF sont utilisés par les ferry. Il existe un risque pour les amarres de rester
+bloquées.
+Capitaine de corvette Nicolas Bravin LV Fabrice TRINQUANT
+Commandant l’aviso LV Lavallée Officier de manœuvre
+Signé : Nicolas Bravin Signé : Fabrice Trinquant
+
+### SOURCE: 20110807_NP_LVL_LA VALETTE - MALTE.pdf
+LV LAVALLEE Fiche manœuvre
+LA VALETTE - MALTE
+ACCOSTAGE : 1 AOUT 2011
+APPAREILLAGE : 7 AOUT 2011
+ACCOSTAGE
+Marees / Coeff : Vent: NW 5 nd Nebu: 2 Soleil : /
+négligeable Courant: nul Mer : / Visi: bonne
+Lieu: Heure : Quai : Moyens :
+LA VALETTE 14H00B NEW QUAY 1 pilote - 2 remorqueurs
+CDQ : MT ESTELA Manœuvre : LV GODARD
+Moyens : 2 pousseurs et 1 pilote embarqués 1 Nq avant le passage des passes.
+Bon dialogue avec le pilote, manœuvre très douce et maîtrisée des moyens pour nous coller au quai.
+Prise des moyens sur la route au 226 puis début de giration en autonome dans un premier temps.
+Utilisation des remorqueurs en « Push – Pull » venir nous coller au quai.
+Les défenses du quai
+Le New Quay est correctement défendu avec des bollards espacés régulièrement tous les 10 m.
+Idée de manœuvre :
+Chenaler sans les moyens (en soutien sur l’arrière du
+bâtiment) jusqu’au milieu du port à l’endroit le plus
+large (devant le New Quay). Réduire largement la
+vitesse et se retourner en différenciant et avec de la
+barre pour se mettre bâbord à quai.
+Exécution :
+Le pilote aide le bâtiment à la demande pour
+accompagner la giration. Les remorqueurs sont pris en
+fléchard et utilisés en « Push – Pull » pour venir
+positionner le bâtiment sur le quai.
+Manœuvre douce des remorqueurs.
+Le LV Lavallée accosté
+APPAREILLAGE
+Marees / Coeff : Vent: N 5 nd Nebu: 2 Soleil : /
+négligeable Courant: nul Mer : / Visi: bonne
+Lieu: Heure : Quai : Moyens :
+LA VALETTE 09h00B NEW QUAY 1 pilote - 2 remorqueurs
+CDQ : SM CHOLET Manœuvre : EV THISSE
+Idée de manœuvre initiale :
+ATTENTION
+Bollard 2 utilisé par
+le ferry
+Attention plage avant : risque
+d’accrochage entre l’ancre et la défense
+Mettre du pas pour maintenir la garde avant raide et contrer le pas résiduel en arrière.
+Retex : ne pas prendre de l’erre en arrière une fois la pointe avant largué.
+Au paré à manœuvrer, conserver garde avant, et traversier arrière.
+Choquer le traversier arrière à la demande.
+Mettre pas + 1 (cf. pas +2) sur LA Td pour prendre 10° à 15 ° de pointe.
+Battre des deux bords en arrière AR0, barre à 0.
+Au point d’évitage, Bd AV1 Td STOP pour casser l’erre et prendre l’axe au 046.
+Exécution :
+La hauteur du quai et la faible épaisseur des défenses juxtaposés au devers de coque de l’aviso ne
+nous ont pas permis de pouvoir prendre suffisamment de pointe pour continuer la manœuvre telle que
+prévue. Les moyens ont été pris (un remorqueur en fléchard avant, et un remorqueur sur bosse sur
+tribord arrière). Ecartement latéral du bâtiment pour nous positionner sur la route de sortie. Manœuvre
+sans difficulté particulière.
+Capitaine de corvette Nicolas Bravin LV Fabrice TRINQUANT
+Commandant l’aviso LV Lavallée Officier de manœuvre
+Signé : Nicolas Bravin Signé : Fabrice Trinquant
+
+### SOURCE: Pinto 3 - LNF 2011 - Fiche manoeuvres.pdf
+ACCOSTAGE aviso LNF 2011
+Pinto 3 idée de manoeuvre
+10 nds
+250m
+170m – Z 014°
+305m
+Z-000°
+330m
+ACCOSTAGE LA VALETTE
+Manœuvre réalisée
+AV1
+AV0
+Dte toute /Bd AV0/Td Stop
+Dte toute /Bd AV0-1/Td AR0
+Légère dérive due au vent et
+manœuvre un peu « molle »
+RETEX
+-Embarquement du pilote 20-25min en retard à nouveau (débarqué d’un M/V en
+sortie).
+-Plateforme de forage en entrée de passes à 09h00.
+-« Escorte » par un patrouilleur maltais (comme escale précédente) pas de
+contact VHF
+-Avarie du seul remorqueur qui nous était destiné (le pilote propose de rentrer
+sans aucun moyen) – le bord décide d’attendre la disponibilité des moyens.
+-Deux remorqueurs libérés par la plateforme après 45 min.
+-Accostage retardé au total d’une heure.
+-Manœuvre conforme à la manœuvre briefée.
+ACCOSTAGE LA VALETTE
+Manœuvre réalisée
+Bd Pas +1 – td AR 0 puis Td Stop pour casser
+l’erre sans partir en arrière
+Conservé du pas en avant jusqu’à la fin
+Collé avec de la barre toute à droite
+Vitesse 3 nds
+Td Ar0 pour casser l’erre
+Stoppez/ puis Bd P+3 pour conserver des filets d’eau
+1
+0
+n
+d AV0/gauche 20 pour venir sur axe puis dte 20 pour
+s
+contrer la giration
+AV0 / gouverne pour revenir chercher axe de
+présentation au nord / peu de dérive
+APPAREILLAGE – Pinto 3
+Si vent collant et/ou paquebot sur l’arrière, la manœuvre sera faite par les
+remorqueurs pris en fléchard.
+Remorqueurs et pilote présents très tôt lors de notre dernier appareillage
+Remorques fournies par les remorqueurs
+non utilisés
+Manœuvre réalisée La Valette
+Td Pas+3 / pris 12°de pointe
+10 nds
+AR 1 sur les deux bords / LNF cule droit
+AR 0 sur les deux bords
+Le cul commence àremonter dans le vent
+Bd Stop / àgche15 puis 20 (inefficace)
+Bd Stop / àgchetoute
+le cul commence àrevenir
+Bd AV 0 / Td AR0 àdtetoute
+Puis Bd AV1 / Td Ar0 àdtetoute
+Puis en fin de giration deux Machines Av0
+RETEX
+• Manœuvre réalisée conforme à l’idée de manœuvre
+• Pilote présent 30 min avant l’appareillage – moyens en place sur ordre du pilote – présents à l’heure
+• 2 remorqueurs propulsion type VS - Non utilisés
+• Un remorqueur a eu du mal à comprendre là où on voulait qu’il se positionne (coin du quai Pinto 2) ce qui a
+nécessité que le pilote s’énerve sur la VHF – pas de problème une fois positionné
+• Il a fallu mettre du pas + 3 sur tribord pour gagner les 12°de pointe nécessaires à la manœuvre (raisons
+probables : vent collant et configuration du quai (tampons tous les 8m environs))
+• lors de la manœuvre en arrière, une fois réglé AR0, le cul a eu tendance à remonter dans le vent. Tendance
+contrée uniquement par de la barre toute à gauche. Il aurait peut-être été plus judicieux de mettre Bd AR0 et Td
+Stoppé. Manœuvre à tester sur de futurs croisillons pour confirmer cette tendance.
+
+### SOURCE: Deep Wharf - LNF 2011 - Fiche manoeuvres.pdf
+ACCOSTAGE LA VALETTE
+Deep Wharf – Aviso LNF 2011
+De manière générale, les pilotes se montrent très compétents et maîtrisent bien les
+«
+remorqueurs. Cependant, compte tenu du trafic des paquebots, les pilotes sont souvent
+en retard.
+»
+Remorque fournie par les remorqueurs, pas utilisés pour cette manoeuvre
+ACCOSTAGE LA VALETTE
+Idée de manœuvre
+10 nds
+°
+5
+2
+2
+Z
+–
+m
+3
+8
+4
+250m
+RETEX
+-Embarquement du pilote 20-25min en retard (manœuvre sur paquebot)
+-Manœuvre conforme à la manœuvre briefée
+-Vent E – 5nds en final
+-Tendance finale à écarter le nez du quai qui aurait pu être contrée par de la barre
+30 à droite tout en stoppant le bord extérieur (allure intermédiaire entre 2 bd AVO
+et stoppé).
+-Bon contrôle de la vitesse (à aucun moment nous n’avons pris de l’erre en
+arrière)
+ACCOSTAGE LA VALETTE
+Manœuvre réalisée
+Deep Wharf appareillage
+Manœuvre réalisée La Valette
+PLAN:
+CCCChhhhrrrroooonnnnoooollllooooggggiiiieeee
+EEEEnnnnvvvviiiirrrroooonnnnnnnneeeemmmmeeeennnntttt////
+ppppeeeerrrrssssoooonnnnnnnneeeellll
+CCCCoooonnnnssssiiiiggggnnnneeeessss eeeetttt
+ddddiiiissssppppoooossssiiiittttiiiioooonnnnssss
+MMMMooooyyyyeeeennnnssss
+ppppoooorrrrttttuuuuaaaaiiiirrrreeeessss
+MMMMaaaannnnooooeeeeuuuuvvvvrrrreeee
+rrrrééééaaaalllliiiissssééééeeee
+CCCCaaaassss nnnnoooonnnn
+ccccoooonnnnffffoooorrrrmmmmeeeessss
+Remorqueurs pris en fléchard
+par chaumards axiaux
+Manœuvre réalisée La Valette
+PLAN:
+CCCChhhhrrrroooonnnnoooollllooooggggiiiieeee
+EEEEnnnnvvvviiiirrrroooonnnnnnnneeeemmmmeeeennnntttt////
+ppppeeeerrrrssssoooonnnnnnnneeeellll
+CCCCoooonnnnssssiiiiggggnnnneeeessss eeeetttt
+ddddiiiissssppppoooossssiiiittttiiiioooonnnnssss
+MMMMooooyyyyeeeennnnssss
+ppppoooorrrrttttuuuuaaaaiiiirrrreeeessss
+MMMMaaaannnnooooeeeeuuuuvvvvrrrreeee
+rrrrééééaaaalllliiiissssééééeeee
+CCCCaaaassss nnnnoooonnnn
+ccccoooonnnnffffoooorrrrmmmmeeeessss
+Au largage des deux gardes, le bâtiment prend de l’erre en arrière, le pilote
+nous demande de mettre en avant et la barre toute à droite pour contrer la
+tendance du cul à venir sur le quai / réalisé avec une impulsion AV0 et la barre
+toute à droite.
+Manœuvre réalisée La Valette
+PLAN:
+CCCChhhhrrrroooonnnnoooollllooooggggiiiieeee
+EEEEnnnnvvvviiiirrrroooonnnnnnnneeeemmmmeeeennnntttt////
+ppppeeeerrrrssssoooonnnnnnnneeeellll
+CCCCoooonnnnssssiiiiggggnnnneeeessss eeeetttt
+ddddiiiissssppppoooossssiiiittttiiiioooonnnnssss
+MMMMooooyyyyeeeennnnssss
+ppppoooorrrrttttuuuuaaaaiiiirrrreeeessss
+MMMMaaaannnnooooeeeeuuuuvvvvrrrreeee
+rrrrééééaaaalllliiiissssééééeeee
+CCCCaaaassss nnnnoooonnnn
+ccccoooonnnnffffoooorrrrmmmmeeeessss
+Manœuvre réalisée La Valette
+PLAN:
+CCCChhhhrrrroooonnnnoooollllooooggggiiiieeee
+EEEEnnnnvvvviiiirrrroooonnnnnnnneeeemmmmeeeennnntttt////
+ppppeeeerrrrssssoooonnnnnnnneeeellll
+CCCCoooonnnnssssiiiiggggnnnneeeessss eeeetttt
+ddddiiiissssppppoooossssiiiittttiiiioooonnnnssss
+MMMMooooyyyyeeeennnnssss
+ppppoooorrrrttttuuuuaaaaiiiirrrreeeessss
+MMMMaaaannnnooooeeeeuuuuvvvvrrrreeee
+rrrrééééaaaalllliiiissssééééeeee
+CCCCaaaassss nnnnoooonnnn
+ccccoooonnnnffffoooorrrrmmmmeeeessss
+Le pilote fait larguer les deux remorqueurs en même temps, le bord ordonne
+d’abord le largage de l’arrière puis celui de l’avant / Prise d’erre en avant (AV0
+juste avant largage) et barre toute à droite pour stopper la giration provoquée
+par la traction du fléchard avant.
+RETEX
+• Manœuvre réalisée conforme à l’idée de manœuvre
+• Pilote présent 20 min avant l’appareillage – moyens en place sur ordre du pilote – présents à l’heure
+• 2 remorqueurs propulsion type WS – fournissent leur propre remorque – chaumards axiaux
+• Les remorqueurs obéissent bien aux ordres du pilote qui les fait manœuvrer avec souplesse
+• Retard au lancement du MP Td – aucun signe d’agacement du pilote qui s’est montré très professionnel et
+compréhensif.
+• Pilote surpris par l’effet de pas résiduel en arrière – RETEX : penser à bien briefer le pilote sur le sujet avant la
+manœuvre.
+• Afin de contrer la prise d’erre en arrière au largage des deux dernières aussières (gardes) le pilote nous a
+demandé de mettre de l’erre en avant et de la barre toute à droite pour éviter que le cul ne tombe sur le quai.
+• Effet contré par une courte impulsion AV0.
+
+### SOURCE: amers (NXPowerLite).ppt
+Entrée du port
+Les passes
+Cheminée blanche
+Il Ponta ta ‘L-mgerbeb
+Phare babord
+Phare tribord
+THE MARSA
+St ELMO Lighthouse
+Balise lumineuse
+
+### SOURCE: QUAI (NXPowerLite).ppt
+QUAI
+DEFENSE
+BOLLARD
+PINTO WHARF
+
+### SOURCE: moyens (NXPowerLite).ppt
+Pilotine
+Embarcation
+Remorqueur Victorin
+Remorqueur Grez
+Remorqueur Felica

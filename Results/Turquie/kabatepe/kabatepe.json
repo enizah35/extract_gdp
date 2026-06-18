@@ -1,0 +1,73 @@
+{
+  "port": {
+    "nom": "kabatepe",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 40.15,
+    "lon": 26.3
+  },
+  "quais": [
+    {
+      "nom": "Quai sud",
+      "axe": "",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "1 bollard, 1 anneau muni d'un martyr tous les 45 mètres",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "40.15, 26.3",
+    "port_apercu": "Le port de Kabatepe est un petit port civil situé en Turquie, principalement utilisé pour la desserte de l'île de Gokceada par ferry. Il est entouré d'une enceinte grillagée et gardé par des militaires. Le port abrite quelques bateaux de pêche et yachts privés, avec des installations modernes limitées.",
+    "att_carac": "L'arrivée sur Kabatepe présente peu de difficultés de navigation. Les instructions nautiques sont pauvres. Le fond est composé de vase de très bonne tenue.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 16",
+    "ep_pilotage_obs": "Le pilote des Dardanelles peut être contacté sur le chenal 16. Il gagne le port par ses propres moyens (pilotine rouge) et monte à bord à 1000 yards de l'entrée du port.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Deux remorqueurs d'une puissance supérieure à 2500 CV sont disponibles.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Bouche de 050 avec compteur mobile adaptable 045. Quantité limitée à 20/25 tonnes/jour. Pression 3 bars.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "Hôpital à Istanbul. Grosse infirmerie à Canakkale.",
+    "telephones": [
+      [
+        "Bureau PTT",
+        "",
+        "Ligne internationale munie d'un compteur (ouvert pendant les heures ouvrables)"
+      ],
+      [
+        "Taxiphone",
+        "",
+        "À jetons relié au réseau international"
+      ]
+    ],
+    "cp_autorites": "Directeur du port : ECEABAT - KABATEPE LIMAN - TURKEY, Téléphone : (1964) 1410",
+    "cp_circulation": "La circulation du personnel est laissée à la convenance des bâtiments. Aucun papier d'identité n'est exigé pour rentrer ou sortir du port.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "Le premier poste de douane se trouve à 20 km, à Canakkale, sur la rive asiatique. Un poste de police militaire est en annexe de la capitainerie.",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": "Cimetière français : Au bout de la presqu'île de Gallipoli à proximité de l'Arche (mémorial turc)."
+  },
+  "passages": [
+    [
+      "CDT BIROT",
+      "avril 1995"
+    ]
+  ]
+}

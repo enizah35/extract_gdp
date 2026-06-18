@@ -1,0 +1,689 @@
+### SOURCE: Guide du port de Marmaris.doc
+
+Guide particulier du port de Marmaris.
+(Turquie)
+
+Edition : 1999  
+                                               
+Dernière correction :                                     
+Mars 2024
+
+Derniers bâtiments ayant fait escale dans ce port :
+CDT BOUAN :                                                                      Mai 2005
+CASSARD :					Novembre 2009
+CHEVALIER PAUL			                  Octobre 2013
+SURCOUF					Novembre 2013
+VAR						        Avril 2014
+PROVENCE                                                                        Mars 2024
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Le territoire de la République turque s'étend sur deux continents : l'Europe et l'Asie. 
+Sur 780 000 km2 de superficie, 3% constituent la Turquie d'Europe et  le reste (la péninsule anatolienne) forme la Turquie d'Asie. Elle est bordée au Nord par la mer Noire, à l'Ouest et au Sud par  la mer Méditerranée (ou Egée), au Sud-est par les frontières qui la séparent de la Syrie et de l'Irak, et à l'Est par les frontières avec l'Iran, la Géorgie et l'Arménie. La Turquie d'Europe est limitée par la Grèce à l'Ouest et la Bulgarie au Nord. Ses deux célèbres détroits (les Dardanelles et le Bosphore) enserrent une petite mer intérieure (mer de Marmara) et mettent en communication la mer Noire et la Méditerranée.
+Les Turcs, au lendemain de l'effondrement d'un Empire ottoman miné par les questions nationales, parviennent, grâce à Mustapha Kemal et à l'armature militaire d'une société à tradition étatique, à éviter l'asservissement et à créer avec la Turquie moderne le premier Etat - nation vraiment indépendant du monde afro-asiatique, après le Japon. La naissance de la République est proclamée le 29 octobre 1923. Mais sa modernisation intègre surtout les formes extérieures des institutions européennes et non ses fondements économiques, tout en demeurant tributaire de fortes pesanteurs sociologiques.
+La Turquie est une République multipartiste. D'après la Constitution de 1982, la Grande assemblée nationale de Turquie se compose de 450 députés élus au suffrage universel pour 5 ans. Le chef de l'Etat est le Président de la République, élu pour 7 ans par la Grande assemblée nationale. Le pouvoir exécutif est confié au Premier Ministre, chef du gouvernement, assisté d'un nombre variable de ministres (13 ministres d'Etat et 15 ministres en 1991). La Turquie est divisée en 73 provinces (vilayet) à la tête desquelles est nommé un gouverneur (vali), représentant du gouvernement.
+Membre de l'OTAN (1952), de l'OCDE et du Conseil de l'Europe, la Turquie est le seul Etat du Proche-Orient à être lié à l'Occident par un pacte militaire. La Turquie se veut européenne et souhaite devenir membre de l'Union Européenne.
+L'économie de la Turquie est fortement dominée par l'agriculture qui emploie 54% de la population active. La superficie des terres cultivées représente 37% du territoire (blé, orge, tabac, betterave, coton...). L'industrie emploie 15% de la population active et connaît un développement remarquable. Le problème le plus grave est le chômage en zone rurale.
+En 1990, la population atteignait un total de 57 millions, dont 8 millions de Kurdes et 600 000 arabophones, à 99% musulmans.
+Au 16ème siècle, MARMARIS était un port prospère sur la route commerciale entre l'Anatolie, Rhodes et l'Egypte. Il ne reste plus de la petite citadelle de l'époque qu'un vieux pont et un Caravanserai. Aujourd'hui, située dans la province de MUGLA qui forme l'extrémité sud-ouest de la Turquie, à la jonction de la mer Egée et de la Méditerranée, MARMARIS est une petite ville touristique de 10 000 habitants (plus de 100 000 en été) dont le port est essentiellement un port de plaisance.
+
+La base militaire d’AKSAZ est située à 10 km de MARMARIS (15 minutes en voiture).
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Atterrissage sur carte américaine 54422 fournie par l'EPSHOM, à jour de correction.
+- Carte de détail : carte turque MARMARIS LIMANLARI 3121. 
+Mai 2005 : utilisation des cartes 7342, 3121 ( photocopie n/b) et gb1644. Ces deux dernières ont été demandées à l'Epshom.
+Novembre 2009 : Note particulière concernant la carte GB 1644 : un coffre situé 300 yd au sud du port est porté sur cette carte, il n’était pas présent durant l’escale.
+La carte turque MARMARIS LIMANLARI 3121 détaille la géographie du port de Marmaris.
+Chevalier Paul - octobre 2013 
+Pour un bâtiment arrivant du Sud-est, l’atterrissage au radar est possible à 20Nq des côtes. Les pointes sont franches et facilement identifiables.
+Le Chevalier Paul a atterri sur les amers radars suivants :  
+Voudi Point (Rhodes) ;
+Kurtoglu Point ;
+Kuto Point.
+Les amers suivants sont facilement repérables : 
+Peksimetada Island ;
+Babaada Island ;
+Yilancik Island.
+
+2.2. Caractéristiques particulières
+L’entrée de la baie est assez spectaculaire. Les bâtiments empruntent le passage BÜYÜK BOGAZ à l'est de l'île KECI ADASI.
+Mai 2005 : la présentation pour le chenalage se fait sur le feu de keicida feneri de couleur blanche visible bien au delà de l'entrée en navres, puis sur le feu de ince br petit pylône Une fois dans la baie, les amers portes sur la carte se font rares. Les tombants des cotes aisément repérables sont alors utilisables. La nette image radar des passes permet d'envisager une navigation par danning en direction CO. 
+- sortie de Marmaris: la route en relèvement constant sur l'îlot kargatasi ad (position : 35 45.9'n / 028 16.43'e) permet de sortir en passant en toute sécurité par le milieu des passes de buyuk bogaz.
+- les vents dans la baie sont perturbes par le relief. des vents omnidirectionnels ont été observes dans la baie en trois jours alors qu'un flux nnw est annonce.
+Chevalier Paul – octobre 2013
+
+Entrée à Marmaris : 
+
+Lors de la présentation vers le goulet et les NAVRES, l’utilisation de dannings est fiable. Les tombants peuvent également fournir des relèvements précis.
+Les amers sont en nombre suffisant pour naviguer sans l’aide des sommets qui sont peu repérés sur les cartes ENC.
+
+Entrée du goulet de Marmaris – Source : Provence 2024
+
+Le franchissement de la passe ouest ne présente pas de difficulté, les côtes bien que proches sont très abruptes et les fonds accores. Le Chevalier Paul a navigué en relèvement constant sur le phare de Yildiz Island situé sur l’extrémité d’une pointe située dans l’axe de la passe lorsque l’on vient du sud. A la sortie du goulet, une mosquée située dans la partie Nord-Ouest de la baie est un amer remarquable.
+
+Figure 2 : Phare de Yildiz Island						Figure 1 : Mosquée à 2 minarets
+
+Le coffre n’était pas présent bien que répertorié sur la carte ENC.
+
+Sortie de la baie de Marmaris : 
+Les amers sur l’avant sont moins nombreux néanmoins la navigation sur des tombants est satisfaisante. Le Chevalier Paul à navigué en relèvement constant sur la partie Ouest de la pointe Hayilti (Kesidaci Island). Puis en relèvement constant sur la pointe de Kir qui se trouve facilement lorsque l’on double le phare de Yildiz Island. Par la suite la navigation sur les pointes situées vers le sur est possible mais plus délicate (discrimination).
+Avril 2014 : VAR
+Pour les bâtiments de fort tonnage en présentation sur Marmaris, il faut se méfier de la qualité des moyens et de la compétence du pilote. Attention au vent de secteur E qui s’engouffrent dans la baie. En cas de coup de vent annoncé prévoir un mouillage d’attente ou préférer effectuer la manœuvre de bonne heure le matin (juste après le levé du soleil).
+2.3. Mouillages extérieurs
+Pas d’information
+
+2.4. Heure en service
+CHARLIE (+3).
+
+2.5. Veille radio
+Chevalier Paul – octobre 2013
+Contact établi avec le pilote sur canal VHF 16 puis dégagement sur VHF 14.
+Escorte par une unité des gardes côtes, contact sur VHF8.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+Provence 2024 : Une escorte eu lieu à l’accostage et à l’appareillage par une vedette des gardes côtes. 
+
+Vedette GC Sahil Guvenlik. Source : Provence 2024
+
+3.2. Pilotage
+Le pilote de la capitainerie (le seul connu hors saison touristique) a proposé une manœuvre fantaisiste pour l'accostage mais s’est révélé de bons conseils par la suite.
+Il n’y a pas de permanence à la capitainerie hors saison estivale.
+Novembre 2013 – Surcouf : Prise de contact 2 heures avant sur VHF 16. Le pilote a embarqué au Sud de KECI ISLAND 1 heure avant l’heure prévue d’accostage. L’embarquement s’est fait depuis le remorqueur. 
+Avril 2014 : VAR
+2 pilotes disponibles à Marmaris qui semblent peu entraînés sur des bâtiments non équipés d’un propulseur d’étrave
+
+3.3. Remorquage
+Présence d'un remorqueur de 600CV dénommé ANTAK, pouvant être utilisé comme pousseur, tant à l'accostage qu'à l'appareillage.
+Novembre 2013 – Surcouf : présence d’un remorqueur et d’un pousseur.
+Mars 2024 – Provence : présence de deux remorqueurs. 
+
+
+RPC « The Three Angels » – source : Provence 2024
+
+Le remorqueur de l’avant The Three Angels a frotté contre la coque sans provoquer de dégât matériel. L’équipe de quart en passerelle s’est interrogée sur le fait que la superstructure du pousseur ait touché le dévers de coque de la FREMM, ce n’était finement pas le cas.
+
+
+RPC « The Three Angels » contre la coque à Bd – source : Provence 2024
+
+3.4. Conditions d'accostage
+Quai FERIBOT RIHTIMI à l'extérieur de la MARINA. A l'aplomb du quai le fond est de 12.20m. D'après le pilote et la marine turque, un porte-avions américain a déjà accosté à ce quai.
+Ce grand quai est habituellement destiné aux bateaux de croisière.  En novembre 2009, le Cassard a accosté au petit quai de 135 mètres orienté ESE (074)°. Ce quai présente sur l’avant 6.90 m de hauteur d’eau (à l’angle du quai RoRo) et sur l’arrière 9 m.
+
+Chevalier Paul – octobre 2013
+Le Chevalier Paul a accosté au quai n’2. Ce quai est orienté au 305, le TE admis est de 11m.
+Hauteur du quai à la BM 2,15m et à PM 2,55m. Le quai est équipé de 12 bollards espacés de 30m.
+
+Le quai n°1 mesure 134m, le TE max admis est de 7m, la hauteur du quai en BM est de 2,4m et 2,6m pour la PM. Le quai est équipé de 5 bollards espacés de 30m.
+
+3.5. Amarrage
+Le quai FERIBOT RIHTIMI peut accueillir deux bâtiments de la taille d'un aviso. Le quai est bien défendu par des pneus. Des bollards sont implantés tous les 25m
+Mai 2002 - LA FAYETTE - A fait disposer avant son accostage trois défenses de type YOKOHAMA par l'intermédiaire de l'attaché de défense. Une défense a été repositionnée par l'équipe de quai.
+Même protection pour le Cassard en novembre 2009 (quai suffisamment bien défendu, sans utilité de défense Yokohama : 1500 euros par défense et par jour de location).
+
+Chevalier Paul – octobre 2013
+
+Le quai n°2 est bien défendu. Deux défenses Yokohama ont été disposées (0,75m x 1,75m).
+
+Provence 2024 :
+
+Amarrage de la Provence au quai 02 – Mars 2024
+
+3.6. Equipement des postes d'amarrage
+Chevalier Paul – octobre 2013
+Le quai dispose de bouches d'alimentation en eau tous les 100 mètres. L’eau est distribuée avec une pression de 4 bars. Le bord a utilisé un raccord de quai DN 70 type NATO / raccord guillemin DN 70 puis un « Y » DN 70 – 2x DN 45.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+: 0252/4113320 (capitainerie).
+M Barboros KOC : + 90 252 412 0330
+Portable : + 90 530 148 72 65
+Email : operations@marmariscruiseport
+
+4.2. Circulation du personnel
+Restriction dans un rayon de 200 km autour de Marmaris.
+Pas de restriction en 2009 (excursions organisées à Ephèse).
+4.3. Horaire des permissionnaires
+Chevalier Paul – octobre 2013
+Permissionnaires autorisés jusqu’à 05h00. Découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Tenue civile pour tous.
+
+4.5. Patrouilles - Lieux interdits
+Circulation libre sans restriction.
+
+4.6. Consignes locales
+Aucun rejet n'est autorisé dans la baie. (nov 09 : barge pour les eaux noires à couple CSR).
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Police : 155
+Une seule route mène à Marmaris. Check point à la sortie de la ville durant la nuit.
+
+4.9. Autorisations diverses
+Les plongées s’effectuent sous la surveillance des autorités turques qui doivent être informé du jour et de l’heure de chaque plongée dès l’arrivée en escale. A l’heure prévue, un plongeur turc et un surveillant de plongée sont présents à la coupée. Le surveillant de plongée se charge d’obtenir l’autorisation de plongée par VHF et le plongeur turc, très professionnel, accompagne la palanquée. 
+Les turcs sont réticents aux plongées d’exercices et demandent à se limiter aux plongées réellement nécessaires. 
+Le quai, plein et assez haut, ne dispose pas de moyen pour remonter mais une échelle a été mise à  disposition. Le fond, qui descend à quinze mètres le long du quai est constitué de roches et la profondeur augmente très rapidement lorsqu’on s’éloigne du quai. L’eau est limpide.
+Un caisson hyperbare est disponible à la base navale d’Aksaz, lors des plongées, une équipe est  mise en alerte.
+
+RELATIONS EXTERIEURES
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+MARMARIS-AKSAZ se trouve dans la circonscription du consulat d'Istanbul. En hiver, les routes sont fréquemment enneigées et souvent coupées à l’intérieur de la Turquie. Le poste AD et le consulat de France à ANKARA demandent donc que les escales à MARMARIS se situent, dans la mesure du possible, en dehors des mois de décembre, janvier et février.
+b) Militaire.
+Le poste d'attache de défense près l'ambassade de France en Turquie comprend un seul.
+Les coordonnées du poste sont :
+Attaché de défense :
+Enis Behic Koryurek. sokak 8/4
+CANKAYA
+TR - 06690 - ANKARA
+: (00 90) (312) 438 82 09 
+Fax : (00 90) (312) 441 12 44
+L'adresse télégraphique militaire est : MILFRANCE ANKARA.
+
+Provence 2024 : La MDD comprend 2 personnes un officier supérieur de la Marine Nationale et son adjoint sous-officier de l’armée de terre. Les relations avec l’AD et non son adjoint ont été privilégié, pour la préparation de l’escale. POC : Conforme à l’annuaire MDD publié annuellement.
+
+c) Personnalités françaises diverses.
+Néant.
+
+5.2. Autorités locales
+- L'ancien Président de la République, M. Kenan EVREN, retiré à MARMARIS depuis octobre  1989;
+- Le gouverneur de la Province (M. Serdar POLAT - 2008) se trouve à MUGLA; : 11001;
+- Le Maire de MARMARIS (M. Muhammet Ali ACAR - 2004) : 11005;
+- Le chef de la police de MARMARIS; : 11494;
+- Il existe également à MARMARIS un détachement de l'armée de l'air turque (station radar de DATCA) et un poste de gendarmerie (. : 11004).
+-Provence 2024 : AKSAZ : CA Neslim ESKI, commandant de la base navale.
+
+5.3. Visites
+Mai 2002 :
+A l’occasion de l’escale du « La Fayette » (20/24 mai 2002) :
+- visites officielles du commandant de la frégate « La Fayette » au CA Ersoy, commandant la base navale, au maire de Marmaris et au sous-préfet de Marmaris ;
+- déjeuner officiel à bord avec des représentants des personnalités rencontrées mentionnées ci-dessus
+- visite du bord par le commandant de la base navale accompagné par son état-major et autres commandants de bâtiments turcs.
+
+Novembre 2009 – Cassard :
+2) Visites officielles du Commandant :
+- M. Serdar POLAT, gouverneur de la région de Marmaris. - vice-amiral Kavukçuoglu, commandant la base navale d'Aksaz .- M. Muhammet Ali ACAR, Maire de Marmaris. 
+2) Déjeuner officiel :
+- M. Serdar POLAT, gouverneur de la région de Marmaris. - Vice-amiral Kavukçuoglu, commandant la base d'Aksaz - Lcl (T) Benoît de La Ruelle, Attaché de défense
+
+Chevalier Paul – octobre 2013 : 
+ Visites de courtoisie : le commandant accompagné de l’attaché de défense et du LV Serdar Özdamar (officier de liaison), a rendu visite au CA Gökhan Polat, commandant de la garnison et de la base navale d’Aksaz, au CA Ömer Bayram Çetin, commandant du groupe maritime Sud à Aksaz, à Monsieur Ali Galip SARAL, sous-préfet de Marmaris et à Monsieur Muhammed Ali Acar, maire de Marmaris.
+- Déjeuner officiel : sous la présidence du commandant, le déjeuné officiel à réuni le CA Gökhan Polat, Ali Galip SARAL, l’attaché de défense et l’officier de liaison.
+
+Provence – Mars 2024 : Peu de manifestation RELAPUB en raison d’un forum international à ANTALYA, MDD absente pour cette même raison. Visite de courtoisie au CDT de la base navale d’Aksaz le CA Neslim ESKI. Cependant le CDT aurait dû également rencontrer le VA Hüseyin TIGLI, COMTURMARFOR et CDT flotte de guerre, mais la visite n’avait finalement pas été programmée. 
+L’officier de liaison semblait peu préparé à notre venue, comprenait mal l’anglais et avait du mal à satisfaire nos sollicitations : autorisations de plongée (laborieusement accordées), et organisation des visites aux autorités (communication peu claire sur les horaires de la visite, non programmation de la visite au COMTURMARFOR)
+
+5.4. Presse et information
+Pas d’information
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie locale est la livre turque (34 livres pour un euro au 06/03/24).
+
+6.2. Postes – Courrier
+La valise diplomatique arrive à ANKARA le jeudi et repart sur Paris le vendredi.
+La poste en timbres locaux fonctionne bien.
+Pour des raisons techniques liées à la lecture des codes barre des sacs postaux, il n’y a pas eu de dépêche arrivée comme départ lors de l’escale du Cassard en novembre 2009. 
+
+6.3. Téléphone
+Des cartes téléphoniques sont disponibles à la vente à MARMARIS.
+Il est possible d'avoir un radio téléphone (accès à l'international) par le shipchandler. Les tarifs sont à discuter avant l'escale.
+Pour appeler la France: composer le 00 33 + numéro français à 9 chiffres (sans le 0).
+Mai 2005 : 3 téléphones portables avec cartes pin de rechange (cartes pin
+épuisables) ont été fournis par le shipchandler sur demande a notre arrivée.
+Novembre 2009 – Cassard : 3 téléphones mobiles ont été loués auprès du schipchandler sur demande à l’arrivée.
+
+6.4. Transports locaux
+L'aérodrome de DALAMAN est situé à une distance de 90 km par la route de MARMARIS.
+(compter 1h30mn de route entre DALAMAN et MARMARIS).
+Il n'y a pas de réseau ferroviaire dans le secteur de MARMARIS.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas d’information
+
+7.2. Eau
+Le quai dispose de bouches d'alimentation tous les 100 mètres. Eau de bonne qualité, potable. Pression : 3 bars. Branchement : raccord mixte NATO DN40 M10-111 PL2 USA/ Guillemin 045. 
+Chevalier Paul – octobre 2013 :;
+Le quai dispose de bouches d’alimentation. Le certificat de potabilité présenté n’a pas permis de déterminer si l’eau était propre à la consommation. Par mesure de précaution, elle a été déclarée impropre à la consommation.
+
+7.3. Electricité
+Pas de branchement sur le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Chevalier Paul – octobre 2013 :
+Société GEDON – Monsieur Cem Ismen (shipchandler et agent maritime). Très bonne qualité des produits frais. Monsieur Cem Ismen est efficace, disponible et francophone.
+7.5. Fournitures diverses
+Mise à disposition pour la durée de l'escale d'une barge à couple fournie par la société GEDON pour recueillir les eaux usées.
+Dépôt des ordures dans un container sur le quai.
+
+REPARATIONS
+
+Novembre 2009 : existence de nombreuses entreprises de réparation et de commerce de plaisance (forte présence de voiliers et yachts dans les nombreuses marinas présentes dans la baie de Marmaris).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Marmaris est une station balnéaire propre et salubre.
+
+9.2. Règlement de santé
+PROVENCE A, mars 2024 : le certificat d’exemption de contrôle sanitaire n’a pas été demandé par les autorités sanitaires, pas plus que la déclaration maritime de santé.
+9.3. Service sanitaire du port : urgences, ambulances
+Présence de nombreuses pharmacies dans la ville. 
+
+Deux hôpitaux accueillent les urgences : 
+Ahu Hastanesi Hospital : +90 252 417 77 77
+Yucelem Hopital : +90 252 222 8040
+
+SAMU : 112 (interlocuteur parlant turc ; contacter le shipchandler qui pourra faciliter les échanges).
+
+9.4. Hôpitaux et formalités d'admission
+PROVENCE A, mars 2024 : le recours aux structures sanitaires locales n’a pas été nécessaire. Les consignes données au bord sont les suivantes :
+
+Dans tous les cas où le recours aux structures sanitaires est nécessaire, contacter le Shipchandler Mr Cem ISMEN, en parallèle, francophone, qui facilitera et accélèrera la prise en charge. Prévenir de manière parallèle médecin/infirmier de bord. 
+Tel :   +90 532 275 16 32   ou +90 533 293 10 49
+Mail : marmaris@gedon.com ou cem@gedon.com.
+
+Si accident de plongée :
+L’hôpital de la base navale d’Aksaz (20 min de Marmaris) possède un caisson hyperbare.    
+Tel : + 90 255 421 01 61
+
+Caisson hyperbare civil à Bodrum (2h30 de route) : +90 252 313 14 20 
+
+Si malade ou blessé nécessitant une hospitalisation :
+Si accident avec besoin d’un médecin sur place (=SAMU) : tel à Mr ISMEN, qui peut assurer l’intermédiaire avec les secours facilement (si absent ou injoignable, tel au 112).
+
+Les deux structures médicales les plus performantes sont :
+Ahu Hastanesi Hospital : +90 252 417 77 77
+Yucelem Hopital : +90 252 222 8040
+
+NB : L’hôpital de la base navale d’Aksaz, situé à 13 km pourrait aussi être utilisé, mais il a l’inconvénient de ne pas être sur place : capacité de 100 lits environ avec les spécialités suivantes : chirurgie orthopédique, chirurgie générale, médecine interne, gynécologie, ophtalmologie, psychiatrie, orl, chirurgie dentaire (2 fauteuils), radiologie, caisson de recompression / 
+Tel : + 90 255 421 01 61
+
+9.5. Drogue
+
+CASSARD novembre 2009 : La police est très présente, et l’équipage n’a pas été sollicité par des revendeurs.
+
+DISTRACTIONS
+
+10.1. Sport
+Des matchs de football peuvent être organisés sur le terrain de la base d’Aksaz Karaagac contre des équipes militaires.
+CASSARD – Novembre 2009 : Les équipes militaires de football n’ont pas donné de suite aux propositions du bord pour réaliser des rencontres sportives. L’équipe de rugby du bord a pu s’entraîner sur la plage située au nord de la Marina. Le front de mer est très agréable pour la course à pieds en petits groupes. De nombreuses agences de location de voilier sont présentes sur le port de Marmaris (location d’un voilier de type Bavaria 34 pour 125 euros pour une journée).
+
+10.2. Clubs officiers - Foyers du marin
+Situés sur la base d’Aksaz Karaagac, les bâtiments en escale n'y ont pas accès.
+
+10.3. Excursions
+Le shipchandler, M. Ziya GOKSEL peut monter des excursions à la demande dans l'arrière pays. Il s'agit d'un circuit d'une journée avec repas et guide francophone.
+Le site le plus proche est celui de DALYAN (tombeaux lyciens à flanc de falaises) à 70 km de MARMARIS.
+Mai 2005 : le ship, mr Gem de la société Gédéon, a fait parvenir au bord a l'avance et par internet une liste intéressante de propositions d'activités. 12 personnes ont participe a une sortie rafting a environ 02h30 de route. le rapport qualité/prix est sans équivalent. 
+le service est de qualité et l encadrement est sur. 2 autres personnes ont pousse jusqu'a  Ephese a 03h00 de route pour y visiter les ruines. Les routes principales sont en général en bon état.
+
+CASSARD novembre 2009 : Des excursions ont été proposées par le Shipchandler, Mr ISMEN.
+Excursion à Pamukkale (50€) a due être annulée du fait d’un effectif trop faible (5 personnes).
+La sortie rafting sur la rivière Dalaman (50€) n’a pas été possible du fait des orages survenues les jours précédents.
+Deux excursions à Ephèse ont été possibles, respectivement pour 35 et 37 personnes (50€). Attention, le site est à 3 heures de bus. Guide francophone. Visite très appréciée par le bord.
+Sortie plongée découverte (50€) pour 15 personnes (eau à 21° début novembre).
+Les excursions ont été réglées pour partie en livres turques et pour partie en €. Il n’a pas pu être obtenu de réduction sur les tarifs.
+Novembre 2013 – Surcouf : des excursions ont été proposées par le shipchandler, Mr ISMEN :
+excursion à Ephèse (150 lyres turques) : 3 heures de route pour atteindre le site, guide francophone très intéressant. Visite appréciée par le bord.
+Excursion à Pamukale (120 lyres turques) : 3 heures de route pour atteindre le site. Cher selon le bord. Préférer les bus locaux à des prix plus abordables.
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+a) Hôtels.
+Le LYDIA OTEL est l'un des meilleurs avec un rapport qualité-prix intéressant.
+CASSARD novembre 2009 : « Elegance hotel » a été utilisé par la majorité du personnel ayant découché, en raison des prestations de qualité de l’hôtel, et du tarif attractif négocié par le shipchandler (il faut passer par lui). Chambre simple avec petit déjeuner = 40€, chambre double avec petit déjeuner = 50€ (mais attention car les prix en haute saison semblent être beaucoup plus élevés). Le Spa / hammam / bain turc / salon de massage de cet hôtel a été particulièrement apprécié par l’équipage (environ 60€ le forfait « tout compris » - durée de 2 heures environ).
+Provence 2024 : une partie des officiers a découché au MOTTO HOTEL, au rapport qualité-prix très satisfaisant. Il est équipé d’un spa, une piscine et d’un restaurant de bonne qualité. Il est toutefois un peu loin du centre-ville (30 min de marche).
+
+b) Restaurants.
+On trouve de nombreux petits restaurants de poisson sur la MARINA, parmi lesquels ISTANBUL KUMKAPI RESTORANT ou le restaurant Burger Chefs qui a été apprécié. 
+
+On trouve de nombreux restaurants sur la MARINA.
+Le « Pineapple » (l’un des premiers sur la droite en arrivant du terminal des croisières) semble être le plus réputé, mais il y en a plein autour, de toutes spécialités.
+
+c) Bars
+La rue où se trouvent les bars et boites s’appelle « bars street ». Elle se situe au niveau de la marina (première parallèle au front de mer). ALICE et le WHY NOT ont été plébiscités.
+
+10.6. Cérémonies et fêtes locales
+Il est conseillé d'éviter les périodes de la fin du RAMADAN, fête du Seker Bayrami, ainsi que la grande fête du sacrifice (Kurban Bayrami). Ces fêtes sont mobiles.
+- Le 10 novembre est commémorée la mort d'ATATURK.
+- La fête nationale turque a lieu le 29 octobre.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+CULTES – CIMETIERES
+a) Lieux de culte et horaires.
+Seules des mosquées existent dans la province de MUGLA.
+b) Cimetière français.
+Néant.
+
+
+Annexe – I –
+
+Biographies
+Voir les bio jointes de 
+- Rear admiral Yalcin Kavukcuoglu : commandant la base navale d’Aksaz- Ali Acar : maire de Marmaris- Serdar Polat : gouverneur de Marmaris
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+III – II – CASSARD – Novembre 2009
+
+### SOURCE: Fiche MAN 25 - VAR - Avr14.doc
+RETEX MANŒUVRE – MARMARIS
+
+	
+ACCOSTAGE
+
+DATE ET HEURE
+Le samedi 05 avril 2014
+
+LIEU
+Marmaris – Pier 2
+
+METEO
+Vent au large SE 15 nds – Vent SE 15 nds
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+CDT
+
+CHENALAGE 
+
+
+
+Le port de Marmaris se situe dans une baie abritée des vents de secteur E à S en passant par le nord. Les bâtiments empruntent le passage Buyuk Bogaz. La vitesse est limitée à 10 nds et le transit ne représente pas de dangers. A l’intérieur de la baie, les bâtiments sont bien protégés mais les vents de secteur E s’engouffrent et accélèrent sous l’effet d’un venturi. 
+
+Commentaires officier de manœuvre :
+Le chenalage ne représente aucune difficulté, les points d’ordre ont tous été anticipés par l’OCDQ pour rester au centre du passage étroit. 
+
+Le pilote a embarqué à 1 nq au sud est de l’île « Adasi » comme prévu par les instructions nautiques. Un remorqueur fait office de pilotine. 
+
+Vitesse d’embarquement : 5 nds
+
+
+PRISE DES MOYENS   
+
+Les remorqueurs portuaires ne sont pas puissants, ils ont été utilisés en pousseur tireur. 
+
+Remorqueurs disponibles à Marmaris : 
+Antak : petit remorqueur à propulsion classique (tuyère) puissance 20 T (estimée)
+Antazel : petit remorqueur moderne à propulsion aquamaster 20 T (estimée)
+
+Commentaires officier de manœuvre :
+Les patrons des remorqueurs ont tardé à se présenter ne voulant pas se coller aux formes du bâtiment (bâtiment à 15000 t). Indécis, le pilote a laissé les patrons choisir les emplacements. Les remorqueurs étaient parés à la manœuvre seulement à 100 m du quai. 
+
+Prendre le remorqueur à l’arrière en pousseur tireur au niveau du pont pétrolier est une erreur. Dans un tel cas, le pousseur n’est pas utile pour freiner le bâtiment et ne peut pas le retenir. En poussant seul au milieu du bâtiment il peut limiter une dérive mais n’a aucun effet de couple (le point de pivot étant trop proche du point de poussée). Lorsque le patron estime qu’il ne peut pas se présenter à l’arrière il ne doit pas être pris sur bosse au pont pétrolier mais utilisé en voltigeur. 
+
+
+MANŒUVRE D’ACCOSTAGE 
+
+En sortie du passage étroit, le CDT est venu sur l’axe au 035° réglé AV2, puis à réduit AV1 puis AV0 à environ 1500 yds du quai pour prendre les moyens (2 remorqueurs en P/T). A 100 m du quai les moyens étaient parés à la manœuvre.  Préférant une approche courte, le CDT a manœuvré pour venir à 20 m en latéral.
+
+A l’approche du quai, le CDT a battu en arrière, le cul s’est alors écarté du quai pour venir dans le lit du vent. Malgré l’action du remorqueur en pousseur au pont pétrolier, celui-ci n’ayant aucun effet, l’arrière s’est stabilisé à 60 m du quai. Voyant que le remorqueur n’avait pas d’effet de couple il a été décidé de le larguer pour que celui-ci se décale sur l’arrière. 
+
+Une fois largué le pilote a manœuvré ses moyens pour venir accoter le bâtiment // au quai. 
+
+Commentaires officier de manœuvre :
+L’approche du quai en giration réalisée par le CDT a été parfaitement maîtrisée (vitesse et giration). Complétement absent pendant toute la phase d’approche, le pilote n’a fait travailler ses moyens que sur la demande du bord. La distance finale du quai, assez proche, n’a pas permis d’effectuer une bonne pesée du bâtiment, l’effet des remorqueurs n’étant pas connu, un moment de doute s’est installé chez le pilote. 
+ 
+J’attire l’attention de tous les bâtiments de fort tonnage en présentation sur Marmaris de se méfier de la qualité des moyens et de la compétence du pilote (attention à la définition du NO GO vent). Attention au vent de secteur E qui s’engouffrent dans la baie. En cas de coup de vent annoncé prévoir un mouillage d’attente ou préférer d’effectuer la manœuvre de bonne heure le matin (juste après le levé du soleil). 
+
+AMARRAGE – DEFENSES - COUPEE 
+
+Voir plan de quai. 
+
+
+
+APPAREILLAGE
+
+DATE ET HEURE
+Le mercredi 09 avril 2014
+
+LIEU
+Turquie – Marmaris
+
+METEO
+Vent E 15 nds 
+
+CONFIGURATION 
+2 MP commande de pas en passerelle
+
+Officier à la manoeuvre
+PM DINARD 
+
+PRISE  DES MOYENS
+
+
+
+Commentaires officier de manœuvre : 
+Les remorqueurs sont équipés d’une propulsion classique ce qui nécessite de filer une longueur de remorque sup à 40 m pour leur permettre de manœuvrer. Le risque d’engagement dans les hélices de la remorque n’est pas négligeable. Ce risque doit être pris en compte dans la préparation de la manœuvre. 
+
+MANŒUVRE D’APPAREILLAGE 
+
+
+La manœuvre n’a pas été réalisée conformément au briefing. L’idée de manœuvre était de déplacer le bâtiment en parallèle au quai (au moins 50 m) puis de battre en arrière lentement pour gagner l’espace de retournement. En battant en arrière à seulement 20 m du quai, l’arrière est remonté dans le vent et s’est rapproché du quai. Cet effet a contrarié l’action du fléchard arrière. L’espace de manœuvre a été gagné tant bien que mal en jouant sur les machines (20 minutes après l’appareillage).
+
+Pendant la manœuvre de retournement le fléchard arrière a été largué. La remorque à bord du remorqueur a été larguée sous tension en ouvrant le croc à échappement. 
+
+Commentaires officier de manœuvre : 
+La manœuvre doit être réalisé conformément au briefing (réalisé avec le pilote). L’idée générale doit être partagée par tous les acteurs (CDT, OALM, OFFMAN).
+
+Sans surprise, l’utilisation des remorqueurs de faible puissance n’a pas permis de réaliser une manoeuvre en toute sécurité dans le port de Marmaris. En effet cette manœuvre confirme ma première impression issue de l’accostage, les moyens sont inadaptés à une manoeuvre d’un pétrolier. L’étude rapide de la carte (l’absence de danger et le relief imposant qui entoure la baie) laisse penser que les manœuvres à Marmaris sont simples. Néanmoins les éléments suivants doivent être pris en compte : 
+
+Qualité du pilotage : 2 pilotes disponibles à Marmaris semblent peu entraînés sur des bâtiments non équipés d’un propulseur d’étrave ;
+Puissance des moyens : Les moyens ne permettent pas de réaliser une manœuvre de port avec 20 nds de vent ; 
+Phénomène de brise : La brise d’Est se lève vers 11h00 ;
+Voiliers de plaisance : Attention aux manœuvres des plaisanciers à l’approche de la marina.
+
+
+
+
+COMMENTAIRES CDT
+
+Accord avec l’avis de l’officier de manœuvre, la faible puissance des remorqueurs rend périlleuse une présentation avec un vent supérieur à 20 nds établi pour un BCR.
+Par vent faible, le plan d’eau dégagé et l’absence de sonde dangereuse offre une excellente occasion d’entraînement à la manœuvre d’accostage.
+
+
+
+### SOURCE: Fiche Manoeuvre Cassard - Novembre 2009.doc
+FICHE DE MANOEUVRE
+MANŒUVRES CASSARD : ACCOSTAGE et APPAREILLAGE NOV 09
+
+
+PLAN DES DEUX QUAIS
+
+### SOURCE: quai (NXPowerLite).ppt
+coffre absent
+(nov. 2009)
+Photo 10 : quai 135 m
+7
+8
+9
+Photo 11: quai 135 m
+Axe du quai de 135 mètres axé au 074°
+10
+11
+
+### SOURCE: amers (NXPowerLite).ppt
+Point prise du pilote
+V < 10 Nd dans la baie de Marmaris
+Approches du port de Marmaris
+1
+2
+3
+4
+5
+6
+7
+Atterrissage au radar
+1
+2
+3
+4
+5
+6
+coffre absent
+(nov. 2009)
+7
+8
+9
+Minaret  - 7
+8
+9
+
+### SOURCE: moyens (NXPowerLite).ppt
+coffre absent
+(nov. 2009)
+Pilotine/remorqueur
+Remorqueur
+Vedettes escorte
+7
+8
+9
+12
+Vedettes escorte (coast guard)
+Pilotine/remorqueur
+Remorqueur

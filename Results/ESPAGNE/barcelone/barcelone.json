@@ -1,0 +1,293 @@
+{
+  "port": {
+    "nom": "barcelone",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 41.3851,
+    "lon": 2.1734
+  },
+  "quais": [
+    {
+      "nom": "Quai WTC",
+      "axe": "031°",
+      "type": "plein",
+      "longueur": "160",
+      "hauteur": "2",
+      "bollards": "9 bollards espacés de 20m",
+      "defenses": "Défenses cylindriques d'1m de diamètre sur des blocs béton débordants de 1,50m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai WTC Norte",
+      "axe": "301°",
+      "type": "plein",
+      "longueur": "490",
+      "hauteur": "2",
+      "bollards": "Bollards de bonnes dimensions et en excellent état",
+      "defenses": "Grosses défenses cylindriques (Long 1,70 mètre, Diam 1,50 mètre) tous les 20 mètres",
+      "coupee": "Passerelle rétractable surplombe le quai en son milieu"
+    },
+    {
+      "nom": "Quai Barcelona Est",
+      "axe": "031°",
+      "type": "plein",
+      "longueur": "160",
+      "hauteur": "2",
+      "bollards": "9 bollards espacés de 20m",
+      "defenses": "Défenses cylindriques d'1m de diamètre",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Muelle Principe de Espana",
+      "axe": "006°/186°",
+      "type": "plein",
+      "longueur": "1000",
+      "hauteur": "",
+      "bollards": "Espacés de 25 mètres",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Adosado Prolongacion",
+      "axe": "009°",
+      "type": "plein",
+      "longueur": "470",
+      "hauteur": "",
+      "bollards": "Bollards et grosses défenses cylindriques tous les 20m",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/acces-maritime-jetee-barcelone.jpeg",
+    "photos/acces-reseau-souterrain-quai-barcelone.jpeg",
+    "photos/amarre-quai-numero-10-barcelone.jpeg",
+    "photos/antennes-radio-port-barcelone-structure.jpeg",
+    "photos/avarie-navire-languedoc-decembre-2017.jpeg",
+    "photos/bateau-bois-amarre-port-barcelone.jpeg",
+    "photos/bateau-militaire-quai-barcelone-port.jpeg",
+    "photos/bateau-militaire-quai-port-barcelone.jpeg",
+    "photos/bateau-pilote-port-barcelone-navigation.jpeg",
+    "photos/bateau-sauvetage-cote-port-barcelone.jpeg",
+    "photos/bateaux-militaires-quai-acheron-juillet-2021.jpeg",
+    "photos/bateaux-port-barcelone-fond-montagneux.jpeg",
+    "photos/bateaux-pratiques-rade-barcelona.jpeg",
+    "photos/batiment-historique-colline-barcelone-lointain.jpeg",
+    "photos/batiment-moderne-amres-quai-barcelone.jpeg",
+    "photos/batiment-moderne-port-barcelone-eau.jpeg",
+    "photos/batiment-moderne-quai-port-barcelone-2.jpeg",
+    "photos/batiment-moderne-quai-port-barcelone.jpeg",
+    "photos/batiment-officiel-colline-barcelone-urbain.jpeg",
+    "photos/batiment-portuaire-world-trade-barcelona-vue-mer.jpeg",
+    "photos/batiment-w-port-barcelone-eau.jpeg",
+    "photos/batiments-jetee-port-barcelone-mer.jpeg",
+    "photos/bouee-et-quai-port-barcelone.jpeg",
+    "photos/bouee-isolee-entree-port-barcelone.jpeg",
+    "photos/bouee-pneumatique-quai-barcelone-port.jpeg",
+    "photos/bouee-signalisation-mer-barcelone.jpeg",
+    "photos/cabines-telepherique-tour-port-barcelone.jpeg",
+    "photos/camion-citerne-accidente-port-barcelone.jpeg",
+    "photos/camion-universel-meteges-port-barcelone.jpeg",
+    "photos/carte-maritime-ports-mediterranee-barcelone.jpeg",
+    "photos/citernes-nettoyage-port-barcelone.jpeg",
+    "photos/defenses-cylindriques-quai-barcelone-est.jpeg",
+    "photos/entree-nord-port-barcelone.jpeg",
+    "photos/entretien-mecanique-pompe-marine-barcelone.jpeg",
+    "photos/entretien-robinet-dock-barcelone.jpeg",
+    "photos/entretien-tuyauterie-bateau-port-barcelone.jpeg",
+    "photos/entretien-tuyauterie-quai-barcelone.jpeg",
+    "photos/equipement-tuyaux-zone-technique-port.jpeg",
+    "photos/groupe-electrogene-morillo-port-barcelone.jpeg",
+    "photos/groupe-electrogene-quai-barcelone-port.jpeg",
+    "photos/grue-installation-mat-port-barcelone.jpeg",
+    "photos/grue-navire-port-barcelone.jpeg",
+    "photos/infrastructure-reservoirs-navire-port-barcelone.jpeg",
+    "photos/inspection-quai-infrastructures-port-barcelona.jpeg",
+    "photos/inspection-rib-quai-barcelone.jpeg",
+    "photos/mecanisme-treuil-bateau-port-barcelone.jpeg",
+    "photos/monument-colomb-port-barcelone-vue.jpeg",
+    "photos/mur-quai-numero-huit-barcelona.jpeg",
+    "photos/navire-militaire-amarrage-port-barcelone.jpeg",
+    "photos/navire-militaire-quai-barcelone-equipement.jpeg",
+    "photos/navire-militaire-quai-port-barcelone.jpeg",
+    "photos/patrouille-gardacosta-barcelone-port.jpeg",
+    "photos/patrouille-guardia-civil-port-barcelone.jpeg",
+    "photos/petrolier-barnoil-quai-barcelone.jpeg",
+    "photos/pile-quai-numero-neuf-port-barcelone.jpeg",
+    "photos/plan-amarrage-barcelone-balisage-sud.jpeg",
+    "photos/plan-amarrage-com-barcelone.jpeg",
+    "photos/plan-amarrage-port-barcelone-itineraire.jpeg",
+    "photos/plan-port-barcelona-amers-entrees-maritimes.jpeg",
+    "photos/plan-terminaux-bus-port-barcelone.png",
+    "photos/plongeurs-quai-port-barcelone.jpeg",
+    "photos/pont-levant-port-barcelone-bateaux.jpeg",
+    "photos/pont-mobile-port-barcelone.jpeg",
+    "photos/quai-deteriore-barcelone-accessoires-maritimes.jpeg",
+    "photos/quai-endommage-maintenance-port-barcelone.jpeg",
+    "photos/quai-port-barcelone-bouees-marina-magnum.jpeg",
+    "photos/quai-ravitaillage-bateau-barcelone.jpeg",
+    "photos/remorqueur-montoriol-barcelone-equipement.jpeg",
+    "photos/remorqueur-port-barcelone-jour.jpeg",
+    "photos/remorqueur-port-barcelone-journee-2.jpeg",
+    "photos/remorqueur-port-barcelone-journee.jpeg",
+    "photos/remorqueur-port-barcelone-mer-2.jpeg",
+    "photos/remorqueur-port-barcelone-mer.jpeg",
+    "photos/remorqueur-port-barcelone-ville-2.jpeg",
+    "photos/remorqueur-port-barcelone-ville.jpeg",
+    "photos/remorqueurs-accompagnement-petrolier-barcelone.jpeg",
+    "photos/remorqueurs-port-barcelone-vue-rapprochee.jpeg",
+    "photos/robinet-incendie-quai-port-barcelone.jpeg",
+    "photos/rope-coques-amarrage-barcelone.jpeg",
+    "photos/sauvetage-maritime-languedoc-2017.jpeg",
+    "photos/sortie-secouriste-quai-barcelone-b3.jpeg",
+    "photos/structure-flottante-port-barcelone.jpeg",
+    "photos/telepherique-conteneurs-port-barcelone.jpeg",
+    "photos/tour-controle-port-barcelone-mat.jpeg",
+    "photos/tour-telecommunications-barcelone-colline.jpeg",
+    "photos/tour-telepherique-port-barcelone-batiment.jpeg",
+    "photos/tuyaux-pompiers-quai-port-barcelone.jpeg",
+    "photos/usine-et-grues-port-barcelone.jpeg",
+    "photos/voiture-police-devant-batiment-port.jpeg",
+    "photos/voitures-et-jetee-port-barcelone.jpeg",
+    "photos/vue-port-barcelone-cranes-mer.jpeg",
+    "photos/vue-port-barcelone-helipad-marina.jpeg",
+    "photos/vue-port-barcelone-statue-maritime.jpeg",
+    "photos/vues-maritimes-port-barcelone-paysages-urbains.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "41.3851, 2.1734",
+    "port_apercu": "Barcelone est située sur la côte méditerranéenne, à 70 km à l'est de Tarragone et à 140 km au nord de Majorque. La ville est délimitée par le delta du Llobregat et la colline de Montjuich. Elle est constituée de trois ensembles distincts : la vieille ville (quartier gothique), la ville récente (Ensanche) et d'anciennes localités rattachées. Barcelone est un port artificiel en constante évolution, bien abrité des vents de terre mais ouvert aux vents de secteur Est.",
+    "att_carac": "Les amers principaux incluent le pylône TV sur le mont Tibidabo, le château de Montjuich et les trois cheminées à l'embouchure du Rio Besos. La bouée Sierra (Racon) est visible à environ 10 nautiques. Un dispositif de séparation de trafic obligatoire permet l'accès au port.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF 16",
+        "156.8 MHz",
+        "Contact initial"
+      ],
+      [
+        "VHF 10",
+        "156.5 MHz",
+        "Confirmation HPA"
+      ],
+      [
+        "VHF 14",
+        "156.7 MHz",
+        "Contact avec la station de pilotage"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 14",
+    "ep_pilotage_obs": "Le pilotage est obligatoire. Les pilotes sont compétents et parlent anglais et parfois français. La vitesse dans le port est limitée à 6 nœuds.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "7",
+    "ep_remor_obs": "Les remorqueurs sont généralement utilisés en flèche avant et arrière pour les gros bâtiments. Pour les bâtiments de moindre tonnage, un remorqueur est fourni et suit dans les eaux.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Marine Gasoil, Mazout Intermédiaire Six",
+    "rav_comb_obs": "Les demandes de combustible s'effectuent par l'intermédiaire de l'attaché au consulat général. Les bulletins d'analyse des produits doivent être demandés lors de la commande.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable mais fortement chlorée",
+    "rav_eau_obs": "Tous les quais sont équipés de nombreuses bouches avec compteur. Le raccordement se fait avec un raccord OTAN.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Le quai Barcelona Norte et le quai Muelle Principe de España ne sont pas équipés pour une alimentation des bâtiments par la terre.",
+    "med_ssp": "En cas d'urgence, composer le 112 pour joindre une permanence d’urgences (ambulance, SAMU, police, pompiers). Urgences dans le port de Barcelone : 900 100 852.",
+    "med_hopitaux": "Hospital del Mar - Passeign Maritim de la Barceloneta, 25. Tel: 00 34 932 48 30 00; Hospital Creu Roja de Barcelona - Dos de Maig, 301. Tel: 00 34 93 433.15.51; Clinica Corochan - Carrer de Buïgas, 19, Barcelona. Tel: 00 34 93 254 58 00",
+    "telephones": [
+      [
+        "Capitaine du port",
+        "318 8750",
+        ""
+      ],
+      [
+        "Port Pilot",
+        "93 221 9567",
+        ""
+      ],
+      [
+        "Port Emergency",
+        "900 100 852",
+        ""
+      ],
+      [
+        "Commissariat du port",
+        "93 224 06 08",
+        ""
+      ],
+      [
+        "Urgences police du port",
+        "900 10 08 52",
+        ""
+      ],
+      [
+        "Amirauté espagnole",
+        "93 318 02 28",
+        ""
+      ],
+      [
+        "Corporacion de Practicos del Puerto de Barcelone",
+        "93 221 95 67",
+        ""
+      ],
+      [
+        "Consulat général de France",
+        "93.270.30.00",
+        ""
+      ],
+      [
+        "Ambassade de France à Madrid",
+        "91 423 89 00",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine du port, Portal de la PAU, 6, Port de Barcelone. Port Pilot : 93 221 9567. Port Emergency : 900 100 852.",
+    "cp_circulation": "L'accès aux quais aux abords du World Trade Center est libre même pour les véhicules. La nuit, l'accès au Muelle Norte est fermé par un portail automatique équipé d'un interphone.",
+    "cp_locales": "Aucune limitation imposée par les autorités espagnoles. Dernière rentrée fixée à 07h30 tous les jours sauf le dernier jour où elle est fixée à 01h00. Découchés autorisés.",
+    "cp_incendie": "En cas d'incendie, téléphoner aux pompiers de la ville : 080 ou 112 ou 253.53.53. Des cabines rouges et blanches sont disséminées dans le port et permettent des interventions immédiates.",
+    "cp_douane": "Commissariat du port : 93 224 06 08 ou 900 100 852 en cas d’urgence. Quai San Beltran : 93 443 07 05. Police locale : 092. Police Nationale : 091.",
+    "cp_autorisations": "Les plongées sous coques sont autorisées à condition d'en faire la demande aux autorités du port. Un plongeur de la Guardia Civil accompagne les plongeurs. Les mouvements d'embarcations sont autorisés le jour et doivent être demandés dans la lettre d'escale.",
+    "cultes_lieux": "Cathédrale de Barcelone : messes en catalan et en castillan. Laudes et vêpres selon les horaires spécifiques.",
+    "cultes_cimetiere": "Cimetière principal à côté de Montjuich."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[3].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.5)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "quais[3].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai Muelle Principe de Espana: 1000)"
+      }
+    ]
+  }
+}

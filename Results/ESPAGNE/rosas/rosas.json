@@ -1,0 +1,226 @@
+{
+  "port": {
+    "nom": "rosas",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 42.25,
+    "lon": 3.1833
+  },
+  "quais": [
+    {
+      "nom": "Quai Poniente",
+      "axe": "350°",
+      "type": "plein",
+      "longueur": "450",
+      "hauteur": "7",
+      "bollards": "Gros bollards tous les 40 mètres et petits bollards intermédiaires.",
+      "defenses": "Aucune défense.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Pescadores",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacement irrégulier et petit.",
+      "defenses": "Aucune défense.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BELIER",
+      "Juin 2015"
+    ],
+    [
+      "BISON",
+      "Janvier 2011"
+    ],
+    [
+      "CAPRICORNE",
+      "Mai 2006"
+    ],
+    [
+      "BELIER",
+      "Mai 2005"
+    ],
+    [
+      "GREBE",
+      "Janvier 2004"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-securise-jetee-rosas.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "42.25, 3.1833",
+    "port_apercu": "Rosas est une ville située en Espagne, au carrefour de la chaîne de Rodes, de la mer Méditerranée et de la plaine de l'Emporda. Elle est connue pour son histoire riche et son littoral protégé, faisant d'elle le principal port de pêche de la Costa Brava. La population varie de 15 000 habitants hors saison à 120 000 pendant l'été.",
+    "att_carac": "L'atterrissage sur la baie de Rosas est aisé au radar grâce à une côte bien découpée. Le cap Creux avec son phare offre un bon amer, ainsi que le phare de Cala Nans au nord de la baie et le phare de la Batterie au sud de Rosas.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Le pilote vient de Palamos et sa connaissance du port peut être limitée.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Le canot de sauvetage du port peut éventuellement servir de pousseur.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Ravitaillement par tuyau type jardinage, débit de 100 litres/minute.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V 40 A",
+    "rav_elec_obs": "Aucun groupe électrogène disponible.",
+    "med_ssp": "Ambulance urgence : 15-15-15, Urgence nuit (police municipale) : 22h/6h tel : 15-37-15, Centre sanitaire (centro attentio primare) tel : 25-31-13",
+    "med_hopitaux": "Centre d’accueil des urgences (Centro Attentio Primare) à Rosas, hôpital à Figueiras",
+    "telephones": [
+      [
+        "Pompiers",
+        "085",
+        "Numéro d'urgence"
+      ],
+      [
+        "Mossos d'esquadra",
+        "088",
+        "Numéro d'urgence"
+      ],
+      [
+        "Pompiers locaux",
+        "25 67 72",
+        "Numéro local"
+      ],
+      [
+        "Croix rouge",
+        "67 45 45",
+        "Numéro local"
+      ],
+      [
+        "Police",
+        "092",
+        "Numéro d'urgence"
+      ],
+      [
+        "Guardia civil",
+        "062",
+        "Numéro d'urgence"
+      ],
+      [
+        "Police locale",
+        "15 37 15",
+        "Numéro local"
+      ],
+      [
+        "Guardia civil locale",
+        "25 62 72",
+        "Numéro local"
+      ],
+      [
+        "Taxis",
+        "25-64-48",
+        ""
+      ],
+      [
+        "Office du tourisme",
+        "972 25 73 31",
+        ""
+      ],
+      [
+        "Paroisse de Santa Maria de Rosas",
+        "972 25 63 91",
+        ""
+      ],
+      [
+        "Dr Georges Bes",
+        "972-45-90-78",
+        "Dermatologie médicale"
+      ],
+      [
+        "Dr J.E Lebart",
+        "972-45-90-78",
+        "Auriculothérapie – acupuncture"
+      ],
+      [
+        "Dr J.P Egli",
+        "972-45-33-64",
+        "Chirurgien dentiste"
+      ],
+      [
+        "M. Lacans",
+        "972-45-90-78",
+        "Kinésithérapie, Ostéopathie"
+      ],
+      [
+        "J.P. Libmann",
+        "972-45-90-78",
+        "Kinésithérapie, Ostéopathie"
+      ],
+      [
+        "Hidrojet",
+        "933-25-39-32",
+        "Evacuation par camion citerne"
+      ],
+      [
+        "Fax Hidrojet",
+        "934-24-79-79",
+        "Evacuation par camion citerne"
+      ],
+      [
+        "INDUSTRIAL DANES S.A",
+        "972 25 67 42",
+        "Boulanger"
+      ],
+      [
+        "SPAR CERVERA Maria Cervera",
+        "00-349-72-25-61-38",
+        "Produits frais"
+      ],
+      [
+        "Guardia Civil (plongée)",
+        "972-75-11-36",
+        ""
+      ],
+      [
+        "Guardia Civil (plongée portable)",
+        "639-10-79-54",
+        ""
+      ],
+      [
+        "Email Guardia Civil (plongée)",
+        "gi-cmd-girona-geas@guardiacivil.org",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant la marine à Rosas : Capitaine de Vaisseau de la marine royale espagnole.",
+    "cp_circulation": "Aucune restriction de la part des autorités.",
+    "cp_locales": "",
+    "cp_incendie": "Pompiers : 085, 25 67 72",
+    "cp_douane": "Il n'y a pas de bureau des douanes à Rosas.",
+    "cp_autorisations": "Plongée autonome : Contacter le commandant de la marine à Rosas.",
+    "cultes_lieux": "Messes en Français les dimanches et fêtes à 10h00 en Juillet et Août à la paroisse de Santa Maria de Rosas. Plaça de l’esglesia 17480 ROSAS",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.75,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "cp_locales",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

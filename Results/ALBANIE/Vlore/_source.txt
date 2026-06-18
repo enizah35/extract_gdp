@@ -1,0 +1,855 @@
+### SOURCE: Vlore 2021.doc
+
+Guide particulier du port de Vlorë
+(Albanie)
+
+Edition : 2021                                                 
+
+Derniers bâtiments ayant fait escale dans ce port :
+PLUTON		Juillet 2017
+LOIRE			Mars 2021		
+LYRE                                Septembre 2021
+
+SOMMAIRE
+
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONE UTILE
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+9.1. – Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+Annexe – I –
+Biographies
+I – VLORE – Juillet 2017 - AD-US-Tirana_Vlorë_présentation
+Annexe – II –
+Cartes
+II – VLORE – Juillet 2017 - Plan à jour du port
+II – VLORE – Juillet 2017 - Projet de travaux dans le port
+Annexe – III –
+Fiches de manœuvres et RETEX
+III – XIII – PLUTON – VLORE – Juillet 2017-RETEX MAN-NAVRES-LOG
+
+1 APERÇU GENERAL
+
+
+
+Généralités historiques et géographiques
+
+ALBANIE
+L'Albanie, en forme longue la République d'Albanie (en albanais Shqipëria ou Republika e Shqipërisë, littéralement « pays des aigles ») est une république située en Europe du Sud, dans l’Ouest de la péninsule balkanique. Elle possède une façade maritime à l'ouest, bordée par la mer Adriatique et la mer Ionienne. L'Albanie partage également des frontières communes avec le Monténégro au nord, le Kosovo au nord-est, la Macédoine à l'est, et la Grèce au sud.
+
+Le pays a un régime politique de type démocratie parlementaire, sa capitale est Tirana (421 286 habitants en 20113) et sa langue officielle est l'albanais. L'Albanie fait actuellement partie de l'OTAN et a officiellement déposé, le mardi 28 avril 2009, à Prague, sa candidature pour faire partie de l'Union européenne. Cette candidature est reconnue par le Conseil européen depuis le 27 juin 2014. De nombreux albanophones vivent par ailleurs en dehors de ses frontières : dans les Balkans, l'albanais compte 7 millions de locuteurs ; des minorités albanaises autochtones existant dans les pays voisins4 ; d'autres communautés issues d'une émigration récente existent en Europe occidentale et aux États-Unis.
+
+C'est au cours de l'Antiquité que l'on relève les premiers signes de peuplement de l'Albanie. Les Illyriens furent les premiers occupants du territoire albanais, suivis par les Grecs au VIIe siècle av. J.-C.. Puis au IIe siècle av. J.-C., l'Albanie fut repris des mains des Grecs par les Romains, le pays intégra l'Empire romain et devint une province romaine3. Ancien pays formé au Moyen Âge (XVe siècle) autour du drapeau de Skanderbeg, l'Albanie a connu une occupation ottomane de quatre siècles et a accédé à l'indépendance en 1912. Ses frontières actuelles ont été définitivement fixées en 1919, à la suite du traité de Versailles.
+
+Les Albanais sont autochtones en Albanie, au Kosovo, en Macédoine (régions de l'Ouest), au Monténégro (Ulqin) et dans le sud de la Serbie centrale (Presheve, Bujanovac, Medvegje).
+
+VLORE
+
+Vlorë (ou Vlora) est l'une des villes les plus anciennes de l'Albanie. Elle a été fondée au VIe siècle av. J.-C. en tant que colonie grecque appelée Aulon, une de trois colonies de la côte d'Illyrie, mentionnée pour la première fois par Ptolémée2. D'autres documents géographiques, comme la table de Peutinger et le Synekdèmos d'Hiéroclès, la mentionnent également.
+La ville était un port important de l'Empire romain, quand elle faisait partie de la Nouvelle Épire. 
+Vlorë joua un rôle central dans les conflits entre le royaume normand de la Sicile et l'Empire byzantin pendant les XIe siècle et XIIe siècles. 
+La Serbie conquit Vlorë en 1345. Elle passa ensuite sous la domination ottomane en 1464. Après avoir été une possession vénitienne en 1690, elle fut reprise par les Turcs en 1691, devenant un caza du sandjak de Berat, dans le vilayet de Ioannina. La ville, qui avait un port sur l'Adriatique, avait environ 10 000 habitants. Elle comptait une paroisse catholique rattachée à l'archidiocèse de Durazzo.En 1851, la ville fut gravement endommagée par un violent séisme. C'est à Vlorë qu'Ismail Qemali proclama l'indépendance de l'Albanie le 28 novembre 1912, pendant la première guerre balkanique. La ville fut la première capitale de l'Albanie, mais fut envahie par l'Italie en 1914 et occupée jusqu'en 1920. L'Italie envahit de nouveau Vlorë en 1939, tandis que l'Allemagne nazie occupa la ville jusqu'en 1944. Pendant la Seconde Guerre mondiale, l'île de Sazan dans la baie de Vlorë devint le site d'une base sous-marine allemande et italienne, qui fut bombardée par les Alliés.
+
+Après la guerre, le port fut loué à l'URSS comme base de sous-marins pour la marine soviétique. Il joua un rôle important dans le conflit opposant Enver Hoxha et Nikita Khrouchtchev en 1960-1961, car l'URSS, qui y avait fait des investissements considérables, voulait le conserver malgré la dénonciation par l'Albanie de l'URSS comme « révisionniste » et de son alliance avec la Chine. L'Union soviétique menaça d'occuper militairement Vlorë en avril 1961 et de couper toute aide économique, militaire et technique soviétique à l'Albanie. La menace ne fut pas mise à exécution, en raison du développement simultané de la crise des missiles de Cuba. Enver Hoxha se rendit compte à quel point l'Albanie était vulnérable et, après l'invasion de la Tchécoslovaquie en 1968, il fit construire dans tout le pays des dizaines de milliers de blockhaus en béton, encore présents dans le paysage albanais.
+
+Sous Hoxha, Vlorë était un centre de recrutement important pour le Sigurimi, la police secrète. En 1997, Vlorë, ainsi que d'autres villes de l'Albanie du sud, a été le siège d'émeutes populaires après l'effondrement de plusieurs pyramides frauduleuses d'investissement ; ce qui a mené à la chute de l'administration de Sali Berisha, et a presque précipité le pays dans une guerre civile. 
+Aujourd'hui, Vlorë est une station balnéaire en expansion, ainsi que le deuxième port du pays.
+
+2 ATTERRISSAGE
+
+2.1. Caractéristiques particulières 
+En venant de l’Ouest, un chenal obligatoire est représenté sur les cartes, il permet de passer la zone minée de la baie de Vlorë. Il est constitué de quatre routes contournant l’entrée sud de la baie et menant directement au port de Vlorë.
+Il n’existe pour le moment pas de carte de détail ENC de la zone, l’atterrissage se fait sur carte papier d’une petite échelle.
+Mars 2021- Loire : 
+Carte ENC utilisée : AL400005	- 	Echelle : 1/22000
+Carte papier utilisée : GB 1590 	-	Echelle 1/80000
+
+Peu d’amers sont présents. Surtout au matin, pas de feux, mais le trait de côte permet de bons points radar. 
+Les amers : 
+Sqepi i Gjuhëzës (Cap Linguetta) porte un phare (40° 25,4' N - 19° 17,6' E); le cap est difficile à aperce-voir de loin. À 1,7 M au NE, Sqepi i Gallovecit (Pointe Garlovez), la pointe porte une balise lumineuse (40° 26,3' N -19° 19,2' E) blanche, avec deux bandes verticales noires.
+
+Ishulli i Sazanit (Île de Saseno), l’île est dominée par deux petits massifs coniques séparés par une dépression centrale; vu à distance dans les quadrants NE ou SE, l’ensemble paraît formé de deux petites îles distinctes. L’île est longue de 2,5 M entre Sqepi i Jugor, sa pointe SSE, et Sqepi i Verior, sa pointe NNW. La première porte une balise lumineuse (40° 28,5' N - 19° 17,2' E). 
+
+Côtes S et S : La côte SW de la baie, très escarpée, est accore. À 5,3 M au SE de Sqepi i Gallovecit, une balise lumineuse (40° 22,5' N - 19° 24,3' E), tourelle octogonale blanche, est installée à environ 70 m de hauteur, en surplomb du rivage. 
+Une petite base navale est installée à la bordure de Pasha Limani, anse qui forme l’extrémité SW de Gjiu i Vlorës. 
+
+Côtes NE et E : Entre Sqepi i Treportit et la ville de Vlorë (Valona) à quelque 4 M au SE, la côte est basse et boisée. Maja e Topanës (124 m) est le sommet arrondi d’une éminence cultivée, située immédiatement au Nord de la ville. Sensiblement à 1,5 M au SE de cette dernière, et juste au Nord du village de Kaninë (Kanina), une forteresse en ruine est remarquable (380 m). 
+
+2.2. Veille radio
+L’autorité portuaire, dont l’indicatif est « VLORE PORT CONTROL », veille le canal 16.
+La station de pilotage, dont l'indicatif est "VLORE PILOT", veille les canaux 16 et 11.
+
+Juillet 2017 – Pluton : le patrouilleur de la marine albanaise, venu à la rencontre du BBPD pour l’escorter, a veillé sur VHF 11. 
+
+3 ENTREE AU PORT
+A – ENTREE AU PORT CIVIL
+
+Le port de commerce n’est pas protégé par des digues. Cependant la configuration de la baie laisse à penser qu’il n’en a pas besoin.  L’accès aux deux quais est direct 
+Composé actuellement de deux quais, ce port est en travaux pour augmenter la capacité d’accueil.
+
+	Port de commerce en cours de rénovation
+
+Plan du port de commerce à jour (2017)
+
+
+Plan du port de commerce en projet
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Le pilotage est obligatoire et assuré en permanence. La confirmation de l’HPA se fait une heure avant la prise de pilote, en appelant "VLORE PORT CONTROL" sur VHF chenal 16. La station fait dégager sur VHF chenal 11. 
+Le pilote embarque à 0.25 nq avant les quais.
+
+Juillet 2017 – Pluton :
+Sur demande du bord, le pilote a embarqué avec des plans du port où les sondes étaient renseignées (Cf § 3). Les manœuvres d'accostage et d'appareillage se sont bien déroulées sans qu’il n’y ait eu besoin de demander l’aide des moyens.
+
+Mars 2021 – Loire :
+Le pilote a embarqué seul 1 000 yards avant le quai. Il s’est montré très courtois et n’a pas interféré dans la manœuvre. Il a également confirmé les profondeurs  le long du quai.
+Lors de l’appareillage, le pilote est resté sur le quai et n’a donc pas embarqué.
+
+LYRE septembre 2021 : Le pilote embarque 1 000 yards avant le quai (mars et sept 2021). Courtois, leur interférence dans la manœuvre est variable (aucune en mars 2021 et très directif en sept 2021). Il confirme les profondeurs le long du quai.
+Lors des appareillages, le pilote propose de rester sur le quai sans embarquer (mars et sept 2021) 
+
+3.3. Remorquage
+
+
+
+Un remorqueur, un pousseur et une pilotine sont disponibles.
+
+3.4. Conditions d'accostage
+Le quai Sud du port de commerce comporte 2 gros décrochés (3 m d’envergure, vers l’extérieur du quai). Ajouté au fait qu’il est en très mauvais état, la manœuvre peut s’avérer critique par vent collant.
+
+	
+
+Quai Sud du port de commerce
+ 
+Quai Nord-Ouest du port de commerce
+
+Juillet 2017 – Pluton :
+Le bâtiment a accosté après le premier décroché,  le plus parallèlement au quai possible. Le décroché se retrouvant sur l’arrière du bâtiment présente un danger. Le dialogue avec la plage AR est primordial.
+
+Mars 2021 – Loire :
+Quai situé aux abords d’une plage dont les fonds remontent rapidement. Après plongée sous coque, les hauteurs d’eau suivantes ont été relevées :
+Bord SUD	: 8.0m
+ Centre		: 7.5m
+Bord NORD	: 7.0m
+Les travaux démontrant un projet de construction de 2 nouveaux quais illustrés par le PLUTON en 2017, ne sont pas encore d’actualité.
+
+
+Quai 1A
+
+
+Septembre 2021-Lyre : 
+Le bâtiment a accosté sur le quai Nord-Ouest du port de commerce. Le quai est en très bon état et est bien défendu. Cependant lors de la manœuvre il faut veiller à ne pas être trop en avant du poste car la profondeur est faible. Un courant collant est présent pouvant atteindre les 0.9 Nœuds
+
+3.5. Amarrage
+Quai Sud du port de commerce : quai avec deux décroché, non plein, mal défendu et en très mauvais état. 
+longueur hors tout: 420 m 
+Première partie en partant de l’extrémité du quai = 90 m
+Deuxième partie en partant de l’extrémité du quai = 120 m
+Reste du quai : 210 m
+hauteur : 2.8 à 3 m 
+profondeur mini : 6 à 4.5 m au niveau de la deuxième partie
+numérotation des bollards : néant
+espacement des bollards de couleur jaune: 20 m 
+emplacement des défenses : irrégulier
+type de défenses : simple pneus de faible épaisseur.
+
+Lyre sept 2021 : Quai Nord-Ouest :
+longueur hors tout: 110 m 
+hauteur : 2.8 à 3 m 
+profondeur mini : 5m au nord à 7m au sud
+numérotation des bollards : néant
+espacement des bollards de couleur gris: 20 m 
+emplacement des défenses : régulières ( tous les 4m) et efficace  
+type de défenses : tampon caoutchouc 
+ 
+Juillet 2017 – Pluton :
+La faible épaisseur des pneus ne laisse pas assez d’espace pour permettre la mise en place les gardes rats des gardes avant et arrière, sans risquer leur détérioration. 
+
+
+
+Mars 2021 – Loire :
+La Loire a accosté au quai « 1A », bâbord à quai face à la ville. Ce quai, en mauvais état, est en béton sur pilotis. Il mesure 90m et possède 4 bollards espacés de 20m, 22m et 24m comme illustré ci-dessous. Seulement défendu par de simples pneus également en mauvais état ; l’utilisation de nos propres défenses a été nécessaire. Attention cependant à la hauteur de celles-ci pour qu’elles ne passent pas sous le quai, l’aide des lamaneurs a été plus qu’appréciable.
+
+
+
+Par régime de Nord, la baie de Vloré ne représente pas un abri face à la houle qui descend de mer Adriatique. Le port subit alors un fort ressac, non cassé par un quai sur pilotis, qui rend le poste à quai inconfortable. L’amarrage doit être long pour pouvoir encaisser les mises sous tension pouvant être brutales et les défenses ne doivent pas être négligées car le quai est très mal défendu.
+
+
+
+Septembre 2021 – Lyre :
+Pas de difficulté pour s’amarrer au quai Nord-Ouest très bien défendu. Toutefois, prenant en compte les RETEX passé, le Lyre avait pris des défenses supplémentaires à Toulon. Les bollards sont espacés de 20m.
+La coupée n’a pas été disposée plage arrière au cause de la hauteur du quai.
+
+
+Le plein en gazole a été effectué par camion assez vétuste. Le camion était équipé d’un pistolet, incompatible avec nos raccords d’embarquement. Mise en place de manches semi-rigides. Qualité du gazole correcte.
+
+3.6. Equipement des postes d'amarrage
+
+Équipement ravitaillement combustible : Non
+Équipement ravitaillement eau douce : Oui Non au quai Nord-Ouest (Lyre sept 2021)
+Equipement en alimentation électrique : Non conforme.
+
+Mars 2021 – Loire :
+Quai sécurisé par un personnel de la police militaire albanaise 24H/24, l’accès au port est ouvert la journée pour travaux et fermé la nuit.
+Escorte :
+A l’arrivée le patrouilleur Coast guard « Oriku » P 132 type « Stan Patrol » nous attendait à la limite des TTW albanaises. Il nous a accompagné jusqu’à l’accostage à Vloré. Cet accompagnement a été l’occasion d’un passex de bas niveau (Evolex + Tracou).
+
+
+A l’appareillage, nous avons été escorté par une embarcation type « Archangel » de la marine albanaise ci-dessous jusqu’à 12 nautiques du port.
+
+
+
+3.7. Escales de SNA
+
+3.7.1. Police plan d’eau
+
+3.7.2. Manœuvres d’ALR
+
+3.7.3. Moyens portuaires
+
+3.7.4. Ras débordoir et quai
+
+3.7.5. Manœuvres réalisées
+
+3.8. Escales de BPC
+
+4 CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Maître de port : - VHF 12-16
+		     - +355(0)33 24659
+		     - +355(0)33 409700
+- email : info@portivlore.com
+- website : www.portivlore.com
+
+4.2. Circulation du personnel
+Entrée du port très bien gardée. La carte de permissionnaire suffit. La police militaire de Vlorë était présente pour la durée de l’escale.
+4.3. Consignes locales
+Néant.
+
+4.4. Incendie
+Pas d’informations sur le sujet.
+
+4.5. Douane – Police
+- POLICE STATION : 129
+- MILTARY POLICE : 00 355 698 150 077
+- Officier coordonnateur : 00 355 698 623 038 
+
+4.6. Autorisations diverses
+Les demandes de plongées sous coque ou de mouvements d’embarcations sont à formuler par l’officier de garde, en informant l’officier de liaison et les autorités portuaires.
+5 RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France à Podgorica :
+98 George Washington blvd-5eme étage- 81000 Podgorica
+Tèl.: +382 20 655 348
+Tèl.: +382 20 655 334
+amba.france@ambafrance.co.me
+Mme Christine Toudic – Ambassadrice Tèl. +385 067 245 632
+
+Juillet 2017 – Pluton : Visite protocolaire au maire de Vlorë (M. Dritan Leli), à Madame le Préfet (Mme Etjona Hoxha) et au commandant du port (M. Admir Malaj).
+Mars 2021 – Loire :
+Accueil par l’attaché de défense, l’assistant de l’attaché de défense, le commandant de la flottille de Vlorë, l’officier de liaison albanais et le shipchandler.
+- Visite protocolaire à bord de la Loire de l’ambassadeur de France en Albanie accompagné du commandant de la flottille de Vlorë et de l’AD ;- Entretien protocolaire du commandant, de Mme l’ambassadeur Elisabeth Barsacq et du maire de Vlorë. Présence de médias locaux ;- Visite de la base navale de Pashaliman.
+
+Mars 2021 – Loire :
+COVID
+- La ville étant soumise à un couvre-feu à 20h, la DRP était fixée à 19h00 et tous les diners pris à bord, ont pu être externalisés.- Le beau temps a permis de favoriser les activités d’extérieur, terrasses notamment.- Les consignes préventives COVID ont été bien respectées par nos hôtes.
+
+Septembre 2021 – Lyre
+-visite protocolaire au maire de Vlorë
+
+b) Militaire
+Attaché de défense : Col. Duda, Tèl. :+385 98 45 62 64
+AAD : Adjudant Marc Kopp, Tèl. : + 385 98 238 119
+
+Juillet 2017 – Pluton : 
+Visite de la base navale de Pashaliman, rencontre avec le Commandant de la BN (CV Kreshpani) ;
+Invitation au restaurant en présence d’autorités militaires albanaises, invitation par le chef d’Etat-Major de la marine albanaise (Major General Ylber Dogjani) ;
+Visite de l’île de Sazan, ancienne base militaire stratégique, aux portes de l’Adriatique, ré-ouverte au public depuis 2015.
+c) Personnalités françaises diverses
+Mme l’ambassadeur de France en Albanie (Mme Christina Vasak).
+M. Julien Roche, installé en Albanie depuis une trentaine d’années, à la tête de plusieurs sociétés dans le pays, et ayant fait fortune sur place.
+5.2. Autorités locales
+Pas d’informations sur le sujet.
+
+5.3. Visites
+Juillet 2017 – Pluton : 
+Visite de l’île de Sazan, ancienne base militaire de l’ancien régime. Le personnel a été transporté par l’armée Albanaise. La visite s’est effectuée avec des autorités locales et françaises.
+
+6 TELEPHONES UTILES
+Urgences 		: 126 
+Police			: 129 
+Police militaire	: 00 355 698 150 077
+7 RAVITAILLEMENT
+
+7.1. Combustibles
+Pas d’informations sur le sujet.
+
+7.2. Eau
+Branchement sur le quai avec relevé du compteur. 
+Juillet 2017 – Pluton : 
+Le bord possède le raccord nécessaire pour le branchement. 
+Sept 2021 – Lyre : le plein en eau a été effectué par camion vétuste. Pas de compteur sur le camion, le plein a duré environ 3 heures.
+
+7.3. Electricité
+Alimentation électrique : limitée à 100 ampères, au lieu des 125 requis. 	
+
+7.3. Eaux noires
+Eaux noires : évacuation par un petit bâtiment dédié.
+
+
+
+7.3. Vivres
+Pas de ravitaillement hormis le pain. Nom du ship : Karkbashi.
+
+8 INFRASTRUCTURES MEDICALES
+Urgences : 126 
+
+9 DISTRACTIONS
+
+9.1 Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtel, restaurants
+Pas d’informations sur le sujet.
+
+9.2 Cérémonies et fêtes locales
+Pas d’informations sur le sujet.
+
+10 CULTES – CIMETIERES
+Pas d’informations sur le sujet.
+
+### SOURCE: 1. VLORE - AD-US-presentation (juillet 2017).pdf
+NAVAL FORCES - NAVAL FLOTILLA
+VLORA BRIEF
+VLORË IS THE SECOND LARGEST PORT CITY OF ALBANIA, AFTER DURRËS.
+Lieutenant. Ilirjan KRISTO
+TRAINING SPECIALIST
+1
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+AGENDA
+ GEOGRAPHY
+ HISTORY
+ CLIMATE
+ ECONOMY
+ WHAT TO SEE
+ SAFE AREA
+ CURRENCY
+ QUESTIONS
+2
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+GEOGRAPHY
+ The city is located in Southern Albania
+and is the municipal seat of Vlorë County.
+ Vlorë is situated on the Bay of Vlorë, an
+inlet on the Adriatic Sea, almost
+surrounded by mountains. The port of
+Vlorë is closer in proximity than any
+other to the port of Bari, Italy, and is just
+70 nautical miles (130 km) from Salento's
+coasts. The island of Sazan is nearby,
+strategically located at the entrance to the
+.
+Bay of Vlorë.
+VLORE
+ The town is surrounded by gardens and
+olive groves. One of the most panoramic
+routes of the Albanian Riviera starts to
+the south of town stretching up to
+Sarande in extreme southern Albania.
+3
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+GEOGRAPHY
+Surface area: 315,878 km2
+Max depth: 54 m
+North area: Shallow / South area: deep
+South area: deep
+.
+4
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+VIEWS FROM VLORA
+.
+5
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+HISTORY
+ Vlorë is one of the oldest cities of Albania. It was founded
+in the 6th century BC and named Aulōn.
+ Ismail Qemali declared Albania's independence in Vlorë
+on November 28, 1912, during the First Balkan War. The city
+became Albania's first capital following its independence, but
+was invaded by Italy in 1914, during World War I.
+ The city remained occupied by Italian forces until 1920, in
+which an Albanian rebellion forced the Italians out of
+Albania. Italy again invaded Vlorë in 1939. The city was
+under Italian occupation until Italy surrendered to the allies
+in 1943, following which Nazi Germany occupied the city
+until 1944. The city was liberated in 1944 by communist
+forces under Enver Hoxha.
+ During World War II, the island of Sazan in Bay of Vlorë
+became the site of a German and Italian submarine base and
+naval installations.
+6
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+CLIMATE DATA
+Vlorë has a Mediterranean climate (Köppen Csa) with cool wet winters and hot,
+dry summers with temperatures exceeding 30 °C (86 °F) in July and August
+.
+7
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+ECONOMY
+ Vlorë remains a major seaport and commercial centre,
+with a significant fishing and industrial sector. The
+surrounding region produces petroleum, natural gas,
+bitumen and salt. The city is also the location of
+important installations of the Albanian Navy.
+ Vlorë has grown in importance as an agricultural center
+with very large-scale planting of olive and fruit trees,
+and as a center of the food processing, oil and bitumen
+export industries.
+ The surrounding district is mainly agricultural and
+pastoral, producing oats, maize, cotton, olive oil, cattle,
+sheep, skins, hides and butter. These commodities are
+exported.
+ Tourism has become a major industry in recent years,
+with many hotels, recreational centers, and vast
+beaches. It is a pleasant place to relax, to have a coffee
+and admire the beautiful view over the Bay of Vlorë.
+8
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+WHAT TO SEE
+Main street
+Flag Square (Sheshi i Flamurit) - Independence
+Monument - a massive socialist-realist monument
+celebrating the independence of Albania from the
+Ottoman empire in 1912
+Ethnographic Museum (open 08.00–12.00 and 16.00–
+18.00 )
+Historic Museum (open 8.00–12.00 and 16.00– 18.00)
+The Mosque of Muradie
+Port area
+The Museum of Independence (open 8.00–12.00 and
+16.00–18.00)
+Surrounding area
+The Castle of Kanina, in Kanina village
+Monastery of Saint Mary, in Zvernec Village
+9
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+PLACES WHERE YOU CAN GO
+ISMAIL QEMALI
+ALONG THE COAST COLLEGE
+SECONDARY STREET
+STADIUM
+THE MAIN SREET
+.
+10
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+PLACES WHERE YOU CAN GO
+FLAG SQUARE
+MOSQUE OF
+MURADIE
+KOLONAT
+PICERI INDEPENDENC
+E MUSEUM
+ISA BOLETINI SQUARE
+.
+BARS
+VLORA HARBOR
+SEASIDE
+11
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+STAY SAFE !
+Be wary of the open roads, as many are very limited in size with dangerous
+curves. Take into account that Albania's driver culture is relatively new.
+There are rare turn signals, and a lot of honking to be taken either as warnings
+or as a sign to move faster.
+When you want to buy items, ask for price. Not haggle with the seller.
+The main Police Station in Vlore; Policia Vlore is located at the very entrance of
+the city center.
+EMERGENCY NUMBERS: Emergency Service 126
+State Police 129
+Coordinating Officer 00355698623038
+Military Police 00355698150077
+.
+12
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+CURRENCY
+ The lek (Albanian: Leku Shqiptar; plural lekë) (sign: L; code: ALL) is
+the official currency of Albania. It is subdivided into 100 qindarka
+(singular qindarkë), although qindarka are no longer issued.
+.
+13
+NAVAL FLOTILLA UNCLASSIFIED
+NAVAL FORCES - NAVAL FLOTILLA
+TH A N K Y O U !
+Q UE S T I O N S ?
+14
+NAVAL FLOTILLA UNCLASSIFIED
+
+### SOURCE: 3. PLUTON – VLORE – RETEX MAN-NAVRES-LOG (juillet 2017).pptx
+RETEX NAVRES, ACCOSTAGE ET LOG -  VLORË
+NAVRES-ACCOSTAGE VLORË du 05 /07/2017 - EMT A MANOEUVRE CRENEAU HORAIRE : a/c  0800B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2 MP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 07 m PDG		: 27 m SNR		: Optique VISUALISATION	: Carte papier VITESSE CHENALAGE : AV 25 DISTANCE ARRET	: Longueur du bateau SITUATION D'ETANCHEITE	: 1 sous PP RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 5m au niveau du quai FOND                                          : VASE 40m GENERALITES VENT : E 10 Nds HOULE	: NEANT NEBU : 2 VISI	: BV SITUATION	: jour MAREE : négligeable ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « VLORE port control» VHF 11/16 « VLORE pilot » Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage Coupée: pont teugue SENIN :	pas de détection de danger DMP: 5 0 Yd MATERIEL Passage dans un chenal déminé INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN Extraction papier des relevés de sondes dans le port DOCUMENTATIONS
+061° 2,3 Nq 1,3 Nq 5,9 Nq 1,6 Nq 090° 134° 081° Les ENC sont très peu détaillées
+POSITION SUR LE QUAI
+95  m
+LES MOYENS
+LA MANOEUVRE Présence d’un décroché sur une distance de 90 m en partant du bout du quai
+PLAN DU PORT A JOUR Les lignes de sondes au  niveau du quai Sud correspondent
+SHIP HEAD LINE STERN LINE BREAST LINE BREAST LINE SPRING LINE AMARRAGE TD A QUAI Longueur: 120 m, sur la partie de quai prévue pour l’accostage Orientation du quai: 026°, 206° Profondeur mini du quai : 4,5 à 6 m, après le premier décroché Bollards tous les 20 m D éfenses en pneus réparties irrégulièrement Hauteur entre 2,8 et 3 m ORDRE DE PASSAGE DES AUSSIERES : - GARDE AV / TRAVERSIER AR ASAP TRAVERSIER AV ASAP / GARDE AR POINTE AV / POINTE AR RETEX: étant donné la faible épaisseur des pneus, le  franc-bord est trop proche du quai pour disposer des gardes rats sans les détériorer.
+ELECTRICITE Alimentation électrique : limitée à 100 ampères, au lieu des 125 requis.
+Eaux noires : évacuation par un petit bâtiment dédié Eaux douce : raccord
+Le quai est très bien sécurisé, dans l’enceinte du port commercial, bien gardé
+NAVRES-APPAREILAGE VLORË du 05 /07/2017 - EMT A MANOEUVRE CRENEAU HORAIRE : 0900B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2 MP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 10m PDG		: 30m SNR		: Optique VISUALISATION	: carte papier VITESSE CHENALAGE : AV 25 DISTANCE ARRET	: Longueur du bateau SITUATION D'ETANCHEITE	: 1 sous PP RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 5m au niveau du quai FOND                                          : VASE 40m GENERALITES VENT : NUL HOULE	: NEANT NEBU	: 0 VISI	: BV SITUATION	: jour MAREE : négligeable ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : TENUE DU PERSONNEL	   : TPB (casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « VLORE port control» VHF 11/16 « VLORE pilot » Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage SENIN :	pas de detection de danger DMP: 5 0 Yd MATERIEL Passage dans un chenal déminé INFONAUT A/O « PILOT » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS
+242° 2,3 Nq PDS = 8 m 500m 1,3 Nq 5,9 Nq 1,6 Nq 270° 312° 261°
+95  m Appareillage en marche AR Avant sur la garde Séquence des aussières POINTES GARDE AR / TRAV AV TRAV AR / GARDE AV
+PROJET DU PORT EN TRAVAUX N’existe pas encore
+PHOTOS DIVERSES NAVRES D’ENTREE PORT AU NORD
+ESCORTE ARRIVEE DEVANT PORT DE COMMERCE ARRIVEE DE LA PILOTINE
+QUAI SUD NAVRES DE SORTIE
+
+### SOURCE: Vlore 2017.doc
+
+Guide particulier du port de Vlorë
+(Albanie)
+
+Edition : 2017                                                 
+
+Derniers bâtiments ayant fait escale dans ce port :
+PLUTON				Juillet 2017
+
+SOMMAIRE
+
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONE UTILE
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+9.1. – Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+Annexe – I –
+Biographies
+I – VLORE – Juillet 2017 - AD-US-Tirana_Vlorë_présentation
+Annexe – II –
+Cartes
+II – VLORE – Juillet 2017 - Plan à jour du port
+II – VLORE – Juillet 2017 - Projet de travaux dans le port
+Annexe – III –
+Fiches de manœuvres et RETEX
+III – XIII – PLUTON – VLORE – Juillet 2017-RETEX MAN-NAVRES-LOG
+
+1 APERÇU GENERAL
+
+
+
+Généralités historiques et géographiques
+
+ALBANIE
+L'Albanie, en forme longue la République d'Albanie (en albanais Shqipëria ou Republika e Shqipërisë, littéralement « pays des aigles ») est une république située en Europe du Sud, dans l’Ouest de la péninsule balkanique. Elle possède une façade maritime à l'ouest, bordée par la mer Adriatique et la mer Ionienne. L'Albanie partage également des frontières communes avec le Monténégro au nord, le Kosovo au nord-est, la Macédoine à l'est, et la Grèce au sud.
+
+Le pays a un régime politique de type démocratie parlementaire, sa capitale est Tirana (421 286 habitants en 20113) et sa langue officielle est l'albanais. L'Albanie fait actuellement partie de l'OTAN et a officiellement déposé, le mardi 28 avril 2009, à Prague, sa candidature pour faire partie de l'Union européenne. Cette candidature est reconnue par le Conseil européen depuis le 27 juin 2014. De nombreux albanophones vivent par ailleurs en dehors de ses frontières : dans les Balkans, l'albanais compte 7 millions de locuteurs ; des minorités albanaises autochtones existant dans les pays voisins4 ; d'autres communautés issues d'une émigration récente existent en Europe occidentale et aux États-Unis.
+
+C'est au cours de l'Antiquité que l'on relève les premiers signes de peuplement de l'Albanie. Les Illyriens furent les premiers occupants du territoire albanais, suivis par les Grecs au VIIe siècle av. J.-C.. Puis au IIe siècle av. J.-C., l'Albanie fut repris des mains des Grecs par les Romains, le pays intégra l'Empire romain et devint une province romaine3. Ancien pays formé au Moyen Âge (XVe siècle) autour du drapeau de Skanderbeg, l'Albanie a connu une occupation ottomane de quatre siècles et a accédé à l'indépendance en 1912. Ses frontières actuelles ont été définitivement fixées en 1919, à la suite du traité de Versailles.
+
+Les Albanais sont autochtones en Albanie, au Kosovo, en Macédoine (régions de l'Ouest), au Monténégro (Ulqin) et dans le sud de la Serbie centrale (Presheve, Bujanovac, Medvegje).
+
+VLORE
+
+Vlorë (ou Vlora) est l'une des villes les plus anciennes de l'Albanie. Elle a été fondée au VIe siècle av. J.-C. en tant que colonie grecque appelée Aulon, une de trois colonies de la côte d'Illyrie, mentionnée pour la première fois par Ptolémée2. D'autres documents géographiques, comme la table de Peutinger et le Synekdèmos d'Hiéroclès, la mentionnent également.
+La ville était un port important de l'Empire romain, quand elle faisait partie de la Nouvelle Épire. 
+Vlorë joua un rôle central dans les conflits entre le royaume normand de la Sicile et l'Empire byzantin pendant les XIe siècle et XIIe siècles. 
+La Serbie conquit Vlorë en 1345. Elle passa ensuite sous la domination ottomane en 1464. Après avoir été une possession vénitienne en 1690, elle fut reprise par les Turcs en 1691, devenant un caza du sandjak de Berat, dans le vilayet de Ioannina. La ville, qui avait un port sur l'Adriatique, avait environ 10 000 habitants. Elle comptait une paroisse catholique rattachée à l'archidiocèse de Durazzo.En 1851, la ville fut gravement endommagée par un violent séisme. C'est à Vlorë qu'Ismail Qemali proclama l'indépendance de l'Albanie le 28 novembre 1912, pendant la première guerre balkanique. La ville fut la première capitale de l'Albanie, mais fut envahie par l'Italie en 1914 et occupée jusqu'en 1920. L'Italie envahit de nouveau Vlorë en 1939, tandis que l'Allemagne nazie occupa la ville jusqu'en 1944. Pendant la Seconde Guerre mondiale, l'île de Sazan dans la baie de Vlorë devint le site d'une base sous-marine allemande et italienne, qui fut bombardée par les Alliés.
+
+Après la guerre, le port fut loué à l'URSS comme base de sous-marins pour la marine soviétique. Il joua un rôle important dans le conflit opposant Enver Hoxha et Nikita Khrouchtchev en 1960-1961, car l'URSS, qui y avait fait des investissements considérables, voulait le conserver malgré la dénonciation par l'Albanie de l'URSS comme « révisionniste » et de son alliance avec la Chine. L'Union soviétique menaça d'occuper militairement Vlorë en avril 1961 et de couper toute aide économique, militaire et technique soviétique à l'Albanie. La menace ne fut pas mise à exécution, en raison du développement simultané de la crise des missiles de Cuba. Enver Hoxha se rendit compte à quel point l'Albanie était vulnérable et, après l'invasion de la Tchécoslovaquie en 1968, il fit construire dans tout le pays des dizaines de milliers de blockhaus en béton, encore présents dans le paysage albanais.
+
+Sous Hoxha, Vlorë était un centre de recrutement important pour le Sigurimi, la police secrète. En 1997, Vlorë, ainsi que d'autres villes de l'Albanie du sud, a été le siège d'émeutes populaires après l'effondrement de plusieurs pyramides frauduleuses d'investissement ; ce qui a mené à la chute de l'administration de Sali Berisha, et a presque précipité le pays dans une guerre civile. 
+Aujourd'hui, Vlorë est une station balnéaire en expansion, ainsi que le deuxième port du pays.
+
+
+2 ATTERRISSAGE
+
+2.1. Caractéristiques particulières 
+En venant de l’Ouest, un chenal obligatoire est représenté sur les cartes, il permet de passer la zone minée de la baie de Vlorë. Il est constitué de quatre routes contournant l’entrée sud de la baie et menant directement au port de Vlorë.
+Il n’existe pour le moment pas de carte de détail ENC de la zone, l’atterrissage se fait sur carte papier d’une petite échelle.
+Peu d’amers sont présents. Surtout au matin, pas de feux, mais le trait de côte permet de bons points radar. 
+Les amers : 
+Sqepi i Gjuhëzës (Cap Linguetta) porte un phare (40° 25,4' N - 19° 17,6' E); le cap est difficile à aperce-voir de loin. À 1,7 M au NE, Sqepi i Gallovecit (Pointe Garlovez), la pointe porte une balise lumineuse (40° 26,3' N -19° 19,2' E) blanche, avec deux bandes verticales noires.
+
+Ishulli i Sazanit (Île de Saseno), l’île est dominée par deux petits massifs coniques séparés par une dépression centrale; vu à distance dans les quadrants NE ou SE, l’ensemble paraît formé de deux petites îles distinctes. L’île est longue de 2,5 M entre Sqepi i Jugor, sa pointe SSE, et Sqepi i Verior, sa pointe NNW. La première porte une balise lumineuse (40° 28,5' N - 19° 17,2' E). 
+
+Côtes S et S : La côte SW de la baie, très escarpée, est accore. À 5,3 M au SE de Sqepi i Gallovecit, une balise lumineuse (40° 22,5' N - 19° 24,3' E), tourelle octogonale blanche, est installée à environ 70 m de hauteur, en surplomb du rivage. 
+Une petite base navale est installée à la bordure de Pasha Limani, anse qui forme l’extrémité SW de Gjiu i Vlorës. 
+
+Côtes NE et E : Entre Sqepi i Treportit et la ville de Vlorë (Valona) à quelque 4 M au SE, la côte est basse et boisée. Maja e Topanës (124 m) est le sommet arrondi d’une éminence cultivée, située immédiatement au Nord de la ville. Sensiblement à 1,5 M au SE de cette dernière, et juste au Nord du village de Kaninë (Kanina), une forteresse en ruine est remarquable (380 m). 
+
+2.2. Veille radio
+L’autorité portuaire, dont l’indicatif est « VLORE PORT CONTROL », veille le canal 16.
+La station de pilotage, dont l'indicatif est "VLORE PILOT", veille les canaux 16 et 11.
+
+Juillet 2017 – Pluton : le patrouilleur de la marine albanaise, venu à la rencontre du BBPD pour l’escorter, a veillé sur VHF 11. 
+
+3 ENTREE AU PORT
+Le port de commerce n’est pas protégé par des digues. Cependant la configuration de la baie laisse à penser qu’il n’en a pas besoin.  L’accès aux deux quais est direct 
+Composé actuellement de deux quais, ce port est en travaux pour augmenter la capacité d’accueil.
+
+	Port de commerce en cours de rénovation
+
+Plan du port de commerce à jour (2017)
+
+
+Plan du port de commerce en projet
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Le pilotage est obligatoire et assuré en permanence. La confirmation de l’HPA se fait une heure avant la prise de pilote, en appelant "VLORE PORT CONTROL" sur VHF chenal 16. La station fait dégager sur VHF chenal 11. 
+Le pilote embarque à 0.25 nq avant les quais.
+
+Juillet 2017 – Pluton :
+Sur demande du bord, le pilote a embarqué avec des plans du port où les sondes étaient renseignées (Cf § 3). Les manœuvres d'accostage et d'appareillage se sont bien déroulées sans qu’il n’y ait eu besoin de demander l’aide des moyens.
+
+3.3. Remorquage
+
+
+
+Un remorqueur, un pousseur et une pilotine sont disponibles.
+
+3.4. Conditions d'accostage
+Le quai Sud du port de commerce comporte 2 gros décrochés (3 m d’envergure, vers l’extérieur du quai). Ajouté au fait qu’il est en très mauvais état, la manœuvre peut s’avérer critique par vent collant.
+
+	
+
+Quai Sud du port de commerce
+
+Juillet 2017 – Pluton :
+Le bâtiment a accosté après le premier décroché,  le plus parallèlement au quai possible. Le décroché se retrouvant sur l’arrière du bâtiment présente un danger. Le dialogue avec la plage AR est primordial.
+
+3.5. Amarrage
+Quai Sud du port de commerce : quai avec deux décroché, non plein, mal défendu et en très mauvais état. 
+longueur hors tout: 420 m 
+Première partie en partant de l’extrémité du quai = 90 m
+Deuxième partie en partant de l’extrémité du quai = 120 m
+Reste du quai : 210 m
+hauteur : 2.8 à 3 m 
+profondeur mini : 6 à 4.5 m au niveau de la deuxième partie
+numérotation des bollards : néant
+espacement des bollards de couleur jaune: 20 m 
+emplacement des défenses : irrégulier
+type de défenses : simple pneus de faible épaisseur.
+ 
+Juillet 2017 – Pluton :
+La faible épaisseur des pneus ne laisse pas assez d’espace pour permettre la mise en place les gardes rats des gardes avant et arrière, sans risquer leur détérioration. 
+
+
+
+3.6. Equipement des postes d'amarrage
+Équipement ravitaillement combustible : Non
+Équipement ravitaillement eau douce : Oui
+Equipement en alimentation électrique : Non conforme.
+
+3.7. Escales de SNA
+
+3.7.1. Police plan d’eau
+
+3.7.2. Manœuvres d’ALR
+
+3.7.3. Moyens portuaires
+
+3.7.4. Ras débordoir et quai
+
+3.7.5. Manœuvres réalisées
+
+3.8. Escales de BPC
+
+4 CONSIGNES DU PORT
+
+4.1. Autorités du port
+- Maître de port : - VHF 12-16
+		     - +355(0)33 24659
+		     - +355(0)33 409700
+- email : info@portivlore.com
+- website : www.portivlore.com
+
+4.2. Circulation du personnel
+Entrée du port très bien gardée. La carte de permissionnaire suffit. La police militaire de Vlorë était présente pour la durée de l’escale.
+4.3. Consignes locales
+Néant.
+
+4.4. Incendie
+Pas d’informations sur le sujet.
+
+4.5. Douane – Police
+- POLICE STATION : 129
+- MILTARY POLICE : 00 355 698 150 077
+- Officier coordonnateur : 00 355 698 623 038 
+
+4.6. Autorisations diverses
+Les demandes de plongées sous coque ou de mouvements d’embarcations sont à formuler par l’officier de garde, en informant l’officier de liaison et les autorités portuaires.
+5 RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France à Podgorica :
+98 George Washington blvd-5eme étage- 81000 Podgorica
+Tèl.: +382 20 655 348
+Tèl.: +382 20 655 334
+amba.france@ambafrance.co.me
+Mme Christine Toudic – Ambassadrice Tèl. +385 067 245 632
+
+Juillet 2017 – Pluton : Visite protocolaire au maire de Vlorë (M. Dritan Leli), à Madame le Préfet (Mme Etjona Hoxha) et au commandant du port (M. Admir Malaj).
+b) Militaire
+Attaché de défense : Col. Duda, Tèl. :+385 98 45 62 64
+AAD : Adjudant Marc Kopp, Tèl. : + 385 98 238 119
+
+Juillet 2017 – Pluton : 
+Visite de la base navale de Pashaliman, rencontre avec le Commandant de la BN (CV Kreshpani) ;
+Invitation au restaurant en présence d’autorités militaires albanaises, invitation par le chef d’Etat-Major de la marine albanaise (Major General Ylber Dogjani) ;
+Visite de l’île de Sazan, ancienne base militaire stratégique, aux portes de l’Adriatique, ré-ouverte au public depuis 2015.
+c) Personnalités françaises diverses
+Mme l’ambassadeur de France en Albanie (Mme Christina Vasak).
+M. Julien Roche, installé en Albanie depuis une trentaine d’années, à la tête de plusieurs sociétés dans le pays, et ayant fait fortune sur place.
+5.2. Autorités locales
+Pas d’informations sur le sujet.
+
+5.3. Visites
+Juillet 2017 – Pluton : 
+Visite de l’île de Sazan, ancienne base militaire de l’ancien régime. Le personnel a été transporté par l’armée Albanaise. La visite s’est effectuée avec des autorités locales et françaises.
+
+6 TELEPHONES UTILES
+Urgences : 126 
+Police : 129 
+Police militaire : 00 355 698 150 077
+7 RAVITAILLEMENT
+
+7.1. Combustibles
+Pas d’informations sur le sujet.
+
+7.2. Eau
+Branchement sur le quai avec relevé du compteur. 
+Juillet 2017 – Pluton : 
+Le bord possède le raccord nécessaire pour le branchement. 
+7.3. Electricité
+Alimentation électrique : limitée à 100 ampères, au lieu des 125 requis. 	
+
+7.3. Eaux noires
+Eaux noires : évacuation par un petit bâtiment dédié.
+
+
+
+7.3. Vivres
+Pas de ravitaillement hormis le pain. Nom du ship : Karkbashi.
+
+8 INFRASTRUCTURES MEDICALES
+Urgences : 126 
+
+9 DISTRACTIONS
+
+9.1 Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtel, restaurants
+Pas d’informations sur le sujet.
+
+9.2 Cérémonies et fêtes locales
+Pas d’informations sur le sujet.
+
+10 CULTES – CIMETIERES
+Pas d’informations sur le sujet.

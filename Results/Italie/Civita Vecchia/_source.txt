@@ -1,0 +1,1460 @@
+### SOURCE: Civita Vecchia.doc
+
+Guide particulier du port de Civitavecchia
+(Italie)
+
+Edition : 2000
+
+Dernière correction : Septembre 2025
+
+Derniers bâtiments ayant fait escale dans ce port :
+JEAN DE VIENNE :				Novembre 2009
+CASSARD 					Juin 2010
+CHEVALIER PAUL :				Septembre 2010
+ORION :					Novembre 2010
+HALLEBARDE :				Décembre 2010
+JEAN BART :					Janvier 2011
+ARAGO :					Février 2011
+CAPRICORNE :				Mars 2011
+CDT DUCUING :				Août 2011
+DUPLEIX :					Janvier 2012
+JEAN DE VIENNE				Octobre 2012
+MEUSE					Octobre 2012
+LA FAYETTE:				            Février 2013
+FORBIN:					Mars 2013
+DIXMUDE:					Mai 2013
+MISTRAL					Septembre 2013 
+MARNE					Décembr 2013 
+JEAN BART					Décembre 2013
+MISTRAL					Mars 2015
+CDT BOUAN 			   	            Novembre 2016
+FREMM LANGUEDOC			Septembre 2019
+CMT LYRE					Septembre 2025
+
+Sommaire
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Siège  d'un Evêché, centre industriel de 45 000 habitants et important  port de  mer  (d'où  partent les ferries pour la Sardaigne), ce qui en fait le premier port d'Italie pour le trafic passager. La ville très endommagée au cours de  la dernière guerre, a été  presque entièrement  reconstruite - Stendhal y résida, de 183l à sa mort, comme Consul de France.
+Une autoroute relie la ville à Rome (7l km).
+Civita-Vecchia  est le siège de l'Ecole Supérieure de Guerre de  l'Armée  de Terre italienne.
+La ville s'éleva sous le nom de Centumcellae autour du port que fit construire l'Empereur Trajan aux environs de l'an 108 après Jésus-Christ. Grâce à  son  développement rapide, elle concentra bientôt tout le trafic des autres ports et devint le plus important pendant toute la durée de l'Empire Romain.
+Occupée  par  les Byzantins au VIème siècle, puis par les  papes du VIIème siècle, la ville fut saccagée en 826 par les Sarrasins, qui s'emparèrent  du  port. Les habitants qui survécurent se réfugièrent sur les flancs des  monts de  la Tolfa ; le pape Léone IV fit construire pour eux sur ces hauteurs un bourg, Léopoli, que le peuple appela Censelle. En 848, les Sarrasins  enfin  éloignés,  la  population décida de revenir au bord de la mer, et  la ville resurgit,  bien plus petite qu'autrefois, prit le nom de Civitas Vetulae (889). Pendant la période tourmentée du Moyen-Age, la ville fut tour à  tour le fief des Comtes Ranieri, de l'Abbaye La Farfa et de la famille des Vico. En  1341, Civita-Vecchia  fut  incorporée à  l'Etat Pontifical, ce qui contribua largement à la reprise de l'activité du port. Occupée par les Français en 1808, elle fut   réintégrée  à  l'Etat  Pontifical  avec  la Restauration  de  1815.  De 1831 et jusqu'à sa mort,  Henri  Beyle  Stendhal vécut à Civita-Vecchia  en  qualité de Consul  de  France,  et y composa beaucoup  de  ses ouvrages littéraires. En 1870,  Civita-Vecchia accueillit les troupes nationales, et fut annexée au royaume d'Italie. Elle s'agrandit alors considérablement jusqu'à la deuxième guerre mondiale pendant laquelle elle subit de très graves dommages, dont il ne reste à présent aucune trace.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+
+- Instructions nautiques D3 « Italie (cote ouest, Sardegna et Sicilia), îles Maltaises »
+- Livre des feux et signaux de brume Volume LB – Méditerranée occidentale
+- Radiocommunications pour la surveillance du trafic et le pilotage – volume 2 – « Europe occidentale Méditerranée»,
+- Cartes Senin ARCS : cartes non à  jour des constructions récentes
+- Cartes ENC : IT500076, IT400123.: les bouées cardinales et latérales matérialisant les travaux d’extension de la grande jetée apparaissant sur les ENC ont été retirées, l’espar vert provisoire installé à l’extrémité de la jetée n’est pas représenté sur les ENC, la surélévation de la digue n’étant pas terminée (situation similaire aux photos 1 et 2 page 8 – Décembre 2013 – Jean Bart).
+
+Cartes du SHOM :
+- 7192 (transit) (De Promontorio Argentario à Capo Linaro)
+- 7530 (approches) (Abords de Civitavecchia)
+- 7790 (Port de Civitavecchia). L’extension de la grande jetée est terminée, mais sa surélévation n'est pas encore achevée. Les bouées cardinales Sud et Ouest et les bouées latérales vertes matérialisant la zone de travaux apparaissant sur la carte ont été retirées. L’espar vert provisoire installé à l’extrémité de la jetée n’est pas représenté. Les travaux de la jetée Nord sont toujours en cours (situation similaire à la photo 6 page 10 – Décembre 2013 – Jean Bart).
+
+2.2. Caractéristiques particulières
+
+Atterrissage
+Le navigateur venant du large peut atterrir à environ 30 Nq de la côte sur les amers suivants :
+Amers optiques de nuit :
+- Phare Del Capo Rosso sur l'île Giannutri,
+- Phare Del Capo Rosso sur l'île Giglio
+Amers radar :
+- Ile Giglio,
+- Monte Argentero,
+- Pointe Santa Marinella.
+Une fois entré, le meilleur repère pour garder le milieu du chenal d'accès de jour est un cap au 135° sur le milieu du quai G.Marconi et de nuit une intense  lumière jaune située sur une tour de MOLO DEL BICCHIERE.      
+Amers d'approche :
+les amers suivants, facilement repérables, permettent une navigation aisée à l'approche du port (liste non exhaustive) :
+- Cap Linaro (bon amer radar)
+- Cheminée rouge et blanche (veilleuses de signalement rouges la nuit)  près de la vieille tour ocre Valdaliga (bon relèvement pour se présenter en venant du Sud).
+- Phare  de Civita-Vecchia à droite d'une construction moderne portant une coupole blanche (bon amer de nuit, mais difficilement repérable de jour).
+- plateforme du terminal pétrolier situé à 2 Nq au nord-ouest de l’entrée du port (bon amer radar).
+
+Aspect du port
+
+Janvier 2012 – Dupleix
+Les amers sont facilement repérables. La zone de travaux signalée sur les ENC est matérialisée par une marque spéciale (qui est positionnée sur les cartes papier)
+
+
+
+
+
+
+Octobre 2012 – Jean de Vienne
+
+Les amers sont facilement repérables dès l’approche au 036° en relèvement constant sur la cheminée rouge et blanche de la « ciminiera ». L’entrée en Navres s’effectue au début de la route au 063° en relèvement constant sur le feu jaune de l’extrémité de la « Darsena La Mattonara », pour ensuite venir prendre une route au 100° en relèvement constant sur le feu rouge du « Terminal Container ». A l’entrée du port, on trouve 3 bouées de marque spéciale non répertoriées, elles sont positionnées sur l’extraction SENIN suivante : 
+
+
+Décembre 2013 – Jean Bart :
+L’approche est conforme au IN, seul les travaux effectués ou en cours ne sont pas répertoriés encore sur la carte papier ou SENIN. Ci-dessous, une extraction SENIN vérifiée par overlay ainsi qu’une image extraite de Google Earth laissent apparaître de nombreuses différences.
+
+ 
+
+
+
+
+
+
+
+
+
+Septembre 2019 – Languedoc :
+
+
+Une nouvelle darse est en construction « Darsena La Mattonara ». (voir extraction senin ci-dessus)
+De nouveaux quais ont été construits.
+
+
+
+Septembre 2025 CMT LYRE :
+
+Des travaux d’aménagement sont en cours fermant la Darse Traianea ainsi que les bassins Vespucci et Umberto.
+Il reste Un espace de Manœuvre d’environ 50 m entre le Balisage et les bateaux de croisières.
+
+
+
+2.3. Mouillages extérieurs
+
+Mouillage Della Fossa (indiqué sur la carte à 0,3 Nq au NNE de la balise latérale bâbord lumineuse).
+Correct par vent du Sud, mais le vent ne doit pas dépasser le 180° vers l'Ouest.
+Mouillage sous la jetée Colombo
+Bien que non protégé du large, il est beaucoup plus utilisé (trois à  quatre bâtiments marchands ou plus s'y trouvent en permanence).
+
+Septembre 2019 – Languedoc :
+
+
+2.4. Heure en service
+
+L’heure en service est la même qu’en France.
+
+2.5. Veille radio
+
+Le  port  de Civita-Vecchia veille la VHF chenal 16. Dégagement  chenal 14 pour la capitainerie du port et le pilotage. Prendre contact 1h30 avant l’accostage, rappel 3 à 4 Nq avant l’entrée du port. Dialogue en Français sur VHF chenal 14, exceptionnellement en anglais.
+Possibilité de trafic normal avec Toulon après accord des autorités  navales italiennes (autorisation demandée avec la demande d'escale).
+On peut appeler CIVITA-VECCHIA PORT RADIO sur 2182 Khz (fréquence de dégagement indiquée par la station après la prise de contact).
+
+Novembre 2009 – Jean de Vienne :
+Prise de contact 2h avant l’accostage avec le port de Civitavecchia sur VHF 16 avec dégagement sur VHF 14. Indicatif : « Civitavecchia pilote », dialogue exclusivement en anglais.
+
+Décembre 2013 – Jean Bart :
+Prise de contact 1h30 avant l’accostage, indicatif « Civitavecchia Pilot », sur VHF 14, dialogue en anglais. Puis rappel à l’entrée du DST.
+Lors de l’appareillage, contact avec « Civitavecchia Pilot » sur VHF 14 environ 45 min avant l’appareillage pour confirmation de la venue du pilote pour 08h55. Après de nombreux rappels et suite aux nombreux mouvements portuaires, le pilote est arrivé à 10h15. Il aura fallu lourdement insister pour confirmer l’horaire d’embarquement du pilote, le poste de pilotage la repoussant systématiquement d’une quinzaine de minutes.
+
+Septembre 2019 – Languedoc :
+Prise de contact 2h30 avant l’accostage, indicatif « Civitavecchia Port Control » sur VHF 16 dégagement sur   pour confirmer le pilote. Demande de rappel dès l’entrée dans le DST.
+55 min avant accostage Contact  sur VHF 14 « Civitavecchia Pilot », dialogue en anglais, pour confirmation arrivée pilote et remorqueurs. 
+Les ferrys sont prioritaires.
+
+Septembre 2025 CMT LYRE :
+Civitavecchia port control dégage canal VHF 11, le Pilote lui est sur VHF 14. 
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de possibilité de salut à la terre.
+
+3.2. Pilotage
+
+Il  est  obligatoire  pour les navires de plus de 500  tonneaux.  Le port dispose de cinq pilotes. Le pilote embarque à environ 500y à 1 Nq dans l'Ouest de l'entrée du port. Il parle généralement français et dispose d'un E/R VHF en liaison avec les remorqueurs. Il est demandé de prendre contact avec « Civitavecchia Port Control » une heure avant la prise de pilote sur VHF 14 en précisant l’heure de prise de pilote et non l’ETA, puis de confirmer la prise des moyens lors de l’entrée dans le DST.
+Le  pilote indique les réglages de barre et de machines à adopter et  dirige ses remorqueurs avec habilité et professionnalisme. Il contrôle  parfaitement la situation en tenant informé le bord de toutes ses intentions.
+Des bâtiments effectuant les liaisons régulières entre Sardaigne et Italie ont la priorité à l'accostage sur un bâtiment militaire se présentant pour une escale "de routine". Par fort vent de sud-ouest le franchissement des passes par un grand bâtiment devient délicat au moment où l'avant est déventé par la digue. Il convient alors de bien anticiper l'arrêt de la giration à droite en entrant.
+
+
+
+Mars  2015 – Mistral
+Lors des deux manœuvres d'accostage et d'appareillage, le pilote a été discret n'intervenant pas dans la manœuvre et gérant les remorqueurs positionnés en stand-by. La discussion s'est faite en anglais.
+Septembre 2019 – Languedoc :
+Pilote professionnel. A bien compris l’idée de manœuvre et nous a apporté les derniers éléments de vent. Comprend le français mais parle en anglais.
+Demande du port de stopper nos émissions radar dès l’entrée du port.
+
+Septembre 2025 CMT LYRE :
+Le Pilote embarque et débarque par la mer, lors de notre appareillage le pilote et les lamaneurs sont arrivé 10 min avant l’heure d’appareillage, appareillage à l’heure.
+
+3.3. Remorquage
+
+Théoriquement  facultatif, il est dans la pratique  quasiment  indispensable pour  un bâtiment à partir de la taille d’un aviso, compte tenu de l'exiguïté  du port.
+Le port dispose de six remorqueurs (Bonnasola – Fratelli Neri – Traiano Secundo – Gialess – Monello – Eduardo Morace) d'une puissance de 1 300 à 4 200 CV. Ils semblent être en bon état. En avril 2009, seuls trois remorqueurs étaient disponibles.
+Le  pilote manœuvre généralement avec deux remorqueurs en flèche, un à l'avant,  l'autre à  l'arrière.  La  prise  ou  le  largage  des  remorqueurs  s'effectuent  à  l'extérieur du  port,  juste devant les passes. Pour  l'évitage, ils tirent en marche arrière (prévoir des remorques longues). Attention : ils n'ont pas de lance-amarre.
+Les remorqueurs utilisent des remorques d'une longueur de 40 mètres environ.
+
+Novembre 2009 – Jean de Vienne :
+Deux remorqueurs ont été pris à l’accostage comme à l’appareillage : le « Traiano Secondo et le « Eduardo Morace », de 4800CV, pris en flèche à l’accostage, le « Eduardo Morace »  et le « Porto di Roma (6000CV) à l’appareillage. La manœuvre, comportant un évitage, fut efficace.
+
+Octobre 2012 – Jean de Vienne
+Les remorqueurs sont très puissants et manœuvrent très bien. Ils fournissent leurs remorques (dimensionnées pour des bâtiments de fort tonnage). Ils ont l’habitude de travailler en fléchard, remorque courte. 
+Les pilotes sont de bon conseil et parlent très bien anglais. Ils manœuvrent efficacement et de manière coordonnée leurs moyens en prenant en compte les caractéristiques du bâtiment et les demandes du bord.
+
+Décembre 2013 – Jean Bart :
+Le pilote embarqué pour l’accostage a parfaitement compris la manœuvre du bord (présentation en autonome avec moyens pris en fléchards pour la sécurité). De bon conseil, il a bien anticipé le positionnement de ses remorqueurs pour ne pas gêner la manœuvre du bord et les a employés efficacement en phase finale pour faciliter l’accostage.
+Le pilote embarqué pour l’accostage a manœuvré efficacement ses moyens lors la phase de retournement.
+
+
+Mars  2015 – Mistral
+Les deux remorqueurs demandés à l'accostage et à l'appareillage étaient à propulsion ASD de forte puissance (> 50t), équipés d’un treuil et d'une remorque portuaire. Ils n'ont pas été utilisés, mais juste positionnés en stand-by, parés à aider en cas de manque de puissance ou en cas d'avarie.
+
+Septembre 2019 – Languedoc :
+Pour l’accostage, les remorqueurs ont été pris en fléchard avant et arrière après les passes. La manœuvre a été faite remorque molle de bout en bout. 
+La prise des moyens est possible jusque 7-8nds.
+Pour l’appareillage, les remorqueurs ont été pris en fléchard à l’avant chaumard axial et à l’arrière tableau arrière décalé bâbord. L’arrière a raidi sa remorque une fois sans ordre.
+
+3.4. Conditions d'accostage
+
+Le port peut accueillir des navires importants sur des quais faisant jusqu’à 383 mètres de long, dragués à 18 mètres (voir le détail de la caractéristiques des quais sur le plan en annexe II).
+Les manœuvres ne posent aucune difficulté grâce à la compétence des pilotes. L’équipe de quai est efficace et manœuvre rapidement. De nombreux ferries sont souvent amenés à se déplacer pour réorganiser le plan d’amarrage dans le port. 
+Compte tenu de la proximité de la ville de Rome, le port de Civitavecchia est fréquenté par de très nombreux paquebots qui réalisent en général une journée d’escale, les mouvements sont donc nombreux dans le port de Civitavecchia, réalisés par des bâtiments importants et très souvent, ces mouvements se concentrent en début et fin de journée.
+
+Novembre 2009 – Jean de Vienne :
+Le Jean de Vienne a accosté Bd à quai au Poste 13 Nord, à l’extrémité de la Grande Jetée, après une manœuvre d’évitage par la gauche aux machines et remorqueurs dans la première darse au Sud-Est du poste attribué . Durant l’escale, le trafic portuaire était principalement constitué de  paquebots.
+
+Septembre 2010 – Chevalier Paul :
+Le Chevalier Paul était accosté au quai 13 Nord bis, comme le Jean de Vienne, tribord à quai. Les 2 Yokohama demandées étaient écartées correctement mais trop sur l’avant du quai ; le bord a dû les déplacer après l’accostage. Lorsque le quai est libre, la manœuvre ne présente pas de difficulté étant donné la longueur du quai.
+Lors de l’appareillage, les intentions de Chevalier Paul étaient de culer vers la sortie du port et de s’éviter ensuite vers le large. Le pilote a refusé car il ne voulait pas faire sortir la pilotine et les deux remorqueurs en raison de la houle formée à l’extérieur. Il a donc proposé d’avancer dans le port et de s’éviter dans le bassin d’évitage. Cette manœuvre n’a pas présenté de difficulté. Dès la fin de l’évitage les remorqueurs ont été largués et le pilote débarqué avant le franchissement de la digue.
+
+Mars  2015 – Mistral
+Initialement prévu au 13 partie Nord (quai avec défenses tampon), l'accostage s'est fait sur le poste 13 partie Sud, quai non équipé de défenses tampon mais de petites défenses type Kléber en état moyen. Après avis du port, 2 défenses de 2 m de diamètre type Yokohama ont été positionnées pour pouvoir s'accoster et assurer, à la différence des Kléber, l’amortissement nécessaire sur ce quai exposé au vent et à un léger ressac.
+
+
+
+Novembre 2016 – Commandant Bouan :
+Le Commandant Bouan a accosté Bd à quai au Poste 8 – banchina Cialdi, sans moyens portuaires.
+
+
+
+
+
+Septembre 2025 CMT LYRE :
+Vent de Secteur SE force 3 pour l’accostage et l’appareillage, la digue (cf photo : Mars  2015 – Mistral) offre une bonne protection pas de d’effet de dévente perçue entre les navires de croisières.
+Retournement dans le Bassin Umberto avec le poste d’en face occupé
+
+3.5. Amarrage
+Installations portuaires
+
+Désignation
+Poste
+Longueur
+Profondeur
+Observations
+
+Testata Molo A. Vespuci
+1
+86
+3,4 à 7,9
+Service portuaire
+
+Banchina Cinciari
+2
+184
+8,7
+Divers
+
+Banchina Santa Rosa
+2 bis
+70
+8,7
+Service portuaire
+
+Banchina San Teofanio
+2 ter
+143
+6
+Remorqueurs et pousseurs
+
+Darsena Romana
+-
+-
+4
+Pêcheurs. Plaisance.
+
+Calata Principe Tommaso
+3
+180
+6,4
+Transbordeurs, voitures
+
+Pontile Sardegna
+4 - 5
+175
+5,5 à 7
+Passagers, Service portuaire
+
+Banchina Michelangelo
+6
+180
+6,5
+
+
+Banchina Guglielmotti 
+7
+228
+7,6
+Divers, Passager.
+
+Banchina Cialdi
+8
+240
+8,8 à 10,5
+Grains (silos). Chenal d'accès
+dragué à 12m. (1983)
+
+Banchina Marconi
+9
+-
+5 à 7,3
+Divers.
+
+Banchina Traianea
+10 - 11
+438
+8,7
+Divers, Bananiers.
+Navires à passagers.
+
+Banchina di Toccata
+12
+200
+9
+Croisière et divers
+
+Banchina José Maria Escriva de Balaguer
+12 bis
+520
+10 à 13,5
+Croisière
+
+Antemuralé Colombo
+13a
+250
+11,5
+Croisière et grand navire de guerre
+
+
+13b
+530
+16,6 à 18
+
+
+Banchina Albicini
+14
+186
+9,8 à 10,5
+Divers
+
+Banchina A. Rossi
+15
+115
+5,8
+Divers
+
+Banchina Compagnia Roma
+16
+208
+12
+Containers
+
+Testata Molo S.O.I.
+16 bis
+90
+10 à 12
+Barges
+
+Banchina Santa Fermina
+18
+310
+11,7
+
+
+Banchina Flavioni
+19
+150
+8
+
+
+Banchina 14 Maggio
+20
+250
+10,6
+Passager, roulier
+
+Banchina Esterna
+21
+250
+5,6 à 9,4
+Navires n’ayant pas effectué d’opérations
+
+
+En dehors de la période estivale, la capitainerie réserve généralement les quais BANCHINA GUGLIELMOTTI ou BANCHINA CIALDI aux bâtiments de guerre en escale.
+L’accostage au quai AMERIGO VESPUCCI (voir photo) est très fortement déconseillé pour un pétrolier ravitailleur, compte-tenu de l’étroitesse de la zone d’évitage devant le quai.
+Le trafic intense de ferries dans les darses peut obliger à modifier l’amarrage en cours d’escale.
+Le quai Umberto 1 est long de 438 m. Il est plein et dragué à 9 m. Il est orienté sur un axe 136°/316°.
+
+Novembre 2009 – Jean de Vienne :
+Le mauvais temps durant l’escale (fort vent de SSW) n’a pas influé de manière significative sur la tenue à quai. Le haut mur de protection de la jetée protège bien les bâtiments du vent et des vagues. L’enroulement de l’extrémité de jetée par la houle n’a pas créé de ressac pénalisant.
+Il est important de disposer de défenses Yokohama pour amortir les mouvements dus au vent et au passage des ferry ou paquebots, ce poste à quai n’étant pas équipé de défenses fixes comme c’est le cas des postes plus au sud où accostent les paquebots.
+
+Décembre 2013 – Jan Bart :
+Jean Bart amarré au quai Colombo poste 13 Nord. Quai très bien défendu.
+
+
+Septembre 2025 CMT LYRE :
+
+
+
+3.6. Equipement des postes d'amarrage
+
+Les postes d'amarrage sont munis de bittes en nombre suffisant et  certains possèdent de larges défenses horizontales (notamment le quai GUGLIELMOTTI). 
+Le quai MICHELANGELO est équipé de grosses défenses horizontales et peut accueillir de grands bâtiments. La hauteur du quai est d’environ 1,20 m.
+Tirant d’eau 7.5m - longueur 180m. 
+Le quai COMPAGNIA ROMA a été aménagé en terminal à conteneurs. Les portiques transbordeurs, au nombre de deux, débordent du quai à une hauteur supérieure à 31m.
+Une aire de stockage a été aménagée à proximité de ce quai. 
+Le quai n°12 long de 190m est équipé de défenses cylindriques en caoutchouc. L’espacement des bittes est de 20m.
+Le quai n° 13A offre un tirant d’eau de 11,5m sur une longueur de 250m. Il est équipé sur sa plus grande partie de défenses cylindriques en caoutchouc.
+Le quai n° 13B offre un tirant d’eau de 16 à 18m sur une longueur de 530m. Il est équipé sur sa plus grande partie de défenses cylindriques en caoutchouc.
+Le quai S. Stefanio est défendu sur toute sa longueur par des défenses « Gibraltar ».
+Le quai Umberto 1 est bien défendu. Grosses défenses cylindriques tous les 25 m et bollards espacés de 30 m. Prise d’eau douce tous les 35 m. Ce quai est formé d’une grande zone goudronnée d’environ 15000 m² (pouvant servir de parking ou de zone de stockage de matériel).
+Des défenses Yokohama peuvent être fournies aux frégates furtives (en faire la demande dans la lettre d’escale).
+
+Avril 2009, Les  postes d'amarrage sont munis de bittes en nombre suffisant et  certains possèdent de larges défenses horizontales (notamment le quai GUGLIELMOTTI).
+Le quai MICHELANGELO est équipé de grosses défenses horizontales et peut accueillir de grands bâtiments. La hauteur du quai est d’environ 1,20 m.
+Tirant d’eau 6,5m - longueur 180m.
+Le besoin en défense de type Yokohama n’est pas avéré pour les quais récemment construits pour lesquels les défenses fixes sont suffisantes mêmes pour des bâtiments ayant un fort devers de coque (à titre d’exemple, « Jeanne d’Arc », devers de 1,50 mètre pour une hauteur de 5,5 mètres).
+Septembre 2010 – Chevalier Paul :
+10 bollards se trouvent sur le quai 13 nord bis espacés de 25 à 30m. Les deux extrémités du quai qui forment les « dents » sont larges d’environ 20m.
+
+Décembre 2013 – Jan Bart :
+Sur la totalité du quai de Colombo, les bollards sont espacés de 25m (numérotés de 1 à 60 en partant du début de la jetée), et des défenses actives de grands gabarits sont espacées de 15m.
+Ci-dessous le poste 13 Nord.
+
+
+
+Mars  2015 – Mistral
+Les bollards du quai 13 partie Sud, positionnés tous les 25m, permettent un amarrage satisfaisant et son renforcement si nécessaire. En revanche, ce quai ne dispose pas d’échelle pour la sortie de l’eau des plongeurs.
+Septembre 2019 – Languedoc :
+Le Languedoc était accosté BD à quai au poste 8 Banchina Cialdi au bassin UMBERTO 1. 
+Le quai mesure 229m. Il est constitué de 11 bollards espacés de 20m ainsi que de 11 défenses fixes espacés également de 20m. Deux défenses de type « Yokohamas » ont été mises en place sur demande du bord. La hauteur du quai est d’1,50m.
+Durant l’escale, le trafic portuaire était principalement constitué de  paquebots.
+
+Septembre 2025 CMT LYRE :
+Deux defense de type « Yokohamas » ont été demandé à l’instar du Languedoc Septembre 2019 (même quai) Ceci n’est pas pertinents pour un CMT, les défenses du bord suffisent.
+
+
+3.7. Escales de SNA
+Pas d’information.
+
+          Défenses actives 	                 Yokohama fournies
+
+Septembre 2010 – Chevalier Paul :
+10 bollards se trouvent sur le quai 13 nord bis espacés de 25 à 30 m. Les deux extrémités du quai qui forment les « dents » sont larges d’environ 20 m.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Mars  2015 – Mistral
+Le chenal est étroit et ne permet pas de chenaler à 5/6 nd avec plus de 8° de dérive, soit 25 nd de vent traversier. L'accostage se fait correctement sur des quais bien équipés mais, en raison du devers de la coque, il est préférable de s’accoster sur des défenses type Yokohama même sur les quais à défenses tampon.
+L'appareillage impose de se retourner dans la darse, la manœuvre se fait sereinement par vent inférieur à 15 nd, la prise de remorqueur devant être étudiée au-delà. L'option de sortir en marche arrière n'est pas souhaitable compte tenu de la largeur du chenal et de la distance à parcourir.
+En raison des espaces restreints, en particulier celui de la darse dans laquelle l’évitage se fait lors de l'appareillage, il est judicieux de fixer des « no go » d'accostage si les prévisions pour l'appareillage, au moment de l'accostage, sont au-delà des limites. 
+Les hauteurs des quais permettent de positionner coupée et porte latérale de manière satisfaisante sans ballaster mais la largeur du quai 13 Nord bis ne permet pas de déployer la rampe latérale pour sortir des véhicules.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant du port : un Capitaine de Vaisseau (CV [CP] Giuseppe Tarzia en 2015
+Capitainerie : 
+Calata C.Laurenti
+00053 Civita Vecchia
+( :  0766 366 401(également n° du secours en mer) - fax.:  0766 366 415  - Télex : 611011 COMPCI
+
+4.2. Circulation du personnel
+
+Circulation libre. Mise à disposition par la marine italienne d’un bus effectuant la navette Civita-Vecchia / Rome (horaires définies par le bord).
+
+Avril 2009 : Etant donné les moyens publics existant pour se rendre à Rome d’une part et l’effectif du GEAOM d’autre part, il a été demandé que les rotations de bus s’effectuent entre les bords et la porte d’entrée du port. Cette requête a été acceptée par la Marine italienne.
+
+Novembre 2009 – Jean de Vienne :
+En raison de l’éloignement du quai par rapport à l’entrée du port, un système de navettes effectuant des rotations dans l’enceinte portuaire a été mis en place. Si l’agent maritime (TLS) propose un tarif à la journée (18H00), il est néanmoins possible de mettre en place une location à l’heure (1h de jour : 90 € / 1h de nuit : 135 €). Au total, deux à trois créneaux de 2h ont été mis en place chaque jour pour un montant total de 2250€, à verser en liquide selon le souhait de l’agent maritime. La marine italienne et la mission militaire ont été dans l’impossibilité de mettre en place un bus au profit de l’équipage du « Jean de Vienne ». Il est cependant à noter que dans le créneau horaire demandé, le bus n’effectuait pas la navette en permanence mais seulement 3 ou 4 rotations. A pied il faut 35 minutes pour atteindre la porte du port depuis l’extrémité de la jetée.
+
+Décembre 2013 – Jean Bart :
+L’éloignement du quai par rapport à l’entrée du port a justifié la location d’un bus via l’agent maritime (MP SRL), qui a assuré toutes les heures (entre 08h00 et 01h00) le trajet bord – porte principale du port – gare ferroviaire. Le coût quotidien s’élève à 1200,00 euros.
+La prestation, régulière et fiable, fut assurée conformément à notre demande.
+Ce service représente un intérêt réel pour l’équipage.
+
+4.3. Horaire des permissionnaires
+
+Horaires des permissionnaires à la discrétion des bâtiments, découcher autorisé.
+
+4.4. Tenue des permissionnaires
+
+Tenue civile dès le premier jour.
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+La tenue blanche est portée en Italie du 2 juin au 1er octobre
+
+4.5. Patrouilles - Lieux interdits
+
+Pas de lieux interdits. Une patrouille peut être constituée dans les grands bâtiments.
+
+4.6. Consignes locales
+
+Il est déconseillé de filmer dans l'enceinte du port marchand, cet acte pouvant conduire à une interpellation par la police locale avec confiscation du film ou de la cassette vidéo.
+
+4.7. Incendie
+
+Pompiers (VIGILE DEL FUOCO) ( : 115
+En cas d’incendie, il  y a également lieu de prévenir la capitainerie du port 
+( :    (0766) 20 250 (service de garde jour)
+         (0766) 35 993 (service de garde  nuit)  ou par VHF chenal 16.
+La direction technique est confiée aux pompiers et la responsabilité générale appartient au commandement du port.
+Le port dispose d'un bateau antipollution.
+
+4.8. Douane – Police
+
+Mesures particulières de protection
+Les autorités locales ne s'opposent pas à ce que les bâtiments prennent des mesures de protection particulières. A la demande de l'unité, les carabiniers peuvent mettre en place des patrouilles à proximité du bord.
+Contrôles
+La police financière et la douane exercent une surveillance de la sortie du port et fouillent souvent les véhicules. Les contrôles des sacs ou des véhicules de location des marins en escales sont aléatoires.
+Janvier 2004 – Le La Fayette a obtenu :
+- L’accompagnement durant les phases de chenalage (Coastguards),
+- La matérialisation d’un périmètre de protection terrestre (matérialisé par des barrières),
+- Le listing de tous les mouvements portuaires quotidiens (demande à l’officier de liaison et fourni tous les jours par la capitainerie).
+Dans le cadre des mesures anti-terroristes, un contrôle était effectué dans le port en amont du périmètre terrestre.
+Mars  2015 – Mistral
+L’officier de liaison italien (LV Francesco Luciani - officier de la capitainerie du port de Civitavecchia - Tel : 0039 334 832 3862) ne s’est pas déplacé mais l’attaché naval de l’ambassade de France à Rome a souligné sa réactivité et son efficacité dès lors qu’un bâtiment en escale rencontre un problème.
+
+4.9. Autorisations diverses
+
+D’une manière générale, pour toute autorisation, s’adresser à la capitainerie.
+
+Plongée : autorisation à obtenir auprès de la capitainerie; il faut la prévenir du début et de la fin de la plongée par VHF, chenal 14. Elle assure la sécurité vis-à-vis du trafic de gros bâtiments. Charge au bâtiment français de mettre une embarcation de sécurité à l’eau pour assurer la sécurité vis-à-vis des pêcheurs et de petites embarcations.
+Octobre 2012 – Jean de Vienne : deux plongées sous coque ont été effectuées le premier et le dernier jour de l’escale.
+
+Vols d’hélicoptères au mouillage : ils ne sont en général pas autorisés, sauf nécessité impérieuse.
+La capitainerie est armée par du personnel de la marine italienne (corps spécifique); elle est ouverte au public du lundi au vendredi de 10h00 à 13h00; une permanence y est cependant assurée 24h/24 pour les urgences.
+
+Avril 2009, « Jeanne d’Arc »	
+Le 14 avril 2009 un vol Gazelle a pu être effectué sur les côtes italiennes à partir de l’approche des côtes. Avec une autorisation de survol permanente et un message de préavis de survol, la mission a pu être réalisée sans restriction.
+
+Septembre 2010 – Chevalier Paul : Plusieurs plongées ont été effectuées, toujours avec l’autorisation de la capitainerie, un caisson de décompression est disponible.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Il n'y a plus de  Consul Honoraire à CIVITAVECCHIA qui dépend maintenant directement de l'Ambassade de France à ROME. Les cartons d’invitation sont à adresser à l'attaché naval à ROME
+Ambassade de France à Rome
+Piazza Farnese, 67 – 00186 ROMA
+( : (00 39 06) 68 60 11 (depuis la France)
+Permanence Ambassade de France : 06 68 60 11
+
+b) Militaires (Mars 2015)
+Mission Militaire : 06 684 032 20 
+Un capitaine de frégate, attaché naval, est en poste l’ambassade de France à Rome (CF Sacha BAILLY / portable : 00 39 335 630 84 57). Il est assisté par un adjudant chef de l’armée de terre (ADJ Abbruciati Fabrice / 00 39 335 814 0431).
+
+c) Personnalités françaises diverses
+GCA Raffenne, Commandant le Collège de défense de l’OTAN (Rome)
+
+5.2. Autorités locales
+
+Civiles :
+- Maire
+- Prêteur
+- Président du port autonome,
+- Commissaire de la ville (sécurité publique),
+- Commissaire du port,
+- Directeur de la douane).
+Militaires :
+- Commandant  de  l'Ecole de Guerre de l'Armée de Terre : général de division.
+- Commandant de la Capitainerie du port : capitaine de vaisseau,
+- Commandant de l'Ecole d'Artillerie : colonel,
+- Commandant du 1° Régiment de Bersaglieri Corazzati : colonel,
+- Commandant la Compagnie des Carabiniers : capitaine,
+- Commandant Compagnie Gardes de Finances : capitaine.
+Religieuse : 
+- Evêque
+
+5.3. Visites
+
+Pour les escales de routine, les visites de courtoisie sont :
+- Commandant du port,
+- Général, commandant l'Ecole de Guerre,
+- Maire de Civitavecchia,
+
+5.4. Presse et information
+
+On trouve des journaux français dans les kiosques : Le Monde, Le Monde diplomatique, le Canard Enchaîné.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+
+La devise nationale est l’Euro.
+Décembre 2013 – Jean Bart :
+Aucune délivrance d’Euros ne peut être faite par l’autorité consulaire. Il faut effectuer au port base une demande d’Augmentation Trésorerie de Solde auprès de la Trésorerie Militaire, dont l’unité dépend et ceci avant le départ en mission.
+
+6.2. Postes – Courrier
+
+Poste Centrale : tout près du port via GIORDANO BRUNO - ouverte de 08H25 à 19H40 (sauf le samedi de 08h25 à 11h50) -  06H00  à  22H00 pour les télégrammes.
+La  poste demande un représentant officiel du bord pour lui remettre le  sac de courrier, un officier ou officier marinier avec papier d'identité militaire portant mention de son affectation sur le bateau suffit.
+Les dépêches peuvent être remises à bord par un agent de la poste de Civita-Vecchia.
+La poste italienne est l’une des plus désorganisées d’Europe. Il est préférable de confier le courrier officiel à un représentant militaire français (adjoint à l’Attaché Naval…).
+
+Avril 2009 (GEAOM) : il n’y a pas eu de réception et de départ de courrier lors de l’escale en raison du manque de fiabilité des postes italiennes.
+
+6.3. Téléphone
+
+Tous les quais ne sont pas encore équipés en lignes téléphoniques. L’installation de bornes dans tout le port doit être réalisée prochainement. En cas d’impossibilité de se raccorder, des téléphones portables sont fournis.
+Pour appeler la France, composer le 00 33 + 9 derniers chiffres du numéro.
+Indicatifs téléphoniques :
+- Italie :39
+- Rome : 6
+- Civitavecchia : 766
+Quand on appelle d’ltalie rajouter un 0 devant l’indicatif de la ville.
+Possibilité de mise en place par une société civile de six lignes filaires (cinq pour la téléphonie et une pour connexion Internet haut débit avec un modem qui ne fonctionnait pas lors de l'escale du La Fayette).
+Numéros de téléphone utiles :
+- Poste : (0766) 23307
+- Météo : 196 (répondeur automatique en italien).
+- Société téléphonique : (0766) 39955 - Dérangements 187
+- Indicatifs local pour les usagers de la carte France Télécom : 800 172 236.
+- Capitainerie du port (gardes cotes) : 1530 ou 0766 35 993
+- Urgence hyperbare du port : 0766 31 666
+- Carabiniers : 112 – 0766 23 786
+- Police : 113 ou 0766 32 232
+- Brigade incendie : 115
+- Accidents de la route : 116
+- Secours médicaux : 118
+- Ambulance : 0766 33 333
+- Garde médicale : 0766 31 624
+- Taxi (toute la journee) : 0766 24 251 - 0766 26 121
+- Bureau d'informations de la gare : 0766 24 668
+- Aéroport l. da vinci (fiumicino) : 06 65 951
+- Aéroport di ciampino (roma) : 06 794 941
+- Bureau d'informations alitalia : 06 65 643
+- Samu : 0766 23 382 - 0766 33 333
+- Hôpital : azienda sanitaria - 0766 29 698
+- Port de Civitavecchia : +390766/366401
+- Service des remorqueurs : +390766500858
+- Service pilotage : +390766 366361
+- Service lamaneurs : +390766 24282
+- Caisson hyperbare : 06-49970424
+- Service environnement (poubelles…) : +390766.23587
+- Service eau / téléphone : +390766 366530
+- Laverie : +39 0766 32585
+- Navette de bus : +390766 370438
+
+6.4. Transports locaux
+
+ Trains
+Octobre 2012 : Trajet CIVITA-VECCHIA/ROME (gare à environ 1Km du port) la durée du  trajet  est  d'environ 0lH20 en train régional ; 45mn en train express. Train régional : Aller simple 5 Euros. Train express Interciti : 15 Euros. Il y a des trains réguliers (toutes les 30mn environ) au départ de Civita-Vecchia durant la journée. La principale gare d'arrivée à ROME est TERMINI (terminus). Celle de Roma San Pietro est à privilégier pour ceux souhaitant se rendre directement au Vatican (arrêt 20mn avant gare de Termini)
+Les trains en provenance de Gêne-Pise-Grosseto s’arrêtent à Civita Vecchia. Si Rome n’est pas leur terminus, ils s’arrêtent à Roma-Ostiensa et non Roma-Termini. Certains trains partent de la gare maritime dans ce cas, ils ne s’arrêtent pas à la gare de Civita Vecchia et les billets se prennent dans le train auprès du contrôleur.
+Mise en place de guichets automatiques faciles d’emploi (langue française disponible) tant à Civita Vecchia qu’à Rome (guichets très nombreux). Paiement par CB ou liquide (monnaie et billets). 
+
+Cars
+Un  service de car assure la liaison CIVITA-VECCHIA/ROME et retour.  Le  départ  de Civita-Vecchia se fait Place VICTOR EMMANUEL face à la cathédrale, l'arrivée a lieu à proximité de Saint-Pierre de Rome. Le départ de Rome  se fait  de  la station métro LEPANTE. Les prix pratiqués sont  comparables  au transport par trains et les horaires sont respectés.
+
+A Rome
+Deux  lignes de métro desservent la ville : A et B. Ticket à 1 Euro valable 75mn dans bus et métro. Ticket à 4 Euros valable pour la journée dans bus et métro. Tickets disponibles auprès de nombreux guichets automatiques dans toutes les stations. Guichets aisés d’emploi (langue française) acceptant monnaie, billets et CB. 
+Plusieurs lignes  d'autobus  sont  également utilisables. En particulier la ligne 64 qui va de la gare TERMINI  à Saint-Pierre de Rome.
+Eviter d'utiliser les autobus aux heures de pointe, ceux-ci sont surchargés et les pickpockets sont nombreux (notamment sur la ligne 64).
+Pas de vente de billet dans les autobus, ils sont vendus uniquement aux terminus des différentes lignes ou dans les kiosques.
+La plupart des lignes desservant la ville partent de la gare TERMINI.
+
+Location de voitures
+Agence  AVIS à Civita-Vecchia : à déconseiller, prix  prohibitifs, préférer l'agence AVIS de la gare de Rome.
+En général, les tarifs sont élevés et il est plus intéressant de réserver auprès des agences HERTZ ou AVIS en France 
+Conditions de location : avoir 25 ans révolus et être titulaire du permis de conduire depuis plus d'un an.
+Eviter de circuler dans Rome en voiture, préférer l'autobus ou la marche à pied. Les parkings sont peu nombreux dans la ville, celui de la gare de TERMINI (payant) est recommandé en raison de sa position centrale et de la proximité de certains édifices et sites intéressants (Colisée, Forum romain, etc...). Son accès, à partir du périphérique ou de l'autoroute venant de Civitavecchia, est relativement aisé.
+
+
+RAVITAILLEMENT
+
+7.1. Combustible
+
+Le port de Civitaecchia peut ravitailler les bâtiments en mazout,  gazole, essence. Pas de TR5. La livraison se fait normalement par citerne flottante, elle est toutefois possible par camion. Le raccord utilisé, en principe,  a les caractéristiques suivantes :
+entre axe 240, bride plate, 8 trous, diamètres extérieur 280 - intérieur 140.
+La société nationalisée est : ENI AGIP  : DARSENA PETROLI - VARGO VESPUCCI -
+Tél. (0766) 23275.
+Il est possible de s'adresser également à : ESSO : Via BACCELLI n° 202 - Tél. (0766) 21938.
+En cas de ravitaillement par barge, la mise en place d'une barrière anti-pollution est indispensable (facturée environ 650 euros en j2004). Débit d'environ 80 m3/h. fourniture par la compagnie Italpetroli.
+
+Septembre 2025 CMT LYRE :
+Ravitaillement par barge
+
+7.2. Eau
+Eau potable : fournie par un service dépendant de la Mairie (Autoria portuale di Civitavecchia ) – 
+ : (0766) 23087.
+Le raccordement se fait par le quai par l'intermédiaire d'un compteur, raccord OTAN DN 40. Eau sur tous les quais. Le débit est toujours faible (rarement supérieur à 1 bar) et les chutes de pression sont fréquentes. Une barge d’eau douce peut être demandée à la Capitainerie. Elle peut rester à couple pendant toute la durée de l’escale sur simple demande. La qualité de l’eau est à surveiller.
+
+Novembre 2009 – Jean de Vienne :
+Il n’y a pas de raccordement en eau douce  au quai n°13 . Une livraison quotidienne par barge de 250m3, déplacée par un pousseur, a été mise en place par l’agent maritime (TLS). Deux personnes sont nécessaires pour la mise en œuvre de l’ensemble. Les horaires de livraison ont été respectés, excepté le dernier jour de l’escale (livraison d’eau douce demandée pour 06H30 et livrée à 07H00). En cas de retard, contacter la capitainerie du port sur VHF.
+
+Caractéristiques de l'approvisionnement en eau douce pendant l'escale de Civitavecchia : 
+Raccord type OTAN et manche de 45. 
+Pompe sur barge délivrant une pression de 2 à 4 bars qui a permis le dessalage avec 2 manches en simultanées en capacité optimale. 
+Pas de compteur sur la barge. Evaluation de la quantité délivrée par un système de "marches d'escaliers"dans la soute, l'écart entre chaque marche correspondant à une délivrance de  7m3. 
+Etat visuel de la barge : bon.
+Délivrance d'un ticket au bord après chaque délivrance. Agent : PANAMA 
+Société : CAFIMAR SERVIZI MARITTIMI S.p.A. / Lungoporto Gramsci, 19 - 00053 Civitavecchia / Tel. : 0766.500858 / Fax : 0766.500625. 
+
+Janvier 2012 –  Dupleix:
+Il n’y a pas de raccordement en eau douce  au quai n°13 bis. Une livraison la veille du départ par barge de 250m3, déplacée par un pousseur, a été mise en place par l’agent maritime (MP). Deux personnes sont nécessaires pour la mise en œuvre de l’ensemble. Les horaires de livraison ont été respectés. Caractéristiques de l'approvisionnement en eau douce pendant l'escale de Civitavecchia : 
+Raccord type OTAN et manche de 45. 
+Pompe sur barge délivrant une pression de 2 à 4 bars.
+Pas de compteur sur la barge. Evaluation de la quantité délivrée par un système de "marches d'escaliers"dans la soute, l'écart entre chaque marche correspondant à une délivrance de  7m3. 
+Etat visuel de la barge : très moyen.
+Délivrance d'un ticket au bord après chaque délivrance. Agent : PANAMA 
+Société : CAFIMAR SERVIZI MARITTIMI S.p.A. / Lungoporto Gramsci, 19 - 00053 Civitavecchia / Tel. : 0766.500858 / Fax : 0766.500625. 
+Quantité délivrée pendant l'escale : 25 m3.
+L’eau est de très mauvaise qualitée et a été jugée non potable.
+
+Octobre 2012 – Jean de Vienne :
+Quai N°14 = Raccordement eau douce par le quai via compteur. Pression faible (1 bar) empêchant la délivrance en direct. Analyses minimales satisfaisantes.
+Décembre 2013 – Jean Bart :
+Raccordement eau douce par le quai via compteur. Pression faible (1 à 2 bar) empêchant la délivrance en direct. Obligation de rester sur hydrophore.
+A titre d’information, lorsque le branchement en eau sur le quai n’est pas réalisable et que le ravitaillement doit s’effectuer par barge, la facture minimum est de 60m3 / barge.
+Septembre 2019 – Languedoc :
+Raccordement eau douce par le quai via compteur. Pression faible (1 à 2 bar) empêchant la délivrance en direct. Obligation de rester sur hydrophore.
+
+Septembre 2025 CMT LYRE :
+Raccordement par le quai, bonne pression, bonne qualité
+
+7.3. Electricité
+
+Tous les quais ne permettent pas l’alimentation en électricité.
+Octobre 2000 : Le SABRE amarré au quai S. Stefanio a été alimenté en 380V/50Hz.
+Octobre 2007 : pas de 380V au quai Michelangelo.
+Janvier 2012 : Le Dupleix est resté sur courant bord.
+Septembre 2025 CMT LYRE : Bord alimenté par DA
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+
+PRO.NAV SHIPSUPLY SRL
+DARSENA ROMANA – CIVITAVECCHIA
+(766) 50 28 38
+GIUSEPPTE LOTTO
+348 8130835
+Ce shipchandler, agréé par l’ambassade, est le seul à offrir satisfaction. Les livraisons sont ponctuelles, y compris pour les viennoiseries, et les prix sont comparables à ceux pratiqués par le SAO. Produits de bonne qualité et représentant coopératif. Les shichandlers GENERAL SHICHANDLER et ADRIAN KOTANI (qui ont déjà fourni des bâtiments français) sont à éviter.
+L'agent utilisé en janvier 2004 (TLS) a centralisé tous les besoins exprimés par le bord.
+Massimo Fariello (anglophone)
+335.6998484
+Davide Palmiero (francophone)
+335.363539
+Attention : les prestations offertes restent onéreuses : il est absolument recommandé de demander un devis pour toute opération spéciale (confection de pièces, réparation, voir même prestations plus courantes, comme barrières de protection ou antipollution).
+
+Novembre 2009 – Jean de Vienne :
+Le shipchandler agréé par l’ambassade est la société Fratelli Sciotto. La qualité des produits livrés n’appelle pas de remarques particulières. En revanche, la qualité du service est perfectible. Les délais de livraison ne sont pas respectés et il est très difficile de joindre le shipchandler. Aucune livraison de pain n’est possible le dimanche et avant 07H30 les jours de semaine.
+
+Janvier 2012 – Dupleix :
+Le shipchandler agréé par l’ambassade est la société MPsnc. Les tarifs des prestations sont relativement chers mais la qualité des produits livrés n’appelle pas de remarques particulières.
+La qualité du service est perfectible : les délais de livraison ne sont pas respectés et les rotations des bus vers la porte principale, incertaines.
+Mars  2015 – Mistral
+Le shipchandler agréé par l’ambassade est la société Cambiaso Risso (siège basé à Monaco). Agent maritime francophone offrant des prestations n’appelant pas de remarques particulières. Son investissement et son interface avec les entreprises locales sont notables même si quelques problèmes de ponctualité peuvent être soulignés (rotations des bus vers la porte du port).
+
+7.5. Fournitures diverses
+
+Eaux usées
+(agua forniature); pour les eaux usées, il est fait appel à la compagnie ACHILLE MATTUCI (( : 0766/500024 - Fax 0766/29689) qui envoie des camions citernes de 10 ou 20 tonnes sur le quai. Elle travaille de 08h00 à 16h30 et fait rarement des heures supplémentaires. Elle propose un service économique : il vaut mieux garder le camion pendant la durée de l’escale plutôt que de le faire revenir 2 ou 3 fois par jour. En outre, quel que soit le volume d’eau rejeté, elle facture au minimum un rejet de 5 m3, pour rentrer dans ses frais. Les américains s’adressent directement à cette société sans passer par ‘’ l’agenzia’’ afin de limiter les erreurs et les intermédiaires. ‘’L’agenzia’’ ne perçoit pas de commission, que l’on s’adresse à elle ou pas.
+En janvier 2004, l'évacuation des eaux usées a été réalisée via l'agent maritime TLS. cette prestation s'est effectuée par camion. Le service est de qualité. Possibilité de mise en place sur le quai d'une benne a ordures de 24m3 des l'arrivée en escale. Il est recommandé de vérifier les quantités effectivement évacuées.
+
+Novembre 2009 – Jean de Vienne :
+Vidange des eaux usées par citerne disposée sur le quai durant l’intégralité de l’escale et vidée quotidiennement par  camion citerne.
+
+Janvier 2012– Dupleix :
+Vidange des eaux usées par citerne disposée sur le quai durant l’intégralité de l’escale et vidée quotidiennement par camion citerne.
+
+Septembre 2025 CMT LYRE :
+CEU disposé sur le quai, pas de consignation des hygiènes des ponts inférieurs nécessaire. 
+
+Enlèvement des ordures
+Par benne routière deux fois par jour (à demander sur la lettre d'escale).
+
+Novembre 2009 – Jean de Vienne :
+Benne à ordures disposée sur le quai durant l’intégralité de l’escale et vidée régulièrement.
+
+Janvier 2012 – Dupleix :
+Benne à ordures disposée sur le quai durant l’intégralité de l’escale et vidée régulièrement.
+
+Blanchisserie/teinturerie
+Deux sociétés privées dont une s’appelle la Sté GARIBALDI ont une concession sur le port; la capitainerie peut les contacter pour le bord. Il existe des teintureries et blanchisseries de détail en ville.
+
+Coupée
+Novembre 2009 – Jean de Vienne :
+Une coupée type paquebot a été demandée par le bord. Selon l’agent maritime (TLS), le port ne possède pas de coupée et de grue. Il doit donc la faire acheminer de Naples. Prix proposé au bâtiment : 4 465 € pour 4 jours d’escale. La prestation a été refusée par le bord.
+
+REPARATIONS
+
+FINCANTIERI  : division grands moteurs - Via PRATO DEL TURCO -  
+( : (0766) 32454 - peut assurer des réparations de moteurs.
+METALLURGICA : DARSENA ROMA
+( : (0766) 23228 - pour les autres travaux de réparation navale.
+Manutention : les quais sont équipés de grues de 6 à 12 t de CONSORZIO AUTONOM0 DEL PORTO. Ce service peut également fournir une grue routière de 80 t.
+SPORTIEMO FRATELLI - OFFICINA MECCANICA - DARSENA ROMANA - 
+( : (0766) 25792 qui se trouve dans le port, possède des grues routières de 100 t.
+
+Il n’existe pas de cales sèches. Les plus proches se trouvent à Naples ou Leyhorn. Des grues sur rails ainsi que des plates-formes sont disponibles sur demande. Le port pétrolier peut fournir une installation fixe de dégazage. Des réparations mécaniques et électriques de moyenne envergure peuvent être envisagées. Le service technique de la compagnie de ferry TIRRENIA peut alors constituer un partenaire de choix.
+La Sté MPS, représentée à Civita Vecchia, fournit en matière de maintenance et réparations des prestations poussés dans les domaines suivants : apparaux de ponts, électronique, électricité, hydraulique, installations incendie, radeaux et autres bombards. MPS souscrit à 2 labels de qualité : ANPAN et ISSA, gages de sérieux et de compétence.
+MPS - Bureaux VIA C.BATTISTI 25 - 0053 Civita Vecchia
+(0766) 20267 – 24669 - Fax (0766) 32330  -  télex : 613464 PANSERI
+En janvier 2004, le La Fayette a fait appel à l'agent (TLS) pour entreprendre une réparation (soudure simple) sur un collecteur (550 euros).
+
+Novembre 2009 – Jean de Vienne :
+Réparation d’équipements électroniques : un petit magasin nommé « Push Electronica » situé « Via Unione » à Civitavecchia peut fournir des composants électroniques (transistors, diodes, résistances…) soit directement, soit par commande via internet. Même si la responsable du magasin ne parle que l’italien, le magasin est relativement bien approvisionné.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+
+Pas d’information.
+
+9.2. Règlement de santé
+
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+
+ En cas d’urgence médicale
+Contacter la capitainerie du port - ( : (0766) 366 401 ou à défaut les Carabinieri au 112, qui organiseront les secours et appelleront les Pronto Scorssozo, ambulance médicalisée.
+ Croce Rossa Italiana
+AUTOAMBULANCE - ( : (0766) 33333 - ambulance type SAMU avec du personnel médical.
+- Médecin de garde -  : (0766) 30306.
+- USL (Unité de Secours Locaux) - 7 Via Volturno -  : 3911.
+Dentiste,
+Docteur Fabio d’Avenia
+Via Palmiro Togliatti 13 - 00053 Civita Vecchia
+( : (0766) 54 69 23 - Portable : 336. 74 58 21
+
+9.4. Hôpitaux et formalités d'admission
+
+A Civita-Vecchia
+OSPEDALE CIVILE SAN PAOLO : (le seul hôpital de la ville),
+LARGO DONATORI DEL SANGUE
+00053 civitta vecchia
+( : (0766) 5911
+Services de l'hôpital :
+- Réanimation
+- Chirurgie (2 services)
+- Médecine interne
+- Gynéco-obstétrique
+- Radiologie (échographie, doppler...).
+Pas de formalité d'admission pour le service de garde de porte de l'hôpital.
+Il faut fournir les nom, prénom, matricule, date de naissance de l’intéressé et lieu de médicalisation à l’attaché de défense à la fin de l’escale pour prise en charge des soins.
+A Rome
+OSPEDALE DEL CELIO : hôpital militaire important, proche du Colisée.
+Plazza Celimonta : 50
+( : (0670) 19 61.
+De 7h00 à 22h00 : médecin de garde que l’on peut joindre au 70 196 001 ou 70 196 443.
+Hôpital de très bonne réputation qui possède toutes les spécialités.
+
+9.5. Drogue
+
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+
+Il est recommandé de faire les demandes de rencontre dans la lettre d'escale.
+La capitainerie du port, le lycée technique et la ville ont des équipes sportives, mais sur place, il est difficile d'obtenir un terrain.
+Il n'existe pas de réservation pour assister aux matches de football au stade olympique de Rome (A.S ROMA ou LAZIO de ROME), les billets s'achètent sur place le jour même.
+En février 1997, l’équipe de rugby du JEAN DE VIENNE et en juin celle du JEAN BART ont rencontré le CENTUMCELLAE RUGBY CLUB de CIVITA VECCHIA. Ce club, qui joue en « série 2 », dispose d’un terrain à la périphérie de la ville. L’entraîneur s’appelle monsieur CATALANI MAURO. Prévenus de l’arrivée du JEAN DE VIENNE, les responsables du club sont venus à bord pour proposer la rencontre. Ils ont tout organisé, y compris le transport de l’équipe vers le stade. 
+L'équipe de football du "JEAN BART a rencontré en juin 2001 l'équipe de l'école de guerre armée de terre italienne. Contact: Maggiore Bianchi, ( : 03 33 14 33 20 23.
+En novembre 2001, un match de rugby a été organisé contre l’équipe de Civita Vecchia. Cette rencontre a été très appréciée par l’équipage et la ville qui a convoyé les joueurs de l’Orage avec des véhicules personnels.
+
+10.2. Clubs officiers - Foyers du marin
+
+Par le biais de l’attaché naval, il est possible de réserver au cercle officier de la marine italienne à Rome :
+Ente Circoli Marina Militare
+Circolo Ufficiali 
+Lungotevere delle Armi, 24 – Roma
+(Mars 2015 : 69 € la chambre double avec collation matinale)
+
+10.3. Excursions
+
+S'adresser  au  syndicat d'initiative - Via GARIBALDI n° 42  -   : (0766) 25348.
+L'association "Rencontres Romaines", animée par Mère LEFEBVRE, du couvent de la Trinité des Monts, propose la visite de Rome par thèmes, en trois jours :
+- la Rome du centre et baroque,
+- la Rome antique,
+- la Rome chrétienne du Vatican et des origines.
+Les prix proposés sont très en-dessous des prix couramment pratiqués (100 000 lires par jour pour un groupe d'une trentaine de personnes) et les guides (religieux) français sont d'un excellent niveau.
+Adresse : 3, Piazza Trinita dei Monti - 00137 ROME
+( : 67.97.436 et 67.22.245.
+La société RECEPTOUR est à éviter (Novembre 2001).
+Musées et sites
+la plupart des musées sont fermés le lundi, à l'exception des musées du Vatican. Ceux-ci, normalement fermés le dimanche, sont ouverts le dernier dimanche du mois et l'entrée y est gratuite ce jour-là. Le dimanche, les sites romains sont ouverts de 9h00 à 13h00.
+Deux musées : musée national (Largo Plebiscito) et thermes de Trajan (via Terme Traiiano)
+Itinéraire à pied : 
+- via Garibaldi : monument à G. Garibaldi; Eglise de l’Immaculée Conception; monument aux morts de la deuxième guerre mondiale.
+- fort Michel Ange : construit par le pape guerrier JULES II della ROVERE (entre 1508 et 1535) : 
+100 m x 82 m; 4 tours de 21 m de diamètre.
+- calata Principe Tommaso : muraille édifiée par URBAIN VIII; fontaine monumentale.
+- darse romaine : fondations de la tour médiévale détruite en 1943; pont romain construit par l’empereur TRAJAN.
+- quai du Lazaret : tour romaine transformée en petite fortification par les papes.
+- porte Livourne (sortie Nord du port) : édifiée par Clément XIII.
+- rue Colle dell’ Ulivo : place CALAMATTA; Eglise de l’Oration et de la mort; restes médiévaux.
+- place Léandra : édifices antiques (modernisés); fontaine médiévale.
+- Cathédrale (place Vittorio EMANUELE) datant de 1670.
+- musée national étrusque-romain : trois salles sur trois étages.
+- église du Saint Martyr, fort Michel Angelo, fontaine Vanvitelli, thermes - la zone thermale : direction A - 12 (10 minutes en voiture); thermes de TRAJAN - puis à environ 1 km, le complexe thermal de ‘’Aquae Tauri’’ communément appelé ‘’Della Ficoncella’’.
+- la cité étrusque : à Ficoncella; habitations et nécropoles des Pisciarilli. Nécropole étrusque de la ‘’scaglia’’ (via Aurélia vers Tarquinia, à la hauteur du km 76, vers la plage de S. Agostino, à environ 4 km du centre de la ville).
+Excursions :
+- Via Amélia vers Grosseto (km 97) : ruines de Cencelle érigée par Léon IV; muraille bien conservée datant du Xème et Xième siècles.
+- la visite du village des TARQUINIES, de ses nécropoles et de son musée national étrusque présente un grand intérêt (17 km au Nord de CIVITA VECCHIA).
+- Km 46, Cerveteri : sépultures étrusques caractéristiques
+Les excursions proposées par l'agence Civitavecchia Dock  Discover sont très chères (premier prix 56 euros/pax pour la mise à disposition d'un car pour Rome aller/retour sans aucun service de guide, restauration ou entrée de monument).
+Le passage par une agence est déconseillé pour la visite de Rome, la proximité de la gare (1km), la fréquence des trains (1/30mn le jour) et le coût ( à partir de 9 euros l'aller/retour) font qu'il est beaucoup plus avantageux de visiter la ville par soi-même, la plupart des monuments étant concentrés à moins de 2 km de la gare de Rome. termini.
+
+Novembre 2009 – Jean de Vienne :
+Les excursions proposées par l’agent maritime (TLS) sont à des prix excessifs et les conditions peu satisfaisantes car le prix total reste identique quel que soit le nombre de participants du bord. L’agent maritime n’a proposé aucune visite de Civitavecchia et de sa région. 
+Les visites de Rome, pour un nombre  50 personnes, proposées au bâtiment sont les suivantes :   a) Visite de Rome : 850 € b) Tour complet de Rome : 1100 €
+ c) Renaissance Rome : 1.350 € d) La Rome catholique et éternelle:  1.350 €
+Chaque visite dure environ 10H00. Le prix proposé ne comprend pas le repas du midi  ni les frais d’entrée dans les musées de la ville. Aucune visite n’a été  effectuée par l’intermédiaire de l’agent maritime. Chaque marin s’est rendu à Rome  par ses propres moyens.
+
+Octobre 2012 – Jean de Vienne
+Les prix des excursions proposées étaient élevés. La proximité de la gare et les nombreux trains (un train par demi-heure à un tarif variant de 5 à 15 euros) permettent aisément de se rendre à Rome. L’organisation d’excursions dans ces conditions n’était donc pas nécessaire.
+Le shipchandler a fourni sur demande par mail avant l’arrivée les horaires de train permettant aux marins de s’organiser. Le jour de l’arrivée, il a également offert de nombreux plans de Civitavecchia et de Rome.
+Décembre 2013 – Jean Bart :
+Le coût d'un billet de train régional pour Rome coûte 5 euros. Pour les personnes souhaitant faire un aller retour à la journée, il est conseillé d'acheter un billet régional. (BIRG) à 12 euros qui permet de bénéficier de l'intégralité et de façon illimitée des transports (train A/R vers Rome ainsi que bus, tram et métro à Rome)
+
+10.4. Spectacles
+
+Trois cinémas à Civita-Vecchia.
+
+10.5. Hôtels Restaurants
+
+Restaurants nombreux, prix raisonnables.
+Hôtels :
+         - SUNBAY PARK HOTEL (4 étoiles),
+         - RESIDENCE SUNBAY (3 étoiles),
+         - MEDITERRANEO - SUISSE (3 étoiles).
+Beaux mais chers. Six autres hôtels en ville (1 ou 2 étoiles) à un prix convenable.
+Pizzeria Wieninger Piazza Antonio Fratti : très bon marché et excellent.
+
+10.6. Cérémonies et fêtes locales
+
+Fête nationale : 2 juin fondation de la république.
+Fêtes : 1er janvier, 6 janvier, 19 mars, Lundi de Pâques, 25 avril, Ascension, jours de Corpus Domini, 1er mai, 29 juin, 15 août, 1er novembre, 4 novembre, 8 novembre, 25 et 26 décembre
+Fête locale : 26 avril Sainte FIRMINA.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte – horaires
+Civita-Vecchia compte dix lieux de culte dont :
+- la cathédrale (Piazza V. EMMANUELE),
+- l'église S.S. MARTINI GRAFONESI (LARGO S. FRANCESCO).
+Horaires : en semaine hiver l6H30 - l8H30, été   l7H30 - l9H30,
+                 le dimanche 11H00. 
+Rome : offices religieux, en langue française, célébrés dans les églises  catholiques suivantes :
+- église S. CLAUDIO DEI BORGOGNONI (Piazza S. CLAUDIO),
+- église ST LOUIS DES FRANCAIS (Piazza S. LUIGI DEI FRANCESI), messe à 10h30 le dimanche)
+- église S. MARTINI CANADESI (Via G.B. DE ROSSI).
+Des confessions, pour les touristes français, ont lieu dans les quatre principales  basiliques  (SAINT-JEAN DE LATRAN -  SAINT-PIERRE  -  SAINTE-MARIE MAJEURE  -  SAINT-PAUL  sur la via OSTIENSE) ainsi que  les  églises  de  la MINERVE, SAINT-ANSELME - SAINT-IGNACE et SAINTE-SABINE.
+Audience pontificale : possibilité  d'obtenir une audience du pape le mercredi, s'adresser au  conseiller ecclésiastique à l'Ambassade de France, près du Saint-Siège, 23  Via PIAVE, O0187 ROMA, Tél. 646.38.41 (actuellement le père Louis FLORIN).
+La Basilique Saint-Pierre (le dimanche à partir de 09h00). Bénédiction papale tous les dimanches à midi, place Saint-Pierre (lorsque le Pape est présent à Rome).
+La messe du dimanche est dite à 10h30 à St Pierre de Rome. La bénédiction papale a lieu à l’issue.
+Le site internet du Vatican informe des cérémonies présidées par le pape.
+b) Cimetière français
+Pas de cimetière français.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+
+CAPITANERIA DI PORTO
+del Compartimento Marittimo di Civitavecchia
+
+
+
+
+
+B. na
+Nome
+Lungh.
+Prof.
+B.na
+Nome
+Lungh.
+Prof.
+B.na
+Nome
+Lungh.
+Prof.
+B.na
+Nome
+Lungh.
+Prof.
+
+ 1
+Testata Molo Vespucci
+86,00
+7,92
+7
+Guglielmotti
+228,00
+7,62
+13 Bis
+A.Colombo
+383,49
+18,00
+Inv nord
+NN/tt F.S.
+........
+7,92
+
+2
+Cinciari
+184,60
+8,71
+8
+Cialdi
+241,00
+10,50
+14
+Albicini
+186,00
+10,50
+21
+XIV Maggio
+298,00
+9,00
+
+2 Bis
+S.Rosa
+69,00
+8,71
+9
+Marconi
+130,00
+7,31
+15
+A. Rossi
+133,00
+6,00
+22
+N.B. Com.
+75,00
+9,00
+
+2 Ter
+S. Teofanio
+143,40
+5,49
+10
+Traianea
+237,14
+8,71
+16
+C. Roma
+208,00
+12,00
+23
+N.B. Com
+217,00
+13,50
+
+3
+Calata P.Tommaso
+192,50
+6,40
+11
+Traianea
+237,41
+8,71
+16 Bis
+T.M. S.O.I.
+86,00
+12,00
+23 Bis
+N.B. Com
+217,00
+13,50
+
+4
+Sardegna Nord
+80,00
+5,49
+12
+A.Colombo
+144,96
+9,00
+18
+S.Fermina
+310,00
+11,73
+24
+N.B. Com
+300,00
+13,50
+
+5
+Sardegna Sud
+98,00
+7,00
+12 Bis
+A.Colombo
+592,83
+13,50
+19
+Flavioni
+149,00
+10,51
+25
+N.B. Com
+600,00
+15,00
+
+6
+Michelangelo
+178,90
+6,50
+13
+A.Colombo
+383,49
+11,50
+20
+XIV Maggio
+250,00
+10,67
+Canale di accesso imboc. Porto
+15,00
+
+Annexe – III –
+Fiches de manœuvres
+
+### SOURCE: Fiche manoeuvre Civitavecchia Octobre 2012 QUAI 14.doc
+Fiche de manœuvre
+
+ACCOSTAGE
+
+CIVITAVECCHIA
+Quai 14, tribord à quai
+
+11 octobre 2012 – 09h00 B
+
+METEO
+Vent faible secteur N – visibilité > 5 nq, temps nuageux
+
+SITUATION DU BATIMENT
+2 DP 
+
+MOYENS PORTUAIRES
+2 Remorqueurs classiques – 1 pilote
+
+OFFICIER QUI MANŒUVRE
+CSD
+
+DESCRIPTION DE LA MANŒUVRE
+Idm initiale : Prendre les remorqueurs en fléchard, remorque molle, dès le franchissement des passes et se présenter parallèle au quai. Se tenir paré à étaler sur la garde en final et se faire coller par les remorqueurs.
+Manœuvre réalisée : Les moyens ont été pris dès le franchissement des passes. La phase délicate fut l’entrée dans la darse Albicini (quai 14), un bâtiment de commerce étant accosté sur la digue dans l’axe du quai. Manœuvre franche (Bd AR1/Td AV1 avec la barre tout à gauche nécessaire le temps de lancer la giration). Les remorqueurs ont ensuite accompagné le bâtiment jusqu’à l’accostage final. 
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Atterrissage effectué sans difficulté à plus de 3nq des côtes
+Les traits de côtes se détachent très bien au radar
+Pilote parlant anglais, très présent et de très bons conseils, a adhéré sans difficulté à l’idée de manœuvre du Commandant
+
+OBSERVATIONS DU COMMANDANT
+
+Avis conforme. La manœuvre franche est nécessaire et il faut avoir l’avant très proche du quai pour réussir cette manœuvre. Des moyens puissants et efficaces, visiblement rodés car habitués aux gros croisiéristes. 
+
+
+
+
+
+
+APPAREILLAGE
+
+CIVITAVECCHIA
+Quai 14, tribord à quai
+
+16 octobre 2012 – 09h00 B
+
+METEO
+Vent NE1 – visibilité > 5 nq, temps ensoleillé
+
+SITUATION DU BATIMENT
+2 DP 
+
+MOYENS PORTUAIRES
+2 Remorqueurs classiques – 1 pilote
+
+OFFICIER QUI MANŒUVRE
+CDT
+
+DESCRIPTION DE LA MANŒUVRE
+Les deux remorqueurs ont été pris en fléchard, remorque courte (remorque fournie par les remorqueurs) pour décoller le bâtiment du quai (léger vent dans l’axe du quai). 
+Les remorqueurs ont manœuvré efficacement et de manière coordonnée pour amener le bâtiment dans la darse d’évitement Est. Le positionnement final sur l’axe de sortie au 315 s’est effectué sans difficulté. Les moyens ont été libérés dès que le bâtiment était en route stable sur l’axe de sortie. Le pilote a été débarqué avant le franchissement des passes. 
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+Le pilote était de bon conseil et a manœuvré efficacement ses remorqueurs. Prenant en compte les caractéristiques du bâtiment et les demandes du bord, la manœuvre s’est réalisée en toute sécurité ;
+Le trafic commercial reste prioritaire sur les bâtiments en escale de routine. Le préavis d’appareillage est de l’ordre de 15 minutes ;
+L’encombrement de la darse Albicini et la présence de navires de croisière amarrés le long de la digue ont naturellement imposé l’utilisation des moyens. La manœuvre fut aisée dans ces conditions météorologiques mais aurait pu se compliquer si le vent avait forci du fait de l’espace de manœuvre relativement restreint.
+
+OBSERVATIONS DU COMMANDANT
+
+
+
+
+
+
+### SOURCE: Fiche manoeuvre  Civitavecchia 20120126 QUAI 13.doc
+ACCOSTAGE CIVITAVECCHIA
+
+
+CIVITAVECCHIA 13 BIS NORD
+
+
+
+METEO
+Vent très faible décollant (Sud).
+
+SITUATION DU BATIMENT
+2 DP
+MOYENS PORTUAIRES
+2 remorqueurs
+
+OFFICIER QUI MANŒUVRE
+LV David – pilote
+
+
+DESCRIPTION DE LA MANŒUVRE.
+
+Prendre les moyens en flèche immédiatement après avoir franchi la jetée.
+Aller se retourner dans le bassin d’évitage, puis venir s’accoster Bd à quai.
+
+
+
+OBSERVATIONS DE L’OFFICIER DE MANŒUVRE
+
+La préparation de la partie manœuvre de l’escale s’est faite exclusivement avec l’officier de liaison de la capitainerie. Il s’agit d’un officier de marine affecté à la capitainerie. Il est fiable et de bon conseil.
+
+Contact a été pris sur VHF 14 deux heures avant l’heure annoncée d’arrivée. Le port a demandé d’attendre à l’extrémité du DST que le pilote ne soit à bord avant de s’engager.
+Une marque spéciale figure à l’entrée du port, qui délimite la zone praticable selon le pilote.
+La prise des moyens a eu lieu dans le nord de la jetée. Elle a été rapide, les deux remorqueurs fournissant leur remorque.
+Un fléchard à l’avant en axial et un sur tribord à l’arrière.
+Retournement effectué principalement à l’aide des moyens, le bâtiment ne contrôlant que son erre avec les machines.
+Croisement d’un ferry entrant, DPX dans le Nord du chenal.
+Présentation à quai sans observation. En raison du manque de deux défenses sur le quai il a été nécessaire de reculer d’un bollard afin de faire reposer l’arrière sur les défenses du quai. A l’avant une yokohama a été ajoutée par le pilote immédiatement à l’issue de la manœuvre à la demande du bord.
+
+
+
+COMMENTAIRES DU COMMANDANT
+
+
+SCHEMA DE LA MANŒUVRE
+
+
+
+
+
+
+
+
+
+ACCOSTAGE CIVITAVECCHIA
+
+PLAN D’AMARRAGE
+CIVITAVECCHIA 13 BIS NORD
+
+
+
+METEO
+Vent collant maximum 15 noeuds
+
+SITUATION DU BATIMENT
+Bd à quai
+MOYENS PORTUAIRES
+
+
+OFFICIER QUI MANŒUVRE
+/
+
+DESCRIPTION DE L’AMARRAGE ET DU QUAI
+Quai 13 bis nord en état moyen.
+Il manque de deux défenses fixes au milieu du quai.
+Les deux défenses manquantes ont visiblement été arrachées. Situées au milieu du quai, leur absence présente un danger pour la coque car il s’agissait de rouleaux dont les fixations en acier sont saillantes.
+Le quai est dragué à environ 24m (observé en plongée).
+
+
+
+
+
+
+
+
+COMMENTAIRES DU COMMANDANT
+
+
+
+
+APPAREILLAGE ACIVITAVECCHIA
+
+
+CIVITAVECCHIA 13 BIS NORD
+
+
+
+METEO
+Vent collant du NE 5 à 10noeuds, mer 1
+
+SITUATION DU BATIMENT
+2 DP
+MOYENS PORTUAIRES
+2 remorqueurs en flèche (Vestaso et Civitavecchia)
+
+OFFICIER QUI MANŒUVRE
+LV Thomas Desessarts
+
+
+
+DESCRIPTION DE LA MANŒUVRE.
+
+Pilote embarqué par voie maritime, avec 15 min de retard…
+Remorqueurs pris en flèche AV et Td AR, avec leurs remorques.
+Largué partout, décalé du quai puis largué les remorqueurs.
+
+Les remorqueurs manœuvrent en puissance, surtout le Civitavecchia qui était à l’arrière. Leur gréement est de bonne qualité (câble en acier puis spring synthétique). L’emploi de leur gréement est à rechercher, étant donné la puissance !
+Pilote très correct, qui avait briefé ses remorqueurs à l’avance de manière efficace. Bonne communication entre l’officier de manœuvre et le pilote. Les remorqueurs ont été rapides à exécuter les ordres du pilote.
+
+
+Remorqueur Vastaso en flèche à l’avant
+
+
+Remorqueur Civitavecchia en flèche à l’arrière (annoncé 4200ch, 300t) 
+
+
+COMMENTAIRES DU COMMANDANT
+
+
+
+
+### SOURCE: quai (NXPowerLite).ppt
+amarrage
+Quai Michelangelo
+Branchement eau
+amarrage
+défense
+Quai nord
+Quai Amerigo Vespucci
+Quai Guglielmotti
+Quai portes conteneurs

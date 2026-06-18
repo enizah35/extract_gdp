@@ -1,0 +1,703 @@
+### SOURCE: DJEN DJEN.doc
+
+Guide particulier du port de DJEN DJEN 
+                       (Port de commerce de Jijel, Algérie)
+
+Edition : 2021                                                
+
+Dernière correction : janvier 2021
+
+Derniers Bâtiments ayant fait escale dans ce port :
+
+ACHERON						Avril  2011 (exercice Raid Hamidou)
+DUPLEIX                                                                 Mai     2013 (exercice Raid Hamidou)
+PLUTON						Juillet 2016 (exercice Raid Hamidou plongeurs)
+ACHERON                                                               Janvier 2021 (exercice Raid Hamidou)
+
+Sommaire
+
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES
+
+ANNEXE 1 – Prises de vue 
+ANNEXE 2 – Panoramiques
+ANNEXE 3 – Points SENIN des extensions portuaires
+ANNEXE 4 – Briefing manœuvre du PLUTON
+
+1 . APERÇU GENERAL
+
+Généralités historiques et géographiques
+ 
+Situé à l’Est de l’Algérie, le port de DjenDjen, avec sa position géographique de 36° 51’ Nord et 005° 54’ Est, bénéficie d’ une place stratégique à moins de 50 miles de la route maritime reliant le canal de Suez au détroit de Gibraltar. Il est le dernier port commercial construit en Algérie après l’indépendance et considéré localement comme le plus important ouvrage portuaire en Méditerranée en termes d’espaces et eau profonde. Sa construction décidée au cours de la décennie 70, a débuté en 1984 pour s’achever en 1992, s’inscrit dans le cadre de l’accroissement des capacités portuaires de la région Centre/Est.
+Il est à : - 10 Km du chef-lieu de la wilaya de JIJEL ;- 350 Km à l’est d’Alger ;- 40 Km de la zone industrielle de BELLARA ;- 900 Km de Hassi Messaoud
+Il partage un vaste hinterland avec les ports voisins à savoir le port de Bejaia et Skikda. Sa zone d'influence recouvrant une grande région de l’Est et le Sud-Est qui comprend les Hauts plateaux avec son potentiel industriel et les plates formes pétrolières du Sud. C’est dans cette perspective, que la réalisation de la pénétrante (RN 77) communément appelée l’autoroute du port va favoriser l’extension de l’hinterland du port jusqu’à des régions très éloignées. 
+Cette position lui confère un rôle privilégié dans le futur terminal de transbordement de conteneurs qui est en cours de réalisation de jouer pleinement son rôle comme hub pour les trafics transcontinentaux.
+Le port de Djen Djen se trouve aussi dans une zone excentrée adossée à une réserve foncière de plusieurs centaines d’hectares dédiée aux futures zones logistiques qui vont être érigées comme support de l’activité de transbordement
+
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+Acheron – Janvier 2021 :
+La carte ENC du port de commerce de Djen Djen n’existe toujours pas, idem pour la carte papier. La seule carte utilisable est la 3023 ch 108. 
+En revanche celle du port de JIJEL existe bien dans le portefeuille de complément (GB 1712) ainsi que la cellule ENC correspondante. La carte marine algérienne doit être éditée depuis 10 ans par le service hydrographique mais celle-ci n’a toujours pas vu le jour.
+
+2.2. – Caractéristiques particulières.
+Acheron – Janvier 2021 : Une escorte des gardes côtes algériens est présente avant d’entrer dans les eaux territoriales. L’atterrissage peut se faire au radar à partir de 15nq sans difficulté particulière, la côte ressort très bien. La route au 170° sur l’usine de céréales permet un bon axe de présentation jusqu’à la prise de pilote (36°51.5’N – 005°55.5’E). Le deuxième axe au 250° sur le feu rouge intérieur du port permet de franchir les passes sereinement. 
+Le trafic est très faible, quelques pêcheurs sur zone.
+
+          
+Escorte gardes côtes					Usine de céréales – route au 170°
+
+
+Entrée des passes – route au 250°
+
+Acheron – janvier 2021 : Les pilotes parlent très bien français.
+Toutefois le pilote de l’accostage donnait des ordres de barre et de vitesse en anglais d’un ton sec au chef de quart. Plus tard, ce dernier s’est adressé en français à l’officier de liaison. De plus, il a été inexistant lors de la manœuvre d’accostage, la plupart du temps au téléphone.
+Dans le cadre du COVID-19, une équipe de deux soignants est montée à bord pour prendre la température à tout l’équipage avant d’accoster.
+
+2.3. – Mouillages extérieurs.
+Acheron – Janvier 2021 : Aucun mouillage effectué cependant les fonds sont de bonnes tenues (sable) juste devant la jetée avec une profondeur entre 20 et 30m.
+
+2.4. Heure en service
+L’heure en service est l’heure Alfa toute l’année.
+
+2.5. Veille radio
+Acheron – janvier 2021 : Un bon contact a été effectué avec les autorités portuaires 2 heures avant l’accostage sur canal 16 dégagement 14 indicatif « port de Djen Djen ». Les pilotes veillent quant à eux canal 12 indicatif « Djen Djen pilot » ou « pilote Djen Djen ».
+
+3.ENTREE AU PORT
+
+3.1. Salut et honneurs
+NEANT (port de commerce)
+
+3.2. Pilotage
+Le pilotage est obligatoire pour tous les navires et assuré de jour comme de nuit. Le pilote parle français. L’HPA doit être signalée 24h à l’avance. Selon le SH 93.1, le contact se fait sur la VHF canal 16, avec un dégagement sur la fréquence de travail canal 14.  Dans la pratique (2011), la VHF canal 14 a été pris comme canal de travail.
+La prise de pilote s’effectue à 1 nautiques à l’ENE de l’extrémité de la jetée NORD. 
+Le remorqueur est systématiquement présent même s’il n’est pas demandé.
+Achéron – avril 2011 : Excellent contact avec le pilote 
+Dupleix – mai 2013 : Excellent dialogue avec le pilote. Il parle français et parle en français avec les remorqueurs. Le pilote à bord était pilote dans ce port depuis 1997. Il a été de très bons conseils durant toute la manœuvre. Le port étant en plein travaux et la carte n’étant pas à jour, le chef de quart a été obligé de naviguer sur ses éléments. Le pilote prenait en compte les demandes du bord et manœuvre bien ses remorqueurs. La manœuvre s’est déroulée dans le calme.
+
+
+
+Pluton – Juillet 2016 : 
+Le pilote est très compétant et informe le bord pour l’accès 
+dans le port, toujours en construction. 
+Attention, il a pour habitude d’effectuer son travail de pilotage
+en prenant la manœuvre à bord des bâtiments et il a donné des 
+ordres au barreur sans prévenir
+
+3.3. Remorquage
+Les remorqueurs sont au nombre de trois.
+2 remorqueurs de 2750 CV et 1 remorqueur de 1700 CV
+3 vedettes de pilotage et 4 vedettes de lamanage
+
+Achéron – avril 2011 : Même s’il n’a pas été demandé, un remorqueur est venu à proximité du bâtiment lors de la présentation finale.
+Dupleix – mai 2013 : les remorqueurs, 2 Voight de 2750 CV, 32T de poussée, ont été pris au niveau des passes. Les remorqueurs travaillent bien, de manière souple, obéissent de façon réactive aux ordres du pilote. Le bord à du fournir les remorques sur les deux plages. Ils ont demandé à avoir au moins 30m de remorque à l’avant et 40m à l’arrière. Les remorqueurs récupèrent la remorque une fois qu’elle est en pendante à l’extérieur. Cependant, lors du largage de la remorque, les remorqueurs n’ont pas attendu que les équipes de plage les reprennent au fur et à mesure, ils ont tout largué à l’eau.
+
+Pluton – Juillet 2016 : 
+Même chose que pour l’Achéron en 2011. La présence du remorqueur a dû être rémunérée.
+
+        
+
+Acheron – Janvier 2021 : la présence du remorqueur a été rémunéré. 
+
+Remorqueur 2750cv
+
+3.4. Conditions d'accostage
+Les  bâtiments  de  guerre en escale sont  amarrés au  poste 1 à 37 du quai OUEST (partie la plus au sud du quai juste avant la darse de repli des embarcations portuaires, (voir photos).
+
+01- Ouvrages de protection :
+
+- Digue Nord Ouest 3400 m- Digue Est 1150 m
+
+02- Accès :
+
+Passe d’entrée de 240 m
+
+Chenal d’accès de -19,30 m de tirant d’eauCercle d’évitage de - 18,80 m de tirant d’eauSurface du bassin de 180 ha
+
+
+03- Ouvrages d’accostage :
+
+Désignation
+Longueur
+Largeur
+Tirant d’eau
+Surface Terre-plein
+
+Quai Général Cargo
+770 m
+200 m
+- 11 m
+15 ha
+
+Quai Mixte
+250 m
+300 m
+- 11 m
+7,5 ha
+
+Quai Ouest ou POSTE 1 à 37(ex : Sidérurgique)
+1060 m
+300 m
+entre -10,50 met -18,20 m
+30 ha dont6 ha revêtus
+
+Quai RoRo
+165 m
+
+
+
+
+
+
+
+Longueur linéaire de quai totale 20245 mSurface des terre-pleins 61 ha 
+
+NB : Tous les postes à quai sont reliés au réseau national de chemin de fer à travers une gare de triage de marchandises située à 500 m du port (source portuaire, la réalité est différente, ce sont plus des projets à moyens ou long termes).
+
+
+Energie : sous station principale de 6300Kva et 5 stations secondaires
+
+Grues mobiles de 90t et 65t et Portiques à céréales de 250t/heure
+
+Quai existants : 
+1 quai EST long de 770mètres, 11m de fond, orienté au 173/353 (Quai Général Cargo)
+Un slip en début de quai.
+
+
+
+1 quai OUEST long de 1060 mètres, 18 à 10 m de fond, orienté au 028/208 (POSTE 1 à 37)
+
+
+1 quai Mixte de 250 mètres, 08 m de fond, orienté au 170/350 et situé à l’EST de la partie centrale du port en cours de construction. Un slip en début de quai.
+
+
+
+1 quai RoRo de 165 mètres, orienté au170/350  et situé entre le quai Général Cargo et le quai Mixte EST. Un slip de part et d’autre du quai. 04 rampes pour relier les appontements circulaires.
+ 
+
+
+Quais prévisionnels à moyen ou long terme : 
+
+Quais supplémentaires par comblement de la partie centrale du port :
+2 Quais « cargo », 11 m de profondeur 
+	
+Installations spécialisées : silots à ciment : 12 000 t
+			       bacs à huile : 8 000t
+		  	       silots à céréales : 1 500 000 t
+       hangars : 6 000 m2
+
+Dupleix – mai 2013 : le DPX a accosté au poste 1 du quai ouest (partie la plus sud du quai) par faible vent de nord-est. Le vent n’a pas été gênant pour l’accostage mais la houle de nord-est résiduelle s’est fait ressentir dans la rade. Les équipes de quai travaillent bien et sont efficaces. 18m de fond ont été observés sur le sondeur quasiment jusqu’au quai où la hauteur d’eau était de 10.1m. Photo : zone d’évitage d’un diamètre de 600m.
+
+
+Achéron – avril 2011 : L’Achéron s’est évité sur place à 100 yards de son emplacement prévu, bâbord à quai au poste 1 par vent très faible
+
+Pluton – juillet 2016 : Accostage au quai Mixte par vent faible. Evitage sur place au niveau du poste d’amarrage.
+
+Acheron – Janvier 2021 : L’accostage au quai MIXTE A tribord à quai s’est déroulé sans difficulté. La télévision locale était présente sur le quai. Ne pas se fier à SENIN mais plutôt à l’optique. Il existe un décalage de 40 mètres entre la position finale et la position sur la carte.
+
+03- Ouvrages d’accostage : Longueur du quai mixte 620 mètres.
+Quai existants : 1 quai Mixte de 620 mètres, 08 m de fond, orienté au 170/350 et situé à l’EST de la partie centrale du port. Le quai est fini d’être construit. Un slip en début de quai. 
+
+Quai mixte 
+
+3.5. Amarrage
+
+POSTE 1 à 37: 
+Le quai est défendu par des défenses sous forme de défenses cylindriques ou de pneus de tracteur dépassant du quai de 50cm espacées d’environ 15 mètres et par des bollards séparés d’environ 25 mètres. 
+Les défenses du quai sont de mêmes dimensions que celles des quais à Toulon Milhaud 1 / 2 / 3. Par contre, la hauteur du quai, d’environ à 2,50m, fait que la coupée doit être disposée pont teugue (cas des BBPD). Il faut en revanche impérativement terminer la présentation parallèle au quai car le risque est de toucher de l’avant ou de l’arrière si la pointe est trop forte (hauteur du quai importante pour les petites unités).
+
+Dupleix – mai 2013 : La hauteur du quai est d’environ 2,5m, il est donc difficile d’appareiller en faisant avant sur la garde. Le quai est plein sur les 2,5m hors de l’eau mais semble avoir un décroché dessous de 2m en dessous. (photos quai ouest)
+
+QUAI MIXTE :
+Deux bollards espacés de 2 m, tous les 34 m 
+Hauteur de quai 2.4 m
+Deux Défenses cylindriques en cahoutchouc
+entre chaque doubles bollards, espacée d’environ 20 m
+Arrivée d’eau disponible
+Pas de tableau électrique 
+Un slip en début de quai
+
+Acheron – janvier 2021 : Le quai Mixte est bien défendu avec des défenses toutes les 10m à 1.5m au-dessous du quai. Les bollards sont espacés tous les 30m. La coupée a été placé pont Teugue. Le quai est sujet au ressac de 20 à 30cm par vent fort. Toutefois le maître du port apporte le Bulletin Météorologique Spécial en version papier. 
+          
+   
+
+3.6. Equipement des postes d'amarrage
+Pas de branchement d’eau disponible (en cours de création aux dires du pilote (2011)), ravitaillement possible par remorqueur (qualité de l’eau inconnue), compteur à bord.
+Pas d'alimentation électrique par le quai, un groupe électrogène neuf de fabrication chinoise a été mis en place (année 2011, 380V, 50 HZ), avitaillement fourni par une cuve à la tuyauterie percée de 2000 litres sans compteur, pleins manuel par jerricans bord.
+
+Pluton – Juillet 2016 : 
+Le PLUTON a pu se brancher en eau douce au quai Mixte.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Possible (2011) compte tenu des infrastructures du port actuelles dimensionnées pour les cargo et RORO de fort tonnage.
+
+
+
+
+. CONSIGNES DU PORT
+
+4.1. Autorités du port
+- capitainerie 24h/24 :
+Tèl: + 213 34 54 21 88 ou VHF 16 avec dégagement sur 14
+- pilotage : VHF 14
+- Direction du port : Mr TARTAR Bader eddine
+				EPJ Capitainerie du port
+				PO Box 87 JIJEL 18000
+				Tèl mobile : 00 213 0661 33 58 27
+				E-Mail : tartar_bader@hotmail.com
+
+pilotage : VHF 12
+
+4.2. Circulation du personnel
+La présence d’un important dispositif de sécurité empêche la circulation sur le quai de personnel non autorisé.
+
+4.3. Horaire des permissionnaires
+Il n’y a pas de permissionnaires en raison des risques d’attentats mais des excursions sont organisées par la marine algérienne (site des grottes de Jijel, zoo), le tout encadré par des militaires lors des déplacements.
+
+4.4. Tenue des permissionnaires
+Tenue civile lors des visites organisées par les autorités locales.
+Tenue 22 ou 24B suivant saison pour les réceptions officielles ou dîner offert à la base navale
+
+NOTA :
+- la marine algérienne porte une tenue kaki et une coiffe blanche.
+- les gendarmes sont en vert armée.
+- les douaniers en gris.
+- les policiers en bleu.
+- en hiver, la Marine algérienne porte une tenue bleue.
+
+4.5. Patrouilles - Lieux interdits
+Tous déplacements sont encadrés par un impressionnant dispositif de sécurité (convois)
+
+4.6. Consignes locales
+En  cas d'absence de l'Officier de liaison, traiter les problèmes  avec l’attaché de défense ou son adjoint 
+
+4.7. Incendie
+
+En 2013, un camion incendie est resté sur le quai durant toute l’escale du bâtiment.
+
+Acheron – janvier 2021 : En 2021, un camion incendie est resté sur le quai durant toute l’escale du bâtiment
+
+Pompier et groupe électrogène 
+
+4.8. Douane – Police
+Police secours :  : 17.
+En 20113 plusieurs véhicules de police sont restés en permanence sur le quai 
+
+4.9. Autorisations diverses
+Les plongées sous coque peuvent être effectuées tous les jours après autorisation des autorités militaires (prévoir un préavis de 24H).
+L’embarcation est fournie par la marine algérienne.
+Les plongeurs du bord ont été accompagnés pendant leur plongée par des plongeurs algériens, équipés de bon matériel.
+
+5.RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+
+a) Diplomatique et consulaire
+- Ambassade de France : (00 213) 21 69 24 88 (central))
+- Consulat général de France à Annaba, 1 rue Gouta Sebti 23000 ANNABA : (00 213) 38 86 05 83
+E-Mail: contact.annaba-fslt@diplomatie.gouv.fr, M. BUNEL (avril 2011)
+Site WEB : consulannaba.amfrance.org/site 
+- Diplomate d’Alger de  permanence à partir de 2l H : (00 213) 21 60 84 99).
+
+b) Militaires
+
+2013:
+Capitaine de vaisseau Xavier Monaque (AD) : 00 213 (0) 21 98 17 50
+E-mail : xavier.monaque@diplomatie.gouv.fr
+Lieutenant-colonel Melmoux (adjoint à l’attaché de défense): 00 213 770 700 126
+E-Mail : frederic.melmoux@diplomatie.gouv.fr u un de ses quatre adjoints interarmées dont un marin:
+MP Varachaud Alain (responsable trésorerie milfrance) : 00 213 770 700 128
+E-mail : alain.varachaud@diplomatie.gouv.fr
+
+2016 : 
+Colonel Vincent Roué (AD) : 00213 21 98 17 50 – 00213 770 70 01 25
+E- Mail: vincent.roue@diplomatie.gouv.fr
+Lieutenant-colonel Arnaud Beurivé (adjoint à l’attaché de défense) : 00213 21 98 17 50 – 00213 770 700 126
+E-Mail : arnaud.beurive@diplomatie.gouv.fr
+Adjudant-chef Dominique Halluin (assistant attaché de défense) : 00213 21 98 17 50 – 00213 770 700 128
+E-Mail : dominique.halluin@diplomatie.gouv.fr
+ 
+
+5.2. Autorités locales
+
+Général Idrissou, Commandant la Facade Maritime EST,
+
+5.3. Visites
+- Visite au commandant de la façade maritime EST (base navale de Jijel et région maritime de Jijel).
+- Visite en retour des autorités algériennes lors d’un déjeuner officiel.
+Il existe trois régions maritimes (ORAN - ALGER - JIJEL) -  Prévoir plusieurs cadeaux car chaque visite ou réception organisée est sujette à une remise de cadeaux allant du cadre photo au kilo de dattes...
+Les tenues et grades sont interarmées :
+- l croissant + 2 étoiles : Colonel  Appellation : "mon colonel".
+
+5.4. Presse et information
+2011 – Les différentes cellules de communication militaire (en lien étroit avec la presse locale) se sont déplacées pour l’arrivée de l’Achéron et les présentations officielles dès l’accostage.
+ - Suivi quasi permanent des opérations de plongée lors de l’exercice Rais Hamidou 2011 (photos, caméras)
+ - DVD résumant la semaine d’exercice offert par le SIRPA local qui a été copié et fourni à la FOSIT Toulon, 
+   OCF Alfan et OCR CECMED (avril 2011)
+6.RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+Il n’y a pas de délivrance de devise. Les factures du bord sont adressées à l’autorité consulaire.
+
+Pluton – juillet 2016 :
+Une délivrance de devises de 10000 DINAR par personne a été effectuée, sans encombre. L’assistant à l’attaché de défense a fourni les liquidités.
+
+6.2. Postes – Courrier
+Pas d’informations
+
+6.3. Téléphone
+Pour appeler d’Alger en France composer le 00 33 + le numéro sans le zéro.
+Pour appeler Alger de France composer le 00 213 + le NR à 8 chiffres
+En avril 2011, deux lignes fixes internationales et un téléphone portable ont été mis à disposition. 
+
+6.4. Transports locaux
+Pas d’information
+
+7.RAVITAILLEMENT
+
+7.1. Combustible
+Pas  de  bouche  sur le quai. Pas d’informations
+
+Acheron – janvier 2021 : Pas de bouche sur le quai. Ravitaillement avec caractéristiques conformes effectuées par la société NAFTAL 
+
+7.2. Eau
+Pas d’installations sur le quai (en construction aux dires du pilote). Livraison possible par le biais d’un remorqueur. La facture est payée par l'ambassade.
+
+Pluton – juillet 2016 : Arrivée d’eau douce au quai MIXTE. CR d’analyse d’eau fournie par les autorités du port.
+
+Acheron – janvier 2021 : Branchement en eau disponible sur le quai ravitaillement possible avec compteur fourni par le shipchandler. Aucune difficulté. 
+
+7.3. Electricité
+Pas d'alimentation électrique par le quai, un groupe électrogène neuf de fabrication chinoise a été mis en place (année 2011, 380V, 50 HZ), avitaillement fournis par une cuve à la tuyauterie percée de 2000 litres sans compteur, pleins manuel par jerricans bord.
+Dupleix - 2013 - Pas d’alimentation électrique par le quai. Les groupes électrogènes 380 V, 50Hz ne sont pas compatibles avec le réseau bord.
+
+Pluton – juillet 2016 : 
+Alimentation électrique 440V/50hz grâce à un câble en 3x16mm + terre. Le tout dans une boite de jonction disposée aux abords de la coupée. Raccordement de la boite à un tableau électrique situé au niveau de l’entrée du quai. Possibilité d’obtenir un groupe électrogène 400V/50hz. 
+Il n’y a pas de réseau 60hz disponible dans le port.
+
+Achéron -  janvier 2021 - Pas d'alimentation électrique par le quai, un groupe électrogène a été mis en place (Année 2021, 380V, 50 HZ), avitaillement fourni par camion-citerne effectué par le port. Une modification des cosses de branchement a dû être faite par le bord. 
+
+ 
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+La ship est présent dès l’accostage du bâtiment.
+Le catalogue fournisseur est correct. Les denrées, de bonne qualité, sont vendues à un prix 'européen'. L’agent est sérieux, présent et disponible sur son portable.
+La qualité des produits est excellente, à des tarifs particulièrement compétitifs. L'approvisionnement en fruits et légumes frais possible suivant saison. La qualité des viennoiseries est moyenne celle du pain mauvaise. 
+Coordonnées du SHip :
+Société Walship  SPA
+M. Imad LALOUI
+Tel : +213 (0) 23 54 35 07 ou 05  /  Mobile : +213 770 52 59 72 / Fax : +213 (0) 23 54 35 06
+Email : i.laloui@worms-dz.com / algiers@worms-dz.com
+Website : www.worms-sm.com
+
+Acheron – janvier 2021 : Le ship est présent dès l’accostage du bâtiment.
+L’agent est sérieux, présent et disponible sur son portable. 
+Les coordonnées ainsi que le nom de l’agent n’ont pas changé depuis 2013.
+
+7.5. Fournitures diverses
+Une benne est disponible sur le quai pour les détritus,
+Pompage des eaux usées : le shipchandler n’a pu fournir ce service durant l’escale du Dupleix en mai 2013. 
+
+Acheron – janvier 2021 : Une benne est disponible sur le quai pour les détritusPompage des eaux usées : L’Acheron n’a pas eu besoin d’utilisé ce service en janvier 2021.
+
+8.REPARATIONS
+
+Pas d’informations
+
+9.POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’informations
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Médecins :
+1 médecin hyperbariste présent à la base navale de Jijel parlant le français.
+Présence durant toute la durée de l’escale d’une ambulance sur le quai.
+
+9.4. Hôpitaux et formalités d'admission
+
+Pas d’informations
+
+9.5. Drogue
+Pas d’informations
+10.DISTRACTIONS
+
+10.1. Sport
+Selon la situation sécuritaire, les permissionnaires ne sont pas autorisés. Un match de football a été organisé lors de l’escale du Dupleix (2013), il oppose l'équipe du bord à une équipe de la marine algérienne de bon niveau.
+Match semi-officiel en présence des autorités locales, avec arbitres en tenue réglementaire. Prévoir cadeaux.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’informations
+
+10.3. Excursions
+La marine algérienne a mis à la disposition du bord un car pour visiter les grottes merveilleuses et le zoo de Jijel situé respectivement à 40 et 10 Kms du port (sous escorte militaire et policière).
+
+10.4. Spectacles
+NEANT
+
+10.5. Hôtels Restaurants
+Restaurant  “Al Jazira”.
+
+10.6. Cérémonies et fêtes locales
+Principales manifestations :
+Les  dates  du  calendrier  musulman se  décalent  d'une dizaine de jours supplémentaires  chaque année par rapport au calendrier grégorien et le ler Moharem,  jours  de l'an hégirien de l'année 1401 est tombé  le  9  novembre 1980.
+Par ailleurs, le jeûne du Ramadan est très scrupuleusement respecté en Algérie.  L'activité du pays est fortement ralentie pendant la journée ; en revanche, les soirées et les nuits peuvent être animées et bruyantes.
+Calendrier, fêtes, et réjouissances :
+Le tableau ci-après donne le nom des mois et la date des fêtes principales :
+1er mois                    : Moharem, le lO, Achoura
+2ème mois               : Safou
+3ème mois               : Rebia El Oues, le 12, Mouloud
+4ème mois               : Rebia El Tani
+5ème mois               : Djoumed Tel Oued
+6ème mois               : Djoumed El Tani
+7ème mois               : Châbane, le 30, Chabana, veille de jeûne annuel
+9ème mois               : Ramadhân, mois du jeûne annuel
+l0ème mois              : Chawâhm : le ler, Aîd Es Seghir
+l1ème mois              : Doul Kada
+l2ème mois              : Doul Hidja, le 10, Aïd El Kébir.
+L'Achoura :
+jour  des morts et du recueillement. L'après-midi les enfants reçoivent des jouets et des cadeaux. On évoque, au cours de la soirée, l'âme des ancêtres dans la joie.
+Le Mouloud :
+C’est la commémoration de l'anniversaire de la naissance de Mohamed.
+Le Ramadan :
+Période de jeûne diurne. On repeint à la chaux maisons et mosquées. L'animation succède à l'abstinence à la tombée de la nuit.
+L'Aïd es Seghir :
+(ou  Aîd  el Fitr) marque la fin du ramadan avec découverte de  la nouvelle lune.
+L'Aïd El Kébir :
+(ou  Aîd El Adha) a lieu quarante jours après l'Aïd es Seghir. On immole un mouton ce jour-là selon un rituel (orienté vers la Kaaba). Un grand  méchoui est ensuite préparé et le partage se fait avec les plus démunis.
+Le week-end commence le jeudi soir depuis 2010 (vendredi/samedi)
+En dehors de ces fêtes religieuses fériées, un certain nombre de festivités sont organisées à travers le pays..
+Fêtes légales (fériées) :
+ler janvier                      : nouvel an du calendrier chrétien.
+ler mai                            : fête des travailleurs.
+19 juin                            : anniversaire du 19 juin 1965.
+5 juillet                          : fête de l'indépendance.
+1er novembre                  : anniversaire de la révolution.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+11.CULTES – CIMETIERES
+
+Pas d’informations
+99% de la population est musulmane (pratiquantes ou non), 1% sont chrétiens ou juifs.
+La région de Jijel est réputée plus traditionaliste que les autres régions.
+Les autorités locales risquent de ne pas goûter aux aliments proposés par le bord si la viande n’est pas hallal.
+Le porc est exclu évidemment.
+L’alcool est le plus souvent refusé poliment.
+
+L’Achéron (2011) n’a proposé que du poisson lors du déjeuner officiel.
+
+ANNEXE I
+
+Mosquée 
+
+Cheminées usine électrique
+
+Capitainerie
+
+Port en travaux
+
+Mât radio avant entrée de port
+
+ANNEXE II
+
+Digue NW en venant du large
+D
+
+Digue NW dans le port
+
+Quai  Général Cargo, quai mixte en travaux et digue EST dans le port ,, 
+
+Quai Général Cargo 
+
+Quai mixte avecc travaux  (   (Seule partie finie: la plus à gauche)
+
+Quai RoRo et quai Général Cargo 
+
+ANNEXE III
+
+ATTENTION : les points GPS en WGS84 qui suivent sont tirés de l’OVERLAY (bâtiment à quai). Ils ne constituent qu’une indication approximative et ne peuvent en aucun cas être utilisés pour une navigation précise. 
+
+No.
+LATITUTE
+LONGITUDE
+
+1
+36°50.033N
+005°53.928E
+
+2
+36°50.011N
+005°53.859E
+
+3
+36°49.968N
+005°53.871E
+
+4
+36°49.959N
+005°53.829E
+
+5
+36°50.012N
+005°53.799E
+
+6
+36°49.747N
+005°53.074E
+
+7
+36°49.681N
+005°53.252E
+
+8
+36°49.633N
+005°53.217E
+
+9
+36°49.095N
+005°53.164E
+
+10
+36°49.435N
+005°53.259E
+
+11
+36°49.460N
+005°53.605E
+
+12
+36°49.179N
+005°53.670E
+
+13
+36°49.190N
+005°53.745E
+
+14
+36°49.200N
+005°53.749E
+
+15
+36°49.290N
+005°53.762E
+
+16
+36°49.195N
+005°53.783E
+
+17
+36°49.210N
+005°53.869E
+
+18
+36°49.647N
+005°53.800E
+
+19
+36°49.654N
+005°53.865E
+
+20
+36°49.818N
+005°53.830E
+
+21
+36°49.834N
+005°53.865E
+
+22
+36°49.658N
+005°53.902E
+
+
+
+### SOURCE: 160725 - Acc Djen-Djen.pptx
+BRIEFING MANŒUVRE DJEN-DJEN
+ACCOSTAGE DJEN-DJEN du 35 /07/2016 AU PDCM MANOEUVRE CRENEAU HORAIRE : 0740A – 0800A INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2DP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Bd PDS		: 7 m PDG		: 8 m SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV15 = 6,5 nds DISTANCE ARRET	: Immédiat SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE	: 18m avant le quai : 10m après le quai GENERALITES VENT	: NE 5 NDS HOULE	: NEANT NEBU : 1 VISI	: BV SOLEIL	: jour ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RENFORT TABLE 	   : RESPONS AIRE DE MAN	   : AV AR TENUE DU PERSONNEL	   : TPB ( coiffure au 		     PDMG) + EPI PDCM PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « Capitainerie de DJEN DJEN » Dégagement sur 14 1H avant accostage Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage Coupée : pont teugue SENIN: Cône des dangers du brief NAVRES DMP: du brief NAVRES MATERIEL A/O « Capitainerie de DJEN DJEN » INFONAUT A/O « Capitainerie de DJEN DJEN » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER CONSIGNE BN TITRE II IP 311 SENIN Guide du port DOCUMENTATIONS
+LES MOYENS Pilotine : Pilote  et présence d’un remorqueur obligatoire 1 équipe de quai
+Accostage milieu du quai Mixte (partie en jaune). Bb à quai, cap au N. POSTE 1 RoRo Mixte Général Cargo
+Accostage en AR pour un appareillage en faisant croupiat, retournement au plus proche de la position d’accostage T erminer la présentation parallèle au quai car risque de toucher de l’avant ou de l’arrière si la pointe est trop forte ( hauteur du quai importante pour les petites unités)
+Le quai Mixte Longueur: 350 m Orientation du quai: 170°, 350° Profondeur du quai : 08 m Doubles Bollards tous les 34 m D éfenses tous les 20 m Hauteur 2,4 m ORDRE DE PASSAGE DES AUSSIERES: - GARDE AR, TRAVERSIER AV TRAVERSIER AR, GARDE AV POINTE AR PLUTON
+Avarie impactant la SECUNAUT avant accostage A/O CDT Contre indication capitainerie Djen-Djen Quai encombré CAS REACTIONS CONSEQUENCES CAS NON CONFORMES NO GO Avarie de barre			perte de la manœuvrabilité		                   commande secours HLM			personnel en danger		                   marquer l’homme, zodiac à l’eau Avarie électrique totale		perte de la barre			                   commande secours, différentier, ralentir Avarie MP			perte de manœuvrabilité		                   réduire l’allure, aide avec PE Avarie Loch mauvaise appréciation vitesse utiliser vitesse GPS
+9

@@ -1,0 +1,165 @@
+{
+  "port": {
+    "nom": "gabes",
+    "pays": "Tunisie",
+    "zone": "MEDCENT",
+    "lat": 33.95,
+    "lon": 10.0833
+  },
+  "quais": [
+    {
+      "nom": "Quai Nord",
+      "axe": "258°",
+      "type": "plein",
+      "longueur": "500",
+      "hauteur": "1,80 à 3,60 m",
+      "bollards": "Espacés de 27 mètres",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Ouest",
+      "axe": "350°",
+      "type": "plein",
+      "longueur": "560",
+      "hauteur": "1,80 à 3,60 m",
+      "bollards": "Espacés de 27 mètres",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Sud",
+      "axe": "255°",
+      "type": "plein",
+      "longueur": "900",
+      "hauteur": "1,80 à 3,60 m",
+      "bollards": "Espacés de 27 mètres",
+      "defenses": "Défenses cylindriques en caoutchouc",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CHAMPLAIN",
+      "Avril 1999"
+    ]
+  ],
+  "photos": [
+    "photos/vue-aerienne-port-industriel-gabes.jpeg",
+    "photos/vue-aerienne-zone-industrielle-port-gabes.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "33.95, 10.0833",
+    "port_apercu": "Gabès est situé à mi-chemin entre le Moyen-Orient et le Maroc, en Tunisie. La ville s'est développée grâce à son oasis et à son port, redevenant un centre économique important après l'indépendance en 1956. Le port moderne a permis le développement d'industries variées.",
+    "att_carac": "Le balisage des îles Kerkennah est identifiable au radar à partir de 5-6 nautiques. La plate-forme d'Ashtart est visible de nuit à 30 nautiques. Mouillages possibles dans la baie de la Skhira et devant le vieux port.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Dégagement sur chenal 12"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF chenal 12",
+    "ep_pilotage_obs": "Les pilotes sont de valeur moyenne et parlent français. La pilotine ne sort qu'au dernier moment en cas de houle.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Un seul remorqueur est généralement disponible. Puissance réelle de 500 et 600 CV.",
+    "rav_comb_dispo": "Partiel",
+    "rav_comb_types": "Gazole, Essence",
+    "rav_comb_obs": "Fourniture par camion citerne de 20 tonnes par la société ESSO.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable mais calcaire",
+    "rav_eau_obs": "Quatorze bouches à eau douce. Branchement par raccord type Guillemin de 60. Pression de 3 bars.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Ambulance de l'hôpital de Gabès - Tel: 72 700, Allô ambulance - Tel: (05)278 777 - (05)284344, Bon Secours - Tel: (05)277700",
+    "med_hopitaux": "Hôpital civil - Tel: 72 700, Clinique de 30 lits - rue Mongi Slim - Tel: 71 420",
+    "telephones": [
+      [
+        "Capitainerie",
+        "72 366",
+        ""
+      ],
+      [
+        "Consulat général de Sfax",
+        "(04) 20.788",
+        ""
+      ],
+      [
+        "Ambassade de France en Tunisie",
+        "(00 216 71) 358 111",
+        ""
+      ],
+      [
+        "Gouverneur de Gabès",
+        "(05) 20 300",
+        ""
+      ],
+      [
+        "Président de la municipalité",
+        "(05) 20.853",
+        ""
+      ],
+      [
+        "SOGECOR",
+        "(05) 21.447",
+        ""
+      ],
+      [
+        "Hôtel OASIS",
+        "20 381",
+        ""
+      ],
+      [
+        "Hôtel CHEMS",
+        "20 547",
+        ""
+      ],
+      [
+        "Hôtel NEJIB",
+        "21 590",
+        ""
+      ],
+      [
+        "Hôtel ATLANTIC",
+        "20 034",
+        ""
+      ],
+      [
+        "Hôtel CHELA",
+        "20.442",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie - Directeur - Tel: 72 366",
+    "cp_circulation": "Aucun accès au port de Ghanouch n’est contrôlé. Présence de policiers ou de douaniers à proximité du bâtiment.",
+    "cp_locales": "",
+    "cp_incendie": "Poste de pompiers civils près du complexe industriel. Remorqueurs équipés de canons à eau.",
+    "cp_douane": "Liste détaillée du personnel présent à bord demandée par les services de l’immigration et de la police.",
+    "cp_autorisations": "",
+    "cultes_lieux": "Mosquées nombreuses à Gabès. Accès interdit aux non-musulmans.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.812,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cp_locales",
+      "cp_autorisations",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      }
+    ]
+  }
+}

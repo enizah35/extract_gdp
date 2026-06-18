@@ -1,0 +1,89 @@
+{
+  "port": {
+    "nom": "pozzallo",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 36.7292,
+    "lon": 14.8389
+  },
+  "quais": [
+    {
+      "nom": "Diga Foranea",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Amortisseurs en caoutchouc contenant des lames d’acier.",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/carte-maritime-amers-entree-pozzallo.jpeg",
+    "photos/cranes-port-pozzallo-vue-mer.jpeg",
+    "photos/entree-bateaux-mur-port-pozzallo.jpeg",
+    "photos/pilote-maritime-pozzallo-almak.jpeg",
+    "photos/remorqueur-port-pozzallo-mer.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.7292, 14.8389",
+    "port_apercu": "Pozzallo est un port situé en Italie, sur la côte sud de la Sicile. Il est caractérisé par un climat méditerranéen typique avec des étés chauds et secs et des hivers doux et humides. Le port est un point d'accès important pour le trafic maritime dans la région.",
+    "att_carac": "Un dispositif de séparation du trafic est établi devant Porto Grande, tangenté au Nord par une zone de prudence de rayon 1 NQ. Le chenalage est une caractéristique particulière du port.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Le pilotage est obligatoire pour les navires de 500 tnx ou plus. Le pilote embarque à 1 NQ à l’ESE de l’extrémité de la jetée principale.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Le port ne dispose pas de remorqueurs. En cas de nécessité, des remorqueurs peuvent être envoyés depuis Syracuse ou Augusta avec un délai d'environ 6 heures.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement par bouche sur le quai. Accès camions de carburant interdit sur le quai. Débit observé : 30m3/h. Fournisseur très réactif. Le Gazole est de bonne qualité.",
+    "rav_eau_dispo": "",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [],
+    "cp_autorites": "L’autorité maritime est le chef de la Capitainerie du Port de Pozzallo (Compamare Pozzallo).",
+    "cp_circulation": "",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.375,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_eau_dispo",
+      "rav_eau_qualite",
+      "rav_eau_obs",
+      "rav_elec_dispo",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "med_ssp",
+      "med_hopitaux",
+      "telephones",
+      "cp_circulation",
+      "cp_locales",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": []
+  }
+}

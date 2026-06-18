@@ -1,0 +1,369 @@
+### SOURCE: Kusadasi.doc
+
+Guide particulier du port de Kusadasi
+(Turquie)
+
+Edition : Mai 2004   
+                                       
+Dernière correction :                                       
+Octobre 2004                                                              
+
+Derniers bâtiments ayant fait escale dans ce port : 
+ORION                                                                         Mai 2004
+EV JACOUBET                                                     Octobre 2004
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+ Le territoire de la république turque s'étend sur deux continents : l'Europe et l'Asie. 
+Sur 780 000 km2 de superficie, 3 pct constituent la Turquie d'Europe et le reste (la péninsule anatolienne) forme la Turquie d'asie. Elle est bordée au nord par la mer noire, a l'ouest et au sud par la mer méditerranée (ou égée), au sud-est par les frontières qui la séparent de la Syrie et de l'Irak, et a l'est par les frontières avec l'Iran, la Georgie et l'Arménie. La Turquie d'Europe est limitée par la Grèce a l'ouest et la Bulgarie au nord. Ses deux célèbres détroits (les Dardanelles et le Bosphore) enserrent une petite mer intérieure (mer de Marmara) et mettent en communication la mer noire et la méditerranée.
+Les turcs, au lendemain de l'effondrement d'un empire ottoman mine par les questions nationales, parviennent, grâce a Mustapha Kemal et a l'armature militaire d'une société a tradition étatique, a éviter l'asservissement et a créer avec la Turquie moderne le premier etat-nation vraiment indépendant du monde afro-asiatique, après le japon. La naissance de la république est proclamée le 29 octobre 1923. mais sa modernisation intègre surtout les formes extérieures des institutions européennes et non ses fondements économiques, tout en demeurant tributaire de fortes pesanteurs sociologiques.
+La Turquie est une république multipartite. d'après la constitution de 1982, la grande assemblée nationale de turque se compose de 450 députés élus au suffrage universel pour 5 ans. Le chef de l'Etat est le président de la république, élu pour 7 ans par la grande assemblée nationale. Le pouvoir exécutif est confie au premier ministre, chef du gouvernement, assiste d'un nombre variable de ministres (13 ministres d'état et 15 ministres en 1991). La Turquie est divisée en 73 provinces (vilayet) a la tête desquelles est nomme un gouverneur (vali), représentant du gouvernement. Membre de l'OTAN (1952), de l'ocde et du conseil de l'Europe, la Turquie est le seul état du Proche-Orient a être lié a l'occident parun pacte militaire. La Turquie se veut européenne et souhaite devenir membre de l'union européenne.
+L'économie de la Turquie est fortement dominée par l'agriculture qui emploie 54 pourcents de la population active. La superficie des terres cultivées représente 37 pourcents du territoire (blé, orge, 
+tabac, betterave, coton...). L'industrie emploie 15 pourcents de la population active et connaît un développement remarquable. Le problème le plus grave est le chômage en zone rurale. En 2004 la population s'élève a 68 millions d'habitants, musulmane a 98pct. 
+Le port de Kusadasi est dédié aux ferries qui font ici une escale de quelques heures ou une journée. Le port est géré par une société privée qui s'attache à fournir les meilleures prestations à ses clients. Un effort particulier et ainsi porté sur les règles de sécurité. Le port accueille de très nombreux ferries durant la saison touristique :
+850 par an avant les évènements du 11 septembre 2001 
+250 pour les années 2002 et 2003
+350 en 2004 
+Les autorités du port espèrent revenir au niveau de l'année 2001 très rapidement.
+
+ ATTERRISSAGE
+
+2.1. Documentation à utiliser
+La carte turque 223, qui recouvre très exactement le golfe de Kusadasi. Cette carte possède un petit cartouche du port. Le cartouche de la carte turque 2231 (mouillage en baie de kusadasi) est identique.
+La carte française 7266, qui dispose d’un cartouche sur le port proprement dit de Kusadasi.
+
+2.2. Caractéristiques particulières
+Peu de caractéristiques observées. Kusadasi est un port ouvert sur sa baie, sans aucun promontoire, goulet ou jetée pour en protéger l’intérieur. Il n’y a donc pas besoin de rappeler en navigation en eaux resserrées. L usage de distances radar et des relèvements sur chutes de terre est à privilégier pour l atterrissage et l approche du port, car peu d’amers présents sur la carte ressortent réellement. Il existe une incohérence qui n'a pu être vérifiée entre la carte 223 et la carte gb 1057 a propos de la sonde de 7 mètres a l'ouest du fort.
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+La Turquie utilise l’horaire bravo (UT+2) en hiver, l’horaire Charlie (ut+3) en été. Le changement d’heure se fait au même moment qu en France (dernier dimanche de mars, et dernier dimanche d’octobre).
+
+2.5. Veille radio
+Contact du pilote en anglais sur VHF 12.
+Il est autorisé d’émettre au mouillage.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Il ne semble pas exister de batterie de salut.
+
+3.2. Pilotage
+La prise d un pilote est obligatoire pour les bâtiments de plus de 500 tonnes. Les bâtiments doivent communiquer leur HPA au moins une heure avant. Le pilote est contacté en anglais sur chenal 12. Il monte à bord en général au dernier moment pour la manœuvre d’accostage. Idem pour l’appareillage, lors duquel le pilote quitte rapidement le bord après la manœuvre. La pilotine du port de Kusadasi est de couleur rouge. 
+il est compétent et n'hésite pas a diriger l'équipe de quai lors de l'accostage.
+
+3.3. Remorquage
+Le remorquage est obligatoire pour les bâtiments de plus de 2000 tonnes. Le port dispose de deux remorqueurs, disponible à toute heure du jour ou de la nuit durant toute la semaine. 
+En novembre 2004, le Jacoubet n'a utilise qu'un seul remorqueur lors de ses manœuvres d'entrée et sortie du port : il était très souple dans ses mouvements.
+
+3.4. Conditions d'accostage
+Le port n’est pas protégé de la houle entrant dans la baie. Cette houle se lève en général vers midi. L accostage peut se révéler délicat en raison de l’important ressac. La partie sud du quai sud n'est utilisée que comme poste d'amarrage des remorqueurs et de la pilotine. 
+
+3.5. Amarrage
+L’amarrage s’effectue tribord ou bâbord à quai sans condition particulière.
+
+3.6. Equipement des postes d'amarrage
+Le quai est prévu pour les ferries de croisière. L’écartement des bollards est prévu en conséquence. Il est donc nécessaire de prévoir une certaine longueur d’aussières pour les pointes notamment. Des anneaux sont également prévus, ancres dans le quai, dans lesquels sont crochés deux anneaux de taille similaire, espacés entre les bollards. A utiliser pour les traversiers. En novembre 2004, les deux quais ont été rallonges de 20 mètres, ils sont bien équipés en bollards espacés de 20 mètres en moyenne.  
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le directeur du port est joignable au 0256 614 1025.
+
+4.2. Circulation du personnel
+Pas de limitation.
+
+4.3. Horaire des permissionnaires
+Pas de limitation.
+
+4.4. Tenue des permissionnaires
+Tenue civile. Moins rigoureuse que d’autres villes de Turquie, Kusadasi est une station balnéaire, ou de nombreux touristes circulent dans des tenues parfois plus qu’estivales. Conserver néanmoins une tenue correcte, notamment pour les visites de monuments ou de lieux de cultes. Ne pas oublier de se déchausser pour entrer dans une mosquée. 
+
+4.5. Patrouilles - Lieux interdits
+Il n’est pas nécessaire de constituer une patrouille. Aucun lieu interdit n a été communiqué à l’Orion lors de son escale par les autorités ou le shipchandler. Kusadasi vit essentiellement du tourisme, les autorités veillent donc à la sûreté des lieux. De fait, aucun incident n’a été relevé.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Appeler les pompiers au 110.
+
+4.8. Douane – Police
+On peut appeler la police en urgence au 155. Le téléphone du poste de police central de la ville est 0256 614 1231.
+Les quais sont situes dans une zone dédouané comprenant un magasin duty free (parfums, alcool et tabac). L'accès a cette zone est contrôlée : les permissionnaires sont tenus de passer sous un portique métallique avant d'y pénétrer.
+
+4.9. Autorisations diverses
+Les plongées sous coque ne sont autorisées qu’avec la présence d un plongeur turc d accompagnement. Pour obtenir une autorisation, contacter le directeur du port.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+- Diplomatique et consulaire :
+Ambassadeur de France a Ankara : Standard 0312 455 45 45.
+Consul général de France a Istanbul : 0212 292 4810.
+- Militaire.
+Attache de défense : (secrétariat 0312 438 8209, fax 0312 441 1244).
+Adjoint marine : 00 90 533 725 6692.
+Assistant : 00 90 533 725 6693
+- Personnalités françaises diverses, sociétés françaises.
+Pas d information.
+
+5.2. Autorités locales
+A) Autorités civiles :
+Préfet : 0232 425 2400.
+Maire : 0232 483 4461.
+Chef de la police : 0232 482 1312.
+B) Autorités militaires en 2004 :
+Commandant du Comsarsouth : VAE Lutfu Sancar  0232 446 0101.
+Commandant de la flotte égéenne : CA Huseyin Hosgit  0232 365 4136.
+Officier travaillant sur la préparation des escales : CV Cetin 
+Filbyrnu 0232 239 5744 (tel), 0232 238 6000 (fax).
+
+5.3. Visites
+En novembre 2004, l'escale du Jacoubet s'inscrivait dans le cadre de l'exercice Dogu Akdeniz : 
+des visites au préfet de la région, au vice-maire de la ville ainsi qu'au Cdt de la garnison de gendarmerie de Kusadasi ont été effectuées le premier jour. Le Jacoubet a également reçu a bord la consul honoraire de France a Izmir : mme Zeliha Toprak (de nationalité turque) accompagnée d'une délégation de dix personnes.
+
+5.4. Presse et information
+Le quotidien local le plus vendu à Izmir est celui du parti gouvernemental, le Yeni Asir. En seconde position mais loin derrière, le Egé express.
+Des quotidiens français (figaro, monde, l’équipe...) se trouvent dans les kiosques des alentours du port, de même que des journaux anglo-saxons, allemands, etc.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie turque est la lira, ou turk lirasi. 1 LT = 0.55 Euro
+Les euros sont par ailleurs acceptés dans la plupart des boutiques de souvenirs de la ville. Les commerçants ne cachent pas leur préférence pour la monnaie européenne, gage de stabilité a l instar du dollar. Beaucoup de magasins affichent d ailleurs leurs prix exclusivement en euros. Toutefois en dehors des magasins touristiques et du duty free du port, il est recommandé de régler en livres turques, en particulier dans les bars et les discothèques. L’usage de la carte visa est également très répandu. Le règlement sera alors effectué en livres turques (attention alors aux frais de change).
+La mise en place et la récupération des devises peut se faire au besoin via une procuration au shipchandler (ste gedon).
+
+6.2. Postes – Courrier
+Il est conseillé de se procurer les timbres auprès de la poste locale. Pour envoyer du courrier en France, il est impératif de demander des timbres spécifiques pour les envois à l’étranger appèles franza pul 
+Une poste (PTT) se trouve à cinq minutes de marche du port, prés du poste de police (polis). Une boite aux lettres se trouve à l'entrée.
+En novembre 2004, le Jacoubet a envoyé une dépêche via le shipchandler.
+
+6.3. Téléphone.
+Des cabines téléphoniques se trouvent juste à la sortie du port, et il est aisé d’en trouvé un peu partout ailleurs. Il est conseillé d’acheter les cartes à la poste. Deux types de cartes sont en vente : à puce ou magnétiques. Acheter de préférence celles à puce, car les magnétiques, de mauvaise qualité, ne passent pas toujours dans les cabines.
+Pour le personnel disposant de cartes France télécom à débit sur compte domicilié, il est indispensable d’acheter une carte turque pour obtenir la communication dans les cabines.
+Pour téléphoner de Turquie en France : 00 (tonalité) 33 + le numéro du correspondant.
+Pour téléphoner de France en Turquie : 00 (tonalité) 90 puis 232 + le numéro du correspondant.
+
+6.4. Transports locaux
+Pour le taxi, il est conseillé de posséder de la monnaie, mais surtout de surveiller le conducteur.
+On trouve des voitures sans chauffeur à des tarifs moyens : 60 euros par jour (europcar, dans le centre ville) . Les réservations faites par le biais du shipchandler donnent droit à 10 pour cent de réduction.
+Limitation en ville : 50 km/h.
+Sur route et autoroute : 90 km/h.
+La conduite est très méditerranéenne : le klaxon est ainsi très utilisé, notamment à la place du clignotant. Il est également possible de louer des scooters dans le quartier du port, pour des prix honorables (environ 15 euros par jour). Attention toutefois : les scooters ne sont jamais assurés. En cas d accident, la charge financière est tout entière à la charge du conducteur. Par ailleurs, il est nécessaire de savoir qu en Turquie, en cas de blessure ou de décès d’un passager, le conducteur est immédiatement incarcère et placé en détention préventive en attendant son jugement, même si sa responsabilité n’est pas engagée.
+
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le fournisseur est la marine turque, ou la société Kalkanlar (tel. 0531 912 1240). L Orion, qui avait un bâtiment étranger à couple, a été livre par barge automotrice, qui ne disposait pas de raccord OTAN, mais d’une Bride dn 60. Débit de la pompe : environ 60 m3/h. La longueur de manche n’était pas suffisante pour cette configuration, ce qui a retardé le transfert d’une journée. Le quai n’est pas protégé de la houle, et la barge effectue donc des mouvements de plate forme importants, rendant l’opération malaisée. Le ravitaillement par camion citerne depuis le quai est donc à privilégier.
+Les bâtiments espagnols et italiens accompagnant l Orion ont été ravitaillés par camion citerne, appartenant à une autre société que celle de la barge.
+A savoir : les autorités turques sont très sévères quand aux pollutions de toutes sortes, et en particulier d’hydrocarbures. D’importantes amendes sont prévues en plus des frais de nettoyage en cs de pollution par hydrocarbures.
+
+7.2. Eau
+Un collecteur eau douce est à poste fixe sur le quai. L’Orion était relié grâce à un montage serflex et à un raccord Guillemin dn 40 fournis par le bord. Le compteur et la manche de raccordement au collecteur étaient fournis par les autorités portuaires. Ce collecteur est alimenté en permanence.
+
+7.3. Electricité
+Il n’y a aucun tableau électrique ni groupe électrogène sur le quai. Le batiment est donc resté sur le courant bord durant l escale.
+
+7.4. Vivres - coopératives - coquerons – fournisseurs
+La société Gédon possède un monopole à Kusadasi pour l’approvisionnement en vivres des bâtiments en escale. Ses coordonnées sont :
+M. Argun Nadal 0533 270 0650 (portable) 0232 248 3411 (fax)
+M. Cem Ismen 0532 275 1632 (portable): c'est le représentant principal de la société gedon qui s'occupe de toutes les escales des bâtiments français en Turquie et mer noire. Il est entièrement francophone et très disponible. En outre, il connaît très bien la marine française et est très efficace pour débloquer toute situation. Les tarifs qu'il pratique sont en revanche très élevés.
+M. Tevflik Moran 0532 273 4331.
+Le bureau d’Izmir est joignable au 0232 421 48 58 (tél) 0232 463 8426 (fax).
+
+7.5. Fournitures diverses
+Pas d information.
+
+REPARATIONS
+Pas d information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation est correcte. Quelques restrictions : éviter de consommer de l’eau qui ne soit pas en bouteille capsulée, laver soigneusement ou peler les fruits. Vérifier que la viande est bien cuite avant de manger un sandwich achèté à un petit marchand. Se méfier des crudités.
+Les restrictions sont toutefois moindres a Kusadasi que dans le reste du pays. En raison de la présence importante de touristes étrangers, L hygiène sanitaire y est globalement meilleure.
+
+9.2. Règlement de santé
+Pas d information
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pour appeler une ambulance en urgence, téléphoner au 112.
+
+9.4. Hôpitaux et formalités d'admission
+- government hospital, tél. 0256 613 0702 ou 0256 421 8620.
+- kusadasi hospital, tél. 0256 613 2013 ou 0232 259 5959.
+
+9.5. Drogue
+Les turcs sont vraisemblablement peu consommateurs de haschisch et encore moins de drogues dites dures. Toutefois, il est bon de se méfier dans des villes comme Kusadasi, ou la présence de nombreux touristes peut tenter d’éventuels vendeurs. Pour les personnes non informées, la police turque est extrêmement sévère sur la question, y compris pour les étrangers.
+
+DISTRACTIONS
+
+10.1. Sport
+Deux complexes d’aquasport : aqualand et analand, se trouvent à Kusadasi.
+
+10.2. Clubs officiers - foyers du marin
+Pas d information.
+
+10.3. Excursions
+Le quartier du port regorge de boutiques pour touristes. Il est conseillé de marchander, car les turcs annoncent  d’amblée un prix très élevé, considérant le marchandage comme allant de soi. Se méfier des très nombreux articles de contrefaçon vendus dans le souk : les affaires peuvent paraître bonnes à première vue, mais les risques de lourdes amendes de retour en France sont réels.
+Pour les sorties du soir, deux rues sont plus particulièrement recommandées, toutes les deux à moins de 10 mn à pied du port. L’une répond au nom peu ambigu de Bar Street. Les nombreux Pubs Irlandais et les discothèques (regorgeant de touristes en particulier l’été) sont surs et les consommations y sont d’un prix raisonnable. Le risque d escroquerie est faible. 
+Par ailleurs, plusieurs sites antiques Greco romains se situent dans la région de Kusadasi. Le plus fameux est celui d’Ephese (vivement conseillé) situé à moins d une heure de voiture de la ville. Il est également possible de s’y rendre à vélo, ou dans un tour organisé. La société de shipchandler, Gédon, propose par exemple plusieurs formules à la journée, en car ou en minibus selon les disponibilités.
+Les sites les plus intéressants sont malheureusement envahis par les touristes de toutes nationalités tout au long de l’année.
+En novembre 2004, la municipalité de Kusadasi a mis gratuitement a la disposition du Jacoubet un bus 40 places pour emmener l'équipage sur le site d'ephese (accès aux sites payants). Un guide francophone 
+était également présent (60 euros pour la journée) : cette excursion a été très appréciée de l'équipage.
+
+10.4. Spectacles
+Pas d information.
+
+10.5. Hôtels restaurants
+- kismet otel 0256 618 1290 (proche du porte de pêche).
+- altinsaray otel 0256 612 7143 (proche du port, environ 15 minutes à pied).
+- korumar otel0256 618 1530 (sur la plage, a environ 2 km de Kusadasi).
+Les restaurants sont légions dans le quartier du port, de même que les échoppes à kebab.
+
+10.6. Cérémonies et fêtes locales
+Le 10 novembre est commémorée la mort d'Atatürk, père de la Turquie moderne. La fête nationale turque dite de la victoire a lieu le 29 octobre.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d information.
+
+CULTES – CIMETIERES
+Pas d information.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

@@ -1,0 +1,448 @@
+{
+  "port": {
+    "nom": "Palerme",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 38.1158,
+    "lon": 13.3614
+  },
+  "quais": [
+    {
+      "nom": "Quai Vittorio Veneto",
+      "axe": "266°/086°",
+      "type": "plein",
+      "longueur": "326",
+      "hauteur": "11-12",
+      "bollards": "15 bollards espacés de 21 m",
+      "defenses": "Défenses type Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Crispi 1",
+      "axe": "",
+      "type": "",
+      "longueur": "115",
+      "hauteur": "11,50-12",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Crispi 2",
+      "axe": "",
+      "type": "",
+      "longueur": "110",
+      "hauteur": "11-12",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Crispi 3",
+      "axe": "",
+      "type": "",
+      "longueur": "115",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Sammuzzo",
+      "axe": "",
+      "type": "",
+      "longueur": "350",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo trapezoïdale",
+      "axe": "",
+      "type": "",
+      "longueur": "304",
+      "hauteur": "9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Cala e Lupa",
+      "axe": "",
+      "type": "",
+      "longueur": "600",
+      "hauteur": "4-6",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo CT Bersaglière",
+      "axe": "",
+      "type": "",
+      "longueur": "530",
+      "hauteur": "4-7",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Diga Acquasanta",
+      "axe": "",
+      "type": "",
+      "longueur": "1200",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Bacino in muratera lato est",
+      "axe": "",
+      "type": "",
+      "longueur": "390",
+      "hauteur": "12",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Lato settentrionale Molo Nord",
+      "axe": "",
+      "type": "",
+      "longueur": "360",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Diga Foranea",
+      "axe": "",
+      "type": "",
+      "longueur": "983",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo Martello",
+      "axe": "",
+      "type": "",
+      "longueur": "215",
+      "hauteur": "28",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo Nord",
+      "axe": "",
+      "type": "",
+      "longueur": "550",
+      "hauteur": "7-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontile Cantieri n° 1",
+      "axe": "",
+      "type": "",
+      "longueur": "100",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontille Cantieri n° 2",
+      "axe": "",
+      "type": "",
+      "longueur": "150",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Allestimento",
+      "axe": "",
+      "type": "",
+      "longueur": "370",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Quattroventi",
+      "axe": "",
+      "type": "",
+      "longueur": "235",
+      "hauteur": "8-9",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Banchina Puntone",
+      "axe": "",
+      "type": "",
+      "longueur": "400",
+      "hauteur": "13",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontile S. Lucia",
+      "axe": "",
+      "type": "",
+      "longueur": "200",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pontille Piave",
+      "axe": "",
+      "type": "",
+      "longueur": "326",
+      "hauteur": "11,50-12",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LANGUEDOC",
+      "Février 2020"
+    ],
+    [
+      "COURBET",
+      "Octobre 2015"
+    ],
+    [
+      "CDT BOUAN",
+      "Mai 2013"
+    ],
+    [
+      "CDT BOUAN",
+      "Mai 2010"
+    ],
+    [
+      "ACONIT",
+      "Décembre 2009"
+    ],
+    [
+      "MONTCALM",
+      "Février 2009"
+    ],
+    [
+      "PM L’HER",
+      "Février 2009"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Juin 2007"
+    ],
+    [
+      "LA MOTTE PICQUET",
+      "Mars 2005"
+    ],
+    [
+      "VERSEAU",
+      "Août 2004"
+    ]
+  ],
+  "photos": [
+    "photos/activites-industrielles-port-palerme.jpeg",
+    "photos/antennes-colline-mont-pellegrin-palerme.jpeg",
+    "photos/bateau-pilote-port-palerme.jpeg",
+    "photos/bateaux-pilotage-jetee-port-palerme-2.jpeg",
+    "photos/bateaux-pilotage-jetee-port-palerme.jpeg",
+    "photos/batiment-portuaire-quai-palerme-navires.jpeg",
+    "photos/batiments-cotiers-port-palerme.jpeg",
+    "photos/batiments-et-quai-port-palerme.jpeg",
+    "photos/batiments-portuaires-ferry-palerme-quai.jpeg",
+    "photos/batiments-portuels-quai-palerme-ville.jpeg",
+    "photos/bitt-amarrage-quai-palerme.jpeg",
+    "photos/carte-maritime-amers-golfe-palerme.jpeg",
+    "photos/carte-mondiale-estompee-neutre.png",
+    "photos/carte-nautique-port-palermo-amers.jpeg",
+    "photos/chantier-naval-port-palerme-cranes.jpeg",
+    "photos/chantier-naval-port-palerme-montagne.jpeg",
+    "photos/chateau-ehiffa-vue-montagne-palerme.jpeg",
+    "photos/cranes-port-palerme-vue-large.jpeg",
+    "photos/fenders-quai-piave-nord-palerme.jpeg",
+    "photos/fregates-fremm-languedoc-port-fevrier-2020.jpeg",
+    "photos/insigne-fregate-langue-doc-palerme.jpeg",
+    "photos/panorama-cotier-palerme-port-urbain.jpeg",
+    "photos/panorama-industriel-port-palerme.jpeg",
+    "photos/panorama-port-palerme-montagnes-cranes.jpeg",
+    "photos/panorama-port-palerme-montagnes.jpeg",
+    "photos/patrouille-garde-cotiere-port-palerme.jpeg",
+    "photos/paysage-port-palerme-montagne-bateaux.jpeg",
+    "photos/pilote-maritime-palerme-en-action.jpeg",
+    "photos/pilote-maritime-palerme-en-route.jpeg",
+    "photos/plan-accostage-port-palerme-briefing.jpeg",
+    "photos/plan-amarrage-quai-piave-nord.jpeg",
+    "photos/plan-detaille-amarrage-port-palerme.jpeg",
+    "photos/plan-port-mercantile-palerme-docks.jpeg",
+    "photos/ravitaillement-navire-quai-palerme.jpeg",
+    "photos/remorqueurs-port-languedoc-palerme-fevrier-2020.jpeg",
+    "photos/silos-port-palerme-quai-batiments.jpeg",
+    "photos/soutenement-quai-port-palerme.jpeg",
+    "photos/theatre-municipal-place-palerme.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "38.1158, 13.3614",
+    "port_apercu": "Palerme est la capitale de la Sicile, située au fond d'une baie limitée par le cap ZAFFERANO et le mont Pellegrino. La ville, bien que très endommagée en 1943, conserve de nombreux témoignages des civilisations passées. Le port de Palerme est un port de commerce important avec un fort trafic de ferries.",
+    "att_carac": "Le port de Palerme est un port artificiel bien abrité, construit dans la partie Ouest d'une vaste baie ouverte au Nord-Ouest. Les approches du port sont saines, et plusieurs axes de présentation sont possibles. L'arche de la Villa Giulia et l'immeuble INA constituent des amers remarquables.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF 16",
+        "156.8 MHz",
+        "Contact initial"
+      ],
+      [
+        "VHF 11",
+        "156.55 MHz",
+        "Dégagement pour Palermo Port Control"
+      ],
+      [
+        "VHF 12",
+        "156.6 MHz",
+        "Contact avec les pilotes"
+      ]
+    ],
+    "ep_salut": "Aucun protocole de salut spécifique.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Les pilotes sont compétents mais peu habitués aux bâtiments de guerre. Ils peuvent être en retard en raison du trafic important.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "4",
+    "ep_remor_obs": "Les remorqueurs sont puissants mais leurs manœuvres peuvent être brutales. Ils travaillent en flèche ou en pousseur.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole marine",
+    "rav_comb_obs": "Le gazole est de bonne qualité et livré par barge. La société de livraison est COMMISSIONARI PETROLI.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est traitée à l'embarquement par le bord. En période de sécheresse, l'approvisionnement n'est plus assuré.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Aucune installation de distribution électrique n'est disponible.",
+    "med_ssp": "En cas de besoin d'assistance médicale, appeler la sécurité publique au 113.",
+    "med_hopitaux": "Hôpital militaire - 404 Corso Catalafine; Polyclinique - 39 via Filicuzza",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "+39-091-6043111",
+        ""
+      ],
+      [
+        "Commandant du port",
+        "+39-091-582944",
+        ""
+      ],
+      [
+        "Pompiers du port",
+        "+39-091-6376665",
+        ""
+      ],
+      [
+        "Police",
+        "113",
+        "Urgence"
+      ],
+      [
+        "Carabiniers",
+        "112",
+        "Urgence"
+      ],
+      [
+        "Urgence médicale",
+        "118",
+        ""
+      ],
+      [
+        "Hôpital militaire",
+        "+39-091-422648",
+        ""
+      ],
+      [
+        "Polyclinique",
+        "+39-091-6514444",
+        ""
+      ],
+      [
+        "Consulat de France",
+        "+39-091-583405",
+        ""
+      ],
+      [
+        "Centre culturel français",
+        "+39-091-586272",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port : Bâtiment à droite de la sortie du môle VITTORIA VENETO, 12 via FRANCESCO CRISPI. Commandant du port : Contre-Amiral du corps des directions de ports.",
+    "cp_circulation": "Aucune restriction à la circulation des permissionnaires. Les voitures de location ont accès aux quais.",
+    "cp_locales": "Les permissionnaires doivent être en possession de leur carte d'identité militaire et civile. Il est recommandé de se promener sans porte-documents, sacs et de prendre garde au matériel photographique.",
+    "cp_incendie": "Pompiers du port : 6, via Cavour, téléphone : +39-091-6376665.",
+    "cp_douane": "Les véhicules sortant et rentrant dans le port peuvent se faire contrôler par la douane. Police du port : téléphone : +39-091-6056411.",
+    "cp_autorisations": "Les plongées sous coque sont autorisées par la capitainerie par l'intermédiaire de l'officier de liaison. Contacter Palermo Harbour Master office sur VHF 16 avec l’indicatif « Palermo VTS » pour demander l’autorisation de plongée.",
+    "cultes_lieux": "Paroisse du port : Sant Pietro et Paolo Via Bentroegua; Principale église du Centre San Domenico - Piazza San Domenico; Eglise Evangélique Vaudoise del Pastore, Via Spezio; Eglise Evangélique - Méthodiste, Via Rosolino Pilo 22",
+    "cultes_cimetiere": "Un monument à la mémoire des 50 disparus du dirigeable \"DIXMUDE\" est érigé dans le cimetière de SCIACCA à 130 km de Palerme (près d'AGRIGENTE)."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "quais[1].type",
+      "quais[2].type",
+      "quais[3].type",
+      "quais[4].type",
+      "quais[5].type",
+      "quais[6].type",
+      "quais[7].type",
+      "quais[8].type",
+      "quais[9].type",
+      "quais[10].type",
+      "quais[11].type",
+      "quais[12].type",
+      "quais[13].type",
+      "quais[14].type",
+      "quais[15].type",
+      "quais[16].type",
+      "quais[17].type",
+      "quais[18].type",
+      "quais[19].type",
+      "quais[20].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.55)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

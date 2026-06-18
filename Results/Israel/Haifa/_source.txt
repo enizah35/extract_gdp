@@ -1,0 +1,1384 @@
+### SOURCE: HAIFA.doc
+
+Guide particulier du port de Haïfa
+(Israël)
+
+Edition : 1992                  
+                                
+Dernière correction :  
+Octobre 2019
+  
+Derniers bâtiments ayant fait escale dans ce port :
+COURBET				Janvier 2016
+SURCOUF		                	Février 2016
+JEAN BART				Avril 2016
+MONTCALM				Janvier 2017
+PLUTON				Juillet 2017
+GUEPRATTE                                    Septembre 2017
+AMETHYSTE ROUGE	Mai 2018
+LANGUEDOC                                  Juin 2018
+AUVERGNE				Octobre 2018
+LANGUEDOC				Février 2019
+DUPUY DE LOME                           Juin 2019
+LA FAYETTE				Octobre 2019
+LANGUEDOC 			Août 2022
+LANGUEDOC				Mars 2023
+
+SOMMAIRE
+
+1. APERCU GENERAL ET CARTE DE SITUATION
+
+2. ATTERRISSAGE 
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONE UTILE
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+9.1. – Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+9.2. – Cérémonies et fêtes locales.
+
+10. CULTES – CIMETIERES
+
+
+1.  APERÇU GENERAL
+
+Généralités historiques et géographiques
+HAIFA se situe à environ 160 km de JERUSALEM et à une centaine de km de TEL-AVIV dans le Nord. La frontière israélo-libanaise, lieu de nombreux accrochages armés, est à 80 km au Nord d'HAIFA, le plateau du Golan (anciennement syrien) à 70 km à l'Est de la ville. Le Mont Carmel surplombe HAIFA à une altitude de 546 m.
+La population de la ville est de 250 000 habitants sur les 4 600 000 en Israël (soit 5 % de la population israélienne). HAIFA se classe ainsi au 3ème rang national pour sa population, derrière les villes de TEL-AVIV et de JERUSALEM.
+Le climat, régnant sur Israël et plus particulièrement HAIFA, est de type méditerranéen.
+JERUSALEM : de 07 à 11° C en hiver - de 19 à 28° C en été ;
+EILAT : de 09 à 21° C en hiver - de 25 à 39° C en été.
+La langue officielle en Israël est l'hébreu, l'arabe étant bien sûr très employé également. Toutefois, la population maîtrise, pour la plupart, la langue anglaise, voire le français. Il y a 500 000 francophones dont 50 000 sont originaires de France.
+Histoire :
+Les premières traces de HAIFA remontent au 14ème siècle avant J.C. période à partir de laquelle, un petit port situé dans le voisinage actuel de la ville (TEL ABU HAWEN) prospère. Ce petit village se développe, au niveau du quartier actuel de Bat Gallim, proche du port, puis s'établit comme ville romaine. Le nom de HAIFA apparaît alors pour la première fois au troisième siècle dans la littérature talmudique (Talmud mot hébreu : commentaires sur la loi mosaïque fixant l'enseignement des grandes écoles rabbiniques).
+Durant ce 3ème siècle après J.C., HAIFA voit s'établir des communautés juives qui, semblerait-il, s’accroissent et finissent par ne faire qu'une.
+Au 11ème siècle HAIFA, devient un actif centre juif. Dès l'an 1100, HAIFA (la ville des Juifs jusqu'à présent) se joint avec des voisines musulmanes afin de repousser (vainement) une attaque croisée. HAIFA est alors occupée par les Croisés et commence à perdre de son importance. Au 18ème siècle le souverain local DAHU EL OMAR détruit la ville en grande partie, puis la reconstruit tout en la fortifiant. Ce n'est qu'avec le rapatriement de nombreux Juifs, exilés à l'étranger, que HAIFA commence vers la fin du 19ème siècle à s'étendre réellement, l'explosion démographique et industrielle est encore amplifiée par la construction d'un chemin de fer, reliant DAMAS à MEDINE au début du 20ème siècle.
+Le 14 mai 1948, Israël déclare son indépendance, le jour de l'expiration du mandat britannique sur la Palestine. S'en suit une guerre entre Israéliens d'un côté et Jordaniens, Syriens, Egyptiens de l'autre. A la suite d'une première trêve, HAIFA, en 1948, sera occupée par les troupes arabes, avant d'être peu de temps après, libérée (68 000 des 70 000 Arabes qui étaient établis à HAIFA quittent la ville).
+L'histoire de la ville d'HAIFA est par la suite identique à celle d'Israël : guerre de 1956 contre l'Egypte, guerre des 6 jours en mai 1967 où Israël prend le Golan aux Syriens, guerre du Kippour en octobre 1973. Les accords de "Camp David" entre BEGIN et AL SADATE début 1979 permettent un rapprochement israélo-arabe.
+Le pays vit aujourd'hui dans la hantise du terrorisme, omniprésent en Israël. Les manifestations palestiniennes, réprimées par la force par les Israéliens font régner un climat malsain sur le pays. A noter le 13 mai 1990 le saccage de deux cimetières juifs à HAIFA (250 tombes) qui provoqua un grand émoi dans la population.
+Politique et société :
+Politique : Israël a déclaré son indépendance le 14 mai 1948, jour de l'expiration du mandat britannique sur la Palestine. Le président est élu pour une durée mandataire de 5 ans, par la Knesset (chambre des députés). Le paysage politique d'Israël est à l'image du pays très varié. Très nombreux sont les partis politiques israéliens. Les principaux sont : le Maarakh (qui signifie l'alignement), le Likoud (qui signifie le rassemblement), auxquels on doit ajouter les partis religieux dont le plus important est le Hadfal.
+Religion :
+Israël correspond à un véritable melting-pot religieux. Ce mélange, se retrouve évidemment à HAIFA où les disproportions entre les différentes communautés religieuses sont importantes :
+- les Juifs (83 %),
+- les Musulmans (14 %) pour la plupart sunnites,
+- les Chrétiens essentiellement Catholiques et Orthodoxes,
+- les Bahaïs (quelques centaines) qui ont choisi la ville d'HAIFA comme capitale religieuse.
+Economie :
+Ressources - Aucun gisement de matière pétrolifère connu à ce jour. Le pétrole est importé, pour être raffiné à HAIFA.
+Le climat permet cependant la culture d'oranges, de citrons, et de pamplemousses dans les environs de la ville.
+Industrie :
+HAIFA est le centre de nombreuses industries lourdes : les raffineries de pétrole et de gaz contribuent à polluer l'air de la ville, réputé comme l'un des plus pollué d'Israël. De plus, se trouvent, à la périphérie, des usines de textile, d'équipement électrique et de taille de diamants.
+Ports et chantiers navals :
+Le port d'HAIFA est le principal port israélien de TEL-AVIV. Le trafic marchandises du port est varié et de provenance internationale.
+
+
+Vue n°1 : vue du port de Haïfa
+
+2 -  ATTERRISSAGE
+
+2.1. -  Caractéristiques particulières 
+
+En venant de l'Ouest, suivre la route recommandée par les instructions nautiques au 100 à partir du point 33° 02 N - 034° OO E ou au plus tard à 12 nq des côtes. 
+Procédure d’approche discrète :
+Une procédure d’approche discrète permet de s’affranchir des communications VHF indiscrètes lors de l’approche du navire vers le port de Haïfa.
+Pour cela, le bâtiment doit :
+transmettre par email à la MDD Tel Aviv 48 heures (ouvrées) avant l’accostage un document (diapositive ppt, image, pdf) détaillant le PIM d’approche, notamment les position/heure de l’unité à 50 nautiques et à 40 nautiques de Haïfa. La MDD transmet ensuite à la marine israélienne.
+lors de l’approche, initier un appel téléphonique à la marine israélienne à ces deux positions pour confirmer la position, le PIM et l’HPA, au numéro suivant : 00 972 (0)3 606 41 97.
+Une voie recommandée à double sens, axée au 124° / 304°, large d’environ 800 mètres, permet de rejoindre et de quitter le port de Haïfa. Cette voie sépare les zones de mouillage des gros bâtiments côté nord et des bâtiments de taille plus modeste côté sud.
+
+Amers - radar :
+L'atterrissage radar est aisé, la découpe de la côte est très caractéristique. St. Jean d'Acre au Nord de la baie, cap Carmel au Sud, permettent de prendre de bonnes distances radar.
+Amers optiques :
+- La brume matinale peut retarder le repérage optique des amers 
+- Le phare du cap Carmel 
+- Phare de la grande jetée.
+- La tour de contrôle de l’aéroport est difficile à repérer. En revanche, les deux grandes cheminées  à bandes rouges et blanches situées dans le port de Kishon sont très remarquables.
+ - le silo
+- Tour de l'université : grande construction isolée, à droite de deux tours jumelles en venant du large.
+- Tour de l'hôpital : bien repérée sur la carte anglaise par sa forme en Y, elle est blanche, très visible au pied de la pente et à son sommet apparaît comme crénelé.
+- Temple bahaï : 32°48'51" N - 034°59'6" E. Ce temple, porté sur la carte française, est un bon amer ; sa coupole dorée, sa position isolée à mi-pente au milieu de jardins, son architecture, en font un repère utilisable pendant toute l'approche.
+- Tower Building approximativement à la position 32°48.98’N – 035°00.17’E., visible de très loin et remarquable de par sa forme légèrement bombée avec deux pointes au sommet.
+
+Février 2015 – Rubis bleu : Les nouvelles jetées du port militaire sont d’une taille équivalente à celle qui existe pour le port, bien que sa représentation la fasse apparaitre beaucoup moins large sur SENIN.
+Le phare de Saint Jean d’Acre ne se distingue pas suffisamment pour être utilisé comme amer optique.
+
+
+Figure 2 : Haïfa vue du Nord-est
+
+
+Figure 3 : Centre océanographique
+
+
+Figure 4 : phare de Har Karmel
+
+Deux miradors non portés sur la carte sont situés sur la grande jetée aux positions : 32°49.52’N – 035°00.42’E et 32°49.53’N – 035°00.60’E.
+
+
+Figure 5 : les miradors vus de l'Est-nord-est
+
+Novembre 2013 – Casabianca
+Lors de l’atterrissage, l’écart en azimut entre les amers détaillés ci-dessus est réduit, mais en prenant les amers extrêmes, associés à une distance radar sur la pointe HaKarmel, un bon point peut être obtenu. Les autres amers caractéristiques situés sur l’avant (phare de Saint Jean d’Acre, port de Haïfa, immeuble blanc en position 32° 49,12 N – 035° 03 E) sont soit trop éloignés (notamment à cause de la brume matinale qui réduit la visibilité), soit cachés par la pointe de HaKarmel.
+Néanmoins, le profil de la côte et les points caractéristiques du port (jetées, quais, digues …) sont propices à la réalisation de points par distances radar et au suivi de la route par danning.
+
+Février 2015 – Rubis bleu : 
+A l’arrivée en matinée, la brume a effectivement retardée l’atterrissage. Les principaux amers se distinguant étaient alors la tour de l’Université, le Mont Carmel et l’hôpital (faible écart angulaire). Le radar est un complément nécessaire pour naviguer à l’optique.   Une navigation SNR GPS visualisation ECDIS avec contrôle optique/radar est à privilégier.
+A l’appareillage, l’après-midi, les amers se distinguaient bien, mais rapidement les faibles écarts angulaires ne permettent plus de faire des points optiques précis.
+
+Juin 2018 – Languedoc :
+La carte ENC n° GB 501585 est à jour des travaux en cours, mais la carte papier n’est pas à jour.
+
+Figure 6 : Carte ENC n° GB 501585
+
+
+
+
+Figure 7 : Principaux amers dans le secteur de Haïfa
+
+
+
+Figure 8 : Miradors de la jetée de Haïfa vus de l'Est-nord-est 
+(32°49.52’N – 035°00.42’E et 32°49.53’N – 035°00.60’E).
+
+Mai 2018 - SNA Améthyste
+De nuit, seul le phare de Har Karmel est véritablement reconnaissable.
+Les travaux de poldérisation réalisés à partir de 2017 sont quasiment terminés. Les délimitations sont mises à jour sur les cartes ENC et en pointillés sur la carte papier concernée.
+
+
+Figure 9 : Vues de la nouvelle jetée et du polder est de Haïfa
+
+Octobre 2018 – Auvergne :
+Les travaux de poldérisation sont toujours en cours, dans l’est comme dans l’ouest des passes d’entrée.
+
+Octobre 2019 – La Fayette :
+Le  chenal et le balisage de l’accès au port ont récemment été modifiés. Ces modifications ont été prise en compte sur l’ENC I1400305, cependant la correction de la carte papier GB1585 n’est pas encore parue (seule la suppression du balisage a été transmis).
+
+Août 2022 – Languedoc :
+La carte papier formalise le sens de circulation pour accéder au port, contrairement à la carte ENC GB 501585. Il est important de s’y référer avant de tracer la route sur l’ECDIS.  
+L’édition de la carte ENC (mars 2021) fait apparaitre dans le mode : (Affichage des cartes « COMPLET ») que les levées de sondes sont de haute précision (Niveau A1/CATZOG).
+
+2.2. - Veille radio
+La station de pilotage, dont l'indicatif est "HAÏFA PILOT STATION", veille les canaux 16 - 14 et 12.
+La Marine israélienne (HAÏFA NAVY) peut être contactée par VHF chenal 16 et 74. Enfin, conformément au guide pour l'établissement des liaisons entre les ambassades et les bâtiments de la marine nationale, une liaison est prise avec le poste AD de TEL-AVIV (indicatif WSE). Cette liaison possède les caractéristiques suivantes :
+- F1B simplex - fréquence : 8291, 1 KHZ ;
+- Saut de shift 425 Hz ou 200 Hz - 100 bauds - sans correcteur FEC 100 - en clair.
+Le numéro de téléphone du bureau radio/chiffre de l'AD TEL-AVIV est le suivant : 03.523.2466.
+
+Dans le cadre de la procédure d’approche discrète, une validation de la cinématique d’entrée dans les eaux territoriales israéliennes doit être envoyée au plus tard l’avant-veille, suivie, le jour de l’arrivée, d’un appel du centre de contrôle par téléphone à 50 puis 40Nqs des côtes, a/o OCDQ.
+
+La station de contrôle de la Marine israélienne appelle les navires à environ 30Nqs du port pour identification. Elle peut être contactée sur VHF 16 et 74 sous l’indicatif « HAIFA NAVY » ou  « ISRAELIAN NAVY ».
+
+Mai 2018 SNA Améthyste :
+Les patrouilleurs de la marine israélienne escortant les navires de guerre en route vers Haïfa veillent VHF 11. 
+
+Juin 2018 – Languedoc :
+La procédure discrète a été employée pour l’approche du port d’Haïfa, le Languedoc a envoyé, conformément au mail de l’ambassade, 48h avant sa cinématique et son PIM. Lors du transit dans le couloir recommandé, le Languedoc a appelé le centre de contrôle par téléphone à 50nq et 40nq des côtes (conformément à la procédure discrète).
+Une escorte nous a accompagné 5nq avant la prise de pilote.
+
+Octobre 2018 – Auvergne :
+Sur demande de l’ambassade, la procédure discrète a été utilisée. Les prises de contact ont été réalisées selon cette procédure.
+
+Août 2019 – Languedoc :
+La procédure discrète a été effectuée conformément au « modus operandi ». La marine Israélienne « Israëlian Navy » a contacté le bâtiment à 35 nautiques des côtes en employant l’indicatif international. Deux escortes FPB :
+« Super Dvora » puis « Defender » nous ont accompagné du chenal d’accès à l’entrée du port.  
+
+3.  ENTREE AU PORT
+
+
+Figure 10 : Vue du port de Haïfa
+
+
+Vue aérienne du port et de la base navale depuis l’Ouest. 
+
+Juin 2019 – Dupuy De Lome : A l’approche comme au départ du port d’Haïfa, une escorte est mise en place. Un patrouilleur Super Dvora ainsi qu’une vedette rapide de Police s’assurent de la protection du bâtiment jusqu’à deux nautiques des passes. 
+
+Vedettes rapide de la police maritime en escorte.
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Le pilotage est obligatoire et assuré en permanence. La confirmation de l’HPA se fait 30 minutes avant la prise de pilote, en appelant "HAIFA PORT CONTROL" sur VHF chenal 16. La station fait dégager sur VHF chenal 12. Lorsque le pilote est en route, la station fait dégager sur VHF chenal 14 (fréquence de travail avec les remorqueurs).
+Le pilote embarque entre 0,5 et 1,5Nqs au Nord du musoir du brise-lames.
+
+Février 2014 – Cassard :
+Le pilote s’est montré très directif. Lors de l’accostage, il a eu un défaut de contrôle du remorqueur en flèche arrière : alors que le bâtiment était quelques mètres du quai et passait ses aussières, ce remorqueur a tiré, faisant rapidement prendre 1 nd d’erre en arrière, qu’il a fallu casser en battant en avant.
+
+Avril 2015 – Cassard :
+Les manœuvres d'accostage et d'appareillage se sont bien déroulées. Cependant, les heures d’accostage et d’appareillage n’ont pas été respectées en raison de la priorité données aux porte-conteneurs. Dans les deux cas, les manœuvres ont été retardées de trois quarts d’heure. Le port d’Haïfa donne toujours la priorité aux « merchant vessels ».
+
+Octobre 2015 – Dupuy-de-Lôme : 
+Pas de remarque particulière sur les manœuvres d’accostage et d’appareillage qui se sont déroulées en toute autonomie et sans intrusion des pilotes, hormis la flexibilité des horaires annoncés par la station de pilotage (40 minutes de retard en entrée en raison d’une avarie moteur sur la pilotine et 30 minutes de retard en sortie).
+
+Janvier 2017 – Montcalm : 
+La manœuvre d’accostage s’est bien déroulée selon l’idée de manœuvre, les horaires ont été respectés. La manœuvre d’appareillage a été avancée d’une demi-heure. Le bord a été prévenu une heure en avance. Le pilote a été très directif et a pris la main dans la manœuvre de retournement. 
+
+Juillet 2017 – Pluton : 
+L’officier de liaison (Lt Commander plongeur démineur) faisait office de pilote. Le Pluton a effectué plusieurs mouvements pendant son escale de quinze jours. L’officier de liaison avait toujours au moins une demi-heure de retard et oubliait régulièrement de prévoir des lamaneurs.
+
+Mai 2018 - SNA Améthyste :
+Le pilote est embarqué à partir d’une embarcation pneumatique au niveau du point de prise de pilote présent sur la carte. Le pilote fait prendre l’attelage complet dès l’entrée dans l’avant-port. La manœuvre est réalisée en sécurité et en souplesse.
+
+Juin 2018 – Languedoc :
+Prise de contact dans l’entrée dans les eaux territoriales sur VHF 16 dégagement 11, à 3 nautiques puis à 1nq de la position de prise de pilote. Bon dialogue avec le pilote, calme, compétent et de bon conseil tout au long de la manœuvre.
+
+Figure 11 : pilotine (type 1)
+
+Octobre 2018 - Auvergne :
+Se montrer vigilant lorsque la pilotine vient à couple, en raison du devers de coque FREMM.
+Le pilote a embarqué à proximité de la bouée de pilote, par pilotine, par la porte de bordée. Il n’est pas intervenu dans la manœuvre. Le niveau d’anglais est bon, il disposait par ailleurs d’une connaissance FREMM (escale précédente de l’Aquitaine).  
+
+
+Figure 12 : pilotine (type 2)
+
+A l’appareillage, le pilote (différent de l’accostage) est arrivé à bord 45’ avant l’heure prévue d’appareillage. Son débarquement s’est fait dès la manœuvre d’évitement effectuée, sur l’axe au 068.
+
+
+Figure 13 : pilotine (type 3)
+
+Octobre 2019 – La Fayette : 
+Les manœuvres d'accostage et d'appareillage se sont déroulées comme briefées sans intrusion des pilotes. Pilote ponctuel, professionnel et à l’écoute du bord pour l’utilisation des moyens. 
+Suite à la modification du chenal, la position de la prise de pilote a également été modifiée.
+
+Août 2022 – Languedoc :
+Accusant un retard à l’accostage d’01h30, le pilote a été contacté dans un premier temps par VHF sur le canal 12 via la station « Haïfa Port Control ». Suite au retard annoncé l’opératrice nous a invité à rejoindre le poste de mouillage N°8 pour ne pas gêner la libre circulation du trafic entrant/sortant. Les pilotes travaillent sur le canal 14.   Le guidage vers l’accès au chenal se fait par « Haïfa Port Control » en indiquant la bouée verte N°1 à rejoindre. Le pilote a embarqué par la porte de bordée BD entre la bouées vertes 1 et 5. Bon dialogue avec le pilote. Dynamique, il n’a pas émis d’objection à l’idée de manœuvre. 
+
+3.3. Remorquage
+Divers remorqueurs dont 2 de 3500cv, Ces remorqueurs manœuvrent très bien, en toute sécurité, évoluant rapidement d'une position (flèchard) à une autre (pousseur) aux ordres du pilote.
+Les remorqueurs fournissent la remorque. Les remorqueurs se déplacent jusqu’au port de Marsaxlokk.
+
+Février 2014 – Cassard :
+A l’accostage comme à l’appareillage, les remorqueurs et les pousseurs ont généralement manœuvré avec brutalité, sans toutefois compromettre les manœuvres dans leur ensemble.
+
+Février 2015 – Rubis bleu : 
+Les remorqueurs ont été réactifs et énergiques tout en manœuvrant en sécurité.
+
+Décembre 2015 – Courbet :
+Deux remorqueurs ont été pris sur bosse à l’accostage et laissés en attente à l’appareillage. Les remorqueurs proposent de fournir leurs remorques sans l’imposer, ils sont capables de travailler en pousseur- tireur. Les pilotes nous ont rapporté que tous les remorqueurs du port de Haïfa étaient de type « Voigh-Shneider. »
+
+Janvier 2017 – Montcalm :
+A l’appareillage le remorqueur pris en fléchard à l’avant a manœuvré brutalement lors de la manœuvre de retournement.
+
+Février 2017 – Pluton : 
+Un petit remorqueur était dédié à chaque mouvement, paré à intervenir, en attente au bout du quai. Il n’a jamais été utilisé.
+Mai 2018 – Améthyste :
+Deux remorqueurs sont pris en mouton juste après le passage de la nouvelle digue. La manœuvre est réalisée en sécurité et en souplesse.
+
+Juin 2018 – Languedoc :
+A la demande du bord  les deux remorqueurs sont restés en voltigeurs tout au long de la manœuvre. Ils n’ont jamais été utilisés. A l’appareillage, un seul remorqueur de type « Voight » qui est resté en voltigeur.
+
+Figure 14 : remorqueurs « Voigh-Schneider »
+
+Octobre 2018 – Auvergne :
+Les remorqueurs « ILAN 1 » et « ELAD »(type Voight-Schneider » identiques à la figure 14 ont été pris en fléchard remorque molle, remorques fournies par les remorqueurs. Ils ne sont pas intervenus, et ont été libérés dès qu’une aussière a été passée à l’avant et à l’arrière.
+Les remorqueurs manœuvrent de façon très dynamique, parfois juste sous l’étrave de la FREMM, mais leur cinématique est bien contrôlée et la manœuvre se fait en sécurité.
+
+Juin 2019 – Dupuy De Lôme : Bien que deux remorqueurs aient été demandés, un seul a été fourni à l’accostage comme à l’appareillage. (Remorqueur en attente  à l’intérieur des passes, manœuvre réalisée sans prise des moyens ni intervention du pilote). 
+
+Remorqueur type Voight Schneider
+
+Octobre 2019 – La Fayette : 
+Nos demandes de remorqueurs ont été honorées (x2 par manœuvre).
+Accostage : Seul un remorqueur  « Voight » a été pris en fléchard arrière remorque molle, remorque fournie par le remorqueur, le deuxième « Voight » est resté en voltigeur sur l’avant bâbord durant la phase d’approche.
+Appareillage : Remorqueurs en voltigeur. RAS.
+
+Août 2022 – Languedoc :
+Les deux remorqueurs ont été pris en fournissant leurs remorques. Pris en fléchard sur l’avant et en pousseur/tireur sur l’arrière. Ils ont accompagné la manœuvre sans interagir. L’appareillage a été effectué dans le même mode opératoire.  
+
+
+3.4. Conditions d'accostage
+Décembre 2012 – Cassard : 
+Un mouvement de ressac quasi-permanent, dû à priori à une houle résiduelle très faible, a été observé durant toute l’escale. Ce mouvement a entraîné la détérioration d’une aussière par frottement sur le chaumard axial.
+
+Août 2015 – Montcalm : 
+Bâtiment accosté bâbord à quai, quai Cargo Jetty. Pas de défense supplémentaire à disposer. 
+
+Juillet 2017 – Pluton : La manœuvre d’accostage se fait en avant et ne comporte aucune difficulté. 
+
+Juin 2018 – Languedoc :
+Accostage bâbord à quai au quai « Main Passenger n°2 »  aux postes 2-3, entre les bollards 5 et 17.
+La profondeur au niveau du bollard n°5 est de 10,50m.
+
+Octobre 2018 – Auvergne :
+Accostage tribord au quai « Main Passenger n°2 » aux postes 2-3 entre les bollards 5 et 17.
+La présence de Ferries sur le même quai se voit avant le franchissement des passes.
+
+Juin 2019 – Dupuy De Lôme : 
+Bâtiment accosté tribord à quai, quai Western Passenger, entre les bollards 3 et 13. Ce quai se situe au fond du port de commerce à l’ouest, au sud de la base navale militaire israélienne. Le dragage à proximité du quai est maîtrisé par les autorités portuaires (plus de 8m de fonds mesurés par plongeur à l’emplacement du bâtiment), cependant aucune information concernant les fonds à l’intérieur de la base navale n’est disponible.
+
+Octobre 2019 – La Fayette : 
+Accostage tribord à quai au quai « Main Passenger n°2 »  aux postes 2, entre les bollards 5 et 15.
+Appareillage : 30° de pointe pris pour s’extraire du quai et culer vers le centre de la darse. Rotation sur place pour venir en route vers la sortie du port.
+
+Août 2022 – Languedoc :
+Accostage tribord au Terminal Karmel au quai « Eastern n°1 ». Positionnement des yokohamas conforme. Prise en compte par le pilote, de la remontée de fond à 8 m en bout d’appontement. 
+
+Mars 2023 – Languedoc :
+Information sur le décalage de l’embarquement du pilote reçue à l’heure prévue de prise de pilote, alors que le LGC se présentait à l’entrée du chenal. Un bâtiment civil, dont l’arrivée n’était pas prévue sur le planning du port disponible en ligne, est entré sur notre créneau initial. Le LGC a maintenu une position d’attente au NW de l’entrée du chenal pour 500yd.
+Deux pilotes embarqués à l’entrée du port. L’un dédié à la manœuvre en lien avec les remorqueurs, l’autre à la coordination des équipes de quai. Les pilotes étaient calmes et nous ont laissé manœuvrer jusqu’au bout. En revanche une Yokohama n’était pas positionnée conformément au plan d’amarrage envoyé la veille au shipchandler. Le Languedoc a dû tenir une position parallèle à cinq mètres du quai pendant quatre minutes le temps de laisser les lamaneurs positionner correctement la défense.
+Les lamaneurs se sont avérés peu réactifs et l’amarrage des défenses Yokohama très approximatif (les 2 bouts rappelaient vers l’arrière de la défense).
+
+3.5. Amarrage
+
+Quay « Western Passenger » :
+
+
+ Figure 15 : quai « western passenger »
+
+Novembre 2010 - Surcouf : 
+Le SURCOUF s’est accosté au quai des passagers poste Nord. Un léger courant portant au NNE a été constaté. Le quai des passagers est bien défendu par des défenses en caoutchouc. Compte-tenu de la forme de la coque, des Yokohama sont néanmoins nécessaires pour les FLF.
+
+Mars 2013 – CDT BOUAN : 
+Accostage BD à quai au nord du PASSENGER WESTERN QUAY. Axe quai 293, très bien défendu. Bollards tous les 15m.
+
+Décembre 2013 - Surcouf : 
+Accostage Bd à quai au nord du PASSENGER WESTERN QUAY: profondeur entre 6 et 8 mètres (observée par PLB). 
+
+Quay « Cargo Jetty » :
+
+
+Figure 16 : quai « Cargo Jetty »
+
+Le quai des cargos d’une hauteur de 2,30 m est équipé de bollards tous les 10 mètres et est bien défendu par des défenses de caoutchouc. Sa longueur est de 290 mètres environ.
+
+Février 2014 – Cassard : 
+Le bâtiment était accosté bâbord à quai au quai « cargo Jetty ». Le pilote et les pousseurs étaient en retard d’une heure par rapport à l’heure prévue lors de l’accostage. Un retard similaire avait été constaté lors de notre dernière escale.
+
+Mars 2014 – Var : 
+Une carte de levée de fonds à été fourni à notre arrivée. Suite à la plongée sous coque, les mesures de fond sont alarmantes. Mesures prises sur l’avant et l’arrière du Var (2 mètres) en revanche au plan médian le fond à peine de 50 cm. Fond de vase. (Cf : plan d’amarrage). Amarrage classique (aussières doublées) avec la mise en place des gardes rats. Le deuxième jour un vent de NNW 20/25 nœuds s’est levé dans la darse, provoquant du ressac et a fait mollir les aussières. Effet contraignant qui a provoqué des mouvements de va-et vient du bâtiment et de la coupée.  
+
+Septembre 2015 – Montcalm :
+Les bollards du quai « Cargo Jetty Ouest » sont espacés d’environ 20m, il faut noter que les bords du quai très dégradés peuvent faire raguer les aussières de manière importante. Un amarrage classique doublé a été mis en place à l’avant, l’arrière étant amarré en pêcheur. Le quai semble bien protégé de la houle.
+
+Décembre 2015 et janvier 2016 – Courbet : Cargo Jetty Pier
+Le Courbet était accosté au quai « Cargo Jetty Pier ». Le quai est mal défendu avec des défenses de type Kléber de 50 cm de diam en mauvais état et des pneus. L’utilisation de défenses type Yokohama est indispensable pour une FLF. » 
+
+
+Figure 17 : Amarrage « Main Passenger »
+
+Avril 2015 – Cassard :
+Le bâtiment était accosté bâbord a quai au quai « cargo Jetty ». Il n’est pas nécessaire de disposer des défenses à ce quai
+
+Quay « Carmel » :
+ Figure 18 : quai « Carmel »
+
+Août 2022 – Languedoc : 
+
+Amarrage conventionnel. Bollards espacés tous les 15 m.
+
+ 
+
+
+
+Amarrage au quai « Eastern poste 01 », cap au SSE
+
+Chevalier Paul – octobre 2013 :
+Le quai Carmel possède un rebord bétonné qui doit être pris en compte en cas de mise en place de la coupée de mer d’une FDA. Le quai est bien défendu, le marnage est négligeable. Pour les FDA il n’est pas nécessaire de disposer des défenses de type Yokohama.
+
+Quay «  West Container Terminal » :
+
+
+Figure 19 : quai « west container terminal »
+
+Juin 2009 – Jean Bart : 
+L’accostage était initialement prévu à la « Cargo Jetty ». En embarquant, le pilote a indiqué que le poste d’amarrage était le « West Container Terminal», probablement à cause de l’arrivée de deux bâtiments de l’US NAVY.
+
+Octobre 2015 –  Dupuy-de-Lôme  :
+Situé devant les silos, ce quai est long de 850 mètres, axé au 293° / 113°. L’écart entre les bollards est de 16 mètres et il est très bien protégé pour des défenses fixes tampon peu espacées. Ce quai est dragué à 8 mètres dans son extrémité ouest, augmentant jusqu’à 14 mètres dans son extrémité est. Il est situé à 5 minutes de marche de la passerelle piétonne n° 5.
+
+Base des plongeurs :
+
+
+Figure 20 : quai de la base des plongeurs (août 2017)
+
+Juillet 2017 –  Pluton : 
+Base Navale Israélienne
+Situé au niveau de la base des plongeurs démineurs de Yaltam, ce quai est long d’environ 100 mètres, axé au 290° / 110°. L’écart entre les bollards est de 20 mètres et il est très bien protégé par des défenses cylindriques fixes, non espacées. Ce quai est dragué à 7 mètres sur ses deux premiers tiers. Haut d’environ 3 mètres, la coupée doit être disposée au niveau du pont Teugue.
+
+Quay «  Main Passenger » :
+
+
+Figure 21 : quai « Main Passenger »
+
+Juin 2018 – Languedoc :
+L’axe du quai « Main Passenger » est 140°/320 . L’ensemble du quai mesure 756m (du quai n°1 au quai n°6). Il est composé de 35 bollards espacés de 15m et de défenses fixes disposées tous les 3m. La hauteur du quai est de 1,60m.
+
+Figure 22 : présentation au quai « Main Passenger »
+
+
+Figure 23 : amarrage quai « Main Passenger », cap à l’est
+
+Octobre 2018 – Auvergne :
+Un bollard sur 5 est peint en jaune (5, 10, 15…). Le bollard n°14 est non utilisable (cassé).
+La disposition des Yokohama est conforme à ce qui avait été demandé. La présence de barrières et containers ne restreint pas l’accès aux bollards.
+
+
+Figure 24 : quai « Main Passenger »
+
+
+Figure 25 : amarrage quai « Main Passenger », cap à l’ouest
+
+Juin 2019 – Dupuy De Lôme : 
+Quai équipé de défenses cylindriques en caoutchouc fixes tous les 7 m. Les bollards, au nombre de 14 (de 0 à 13), sont placés tous les 15m. Les bollards 0,5 et 10 sont jaunes. 
+
+
+
+Octobre 2019 – La Fayette : 
+Quai équipé de défenses cylindriques en caoutchouc. 2 Yokohama demandées et présentes pour contrer le fort dévers de coque de la FLF. Les bollards au poste 2, numérotés de 5 à 15, sont placés tous les 15m. Les bollards numéro 5, 10 et 15 sont peints en jaune.
+
+
+
+
+Mars 2023 – Languedoc :
+
+       
+
+3.6. Equipement des postes d'amarrage
+Équipement ravitaillement combustible :
+Il n'y a pas de bouche de ravitaillement sur le quai.
+Équipement ravitaillement eau douce :
+Il existe deux bouches eau douce sur le quai.
+
+Mars 2014 – Var :
+En plus des défenses type Gibraltar, deux défenses Yokohama ont été mises en place avant notre arrivée. Le quai est bien défendu, mais la partie angulaire est relativement détériorée (fer tord apparent). Quai droit et creux. Les bittes et défenses sont espacées de 15 m environ (cf : voir plan d’amarrage).
+
+Juillet 2017 – Pluton : 
+Le quai est équipé en électricité et en eau douce (accès gratuit). Une B.I. alimentée en eau de mer est également disponible. La vidange des eaux usées se fait par barge et le ravitaillement en GO par camion (raccord OTAN).
+
+Juin 2018 – Languedoc :
+Deux yokohamas ont été mises en place par l’équipe de quai avant notre accostage.
+A la demande du bord, le port a mis en place un podium sur le quai pour mettre en place la coupée.
+
+Octobre 2018 – Auvergne :
+Un podium a été utilisé pour la coupée. Sa mise en place se fait après l’amarrage, et ne contraint donc pas le positionnement de la FREMM. La coupée utilisée a été la coupée du bord, mise en place à l’aide d’une grue motorisée. Le placement de la coupée sur le podium s’avère délicat, il faut la positionner de façon à ce que les roues soient au milieu du podium afin de laisser une certaine liberté de manœuvre en éloignement/rapprochement. La coupée n’a pas été amarrée au podium, mais sa position a fait l’objet d’une surveillance régulière du filtreur. En cas de doute, la fraction de service suffit pour écarter/rapprocher le podium. 
+
+Figure 26 : podium de coupée
+
+Août 2022 – Languedoc :
+Deux yokohamas ont été mises en place par l’équipe de quai avant notre accostage.
+Le personnel du port a mis en place un podium sur le quai pour mettre en place la coupée.
+
+Mars 2023 – Languedoc :
+
+La coupée bord a été utilisée, sans nécessiter de mise en place de podium supplémentaire. La pente reste convenable.
+
+3.7. Escales de SNA
+
+3.7.1. Police plan d’eau
+
+Accostage :
+La police plan d’eau est assurée peu après l’entrée dans les eaux territoriales par un patrouilleur de type « Super Dvora ». La prise de contact a été réalisée sur son initiative sur le canal VHF 12 (indicatif : « israelian navy ship »). L’escorte est lointaine (entre 2000m et 6000m), positionnée entre le SNA et la côte. Peu avant l’entrée en NAVRES, un patrouilleur type « Defender » a complété le dispositif, constituant une escorte plus rapprochée pendant la manœuvre de relevage ALR puis le chenalage d’entrée vers le port de Haïfa.
+
+Février 2015 – Rubis bleu : 
+la Super Dvora était en attente lors de notre atterrissage, puis à fait de nombreuses évolutions lors de l’escorte, entre 2000 et 6000m. Indisciplinée elle ne se montre pas attentive au sillage (ALR) du SNA.
+
+Mai 2018 - SNA Améthyste rouge
+La Super Dvora 815 attendait le sous-marin au niveau de la zone de mouillage de la baie d’Haïfa. Elle est restée loin de l’Améthyste et n’a pas exercé une police plan d’eau active : passage d’un commerce à 1200m pendant la manœuvre ALR.
+
+Appareillage :
+L’appareillage et la première partie du chenalage ont été réalisés sans escorte jusqu’à la zone de filage ALR, à proximité de laquelle un patrouilleur type « Super Dvora » attendait le SNA. Il l’a ensuite accompagné jusqu’à environ 5 nq des côtes, puis a rompu le contact pour rentrer au port base. Le contact a été établi à son initiative sur le canal VHF 16.
+
+
+Figure 27 : patrouilleurs d’escorte pendant le chenalage d’entrée / sortie
+
+L’efficacité de l’escorte n’est pas au niveau de l’image donnée par le comportement dynamique en haute mer des patrouilleurs (runs de vitesse, virages serrés, armes d’infanterie à poste), puisque la seule situation de proximité à négocier, sur un pêcheur en sortie du port de Qishon, s’est conclue par un CPA à 500m sur le travers, et un ordre de machine en arrière pour diminuer franchement la vitesse du SNA.
+La Super Dvora a pris contact pour se faire préciser notre idée de manœuvre suite au changement de la zone de filage. Elle n’a pas toujours répondu aux appels sur VHF et à cessé son escorte à 10Nq de la côte sans prévenir.
+
+Mai 2018 - ASN Améthyste rouge :
+La Super Dvora a accompagné l’Améthyste jusqu’à 5 Nq de la côte. Une SAAR 4.5 a ensuite rejoint l’Améthyste pour l’accompagner pendant son transit en surface, jusqu’à 45nq de la côte israélienne.
+
+3.7.2. Manœuvres d’ALR
+Choix de la zone de relevage et filage ALR
+La zone retenue pour les manœuvres d’antenne est un rectangle délimité par les points suivants :
+
+Coin
+Latitude (WGS 84)
+Longitude (WGS 84)
+
+NW
+32°55,00N
+034°57,50E
+
+SE
+32°53,00N
+035°00,00E
+
+
+La méthode de relevage manuel peut être utilisée sans difficultés particulières, cette zone présentant les avantages suivants :
+-	Les fonds y sont plats, composés essentiellement de sable vaseux, et d’une profondeur d’environ 30m. Ils ne présentent par conséquent aucun risque de détérioration de l’antenne ;
+-	La zone est éloignée à plus de 2 nq des dangers potentiels que peuvent représenter les bancs « talbot reef » et « foxhound reef » (remontées de fonds rocheux inférieurs à 10m). L’espace de manœuvre est ainsi dégagé et offre de nombreuses options de reconfiguration ;
+-	L’aire de manœuvre est située à plus de 1 nq au Nord du chenal d’accès, et également au Nord de la zone de mouillage la plus fréquentée. Des navires de plus de 250m peuvent y mouiller à proximité, mais ils restent peu nombreux ;
+-	La zone est abritée des vents dominants et faiblement soumise à la houle ;
+-	Le ralliement de cette zone en entrée ne présente aucune difficulté. En effet, une bonne vision sur les mouvements d’entrée / sortie de port permet d’anticiper le franchissement du chenal d’accès. De même, en sortie du port, la zone peut être ralliée directement dans le cas où la zone de mouillage n’est que faiblement encombrée ;
+-	La zone est située hors NAVRES.
+
+La seule contrainte que pourrait éventuellement présenter cette zone est l’éloignement du port militaire, qui pourrait être la raison pour laquelle la marine israélienne a refusé la demande de concours d’un zodiac pour mise à l’eau de l’antenne. Mais la solution proposée par l’agent maritime est toute aussi efficace.
+
+Légende :
+
+Jaune : 	Zone de manœuvre ALR
+Bleu : 	Extension maximale de la zone de mouillage
+
+
+Figure 28 : Zone de manœuvre ALR 
+
+Relevage de l’antenne
+Le relevage manuel de l’antenne a été réalisé de manière autonome, selon les prescriptions du guide d’emploi. Une seconde plongée a été réalisée par les plongeurs du bord après le relevage pour vérifier le bon positionnement du TU par rapport à la barre de plongée.
+Les faibles composantes de vent et de courant ont permis de maintenir une position d’équilibre cap au Nord pendant toute la durée du relevage. 
+
+Les moyens extérieurs demandés et fournis, mais non activés, ont été :
+-	Un remorqueur civil paré à être pris en flèche. Des plongeurs civils étaient présents à bord en cas de besoin ;
+-	Un patrouilleur militaire type « Defender » pour assurer la sécurité plan d’eau, et la sécurité du personnel en cas d’homme à la mer ou d’accident de plongée ;
+
+Mise à l’eau de l’antenne
+La manœuvre de filage manuel devait initialement être réalisée avec le concours d’un remorqueur de la marine israélienne. Un briefing en présence de l’officier de liaison et du patron du remorqueur a été réalisé à bord deux jours avant l’appareillage.
+Ce concours a été annulé le matin de l’appareillage. L’agent maritime a fait appel au remorqueur civil présent lors de la manœuvre de relevage. Ce type d’embarcation ne permettant pas de transfert de PAX vers le SNA (bords non protégés par des défenses, tirant d’eau élevé), aucun membre d’équipage n’est monté à bord pour accompagner la manœuvre. La chronologie a été présentée au patron du remorqueur, qui a parfaitement compris les contraintes associées à cette opération, et s’est montré autonome et très réactif.
+
+Après l’appareillage, la zone de filage manuel a été ralliée en route directe, en raison du faible nombre de bâtiments stationnés dans la zone de mouillage. Une fois arrêté et stabilisé à sa position d’équilibre cap au Nord, le remorqueur s’est positionné à 10 m sur tribord du « Casabianca » pour le passage de la touline, puis a mis en route pour le filage. Sa vitesse et sa position en gisement par rapport au SNA ont été parfaitement adaptées à la manœuvre. Une fois la touline larguée, il a effectué un large tour par l’avant du sous-marin avant de rallier le port d’Haïfa. Pendant ce temps, une plongée a été réalisée pour vérifier le positionnement du TU par rapport aux barres de plongée.
+
+Toute la manœuvre a été réalisée sur le canal VHF 17 (indicatif « rose » convenu au cours du briefing).
+
+Figure 29 : remorqueur civil présent pour les manœuvres de relevage / filage de l’ALR
+
+Février 2015 – Rubis bleu : 
+Relevage ALR : La même zone que le « Casabianca » a été utilisée pour le relevage de l’antenne ; trois commerces se trouvaient en bordure sud dans la zone. Compte tenu de la météo, afin d’épauler la mer et la houle, le relevage a été effectué dans la partie SW de la zone, cap au SSW. 
+Le jour du départ, les mauvaises conditions météorologiques (houle 1,5 m / mer 3 / vent SW4) ont contraint le SNA à choisir une zone de filage ALR au plus près de la côte, pour que le SNA soit abrité par l’avancée de terre du mont Carmel. 
+
+Un vent du SW force 5 et une houle d’ouest de 2,5 mètres sur le site de relevage initial ne permettait pas un filage en sécurité. La zone choisie en accord avec le pilote se situe directement à la sortie du port. Cette zone délimitée par la jetée du port, le chenal d’entrée et la nouvelle darse des sous marins, est abrité de la houle d’ouest par le mont Carmel. L’état de la mer pour cette zone de filage peut d’ailleurs être observé avant l’appareillage à partir d’un point de vue connu par le shipchandler. 
+Les fonds de 15 m de moyenne sont constitués de sable. Cette zone située en dehors du chenal d’accès permet de s’affranchir des mouvements d’entrée sortie de bâtiments de commerce. Un PMD de 120 sur le feu de jetée du port d’Haïfa permet de parer l’isobathe des 10 mètres. Les zones de mouillages situées au sud du chenal d’entrée ne semblent pas être utilisées depuis la construction de la nouvelle darse.
+La manœuvre s’est bien déroulée car le remorqueur était expérimenté, réactif et obéissant. L’équipage a très bien conduit la manœuvre et respecté les consignes. En particulier, il était attentif au respect de la vitesse de filage et au passage sur l’avant du sous-marin à l’issue. Le point de repère pour le guider était la bouée d’eaux saines, comme à Toulon avec le « Phaéton ». La manœuvre n’est pas gênée par le trafic car la zone de filage est très près de la côte. Une fois l’antenne filée, le SNA a remis en route progressivement le temps de ranger la plage AR. L’ALR a coulé progressivement mais sans jamais atteindre une immersion supérieure à 12 mètres. Au vu du fond sur zone, cela garantit que l’ALR ne rague pas sur le fond.
+La méthode effectuée par le RBS dans des mauvaises conditions météorologiques peut paraître délicate car elle s’effectue par des fonds assez faibles, à proximité d’une jetée pour être abrité. Elle s’est toutefois déroulée sans incident particulier.
+Mai 2018 - SNA Améthyste rouge :
+Relevage ALR : Afin d’épauler la mer et la houle de SW, le relevage a été effectué cap au NNW. 
+Filage ALR : Le filage a été réalisé dans la partie ouest de la zone du fait de la présence d’un nombre important de commerces au mouillage.
+L’état de mer, inférieure à 2 à l’arrivée comme au départ, a permis de réaliser les manœuvre sans difficulté.
+
+3.7.3. Moyens portuaires
+
+Pilotage :
+Les horaires de prise de pilotes sont traités directement avec la capitainerie (« Haïfa port control » sur canal VHF 12 pour la prise de contact puis 14, et doivent être considérées avec souplesse : 
+-	A l’accostage, le pilote a embarqué avec 30 minutes de retard par rapport à l’heure annoncée à la prise de contact ;
+-	A l’appareillage, après avoir confirmé un appareillage à 1400B, la capitainerie a finalement demandé avec insistance que l’appareillage soit avancé de 25 minutes environ.
+Les pilotes sont civils, ils sont embarqués et débarqués à bord par l’intermédiaire d’un zodiac de la marine israélienne. A l’accostage, le pilote a embarqué au niveau de la bouée d’atterrissage, à l’appareillage il a débarqué juste après avoir décollé le SNA du quai, avant le franchissement des passes.
+Dans l’ensemble, ils comprennent rapidement les contraintes du SNA (antennes de flanc, inertie, position par rapport au quai), et dirigent correctement leurs moyens.
+
+Accostage :
+Les moyens portuaires utilisés pour l’accostage sont deux remorqueurs militaires, de moyen tonnage, armés par des patrons visiblement réactifs et efficaces. Les nombreux équipiers sont de jeunes conscrits, qui aident à la manœuvre des aussières sur le pont. L’un était utilisable en pousseur / tireur (défense sous-marine à l’avant) pris sur l’arrière, l’autre uniquement en tireur, pris sur l’avant. Ils sont pris sur une remorque longue fournie par le remorqueur, et capelée sur les bites à l’extrême avant et l’extrême arrière.
+
+
+Figure 30 : moyens portuaires utilisés pour l’accostage
+
+Appareillage :
+Les moyens portuaires utilisés pour cette manœuvre sont à nouveau deux remorqueurs militaires de moyen tonnage, utilisés dans la même configuration qu’à l’accostage.
+
+
+Figure 31 : moyens portuaires utilisés pour l’appareillage
+
+3.7.4. Ras débordoir et quai
+
+Le « Casabianca » a été amarré tribord à quai (contrainte électrique par rapport à l’aviso) au quai Carmel n°5 (position : 32°49,26N–035°00,87E), dans sa partie Est, juste derrière l’aviso « Commandant Ducuing » accosté peu de temps avant. Ce quai se trouve juste à l’entrée du port, à l’extrémité Nord d’une zone réservée aux portes conteneurs de tonnage élevé. L’espace disponible pour les manœuvres d’accostage ou d’appareillage est suffisant.
+
+Figure 32 : présentation générale du quai carmel n°5
+
+Le quai carmel n°5 est long de 250m, il est propre, dégagé d’obstacles et semble très bien entretenu. Il est dragué pour des profondeurs supérieures à 10m et défendu par des défenses type Yokohama dans toute sa longueur, de largeur environ 2m et espacées de 2m.
+Pour l’accostage du « Casabianca », deux ras débordoirs ont été rajoutés (repositionnés pendant la phase de rapprochement du quai car ils étaient trop espacés), composés d’une partie émergée maintenue à flots par deux défenses flottantes, et d’une partie immergée de 6m de tirant d’eau.
+
+Des séries de 2 bollards sont réparties sur toute la longueur du quai, espacées d’environ 20m. Elles permettent un positionnement des aussières idéal.
+
+
+Figure 33 : vue d’un ras débordoir et du poste d’amarrage
+
+La position du quai, à l’ouvert du port, soumet le SNA à de nombreux trains de vagues provoqués par les remorqueurs, pilotines et vedettes évoluant dans le port, contraignant l’ouverture du panneau tranche A, ainsi que le matériel disposé sur les plages. Par ailleurs, situé juste en fin de virage d’entrée dans les passes, la vision de gros bâtiments de commerce en inclinaison nulle évoluant lentement n’est pas toujours très rassurante. A l’avenir, un stationnement au niveau des quais « cargo jetty » ou « western passenger » devra être recherché pour l’escale d’un SNA dans le port d’Haïfa.
+
+Quai « Cargo Jetty » ouest :
+Février 2015 – Rubis bleu : Le Rubis était accosté au quai « Cargo Jetty » ouest. Le quai était défendu par les mêmes ras débordoirs que ceux du « Casabianca ». Compte-tenu de leur tirant d’eau important, la ligne de flottaison ne peut pas être en contact avec les ras débordoirs (taille d’un conteneur à la verticale). Photos du quai, de l’amarrage et de l’ALR lovée sur le pont ci-après.
+
+               
+
+
+Figure 34 : Ras débordoirs
+
+Les ras débordoirs sont bien défendus mais la surface de contact avec la coque est faible. Ceci peut engendrer une trop grande liberté de mouvement des ras et du sous-marin (en particulier lors des mouvements de ports, sortie rapide de SAAR par exemple). Il est donc nécessaire de ne pas laisser trop de jeu dans les aussières et d’utiliser les chaumards sur lesquels les ras sont amarrés afin de passer de vrais traversiers. Lors de l’escale du Rubis deux aussières supplémentaires (traversiers) ont été demandées et fournies au bord par le shichandler, afin de disposer d’un amarrage moins élastique et de ne pas trop fatiguer les aussières du bord. 
+
+3.7.5. Manœuvres réalisées
+
+Accostage :
+Compte tenu de la séquence d’accostage avec l’aviso « Commandant Ducuing », le « Casabianca » a dû s’amarrer tribord à quai sur la partie Est du quai Carmel n°5. Ce poste d’amarrage a donc nécessité une manœuvre de retournement à l’intérieur du port, avec l’aide des moyens portuaires.
+
+Le « Casabianca » a dans un premier temps cherché à gagner de l’espace de manœuvre en serrant la partie Nord du port, puis a mis la barre à gauche pour viser l’AR du « Commandant Ducuing » lorsque le massif a dépassé le poste d’amarrage. Une fois perpendiculaire au quai, les moyens ont été pris de la manière suivante :
+-	Le pousseur / tireur sur l’arrière bâbord, sur une remorque longue ;
+-	Le tireur sur l’avant bâbord, sur une remorque longue.
+A partir d’environ 200m du quai, le remorqueur avant a été utilisé en tireur de manière à ramener le nez du SNA à 40° de l’axe du quai. Le remorqueur arrière a été utilisé en pousseur pour continuer à rapprocher le SNA du quai, puis en tireur pour ralentir la tendance. Le positionnement du SNA par rapport à son emplacement sur le quai a été contrôlé avec la propulsion.
+A environ 30m du quai, un lance amarre a été utilisé sur l’avant pour passer un premier traversier (aussière de 120m pour assurer la longueur totale. L’action conjuguée du traversier avant au cabestan et du remorqueur arrière en pousseur a permis de coller le bâtiment au quai. Le reste des aussières est passé par les lances amarres.
+
+Figure 35 : manœuvre d’accostage au quai Carmel n°5
+
+Accostage du Rubis : Le Rubis s’est accosté à l’ouest du quai « Cargo jetty », bâbord à quai. 
+
+
+Appareillage du Rubis : Le fléchard Ar en tireur doit permettre de rallier la zone d’évitement dans le NNO du poste à quai afin de disposer d’un maximum d’espace de manœuvre. 
+Un pousseur/tireur est pris sur une bosse sur l’AV et permet d’ajuster le décollement et le positionnement du nez du SNA. Le remorqueur, plus puissant, pris en flèchard AR, doit permettre d’aider le SNA à rallier la zone d’évitement dans le 330 du poste à quai. Une fois décollé du quai, le SNA cule lentement puis se fait aider par le fléchard AR. Le SNA cule d’environ 200 mètres et dispose alors d’un bon espace de manœuvre pour s’éviter. Attention à ne pas prendre trop d’erre en arrière sous l’impulsion du fléchard assez puissant. Le RBS a dû battre AV3 puis AV1 pour casser l’erre prise en AR. Le pousseur sur Td AV a été utilisé pour écarter le nez du SNA.
+
+Figure 36 : Accostage au Quai Cargo Jetty
+
+
+Figure 37 : Appareillage du Quai Cargo Jetty
+
+Appareillage :
+Compte tenu de la position d’amarrage tribord à quai, la manœuvre d’appareillage est similaire à celles habituellement réalisées au port base.
+Les deux remorqueurs ont été utilisés en tireur. Le remorqueur arrière a été d’abord sollicité pour décoller les barres de plongée et la goulotte du quai. Dès que la tendance a été prise, le remorqueur avant a été également mis à tirer. La puissance des remorqueurs a permis de rapidement s’écarter du quai, et n’étant pas pris sur bosse mais sur une remorque, les remorqueurs ont donné une légère erre en avant.
+A environ 30m du quai, l’action du remorqueur arrière a été arrêtée ; celui de l’avant a continué à tirer jusqu’à ce que le nez du SNA soit dans l’axe des passes de sortie (cap environ 030°). Puis les deux remorqueurs ont été largués et le pilote rapidement débarqué avant la sortie des passes.
+
+Mai 2018 - SNA Améthyste rouge :
+L’Améthyste était accosté tribord au quai « Main passenger » N°3. Le quai est abrité et bien protégé aussi bien vers la terre que vers la mer.
+
+3.8. Escales de BPC
+Le Dixmude était accosté au quai Cargo Jetty ouest
+Trois défenses type « yokohama » ont été mises en place. Amarrage conforme.
+  
+
+  
+Figure 38 : amarrage de BPC
+
+4 - CONSIGNES DU PORT
+
+Août 2022 – Languedoc :
+L’emplacement du Languedoc étant éloignée de la porte 5 (porte principale) une location d’une navette a été mise en place pour les permissionnaires.
+
+4.1. Autorités du port
+- Direction du port	: (. 04/51.83.75
+- Officier responsable de la sécurité du port	: (. 04 851 8551
+- Centre d’opération et sécurité du port 	: (  04 851 8442
+- Département de police du port	: (  04 868 625/6
+
+Avril 2015 – Cassard :
+Les relations avec les autorités du port se font via l’agent maritime, Meir Samueli de la société « Sassower ». C’est lui qui relaie les demandes de plongées, mise à l’eau des embarcations, réservations des pousseurs etc. Les autorités néanmoins être jointes sur VHF 16
+
+4.2. Circulation du personnel
+Les installations militaires sont formellement interdites.
+Un contrôle rigoureux (papiers militaires ou photocopies) est effectué aux différents accès du port par du personnel en armes. 
+Les quartiers musulmans sont très surveillés par l'armée et la police (nombreuses patrouilles en armes). Il est préférable de circuler dans ces quartiers en petit nombre (2 à 3 personnes). L'attitude vis-à-vis de la population doit être correcte et la plus discrète possible.
+Octobre 2015, Dupuy-de-Lôme :
+Depuis 2015, une nouvelle procédure s’impose concernant l’accès au port des membres d’équipage :
+remplir le modèle de liste d’équipage (selon modèle fourni par la MDD ou le shipchandler) en respectant les consignes de l’onglet « PERSER » : cases avec astérisque, en mettant le numéro matricule dans « Passport Number » ;
+chaque marin quittant le port devra être porteur de sa CIM ou d’une carte de permissionnaire du bord (modèle dans DISAC) comportant impérativement photo et ce numéro matricule ;
+une « fiche-visa » doit également être remplie pour chaque membre d’équipage (modèle fourni par la MDD en avance) et remis au shipchandler dès l’accostage.
+Le shipchandler fait tamponner ces fiches avant de les remettre au bord. Aucun marin ne peut quitter le bord sans avoir perçu sa « fiche-visa ». Cette dernière est vérifiée par les vigiles à chaque entrée et sortie du port. Par ailleurs, il faut les remettre toutes au shipchandler avant l’appareillage.
+La circulation dans le port est autorisée aussi bien pour les piétons que pour les véhicules de location.
+
+4.3. Consignes locales
+Interdiction de fumer sur certains quais, en particulier le quai des cargos (port à vocation pétrolière) il est donc également interdit de fumer sur les extérieurs du bâtiment.
+Pas d’interdiction de fumer sur le quai Carmel.
+
+Mars 2023 - Languedoc
+Les accès au terminal sont filtrés par des personnels armés. Les marins doivent impérativement être munis de leur carte d’escale et de la carte vert d’immigration « SEMAN ».
+
+4.4. Incendie
+(24H/24H)
+Téléphone ambulance : 101.
+Téléphone pompiers : 102.
+VHF canal 16 « Haïfa port control ».
+Certains quais bénéficient d'infrastructures fixes de lutte contre les incendies.
+
+4.5. Douane – Police
+- POLICE STATION : 100
+Les portes d'accès au port sont gardées par des militaires ou des civils armés. Une pièce d'identité militaire (ou une photocopie avec cachet du bâtiment) est nécessaire pour pénétrer ou sortir du port ainsi que le « pass shore » délivré par le bord avant les permissionnaires et estampillé du service des douanes local.
+Les marins ayant effectué des achats au duty free du port (à coté de la gate5) peuvent être ramenés à bord en VL par les soins des vendues.
+Présence de 2 magasins de duty free dans le port (avec navettes gratuites proposées depuis le bord), le DXM a négocié avec l’agent maritime la restriction de vente des cartouches de cigarettes aux marins.
+
+4.6. Autorisations diverses
+Plongée :
+Décembre 2012 – Cassard : 
+Les autorisations de plonger ont été acceptées sans difficultés, à condition de définir avec l’officier de liaison, le jour de l’arrivée, les créneaux de plongée quotidiens. Une plongée a été annulée malgré l’autorisation des autorités portuaires. En effet, l’embarcation israélienne est arrivée en fin de créneau. 
+Une plongée a permis de mesurer une profondeur de 1,4m sous le bulbe, 4m sous le safran et 1,5m sous l’hélice bâbord ; donc un fort gradient de fond sur l’arrière entre le safran et les pilotis.
+
+Octobre 2015 – Dupuy-de-Lôme : 
+Les plongées comme les mises à l’eau d’embarcation du bord doivent être coordonnées avec la marine israélienne et avec l’autorité civile du port. A cet effet, le bord doit prévenir à l’avance l’officier de liaison israélien et le shipchandler.
+La marine israélienne poste une embarcation de surveillance lors des plongées. Cependant, les marins israéliens ne travaillent pas le week-end (vendredi et samedi), et ne peuvent donc fournir une embarcation de surveillance.
+La marine israélienne et les officiers de liaison ont tendance à dissuader les bords de plonger arguant de  la pollution des eaux du port.
+L’hôpital Ram Bam dispose d’un caisson hyperbare.
+Janvier 2017 - MCL : 
+Une seule plongée a pu avoir lieu durant l’escale, le dernier jour, en coordination avec les autorités portuaires (via l’officier de liaison). Eaux du port très troubles, l’inspection de coque n’a pas pu se faire.
+
+Juin 2019 – Dupuy De Lôme  : 
+Cinq plongées ont été demandées et acceptées par les autorités israéliennes. Un planning de plongée comprenant une plongée de nuit, a été transmis au shipchandler qui s’est occupé des autorisations. Le ship été présent quotidiennement pour prévenir la base navale militaire : en effet, selon le shipchandler, ils émettent régulièrement dans le port pour créer une barrière anti plongeur. 
+Une des cinq plongées a été assistée par une embarcation israélienne. L’embarcation du bord a été mise à l’eau pour toutes les autres plongées. 
+
+Embarcation base navale militaire. 
+
+Mars 2023 – Languedoc :
+Les plongées sont planifiées dans les échanges préalables à l’escale avec l’agent maritime. L’embarcation du bord doit être mise à l’eau pour assurer la sécurité du plan d’eau (constitue un NO GO pour la plongée). L’agent maritime se charge de prévenir la base navale et les autorités portuaires pour obtenir l’autorisation de plonger.
+
+4.7.  Protection défense.
+Juin 2019 – Dupuy De Lôme  : 
+Le quai Western Passenger Pier était protégé par deux conteneurs et un factionnaire de la base navale (cf. image ci-dessous).
+
+Dispositif de protection du quai « Western Passenger ».
+
+5 RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade : 112, rue Herbert Samuel -63572  TEL-AVIV.
+( : Gardes de sécurité : 03 520 83 09.
+( : Chambre des gardes : 03 520 83 49.
+
+Appel à partir d’un moyen de communication français : remplacer le 0 par 00972.
+
+Renseignements : 144.
+Renseignements internationaux : 188.
+Aide médicale (en anglais) : 177 022 9110.
+SOS médecins (anglais) 24H/24H : 800 225005.
+
+Résidence de l’ambassadeur de France : 1, rue de Toulouse - 68055 Jaffa. 
+Composition du corps diplomatique :
+- un ambassadeur de France : S.E.M. Hélène le Gal 
+- un premier conseiller
+- un attaché économique et commercial
+- un attaché culturel.
+
+Consulat : Mme Catherine Croznier
+Consul de France à HAÏFA
+37, rue Hagefen - BP 9539 - 35053 Haïfa 
+( : 04 813 88 14
+(: (04) 516.722 (Centre culturel)
+Fax : (04) 516.580.
+
+b) Militaire
+AD: COL Arnaud Lafolie : Attaché de défense auprès de l’ambassade de France en Israël 
+Mission : 00.972 3 520 83 30
+Cellulaire : 00 972 505 481 018
+bruno.constantini@diplomatie.gouv.fr
+AN (ADA): CF Arnaud Peyronnet
+Mission : 00 972 3 520 83 32
+Port : 00 972 50 658 24 83
+arnaud.peyronnet@diplomatie.gouv.fr 
+AAD : MJR Frédéric JEAN
+Mission : 00 972 3 520 83 31
+Cellulaire : 00 972 50 780 96 15
+frederic.jean@diplomatie.gouv.fr 
+Secrétariat : 00.972.3.520.83.31
+Fax : 03 520 83 38
+
+Milfrance Tel Aviv
+mismil.tel-aviv-amba@diplomatie.gouv.fr
+mmf.tel-aviv@resiad.defensecdd.gouv (adresse email protégée – RESIAD, passerelle avec SIC 21.
+
+Août 2022 – Languedoc :
+ADA : CV Aude Cornette de Saint Cyr 
+
+Mars 2023 – Languedoc :
+
+CV Aude Cornette de Saint CyrBureau: +972 3 520 83 32
+Mobile : +972 50 658 24 83
+Courriel : aude.cornette-de-saint-cyr@diplomatie.gouv.fr
+
+AAD : MJR Christophe Fourel
+Bureau : +972 3 520 83 31
+Mobile : +972 50 780 96 15Courriel :  christophe.fourel@diplomatie.gouv.fr AAD : ADC Géraldine KernBureau : +972 3 520 83 33Courriel : geraldine.kern@diplomatie.gouv.fr
+
+c) Personnalités françaises diverses
+La communauté francophone représente 16 000 personnes immatriculées auprès du consulat, sur les 50 000 que compte le pays.
+
+Les informations concernant les représentants MDD sont disponibles auprès du contrôleur opérationnel. 
+
+Août 2022 – Languedoc :
+
+Margaux Bergeron Dars : 1ère conseillère à l’ambassade de France en Israël
+
+5.2. Autorités locales
+
+- Monsieur Yona Yahav, Maire de HAIFA
+- Monsieur Elie DE CASTRO, Maire de ST.JEAN d'ACRE.
+Autorités militaires :
+à HAÏFA :
+- Rear Admiral Eli Sharvit (2014), Commandant la base navale de HAIFA,
+- capitaine de vaisseau, commandant adjoint de la base d’instruction.
+- capitaine de Vaisseau, commandant la flottille des patrouilleurs lance-missiles,
+- Lieutenant-colonel (police du port : tel : 664.202/667.049).
+à TEL-AVIV :
+- Vice-amiral, Chef d'État-major de la Marine israélienne
+- Contre-amiral, adjoint au CEMM.
+
+5.3. Visites
+
+Décembre 2012 – Cassard : 
+Le 2 décembre, le commandant a rendu visite au Brigadier Général Hedva Almog, adjointe au maire de la ville d’Haïfa. 
+Le 3 décembre, il a rendu visite au commandant en seconde de la base navale d’Haïfa. Cet entretien a été suivi d’un déjeuner officiel dans la base navale. 
+Un déjeuner officiel a été organisé à bord du Cassard le mercredi 5 décembre, en présence de SE M. Christophe Bigot, ambassadeur de France en Israël. Il convient de s’adapter autant que faire se peut aux normes culinaires en vigueur en Israël (Kasher).
+Le même jour, une visite de la frégate « Cassard » a été organisée au profit de 60 élèves des écoles françaises en Israël. Par ailleurs, 14 personnes du « Cassard » ont pu visiter la base aérienne de Ramat David et une dizaine, la Corvette israélienne type SAAR V.
+
+Janvier 2017 – Montcalm :
+Dans le cadre de l’exercice CARMEL 17, une visite croisée entre le MCL (12 PAX) et une SAAR V (30 marins israéliens) s’est déroulée le dernier jour de l’escale. 
+
+Août 2022 – Languedoc :
+- Visite du bord le 24 août par Mr Stéphane Toulet : consul général de France à Haïfa  
+
+Un déjeuner officiel a été organisé à bord le 21 août en présence de Mme Margaux Bergeron Dars (1ère conseillère), du COL Arnaud Lafolie (AD), du CV Aude Cornette de Saint Cyr (ADA) et de Mme Marion Dahan (1ère secrétaire).  
+
+6 -  RENSEIGNEMENTS PRATIQUES
+
+Téléphone
+Pour téléphoner de France vers HAIFA, il faut composer le 00 972 + le n° du bord.
+De HAIFA vers la France, le 00.33 puis le n° en France sans le 0.
+De HAIFA vers TEL-AVIV, le préfixe 03 avant le n° du correspondant.
+Des cartes téléphoniques sont en vente partout. 
+Novembre 2011 : 4 téléphones portables avec accès gratuit à l’international fournis par le SHIP.
+Escale du « Cassard » février 2014
+Téléphones : 3 téléphones ont été mis à la disposition du bord par le shipchandler. Prix excessivement cher (1,20 euros la minute)
+
+Juin 2018 – Languedoc : téléphones ont été mis à la disposition du bord par le shipchandler (prix non détaillé dans la facture globale).
+
+Excursions : Michael FuchsOfakim travel & tours 🇮🇱+972 52 4679566michael.ofakim@gmail.comwww. Israel-shore-excursions.comwww. Ofakim.co.il
+
+Agent maritime :Michael EltesGold Line Shipping
+16 Habankim St. Haifa, 3326502, IsraelMobile +972(0)506440081 Office  +972(0)48562231 Email  michael@goldline-gls.com
+
+7 -  RAVITAILLEMENT
+
+7.1. Combustibles
+Juin 2009 – Jean Bart : 
+Ravitaillement par barge par la société « CHEMOIL » représentée par SACOMET. La barge est en très bon état. Toutes les soutes sont saines. La quantité de gazole stockée est limitée à 400m3 .Le débit de pompage est de 150 m3 / heure. L’embarquement a été visé avant le début de pompage. Le raccord a été fourni par la société ainsi que des échantillons plombés. Le relevé de niveau de leurs soutes est très précis. L’entreprise s’est montrée ponctuelle.
+Les caractéristiques du gazole sont :
+Densité : 0,8510
+Viscosité : 3,50 cst
+Point éclair : 79°C
+Teneur en soufre : 0,1 %
+Couleur : 0,5
+Indice de cétane : 54
+
+Novembre 2011 - La Motte-Picquet : 
+Ravitaillement de 324 tonnes de gazole par barge (société UNITED PETROLEUM EXPORT (UNEX)CO. LTD.) en deux fois (240 tonnes puis 84 tonnes). Le débit de pompage est de 150 m3/heure. Le raccord a été fourni par la société. Bonne coopération de la part du personnel de la barge.
+Caractéristiques du gazole :
+Densité à 15°C   : 0,850Viscosité à 40°C : 3,7 cstTeneur en souffre: 0,1 pctPoint éclair     : 79°CPoint d'écoulement: Non spécifiéTeneur en cendres: 0,001Couleur          : Jaune paille
+DFTK mesuré      : 130 pour 1 bar lors du 1er embarquement (TCF calculée : 2,52)
+                   210 pour 1 bar lors du 2ème embarquement (TCF calculée : 1,74)
+
+Décembre 2012 – Cassard : 
+Ravitaillement de 318m3 de gazole aux moyens de deux barges. Prestation de qualité. Le gazole a été d’apparence clair et limpide. Les ravitaillements ne sont pas effectués le dimanche. 
+
+Décembre 2013 – Surcouf :
+Branchement sur le quai pour le ravitaillement en eau.
+Pour les eaux usées, évacuation par barge suite à l’impossibilité (selon le ship) de fournir un camion. Service extrêmement cher et non négociable.
+
+Février 2015 – La Fayette :  
+Une livraison de 210 m3 par 6 camions de 35 m3 chacun (société livrancière : World fuel service) a été réceptionnée. Ils ont fourni manches et raccords (cf. photo ci-dessous). Ils n’avaient pas le bulletin d’analyse avec eux, entraînant un retard d’une heure. La livraison s’est effectuée au moyen de rotations continues de deux camions. Il fallait environ une heure pour vider un camion, le temps nécessaire à l’autre pour faire le plein et revenir.
+
+Figure 39 : Manches et raccords
+
+Octobre 2015 – Dupuy-de-Lôme : 
+Ravitaillement de 100 m3 de gazole par barge « Unex II » avec un débit de 100 m3/h.
+- densité à 15°C : 0,8434
+- point éclair : 67°C
+- viscosité à 40°C : 3,0 CST
+- teneur en soufre : 0,09%
+Ravitailleurs ponctuels et quantité délivrée précise. Malgré un aspect visuel correct, le gazole a réagi relativement rapidement au test DFTK (100 ml à 1 bar de différence de pression).
+
+Juin 2018 – Languedoc :
+Ravitaillement par barge de la société Island petroleum. Barge bien entretenue et correctement défendue avec défenses et pneus. Pas de compteur à bord, mais utilisation d’un système de sondage électronique. Fourniture du raccord par le ravitailleur, équipé d’une grue. Débit de 60 m3/h.
+Février 2019 – Languedoc : 
+340 m3 par camions (noria de 10 camions sur 2 points de ravitaillement simultanés- TCF=1,03 – débit moyen 80m3/h). Les manches du ravitailleur (UNITED PETROLEUM EXPORT CO. LTD) étaient percées en plusieurs endroits provoquant une légère pollution du plan d’eau. Reprises des fuites avec au moyen de boudins absorbants.
+
+Juin 2019 – Dupuy-de-Lôme  : Le quai Western Passenger ne dispose d’aucune installation de ravitaillement par conséquent le ravitaillement en gazole s’est fait par barge. Celle-ci est arrivée à 12h30 pour une demande de ravitaillement à 10h, cependant les employés étaient professionnels. Il faut néanmoins envoyer quelqu’un du bord pour sonder les soutes de la barge au début et à la fin du ravitaillement. La barge ne possède pas de débitmètre. Le gazole reçu est de qualité moyenne avec un TCF à 2,69.
+
+Août 2022 – Languedoc :
+Ravitaillement de 195m3 de F76 par barge le 22 aout par la société Island Petroleum. Le gazole était de bonne qualité. 
+
+Mars 2023 – Languedoc :
+Ravitaillement en gasoil par camion via la société United Petroleum. Le ravitaillement peut être long car ils effectuent des rotations une fois vides. Le gazole fourni est de bonne qualité.
+
+7.2. Eau
+Il existe deux bouches eau douce sur le quai des cargos. Cette eau est potable et est délivrée au bord sous une pression de 5 bars, un compteur est branché sur la bouche.
+La compagnie J. SASSOWER LTD assure cette délivrance 24h/24h, la permanence étant assurée par la capitainerie du port HAIFA PORT  (: 51.83.75.
+La consommation est facturée en tonnes le jour du départ par un représentant de la compagnie, la facture est établie au vu du compteur branché sur le quai.
+Cie J. SASSOWER LTD : 37, Haatzmaut RD 
+PO BOX 33698 HAIFA 31336 
+(: 972 04 672176 
+Télex : 46741.
+Il existe 2 bouches d’eau douce sur le quai GETTY GARGO Cette eau potable a été délivrée au bord sous une pression de 6 bars, un compteur est branché sur la vanne d’alimentation. Le raccord utilisé est un raccord OTAN standard. 
+Juin 2006 : L’eau est facturée 20% de plus le samedi.
+Novembre 2013 – CASABIANCA :
+Eau déminéralisée :
+Aucun approvisionnement n’a été nécessaire, les capacités étant pleines à l’arrivée en escale. Toutefois, le shipchandler semble être en mesure de fournir de l’eau déminéralisée en cas de besoin, la qualité physico-chimique de cette eau restant à démontrer.
+
+Eau douce :
+L’eau de lavage disponible sur le quai est potable (analyse effectuée par l’aviso). L’appoint en eau douce est réalisé par des lignes disponibles sur le quai et signalées par des marquages bleus. La connexion se fait par un raccord OTAN diamètre 65 (fourni par le BGC avant départ en mission). Un compteur accompagné de sa manche a été mis en place en série par un technicien à la demande de l’équipage. Aucune réduction 65/45 n’étant disponible à bord, et le technicien israélien n’en disposant pas, l’aviso a été sollicité pour le prêt durant l’escale d’une réduction 65/45 pour pouvoir mettre en place les manches d’alimentation.
+Dans le cadre d’une escale en autonome, le SNA devra anticiper la confection et/ou l’approvisionnement d’une réduction 65/45.
+
+La pression de l’eau fournie est élevée (supérieure à 8 bars), ce qui nécessite de laminer sur la vanne de quai manœuvrée par la clé carrée mise en place et laissée en place par le technicien. La vanne n’a été manœuvrée que lors des appoints EJ. 5 m3 ont été consommés mais la facturation prend en compte un minimum de 10 m3 : certaines limitations d’emploi de l’eau étaient donc superflues (machine à laver, douche, etc.).
+
+
+
+Figure 40 : Système d’alimentation en eau potable sur le quai et raccordement
+
+Février 2014 – Cassard :
+Aucun certificat de potabilité n’a été fourni au bord. Des analyses ont été effectuées par le médecin qui se sont révélées correctes.
+
+Juin 2018 – Languedoc : Le shipchandler a fourni de l’eau en bouteille en partie impropre à la consommation. Marque de l’eau : IDEAL. Quelques marins ont bu cette eau qui avait un fort goût de terre. Ils n’ont pas été malades et l’eau n’a pas fait l’objet, en mission, d’analyse en laboratoire.
+
+Octobre 2018 – Auvergne : bord raccordé au quai via raccord OTAN (fourni par le shipchandler) et compteur. Le réseau du port est commun avec le réseau de la ville, avec distribution en continu. Le certificat de potabilité a été fourni dès l’accostage (en hébreu). 
+
+Juin 2019 – Dupuy-de-Lôme  : le quai Western Passenger ne dispose d’aucune installation de ravitaillement en eau. 
+
+Août 2022 – Languedoc : Approvisionnement en eau douce par raccordement au quai.  
+
+Mars 2023 – Languedoc : Le bord est raccordé au quai par raccord OTAN. 
+
+ 
+7.3. Electricité
+Il n'y a pas d'électricité sur les quais. Toutefois la prestation d'électricité peut être assurée à la demande, par des groupes électrogènes des chantiers israéliens (ISRAELI SHIPYARD), à condition que le bâtiment soit accosté au quai des "ISRAELI SHIPYARD". En cas d’alimentation par des groupes électrogènes, préciser l’intensité, la tension et le nombre de phases désirées.
+
+Juillet 2013 - LV Lavallée : 
+La demande de mise en place d’un groupe électrogène a aboutie. Toutefois, celui-ci ne supportait pas une charge supérieure à 50A alors qu’il est conçut pour 200A. Le shipchandler n'a pas été en mesure de le réparer ou de le remplacer alors que des groupes similaires (jusqu’à 350A) ont été observés en fonctionnement dans la ville (concert). L'escale s'est déroulée sur courant bord.
+
+Novembre 2013 – Casabianca : Les quais du port de commerce d’Haïfa ne disposent pas de bornes d’alimentations électriques. L’alimentation en courant alternatif est fournie par diesel de quai. Aucun moyen continu n’est disponible.
+Moyens pré-embarqués : l’équipage a embarqué à Toulon avant départ en cycle deux jeux de trois câbles (R, S, T) Hazemeyer/cosses d’une longueur moyenne de 100 mètres fournies par le SLMT-GASM ainsi qu’une cosse amovible en cas de problème sur un câble. 
+
+Moyens disponibles sur le quai : le SNA a été alimenté par deux diesels de quai de 300 kVA équipés chacun de leurs câbles d’alimentation et d’une citerne de 3800 litres de gazole. Un troisième diesel de même puissance était pré positionné entre les deux diesels en secours.
+
+Figure 41 : Diesels de quai avec leur citerne de gazole
+
+Les câbles d’alimentation des diesels ont la particularité de ne pas être armés de la masse et sont donc plus faciles à manipuler que les types Hazemeyer du fait de leur moindre section. Ces câbles ont été connectés aux boîtes OTAN disposées sur le pont via une coupée spécifique aux câbles. L’intensité nominale que peuvent supporter les câbles est identique aux moyens toulonnais. Durant l’escale, l’intensité moyenne fournie au bord est de l’ordre de 130-140 A par diesel, avec une montée à 180 A en phase d’allumage.
+
+Figure 42 : Passerelle pour les câbles diesel alimentant les boîtes OTAN
+
+
+Figure 43 : Boîtes OTAN
+
+Positionnés au milieu du quai à l’accostage, les diesels, les cuves et les câbles ont été déplacés rapidement par une grue disponible sur le quai. Cette grue sera la même que celle employée pour les mouvements de manutention des éléments du compresseur FE0400.
+
+Mise en œuvre et qualité des moyens : les diesels sont récents, de bonne qualité et présentent un fonctionnement satisfaisant. Leur démarrage  est effectué en présence d’une équipe de techniciens israéliens qui procèdent aux réglages en tension/fréquence (450V/60Hz). La conduite des diesels est ensuite assurée sans difficulté par l’équipe de service, la présence permanente de techniciens n’est ni requise ni prévue. En particulier, des orages ont créé des problèmes d’isolement nécessitant d’arrêter et redémarrer un des diesels, sans que cela ne pose de difficulté pour les électriciens de service. Un complément en gazole des citernes a été réalisé à mi-escale, après environ 2000 litres de consommation sur l’une des citernes, la monture à niveau de la deuxième citerne ne fonctionnant pas. La consommation totale des deux diesels s’élève à environ 8000 litres de gazole pour presque 6 jours de fonctionnement.
+
+Juin 2019 – Dupuy-de-Lôme  : Le bord est resté sur générateur électrique (GE) durant toute l’escale.  
+
+7.4.  Achat FIN 3- ALOPS
+Mars 2023 – Languedoc :
+Un seul matériel reçu lors de l’escale, le plus urgent. L’agent maritime, à qui l’on avait donné peu de préavis, était également sollicité par d’autres unités de marines étrangères, ce qui peut expliquer ce défaut de livraison. Le Languedoc était également en escale au moment du Shabbat, lorsque les magasins sont fermés. Il faut donc idéalement proposer une liste d’achat courte en donnant bien l’ordre des priorités du bord. 
+
+7.5.  Fournitures diverses.
+
+Juin 2019 – Dupuy-de-Lôme  : Un camion est mis à disposition pour le débarquement des  EG/EN. Concernant les eaux mazouteuses, la vidange se fait par barge, prestataire efficace.
+Pour la prise en charge des déchets, une benne à ordure a été mise sur le quai (enlèvement le dernier jour).
+
+Octobre 2019 – LaFayette : Le ravitaillement a été effectué par barge. Celle-ci est arrivée 30 min après l’accostage et le ravitaillement a débuté 2h après. Ce délai est dû au mauvais positionnement de la barge, le La Fayette s’est alors reconfiguré pour effectuer un ravitaillement par l’aire de RAM Bd. A la fin du pompage, la barge a déclaré avoir débarqué la totalité du gazole mais selon les mesures du bord, il manquait 20 cbm. La barge n’étant pas d’accord avec la quantité a demandé un sondage manuel. Le bord a alors confirmé ce manque mais la barge ne mesurait uniquement un manque de 8 cbm. Après négociation, elle a accepté de délivrer 14 cbm. Après avoir édité un bon de livraison de 185 cbm, la barge en a édité un nouveau de 179 cbm après que le bord ai émis des réserves sur le bon initiale quant à la quantité délivrée.
+
+7.6 – Vivres
+Mars 2023 - Languedoc  
+Vivres de très bonne qualité, mais le coût est extrêmement élevé. En cas d’approvisionnement pour un repas cohésion à bord, ne pas hésiter à négocier avec le shipchandler. 
+
+8 - INFRASTRUCTURES MEDICALES
+
+8.1. Service sanitaire du port : urgences, ambulances
+Un service comparable au "15" français existe en Israël : il est organisé par l'Etoile Rouge MAGEN DAVID ADOM (qui est l'équivalent de notre Croix Rouge). Le numéro téléphonique est valable sur l'ensemble du territoire en composant le 101. On est alors  en contact avec un médecin régulateur qui vous adressera des secours adaptés. Si nécessaire, le médecin régulateur adresse une ambulance de réanimation avec un médecin d'urgence. Le 101 assure également le transport des blessés légers (traumatismes par exemple).
+
+Juin 2009 – Jean Bart : 
+Un personnel a bénéficié de soins dentaires de qualité, dentiste contacté par le shipchandler.
+
+Octobre 2018 - Auvergne : 
+Un personnel a bénéficié de soins dentaires, dentiste contacté par le shipchandler.
+Le délai de rendez-vous est faible, mais les normes d’hygiène laissent à désirer (cabinet quelque peu délabré).
+Février 2019 – Languedoc : Un personnel a eu besoin de soins dentaires. Dentiste contacté par le shipchandler : Dr Michaël Haimovitz situé à l’est du quartier de la colonie allemande. Cabinet dentaire A REFUSER. Hygiène déplorable (pas de gant, même pas SHA), matériel vétuste et rouillé, instruments réutilisables mais gros doute sur la stérilisation au vu de l’appareil de stérilisation qui ne semble pas en état de marche. Dans notre cas, seule le cliché dentaire a été réalisé au vu de l’hygiène du cabinet (cliché sur film radio, qualité médiocre et développement manuel dans une boite noire). Coût : 200euros la consultation et 200euros de transport!
+
+Août 2022 - Languedoc :
+urgences : 101, pompiers : 102
+Canal 16 veillé H24 par le service sécurité du port
+
+Mars 2023 – Languedoc :
+Ambulance type SAMU (Etoile Rouge) : 101 – 
+Pompiers 102  -	Police 100 - Haïfa Port Emergency :  +972 4 851 82 30 ou VHF 16 (parlent anglais) – 
+Demande renseignement 144  - Aide médicale (anglais) : 177 022 9110 
+SOS Médecin (anglais, 24/24) : 800 225005
+
+8.2. Hôpitaux et formalités d'admission
+Israël possède des structures hospitalières capables de fournir des prestations médicales de haut niveau. Les médecins sont compétents, très souvent formés aux Etats-Unis ou en Europe. Les plateaux techniques sont performants et les services d'urgence, en particulier, jouissent d'une excellente réputation.
+Une seule adresse à HAÏFA pour tout problème médical : l'hôpital RAMBAM  (tél. standard : 04 854 3111, renseignements : 1255144 et urgences : 04 8542214). Ce centre hospitalier est situé à 100 mètres de la porte 10 (porte principale) du port. C’est le CHU de HAÏFA, on y trouve tous les services possibles.
+- réanimation et service d'urgences de porte,
+- chirurgie (viscérale, orthopédique),
+- cardiochirurgie, neurochirurgie,
+	- ORL, ophtalmo,
+	- radio, écho, scanner, RMV,
+	- médecine,
+	- biologie...
+C’est le plus grand hôpital de la région nord. Il dispose d’un service d’urgence et de tous les services nécessaires (dont un caisson hyperbare). Il dispose également d’une plate-forme hélicoptère qui peut être utilisée lors de transferts de personnels de/vers les bâtiments en mer (HELIPAD – position : 32°50.12N et 034°54.16E). 
+Enfin, il faut noter que deux des médecins travaillant dans cet hôpital, sont aussi médecins-conseil du consulat français de HAÏFA. Ils sont parfaitement francophones, et disposés à nous aider en cas de problème.
+
+Les autres praticiens sont conseillés par le consulat de Haïfa (francophones) .
+
+Mars 2013 – CDT Bouan :
+Les consultations ont eu lieu via le SHEMER Medical center au BNEI ZION Hospital, centres de soins.
+Organisation des rendez-vous spécialisés avant l’arrivée en escale auprès de l’assistant de l’AD.
+Mise en place d’un taxi francophone pour emmener les malades et l’équipe santé au centre de consultations dès l’arrivée à Haïfa.
+Consultation au Shemer Medical Center (tél : 05 24 70 32 55  - 972 4 838 0 528)  travaillant avec le BNEI ZION Hospital. Cet hôpital moderne semble disposer de l’ensemble des spécialités chirurgicales et de médecine, ainsi que d’un plateau technique et d’imagerie complet (IRM, echo, etc.)
+L’avantage donné par rapport au RAMBAM Hospital est l’absence d’attente pour les marins qui sont pris directement après l’enregistrement au Shemer Medical Center et accompagnés jusqu’au box de consultation par une secrétaire.
+Personnel anglophone.	
+Consultation ophtalmologique et échographie réalisés sans problèmes particuliers bien qu’il n’y ait pas eu de compte rendu pour l’échographie. Le montant de l’échographie réalisée serait à comparer à celui de l’hôpital civil (près du port).
+
+Octobre 2015 -  La Fayette :
+Consultation dentaire dans un cabinet, celui du Dr. Serge ADA (3 Hailanot street Haifa, 04-8385890), anglophone. Les soins ont été très correctement réalisés et avec rapidité. 
+Une IRM a été réalisée au BNEI ZION Hospital, l’hôpital le plus moderne d’Haifa. Les délais de réalisation ont été longs, mais égaux à ceux dont on a l’habitude en France. Le personnel paramédical est anglophone, en revanche les secrétaires ne le sont pas du tout. Nécessité de s’y rendre avec un interprète car les indications sont en hébreu. Pas d’interprétation immédiate, seules les images sont données via CD-rom. Elle est fournie par les radiologues du SHEMER MEDICAL CENTER 5 jours plus tard, par envoi mail via le ship. 
+L’ensemble des consultations a été organisé, rdv pris etc par le ship. Un taxi anglophone était ponctuel, et attendait chaque fin d’examen pour nous récupérer. Un interprète médical a été récupéré en taxi pour nous guider dans l’hôpital et effectuer les démarches administratives. 
+
+Janvier 2017 – Montcalm : 3 consultations à l’hôpital de Haïfa (BNEI ZION Hospital), au sommet du mont Carmel organisées par le ship via le Shemer Medical Center, (cf Mars 2013 CDT BOUAN) avant l’arrivée en escale pour un panoramique dentaire, une prise de sang (résultats retournés 72h après par le ship) et une consultation d’un chirurgien-orthopédiste via les urgences. Les urgences sont bien organisées et le contact avec les médecins sur place est facile, ils parlent tous anglais et parfois un peu de français.
+Ne pas hésiter à contacter le médecin attaché de l’ambassade qui est à Tel Aviv pour un conseil ou si besoin d’un contact sur place.
+
+Juin 2018 – Languedoc :
+La réalisation d’une prise de sang a été organisée via le shipchandler au Shemer medical center, en face du BNEI ZION hospital (hopital privé). Coût 423 euros avec le transport (prix excessif pour ce type d’analyse, 1/3 du prix concerne le transport). A priori pas de laboratoire proche du port.
+L’hôpital RAMBAM (hopital public), plus proche du port, est tout aussi moderne et qualifié selon l’adjoint de l’attaché de défense (pas plus d’attente que dans un autre hôpital) les frais de transport auraient été diminués, mais le ship semble avoir un contrat financier avec le Shemer medical center (sous-entendu avantage financier…). De plus, les locaux du Shemer medical center sont plutôt anciens (en contraste avec le BNEI ZION hospital en face) accueil par des secrétaires, pas d’infirmier ou médecin présent, nous avons attendu près de 45min l’arrivée d’un médecin généraliste (très âgé) qui a réalisé la prise de sang au niveau de la main de l’intéressée (sans essayer au pli du coude)…Nous devions recevoir les résultats rapidement (en 48h) sur l’adresse intradef du médecin…A J6 n’ayant rien reçu nous avons contacté le ship qui nous a transmis les résultats. Au total nous avons mis 2 heures pour réaliser une prise de sang !
+Si nécessité d’examen, prendre contact avec le ship et demander la réalisation de ces examens à l’hôpital RAMBAM (si besoin, se rapprocher de l’AAD).
+
+Août 2022 – Languedoc :
+Hôpital civil RAMBAM : à 100m de la porte 10
+Téléphone 00 972 48543111
+
+Caisson hyperbare : hôpital RAMBAM
+
+Une consultation dentaire réalisée chez un dentiste. RDV pris par le shipchandler chez dentiste non francophone malgré ma demande. Cependant, le RDV a été pris avec un faible préavis, pas d’attente en salle d’attente. Soins réalisés sans problématique particulière. Pas d’avance de frais.
+
+Mars 2023 – Languedoc :
+
+SHEMER MEDICAL CENTER 
+OREN STREET 25
+POB 3729 HAIFA ISRAEL 
++972 (0)4 838 05 28
+
+Caissons hyperbares : 
+Hôpital "RAMBAM"  Dr Ram Sack  : sack_r@rambam.health.gov.il   
+caisson multiplaces, pas d'astreinte 24/7 passage par les urgences. PO Box 6518, 12 Yair Kats str. 34636 Haïfa 
++972 (0) 4 837 7851 OU +972 (0) 4 830 0055 
+hbomed@netvision.net.il 
+
+Israël Naval Medical Instutute : PO Box 8040  31080 Haïfa /  +972 (0) 4 869 3040 ou  +972 (0) 4 869 3090 / shupak@internet-zahav.net
+
+Deux consultations médiales demandées via l’AD puis le SHIPSHANDLER : orientation systématique vers les urgences du centre SHEMER. Nous avons été accompagnés pendant toute la durée des examens médicaux. Aucune avance de frais. 
+Une hospitalisation en service chirurgical pour traitement médical d’une appendicite aigüe (bilan biologique et TDM aux urgences puis avis chirurgical et hospitalisation pendant trois jours avant MEDEVAC STRATEGIQUE).
+Une consultation en ophtalmologie avec un délai de seulement quelques heures pour une baisse d’acuité visuelle brutale. 
+
+9 -  DISTRACTIONS
+
+9.1.  Lien vers les sites utiles : sport, clubs officiers, foyer du marin, excursions, spectacles, hôtel, restaurants
+Sports nautiques :
+- voile : mini croisière organisée le long de la côte, renseignements au port de Kishon ;
+- plongée sous-marine ;
+- planche à voile.
+Des clubs de plongée sous-marine et de planche à voile sont installés sur les plages :
+- Plage Haf Ha Carmel dans les faubourgs sud de HAIFA - autobus 43 et 45.
+- Plage Haf Hashaketh dans le quartier du Bat Golin - autobus 41 et 42.
+Piscines :
+- Maccabi, Sderath Moriah, Carmel Central - bus 21, 22, 23.
+- Bath Golin, près de la plage - bus 41, 42 ;
+- Hapoel, rue Alexander Zei - bus 10 et 12 ;
+- Golei Hadar, Hadar Ha Carmel.
+- Piscine privée avec centre de “ fitness ” (sauna, gym …) dans le quartier centre CARMEL rue BEKARIM. Ouverture 08h00-22h00 sauf le mardi 08h00-14h00 – entrée 40 SHEKELS (monnaie locale)
+Autres sports :
+- vol à voile à partir du versant ouest du Mont Carmel
+- tennis, bowling.
+Renseignements auprès de l'office du tourisme : 
+HAIFA TOURISME BOARD 106, HA NASSI HAIFA - tél. : (972) 04.374010 ou 18 -
+HERZL - Tél. : 04.666521.
+De plus, il existe de nombreux itinéraires de marche à pied dans la forêt ou en ville. Descriptif des circuits auprès des offices de tourisme.
+Juin 2006 : des rencontres de volley-ball et de football opposant des équipes du LMP à des équipes de la marine israélienne ont été organisées.
+Janvier 2017 – MCL : aucune rencontre sportive n’a pu être organisée entre les équipes bord et locales (pas de retour de l’officier de liaison en amont et pas de suite donnée sur place). 
+
+Clubs officiers - Foyers du marin
+Pas d’observation.
+
+Excursions
+L’AD préconise de passer par l’agence M FUCHS. Il travaille avec la marine depuis au moins 2007.
+Curiosités touristiques d'HAIFA :
+- De très nombreux musées : musée de la marine, musée des sciences,  musée du train, musée de l’immigration illégale, musée de Haïfa, musée Hecht…
+- Les jardins Bahaïs : le centre mondial de la religion Bahaïs est constitué du mausolée (coupole) du Bab, et des jardins suspendus qui s’étirent sur les pentes du mont Carmel dans un jeu de couleurs, de lumières et d’eau absolument magnifique. Le bas de ces jardins traverse la colonie allemande (ancien quartier des templiers très bien restauré) dans lequel se trouvent de nombreux restaurants, pubs, et cafés (av. Ben Gourion).
+
+Novembre 2011 - La Motte Picquet : 
+Le haut des jardins peut être visité de 9h00 à 12h00. Les visites se font obligatoirement avec un guide (en anglais ou hébreux). La porte d’entrée se situe à proximité de la promenade Louis. Il faut attendre le départ d’un groupe pour visiter. La visite dure environ 45min. Le bas des jardins est librement accessible toute la journée par la colonie allemande. Visites gratuites. Les visites peuvent être annulées pour des raisons de météo.    
+- Camel beach : Cette longue plage de sable située à quelques Km sur la côte coté sud est le lieu le plus prisé de la jeunesse d’HAÏFA, surtout le samedi (Shabbat).
+Excursions :
+- SAINT JEAN D'ACRE (ou AKKO) : la ville des croisés est le port de pêche le plus important du pays. Mais c'est surtout pour son parfum oriental que SAINT JEAN D'ACRE est intéressante avec ses souks exotiques dans la vieille ville arabe ainsi que ses nombreux vestiges romains, croisés et turcs - 22 km d'HAIFA. Très intéressant à visiter si on n'a pas le temps nécessaire pour aller à JERUSALEM.
+Bonne adresse de restaurant de poissons : le URI BURI (place du phare,  tel 04 955 2212), un peu cher.
+- Lac de TIBERIADE (ou mer de Galilée), c'est un lieu saint, avec le mont des Béatitudes et Capharnaüm (horaires de visites : ferme à 16h15), mais aussi une station balnéaire dotée d'infrastructures touristiques - 69 km d'HAIFA.
+- JERUSALEM : étant la capitale de l'ancien Israël, la cité des temples, le lieu de la passion du Christ et l'endroit d'où Mahomet est monté aux cieux, JERUSALEM est vénérée aussi bien par les Juifs, les Chrétiens que les Musulmans - 159 km d'HAIFA. Il faut compter 2H30 de route. La visite dans la journée est réalisable avec un bon guide.
+
+Janvier 2017 – Montcalm : 
+Les conditions imposées par la MdD pour se rendre à Jérusalem : 
+via les excursions proposées par le bord 
+par groupe de 4 personnes, en pointant à bord 2 fois par jour (matin au départ et soir au retour), découchés interdits.
+
+- LA MER MORTE : Située à 418m sous le niveau de la mer, elle est remarquable par sont exceptionnelle salinité. S’y baigner procure une sensation particulière, du fait d’une très grande flottabilité. 
+L’excursion inclut surtout la visite de Massada, forteresse imprenable bâtie par Hérode en – 40 av. JC, dernier refuge des Zélotes qui se révoltèrent contre l’autorité de Rome en 70 ap. JC, elle fut prise au terme d’un siège de plus de 3 ans par la Xème légion (germanique) ayant nécessité l’édification d’une rampe gigantesque. Les 960 Zélotes se suicidèrent pour éviter de tomber aux mains des assiégeants
+
+Novembre 2010 – Surcouf : 
+Attention à l’agent de tourisme (M. Fuchs) de l’agence OFAKIM, qui présente des excursions vers Jérusalem, Massada et la mer Morte, Nazareth et le Lac de Tibériade : ses prix sont à négocier âprement et il faut checker avec lui le contenu des excursions dès l’arrivée à Haïfa ( se faire préciser les lieux de restauration, parfois de simples selfs services, et le programme chronologique de la journée, qui a tendance à s’adapter au guide et non aux marins participant à l’excursion). Jérusalem : 50 euros/pax, Massada 90 euros/pax et Nazareth 70 euros /pax.
+
+Mars 2013 – CDT Bouan :
+La société OFAKIM Travel Tours LTD a pris contact avec le CDT Bouan 2 semaines avant son arrivée en escale.Plusieurs excursions ont été proposées :- Jérusalem;- Nazareth et lac de Tibériade;- Mer morte.Seule l'excursion à Jérusalem a été retenue. Au total, 64 marins ont participé à cette excursion. (37 le premier jour, 27 le second).Cette répartition (nombre total d'excursioniste supérieur à 50 dont plus de 31 le premier jour) a permis d'appliquer un tarif unique à tout l'équipage : 50 euros / personne.
+Tarifs :  Le tour opérator accepte l'euro, le dollar et le shekel. Le prix comprend : le transport, l’accès aux différents sites, le guide francophone et le déjeuner.
+15-24 PAX
+65 €
+
+25-30 PAX
+55 €
+
+31-50 PAX
+50 €
+
+
+Octobre 2015 – La Fayette : 
+Une seule excursion (Mer Morte), organisée par OKAFIM. Payée en euros. 70€ par personnes (44 PAX).
+
+Janvier 2016 – Courbet : 
+Une visite de la ville de Saint Jean d'Acre est proposé par une guide française, Pascale Lévy (972-52-6189938)
+
+Janvier 2017 – Montcalm : 
+3 excursions organisées : Jérusalem (à la journée), la Mer Morte (à la journée) et un tour de 2 jours comprenant un passage à Nazareth, la Mer morte, Jérusalem (nuit à l’hôtel) et Tel Aviv. Le tour de 2 jours revient à 200 € par personne et a été très apprécié des 40 participants. Le guide francophone s’adapte aux demandes des excursionnistes (passage à Tel Aviv écourté pour pouvoir passer plus de temps à Jérusalem). L’hôtel est bien situé et confortable (chambres de 2 personnes). Excursion d’autant plus appréciée que le contexte sécuritaire du moment interdit les découchés à Jérusalem. 
+
+Octobre 2018 – Auvergne :
+Les 3 excursions identiques au Montcalm (janvier 2017) ont été organisées.
+Le guide a signalé qu’il était d’usage de laisser un pourboire (ordre de grandeur 100€/jour pour le guide, 25€ pour le chauffeur).
+La tenue vestimentaire doit être correcte sous peine de se voir refuser l’accès aux lieux saints.
+
+Spectacles
+Le ministère du tourisme israélien édite chaque mois un guide que l'on peut se procurer très facilement dans l'un des points "information pour touristes" de la ville. Ce guide est très complet et regroupe, en plus de tous les spectacles présentés en ville, une somme importante de renseignements pratiques.
+
+Hôtels Restaurants
+* Hôtels :
+La ville étant à flanc de colline, la position des hôtels sera repérée par rapport à leur hauteur.
+- NESMER : situé au centre de Hadar Harcarmel (à mi-hauteur) au-dessus de la banque Barclays's Discount.
+- TALPIOT : situé au centre de la ville.
+- DAN CARMEL : situé sur le Mont Carmel, à 5 minutes à pied du centre du Carmel, à proximité des centres d'achats, du zoo, du parc central. Correspondance commode et rapide avec toutes les parties de la ville. Sports : piscine, club de santé avec sauna et massage. Services : location de voiture, lessive et nettoyage à sec, boutique de cadeaux.
+- DAN PANORAMA : situé au centre du Carmel, touchant le centre d'achats Dan Panorama. Correspondance commode et rapide avec toutes les parties de la ville. Sport : piscine. Services : boutique de cadeaux, discothèque.
+ Novembre 2013 – CASABIANCA : Excellent hôtel dans lequel a été logé l’équipage pendant toute son escale.
+- NOF : situé sur le Mont Carmel, 5 minutes à pied du centre du Carmel, à proximité des restaurants, bistro, musée et de la salle de concert. Restaurants, bars, cuisine kasher, restaurant chinois, café Nofit, spectacles tous les soirs, disco club - 5 soirs par semaine.
+* Restaurants :
+- GOAR (arménien) : plats arméniens (shashlic, dolma, manty, tabaka), salades. Décors luxueux, terrasse agréable, fond musical.
+- CHIN LUNG (chinois) : situé en haut du Mont Carmel. Restaurant sans prétention offrant une large variété de plats. Prix raisonnables.
+- NOF CHINESE (Nof Hôtel) : excellent restaurant chinois et thaï servant une sélection des plats traditionnels principaux, tout kasher.
+- L'ENTRECOTE (français) : riche variété de menus et de vins. Viandes, sauces, salades façon parisienne).
+- LA TRATTORIA (français) : bien établi, ce restaurant servant aussi des spécialités italiennes propose 14 types de pizzas, 8 de pâtes et 13 desserts différents. Spécialité : le couscous royal. Air conditionné.
+- VOILA (français) : cuisine française et suisse.
+- DOLPHIN (fruits de mer) : un des restaurants les plus apprécié d'HAIFA, bon choix parmi les poissons les plus frais. Ils payent votre taxi pour venir de l'hôtel !
+- NAMEUS (végétarien et poissons) : restaurant unique en son genre il ne sert que des plats très frais.
+- NARGILA (yéménite) : spécialités yéménites comme le "Malawah" mais aussi des plats européens et du moyen-orient.
+- MEAT (viande) : le restaurant se situe dans le haut de la ville (centre Carmel). Restaurant pour les amateurs de viande.
+- Fattoush (méditerranéene) : Restaurant situé dans la colonie allemande, plats typiques (hoummous, haloumi, shawarmas, falafels, etc.), accueil agréable, prix raisonnables.
+
+Commerces
+Centre commercial « Outlet » situé en bas de la rue principale de la « German Area ». Magasin « vieillots » mais prix bradés. 
+Centre commercial « Grand Canyon » à l’Ouest de la ville, accessible en taxi en moins de 10 minutes depuis la porte 5. Un supermarché généraliste se situe au premier niveau. 
+Février 2019 – Languedoc : Deux excursions ont été organisées pour le bord : Massada/Mer Morte et Jérusalem. La première a couté 400 INS/100Euros et la deuxième 250INS/60 euros. Les excursionnaires ont été content de leurs excursions. L’ambassade de France en Israël interdit les visites de Jérusalem les vendredis.
+
+Mars 2023 – Languedoc :
+Un guide est fourni par la MDD avant l’accostage. Il est très complet et recense toutes les modalités pratiques pour une escale en Israël. 
+Les excursions sont très bien organisées et peuvent être payées en devises. Là-encore il ne faut pas hésiter à négocier les prix qui restent très élevés. 
+
+9.2 Cérémonies et fêtes locales
+Le 9 de chaque mois, en mémoire de l'Intifada, nombreuses grèves et boutiques fermées dans les quartiers arabes ; selon la situation politique l'attaché de défense conseille de ne pas se rendre dans les quartiers à risques (en particulier la vieille ville de JERUSALEM).
+
+Shabbat 
+Le week-end israélien a lieu le vendredi et le samedi (correspondant respectivement à notre samedi et notre dimanche).
+Le Shabbat se déroule du vendredi soir (coucher du soleil) au samedi soir (coucher du soleil). Durant cette période, les commerces sont généralement fermés mais de nombreux restaurants et bars restent ouverts, notamment à Haïfa et à Tel Aviv, et dans les zones touristiques.
+Aucune interaction officielle avec le pays hôte ne sera menée durant le Shabbat.
+Les moyens de transport (bus, train) sont stoppés du vendredi 13h00 au samedi soir, une demi-heure après le coucher du soleil.
+
+10 - CULTES – CIMETIERES
+
+Cimetière français 
+Le petit cimetière regroupant les corps du Général Caffarelli et de quelques uns de ses soldats tombés au cours de la campagne napoléonienne d'Egypte est situé à l'entrée de SAINT JEAN D'ACRE. D'autres dépouilles de soldats français tombés lors de cette campagne devraient être transférées dans ce cimetière. En décembre 1992, une cérémonie d'inauguration y fut organisée, réunissant une délégation du "DUPLEIX" et des représentants de la marine israélienne.
+Une cérémonie de dépose de gerbe s'est déroulée dans le grand cimetière militaire d'HAIFA, à l'ouest de la ville, en mémoire des soldats israéliens tombés pour leur patrie.
+
+Culte catholique
+Messes en anglais, italien à Stella Maris (Mont Carmel)
+Messes en arabe à St Joseph Parish church
+
+### SOURCE: 20220406_NP_ALS_MAN_REX_HAIFA.pdf
+RETEX manœuvre FREMM-DA ALSACE 06/04/2022
+ISRAËL – Haïfa – WEST QUAY N°11
+Date 06/04/2022 Heure 09h00A
+Pays ISRAËL Port Haïfa
+Quai Port civil – quai n°11 axé 292.5°/0112.5
+Bâbord à quai, cap à l’ouest
+QUAI
+Quai 300 m Hauteur du quai 1.5 m
+Yokohama 1.20 m posées sur des défenses
+Bollards 16m Défenses
+actives
+Coupée Industrielle
+Principal port d’Israël le trafic est particulièrement dense et la zone de mouillage très encombrée.
+Il est possible d’anticiper les mouvements portuaires et les places à quai sur les sites internet suivants :
+- https://www.haifaport.co.il/en/real-time/
+- https://www.haifaport.co.il/en/ship-schedules/
+Le quai est particulièrement bien équipé.
+PILOTE
+Le pilote ayant interdit au Forbin de maneuvrer ne s’est
+pas représenté.
+Accostage & Appareillage : pilote professionnel, très
+calme, conseillant à bon escient. Parfaite maîtrise des
+moyens. Ce pilote expérimenté était le directeur du port de
+Haïfa.
+Contact du pilote et des autorités portuaires sur VHF 12 et
+13. Contacts une heure avant l’accostage.
+Page 1
+RETEX manœuvre FREMM-DA ALSACE 06/04/2022
+ISRAËL – Haïfa – WEST QUAY N°11
+REMORQUEURS
+Accostage : le P/T avant a eu une avarie qui a nécessité de temporiser l’accostage. A été pris au tout
+dernier moment. Remorque molle pour l’ensemble de la manœuvre par ailleurs.
+Appareillage : pris en fléchard avant et arrière. Une mise en tension de la remorque est à signaler lors
+d’un repositionnement.
+Pousseurs – tireur sur bosse avant
+Moyens Propulsions Voith
+et arrière
+Figure 1 Vedette d'accompagnement des garde-côtes
+Figure 2 Remorqueurs voith
+Page 2
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+ISRAËL – Haïfa – WEST QUAY N°11 - Accostage
+ENVIRONNEMENT
+140/110, entre 8 et 20 nd,
+2
+Vent Effet de site (falaise + silos) induisant un effet Mer
+venturi : accélération forte du vent parallèle au quai
+Situation Jour Visibilité 4 nq (sable)
+1/ Se présenter avec 15° de pointe sur le phare de carmel axe 277 : évaluation de la dérive
+- Présentation 2 bords AV0 – manœuvrer avec de la barre (efficace si > 2 Nd) - ART Td 180 0%
+- Stopper Td au niveau du coin du quai (plus tard si plus de vent)
+Critère de réussite : ALS sur l’axe au 277, dérive appréciée
+Garde-fou: écart latéral avec autres bâtiments à quai (Passenger- Basenav)
+2/ Casser l’erre avec l‘ART , étrave engage le quai : 2 nd
+Si besoin d’arrondir : A Droite 25 - BD AV0 / TD STP : donner de l’inertie au cul en acceptant
+que le nez s’écarte (toute à droite - ART Td 160 - 10%si besoin )
+Portique : Maintenir V<1 nd ART Td 180-40/50% puis réduire 15-20% au fur et à mesure que
+la vitesse réduit (ajuster l’ART pour venir à poste longitudinalement)
+Bollard 71 m ART Td 180-40% / Bollard 73 m ART Td 180-30%
+Revenir parallèle au quai (selon pointe prise sur l’approche)
+A poste = bollard 75 (TBC pilote)
+Critère de réussite : ALS parallèle au quai décalée de 10m à poste longitudinalement
+Garde-fou: le nez ne doit pas engager la darse + contrôler le rapprochement du cul avec la
+barre (selon TM à quai )
+3/ Craber contre le vent pour contrer le vent en se collant à quai :
+A droite toute – BD AV0 (AV1) </ TD STP - ART Bd 240 -30% (60%)
+Surveiller la vitesse de rapprochement du cul
+Critère de réussite : ALS à poste
+Eléments attendus
+AR : tableau arrière franchi étrave autres bâtiment, AV : ne pas dépasser le quai nord (10)
+En phase de rapprochement, distances par rapport au quai
+Emplois moyens si besoin :
+Voltigeur avant : à pousser vers quai
+Fléchard arrière : casser l’erre
+Figure 3 - Idée de manœuvre
+Page 3
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+ISRAËL – Haïfa – WEST QUAY N°11 - Accostage
+MANŒUVRE REALISEE
+Attente du
+pilote stoppé
+Zone de mouillage entièrement occupée
+Ralentissement
+pour attente du
+moyen
+Accostage
+RORO et vraquier
+Figure 4 - Impressions des traces de la manoeuvre
+Manœuvre adaptée à la présence d’un vraquier à l’est et d’un RORO à l’ouest et aux rafales décollantes
+puis parallèle au quai. Idée générale conforme au briefing, en restant gauche de l’axe pour terminer
+plus proche du quai en raison du vent arrière donnant de l’erre, avant de virer décollant en forcissant.
+L’erre a été cassée avant le vraquier avec l’ART 60%, puis freinée avec 10 à 20% pour ne pas arriver
+trop vite. Il eût mieux fallu regagner en vitesse une fois l’erre maîtrisée pour mieux se positionner en
+final. Dès l’étrave du vraquier parée, la barre a été mise à droite pour venir parallèle ce qui a amené
+rapidement le cul vers le quai. L’Alsace n’étant pas à poste longitudinalement, un coup de barre à
+gauche a aisément stoppé l’effet. Cela a permis néanmoins de se rapprocher du quai pour finaliser
+l’accostage en crabant (BD AV0, AD25, ART BD 240 / 25%). La position d’équilibre vent arrière
+nécessitait 20 à 25 % de la puissance de l’ART.
+Page 4
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+ISRAËL – Haïfa – WEST QUAY N°11 - Appareillage
+ENVIRONNEMENT
+Vent 200-190 pour 12-15 nd Mer 2
+Situation Jour Visibilité 10 nq
+Etapes de la manœuvre
+1/ s’éloigner du quai (pour parer le vraquier), sans prendre d’erre en avant / sonde, attention au vent
+qui fera culer
+1,1 - A gauche toute – TD AV0-BD STOP- ART TD 180 – 15% (10% selon le vent)
+Surveiller que l’étrave ne tape pas le quai (peu défendu) ouvrir l’ART
+1,2 - S’écarter : ART TD 140 - 40% une fois décalé, ouvrir l’ART pour avoir la pointe suffisante pour
+parer le vraquier et s’aligner sur la darse )
+Surveiller que le cul ne revienne pas vers le vraquier
+3 coups de sifflet brefs
+2/ Prendre de l’erre en arrière : parallèlement au vraquier puis arrondir le ferry
+- 0 la barre - Tribord Stop - 2 Mach AR 0 puis AR1 – moduler la barre selon la tendance de
+l’arrière en fonction de la vitesse et la pointe prise,
+- ART Td 090% (en gouvernail actif : effet de seuil pour augmenter l’action de la barre )
+3/ Culer pour rentrer dans la Darse ( se centrer / ferry):
+- ART T90 – 80%, Bd AR0 -Td Stop - Barre à Gauche
+4/ Cap 000 : inverser les réglages :
+ART TD 140 30%, 2 Bords AV0 : Passer au centre , Barre Toute à droite dès erre en avant
+5/ Sortir sur l’Axe 097 ° : 2 bords AV1
+Page 5
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+ISRAËL – Haïfa – WEST QUAY N°11 - Appareillage
+MANŒUVRE REALISEE
+Le vent s’est révélé plus fort que prévu, oscillant entre l’axe du quai et le travers. En larguant en dernier la
+garde arrière et le traversier avant, l’Alsace a naturellement pris de la pointe (1). L’effet du vent a suffi pour
+écarter l’Alsace en douceur. Tribord AV0/ ART TD 140-20% a permis de craber en conservant la pointe (2).
+L’ART, d’abord ouvert Td 140% pour tenir le nez, a ensuite été refermé TD 180 – 40% pour donner une
+composante arrière, accentuée par la suite avec les 2 bords AR0, barre à 0 (3), vitesse maximum de 2,3
+nd sur le fond. La barre a été mise à droite pour tenir le cul. Tribord a ensuite été stoppé pour ne pas
+prendre trop de vitesse. Le cul a donc eu tendance à venir fortement sur bâbord, maitrisé par de la barre à
+droite 20° (4). Il eût été plus judicieux d’inverser la propulsion (Bd Stop et Td AR0) afin de profiter de l’effet
+de pas pour tenir le cul et libérer Bd pour prendre de l’erre en avant par la suite. Dès le coin du quai passé,
+la barre a été mise en grand à gauche (5) pour venir parallèle au ferry. L’ART a ensuite été utilisé en
+gouvernail actif sur tribord à 50 à 80% progressivement (6) puis en pointe avant Td 45° avec Bd AV0, Td
+Stop, barre à droite pour éviter de trop culer dans la darse et s’écarter du ferry (7). Une fois passé au centre,
+les deux bords sont passés AV0 et l’ART 0% pour sortir sur l’axe (8).
+Débarquement
+Pilote
+2
+3
+4
+5
+1
+6 7
+2.3 nd
+8
+Largage des moyens
+2
+120m
+La
+Page 6
+Plan d’amarrage détaillé
+Page 7

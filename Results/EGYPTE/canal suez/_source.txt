@@ -1,0 +1,1003 @@
+### SOURCE: Prix moyen SUEZ.doc
+PRIX MOYEN DES TRANSITS PAR TYPE DE BATIMENT*
+
+CHARLES DE GAULLE				330 000 €		
+FREMM type FORBIN				  80 000 €				FASM	type JEAN DE VIENNE			  40 000 €		FLF type LAFAYETTE				  48 000 €
+FDA type JEAN BART				  44 000 €		AVISO type COMMANDANT BIROT		  11 000 €
+PR type MEUSE					  94 000 €			
+TCD type SIROCO					146 000 €		BPC type MISTRAL					331 000 €
+REMORQUEUR type TAAPE			    5 000 €	
+DUPUY DE LOME					  56 000 €
+BEAUTEMPS BAUPRE				  39 000 €
+SNA							110 000 €
+
+* Ne prend en compte que les factures AGUIBA/SCA/MOORING BOAT et sans les éventuels surcoûts en cas de non-conformité, au 10/12/2014.
+
+### SOURCE: Canal de Suez_mars 17.doc
+
+Guide particulier du port de Canal de Suez
+(Egypte)
+
+Ce guide ne peut être exhaustif. Certaines indications énumérées dans ce document, notamment les horaires, sont susceptibles d’être modifiées en fonction d’aléas. 
+
+Edition : 1992     
+                                             
+Dernière correction :  
+Aout 2016
+Mistral mars 2017
+                                 
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. DISPOSITIONS AVANT LE FRANCHISSEMENT DU CANAL
+ 
+2.1. – Documentation à utiliser.
+2.2. – Heure en service.
+2.3. – Dispositions avant l’arrivée au mouillage d’attente
+2.4. – Liaisons radio
+2.5.-  Escale éventuelle avant le franchissement
+2.6 -  Préparations diverses
+2.7. - Heures limites d’arrivée des convois
+
+3. FRANCHISSEMENT DU CANAL
+
+3.1. – Organisme du canal
+3.2. – Extraits du règlement du canal
+3.3. – Mouillages d’attentes 
+3.4. – Pilotage – Aide à la navigation - Signaux
+3.5. – Remorquage
+3.6. – Caractéristiques particulières du canal
+3.7. – Conditions d’accostage – Amarrage – Embossage
+3.8. -  Chronologie du franchissement du canal
+3.9. - Compte-rendu
+
+4. RELATIONS EXTERIEURES
+
+4.1. - Représentation française
+4.2. - Autorités locales
+
+5. RENSEIGNEMENTS PRATIQUES
+
+5.1. – Courrier
+5.2. – Ravitaillement
+5.3. – Réparations 
+5.4. – Possibilités médicales
+5.5. - Divers
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 	– PA
+III.II. 	– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 	– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.	– CMT
+III.X. 	– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL - Règlement du Canal
+
+Généralités historiques et géographiques
+D'après l'histoire, l'Egypte fut le premier état qui  fit  creuser  un canal artificiel à travers  ses territoires  pour  participer au mouvement du commerce mondial.
+Senousert III, pharaon d'Egypte (1887-1849 av. JC),  fit creuser le premier canal joignant la Méditerranée à la Mer Rouge par la voie du Nil et ses affluents.
+Plusieurs  fois abandonné, ce  canal successivement  remis  en  état  par Siti 1er (1310 av. JC), Nekhao (610 av.  JC), Ptolémée II (285 av.  JC), l'empereur Trajan (98) puis après la conquête  islamique  (640), prit  le nom de Canal d'Amiral El Momeneen.
+De  nos jours, le canal de Suez  est le premier canal reliant directement la Méditerranée à la Mer Rouge.
+La  compagnie  universelle du  canal maritime  de  Suez fut créée  le  30 novembre 1854 par Ferdinand de Lesseps.
+Les travaux de creusement du canal actuel commencèrent le 25 avril 1859. L'inauguration eut lieu le 17 novembre 1869 en présence de l'Impératrice Eugénie, date d'ouverture à la navigation mondiale.
+Le  canal  a été fermé 5  fois ;  la dernière  fois fut pendant la guerre des "Six jours" en juin 1967 pour une durée de 8 ans.
+La  vie  sur le canal a repris  avec l'arrivée  des  premières forces  de déminage (britanniques) en mars 1973 et  en  1974/75 (américaines et françaises). Le canal fut rouvert au  trafic  le  5 juin 1975  par  le président Anwar El Sadate, et  les derniers  travaux   d'agrandissement ont été effectués de 1976 à 1980.
+Port Saïd est situé à  l'embouchure Méditerranéenne  du canal de Suez et son  histoire est intimement liée  à celle du canal.
+Créée en  même temps que ce dernier entre 1859 et 1869, Port Saïd a joué depuis, et jusqu'en 1967, un  rôle important  dans   l'exploitation  du canal.  Entre 1967 et 1974, la ville a  perdu  une  bonne partie  de  ses activités et de ses habitants, du fait  de la fermeture du canal et de sa  position sur la "ligne de front" israélo-égyptienne.
+Depuis la réouverture   du  canal, l'activité  a repris.  Port Saïd est redevenue  une   ville  relativement animée.   Malgré tout, son  activité en  tant  que   zone  franche  reste limitée,  ce  qui n'empêche  pas  la douane égyptienne d'exercer un contrôle  étroit  des   entrées  et sorties de la ville.
+En fait, l'activité de  Port  Saïd reste  essentiellement  centrée  sur celle du canal et la direction de la Compagnie  du  Canal de Suez  y  est installée.
+Informations
+Les navires transitent le canal en 3 convois par jour :
+- 1er et 2ème convoi (N1 et N2) de Port Saïd vers Suez,
+- 3ème  convoi de Suez vers  Port Saïd.
+La durée moyenne du transit est d’environ 15 heures dans le sens  Nord/Sud et de 11eures dans le sens Sud/Nord.
+Les bâtiments militaires prennent systématiquement le convoi N1 dans le sens N/S.
+
+DISPOSITIONS AVANT LE FRANCHISSEMENT DU CANAL
+
+2.1. Documentation à utiliser
+Port Saïd :
+- Instructions nautiques - D.6 - Afrique  Côte nord levant - Edition 2008 page 329 à 336.
+ADP
+- Cartes françaises :
+-7333 (Générale)
+-7544 chemise 102 Abords de Port-Saïd ;
+-7543 chemise 102 Abords de Port-Saïd ;
+-7545 chemise 132 Canal de Suez.
+
+- Cartes étrangères : 
+              - GB 3214 chemise 132 Port of Suez
+              - SC01 (Egypte) Port Saïd to Tina
+              - SC02 (Egypte) Great Bitter Lake
+- GB 240 Approaches to Port Said
+- R11 (Egypte) Port of Suez
+Canal de Suez :
+- Avant toute chose, il est important de préciser que seul le règlement de navigation dans le canal de Suez fait foi. Il est librement consultable à l’adresse suivant :  www.suezcanal.gov.eg/NR.aspx
+- Instructions Nautiques L.7 - Mer rouge / Golfe d'Aden – Edition 2004 page 75 à 91.
+- Carte française n°7545 chemise 132 Canal de Suez
+Port de Suez :
+- Instructions nautiques - L.7 - Mer rouge / Golfe d'Aden – Edition 2004 page  89.
+Nota : De nombreux feux, balises, racon à l'entrée et à la sortie du canal fonctionnent en mode dégradé ou ne fonctionnent pas.
+Il est recommandé de rechercher l'information nautique au minimum 12 heures avant l'arrivée au mouillage dans les navarea III (pour port said et IX (pour suez) sur le récepteur navtex ainsi que dans les hydropac et les hydrolant disponibles sur le site Internet :
+http://164.214.12.145/index/index.html
+
+2.2. Heure en service
+TU + 2 ou TU + 3 selon décisions politiques égyptiennes, peut-être changée sous faible préavis. Normalement TU +2 en hiver et TU + 3 en été (dates de changement différentes de celles de France).
+
+2.3. Dispositions avant le Transit.
+Le bâtiment souhaitant transiter dans le canal doit saisir son contrôleur opérationnel (CECMED) à l’aide du message type suivant :
+FM xxx
+TO ZEN/CECMED
+INFO ZEN/ALFAN ACT
+RFFABNO/MILFRANCE LE CAIRE
+ZEN/COMFRMARFOR
+BT
+D I F F U S I O N R E S T R E I N T E
+MCA ESCALES/FRANCETR
+OPS/OPS
+NMR/ DR  
+OBJ/xxx/EGY/FRANCHISSEMENT CANAL DE SUEZ DANS LE SENS NORD/SUD
+REF/
+TXT
+VOUS DEMANDE DE BIEN VOULOIR AVISER LES AUTORITES EGYPTIENNES DE MON
+INTENTION DE FAIRE EMPRUNTER LE CANAL DE SUEZ PAR L'AVISO 'XXX' DANS LE SENS MER MEDITERRANEE/MER ROUGE DANS LA NUIT DU XXX AU XXX.
+
+ARRIVEE EN ZONE DE MOUILLAGE DE PORT-SAID LE XXX APRES-MIDI.
+
+A - AVISO XXX
+
+B - BATIMENT COMMANDE PAR LE CAPITAINE DE XXX
+
+EFFECTIFS : - XXX OFFICIERS
+            - XXX OFFICIERS MARINIERS
+            - XXX QUARTIERS MAITRES ET MATELOTS
+
+C - INDICATIF INTERNATIONAL : XXX
+
+D - TYPE DU BATIMENT : AVISO A69 XXX
+
+E - CARACTERISTIQUES
+LONGUEUR : XXX M
+LARGEUR : XXX M
+TIRANT D'EAU : XXX M
+TIRANT D'AIR : XXX M
+JAUGE BRUTE SUEZ : XXX TX
+JAUGE NETTE SUEZ : XXX TX
+
+F - RAVITAILLEMENT : LES BESOINS EN GAZOLE F76 SERONT TRANSMIS PAR
+VOIE SEPAREE A LA DLSEA.(RAVITAILLEMENT ABSOLUMENT DECONSEILLE EN RAISON DE LA FORTE TENEUR EN PARTICULES DU CARBURANT)
+
+G1- DERNIER FRANCHISSEMENT DANS LE SENS XXX DU XXX AU XXX
+
+I - LE CANAL DE SUEZ EST CLASSE ACTUELLEMENT EN ZPRT
+
+J - DEMANDES ET INFORMATIONS DIVERSES
+XXX
+K - COORDONNEES DU BATIMENT
+QUAI
+XXX
+MER
+XXX
+INTERNET :
+XXX
+BT
+Le contrôleur opérationnel retransmet ensuite cette demande vers MARINE PARIS qui mandate à son tour le ministère des affaires étrangères français et la mission de défense Le Caire afin d’obtenir les accords officiels de transit.
+Les autorités égyptiennes imposent les délais suivants :
+- transmission des demandes d’autorisation de transit avec un préavis de 21 jours avant la date de transit souhaitée pour un navire à propulsion classique.
+- transmission des demandes d’autorisation de transit avec un préavis de 30 jours avant la date de transit souhaitée pour un navire à propulsion nucléaire.
+Cas des bâtiments n’ayant jamais transité dans le canal de Suez :
+Transmettre à la MdD le Caire le certificat de jauge Suez en respectant les délais mentionnés ci-dessus.
+
+2.4. Liaisons radio
+Se référer à l’article 86 des règles de navigation dans le canal de Suez.
+
+2.5. Escale éventuelle avant le franchissement
+Doit faire l’objet d’une demande d’escale officielle.
+
+2.6. Préparations diverses
+1)  Préparer le certificat de jauge et une  photocopie ainsi  que  la liste des caractéristiques du bâtiment. Un inspecteur du canal peut passer à bord dans la soirée lorsque le bâtiment est dans la zone d’attente pour faire remplir de nombreux formulaires dont la Statistical Declaration. Il peut réclamer une photocopie du certificat de jauge, une déclaration maritime de santé et un certificat d’exemption de la dératisation. 
+Voir article 15 du règlement.
+
+2) Dispositions à prendre :
+Franchissement Nord/Sud (février 2014) : Conformément aux IN D6 p.330, le Jean Bart n’a rien disposé de particulier dans la mâture. Uniquement le pavillon « G » de jour et la lettre « G » en scott de nuit. De plus les feux de pont doivent être disposés durant la nuit pour le franchissement du Canal conformément aux IN L7 p.79.
+Franchissement Sud/Nord (avril 2014): Conformément aux IN L7 p.82, le Jean Bart a disposé 3 feux verticaux blancs dans la mâture. Retex Jean Bart, aucun bâtiment sur zone n’avait mis ces feux superposés.
+3) prévoir pour le pilote une chambre de repos, un lieu de prière, et en passerelle, un siège (voir  pages suivantes extrait  du règlement du canal).
+4) La présence des électriciens et des lamaneurs est systématique. Prévoir un lieux de repos pour ces derniers.  
+5) Prévoir un lieu de repos pour les électriciens et les lamaneurs. 
+Franchissement Sud/Nord (avril 2014): les électriciens n’ont pas voulu rester plage AR et se sont montrés assez véhéments. Le pilote a temporisé la situation et a tenté de parlementer avec eux pour les calmer et leur a rappelé qu’ils devaient se plier aux contraintes des unités militaires.  Face à la menace d’un débarquement, les électriciens se sont rapidement calmés.
+Franchissement Nord/sud (Mistral mars 2017) : Les lamaneurs et électriciens ont été logés au hangar véhicules, des lits picots y ayant été préalablement disposés.
+6) Ce personnel doit être surveillé  tout au long du transit (vente  artisanat local, ...). Il y aurait eu, par le passé, des problèmes de vente de hashish et quelques menus larcins.
+Franchissement Nord/sud (Mistral mars 2017) : Les lamaneurs et électriciens se sont montrés patients, disciplinés et cordiaux.
+7) Projecteur d'étrave : il faut selon les règles de navigation du canal disposer d’un projecteur à deux ampoules d’une puissance minimale de 2000 watts.
+Le forfait payé à l’entreprise mettant en place électriciens et lamaneurs comprend la possibilité de location d’un projecteur. Ainsi, les bâtiments non-équipés doivent prendre contact avec la MdD Le Caire le plus tôt possible (au moins 48h avant l’arrivée) afin qu’un projecteur conforme soit mis à disposition pour le transit.
+Franchissement nord/sud (Mistral mars 2017) : Un projecteur a été loué auprès des autorités du canal.
+8) Mooring boats : Voir article 20 du règlement. A ce jour peu de bâtiments de la Marine Nationale sont conformes avec ce point du règlement. Des directives sont données par MdD Le Caire sur ce sujet peu avant le transit.
+Il convient néanmoins de savoir qu’en cas de non-conformité, la SCA peut ordonner (et facturer) la mise à disposition d’au moins un remorqueur pour toute la durée du transit. Si aucun remorqueur n’est disponible, le transit est reporté au lendemain.
+Franchissement Nord/Sud (février 2014) : conformément aux directives, le Jean Bart à déclaré lors de son passage dans le canal de Suez, disposer de « life boat on board, with inboard engine ». Pour ne pas payer un surcoût de 40000€ de remorqueur, le JBT n’a pas indiqué la présence d’un hélicoptère à bord et le détachement aéro portait une TPB pour ne pas éveiller les soupçons. Quatre lits picots ont été installés plage arrière, pour les deux électriciens et les deux lamaneurs qui étaient surveillés par un binôme de la BP.
+Franchissement Sud/Nord (avril 2014) : lors de l’enregistrement par VHF, le SCA a demandé la puissance de levée des grues (afin d’embarquer ses embarcations de lamaneurs). Malgré l’annonce préalable de la possession de deux « life boat on board, with inboard engine, according to regulations », la vigie de la SCA (Suez Canal Authority) positionné à l’ouest du canal a tenté de faire embarquer ses embarcations de lamaneurs car elle ne voyait qu’une seule ligne de mouillage sur le JBT (LM axiale visible et LM Td cachée).
+Franchissement nord/sud (Mistral mars 2017) : La question du type d’embarcation ayant été posée par VHF durant l’enregistrement, elle n’a pas été soulevée par l’inspecteur de la SCA qui n’a pas souhaité vérifier visuellement les embarcations.
+9) Lignes de mouillage : la SCA demande à chaque enregistrement (convois nord-sud et sud-nord) si le bord possède un moteur indépendant pour chaque ligne de mouillage. Répondre oui.
+
+2.7. Heures limites d’arrivée des convois (toutes heures locales cf paragraphe 2.2)
+Le non respect des heures d’arrivée implique une majoration du prix de passage. Faire attention au fuseau horaire.
+1) Au départ de Port Saïd, les bâtiments sont répartis  entre plusieurs convois :
+Le 1er convoi (N1) est scindé en 2 groupes A et B.
+- 1er convoi, groupe A : très grands  bâtiments, appareillage entre  01H00  et 03H00, arrivée  à Suez entre 15H00 et 19H00 
+ - 1er convoi, groupe B : les bâtiments  militaires sont normalement en tête  de  ce  groupe  et  sans mouiller  au Lac Amer, dépasser le groupe  A  pour sortir en tête  du 1er convoi, appareillage  entre 03H00  et  05H00, arrivée  à  Suez entre 15H00 et 19H00.
+Heure  limite  d'arrivée  en zone d'attente Port Said : 19h00 (J-1).   
+Le 2ème convoi (N2) : appareillage entre  07H00  et 08H30, arrivée  à Suez entre 18H00 et 20H00 (ce convoi est interdit aux bâtiments de guerre).
+Heure  limite  d'arrivée  en zone d'attente Port Saïd : 03h00 (J).     
+Nota : dérogation exceptionnelle possible (1 heure de retard maximum). Les autorités du canal doivent en être avisées par l'intermédiaire  de  MILFRANCE LE CAIRE.
+Il est conseillé aux bâtiments  d’arriver dans la rade de Port Saïd entre 17H00 et 19H00 locales le jour du transit (pour formations des convois). Le premier convoi  part dans la nuit vers 00H30.
+Dans le cas d’une arrivée après 19H00 et avant 21H00, une surtaxe de 3 pour cent est appliquée sur le prix du passage.
+Dans le cas d’une arrivée entre 21H00 et 23H00, une surtaxe de 5 pour cent est appliquée.
+Après 22H00, une action de l’ambassade est nécessaire auprès de l’autorité du canal pour faire admettre le bâtiment dans le convoi.
+Vis à vis de l’économie de combustible recherchée, il convient de préciser que le prix de passage, communiqué par le bureau des liquidations des avances consulaires et traités de la marine
+
+2) Au départ de Suez, il n'y a en principe qu'un seul convoi pour l'ensemble des bâtiments, sauf si les conditions météorologiques ont perturbé le trafic.  Dans ce cas, un  deuxième  convoi peut être constitué, partant environ une heure après le dernier bâtiment du dernier convoi.
+Heure de prise de convoi 04H00 (J).
+Heure limite d'arrivée en zone d’enregistrement est 23h00 (J-1). La zone d’enregistrement se situe au nord de la ligne 29°42.8N
+Les mouillages des bâtiments militaires sont désormais interdits, pour des raisons de sécurité.
+Il convient de rejoindre la zone d’enregistrement et d’attente en fin d’après-midi/début de soirée.
+
+FRANCHISSEMENT DU CANAL
+
+3.1. Organisme du canal
+L'organisme du canal, la  S.C.A (Suez Canal Authority) a la haute main sur toutes les autorités des ports de  Suez et de Port Saïd.
+
+3.2. Extraits du règlement du canal
+Article 11 : Pilotage.
+d) Commandant et pilote.
+1) Commandant.
+Lorsqu'un navire transite par le canal, le commandant ou son représentant qualifié devra être présent en permanence sur la passerelle ; il doit tenir informé le pilote de toute particularité dans la manœuvre du bâtiment de manière à ce que le pilote soit en mesure de donner les meilleurs conseils pendant la navigation du bâtiment dans le canal.
+2) Pilote.
+Les devoirs du pilote commencent et cessent à l'entrée des  bouées de Port Saïd et de Suez. Il donne seulement des conseils sur la manœuvre du navire et les caps à suivre.
+Il met à la disposition du commandant son expérience et sa connaissance pratique du canal, mais, comme il ne peut connaître les défauts ou les difficultés de conduite de chaque navire, la responsabilité incombe totalement au commandant.
+Le pilote doit s'assurer de l'exécution par le bâtiment :
+a)  des règles de navigation  dans le canal ;
+b)  des ordres de mouvements pour le transit donnés par le Bureau Contrôle de l'organisme du canal.
+La manœuvre et les ordres sont donnés sous la direction du commandant qui est l'unique responsable.  C'est  pourquoi  le commandant, prenant en compte les indications du pilote, doit donner les ordres nécessaires à la barre, à la machine et  au  remorqueur. Cependant, si dans l'intérêt de manœuvres rapides, le commandant pense qu'il est préférable de laisser le pilote donner directement des ordres, les manœuvres exécutées dans de telles conditions seront considérées comme ayant été données  par  le commandant qui  y engage sa  seule et entière responsabilité.
+Article 42 : Chambre de repos pour le pilote.
+Une chambre de repos (chambre pour officier) sera mise à la disposition  du  pilote lors  du mouillage dans le Lac Amer ou lors des  amarrages le long des  berges du canal.
+
+3.3. Mouillages d’attentes
+PORT SAID
+En pratique, depuis l'augmentation de la menace terroriste, après accord des autorités Egyptiennes via l’attaché de défense au Caire, les bâtiments de guerre sont autorisés à ne pas mouiller et a se mettre en attente au nord des entrées du canal. Il faut toutefois s’être enregistré auprès de Port Saïd Control (VHF 12 ou 16) et avoir franchi le parallèle 31 28,7N avant 19h00 (pour une entrée dans le canal vers 01h00 la même nuit), sinon, une surtaxe pourra être exigée.
+Il est important de rester a portée VHF, car Port Saïd Control signale a partir de 23h00 la composition du convoi et l'heure de prise de pilote pour chacun des bâtiments. la zone située au nord des entrées du canal entre le 31 25N et le 31 32N est relativement peu encombrée et se prête a des allers - retours sur un axe SW / NE.
+Lors de l’enregistrement, les autorités Egyptiennes demandent les caractéristiques du navire, son code international, sa dernière escale et la prochaine, le nombre d’ancres et leur état, le nombre de grues et leur état, le besoin d’un projecteur. L’enregistrement peut être fait par un bâtiment unique pour l’ensemble d’une force constituée.
+S’il est prévu de mouiller, il est possible de proposer un poste pour pouvoir être bien positionné pour le départ, les bâtiments de guerre partant le plus souvent en tête de convoi, après les gros cargos.
+Franchissement nord/sud (Mistral mars 2017) : Après enregistrement auprès de Port Said control (VHF 12), la première consigne a été donnée de mouiller au poste V8 de la zone de mouillage nord. La demande d’aller mouiller plus près de la côte en zone de mouillage sud pour embarquement de pax a été acceptée par les autorités. Le poste C1 de la zone de mouillage sud a été attribué au Mistral. A l’issue des embarquements le Mistral a quitté le poste C1 pour patrouiller en zone d’attente.
+
+SUEZ :
+Les autorités locales interdisent à la SCA de permettre le mouillage des bâtiments militaires. Les bâtiments doivent prendre contact avec Suez Port Control (VHF 16, 11 ou 14) en franchissant la ligne 29°42.8N pour s’enregistrer puis faire route au sud et revenir à cette position (à 01h30 en août 2015) pour prendre sa place au convoi.
+Vers 05H00, Port Suez Control prend contact avec les bâtiments pour donner les horaires d’embarquement du pilote et la place dans le convoi.
+
+3.4. Pilotage – Aide à la navigation - Signaux
+Le pilotage est obligatoire pour tous les navires civils et militaires. 
+
+Les pilotes :
+Les pilotes du canal sont plus compétents que ceux de Port Saïd et de Suez. Ils parlent tous l'anglais et parfois le français. Ils demandent souvent une VHF portable. Le trafic sur les fréquences est important : les pilotes bavardent 90% du temps.
+Les pilotes signalent aux stations leur passage.
+Le règlement du canal exige que les pilotes du canal embarquent par  la  coupée de mer et non  par une échelle de pilote. Surveiller attentivement  l'embarquement  des pilotes 
+Chaque pilote a sa façon de faire. Les ordres de barre sont généralement  donnés en  français; les   caps  en   français  ou   en anglais;  dans  ce  cas  ils  sont épelés. Ils ont l’habitude d’utiliser le radar en relatif . le cercle de sécurité entre bâtiments est de 1.2 Nq.
+Il  s'avère  que  les  pilotes  se trompent  et  parfois  lourdement. Une  grande vigilance est nécessaire   pour   surveiller  le chenalage,   les   bâtiments sur l'avant et ceux de l'arrière.
+Les  pilotes  n'hésitent  pas, par temps de brouillard  et pour toute autre  raison, à faire accoster la berge  et  amarrer le  navire  aux bollards prévus à cet effet.
+Normalement  la pente de la  berge fait  avec l'horizontale un  angle voisin de  80° et  permet   aux navires  marchands d'accoster sans dommage. Il n'en est pas de même avec un navire de guerre muni d'un dôme sonar protubérant.
+Par ailleurs, les fonds annoncés par les pilotes ne sont pas forcément bons, les terrasses de plus ou moins grande étendue se forment le long des berges théoriquement accores.
+Respecter la vitesse limite dans le canal. En aucun cas, ne dépasser 15 nœuds même pour un dépassement.
+L'article 11 du document "Rules of Navigation"  tome  1 de  l'édition juin  1981, éditée par SUEZ  CANAL AUTHORITY, stipule clairement que seul le commandant est responsable des manœuvres effectuées et que le pilote ne donne que des conseils.
+Jusqu’au kilomètre 90, de la brume parfois très épaisse peut être observée, imposant une réduction d’allure du convoi pouvant aller jusqu’à 06 nds. Dans ces conditions les relèves de pilote peuvent ne pas être effectuées.
+Alors que les lamaneurs se laissent fouiller lors de leur embarquement, il faut ménager la susceptibilité des pilotes en leur évitant la fouille. Sinon, on s'expose à un refus du pilote d'embarquer et donc voir son appareillage reporté pour un convoi ultérieur. En matière de petits cadeaux, se référer aux instructions de la MdD Le Caire.
+Franchissement nord/sud (Mistral mars 2017) : Le Mistral a embarqué en tout 5 pilotes. Le pilote de mer a embarqué à la bouée 45 de Port Said. Les 2 premiers pilotes pour le canal ont embarqué à l’entrée. Le 3ème pilote a embarqué à Ismailia et le 4eme au lac Amer.
+
+Le système d'aide à la navigation :
+Le système de contrôle du trafic dans le canal utilise un ensemble de cinq stations radar (Port Saïd, Ismailia, Port-Tewfik et une station intermédiaire) qui couvrent l’ensemble du canal. Des ordinateurs implantés à Ismailia permettent de réguler le trafic.
+Le canal est parfaitement balisé par des paires de bouées latérales rouges et vertes lumineuses disposées  à intervalles de 1,5 km dans la  partie Nord et de 1 km dans la partie Sud (au maximum). Certaines bouées latérales sont mal positionnées et ne correspondent pas aux indications de la carte 6819.
+Les positions GPS sont fiables et reste un moyen de repérage très précis par temps de brume ou de nuit.
+- coté EST canal : feux fixes vert et panneau blanc bordé de noir,
+- coté OUEST canal : feux fixes rouge et panneau  blanc bordé de rouge,
+- jonction : feux éclat blanc et panneau à bandes  noires et rouges.
+Par conséquent, la couleur du balisage s’inverse lorsqu’on franchit Port Saïd (vert à l’est dans le canal et à l’ouest dans le chenal d’entrée de Port Saïd).
+Sur la berge, les distances à partir du kilomètre 4 sont repérées de 200 mètres en 200 mètres de la manière suivante :   			125  kilomètres - 4 hectomètres
+Ces bornes ne sont pas éclairées de nuit, mais peuvent être repérées par nuit claire aux jumelles type OB 42. 
+Aout 2015-SCF : Au niveau de Suez, la position des bouées de chenalage sont décalées par rapport à la carte. Les éparts du nouveau canal S/N ne sont pas encore bornés et ne sont pas repérés sur la carte.
+
+Les stations de contrôle signalent la présence d'un courant portant au Nord uniquement en hissant  un cylindre noir surmontant une boule noire.
+Les indications les plus fiables, sont  données  par les  bouées  de courant qui s'orientent grâce à un gouvernail ; elles sont néanmoins peu nombreuses.
+- courant de face : le bâtiment voit un cône à bandes horizontales  rouges/blanches et 1 réflecteur rectangulaire blanc ;
+- courant de l'arrière : le bâtiment  voit un cône à bandes triangulaires noires et blanches orientées du sommet vers la base et  un réflecteur blanc barré d’un trait noir horizontal. 
+Selon les dires de certains pilotes, la brume est souvent présente dans le  BY PASS BALLAH  à Ismaïlia. C’est le cas pour le passage N/S. On ne voit pas les berges. Le pilote fait mouiller au Km 74.
+
+3.5. Remorquage
+L'organisme du canal entretient une flottille de remorqueurs.
+Tout navire qui ne peut mouiller qu'une seule ancre sera accompagné par un remorqueur pendant tout son transit dans les zones portuaires.
+Franchissement nord/sud (Mistral mars 2017) : Un remorqueur a transité sur l’arrière du Mistral pendant le franchissement du canal.
+
+3.6. Caractéristiques particulières du canal (Non à jour des travaux de 2015)
+Caractéristiques du canal...................................... avant travaux                 après travaux    
+                                                                           1976                              1983                    
+- longueur total............................................................. 179....................................... 195 km      
+- de la bouée phare au  phare de Port Saïd................      11........................................... 18 km       
+- de la rade de Suez jusqu'à l'entrée Sud...............        ... 6............................................ 15km      
+- de Port Saïd à Ismaïlia................................................. 78 km       
+- d'Ismaïlia à Port Tewfik.............................................. 84 km      
+- largeur du plan d'eau................................................... 200....................................... 365 m au plus large             
+- largeur minimale sous 11 mètres d'eau.......................... 90......................................... 160/190 m      
+- Tirant d'eau maximum autorisé...................................... 38......................................... 42pieds    
+- section mouillée du canal : 1800 de 3300 à 3600 m²     
+- rayon des courbes : 5000 m (au minimum)                 
+- Le pont d'El Qantara (km 48) est annoncé avec un tirant d'air de 68 mètres pas les autorités du canal, en fait le pilote a confirmé une hauteur réelle d’au moins 72 m. Quatre piliers en forme d'obélisque situés au ras du canal portent au Nord comme au sud, des feux scintillants blancs visibles à 15nq.
+- Un pont tournant pour chemin de fer se situe au km 68, sa base est disposée sur la rive Ouest du canal. 
+- Les bouées portées sur la carte 6819 au km 120.3 ont été observées  comme étant mouillées dans le prolongement de la pointe el kabrit à la position (centrale) observée 3015.82n-03229.88e 
+- A l’entrée du petit lac Amer, le Rubis est passée sur un haut fond de 8 mètres, non signalé dans le chenal dragué à 13,5m proche du bord NW (position : 30°16,480N – 032°27,060E).
+Franchissement nord/sud (Mistral mars 2017) : Après le pont d’Al kantara le pilote a demandé d’emprunter la east branch du canal.
+
+3.7. Conditions d’accostage – Amarrage - Embossage
+PORT SAID :
+les bâtiments, civils ou militaires, peuvent être embossés sur coffre à Port Saïd pour former le convoi.
+Un remorqueur est paré lors de l'embossage. Les aussières sont prises par des embarcations du canal. Les postes d’embossages sont attribués via le consulat et baptisés d’un numéro et d’un nom de couleur rouge ou noir. Les postes, 5 rouge ou 5 noir par exemple, sont repérés sur la carte par un cercle marqué 5R ou 5B.
+
+3.8. Chronologie du franchissement du canal (heures locales)
+Franchissement Nord-Sud :
+(voir para. 2.7. et 3.3.).
+Si le bâtiment est mouillé, mettre dans la mâture le signal "je demande un pilote".
+Navire à quai = signal « G » + boule noire au-dessus (3 feux blancs verticaux la nuit).
+Navire attendant en mer : De jour, pavillon G,
+			         De nuit, lettre G par projecteur ou 2 fusées blanches.
+- vers 21h00 (N1 - A ou B) ou vers 05H00 (N2), la station de Port Saïd donne sur VHF l'ordre du convoi. - à partir de 01H00 (N1 - A ou B) ou vers 06H00 (N2), les bâtiments reçoivent l'ordre d'appareiller. Ils embouquent alors le chenal d'entrée balisé, à vitesse indiquée par "PORT SAID PORT CONTROL". Le pilote du port monte à bord généralement entre les bouées n° 2 et n° 3. Une embarcation guide le bâtiment jusqu'au chenal.
+- en entrant dans Port Saïd, une embarcation apporte le projecteur d'étrave. La mise en place se fait bâtiment en route. Le branchement et le réglage du projecteur sont effectués avec l'aide d'une équipe égyptienne (2 électriciens). L'équipe de lamaneurs embarque aussi à ce moment dans le canal.
+Les inspecteurs du canal embarquent, avant que le bâtiment n'embouque le canal, pour faire remplir le document récapitulant le tirant d'eau, le déplacement, le nombre de personnes a bord, les ports de provenance et de destination. Les certificats de jaugeage et de dératisation doivent être disponibles à la passerelle. Les embarcations se guident grâce au Scott des bâtiments.
+Nota : le pilote peut demander de faire éclairer la plage arrière pour mieux se signaler au navire suivant.
+A la sortie de Port Saïd, le pilote de Port Saïd débarque, le premier pilote du canal embarque, le changement de pilote s'effectue en route.
+Le transit de Port Saïd au Lac Amer se fait à la vitesse de 8 à 12 noeuds. Des stations de signaux jalonnent le canal, et avant d'y arriver, le pilote les contacte et ajuste la vitesse pour respecter l'horaire. On peut lire sur un tableau l'heure prévue du passage.
+- pour le convoi N2, les bâtiments accostent les berges dans le BY PASS de BALLAH pour laisser passer le convoi montant (voir para. 1.3.).
+- à Ismaïlia, débarquement du premier pilote du canal, et embarquement du second pilote qui ira jusqu'à Suez. Le mouvement se fait en route.
+Depuis août 2015, grâce au deuxième canal, il n’y a plus à mouiller dans le lac amer. Les bâtiments se croisent (chaque sens dans son canal) du Lac Amer à Ismaïlia.
+- à la fin du canal, le second pilote du canal débarque et est remplacé par le pilote du port de Suez. Au même moment a lieu le débarquement du projecteur. Le pilote de Suez reste très peu de temps à bord, il débarque aux environs de la Roche de New Port. Si ce dernier n'embarque pas, le second pilote du canal reste alors jusqu'à la Roche de New Port.
+Tous les mouvements de pilotes se font par la coupée de mer et les passations de suite entre pilotes se font à la passerelle.
+Franchissement nord/sud (Mistral 2017) : L’échouement d’une barge dans la voie descendante a engendré un retard de 5 heures et une obligation de prendre l’autopostion dans le grand lac Amer.
+
+Franchissement Sud-Nord :
+(voir para. 2.7. et 3.3.)
+Avant d'arriver en zone d’attente, contacter SUEZ PORT CONTROL pour communiquer les caractéristiques du bâtiment.
+Dès que le bâtiment est en zone d'attente, mettre dans la mâture le signal "je demande un pilote" (voir para. 3.4.).
+- dans la nuit, SUEZ PORT CONTROL donne sur VHF l'ordre du convoi. En général, le convoi est scindé en 2 groupes :
+- groupe A : -        A1      : porte-conteneurs, rouliers (vitesse = 14 km/h) ;
+                  -        A2     : pétroliers, gaziers.
+- groupe B : cargos et autres.
+Normalement, les bâtiments militaires sont en tête de convoi.
+- vers 04 3H00, être paré à embouquer le chenal près du canal. Le changement de pilote (pilote du port et pilote du canal) s'effectue au niveau de la station des signaux.
+- vers 04H00, embarquement des électriciens, des lamaneurs et du projecteur par la coupée de mer.
+Le premier bâtiment du convoi montant sort du lac Amer à 07h30 .
+- le transit de Suez au Lac Amer se fait à la vitesse de 8 noeuds. Des stations de contrôle jalonnent le canal, et avant d'y arriver, le pilote les contacte et ajuste la vitesse pour respecter l'horaire. On peut lire sur un tableau l'heure prévue du passage.
+- Le convoi ne s'arrête normalement pas jusqu'à Port-Saïd. Il emprunte la branche Est du nouveau tronçon qui permet, au Nord du lac Amer, de ne pas attendre que le convoi descendant soit dans le lac pour s’engager. La vitesse est ensuite ajustée par le pilote pour que le 1er bâtiment montant ne croise pas le dernier bâtiment descendant avant que le chenal ne redevienne unique.
+- à Ismaïlia, débarquement du premier pilote du canal, et embarquement du second pilote qui ira jusqu'à Port Saïd.
+- arrivée à Port Saïd : débarquement des électriciens, des lamaneurs et du projecteur.
+-         à la sortie du chenal de fin de canal, débarquement du pilote.
+JEAN BART – Avril 2014 : Le JBT n’étant pas autorisé à mouiller, nous avons effectué un hippodrome dans le DST devant le golf de Suez pour attendre le départ du convoi. L’enregistrement s’était fait juste avant 21h00C.
+
+
+
+Août 2015 – Surcouf 1er passage du nouveau canal : Après enregistrement à 1900B à la ligne 29°42,8N, la SCA a ordonné de retourner au sud et de revenir à la ligne d’enregistrement pour 01h30B. Le SCF a attendu à la Bouée 2 l’embarquement du pilote durant 30 minutes avant d’embouquer le canal à 03h00. Le SCF est sorti du canal à Port Saïd à 13h00B.
+
+3.9. Compte-rendu
+Après le passage du canal, rédiger le message de compte rendu de franchissement du canal de Suez selon le modèle ci-dessous : 
+FM    .....
+TO     MILFRANCE LE CAIRE
+INFO CECMED
+         Commandement organique
+         ALINDIEN
+         MARINE DIRCOMIS PARIS
+BT
+MCA ACT/SURF/MED   (si sens S-N)
+                            OM    (si sens N-S)
+NMR /DR ....
+OBJ /CR PASSAGE CANAL DE SUEZ 
+         SENS NORD/SUD ou SUD/NORD
+TXT
+ALFA : date de passage
+BRAVO        : jauge nette Suez
+CHARLIE    : prestations diverses (nb de pilotes, lamaneurs et électriciens - fournitures d'énergie    électrique - fourniture de moyens d'éclairage - approvisionnements divers)
+DELTA        : condition de visibilité durant le transit
+ECHO          : divers - observations - incidents éventuels
+BT
+
+RELATIONS EXTERIEURES
+
+4.1. Représentation française.
+
+Agent maritime : Mr Ahmed Aguiba 0020 1010 504 231
+
+Attaché de défense : 0020 1222 118 907
+
+Attaché naval : 0020 1227 880 326
+
+Assistant attaché de défense : 0020 1274 770 072
+
+4.2. Autorités locales
+SUEZ :
+- un gouverneur de district,
+- un général de l'armée de terre, commandant la 3ème armée,
+- un contre-amiral, commandant la marine à Suez,
+- un directeur des ports de la mer Rouge,
+- le directeur du Suez Canal Authority qui réside à Ismaïlia (bureaux de la SCA).
+PORT SAID :
+- un gouverneur de district,
+- un commodore (assimilé CA) de la marine,
+- un général de l'armée de terre, commandant la zone de défense,
+- le directeur du transit de la compagnie du canal.
+
+RENSEIGNEMENTS PRATIQUES
+
+5.1. Courrier
+L'acheminement du courrier vers les bâtiments en transit par le Canal n'est pas possible.
+
+5.2. Ravitaillement
+a) Combustibles
+Fortement déconseillé, mauvaise qualité du carburant.
+
+b) Eau
+Fortement déconseillé, eau non potable.
+
+c) Vivres
+Possibilité de transmettre par mail les ravitaillements via la mission de défense ou directement par le shipchandler : billythompson@gmail.com (en anglais)
+Le paiement des factures, certifiées par le bord, est effectué par les services de l’ambassade de France au Caire.
+
+5.3. Réparations
+La Compagnie du Canal possède des moyens non négligeables pouvant assurer tout type de réparations classiques ainsi que des réparations sous-marines.
+Port Saïd :
+- 3 docks flottants (25 OOO t. - 10 000 t. - 5 000 t.) ;
+- 1 slip de 1 000 tonnes
+- moyens de levage :
++ 1 grue flottante de 125 t.
++ 2 grues flottantes de 500 t.
++ 1 grue flottante de 100 t.
++ 1 grue flottante de 25 T.
+
+5.4. Possibilités médicales
+En cas d’urgence prendre contact immédiatement avec la mission de défense.
+
+5.5. Divers
+Vols d'hélicoptères : ils sont théoriquement possibles dans la FIR Le Caire mais la demande doit être faite avec au moins un préavis de 3 semaines (plan de vol, fréquences, indicatif, iff).
+Dans les faits, il est impossible d’obtenir l’autorisation.
+Un hélicoptère à bord engendre un surcoût de plus de $25 000. Il est demandé par la MMD de ne surtout pas signaler la présence d’un hélicoptère à bord.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: Canal de Suez.doc
+
+Guide particulier du port de Canal de Suez
+(Egypte)
+
+Ce guide ne peut être exhaustif. Certaines indications énumérées dans ce document, notamment les horaires, sont susceptibles d’être modifiées en fonction d’aléas. 
+
+Edition : 1992     
+                                             
+Dernière correction :  
+Aout 2016
+                                 
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. DISPOSITIONS AVANT LE FRANCHISSEMENT DU CANAL
+ 
+2.1. – Documentation à utiliser.
+2.2. – Heure en service.
+2.3. – Dispositions avant l’arrivée au mouillage d’attente
+2.4. – Liaisons radio
+2.5.-  Escale éventuelle avant le franchissement
+2.6 -  Préparations diverses
+2.7. - Heures limites d’arrivée des convois
+
+3. FRANCHISSEMENT DU CANAL
+
+3.1. – Organisme du canal
+3.2. – Extraits du règlement du canal
+3.3. – Mouillages d’attentes 
+3.4. – Pilotage – Aide à la navigation - Signaux
+3.5. – Remorquage
+3.6. – Caractéristiques particulières du canal
+3.7. – Conditions d’accostage – Amarrage – Embossage
+3.8. -  Chronologie du franchissement du canal
+3.9. - Compte-rendu
+
+4. RELATIONS EXTERIEURES
+
+4.1. - Représentation française
+4.2. - Autorités locales
+
+5. RENSEIGNEMENTS PRATIQUES
+
+5.1. – Courrier
+5.2. – Ravitaillement
+5.3. – Réparations 
+5.4. – Possibilités médicales
+5.5. - Divers
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 	– PA
+III.II. 	– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 	– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.	– CMT
+III.X. 	– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL - Règlement du Canal
+
+Généralités historiques et géographiques
+D'après l'histoire, l'Egypte fut le premier état qui  fit  creuser  un canal artificiel à travers  ses territoires  pour  participer au mouvement du commerce mondial.
+Senousert III, pharaon d'Egypte (1887-1849 av. JC),  fit creuser le premier canal joignant la Méditerranée à la Mer Rouge par la voie du Nil et ses affluents.
+Plusieurs  fois abandonné, ce  canal successivement  remis  en  état  par Siti 1er (1310 av. JC), Nekhao (610 av.  JC), Ptolémée II (285 av.  JC), l'empereur Trajan (98) puis après la conquête  islamique  (640), prit  le nom de Canal d'Amiral El Momeneen.
+De  nos jours, le canal de Suez  est le premier canal reliant directement la Méditerranée à la Mer Rouge.
+La  compagnie  universelle du  canal maritime  de  Suez fut créée  le  30 novembre 1854 par Ferdinand de Lesseps.
+Les travaux de creusement du canal actuel commencèrent le 25 avril 1859. L'inauguration eut lieu le 17 novembre 1869 en présence de l'Impératrice Eugénie, date d'ouverture à la navigation mondiale.
+Le  canal  a été fermé 5  fois ;  la dernière  fois fut pendant la guerre des "Six jours" en juin 1967 pour une durée de 8 ans.
+La  vie  sur le canal a repris  avec l'arrivée  des  premières forces  de déminage (britanniques) en mars 1973 et  en  1974/75 (américaines et françaises). Le canal fut rouvert au  trafic  le  5 juin 1975  par  le président Anwar El Sadate, et  les derniers  travaux   d'agrandissement ont été effectués de 1976 à 1980.
+Port Saïd est situé à  l'embouchure Méditerranéenne  du canal de Suez et son  histoire est intimement liée  à celle du canal.
+Créée en  même temps que ce dernier entre 1859 et 1869, Port Saïd a joué depuis, et jusqu'en 1967, un  rôle important  dans   l'exploitation  du canal.  Entre 1967 et 1974, la ville a  perdu  une  bonne partie  de  ses activités et de ses habitants, du fait  de la fermeture du canal et de sa  position sur la "ligne de front" israélo-égyptienne.
+Depuis la réouverture   du  canal, l'activité  a repris.  Port Saïd est redevenue  une   ville  relativement animée.   Malgré tout, son  activité en  tant  que   zone  franche  reste limitée,  ce  qui n'empêche  pas  la douane égyptienne d'exercer un contrôle  étroit  des   entrées  et sorties de la ville.
+En fait, l'activité de  Port  Saïd reste  essentiellement  centrée  sur celle du canal et la direction de la Compagnie  du  Canal de Suez  y  est installée.
+Informations
+Les navires transitent le canal en 3 convois par jour :
+- 1er et 2ème convoi (N1 et N2) de Port Saïd vers Suez,
+- 3ème  convoi de Suez vers  Port Saïd.
+La durée moyenne du transit est d’environ 15 heures dans le sens  Nord/Sud et de 11eures dans le sens Sud/Nord.
+Les bâtiments militaires prennent systématiquement le convoi N1 dans le sens N/S.
+
+DISPOSITIONS AVANT LE FRANCHISSEMENT DU CANAL
+
+2.1. Documentation à utiliser
+Port Saïd :
+- Instructions nautiques - D.6 - Afrique  Côte nord levant - Edition 2008 page 329 à 336.
+ADP
+- Cartes françaises :
+-7333 (Générale)
+-7544 chemise 102 Abords de Port-Saïd ;
+-7543 chemise 102 Abords de Port-Saïd ;
+-7545 chemise 132 Canal de Suez.
+
+- Cartes étrangères : 
+              - GB 3214 chemise 132 Port of Suez
+              - SC01 (Egypte) Port Saïd to Tina
+              - SC02 (Egypte) Great Bitter Lake
+
+Canal de Suez :
+- Avant toute chose, il est important de préciser que seul le règlement de navigation dans le canal de Suez fait foi. Il est librement consultable à l’adresse suivant :  www.suezcanal.gov.eg/NR.aspx
+- Instructions Nautiques L.7 - Mer rouge / Golfe d'Aden – Edition 2004 page 75 à 91.
+- Carte française n°7545 chemise 132 Canal de Suez
+Port de Suez :
+- Instructions nautiques - L.7 - Mer rouge / Golfe d'Aden – Edition 2004 page  89.
+Nota : De nombreux feux, balises, racon à l'entrée et à la sortie du canal fonctionnent en mode dégradé ou ne fonctionnent pas.
+Il est recommandé de rechercher l'information nautique au minimum 12 heures avant l'arrivée au mouillage dans les navarea III (pour port said et IX (pour suez) sur le récepteur navtex ainsi que dans les hydropac et les hydrolant disponibles sur le site Internet :
+http://164.214.12.145/index/index.html
+
+2.2. Heure en service
+TU + 2 ou TU + 3 selon décisions politiques égyptiennes, peut-être changée sous faible préavis. Normalement TU +2 en hiver et TU + 3 en été (dates de changement différentes de celles de France).
+
+2.3. Dispositions avant le Transit.
+Le bâtiment souhaitant transiter dans le canal doit saisir son contrôleur opérationnel (CECMED) à l’aide du message type suivant :
+FM xxx
+TO ZEN/CECMED
+INFO ZEN/ALFAN ACT
+RFFABNO/MILFRANCE LE CAIRE
+ZEN/COMFRMARFOR
+BT
+D I F F U S I O N R E S T R E I N T E
+MCA ESCALES/FRANCETR
+OPS/OPS
+NMR/ DR  
+OBJ/xxx/EGY/FRANCHISSEMENT CANAL DE SUEZ DANS LE SENS NORD/SUD
+REF/
+TXT
+VOUS DEMANDE DE BIEN VOULOIR AVISER LES AUTORITES EGYPTIENNES DE MON
+INTENTION DE FAIRE EMPRUNTER LE CANAL DE SUEZ PAR L'AVISO 'XXX' DANS LE SENS MER MEDITERRANEE/MER ROUGE DANS LA NUIT DU XXX AU XXX.
+
+ARRIVEE EN ZONE DE MOUILLAGE DE PORT-SAID LE XXX APRES-MIDI.
+
+A - AVISO XXX
+
+B - BATIMENT COMMANDE PAR LE CAPITAINE DE XXX
+
+EFFECTIFS : - XXX OFFICIERS
+            - XXX OFFICIERS MARINIERS
+            - XXX QUARTIERS MAITRES ET MATELOTS
+
+C - INDICATIF INTERNATIONAL : XXX
+
+D - TYPE DU BATIMENT : AVISO A69 XXX
+
+E - CARACTERISTIQUES
+LONGUEUR : XXX M
+LARGEUR : XXX M
+TIRANT D'EAU : XXX M
+TIRANT D'AIR : XXX M
+JAUGE BRUTE SUEZ : XXX TX
+JAUGE NETTE SUEZ : XXX TX
+
+F - RAVITAILLEMENT : LES BESOINS EN GAZOLE F76 SERONT TRANSMIS PAR
+VOIE SEPAREE A LA DLSEA.(RAVITAILLEMENT ABSOLUMENT DECONSEILLE EN RAISON DE LA FORTE TENEUR EN PARTICULES DU CARBURANT)
+
+G1- DERNIER FRANCHISSEMENT DANS LE SENS XXX DU XXX AU XXX
+
+I - LE CANAL DE SUEZ EST CLASSE ACTUELLEMENT EN ZPRT
+
+J - DEMANDES ET INFORMATIONS DIVERSES
+XXX
+K - COORDONNEES DU BATIMENT
+QUAI
+XXX
+MER
+XXX
+INTERNET :
+XXX
+BT
+Le contrôleur opérationnel retransmet ensuite cette demande vers MARINE PARIS qui mandate à son tour le ministère des affaires étrangères français et la mission de défense Le Caire afin d’obtenir les accords officiels de transit.
+Les autorités égyptiennes imposent les délais suivants :
+- transmission des demandes d’autorisation de transit avec un préavis de 21 jours avant la date de transit souhaitée pour un navire à propulsion classique.
+- transmission des demandes d’autorisation de transit avec un préavis de 30 jours avant la date de transit souhaitée pour un navire à propulsion nucléaire.
+Cas des bâtiments n’ayant jamais transité dans le canal de Suez :
+Transmettre à la MdD le Caire le certificat de jauge Suez en respectant les délais mentionnés ci-dessus.
+
+2.4. Liaisons radio
+Se référer à l’article 86 des règles de navigation dans le canal de Suez.
+
+2.5. Escale éventuelle avant le franchissement
+Doit faire l’objet d’une demande d’escale officielle.
+
+2.6. Préparations diverses
+1)  Préparer le certificat de jauge et une  photocopie ainsi  que  la liste des caractéristiques du bâtiment. Un inspecteur du canal peut passer à bord dans la soirée lorsque le bâtiment est dans la zone d’attente pour faire remplir de nombreux formulaires dont la Statistical Declaration. Il peut réclamer une photocopie du certificat de jauge, une déclaration maritime de santé et un certificat d’exemption de la dératisation. 
+Voir article 15 du règlement.
+
+2) Dispositions à prendre :
+Franchissement Nord/Sud (février 2014) : Conformément aux IN D6 p.330, le Jean Bart n’a rien disposé de particulier dans la mâture. Uniquement le pavillon « G » de jour et la lettre « G » en scott de nuit. De plus les feux de pont doivent être disposés durant la nuit pour le franchissement du Canal conformément aux IN L7 p.79.
+Franchissement Sud/Nord (avril 2014): Conformément aux IN L7 p.82, le Jean Bart a disposé 3 feux verticaux blancs dans la mâture. Retex Jean Bart, aucun bâtiment sur zone n’avait mis ces feux superposés.
+3) prévoir pour le pilote une chambre de repos, un lieu de prière, et en passerelle, un siège (voir  pages suivantes extrait  du règlement du canal).
+4) La présence des électriciens et des lamaneurs est systématique. Prévoir un lieux de repos pour ces derniers.  
+5) Prévoir un lieu de repos pour les électriciens et les lamaneurs. 
+Franchissement Sud/Nord (avril 2014): les électriciens n’ont pas voulu rester plage AR et se sont montrés assez véhéments. Le pilote a temporisé la situation et a tenté de parlementer avec eux pour les calmer et leur a rappelé qu’ils devaient se plier aux contraintes des unités militaires.  Face à la menace d’un débarquement, les électriciens se sont rapidement calmés.
+6) Ce personnel doit être surveillé  tout au long du transit (vente  artisanat local, ...). Il y aurait eu, par le passé, des problèmes de vente de hashish et quelques menus larcins.
+7) Projecteur d'étrave : il faut selon les règles de navigation du canal disposer d’un projecteur à deux ampoules d’une puissance minimale de 2000 watts.
+Le forfait payé à l’entreprise mettant en place électriciens et lamaneurs comprend la possibilité de location d’un projecteur. Ainsi, les bâtiments non-équipés doivent prendre contact avec la MdD Le Caire le plus tôt possible (au moins 48h avant l’arrivée) afin qu’un projecteur conforme soit mis à disposition pour le transit.
+8) Mooring boats : Voir article 20 du règlement. A ce jour peu de bâtiments de la Marine Nationale sont conformes avec ce point du règlement. Des directives sont données par MdD Le Caire sur ce sujet peu avant le transit.
+Il convient néanmoins de savoir qu’en cas de non-conformité, la SCA peut ordonner (et facturer) la mise à disposition d’au moins un remorqueur pour toute la durée du transit. Si aucun remorqueur n’est disponible, le transit est reporté au lendemain.
+Franchissement Nord/Sud (février 2014) : conformément aux directives, le Jean Bart à déclaré lors de son passage dans le canal de Suez, disposer de « life boat on board, with inboard engine ». Pour ne pas payer un surcoût de 40000€ de remorqueur, le JBT n’a pas indiqué la présence d’un hélicoptère à bord et le détachement aéro portait une TPB pour ne pas éveiller les soupçons. Quatre lits picots ont été installés plage arrière, pour les deux électriciens et les deux lamaneurs qui étaient surveillés par un binôme de la BP.
+Franchissement Sud/Nord (avril 2014) : lors de l’enregistrement par VHF, le SCA a demandé la puissance de levée des grues (afin d’embarquer ses embarcations de lamaneurs). Malgré l’annonce préalable de la possession de deux « life boat on board, with inboard engine, according to regulations », la vigie de la SCA (Suez Canal Authority) positionné à l’ouest du canal a tenté de faire embarquer ses embarcations de lamaneurs car elle ne voyait qu’une seule ligne de mouillage sur le JBT (LM axiale visible et LM Td cachée).
+9) Lignes de mouillage : la SCA demande à chaque enregistrement (convois nord-sud et sud-nord) si le bord possède un moteur indépendant pour chaque ligne de mouillage. Répondre oui.
+
+2.7. Heures limites d’arrivée des convois (toutes heures locales cf paragraphe 2.2)
+Le non respect des heures d’arrivée implique une majoration du prix de passage. Faire attention au fuseau horaire.
+1) Au départ de Port Saïd, les bâtiments sont répartis  entre plusieurs convois :
+Le 1er convoi (N1) est scindé en 2 groupes A et B.
+- 1er convoi, groupe A : très grands  bâtiments, appareillage entre  01H00  et 03H00, arrivée  à Suez entre 15H00 et 19H00 
+ - 1er convoi, groupe B : les bâtiments  militaires sont normalement en tête  de  ce  groupe  et  sans mouiller  au Lac Amer, dépasser le groupe  A  pour sortir en tête  du 1er convoi, appareillage  entre 03H00  et  05H00, arrivée  à  Suez entre 15H00 et 19H00.
+Heure  limite  d'arrivée  en zone d'attente Port Said : 19h00 (J-1).   
+Le 2ème convoi (N2) : appareillage entre  07H00  et 08H30, arrivée  à Suez entre 18H00 et 20H00 (ce convoi est interdit aux bâtiments de guerre).
+Heure  limite  d'arrivée  en zone d'attente Port Saïd : 03h00 (J).     
+Nota : dérogation exceptionnelle possible (1 heure de retard maximum). Les autorités du canal doivent en être avisées par l'intermédiaire  de  MILFRANCE LE CAIRE.
+Il est conseillé aux bâtiments  d’arriver dans la rade de Port Saïd entre 17H00 et 19H00 locales le jour du transit (pour formations des convois). Le premier convoi  part dans la nuit vers 00H30.
+Dans le cas d’une arrivée après 19H00 et avant 21H00, une surtaxe de 3 pour cent est appliquée sur le prix du passage.
+Dans le cas d’une arrivée entre 21H00 et 23H00, une surtaxe de 5 pour cent est appliquée.
+Après 22H00, une action de l’ambassade est nécessaire auprès de l’autorité du canal pour faire admettre le bâtiment dans le convoi.
+Vis à vis de l’économie de combustible recherchée, il convient de préciser que le prix de passage, communiqué par le bureau des liquidations des avances consulaires et traités de la marine
+
+2) Au départ de Suez, il n'y a en principe qu'un seul convoi pour l'ensemble des bâtiments, sauf si les conditions météorologiques ont perturbé le trafic.  Dans ce cas, un  deuxième  convoi peut être constitué, partant environ une heure après le dernier bâtiment du dernier convoi.
+Heure de prise de convoi 04H00 (J).
+Heure limite d'arrivée en zone d’enregistrement est 23h00 (J-1). La zone d’enregistrement se situe au nord de la ligne 29°42.8N
+Les mouillages des bâtiments militaires sont désormais interdits, pour des raisons de sécurité.
+Il convient de rejoindre la zone d’enregistrement et d’attente en fin d’après-midi/début de soirée.
+
+FRANCHISSEMENT DU CANAL
+
+3.1. Organisme du canal
+L'organisme du canal, la  S.C.A (Suez Canal Authority) a la haute main sur toutes les autorités des ports de  Suez et de Port Saïd.
+
+3.2. Extraits du règlement du canal
+Article 11 : Pilotage.
+d) Commandant et pilote.
+1) Commandant.
+Lorsqu'un navire transite par le canal, le commandant ou son représentant qualifié devra être présent en permanence sur la passerelle ; il doit tenir informé le pilote de toute particularité dans la manœuvre du bâtiment de manière à ce que le pilote soit en mesure de donner les meilleurs conseils pendant la navigation du bâtiment dans le canal.
+2) Pilote.
+Les devoirs du pilote commencent et cessent à l'entrée des  bouées de Port Saïd et de Suez. Il donne seulement des conseils sur la manœuvre du navire et les caps à suivre.
+Il met à la disposition du commandant son expérience et sa connaissance pratique du canal, mais, comme il ne peut connaître les défauts ou les difficultés de conduite de chaque navire, la responsabilité incombe totalement au commandant.
+Le pilote doit s'assurer de l'exécution par le bâtiment :
+a)  des règles de navigation  dans le canal ;
+b)  des ordres de mouvements pour le transit donnés par le Bureau Contrôle de l'organisme du canal.
+La manœuvre et les ordres sont donnés sous la direction du commandant qui est l'unique responsable.  C'est  pourquoi  le commandant, prenant en compte les indications du pilote, doit donner les ordres nécessaires à la barre, à la machine et  au  remorqueur. Cependant, si dans l'intérêt de manœuvres rapides, le commandant pense qu'il est préférable de laisser le pilote donner directement des ordres, les manœuvres exécutées dans de telles conditions seront considérées comme ayant été données  par  le commandant qui  y engage sa  seule et entière responsabilité.
+Article 42 : Chambre de repos pour le pilote.
+Une chambre de repos (chambre pour officier) sera mise à la disposition  du  pilote lors  du mouillage dans le Lac Amer ou lors des  amarrages le long des  berges du canal.
+
+3.3. Mouillages d’attentes
+PORT SAID
+En pratique, depuis l'augmentation de la menace terroriste, après accord des autorités Egyptiennes via l’attaché de défense au Caire, les bâtiments de guerre sont autorisés à ne pas mouiller et a se mettre en attente au nord des entrées du canal. Il faut toutefois s’être enregistré auprès de Port Saïd Control (VHF 12 ou 16) et avoir franchi le parallèle 31 28,7N avant 19h00 (pour une entrée dans le canal vers 01h00 la même nuit), sinon, une surtaxe pourra être exigée.
+Il est important de rester a portée VHF, car Port Saïd Control signale a partir de 23h00 la composition du convoi et l'heure de prise de pilote pour chacun des bâtiments. la zone située au nord des entrées du canal entre le 31 25N et le 31 32N est relativement peu encombrée et se prête a des allers - retours sur un axe SW / NE.
+Lors de l’enregistrement, les autorités Egyptiennes demandent les caractéristiques du navire, son code international, sa dernière escale et la prochaine, le nombre d’ancres et leur état, le nombre de grues et leur état, le besoin d’un projecteur. L’enregistrement peut être fait par un bâtiment unique pour l’ensemble d’une force constituée.
+S’il est prévu de mouiller, il est possible de proposer un poste pour pouvoir être bien positionné pour le départ, les bâtiments de guerre partant le plus souvent en tête de convoi, après les gros cargos.
+
+SUEZ :
+Les autorités locales interdisent à la SCA de permettre le mouillage des batiments militaires. Les bâtiments doivent prendre contact avec Suez Port Control (VHF 16, 11 ou 14) en franchissant la ligne 29°42.8N pour s’enregistrer puis faire route au sud et revenir à cette position (à 01h30 en août 2015) pour prendre sa place au convoi.
+Vers 05H00, Port Suez Control prend contact avec les bâtiments pour donner les horaires d’embarquement du pilote et la place dans le convoi.
+
+3.4. Pilotage – Aide à la navigation - Signaux
+Le pilotage est obligatoire pour tous les navires civils et militaires. 
+
+Les pilotes :
+Les pilotes du canal sont plus compétents que ceux de Port Saïd et de Suez. Ils parlent tous l'anglais et parfois le français. Ils demandent souvent une VHF portable. Le trafic sur les fréquences est important : les pilotes bavardent 90% du temps.
+Les pilotes signalent aux stations leur passage.
+Le règlement du canal exige que les pilotes du canal embarquent par  la  coupée de mer et non  par une échelle de pilote. Surveiller attentivement  l'embarquement  des pilotes 
+Chaque pilote a sa façon de faire. Les ordres de barre sont généralement  donnés en  français; les   caps  en   français  ou   en anglais;  dans  ce  cas  ils  sont épelés. Ils ont l’habitude d’utiliser le radar en relatif . le cercle de sécurité entre bâtiments est de 1.2 Nq.
+Il  s'avère  que  les  pilotes  se trompent  et  parfois  lourdement. Une  grande vigilance est nécessaire   pour   surveiller  le chenalage,   les   bâtiments sur l'avant et ceux de l'arrière.
+Les  pilotes  n'hésitent  pas, par temps de brouillard  et pour toute autre  raison, à faire accoster la berge  et  amarrer le  navire  aux bollards prévus à cet effet.
+Normalement  la pente de la  berge fait  avec l'horizontale un  angle voisin de  80° et  permet   aux navires  marchands d'accoster sans dommage. Il n'en est pas de même avec un navire de guerre muni d'un dôme sonar protubérant.
+Par ailleurs, les fonds annoncés par les pilotes ne sont pas forcément bons, les terrasses de plus ou moins grande étendue se forment le long des berges théoriquement accores.
+Respecter la vitesse limite dans le canal. En aucun cas, ne dépasser 15 nœuds même pour un dépassement.
+L'article 11 du document "Rules of Navigation"  tome  1 de  l'édition juin  1981, éditée par SUEZ  CANAL AUTHORITY, stipule clairement que seul le commandant est responsable des manœuvres effectuées et que le pilote ne donne que des conseils.
+Jusqu’au kilomètre 90, de la brume parfois très épaisse peut être observée, imposant une réduction d’allure du convoi pouvant aller jusqu’à 06 nds. Dans ces conditions les relèves de pilote peuvent ne pas être effectuées.
+Alors que les lamaneurs se laissent fouiller lors de leur embarquement, il faut ménager la susceptibilité des pilotes en leur évitant la fouille. Sinon, on s'expose à un refus du pilote d'embarquer et donc voir son appareillage reporté pour un convoi ultérieur. En matière de petits cadeaux, se référer aux instructions de la MdD Le Caire.
+
+Le système d'aide à la navigation :
+Le système de contrôle du trafic dans le canal utilise un ensemble de cinq stations radar (Port Saïd, Ismailia, Port-Tewfik et une station intermédiaire) qui couvrent l’ensemble du canal. Des ordinateurs implantés à Ismailia permettent de réguler le trafic.
+Le canal est parfaitement balisé par des paires de bouées latérales rouges et vertes lumineuses disposées  à intervalles de 1,5 km dans la  partie Nord et de 1 km dans la partie Sud (au maximum). Certaines bouées latérales sont mal positionnées et ne correspondent pas aux indications de la carte 6819.
+Les positions GPS sont fiables et reste un moyen de repérage très précis par temps de brume ou de nuit.
+- coté EST canal : feux fixes vert et panneau blanc bordé de noir,
+- coté OUEST canal : feux fixes rouge et panneau  blanc bordé de rouge,
+- jonction : feux éclat blanc et panneau à bandes  noires et rouges.
+Par conséquent, la couleur du balisage s’inverse lorsqu’on franchit Port Saïd (vert à l’est dans le canal et à l’ouest dans le chenal d’entrée de Port Saïd).
+Sur la berge, les distances à partir du kilomètre 4 sont repérées de 200 mètres en 200 mètres de la manière suivante :   			125  kilomètres - 4 hectomètres
+Ces bornes ne sont pas éclairées de nuit, mais peuvent être repérées par nuit claire aux jumelles type OB 42. 
+Aout 2015-SCF : Au niveau de Suez, la position des bouées de chenalage sont décalées par rapport à la carte. Les éparts du nouveau canal S/N ne sont pas encore bornés et ne sont pas repérés sur la carte.
+
+Les stations de contrôle signalent la présence d'un courant portant au Nord uniquement en hissant  un cylindre noir surmontant une boule noire.
+Les indications les plus fiables, sont  données  par les  bouées  de courant qui s'orientent grâce à un gouvernail ; elles sont néanmoins peu nombreuses.
+- courant de face : le bâtiment voit un cône à bandes horizontales  rouges/blanches et 1 réflecteur rectangulaire blanc ;
+- courant de l'arrière : le bâtiment  voit un cône à bandes triangulaires noires et blanches orientées du sommet vers la base et  un réflecteur blanc barré d’un trait noir horizontal. 
+Selon les dires de certains pilotes, la brume est souvent présente dans le  BY PASS BALLAH  à Ismaïlia. C’est le cas pour le passage N/S. On ne voit pas les berges. Le pilote fait mouiller au Km 74.
+
+3.5. Remorquage
+L'organisme du canal entretient une flottille de remorqueurs.
+Tout navire qui ne peut mouiller qu'une seule ancre sera accompagné par un remorqueur pendant tout son transit dans les zones portuaires.
+
+3.6. Caractéristiques particulières du canal (Non à jour des travaux de 2015)
+Caractéristiques du canal...................................... avant travaux                 après travaux    
+                                                                           1976                              1983                    
+- longueur total............................................................. 179....................................... 195 km      
+- de la bouée phare au  phare de Port Saïd................      11........................................... 18 km       
+- de la rade de Suez jusqu'à l'entrée Sud...............        ... 6............................................ 15km      
+- de Port Saïd à Ismaïlia................................................. 78 km       
+- d'Ismaïlia à Port Tewfik.............................................. 84 km      
+- largeur du plan d'eau................................................... 200....................................... 365 m au plus large             
+- largeur minimale sous 11 mètres d'eau.......................... 90......................................... 160/190 m      
+- Tirant d'eau maximum autorisé...................................... 38......................................... 42pieds    
+- section mouillée du canal : 1800 de 3300 à 3600 m²     
+- rayon des courbes : 5000 m (au minimum)                 
+- Le pont d'El Qantara (km 48) est annoncé avec un tirant d'air de 68 mètres pas les autorités du canal, en fait le pilote a confirmé une hauteur réelle d’au moins 72 m. Quatre piliers en forme d'obélisque situés au ras du canal portent au Nord comme au sud, des feux scintillants blancs visibles à 15nq.
+- Un pont tournant pour chemin de fer se situe au km 68, sa base est disposée sur la rive Ouest du canal. 
+- Les bouées portées sur la carte 6819 au km 120.3 ont été observées  comme étant mouillées dans le prolongement de la pointe el kabrit à la position (centrale) observée 3015.82n-03229.88e 
+- A l’entrée du petit lac Amer, le Rubis est passée sur un haut fond de 8 mètres, non signalé dans le chenal dragué à 13,5m proche du bord NW (position : 30°16,480N – 032°27,060E).
+
+3.7. Conditions d’accostage – Amarrage - Embossage
+PORT SAID :
+les bâtiments, civils ou militaires, peuvent être embossés sur coffre à Port Saïd pour former le convoi.
+Un remorqueur est paré lors de l'embossage. Les aussières sont prises par des embarcations du canal. Les postes d’embossages sont attribués via le consulat et baptisés d’un numéro et d’un nom de couleur rouge ou noir. Les postes, 5 rouge ou 5 noir par exemple, sont repérés sur la carte par un cercle marqué 5R ou 5B.
+
+3.8. Chronologie du franchissement du canal (heures locales)
+Franchissement Nord-Sud :
+(voir para. 2.7. et 3.3.).
+Si le bâtiment est mouillé, mettre dans la mâture le signal "je demande un pilote".
+Navire à quai = signal « G » + boule noire au-dessus (3 feux blancs verticaux la nuit).
+Navire attendant en mer : De jour, pavillon G,
+			         De nuit, lettre G par projecteur ou 2 fusées blanches.
+- vers 21h00 (N1 - A ou B) ou vers 05H00 (N2), la station de Port Saïd donne sur VHF l'ordre du convoi. - à partir de 01H00 (N1 - A ou B) ou vers 06H00 (N2), les bâtiments reçoivent l'ordre d'appareiller. Ils embouquent alors le chenal d'entrée balisé, à vitesse indiquée par "PORT SAID PORT CONTROL". Le pilote du port monte à bord généralement entre les bouées n° 2 et n° 3. Une embarcation guide le bâtiment jusqu'au chenal.
+- en entrant dans Port Saïd, une embarcation apporte le projecteur d'étrave. La mise en place se fait bâtiment en route. Le branchement et le réglage du projecteur sont effectués avec l'aide d'une équipe égyptienne (2 électriciens). L'équipe de lamaneurs embarque aussi à ce moment dans le canal.
+Les inspecteurs du canal embarquent, avant que le bâtiment n'embouque le canal, pour faire remplir le document récapitulant le tirant d'eau, le déplacement, le nombre de personnes a bord, les ports de provenance et de destination. Les certificats de jaugeage et de dératisation doivent être disponibles à la passerelle. Les embarcations se guident grâce au Scott des bâtiments.
+Nota : le pilote peut demander de faire éclairer la plage arrière pour mieux se signaler au navire suivant.
+A la sortie de Port Saïd, le pilote de Port Saïd débarque, le premier pilote du canal embarque, le changement de pilote s'effectue en route.
+Le transit de Port Saïd au Lac Amer se fait à la vitesse de 8 à 12 noeuds. Des stations de signaux jalonnent le canal, et avant d'y arriver, le pilote les contacte et ajuste la vitesse pour respecter l'horaire. On peut lire sur un tableau l'heure prévue du passage.
+- pour le convoi N2, les bâtiments accostent les berges dans le BY PASS de BALLAH pour laisser passer le convoi montant (voir para. 1.3.).
+- à Ismaïlia, débarquement du premier pilote du canal, et embarquement du second pilote qui ira jusqu'à Suez. Le mouvement se fait en route.
+Depuis août 2015, grâce au deuxième canal, il n’y a plus à mouiller dans le lac amer. Les bâtiments se croisent (chaque sens dans son canal) du Lac Amer à Ismaïlia.
+- à la fin du canal, le second pilote du canal débarque et est remplacé par le pilote du port de Suez. Au même moment a lieu le débarquement du projecteur. Le pilote de Suez reste très peu de temps à bord, il débarque aux environs de la Roche de New Port. Si ce dernier n'embarque pas, le second pilote du canal reste alors jusqu'à la Roche de New Port.
+Tous les mouvements de pilotes se font par la coupée de mer et les passations de suite entre pilotes se font à la passerelle.
+
+Franchissement Sud-Nord :
+(voir para. 2.7. et 3.3.)
+Avant d'arriver en zone d’attente, contacter SUEZ PORT CONTROL pour communiquer les caractéristiques du bâtiment.
+Dès que le bâtiment est en zone d'attente, mettre dans la mâture le signal "je demande un pilote" (voir para. 3.4.).
+- dans la nuit, SUEZ PORT CONTROL donne sur VHF l'ordre du convoi. En général, le convoi est scindé en 2 groupes :
+- groupe A : -        A1      : porte-conteneurs, rouliers (vitesse = 14 km/h) ;
+                  -        A2     : pétroliers, gaziers.
+- groupe B : cargos et autres.
+Normalement, les bâtiments militaires sont en tête de convoi.
+- vers 04 3H00, être paré à embouquer le chenal près du canal. Le changement de pilote (pilote du port et pilote du canal) s'effectue au niveau de la station des signaux.
+- vers 04H00, embarquement des électriciens, des lamaneurs et du projecteur par la coupée de mer.
+Le premier bâtiment du convoi montant sort du lac Amer à 07h30 .
+- le transit de Suez au Lac Amer se fait à la vitesse de 8 noeuds. Des stations de contrôle jalonnent le canal, et avant d'y arriver, le pilote les contacte et ajuste la vitesse pour respecter l'horaire. On peut lire sur un tableau l'heure prévue du passage.
+- Le convoi ne s'arrête normalement pas jusqu'à Port-Saïd. Il emprunte la branche Est du nouveau tronçon qui permet, au Nord du lac Amer, de ne pas attendre que le convoi descendant soit dans le lac pour s’engager. La vitesse est ensuite ajustée par le pilote pour que le 1er bâtiment montant ne croise pas le dernier bâtiment descendant avant que le chenal ne redevienne unique.
+- à Ismaïlia, débarquement du premier pilote du canal, et embarquement du second pilote qui ira jusqu'à Port Saïd.
+- arrivée à Port Saïd : débarquement des électriciens, des lamaneurs et du projecteur.
+-         à la sortie du chenal de fin de canal, débarquement du pilote.
+JEAN BART – Avril 2014 : Le JBT n’étant pas autorisé à mouiller, nous avons effectué un hippodrome dans le DST devant le golf de Suez pour attendre le départ du convoi. L’enregistrement s’était fait juste avant 21h00C.
+
+
+
+Août 2015 – Surcouf 1er passage du nouveau canal : Après enregistrement à 1900B à la ligne 29°42,8N, la SCA a ordonné de retourner au sud et de revenir à la ligne d’enregistrement pour 01h30B. Le SCF a attendu à la Bouée 2 l’embarquement du pilote durant 30 minutes avant d’embouquer le canal à 03h00. Le SCF est sorti du canal à Port Saïd à 13h00B.
+
+3.9. Compte-rendu
+Après le passage du canal, rédiger le message de compte rendu de franchissement du canal de Suez selon le modèle ci-dessous : 
+FM    .....
+TO     MILFRANCE LE CAIRE
+INFO CECMED
+         Commandement organique
+         ALINDIEN
+         MARINE DIRCOMIS PARIS
+BT
+MCA ACT/SURF/MED   (si sens S-N)
+                            OM    (si sens N-S)
+NMR /DR ....
+OBJ /CR PASSAGE CANAL DE SUEZ 
+         SENS NORD/SUD ou SUD/NORD
+TXT
+ALFA : date de passage
+BRAVO        : jauge nette Suez
+CHARLIE    : prestations diverses (nb de pilotes, lamaneurs et électriciens - fournitures d'énergie    électrique - fourniture de moyens d'éclairage - approvisionnements divers)
+DELTA        : condition de visibilité durant le transit
+ECHO          : divers - observations - incidents éventuels
+BT
+
+RELATIONS EXTERIEURES
+
+4.1. Représentation française.
+
+Agent maritime : Mr Ahmed Aguiba 0020 1010 504 231
+
+Attaché de défense : 0020 1222 118 907
+
+Attaché naval : 0020 1227 880 326
+
+Assistant attaché de défense : 0020 1274 770 072
+
+4.2. Autorités locales
+SUEZ :
+- un gouverneur de district,
+- un général de l'armée de terre, commandant la 3ème armée,
+- un contre-amiral, commandant la marine à Suez,
+- un directeur des ports de la mer Rouge,
+- le directeur du Suez Canal Authority qui réside à Ismaïlia (bureaux de la SCA).
+PORT SAID :
+- un gouverneur de district,
+- un commodore (assimilé CA) de la marine,
+- un général de l'armée de terre, commandant la zone de défense,
+- le directeur du transit de la compagnie du canal.
+
+RENSEIGNEMENTS PRATIQUES
+
+5.1. Courrier
+L'acheminement du courrier vers les bâtiments en transit par le Canal n'est pas possible.
+
+5.2. Ravitaillement
+a) Combustibles
+Fortement déconseillé, mauvaise qualité du carburant.
+
+b) Eau
+Fortement déconseillé, eau non potable.
+
+c) Vivres
+Possibilité de transmettre par mail les ravitaillements via la mission de défense ou directement par le shipchandler : billythompson@gmail.com (en anglais)
+Le paiement des factures, certifiées par le bord, est effectué par les services de l’ambassade de France au Caire.
+
+5.3. Réparations
+La Compagnie du Canal possède des moyens non négligeables pouvant assurer tout type de réparations classiques ainsi que des réparations sous-marines.
+Port Saïd :
+- 3 docks flottants (25 OOO t. - 10 000 t. - 5 000 t.) ;
+- 1 slip de 1 000 tonnes
+- moyens de levage :
++ 1 grue flottante de 125 t.
++ 2 grues flottantes de 500 t.
++ 1 grue flottante de 100 t.
++ 1 grue flottante de 25 T.
+
+5.4. Possibilités médicales
+En cas d’urgence prendre contact immédiatement avec la mission de défense.
+
+5.5. Divers
+Vols d'hélicoptères : ils sont théoriquement possibles dans la FIR Le Caire mais la demande doit être faite avec au moins un préavis de 3 semaines (plan de vol, fréquences, indicatif, iff).
+Dans les faits, il est impossible d’obtenir l’autorisation.
+Un hélicoptère à bord engendre un surcoût de plus de $25 000. Il est demandé par la MMD de ne surtout pas signaler la présence d’un hélicoptère à bord.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: CANAL DE SUEZ (NXPowerLite).ppt
+VIGIE km29
+ECLUSE km27
+km27
+km29
+km44
+Antenne relais
+CP militaire
+km45
+Embarcations rapides
+Transbac et antenne relais
+km47
+TRANSBAC ET MONUMENT
+km51
+VIGIE
+PONT
+km58
+km62
+VIGIES
+km63
+Véhicules militaires
+km65
+Antenne
+km66
+UNITES TERRESTRES
+km68
+UNITES TERRESTRES
+PONT TOURNANT
+km74
+RADARS
+km77
+MEMORIAL
+km81
+RADARS
+BATTERIES
+km87
+CAMIONS
+CHARS
+SS TUNSUN

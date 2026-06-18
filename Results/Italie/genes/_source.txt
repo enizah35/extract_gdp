@@ -1,0 +1,620 @@
+### SOURCE: Genes.doc
+
+Guide particulier du port de Genes
+(Italie)
+
+Edition :1992      
+                                              
+Dernière correction :                                       
+Juillet 1997
+
+Derniers bâtiments ayant fait escale dans ce port :
+SABRE :			     Janvier/Février/Mars 2004
+ARAGO :				             Février 2004
+GAZELLE :			                             Juillet 2004
+ESTEREL :			     	        Septembre 2005
+MEUSE :				        Novembre 2005
+MEUSE :			                       Mars/Mai 2006
+VERSEAU :				   	  Mars 2006
+BELLE POULE :			               Juillet 2007
+VESUBIE :				        Septembre 2010
+ACONIT					    Mai 2013
+CDT BOUAN					  Avril 2014
+  
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+GENES, magnifiquement disposée en amphithéâtre, face à la mer et entourée de hautes collines, est une ville pittoresque et attrayante par la beauté et la variété de ses vues et par le nombre et la richesse de ses palais qui lui valurent le surnom de "Superba". La vieille ville, avec son dédale de rues très étroites, forme un vif contraste avec les quartiers nouveaux. Puissante république maritime, au moyen-âge, rivale de PISE et de VENISE, GENES est maintenant un grand centre d'industrie et le premier port marchand de l'Italie.
+Fondée au VIIIème siècle avant J.C. par les Ligures, elle fut détruite en 205 par le Carthaginois Magon, puis, deux ans après, rebâtie par les Romains qui en firent un municipe prospère. Port actif dès l'antiquité, christianisée par St Nazaire et St Colse, GENES était au début du 10ème siècle une République indépendante et ses galères prirent une part active à la première Croisade.
+Lancée du même coup dans un grand mouvement d'expansion, GENES se heurte d'abord à PISE qui, vaincue après 2 siècles de lutte, doit lui céder la Corse et la Sardaigne (1284). Ainsi commence la conquête d'un vaste domaine colonial, s'étendant jusqu'à la Crimée, la Syrie et l'Afrique du Nord ; mais GENES entre alors en lutte contre VENISE et est défaite à CHIOGGIA (1380).
+La guerre terminée, des luttes intestines éclatent, les factions n'hésitant pas à invoquer tour à tour la protection des puissances étrangères. Le célèbre Amiral Andréa DORIA (1466 - 1560) à la fois condottiere et législateur, parvient cependant à rétablir l'ordre, lui donne une nouvelle constitution et lui rend son indépendance, mettant sa puissance maritime au service d'abord de la France, puis de l'Espagne. Mais dépouillée par les Turcs de ses domaines en Orient, fortement éprouvée par la découverte de l'Amérique, qui détourne d'elle le gros des trafics maritimes, GENES tombe finalement sous la domination de l'Espagne, et ne fait que décliner au cours du XVIIème siècle. Bombardée par Duquesne en 1684, elle subit l'occupation autrichienne dans la première moitié du 18ème siècle. Elle n'a pas la force de lutter contre la Corse révoltée et, pour 40 millions, cède à la France tous ses droits sur l'île (1768).
+Prise par nos troupes en 1800, GENES reste française jusqu'en 1815, date à laquelle elle est, avec toute la Ligurie rattachée au Piémont.
+Avec près de 800 000 habitants, GENES est la 5ème ville d'Italie, et son port assure à lui seul près du cinquième du trafic maritime total de l'Italie. Elle est le siège des plus grandes compagnies de navigation et possède d'importants chantiers navals (ANSALDO). Elle est le chef-lieu de la province du même nom.
+La ville conserve de nombreux témoignages artistiques de sa splendeur passée (palais, églises, musées, etc...).
+Les environs sont fameux pour la douceur du climat, la richesse de la végétation et la beauté des panoramas : Pegli, Alassio, San Rémo, Ospedaletti, Bordihguera, le long de la "Riviera du Ponento", Nervi, Camogli, S. Margherita, Ligure, Portofino, Rappalo sur la "Riviera di Levante".
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- I.N. D3 
+- Cartes françaises : 1715 - 5952
+- Cartes italiennes : 106 - 55 - 54
+Les cartes françaises sont suffisamment claires et précises. Il est inutile de demander des cartes italiennes au SHOM.
+
+2.2. Caractéristiques particulières
+Approches très dégagées.
+La courbe de niveau de 100 m est à peu près parallèle au rivage et passe à environ 2,5 Nq. au Sud du port.
+Amers : voir instructions nautiques.
+
+2.3. Mouillages extérieurs
+Le mouillage extérieur normalement attribué aux navires de guerre est situé dans le 153° du phare de la Lanterne pour 3 000 yd. Le mouillage peut être occupé par un bâtiment civil sans avertissement préalable.
+Un bâtiment qui doit accoster dans le port peut mouiller pour un temps limité dans l'avant-port.
+La rade est bien abritée, par le relief, des vents de NW à NE et, seule, parfois, en hiver, la tramontane du N peut provoquer des rafales violentes accompagnées de pluie ou de neige.
+Par contre, les vents du SW (Libeccio) à SE (Sirocco) produisent un ressac notable (1 m. de creux pour 15 Nd de vent observé).
+Mouillage extérieur fortement déconseillé par vents de SO à SE. Plusieurs cas cités par les pilotes de navires surpris par des bourrasques de vents et drossés sur la grande jetée.
+Que le vent soit de SE ou de SW, il est canalisé par les Apennins le long de la côte italienne de l'île d'Elbe à Gênes et produit une houle courte de SSE qui rend difficile  ou impossible l'accostage des embarcations. C'est pourquoi, après son escale de mai 1983, le "CLEMENCEAU" déconseille d'accepter une escale au mouillage extérieur à Gênes.
+La marée est presque insensible (20 à 30 cm). Les vents du sud font monter le niveau dans le port (signe de mauvais temps au large). Hors du port le courant général porte à l'ouest (1 nœud). Pas de courant dans le port.
+
+2.4. Heure en service
+Les heures sont identiques à la France, c’est à dire Alfa en hivers et Bravo en été (les changements s’effectuent le dernier dimanche d’octobre pour l’heure A et le dernier dimanche de mars pour l’heure B)
+
+2.5. Veille radio
+La direction du port de Gênes assure la veille sur VHF canal 16. Ne pas hésiter à contacter le service de radio téléphone sur chenal 25.
+En cas d'urgence, un message peut être envoyé directement aux autorités portuaires via la Marine de Guerre italienne, en utilisant les fréquences OTAN.
+Adresse : COMAR GENOVA
+Au mouillage :
+L'autorisation d'émettre est normalement accordée (demande à faire à l'avance ou, à défaut, à l'officier de liaison, en fournissant les fréquences).
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Aucun salut au canon.
+
+3.2. Pilotage
+Le pilotage n'est pas obligatoire pour les bâtiments de guerre même étrangers.
+Il est toutefois expressément recommandé, et toujours  prévu par les autorités locales. Service permanent.
+Tarifs calculés en fonction de la jauge brute, celle-ci étant, pour les navires de guerre, supposée égale à la moitié du déplacement.
+Le pilote se prend généralement à l'entrée du port (Bocca de Levante) et dans l'avant-port s'il fait mauvais temps. Contact sur VHF canal 12 ou à quai, par téléphone au 20.05.51.
+L’embarquement du pilote se fait systématiquement sur tribord même par vend de secteur Nord.
+Les pilotes, très nombreux, sont de qualité très inégale. 
+
+3.3. Remorquage
+Le port dispose de 8 remorqueurs VOIGHT (3500 CV). Ils donnent leur remorque.
+Remorqueurs sont sur le chenal 14.
+
+3.4. Conditions d'accostage
+Pas d’information.
+
+3.5. Amarrage
+Les bâtiments de guerre sont généralement amarrés dans le vieux port, mouillés de l'avant et l'arrière à quai :
+- Quai PONTE DEL MILLE, partie ouest ;
+- Quai "Calata ZINGARI" (entre les deux gares maritimes). 2 postes pour grands bâtiments (P1 et     
+   P2) et 2 postes pour bâtiments légers (Q1 et Q2) ;
+-  Môle Adréa DORIA - 4 postes pour bâtiments légers (R1 à 4 (type dragueur) il est long de 
+250  m, est bien pourvu de défenses (une tous les 25 m). Un quai de 50m de long sur 10 de large est       
+ en construction dans le prolongement du centre de ce mole.
+Les postes sont attribués par la capitainerie du port. Des planches de coupée sont fournies sur demande à la capitainerie de port. Des lignes de radeaux peuvent être installées à couple des bâtiments pour faciliter la circulation.
+Le port artificiel, développé le long de la côte à partir d'un port naturel encore existant (Porto Vecchio). Pas de chenal d'accès, littoral entièrement aménagé ou bâti.
+Le port de commerce à disposition générale en "dents de peigne" est une  vaste zone industrielle (sidérurgie, chantiers navals) le port pétrolier se situe dans la partie Ouest (Sestri ponente - Multedo).
+Autres quais : 
+- Le Molo VECCHIO. Long de 150m et dragué de 6,30 à 7m dans sa partie nord-ouest, ce quai est équipé de 8 bollards et 8 défenses Gibraltar espacés de 18 m. Les barrières qui le longent sont toutes démontables. Au mois d’avril 2014, le CDT Bouan s’est amarré entre le 1er bollard (le plus à l’ouest) et le 7ème bollard de la manière suivante : 
+A l’arrière : pointe sur le 1er bollard, traversier sur 2nd bollard et garde sur le 3ème bollard.
+A l’avant : garde sur le 5ème bollard, traversier sur le 6ème et pointe sur le 7ème.
+Malgré la circulation importante et le fort vent de secteur Nord, aucun ressac n’a été ressenti.
+Il est accore mais une plongée a révélé un câble d'acier remontant jusqu'à 3 m. de la surface à 100 m. de l'extrémité Est du quai 
+Porto Vecchio : le haut fond de 3,7 m est marqué au Nord par une bouée. Entre le haut fond de 3,7 m et le haut fond de 5 m sont mouillés des coffres sur lesquels sont amarrés des pontons divers.
+Ponte Spinola : dans l'Est du Porto Vecchio est prolongé par une estacade de 270 m de long jusqu'au haut fond de 5 m.
+Plan d'eau étroit et encombré nombreux mouvements de navires notamment de ferries et paquebots pendant la saison estivale.
+3.6. Equipement des postes d'amarrage
+- Alimentation en eau potable à tous les postes (prise de 45 mm) 
+- Pas de ravitaillement en combustible à quai.
+- Pas d'installation fixe d'alimentation en électricité.
+- Possibilité de liaison téléphonique
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie de port :  : 26.27.00 ( CDT)
+Mole Ponte Dei Mille -  : 26.74.51. (Central Capitainerie de port )
+
+4.2. Circulation du personnel
+Le port est du type "port fermé" avec entrées gardées par la douane italienne.
+Durant l’escale de la FOUDRE, une voiture avec 2 policiers stationnait en permanence à proximité de la coupée sur la demande du consulat français
+
+4.3. Horaire des permissionnaires
+Aucune restriction.
+
+4.4. Tenue des permissionnaires
+La tenue civile pour tous le personnel.
+
+4.5. Patrouilles - Lieux interdits
+
+L’attention des permissionnaires doit être attirée sur les risques (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendes et les frais d’avocats souvent élevés étant à la charge des intéressés.
+Patrouilles : sur demande des autorités locales.
+Lieux interdits - aucun en principe :
+Se méfier cependant, la nuit du vieux quartier au Nord du vieux port (prostitution, vol à la tire, revendeurs...).
+Zones, rues, locaux qu'il est souhaitable que les militaires ne fréquentent pas et qui doivent être plus particulièrement surveillés par les officiers supérieurs et par les rondes, pour des raisons de moralité et d'ordre public :
+- Quartiers de MOLO, PRE, MADDALENA, les rues adjacentes et les établissements publics qui s'y trouvent ;
+- Cercle récréatif "SAGRADO" via Sagrado 25.
+- Cinéma SUPERBA Piazza Acquaverde ;
+- Jardins du Place Principe ;
+- Zone de Borgo Incrociati et les établissements publics : "GINERO CUCINA" 69 R, "CUCINA  
+SARDA" n° 45, "OSTERIA MAGGIOLO" n° 33, "TRATTORIA COLOMBO" n° 42, (repris de  
+justice, homosexuels) ;
+- Cercle ENAL "BRUZZONE COCITO" via Isinzo (éléments extrémistes) ;
+- Restaurant "TRATTORIA EMILIANA" via 5 Maggio 13R à Sturla.es encourus en cas d’infractions 
+
+4.6. Consignes locales
+- Vidange des cales interdites    
+- Détritus : évacuation obligatoire au moins une fois par jour, par bettes à saletés. (service  
+journalier régulier payant), possibilité de location d'une bette à saletés conservée à poste fixe le  
+long du bord, s'adresser à la capitainerie du port pour l'organisation du service. (concours très  
+limités pour les bâtiments sur rade.)
+
+4.7. Incendie
+Le poste de pompiers du port est à la Calata GADDA (bassin des Grazie)  
+ : 20.55.55.
+4.8. Douane – Police
+* Douane militaire (garde de finance) et civile. (Contrôles à la sortie du port, attention aux cigarettes et alcools).
+* Inspection générale - 1 via Rubattino - : 61080.
+* Carabiniers : 
+- Poste de premier secours - Palais Ducal -  : 112.
+- Poste du port - liaison avec patrouilles marine - Ponte dei Mille -  : 61.7.22.
+* Police secours - . : 31.62.22.
+* Police routière - 1 via Saluzzo (stoz maritime 25.69.75) -  :  5.36.61.
+
+4.9. Autorisations diverses
+Les autorisations de plongée s'obtiennent en demandant à la capitainerie du port de Gênes (COMPAMARE Genova) sur VHF 16 et en prévenant la police du port.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a)     Diplomatique et consulaire
+Ambassade de France en Italie - Palais Farnese
+Piazza Farnese, 67
+00186 Rome, . : (00 39) 06 684 032 21
+Consulat Général : via Roma, 366    10 121 Torino.
+Bureau détaché du Consulat Général de TURIN à GENES :
+Vice consul à Gênes : Mme Colette BOURVIC
+Via Garibaldi n° 20 - 16100 GENES
+ : (00 39) 010/ 24.76.327 ou 010/24.76.340
+Fax. : (00 39) 010/24.76.400
+Secrétaire : Mme Michèle BRIGUGLIO
+b)    Militaire
+Attaché Naval à Rome - Palais Farnese
+Piazza Farnese, 67
+00186 Rome,
+. : (00 39) 06 684 032 34
+c)     Personnalités françaises diverses
+- Représentants de grandes sociétés : UAP.
+- Centre culturel franco-italien
+ Palais Galliera, via Garibaldi, 20 -  : 204.748.
+
+5.2. Autorités locales
+Civiles :
+* Préfecture (Province de GENES)
+ 2, Place G. MAZZINI -  : 53.601.
+- Préfet,
+- Chef de Cabinet,
+- Président Adm. Prov. (Conseil Général).
+* Mairie (commune de GENES) 9 via Garibaldi -  : 20.98.
+* Questure Palazzo Questura, via A. DIAZ - : 53.661
+* Port : Consorzio Autonomo des Porto (C.A.P.)
+Palazzo San Giorgio -  : 24.12.200 (presidente)- 24.11 (Central )
+* Université : recteur
+Navales :
+* Commandant de la Marine à GENES : un C.V.
+* Capitainerie du port
+* Commandant du port : un Amiral
+* Commandant de la Marine à GENES : fonction assurée par le Directeur de l'Institut  Hydrographique de la Marine Militaire (AFMARIDOGRAFICO GENOVA) - 4 Passo  
+Osservatorio -  : 244 3289.
+* Capitainerie du port (Organisation militaire de l'Inscription Maritime - relève militairement de la Marine Militaire et pour emploi de la Marine Marchande) Ponte dei Mille - 
+ Commandant :  26.27.00 - Central : 26.74.51.
+* Commandant du port : (autorité supérieure pour toute la côte Ligure) : Major Général de port  
+ (rang C.A.).
+Il existe également à GENES un service de la surveillance des ports (Bureau Technique de la Marine Militaire) dirigé par un Colonel du génie naval.
+Militaires :
+* Commandant Militaire de la zone de GENES - Palazzo Patrone, 2 Largo ZECCA -
+: Central 29.69.51.
+* Général de Division.
+* Commandant des Carabinieri - 15 via C. CABELLA - . : Cdt Légion : 35.601
+Autorités religieuses :
+* Cardinal Archevêque de GENES, 4 pl. Matteotti - S.Em.
+
+5.3. Visites
+Officielles :
+Pour une escale de routine, les seules visites officielles prévues sont :
+- au Directeur de l'Institut Hydrographique, protocole naval normal. 
+- au Général, commandant la zone,
+- au Préfet,
+- au Maire,
+- au commandant de la capitainerie du port.
+De Courtoisie :
+Dans tous les cas, une visite de courtoisie au commandant du port est recommandée.
+Dans certains cas d'escales de routine (prendre avis du Consul) des visites de courtoisie au Général commandant la zone et aux autorités civiles peuvent être opportunes (cas particulier d'une force navale relativement importante).
+
+5.4. Presse et information
+Organes de presse :
+principal quotidien local SECOLO XIX (indépendant) : via Varese 2 .
+quotidien spécialisé dans les questions maritimes : L'AVVISATORE MARITTIMO, 42 via San Vincenzo.
+Radio-télévision :
+Service local de la Radio Télévision Italienne (RTI).
+NOTA :
+Pour toutes questions de relations avec la presse, s'adresser au Consulat Général. Bien qu'assez critiques, les milieux de la presse locale ne sont généralement pas mal disposés envers la France.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’euro.
+
+6.2. Postes – Courrier
+Bureaux :
+- Poste Centrale : 2 via G. Boccardo
+- Bureau de la gare principale : stazione principe 
+Horaires pour toutes opérations 8 - 20 heures.
+- Poste restante à la Poste Centrale 
+Horaire : ouvert 24h/24
+Acheminement :
+Liaisons multi quotidiennes pour toutes directions (terre, air, mer).
+Toutefois, la poste italienne est très lente (plus de 4 jours entre Toulon et Gênes est fréquent). Employer la procédure EXPRESS toutes les fois que l'on désire un acheminement rapide.
+Utiliser au maximum la voie militaire pour l’acheminement des dépêches au départ de l’Italie.
+
+6.3. Téléphone
+Indicatif pour L’Italie : 00.39
+Le raccordement au réseau téléphonique urbain est possible à tous les postes. S'adresser à la Capitainerie du port.
+
+6.4. Transports locaux
+Transports en commun :
+Nombreux transports urbains - lignes jusqu'à VOLTRI à l'Ouest - NERVI à l'Est.
+Voitures de location :
+S'adresser de préférence aux sociétés importantes :
+- HERTZ - Piazza Brignole, 28R, - . : 888.670
+- MAGGIORE - Piazza Giaccone - . : 67.206.
+- AVIS - Salite Provvidonza 11R, - . : 686.536
+Communications intérieures ferroviaires  - Gênes possède deux gares :
+- Gare principale (Stazione principe), la plus proche du port. Renseignements - . : 28.40.81.
+- Gare de GENES - BRIGNOLE - Piazza Verdi, dans l'Est de la ville. Liaisons fréquentes pour  
+   toutes les directions.- 1° et 2° classe.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Tous les produits disponibles en quantité illimitée.
+- Mazout : nafta,
+- Gazole : gazolio,
+- Essence : Benzina.
+Fournisseurs :
+Toutes grandes marques représentées.
+Le fournisseur retenu pour le ravitaillement se présentera à bord pour les modalités d'exécution (à régler en liaison avec la capitainerie du port).
+Exécution :
+Les postes généralement attribués aux navires de guerre ne comportent pas d'installation fixe de ravitaillement. Ravitaillement par citernes flottantes.
+
+7.2. Eau
+Fournisseur :
+DI ROSASACO and CO
+PONTE MOROSINI.
+Moyen :
+Citerne automotrice d'une capacité de 150 tonnes. Débit de la pompe 150 tonnes/heure.
+Ravitaillement possible à l'extérieur du port sauf clapot (pendant l'escale du P.A. CLEMENCEAU les ravitaillements n'ont été possibles que deux jours seulement).
+Règlement :
+Par le consulat (bordereaux de livraison visés par le bord).
+
+7.3. Electricité
+Pas d'installation fixe d'alimentation en électricité.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Marchés :
+Se renseigner à la capitainerie du port (poissons en particulier).
+Coopératives et divers :
+Shipchandlers :
+CORSIGLIA & C° - Ponte A. Doria -  : 61.176 - 67.224.
+Grosse entreprise (cigarettes et alcools) :
+LIVINI & SCOCCIMARRO - Darsena, Sect. R 13. -  : 62.291 et 61.802.
+Fournisseurs des compagnies de navigation françaises. (Contrôler auprès du Consulat que ces sociétés sont bien agréées).
+- LIGABJ CATERING SPA 16149 Genova - Ponte Etiopa Sanpierdarena –
+ : (010) 45.47.05 - 45.46.45. - 41.28.46. 
+Télex : 270004.
+- UNISHIPS STORES  
+Darsena sez Rn9 16126 Genova.
+. : (010) 64.50.848. - (010) 46.85.50.
+Monsieur Benossi DINO représente la société. Services sérieux - produits de qualité - livraison à l'heure.
+
+7.5. Fournitures diverses
+Eaux usées :
+Retraits quotidiens par barge (capacité 110 m3) possibles en s'adressant au SHIPCHANDLER GECOM via l'officier de liaison ou VHF CANAL 19.
+Adresse : 
+GECOM
+Genovese commerciale s.r.l.
+16 127 GENOVA
+VIA FERRARA 256 FONDI 010) 23.24.67 /23.35.32 - fax. (010) 22.13.12.
+M. Mauro PALMIERO, agent maritime de l’agence OROMARE SPA, a centralisé en 1995 pour l’escale de la FOUDRE toutes les fournitures faites au bord. Il a été l’interlocuteur privilégié du bâtiment en matière de pilotage, remorquage, branchements (eau et téléphone), devises, locations de voiture, vidange de poubelles et d’eaux sales. Il offre un service sérieux et efficace. Il parle français. Coordonnées : 
+Calata CHIAPELLA - Genova Porto.
+: (010) 246 4003 - 0335) 2203312. - Fax. : 261245
+Détritus : une benne à saletés et une citerne à eaux sales étaient amarrées chaque jour le long du bord par les services du port.
+
+REPARATIONS
+
+Les chantiers navals CNR situés près du Molo VECCHIO achèvent et réparent des bâtiments de guerre de pays tiers (Libye, etc...).
+Cales sèches - docks flottants :
+La C.A.P. (Consortium Autonome du port) de Gênes possède 6 bassins et un dock flottant, gérés par la société "ENTE BACINI" - Mole Giano - . : 295.420.
+Les bassins ont de 84 à 280 mètres de long (dimensions du plus grand 280 X 40 X 12 m).
+Le dock flottant a une capacité de 15 000 tonnes.
+Chantiers et ateliers de réparations :
+80 ateliers et chantiers privés installés dans l'enceinte du port, la plupart à proximité des bassins. Tous travaux possibles. Consulter la Marine italienne et le Consulat Général avant d'engager des pourparlers.
+Moyens de levage :  
+Les postes d'amarrage des bâtiments de guerre ne permettent pas l'utilisation des grues à quai.
+Une trentaine de grues et bigues flottantes (privées) de 1,5 à 150 tonnes ;
+pontons grues de 150, 200 et 400 tonnes.
+Principale société : 
+Frassinetti
+Som. 2 Via Ponte Réale 
+ : 29.80.04.
+En cas de besoin, faire la demande par l'intermédiaire de la Capitainerie du port.
+Moyens de renflouement de sauvetage :
+SP.RI.MA. - Via Danto 2 - un navire de 1000 CV.
+Association des scaphandriers
+(Palombari)
+Via Maurizio quadrio, 2.
+En cas de besoin, s'adresser à la Capitainerie du port.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information
+
+9.2. Règlement de santé
+Libre pratique en général accordée d'avance aux navires de guerre sauf cas particuliers à signaler avant l'arrivée.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Le service sanitaire du port relève de la Capitainerie du port. 
+Infirmerie et ambulance.
+ : 61.266
+Urgences (n° 118) :
+-  Service des urgences :
+( : (jour - nuit - jours fériés) : 57.05.951. / 010 563 4760 (TRIAGE)
+- Service d'assistance médicale d'urgence 
+SAMU :  : 35.40.22.
+Pendant les heures ouvrables, il est possible d'obtenir l'assistance de l'infirmerie de l'institut hydrographique (tél. : 26.54.51 poste 333).
+
+9.4. Hôpitaux et formalités d'admission
+-  SAN MARTINO
+Adresse : Viale Benetto XV, 10
+ : (010) 35.351.
+-  GALLIERRA
+Adresse : MURA DELLE CAPPUCCINE 14 
+ : (010) 56.321.
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Des rencontres peuvent être organisées avec des équipes d'autres bâtiments ou de l'armée de terre via l'officier de liaison. Nombreuses piscines et établissements balnéaires en partie dans l'Est de la ville (Lido, quarto dei Mille).
+Jogging : 
+- Parco del Peralto (circuit d'une heure).
+Piscines : 
+(bonnet de bain obligatoire - fermée le dimanche).
+- Stadio communale del Nuoto (Zona Albaro) Piazza H. Durant, 4 (fermée le dimanche) (50 X 25 X 1,2).
+- Piscina communale San Frattuoso via G. XX Albertis (fermée le dimanche) (25 X 10 X 1,5).
+- Complesso polisportivo communcale La Crociera (GENOVA - Sampierdarena) via T. Grossi, 2 (fermée le dimanche) (33 X 25 X 1,80).
+- Complesso polisportivo communale Lago Figoi via Lago Figoi (33 X 21 X 1,90).
+- Piscina Nico Sapio (Genova Pegli) via Regllo, 10 (25 X 14 X 1,80).
+- Piscina RIVAROLO (Genova - Rivarolo) Piazzale Guena, 1 (25 X 12 X 1,80)
+- Piscina del Complesso Polisportivo Sestri Genova - Sestri ponente via Borzoli (25 X 14 X 1,90).
+Tennis     
+- Campi sportivi Communali via Campanella - : 313.056.
+- Valleta Camblaso via Albaro, 74 - : 317.604.
+- Squash club Corso Italia, 7 A - : 303.718.
+Equitation 
+- Sociéta Ippica Gênovese, Via Gualco, 72 - Genova - Molassona
+: 8O8.757.       
+- Alice Club Equitazione, via Serropianno (Ge-Struppa)
+: 830.1245.
+- Sociétà ippica del Bardigiano, via Montelungo (Ge-Bavari)
+: 345.1322.
+
+10.2. Clubs officiers - Foyers du marin
+Foyer du marin :
+Circolo Ufficiali del Presidio di GENOVA (Armée de Terre) - via S. Vincenzo, 68.
+Yacht Club Italiano - Porticciolo Ducca degli Abruzzi. (Voir officier de liaison).
+"Sea man's Club" au palais DORIA via S. Benedetto, 4.
+Fréquenté par la Marine Marchande).
+
+10.3. Excursions
+Visites locales 
+- Vieille ville très pittoresque - nombreux palais via Balbi, la plupart sièges de grandes sociétés et de Porte de VACCA.
+- Palazzo Bianco - pinacothèque.
+- Palazzo Rosso
+- Musée Naval - Villa Doria à FEGLI
+- Cathédrale S. Lorenzo et son trésor.
+Il existe des circuits organisés - voir consulat.
+Visite du port : (par vedettes - départ gare maritime Ponte dei Mille)
+Commerce de luxe via XX settembre
+Office de tourisme : tél. 58.13.71.
+Cimetière : Stallieno (très pittoresque)
+Excursions circuits touristiques :
+La riviera Ligure est très belle. Voir en particulier, dans l'Est, RAPALLO, PORTOFINO, SANTA MARGHERITA LIGURE et CAMOGLI.
+Services de cars nombreux (départs Piazza de Ferrari et Piazza della Vittoria).
+CINQUE TERRA : cinq villages pittoresques adossés à flanc de falaise sur la Riviera Ligure).
+
+10.4. Spectacles
+Théâtres - Opéra - via XXV Aprile (hiver)
+Politeamo Genovese - V. Martin Piaggio.
+Cinémas  -Nombreux, en particulier Via 20 Settembre.
+Voir le Centre culturel franco-italien via Garibaldi.
+Discothèques :
+- Mako : Corso Italia 28 r. tél. : 36.76.52.
+- Amnesty : via Porta degli Archi - Tél. : 56.17.73.
+- Vogue : via Rosata, 33 - tél. : 80.22.77
+Esroil : Corso Italia, 7d - Tél. : 30.37.54.
+
+10.5. Hôtels Restaurants
+Hôtels recommandés par le consulat :
+- Bristol - via 20 Settembre 35 - tél. : 52.836.
+- La Caravella d'Oro - Corso Italia 15 (LIDO) - tél. : 369.573 - 1° catégorie. -
+SAVOIA MAJESTIC - Via Arsenale di Terra, 5. Situé en face de la gare principale à 5 mn du port.
+
+10.6. Cérémonies et fêtes locales
+Célébrations nationales :
+- Fête nationale : 2 juin (fondation de la république).
+- Jours fériés particuliers : 25 avril - anniversaire de la libération.
+- Fêtes de la Marine :
+10 juin - jour de la Marine
+04 décembre - Sainte Barbe.
+NOTA : les bâtiments hissent le grand pavois le 2 juin et le 10 juin.
+Fêtes locales :
+- St Jean Baptiste - patron de la ville ;
+- St Pierre et Paul. 
+Manifestations importantes :
+- Salon nautique international (1ère quinzaine de février)
+- Floralies - début mai.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+.CULTES – CIMETIERES
+a) Lieux de culte - horaires
+Catholique (culte en italien) :
+- Basilique de l'ANNUNZIATA , la plus proche du port côté ouest. Elle comporte une "chapelle des Français". Messe à 10h30 dimanche.- Eglise S. MARCO AL MOLO, la plus proche du port côté est. Messes à 11h et 17h dimanche.- Cathédrale : S. LORENZO. Ouverte de 8h à midi et 15h à 19h. Messes à 8h30 et 18h en semaine ; 18h samedi ; 9h, 10h30 et 18h30 dimanche et fêtes.
+
+Protestant : 
+- Eglise évangélique réformée suisse, via Peschiera, 31 (culte à 10H30).
+
+Israélite : 
+- Temple, via G. Bertola, 6.
+
+b) Cimetière français
+Dans le cimetière STALIENO il y a un espace réservé pour les morts français.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

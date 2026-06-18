@@ -1,0 +1,553 @@
+### SOURCE: Guide du port Izmir.doc
+
+Guide particulier du port de Izmir
+(Turquie)
+
+Edition : 1990                                                  
+
+Dernière correction :                                      
+Mai 2004                                                                     
+
+Derniers bâtiments ayant fait escale dans ce port :
+EV JACOUBET:                                                Novembre 2003
+ORION:                                                                        Mai 2004
+CDT DUCUING :		     	     Novembre 2005
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Le territoire de la République turque s'étend sur deux continents ; l'Europe et l'Asie. Sur ses 780 000 km2, 3 % constituent la Turquie d'Europe et le reste, la péninsule Anatolienne, forme la Turquie d'Asie. Elle est bordée au Nord par la mer Noire, à l'Ouest et au Sud par la mer Méditerranée (ou Egée), au Sud-Est par les frontières qui la séparent de la Syrie et de l'Irak et à l'Est par les frontières avec l'Iran et l'Union Soviétique. La Turquie d'Europe est limitée par la Grèce à l'Ouest et la Bulgarie au Nord. Ses deux célèbres détroits, les Dardanelles et le Bosphore, enserrent une petite mer intérieure (mer de Marmara) et mettent en communication la mer Noire et la Méditerranée.
+La Turquie est une République multipartiste. D'après la Constitution de 1982, la Grande assemblée nationale de Turquie se compose de 450 députés élus au suffrage universel pour 5 ans. Le chef de l'Etat est le président de la République, élu pour 7 ans par la Grande assemblée nationale. Le pouvoir exécutif est confié au Premier Ministre, chef du gouvernement, assisté d'un nombre variable de ministres (13 ministres d'Etat et 15 ministres en 1991). Un Sénat, institué par la constitution de 1961, a été supprimé par celle de 1982. La Turquie est divisée en 73 provinces (vilayet) à la tête desquelles est nommé un gouverneur (vali), représentant du gouvernement. La Turquie est membre de l'OTAN dont le quartier général pour le sud-est de l'Europe est à Izmir.
+ L'économie de la Turquie est fortement dominée par l'agriculture qui emploie 54 % de la population active. La superficie des terres cultivées représente 37 % du territoire, les principales cultures étant le blé, l'orge, les légumes, le tabac, le coton et la betterave à sucre.
+L'élevage place la Turquie parmi les douze premiers pays producteurs du monde (caprins, ovins, chevaux, buffles).
+ L'industrie emploie 15 % de la population active et connaît un développement remarquable (taux de croissance double de celui de l'industrie française).
+Le problème le plus grave est le chômage dans les populations rurales.
+La population atteint un total de 67 800 00 (dont 98 % de musulmans).
+Le grand libérateur de la Turquie a été le général Mustafa Kémal (1880-1938) encore vénéré de nos jours. En 1923, il libère son pays, occupé par les alliés à l'issue de la 1ère guerre mondiale et devient Président de la République sous le nom d'Ataturk (père de tous les Turcs). De 1923 à 1935, il lance autoritairement les grandes réformes qui éveilleront son pays : les caractères latins remplacent les caractères arabes, émancipation de la femme, monogamie, dimanche jour de repos, défense de porter le fez, adoption  du calendrier grégorien, du système métrique, laïcisation des institutions, création de nouveaux codes (civil, pénal, commercial).
+Izmir est la seule survivante des villes fondées sur la côte de la mer Egée et remontant à la Grèce Antique. Ville  moderne  elle possède également des édifices de la période hellénique, romaine et seldjoukide.
+L'ancienne SMYRNE, fondée environ en 3 000 avant J.C. un peu plus au Nord de la ville actuelle et détruite vers 580 avant J.C. était, à son époque, la 2ème ville d'Anatolie occidentale après Troie. Reconstruite  par les lieutenants d'Alexandre le Grand à son emplacement actuel (Kadifekale), Smyrne connut une nouvelle période de grandeur aux 4ème et 3ème siècles avant J.C.
+Passage des Grecs, des Romains, destruction par un séisme, reconstruction romaine, les incursions arabes mirent fin à la prospérité de la ville, prise d'assaut par les Seldjoukides en 1076. Avec la première croisade elle revint aux mains des Byzantins puis au 13ème siècle dans celles des Génois, subit de nouvelles attaques turques, fut confiée aux chevaliers de Rhodes en 1344, prise momentanément par Tamerlan en 14O3 et, enfin, définitivement annexée par les Turcs lors de la prise de Constantinople en 1453.
+Aujourd'hui 3ème ville de Turquie avec 3 400 000 habitants, Izmir est le 2ème port après Istanbul et première place commerciale de Turquie. Les monuments anciens sont assez peu nombreux en ville mais à la visite de l'antique Agora et du Kadifekale il faudra ajouter celle du musée archéologique sans oublier les promenades dans le bazar et le parc de la culture.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques volume D5 ;
+- Livre des feux DE ;
+- Carte française 1292, alentours Izmir ; la carte française 1292, ancienne, ne permet le plus souvent que des relèvements radars et optiques sur les lignes de cte. Les phares signales éclairent faiblement, et sont donc difficiles a repérer. 
+- La carte française 7230, plus récente, ne fournit néanmoins pas un support fiable concernant les amers, dans une agglomération en perpétuel changement, ou de nouvelles constructions non signalées viennent brouiller les repères. Les dannings sont a privilégier pour l'approche.
+La nouvelle édition de cartes françaises n'appelle pas la nécessité de cartes étrangères complémentaires s’amarrant au vieux port ou mouillant à l’ouest de la base navale. En revanche, elle est insuffisante si le bâtiment doit s’accoster au nouveau port situé au nord de la ville
+
+2.2. Caractéristiques particulières
+La ville d’Izmir et ses abords jusqu’à Yénicalé semble en pleine expansion. De nombreux amers remarquables constitués par des immeubles n’apparaissent pas sur la carte 7230 
+En novembre 2003, les propositions de modification suivantes à la carte 7230 ont été demandées :
+Un grand immeuble pointe Yénicalé  dans le quartier de Inciralti  positionné 38°24.65N – 027°01.82E).représente un amer très utile lors de l’approche d’Izmir. 
+
+2.3. Mouillages extérieurs
+Il est possible de mouiller tout autour du port. Attention aux passages fréquents de transbordeurs.
+Fond de vase de bonne tenue.
+
+2.4. Heure en service
+Le changement d'heure en Turquie a lieu en même temps qu'en France (fuseaux B et C).
+L’heure d’été (UT + 3) est en usage entre le dernier dimanche de mars et la nuit du samedi au dimanche avant le dernier dimanche d’octobre.
+
+2.5. Veille radio
+Le bâtiment est contacté par le pilote sur VHF 16, le dégagement se fait sur 12, 68 ou 69. Indicatif « Izmir Pilot ».
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Il n'y a salut à la terre qu'à l'occasion d'une escale officielle ou éventuellement escale d'un groupe de bâtiments portant la marque d'un Amiral, après autorisation de l'Etat-Major à Ankara. Dans ce cas, le salut a lieu à hauteur du fort de Yenikale (pointe Sandjar - Kalessi) qui répond.
+Bâtiments amarrés en ville, les autorités ont été saluées au canon lors des visites à certaines escales, cela n'a pas été le cas lors des escales de ces dernières années.
+
+3.2. Pilotage
+Contacter IZMIR PILOT sur chenal 16 qui fait dégager en principe sur chenal 68. La prise de contact se fait en anglais. Le pilote fixe alors l'endroit où il souhaite être pris, en principe entre Yenikale et la bouée du Pélican mais aussi parfois juste à l'entrée du port. Il en coûte alors deux fois moins cher. Parlant anglais, parfois le français, le niveau des pilotes semble bon. Il sont sûrs et travaillent chacun 2 jours sur 4.
+L’embarcadère pilote et pilotine se trouve en fait en 38°25,78 N – 027°07,98 E et constitue une maison jaune de deux étages avec un toit rouge (visible à 01 Nq). 
+Le port d’Izmir comporte quatre pilotines sans nom apparent et armées d’un radar de navigation et d’un projecteur :- Une coque rouge, superstructure rouge, pont vert et une inscription « Pilot 66 » marquée en blanc et noir.- deux coques rouge, pont vert et superstructure blanche.- Une coque bleue et superstructure blanche avec trait orange fluo.
+La prise du pilote, bien qu'annoncée initialement des la bouée Pelican (38 24.7n - 027 57.1e), ne s'est effectuée qu'a mille yards de la passe nord du port militaire (la passe sud est réservée aux vedettes du port).
+
+3.3. Remorquage
+Le ponton des remorqueurs se trouve en 38°25,69 N – 027°07,95 E. 
+Le port d’Izmir compte trois pousseurs et trois remorqueurs:
+les trois pousseurs une coque noire, superstructure grise et un chiffre peint en blanc 
+Deux remorqueurs à coque noire avec superstructure blanche et trait jaune. Un remorqueur  à coque rouge avec superstructure blanche et rouge.
+
+3.4. Conditions d'accostage
+Les bâtiments jusqu’à la taille d’avisos peuvent accoster cul à quai (façon MedMoor) au quai de l’arsenal  Cakabay. Tous les bâtiments turcs sont amarrés dans cette position.
+Le quai coté terre est inaccessible à la population et protégé par des gardiens en arme . Aucune protection coté mer même si dans le cadre de l’exercice « Dogu Akdeniz » des patrouilles de Coast guard et de patrouilleur militaire avaient lieu.
+Les bâtiments de plus grande taille sont au mouillage entre 0,4 et 1 Nq de la jetée.
+
+3.5. Amarrage
+quai Cakabay (quai sud vieux port) les bâtiments sont amarré cul à quai, après avoir mouillé une ancre. Sur ce quai, les défenses sont disposées par le bord. La manœuvre d’évitage se fait avec l’aide de deux pousseurs. Un remorqueur en Stand by.
+
+3.6. Equipement des postes d'amarrage
+Le quai à une hauteur de 50 cm avec bites ou bollards espacés tous les 10 mètres. A chaque emplacement se trouve un branchement d’eau potable et une plate-forme pour y reposer la coupée.
+
+3.7. Escales de SNA
+Nota : ANTALYA est le seul port turc ouvert aux escales de bâtiments à propulsion nucléaire.
+
+3.8. Escales de TCD/BPC
+Pas d’information
+
+.CONSIGNES DU PORT
+
+4.1. Autorités du port
+Il n'y a pas d'autorité civile.
+Le commandant du port est un capitaine de vaisseau qui est par ailleurs chargé de toutes les infrastructures sises dans la zone.
+
+4.2. Circulation du personnel
+Les marins français peuvent circuler librement mais il leur est recommandé de ne se livrer à aucun acte qui pourrait être mal interprété vis-à-vis des effigies, emblèmes officiels et nationaux.
+La police est omniprésente en ville et les bâtiments officiels diplomatiques et militaires sont sérieusement gardés. La circulation est libre et sans restriction d'aucune sorte.
+En principe, une surveillance militaire ou policière est assurée aux abords du bâtiment durant la journée.
+Le port militaire est garde efficacement par les militaires turcs. Une liste du personnel est demandée préalablement, avec les numéros de cartes d'identité militaires. Les permissionnaires sont contrôlés au check point, et doivent se munir de leur carte. 
+
+4.3. Horaire des permissionnaires
+Sauf ordre contraire des autorités, ils sont laissés à l'initiative du commandant.
+
+4.4. Tenue des permissionnaires
+L'amirauté souhaite généralement que les sorties du personnel aient lieu en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille n'est en principe demandée. Si le bâtiment est au mouillage, un piquet de quai est nécessaire afin de réguler les mouvements de personnel.
+Numéro de téléphone véhicule du poste militaire 0522.215.20.54.
+Le quartier de Yénisehir est fortement déconseillé.
+Il est fortement déconseillé d’utiliser les cartes de crédits dans les night-clubs. Des problèmes ont eu lieu au (Yürmzüt Bar) à Agancak (somme exorbitante extorquée sous la pression de nombreuses personnes agitées, pour des boissons non consommées).
+A déconseiller fortement: le dayana club, ou les tenanciers ont tente de facturer des sommes exorbitantes des boissons non consommées. En règle générale, tous les établissements de type bar de nuit (exemple: le harem club, juste a la sortie du port militaire) sont a déconseiller pour les mêmes raisons: prix extrêmement élevés pour les étrangers, voire extorsion pure et simple en paiement de services non rendus.
+
+4.6. Consignes locales
+Ordures :
+Le ramassage des ordures fait partie du monopole du shipchandler. Le règlement est fait directement par la voie diplomatique.
+Eaux usées au mouillage :
+En 1999 une barge automotrice était fournie par le shipchandler (société GEDON) pour 1450$/jour. Les autorités du port imposaient son utilisation chaque jour.
+En 2002 L’équipe municipale a lancée une offensive sur l’assainissement des eaux de la baie d’Izmir, passant par des consignes très strictes de propreté dans le port. Les rejets quels qu’ils soient sont interdits. La peinture de coque est également interdite. Les bâtiments militaires Turcs contournent cette directive en peignant la nuit. Le shipchandler n’a pas trouvé de WC chimiques à louer. Les barges sont interdites.
+
+4.7. Incendie
+En cas d'incendie, il faut appeler IZMIR RADIO sur VHF 16 afin que les autorités soient alertées.
+Brigade des pompiers (naval fire brigade) : tél. 631600/290
+Il est possible de contacter la brigade des pompiers également directement par le 110.
+
+4.8. Douane – Police
+Toutes les administrations sont tenues au courant des escales mais ni la police ni la douane n'interviennent auprès des bâtiments de guerre. Il est possible de joindre la police en composant le 155. Le chef de la police est joignable au 0232 482 13 12.
+
+4.9. Autorisations diverses
+L'autorisation de plonger sous coque peut être obtenue, mais les autorités locales exigent que les plongeurs soient accompagnes d'un plongeur turc.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Ambassadeur de France : 0 312 455 4545 (Standard).
+- Consul général de France à Istanbul : Mr Jean-Christophe Peaucelle – 0 212 292 4810
+- Responsable de l’antenne consulaire d’Izmir : Mme Zéliha Toprak 0 232 421 9052 – 0 532 245 6557 (portable).
+Adresse : CUMHURIYET BULVARI 152, IZMIR
+b) Militaire
+- AD en poste à ANKARA : col Arbord –  0 533 438 86 94 (portable).
+- Adjoint A.D. Marine 
+- Secrétariat 0312 438 22 09, Fax 0312 441 12 44, E-mail : milfranceankara@superonline.com
+c) Personnalités françaises diverses
+Pas d’information.
+
+5.2. Autorités locales
+- Préfet ou gouverneur (Vali)
+- Maire ou Président de la municipalité
+- Amiral commandant le territoire maritime Sud - Préfet maritime Sud
+- Général commandant la 4ème armée.
+Autorités NATO :
+- 1 lieutenant général terre ) Assistés d'un Lt-Général américain.
+- 1 lieutenant général air    )
+- 1 officier supérieur anglais
+- 1 officier supérieur italien.
+Le QG de COMLANDSOUTHEAST se situe près de l’aéroport.
+
+5.3. Visites
+Lorsqu'une autorité arrive devant une troupe ou un piquet d'honneur turc, elle les salue et leur dit en principe :
+"MERHABA ASKER" ("soldats je vous salue"), il lui est répondu "SAGOLUN" ("soyez en bonne santé"). Elle continue par "NASIL SINIZ" ("comment allez-vous"), la réponse est encore "SAGOLUN". Ceci n'est pas systématique. Au départ, elle interpelle par les mots ‘’ALLAH ISMARLADIK !’’.
+
+5.4. Presse et information
+Le quotidien local le plus vendu à Izmir est celui du parti gouvernemental le YENI ASIR. En seconde position, mais loin derrière : le EGE EXPRESS.
+La presse est francophile.
+Des journaux français (Figaro - Monde - France-Soir - l'Equipe - Gala ) se trouvent. Ce sont les journaux de la veille
+LIBRAIRIES : 
+HACHETTE Cumhuriyet Bulvari 143 (nombreux livres et journaux en langue française).
+DUNYA BOOK SHOP - Akdeniz Caddesi), journaux et revues françaises.
+
+.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est la livre turque (Turk Lirasi). 1 LT=0.55Euro
+Les banques sont nombreuses et ouvertes de O8H3O à 12H15 et 13H3O à 17HOO. (fermées samedi et dimanche). Plusieurs banques offrent le service de distributeur automatique 24H/24
+Lors d'un achat par carte de crédit une taxe de 5 % est réclamée.
+
+6.2. Postes – Courrier
+Le bureau principal des PTT est sur la place du monument d'ATATURK devant le port et est ouvert 24h/24. 
+Le courrier en timbres turcs met 3 ou 4 jours pour parvenir en France.
+La poste navale achemine le courrier jusqu'au bureau principal des PTT où il peut être retiré par le vaguemestre, sans formalité particulière.
+Courrier en timbres français par la valise. Remis le mardi à la mission militaire, passe par Istanbul et part d'Ankara le mercredi.
+Le courrier privé envoyé sous timbre turc doit être tamponne par un agent de la poste avant d’être envoyé, on ne peut donc pas le déposer dans une boite à lettre.
+
+6.3. Téléphone
+En ville, il est possible de téléphoner depuis les nombreuses cabines à cartes magnétiques ou à puces (choisir de préférence les cartes à puce). Pour la France, composer 0033 + n° à 09 chiffres (sans le zéro initial). 
+Dans le port militaire, des cabines téléphoniques sont disponibles sur le quai, sans avoir a sortir de l'enceinte. Pour le personnel disposant de cartes France Telecom a débit domicilie, il est nécessaire d'acheter une carte turque sans la quelle il est impossible d'obtenir la communication dans les cabines.
+L'installation à bord d'une ligne téléphonique reliée aux PTT peut être demandée mais il faut un grand préavis (15 jours) et cette installation est très coûteuse (tarif correspondant à la pose d'un appareil définitif chez un particulier).
+Novembre 2002 – D’ENTRECASTEAUX – Quatre téléphones portables via le ship (15 euros/jours + 0.14 euros l’unité).
+
+6.4. Transports locaux
+On trouve des voitures sans chauffeur à des tarifs moyens 
+Limitation en ville : 5O km/h.
+Sur route et autoroutes : 90 km/h.
+La conduite est très méditerranéenne.
+La meilleure solution consiste à louer une voiture avec chauffeur à la journée, par l'intermédiaire du consulat ou su shipchandler.
+Agences : 
+- ZANA (HERTZ) Cumhuriyet 137 B
+- EFES (RENTCAR) : Cumhuriyet Bulvari
+- GENCO : Ataturk Caddesi 328.
+La calèche est également un moyen de transport sur de courtes distances - ex. : longer le quai puis revenir au centre ville. Les prix sont assez fantaisistes et dépendent de critères parfois obscurs.
+Taxis : nombreux . Fixer le prix avant la course. Sont repérables par leur couleur  jaune. Prise en charge (maj. +50% après minuit) +course. Il vaut mieux discuter la course avant.
+Taxis collectifs : "DOLMUS" : petits cars genre VW à bande jaune. Partent quand ils sont pleins. Beaucoup moins chers que les taxis. Leur trajet est fixé.
+Tarif fixe  quelle que soit la course.
+Autobus : nombreux - pas chers. Partent du "Central Garage" que l'on peut rallier en Dolmus ou d'un grand parking en bord de mer 5OO mètres à l'Est du quai de la douane. Leur destination finale n'est jamais évidente pour les non-initiés.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Fournisseur :  Marine turque ou Société KALKANLAR Télex 53167 - tel : 9 12 12 4O.
+Novembre 2002 – D’ENTRECASTEAUX – Ravitaillement par camions citernes de 20 m3 de la société OPET PETROLEUM A.S. Le gazole est de bonne qualité. Un problème de longueur de manches à fait que le ravitaillement s’est fait sur 02 jours. Raccordement à bord par bride plate.
+Livraison effectuée par camion de 20 tonnes, raccordement a bord par raccord union et serflex sur manche à hydrocarbure souple.
+
+7.2. Eau
+Ravitaillement à la demande du bâtiment (par message d'escale) par citerne flottante.
+Eau de bonne qualité.
+Fourniture de l’eau par camion citerne de 20 m3. Qualité de l’eau correcte (raccordement par manche de 45 souple et serflex). La marine Turque n’ accepte pas que l’on prenne de l’eau par le réseau du quai Cakabay sans LOGREQ.
+La demande de branchement a quai est effectuée par logreq. Le bâtiment est raccordé au quai par manche souple fournie par les bords. Un raccord est fourni par la marine turque. Pas de compteur. 
+
+7.3. Electricité
+La demande de branchement a quai est effectuée par logreq. 
+En 2002 et 2004 les bâtiments sont restés sur courant bord. Aucun branchement possible sur le quai du port militaire.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Près de la base navale se trouve un marché aux poissons où les prix sont très intéressants.
+Vivres : avant de passer commande au shipchandler se renseigner sur le marché local où les prix peuvent être inférieurs.
+Embarcations : un bâtiment au mouillage sur rade peut louer une ou plusieurs embarcations. Il faut passer par le shipchandler .
+La société GEDON a le monopole sur IZMIR. Son directeur parle français, son assistant parle anglais Les tarifs sont élevés, les produits corrects à conditions de refuser les articles périmés, les jours et horaires de livraison n’ont pas été respectés. Les informations officieuses fournies par le ship (très présent) sont à prendre avec réserve.
+
+7.5. Fournitures diverses
+Ouverture des magasins : O9HOO à 13HOO et 14HOO à 19H00 ; fermés le dimanche. Les petits magasins ont des horaires plus souples.
+TAPIS : ARSLAN KONTENTE - Cumhuriyet Bulvari n° 143/C.
+ALI BABA - BAZAR, Kuyumcular Carsisi (côté Cumhuriyet Bulvari) est recommandé. Il semble être l'un des plus honnêtes. Réduction à négocier environ 50% voire plus, ne pas en démordre.
+Ailleurs 10 à 30%
+BIJOUX : Erwin S. BORG - bazar rue des bijoutiers n° 25.
+AGORA SOUVENIR (HIKMET IKIZLER) GAZIOS
+MANPASA BULV n° 4/A en face EFES Hôtel.
+AMERICAINE : Ataturk Caddesi 1O8.
+VETEMENTS DE PEAU : bon marché - qualité inégale. A côté  librairie Hachette. Les prix pratiqués par le centre de production "NATUREL", visité pendant l'excursion à Ephèse sont élevés.
+PATISSERIE : LOZAN - extrémité Est du Vasifçinar Bulvari.
+BAZAR : Les boutiques ferment suivant l'affluence, tôt l'hiver (vers 17HOO), tard l'été (vers 2OH).
+Discuter les prix, mais ils ne réduisent souvent guère de plus de 1O %.
+
+REPARATIONS
+La marine turque possède un petit atelier. Passer par l'amirauté.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Eviter de consommer de l'eau qui ne soit pas en bouteilles capsulées, des coquillages et des petits poissons du golfe (risque d'hépatite).
+Laver soigneusement ou peler les fruits. Vérifier que la viande est bien cuite avant de manger un sandwich acheté à un petit marchand. Se méfier des crudités dans les restaurants modernes.
+Se méfier des bars et des boîtes de nuit à proximité du port, il y est possible d’avoir des rapports sexuels à très bas prix sans aucune protection.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pas d’information.
+
+9.4. Hôpitaux et formalités d'admission
+IZMIR possède actuellement 7 hôpitaux dont les principaux sont :
+- clinique privée DOKUZ EYLÛL (la mieux équipée)  tél. : 259.59.59 / fax. : 259.97.23
+- hôpital militaire (tel : 285.96.50, sur intervention de l’officier de liaison) ;
+- hôpital d'état (tel :243.43.43) ;
+- faculté de médecine du 9 septembre ;
+- clinique américaine d’Izmir - tel : 484.53.60.
+Mais surtout la faculté de médecine de l'Egée (tel : 418 19 20). Cet hôpital a une capacité de 2 5OO lits. Toutes les spécialités y sont représentées y 
+compris un service de neurochirurgie de chimiothérapie, ainsi qu'un service de radiologie possédant deux scanners.
+Les formalités d'admission ne posent aucune difficulté pourvu qu'on dispose d'un interprète turc.
+En cas de problème, ne pas hésiter à s'adresser au professeur HAKKI SUR (service traumatologie) qui a effectué toutes ses études à Strasbourg.
+N.B. Izmir ne possède pas actuellement d'appareil à la résonance  magnétique nucléaire. Toutefois, on peut trouver ce matériel à CESME à 80 km à l'Ouest d'Izmir
+MARS 1996 - BERRY : service d’ambulance d’urgence MARM. Adresse : Sairesref  bulvari, 158/2 - Alsancak - Izmir. Tel : 0 232 463 33 22 - fax : 0 232 422 33 19.
+- hôpital : demander à parler à Laurence (française) qui parle anglais et turc couramment (09h - 18h) sinon, en anglais, demander le Dr Mustafa ATTACHE ou sa femme Jil.
+Novembre 2002 – D’ENTRECASTEAUX – Les dentistes turcs sont réputés pour leurs prestations et les prix exceptionnellement bas. Soins dentaires de haute qualité chez le dentiste recommandé par la mission militaire : Dr MURAT Gozu buyuk. Rendez-vous pris par la mission militaire avec un très court préavis.
+
+9.5. Drogue
+Les Turcs sont vraisemblablement peu consommateurs de hachisch et moins encore de drogue "dure". Toutefois, il est bon de se méfier des grandes agglomérations telles qu’Izmir où il convient d’être prudent . 
+
+DISTRACTIONS
+
+10.1. Sport
+Les deux courts de tennis en terre battue du "centre culturel français" sont à la disposition des marins.
+Clubs de tennis du "Kultur Park".
+Plages aménagées : 
+- Inciralti à 6 km d'Izmir vers Cesme ;
+- Palmiyeler à 10 km. 
+La baignade dans le golfe d'Izmir est interdite pour des raisons sanitaires (eau polluée).
+
+10.2. Clubs officiers - Foyers du marin
+- Cercle de l'OTAN à côté du Consulat.
+- Cercle officier sur le port, prés du consulat, en rénovation 
+- Club des officiers turcs ORDUEVI - Cercle militaire.
+Contacter le protocole par l'intermédiaire du Consulat.
+
+10.3. Excursions
+Dans la ville : le personnel peut se rendre individuellement au Mont Pagus (belle vue) très joliment arrangé, avec lac artificiel, cafés, restaurants et boîtes de nuits. C'est là qu'on lieu les foires expositions.
+Les fouilles de l'ancienne IZMIR sont dans le quartier BAYRAKLI
+Musées :
+- Musée d'Ataturk - Ataturk Caddesi 248 ;
+- Musée d'archéologie - 1269 Sokak n°26 ;
+- Musée des écoles ;
+- Musée de l'agriculture
+Agences :
+- ICT TOURISM : tenue par un français M. Jean Zacharie - tel : 51 21 78 46.
+- ABDULLA TURISM : Akdeniz Caddesi 1 - tel : 13 32 22 
+- DOKTOROBLU : Buyuk Efes Oteli - tel : 13 31 46
+- AKDENIZ : Ataturk Caddesi 140 - tel : 13 88 25.
+Le KULTUR PARK possède un zoo de qualité moyenne. On y trouve un grand hall de foire exposition ainsi qu'un parc d'attractions. En fait, ce lieu ne prend véritablement vie que le week-end, rendez-vous privilégié des familles turques qui aiment flâner.
+Le Bazar : en dehors des achats que l'on peut y faire, le bazar mérite un détour pour l'atmosphère typique qui y règne. Ne quittez pas la Turquie sans avoir essayé le bain turc : Le "HAMMAM" : sa vétusté est la meilleure garantie de son authenticité.
+Hors de la ville : les deux excursions à conseiller sont EPHESE (70 km au Sud) et PERGAME (11O km au Nord).
+EPHESE : cité antique dont les ruines, en cours de restauration, sont belles et émouvantes, maison de la Vierge,  nom donné à une chapelle très ancienne, restaurée récemment, bâtie sur les fondations d'une maison du 1er siècle.
+La tradition chrétienne et l'archéologie s'accordent pour y reconnaître de façon quasi certaine le lieu où habitèrent Saint-Jean l'Evangéliste et la Sainte Vierge. Passer par SELCUK pour y découvrir la basilique Saint-Jean et le Tombeau de l'Apôtre.
+PERGAME : le plus important centre archéologique. Ne pas oublier d'aller visiter les ruines d'ASCLEPION à quelques kilomètres de PERGAME. Elles ont été remarquablement restaurées et représentent un intérêt certain pour les amateurs d'hellénisme.
+DENIZLI : (25O km à l'Est d'Izmir). A proximité de cette ville (qui ne présente aucun intérêt) se trouvent deux sites touristiques réputés : Aphrodisias et Pamukkale (le "château de coton).
+Les ruines d'Aphrodisias sont intéressantes, mais décevantes si l'on a visité EPHESE ou PERGAME, à l'exception du stade de 3O OOO places extrêmement bien conservé. Des travaux importants de restauration sont en 
+cours et de nombreux monuments ne seront pas visibles avant plusieurs années.
+Pamukkale est un site naturel unique, mais qui souffre de l'exploitation touristique. Le site est plus beau en période d'abondance d'eau qu'en période de sécheresse.
+EPHESE : mérite le détour, de l'avis de beaucoup, la cité antique est bien plus belle et plus intéressante que l'acropole d'Athènes par exemple. 
+KUSADASI : ville touristique à quelques kilomètres d'Ephèse, est un peu le Saint Tropez de la Turquie. De nombreux hôtels d'excellente qualité s'y trouvent dans un rayon de 5 km : KISMET HOTEL - FANTASIA HOTEL.
+CESME : à 70 km d'IZMIR, la petite ville de CESME est un centre balnéaire et touristique très agréable. De nombreuses pensions et hôtels (dont le fameux Kervansaray, ancien caravansérail du 16ème siècle). Les plages y sont belles. Accès facile et régulier depuis IZMIR (un autocar toutes les heures jusqu'à 18 heures).
+
+10.4. Spectacles
+Films français au centre culturel chaque jour  à 19H00 et 21H00.
+
+10.5. Hôtels Restaurants
+Luxe :
+- BUYUK EFES : Cumhuriyet Meydani - Tel : 14 43 OO - On y trouve notamment un bar en plein air au 1er étage, et un hammam.
+- HILTON : Dîner au 9éme étage, buffet à volonté. Bar avec vue au 31ème, cocktail 
+1ère classe :
+- ETAP, Cumhuriyet Bulvari 138 - Tel : 14 42 90.
+- KISMET 1277 Sokak 9 - Tel : 14 43 85
+- ASANSOR – rue Dario Moréno tél. : 261 2626
+2ème classe :
+- ANBA, Cumhuriyet Bulvari 124 - Tel : 14 43 80.
+- IZMIR PALAS, Ataturk Bulvari - Tel : 13 21 00.
+- KARACA, 1379 Sokak 1/12 A - Tel : 13  14 98.
+- KILIM,  Ataturk Bulvari - Tel : 14 53 40.
+Night clubs :
+- BUYUK EFES (hôtel), Kubana 
+  Mogambo, Col, Ada (tous Kultur park), 
+  Numune (Cumhuriyet Bulvari).
+Les restaurants situés le long du quai principal (Ataturk Caddesi) sont certes agréables, mais leurs prix sont relativement élevés en comparaison avec les restaurants situés plus au centre. De plus, les service laisse parfois à désirer.
+D'excellents petits restaurants existent en plein air, proposant des plats typiquement turcs (chich kebab, par exemple) pour un prix très modeste, le long du Kasim Pasa Bulvari, ou dans le bazar lui-même.
+
+10.6. Cérémonies et fêtes locales
+Les dates des deux grandes fêtes religieuses (Seker Bayrami et Kurban Bayrami) changent chaque année selon le calendrier musulman.
+Une cérémonie au monument d'Ataturk peut être organisée suivant l'importance de l'escale.
+- 1er janvier :jour de l'an
+- 23 avril : souveraineté nationale 
+- 1er mai : fête du printemps 
+- début mai : festival d'Ephèse
+- fin mai : kermesse de Pergame
+- 19 mai : fête de la jeunesse et des sports
+- 27 mai : fête de la liberté et de la constitution
+- juillet : festival de Kusadasi
+- 15 août : office religieux dans la maison de la Vierge (Ephèse)
+- 3O août : fête des forces armées (fête de la victoire)
+- 2O août au 2O septembre : foire internationale d'Izmir
+- 29 octobre : fête nationale
+- 10 novembre: commémoration du décès d’Atatürk.
+Les bâtiments de la marine turque arborent le grand pavois à l'occasion des deux grandes fêtes religieuses Seyer Bayrami (août) et Kurban Bayramie (octobre).
+Le 29 octobre 1998, le CDT BLAISON a hissé le grand pavois (fête nationale turque).
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte -horaires
+Catholiques :
+Eglise Saint Polycarpe - Gazi 
+OSMANPACHA Bulvari - 
+Messe en français à 11H3O en été.
+Près d’EPHESE, à Meryemana messe à 10H30 le dimanche dans la chapelle de la maison de la Vierge où réside en permanence une communauté religieuse francophone.
+Cathédrale Saint Jean : 09h00.
+Protestants : Il existe un temple protestant à Izmir.
+b) Cimetière français 
+Au cimetière catholique d'Izmir (sortie de la ville sur la route d'EPHESE) se trouve un monument élevé à la mémoire des marins français décédés en mer Egée. Il a été restauré entièrement lors du passage du "DROGOU" en 1990.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+III-VI – EV JACOUBET
+
+### SOURCE: EV Jacoubet - Nov 2003.doc
+FICHE MANŒUVRE IZMIR
+
+MANŒUVRE D’ACCOSTAGE
+Présentation générale
+Introduction libre
+Quai
+Axe : 304° / 124°
+Cap au 034° pour venir perpendiculairement au quai.
+Très faible hauteur de quai. (pas défendu)
+Bollard espacé de 10 m . (différent type « canon, bollard classique, anneaux »)
+Météo
+Vent 080° / 08 nd   mer : 1  neb5
+dangers
+voir carte 
+Routes empruntées 
+Une fois passé la pointe Yenikale faire route en relèvement constant sur l’immeuble (38°26,13N / 027°08,55E au 080°. Puis faire route pour entrée dans le port au 192° sur un amer (38°25,2N / 027°07,74 E) ne pas prendre ce dernier, il était caché par des bâtiments.
+MOYEN PORTUAIRE
+Remorqueurs
+Un pousseur de la marine Turque a été mis à notre disposition. Celui-ci nous a accompagné durant toute la manœuvre, mais il n’a pas été utilisé.
+Lamaneurs
+Personnel militaire
+1.3.1 Commentaire libre
+Amer remarquable 
+Pointe Yenikale « immeuble non placé sur la carte »( : 38°24,65 N /  g :027°01,82 E
+Voir § 1.1.4
+
+
+
+1.3.2 Schémas de la manœuvre
+
+
+
+Manœuvre d’appareillage
+Une fois dédoubler et la machine paré à manœuvrer. Faire largué tous plage AR sauf le traversier.Viré sur l’ancre et choqué à la demande plage AR sur le traversier (aussière flottante). Une fois tous danger paré, largué le traversier.Controler la manœuvre en allure de pas.
+
+### SOURCE: environnement (NXPowerLite).ppt
+QUAI
+Immeuble pointe Yénicalé
+Pilotine coque bleue
+Pilotine rouge
+Pilotine rouge pont vert
+Ponton remorqueurs
+Embarcadère pilotes
+Pousseur 
+Remorqueur

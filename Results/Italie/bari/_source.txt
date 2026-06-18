@@ -1,0 +1,503 @@
+### SOURCE: Bari.doc
+
+Guide particulier du port de BARI
+(Italie)
+
+Edition : 2000                                                   
+
+Dernière correction :                                       
+Mars 2000              
+
+Derniers bâtiments ayant fait escale dans ce port :
+CASSARD :                                                               Mars 2000
+VERSEAU :				             Avril 2006
+LYRE					             Septembre 2021
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Peuplée dès l'âge de bronze, BARI devint florissante sous l'empire romain. Affirmant son autonomie, elle fut le principal centre occidental byzantin (875) jusqu'à l'arrivée du normand Robert GUISCARD (1071), qui mit un terme à sa domination sur l'Italie.
+Sur la route des croisades, elle devint plus tard la tête de pont de toutes les expéditions vers le Levant. Tandis que les marins vénitiens s'emparaient du corps de St Marc, ceux de BARI enlevaient (1082), à HYRA, en Asie Mineure, les reliques de St Nicolas pour lequel on construisit la basilique (1089 - 1197).
+Centre de la vie politique et spirituelle de la ville, la corporation de St Nicolas est composée de marins, d'armateurs et de marchands qui louent leurs bateaux aux croisés et, rivalisant avec Venise, Gènes et Pise, commercent sous l'emblème du Saint avec tous les pays de la Méditerranée.
+Depuis le XVIIIème siècle et le mouvement des Lumières, BARI incarne les forces vives du Mezzogiorno avec des philosophes tels que Benedetto CROCE (1866 - 1955) et Tommaso FIORI à la tête de mouvements socialistes et réformistes.
+BARI, aujourd'hui :
+Capitale de la Pouille et deuxième ville de l'Italie méridionale après Naples, BARI est la plaque tournante du commerce italien vers les pays de la Méditerranée orientale. La Foire du Levant (Fiera del Levante) qui réunit chaque année en septembre hommes d'affaires, industriels et commerçants, perpétue cette tradition d'échange avec l'orient voisin. L'ouverture de nouvelles voies de communication, comme l'autoroute BARI - NAPLES, a favorisé ces dernières années l'implantation d'industries nouvelles venues s'ajouter à celles, plus traditionnelles de la Pouille agricole : fabriques de pâtes, huileries, conserveries. La cité elle - même est composée de la vieille ville, entrelacée de ruelles étroites évoquant l'Orient et la Cotta Nuova, dessinée par Murat (1813), quartier des affaires aux vitrines élégantes et aux avenues rectilignes dont la via SPARANO est le fleuron.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Cartes françaises : 4005 (insuffisante pour un atterrissage précis) et 5220.
+- Carte anglaise : GB 140
+- Cartes italiennes : 193 et 195
+- Instructions nautiques : D 4
+- Livre des feux : LB
+
+2.2. Caractéristiques particulières
+Sont bien visibles pour l'atterrissage, dans l'ordre :
+- le phare de la pointe San Cataldo 
+- le pylône de San Cataldo (pylône treillis métallique, hérissé d'antennes, 
+- le silo, constitué de 16 cylindres accolés de 40 m. de haut 
+Présentation en relèvement constant sur le silo pour le franchissement des passes.
+Par vent de NW, on observe un courant portant au SE à l'extérieur des passes. Le vent de NW tourne au WNW à l'intérieur du port.
+Octobre 1993 : le DUPLEIX a atterri de nuit sur :
+- le phare de la pointe San Cataldo, identifié à 20 Nq.
+- le phare de l'extrémité NW du port, identifié à 10 Nq.
+Janvier 1994 : le DDO a atterri de nuit. Les amers remarquables sont : 
+- la Cathédrale en 41° 07’ 68’’ N - 016° 52’ 17’’ E bien éclairée par des projecteurs;
+- les silos à grains forment une masse sombre remarquable;
+- la tour en 41° 08’ 15’’ N - 016° 50’ 38’’ E est peu visible de nuit;
+- les 3 cheminées (ouest du port) sont un bon traversier pour les navires.
+Septembre 2021 : la Lyre a atterri de jour en arrivant par le SE. Le phare de San Cataldo est vite identifié ainsi que les silos malgré de nombreux navires accostés.
+
+
+
+2.3. Mouillages extérieurs
+La capitainerie recommande le mouillage décrit dans les instructions nautiques.
+
+2.4. Heure en service
+- B : du dernier dimanche de mars au dernier dimanche d’octobre
+- A : en hiver
+
+2.5. Veille radio
+- Liaisons avec le pilote sur VHF 12.
+- Appel de COMPAMARE sur VHF 16.
+- Appel de la capitainerie sur VHF 14. (Indicatif « BARI Pilot »)
+
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le port n'est pas équipé pour rendre le salut au canon.
+
+3.2. Pilotage
+Le pilote se prend à 1 Nq des passes, appel sur VHF 12. Le pilote parle un anglais correct.
+Septembre 2021 : La Lyre a embarqué le pilote juste avant les passes lors de son arrivée.
+Pour l’appareillage, la Lyre a appareillé sans pilote et les lamaneurs initialement demandés ne sont jamais arrivés.
+
+Pilotine
+
+3.3. Remorquage
+Le port dispose de 3 remorqueurs de 3000 à 7500 CV. Dotés d'une propulsion classique, ils sont peu manœuvrant.
+Les remorqueurs ne travaillent que de 07H00 au coucher du soleil. Exceptionnellement, ils peuvent travailler plus tôt, entre 06H00 et 21H0, sur demande express.
+Ils sont demandés par l'intermédiaire de l'agence BARION (voir para. 7.5.).
+Octobre 1998 - MARNE -  deux remorqueurs à propulsion classique d’environ 3000 CV ont été utilisés en flèche avant et arrière. Ces remorqueurs ont manoeuvré en douceur et se sont conformés strictement aux directives du pilote.
+Septembre 2021 : Aucun moyen utilisé par la Lyre.
+
+3.4. Conditions d'accostage
+1993 :  Poste 23 de la Darsena de Levante. Ce quai est équipé de défenses et de bollards tous les 20 m. L'obstacle immergé signalé le long du quai sur la carte du port existe bien. Il s'agit d'un bloc de béton tombé à l'eau. Il n'est pas plus large que les défenses du quai.
+2000 – Poste 13 quai des dépôts. Le quai est bien défendu, avec un bollard tous les 10 mètres. Le fond mesuré par les plongeurs est de 9 mètres avec une petite butte à 8 mètres au milieu du poste.
+Septembre 2021 : La Lyre a accosté au poste 15 du port, au fond de la Darsena di Levante. Le quai, long de 167m, est défendu par des défenses et des pneus.
+
+    
+
+3.5. Amarrage
+Les postes attribués aux bâtiments de guerre sont les 11, 13 et 14 de la Darsena de Levante (le poste 12 étant un poste RoRo). 
+Les quais sont bien défendus (une défense tous les 20 m.) et équipés de nombreux bollards.
+Les ferries accostent dans les Darsena Vecchia et Interna.
+Le poste 7 est peu défendu (une défense Gibraltar tous les 25 m). Le quai est accore jusqu’à 5 m de profondeur; puis une pente à 45% jusqu’à 7,5 - 8 mètres. 
+La profondeur est constante, des hélices à l’étrave, au poste 7.
+1996 : poste 6. Le quai est accore sur 1.50m puis s’incurve vers l’intérieur avant de reprendre une inclinaison très faible vers l’extérieur à 3.50m environ jusqu’au fond qui est de 7.5/8 m.
+1998  - le poste 31A n’est pas équipé de défenses fixes. 
+Septembre 2021 : La Lyre a accosté au poste 15 du port, au fond de la Darsena di Levante. Le quai, long de 167m, est défendu par des défenses de tailles assez petites. Les bollards sont espacés de 30m. Le CMT n’avait pas de traversier à l’avant dû à l’espacement des bollards.
+      
+
+3.6. Equipement des postes d'amarrage
+Les postes 7 et 13 possèdent des bouches à eau douce, mais pas d’électricité. 
+Les branchements téléphoniques se font par câbles volants. 
+Le poste 31A- pas de possibilité de raccordement en eau douce ni de branchement électrique. Le quai est mal pavé et doté d’une aire de manoeuvre très restreinte autorisant seulement le passage d’un semi-remorque. Le poste 31 est mieux adapté pour recevoir un PR/BCR dans le cadre d’une escale de ravitaillement avec de nombreux mouvements par voie routière.
+Le poste 15 possède un branchement à l’eau douce, mais pas d’électricité, ni au gazole.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le port est placé sous l'autorité militaire de COMPAMARE BARI (équivalent des affaires maritimes), commandé par un capitaine de vaisseau. Un capitaine de frégate lui est adjoint.
+Les bureaux sont situés à la capitainerie, 1 Via de Tullia.
+: 521.68.60.
+
+4.2. Circulation du personnel
+Des policiers de la Guardia di finanza sont placés aux entrées du port; aucun contrôle d'identité n'est effectué.
+Des patrouilles régulières de police circulent dans le port et sur le môle extérieur. La présence de nombreux chiens errants constitue un risque réel pour les permissionnaires à pieds.
+Lyre sept 21 : A la porte principale du port, la sécurité est assurée par la « Guardia di finanza ». Les contrôles sont effectués de manière très légère. 
+Pour le second contrôle pour l’accès au port de commerce, la sécurité est assurée par une société privée est aucun contrôle n’est effectué. (Personnel regardant la télé, etc…)
+
+4.3. Horaire des permissionnaires
+Aucun horaire n'est imposé par la capitainerie.
+
+4.4. Tenue des permissionnaires
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendes et les frais d’avocats souvent élevés étant à la charge des intéressés.
+Pas de tenue prescrite.
+
+4.5. Patrouilles - Lieux interdits
+Pas d'obligation de constituer une patrouille, aucun lieu n'est interdit ; cependant, la vieille ville est vivement déconseillée  la nuit en raison de la délinquance importante qui y règne.
+
+4.6. Consignes locales
+Interdiction d’émettre sur les fréquences suivantes 8330.6 KHZ – 12410.6 KHZ (information donnée par l’autorité portuaire).
+
+4.7. Incendie
+Prévenir COMPAMARE BARI sur VHF 16.
+Pompiers (Vigili del Fuoco) : tél. : 115.
+
+4.8. Douane – Police
+- Douane (Dogana) : 3, corso de Tullio (dans le port) -  : 521.17.33 ou 37.64.18
+- Police : 4, via G. Murat -  : 29.11.11.
+- Commandement provincial : . 080 33 05 33
+- Police - secours : : 113.
+
+4.9. Autorisations diverses
+Faire figurer la demande d’autorisation de plonger dans le LOGREQ Les plongées se font sous la responsabilité du bâtiment. Il n’est pas nécessaire de prévenir les autorités du port avant chaque plongée.
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire.
+Consul honoraire de France : M. Stefano ROMANAZZI. Homme d’affaires jeune et dynamique mais très occupé et difficile à joindre. Il est concessionnaire Fiat-Iveco et possède le plus grand hôtel de Bari, l’hôtel Oriente.
+70126 BARI - Via Amendola 138 
+: (00 39) 080/55.31.155. Fax : (00 39) 080/55 83.534.
+Son adjoint : M.Cassano :080/52.44.011
+BARI fait partie de la circonscription du consul de France à Naples.
+: (00 39) 081.598.07.11
+Fax : (00 39) 081.598.07.30
+Les cartons d’invitation sont à adresser directement au consul honoraire.
+b) Militaire.
+Attaché naval : : 00 39 06 684 032 24
+c) Personnalités françaises diverses.
+M. DORIA, président de l’alliance franco-italienne (ACIF), professeur de français, adjoint au maire (Tél. : 080.521.00.17)
+
+5.2. Autorités locales
+- COMPAMARE BARI : C.A., commandant le quartier des affaires maritimes  (capitainerie située  
+  à l'angle de Banchina di Mezzogiorno et Banchina di Levante).
+- MAIRE de BARI : mairie - 2, via CAIROLI - Tél. : 23.50.00
+- PREFET : préfecture - via Q. Sella - Tél. : 29.31.11.
+- DIRECTEUR ADJOINT DU PORT : CV
+
+5.3. Visites
+En1999 : visite de courtoisie au commandant du port de Bari (COMPAMARE BARI).
+
+5.4. Presse et information
+M. ROMANAZZI, consul honoraire de France, est le fils du directeur du journal régional, la "Gazzetta del Mezzogiorno" qui parait dans toute l'Italie du Sud. Il ne s’occupe plus de presse.
+Gazzetta del Mezzogiorno
+SPA Editrice del Sud - EDISUD
+Viale SCIPIONE L'AFRICANO 264
+70124 BARI
+Tél. 270.324 (D.G)
+Autres journaux paraissant dans la région :- "Il Corriere della sera" Via SOLFERINO 28 - MILANO 20121 - Tél. : 63.39.02.63.53. - "La Gazzetta dello Sport", etc..
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L’euro.
+
+6.2. Postes – Courrier
+La poste principale se trouve à l'angle de la via Cairoli et de la via Nicolai. Elle est ouverte de 8h00 à 20h00 en semaine et de 8h00 à 13h00 le samedi.
+Le Consul reçoit les dépêches venant de France.
+Les dépêches annoncées sont remises au bord par l'intermédiaire du Consul honoraire.
+
+6.3. Téléphone
+Numeros utiles :
+PERMANENCE AMBASADE DE France A ROME : 06.68.60.11
+CONSULAT GENERAL DE NAPLES : 081.598.07.11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence)
+CONSULAT GENERAL DE TURIN : 011.573.23.11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence)
+CONSULAT GENERAL DE MILAN : 02.65.59.141 (répondeur HNO)
+MISSION MILITAIRE : 06.687.16.23 – 06.687.15.43 (fax)
+0335.630.84.57 (Officier de permanence)
+0335.630.84.56 (sous officier de permanence)
+MMF ROME (AROBAT) CARAMAIL.COM (E.Mail)
+TRESORERIE DE ROME : 06.68.21.01.78
+NB : INDICATIF POUR L’Italie : 00.39
+Les lignes (avec accès à l’internationale) sont installées à bord par la SIP (Societa Italiano per l'esercizio delle Telecommunicazioni). 
+Un téléphone portable est mis à la disposition du CDT.
+
+6.4. Transports locaux
+- Location de voiture :
+- HERTZ                  : 17, Piazza Aldo Moro; tél. : 524.22.50 ou 524.23.09.
+                                  Aéroport; tél. : 37.36.66.
+- AVIS                     : 5, via ZUPPETTA; tél. : 54.02.66 Aéroport; tél. : 37.33.90
+- EUROPCAR            : 58, Piazza Aldo Moro; tél. : 521.39.36 Aéroport; tél. : 35.10.92
+- MAGGIORE           : 12/22, via Carulli; tél. : 54.43.00 Aéroport; tél. : 37.46.47
+- Taxis :
+- Stations à proximité du port : Piazza Garibaldi - tél. : 521.08.68
+Via Andrea de Bari - tél. : 521.05.00
+- Autres stations : Via Cognetti - tél. : 521.08.00.
+Piazza Cesare - tél. : 22.54.93.
+Piazza Carabellere - tél. : 33.67.00.
+Aéroport - tél. : 37.33.58
+La ligne n° 20 passant devant l'aubette du port, mène dans le centre ville jusqu'à la Piazza Aldo Moro (gare) d'où partent toutes les lignes desservant l'agglomération.
+.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement par camions équipés de citernes contenant 20 tonnes (débit 20 T/h) par la société AGIP. Pas de problèmes de raccordement, mais vérifier les scellés et la vidange complète des cuves.
+Septembre 2021 : la Lyre a effectué un ravitaillement de 21T de gazole par camion de la société BASILE PETROLI. Aucune difficulté observée, les raccords ont été fournis.
+
+.
+7.2. Eau
+Fourniture d'eau potable par branchement sur le quai (poste 13 et 14, banchina Deposito); raccords fournis.
+Pression aléatoire : maximum 0,9 bars. Pas de compteur.
+Coupure d'eau de 16h00 à 1h00.
+En 1993 le quai 23 n'était pas équipé e collecteur  d'eau douce: après une commande auprès de la société BANJIO, le DUPLEIX au a reçu  de l'eau douce par camion (citerne de 30 m3). Le raccord utilisé était du type GUILLEMIN de 70 mm de diamètre.
+Septembre 2021 : le CMT Lyre a pu se raccorder à quai sans difficulté au poste 15.
+
+7.3. Electricité
+Pas d'électricité sur le quai au banchina Deposito.
+Pas d’électricité au poste 15 ainsi qu’aux autres postes de la darsena di levante.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+
+Septembre 1992 : le CDT DE PIMODAN s'est approvisionné auprès de :
+CIANCOLA SPA
+28, Corso A. TULLIO
+BARI
+Tél. :(80) 523 52 60.
+Produits de bonne qualité; prix comparables au SAO.
+Possibilité d'acheter des glaces (au litre) chez Motta et Gasperini, tous deux situés Corso Cavour. Prix élevés..
+Mars/Mai 1999 : la MEUSE a utilisé principalement les services de CIANCIOLA-MONTANARI, qui a son siège social à Bari ; produits de bonne qualité dans l’ensemble, prix raisonnablement élevés, ponctualité incertaine.
+La société CIANCIOLA a été reprise récemment par la société “ ESSEDI ” dont le nom apparaît sur les factures depuis mars.
+Deux autres shipchandlers se sont présentés à bord :
+-DIMAR SRL (Via San Francesco d’Assisi 5, 70122 BARI, Tél.: 080.521.38.12, Fax : 080.521.41.44, Mobile : 0338.418.81.99) 
+-PROVVEDITORE MARITTIME SRL (Via Dante Alighieri, 97, 70100 BARI, Tél. : 080.501.81.86, Fax : 080.556.40.16, Mobile : 0337.443.001), société dirigée par M. Pompeo SCELSI, ancien “ managing director ” (directeur général) de CIANCIOLA suite à son départ de cette dernière société. 
+M. SCELSI parle français.
+Leurs prix paraissent légèrement inférieurs à ceux de CIANCIOLA mais leur fiabilité pour de grosses commandes est encore incertaine (CIANCIOLA dispose de l’expérience que lui confère son quasi-monopole sur la place).
+Septembre 2021 : le CMT Lyre s’est approvisionné auprès de la société Med Ship Supply. Catalogue varié mais tarifs élevés, notamment pour l’eau en bouteille. 
+
+7.5. Fournitures diverses
+Les services  buanderie  rapides et de bonne qualité.
+les eaux usées sont récupérées une fois par jour à l’heure désirée. Les prix pratiqués sont changeant d’une escale à l’autre et deviennent prohibitifs, la compagnie ayant le monopole dans l’enceinte portuaire.
+M. Pepino Girone (appelé communément “ PEPINO ”) de l’agence BARION SRL - (14, corso A. de TULLIO - tél. : 080.52.35.020, tél. portable : 0336.83.14.89, domicile : 080.521.09.63 - VHF canal 10) est le véritable “ homme-orchestre ” de l’escale et vient systématiquement s’enquérir des besoins du bâtiment en compagnie de M. Cassano, adjoint du consul, dès l’accostage et une ou plusieurs fois par jour si nécessaire.
+Il est très efficace et serviable et met en relation avec divers prestataires de services, sur demande (shipchandler, buanderie, location de véhicules, excursions...)
+Septembre 2021 : le CMT Lyre a effectué des achats de petit matériel, tout n’a pas pu être fourni.
+
+REPARATIONS
+Pas d’information.
+
+9. POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Eau courante de qualité correcte.
+Présence de nombreux rats sur les quais et sur le front de mer. Mise en place de garde-rats recommandée.
+
+9.2. Règlement de santé
+Aucun contrôle sanitaire n'est imposé à l'arrivée.
+
+9.3. Service sanitaire du port : urgences, ambulances
+- Secours urgents :
+Pronto Soccorso Policlinico
+Tél. : 22.15.14.
+Hôpital général
+Tél. : 36.54.00.
+Centre traumatologique
+Tél. : 44.40.80.
+- Garde médicale (de 20h00 à 8h00 en semaine; permanente du samedi 14h00 au lundi 08h00).
+BA USL/10 : 7, via Caduti di via Fani (à côté de la gare)
+Tél. : 524.23.89.
+- Ambulances :       Ass Ital. Socc : tél. : 51.88.49.
+                            Croix rouge  tél. : 44.48.48.
+- Pharmacies assurant un service nocturne :
+- LUJACONO - 47, corso Cavour (la plus proche du port)tél. : 52.12.615.
+- CALABRESE - 23, viale Salandra                                 tél. : 22.17.17.
+- DE CRISTO - 75, viale Kennedy                                   tél. : 41.31.38.
+- DE MARCO - 4, Viale Salapia                                      tél. : 58.08.43.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital général - Piazza G. Cesare - tél. : 36.40.88.
+Centre traumatologique - 6, Lungomare Starita - tél. : 44.45.00.
+Prof. Guiseppe GRIMALDI - 93 via MANZONI - tél. 521.87.77 (examen radiologique).
+Octobre 1993 : un patient du DUPLEIX a bénéficié d'un bilan rénal à l'hôpital général (casa di cura la Madonnina). Cette prestation a été organisée par le vice-consul et a donné pleinement satisfaction.
+
+9.5. Drogue
+C'est un problème majeur en Italie. Dans la vieille ville, les toxicomanes ne se cachent pas pendant leurs injections. Des seringues jonchent le sol (surtout derrière la cathédrale St Nicolas).
+
+DISTRACTIONS
+
+10.1. Sport
+Des rencontres de football peuvent être organisées par la capitainerie du port (transport payant).
+Il existe un complexe sportif militaire, mais loin du centre.
+Piscine publique ouverte tous les jours 
+Samedi et dimanche : de 08h15 à 13h15
+Lundi à vendredi : de 13h15 à 15h15
+Mardi et vendredi : de 09h15 à 11h20
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+A Bari même, on peut voir :
+- la Pinacothèque, située dans le grand bâtiment du gouvernement régional : belle collection de tableaux (17ème-19ème siècles)
+- le Musée archéologique (Piazza Umberto). Dans les locaux d'une université : statuettes, poteries, bas reliefs d'époque grecque. Ouvert de 9h00 à 13h00.
+Des excursions peuvent être organisées par l'agence BARION,
+- Castel del Monte : château du XIIIème siècle bâti par l'empereur Frédéric I.
+- Alberobello : village de trullis, petites maisons aux toits coniques en pierre, dépaysant mais très touristique.
+- Grottes de Castellana : belles, mais très cher 
+
+10.4. Spectacles
+Théâtres :
+- Teatro Piccini
+Corso Vittorio Emmanuele
+- Teatro Margherita
+Lungomare Imperatore Augusto (sur le vieux port).
+- Teatro Petruzzelli
+Corso Cavour
+
+10.5. Hôtels Restaurants
+Restaurants : 
+Comme partout en Italie, penser à ajouter le prix du couvert aux prix indiqués 
+- Vini e Cucina : Strada Vallisa, 23, dans la vieille ville derrière le marché aux poissons. Cadre rustique, très bon marché.
+- Ristorante porta d'Oro : via Argiro, 90, dans la ville nouvelle. Bonne cuisine dans une ambiance agréable . Goûter à la zuppa di cozze con crustino.
+- Onda Blu : Piazza Gramxi, 13, fruits de mer. Tagliatelles aux fruits de mer; service agréable.
+- Bella Bari : typique des Pouilles; via Roberto da Bari.
+- Restaurant - pizzeria  :
+- Lo Sprofondo - Corso V. Emanuele,111 - tél. 521.36.97
+- La Panca (cadre rustique)
+- Pizzeria Massari - 8 - 12 - BARI
+- Excellentes glaces chez "GELATI GASPERINI" - Corso Cavour, 55 - lieu de rencontre de la jeunesse assez animé.
+Hôtels : 
+- Palace, via Lombardi 13; tél. : 561.65.51.
+- Executive Business, Corso Veii 201; tél. : 521.68.10.
+- 7 Mari, via Verdi 60; tél. : 44.15.00.
+- Adria, via L. Zuppetta 10; tél. : 54.06.99.
+
+10.6. Cérémonies et fêtes locales
+Fiera del Levante au mois de septembre : mini exposition universelle
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - horaires.
+Dans la vieille ville :
+- Eglise San Marco di Veneziani.
+Messes le samedi à 18h00, le dimanche à 9h30.
+- Basilique Saint Nicolas et cathédrale.
+Messes le dimanche matin et une messe le dimanche soir a 18h00
+Dans le centre :
+Eglise San Ferdinando (via Sparano)
+Messes tous les jours à 8h30 et 9h00.
+Messe supplémentaire le dimanche à 11h00.
+b) Cimetière français.
+Pas d’information.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information

@@ -1,0 +1,539 @@
+### SOURCE: Iskenderun.doc
+
+Guide particulier du port d’Iskenderun
+(Turquie)
+
+Edition : 1999
+                                                    
+Dernière correction :                                       
+Juin 2013
+
+Derniers bâtiments ayant fait escale dans ce port :
+BOUGAINVILLE:                                                  Octobre 2002
+MONTCALM. :                                                  Septembre 2006
+JEAN BART :					Mars 2010
+LV LAVALLEE					 Juin 2013
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Le territoire de la Turquie s’étend sur deux continents : l’Europe et l’Asie.
+Sur 780 000 km2 de superficie, 3% constituent la Turquie d’Europe et le reste (la péninsule Anatolienne) forme la Turquie d’Asie. Celle-ci est bordée au nord par la mer Noire, à l’ouest et au sud par la Méditerranée ou la mer Egée, au sud-est par les frontières qui la séparent de la Syrie et de l’Irak, et à l’est par les frontières avec l’Iran, la Géorgie et l’Arménie.
+Les Turcs, au lendemain de l’effondrement d’un empire Ottoman miné par les questions nationales, parviennent, grâce à Mustapha Kemal et à l’armature militaire d’une société à tradition étatique, à éviter l’asservissement et à créer la Turquie moderne en proclamant la République le 29 octobre 1923. 
+La Turquie est une république multipartiste. D’après la Constitution de 1982, la Grande Assemblée nationale de la Turquie se compose de 450 députés élus au suffrage universel pour 5 ans. Le chef de l’Etat est le président de la République, élu pour 7 ans par la Grande Assemblée nationale. Le pouvoir exécutif est confié au Premier Ministre, chef du gouvernement. La Turquie est divisée en 73 provinces (Vilayet) à la tête desquelles est nommé un gouverneur (Vali), représentant du gouvernement.
+Membre de l’OTAN (1952), de l’OCDE et du conseil de l’Europe, la Turquie est le seul Etat du Proche-orient à être lié à l’Occident par un pacte militaire. La Turquie se veut européenne et souhaite devenir membre de l’Union européenne.
+L’économie de la Turquie est fortement dominée par l’agriculture qui emploie 43% de la population active. La superficie des terres cultivées représente 37% du territoire (blé, orge, tabac, betterave, coton...). L’industrie emploie 23% de la population active. Le problème le plus grave est le chômage en zone rurale.
+En 2003, la population atteignait un total de 69 millions d’habitants, dont 14 millions de Kurdes et 600.000 arabophones. Les Turcs sont musulmans à 98,3 % mais ne sont pas arabes.
+Fondée par Alexandre le Grand sous le nom d’Alexandria ad issum en 333 av JC,  la ville d’Iskenderun fait partie de la province du Hatay dont le chef lieu est ANTAKYA (Antioche). Cette province était rattachée à l’état d’Alep (Syrie) dans le protectorat français et s’appelait alors Sandjak (préfecture) d’Alexandrette (Iskenderun). La France l’a cédée à la Turquie en 1939 et la Syrie n’a cessé depuis son indépendance de revendiquer ce territoire. Depuis, elle est devenue le pôle commercial d’une région productrice de céréales , de tabac et de fruits.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Cartes:
+7080 De Anamur Burnu à Banias (atterrissage)
+7307 De Yakacik à Iskenderun (carte détail GB 3344 ISKENDERUN KOFEZI LIMANLARI
+Compte tenu de l’échelle de la carte de détail, une navigation sur SENIN en carte ENC est profitable. Pour un paramétrage en mode WGS 84, le tracé du quai sur carte ENC doit être décalé dans le 120 pour 35m par rapport au tracé du quai sur carte ARCS.
+Instructions nautiques:  D.6. ch. 9.5.2
+Livre des feux:  DE p137 et 138
+
+2.2. Caractéristiques particulières
+L’approche du port est décrite dans les I.N. volume D.6 chapitre 9.5.2.
+L’atterrissage s’effectue bien avant le port, à l’extérieur de la baie; il est assez facile, la côte étant bien découpée et bien visible au radar. Les amers optiques sont, eux, peu nombreux et difficilement identifiables. Le feu Yassi Tepe, au SE d’Iskenderun à environ 8M constitue de nuit le seul amer optique utilisable. Les autres amers optiques, bien que très nombreux et parfaitement visibles ( minarets, dômes blancs, cheminée, hangar, mémorial), ne figurent pas sur la carte 7307. 
+A l’approche du port, les jetées au nord d’Iskenderun pour 4 nautiques se détachent bien au radar. La jetée du large du port est également un bon amer radar.
+Lors de l’escale du CDT BLAISON, les amers optiques ont été difficiles à identifier, tant à cause d’une légère brume, qu’en raison de leur imbrication dans la ville. Le feu situé au pied du silo dans la partie nord du port est peu visible, néanmoins le silo est, lui, bien visible.
+L’entrée dans le port (cf copie d’écran senin) s’effectue en relèvement constant sur le silo (149° sur le feu du silo) ou le feu situé au pied de ce dernier. Puis en relèvement constant entre le 197 et le 199° sur le feu de la digue de séparation des deux darses du fond du port.
+De nuit, de nombreux feux sont visibles : d’ouest en est, on peu utiliser le feu de la jetée du large du port de pêche (feu vert à un éclat toutes les 8 secondes), le feu vert de la jetée du large (même période), le feux rouge de la jetée Est à l’intérieur du port ainsi que le feu de la grande jetée du port d’Isdemir au nord d’Iskenderun pour 7 nautiques.
+Pour l’arrivée dans le port d’Iskenderun, il est préférable de suivre une route au 080°, passant au nord de la zone de mouillage située à l’Ouest de l’entrée du port, et d’utiliser les amers suivants : le feu du silo aisément repérable, le feu de la grande jetée et les pontons situés au Nord de la zone de mouillage des coffres.
+
+2.3. Mouillages extérieurs
+La zone est peu occupée (vide en 2006). Une série de coffres encombre la zone au nord est du port au niveau des oléoducs. En 2006, un bâtiment y était amarré.
+Juin 2013-LV Lavallée : la zone de mouillage était fortement occupée lors de l’arrivée. Une dizaine de bâtiments attendaient de pouvoir prendre place dans le port. En revanche lors du départ il n’y avait plus que trois bâtiments. Les autorités locales ont confirmé qu’il y avait fréquemment un nombre important de navires au mouillage en raison de l’augmentation du trafic maritime. 
+
+2.4. Heure en service
+Le changement d'heure en Turquie a lieu en même temps qu'en France (fuseaux B et C).
+L’heure d’été (UT + 3) est en usage entre le dernier dimanche de mars et la nuit du samedi au dimanche avant le dernier dimanche d’octobre.
+
+2.5. Veille radio
+Prendre contact avec « Iskenderun port Control » sur VHF 16 à l’entrée du Golfe d’Iskenderun (.36 nqs du port), limite territoriale du port d’Iskenderun (carte 7080). A l’approche du port, 
+A l’ approche du port, prendre contact sur chenal 13 avec « Iskenderun pilot ». En 2006, le niveau d’anglais, bien que faible, n’a pas poser de difficulté de compréhension.
+En 2006, Le MONTCALM a été accompagné, dès le point de prise du pilote, par un zodiac des gardes cotes. Le contact s’est fait sur VHF 16 puis VHF 8
+ENTREE AU PORT
+
+En 2006, l’aspect le plus frappant de ce port est son trafic extrêmement maigre. Les capacités humaines et matérielles souffrent d’un sous emploi manifeste. Ce trafic est faible car les navires biaisent les inconvénients du port étatique d’Iskenderun pour traiter avec des « ports » privés sur l’ensemble des appontements qui bordent la côte au nord d’Iskenderun.
+Ce constat dicte à la fois l’empressement des différentes autorités à produire le meilleur accueil possible, et les quelques difficultés rencontrées, imputables au manque d’entraînement des différentes équipes. Le niveau d’anglais est parfois un obstacle avec les différents interlocuteurs. Mais en 2006, les cadres semblent avoir fait les progrès suffisants pour que la langue ne soit plus une barrière insurmontable.
+
+Juin 2013-LV Lavallée : une nouvelle digue a été construite dans le nord du port qui ne figure pas sur les cartes SENIN. Le feu de jetée qui est signalé sur la carte en haut du silo n’existe plus, en revanche le silo est toujours bien visible.
+
+Capture d’écran radar du port en juin 2013 le LVL accosté au poste 6.
+
+La morphologie des quais au centre a évolué. Un nouveau quai s’étend sur toute la longueur à la place de l’épi figurant sur les cartes. Les autorités portuaires et militaires Turques annonces que le port est dragué à 16 m.
+
+
+Vue satellite avant modifications
+
+
+Extension du nouveau quai jusqu'à la jetée nord- juin 2013
+(Photo n°1)
+
+3.1. Salut et honneurs
+Le port dispose d’une batterie pouvant rendre le salut, située en 36°35’,6N - 36°09’,5E.
+
+3.2. Pilotage
+Voir aussi le site internet du port : www.iskenderunliman@tcdd.gov.tr
+Le numéro de téléphone de la station de pilotage est 00 326 614 0040
+Fréquence : La station de pilotage veille VHF 13 24/24. Le premier contact est à prendre sur VHF 13 à seulement 5 nautiques du port. Le pilote monte à environ 1 nautique du port, il parle correctement l'anglais, intervient peu durant la manœuvre mais donne toutes les indications nécessaires.. La pilotine est une vedette de 8 mètres orange marquée de chaque bord par l’inscription noire «pilote».
+Deux pilotes (info 2006) assurent le trafic portuaire. En 2006, à l’accostage comme à l’appareillage, le pilote était fébrile, probablement du fait du manque d’entraînement lié à la faiblesse du trafic. Très prudent, voire timoré, il dirige les moyens en rênes courtes et sans confiance dans la sûreté technique des remorqueurs. Il parlait un anglais très médiocre.
+ Il n’a pas été fait appel aux pilote et remorqueurs pour l’accostage. Lors de l’appareillage, La discussion avec le même pilote a permis d’arrêter, avec difficulté certes, une idée de manœuvre. Cette idée a été suivie par le pilote qui a répondu toujours favorablement et avec empressement aux différentes demandes du bord. L’éloignement du quai, avec deux fléchards, s’est fait brutalement, avec une pointe négative et de l’erre en arrière qui a dû être contrée rapidement par un bord en avant.
+Compte tenu de la qualité du pilotage en 2006, les manœuvres dans ce port me semblent devoir être déconseillées pour des bâtiments d’une longueur supérieure à 140 m et non pourvus de propulseur d’étrave.
+
+Escale du JEAN BART du 12 au 15 mars 2010 -  Le pilote a été pris au niveau de la zone de mouillage soit 2Nq dans l’ouest de la jetée du port. Lors de la manœuvre d’accostage le pilote était très peu loquace et n’est quasi pas intervenu. Le JEAN BART a manœuvré seul se faisant coller au quai en final par les remorqueurs.
+Lors de l’appareillage, le pilote était plus dynamique, il parlait de manière énergique à tel point qu’il pouvait laisser planer un doute sur sa maîtrise des remorqueurs.
+Le pilote a proposé une idée de manœuvre qui a été suivie.
+ L’éloignement du quai, avec un fléchard à l’avant et un remorqueur sur bosse longue à l’arrière, s’est fait à l’instar du MLC en 2006 de manière brutale (faisant fumer la remorque AR) avec une pointe négative et de l’erre en arrière qu’il a fallu contrer rapidement en mettant à l’avant.
+
+3.3. Remorquage
+Les remorqueurs ne fournissent pas de remorque
+Les patrons sont très disciplinés et agissent avec prudence. Mais l’embrayage des remorqueurs (principalement celui du SÖNDÜREN 12) est très puissant si bien que leur manœuvre est toujours brusque. Le pilote maîtrise pourtant bien ses patrons et peut agir par à-coups si bien qu’il est possible de manœuvrer avec sûreté. 
+Le port dispose en complément d’une batellerie légère assez fournie, notamment la pilotine d’une puissance de 250 CV. En 2006, celle-ci a été préférée, comme pousseur, au remorqueur trop brutal, pour effectuer une partie de l’évitage.
+
+Mars 2010 : les remorqueurs sont les mêmes qu’en 2006. Deux remorqueurs étaient en service (SÖNDÜREN 8 et 9), le dernier (SÖNDÜREN 12) étant resté à quai.
+Lors de l’accostage, les remorqueurs étaient en attente : un dans les passes et l’autre à proximité du quai. Les remorqueurs sont restés en stand-by sur Bd pendant presque toute la manœuvre et ne sont intervenus que pour coller le bâtiment à quai en final. Les remorques n’ont pas été passées.
+Lors de l’appareillage, les remorqueurs ne disposaient pas de remorques, celles du bord ont donc été utilisées. Ils ont été pris  en fléchard à l’avant  et sur bosse longue à l’arrière et comme pour les précédentes escales, ils manœuvrent de manière brutale 
+Juin 2013-LV Lavallée : les remorqueurs ont été pris avant les passes. Ils se sont laissé trainer au début de la manœuvre faisant chuter la vitesse du navire et gênant la manœuvre du LVL. Après intervention du pilote, ils ont exécuté la cinématique prévue.
+Lors de l’appareillage, ils ont aidé à décoller le navire du quai sans que ce soit demandé. Ils ont ensuite assisté à la manœuvre de retournement sans être pris. Le niveau global du remorquage semble s’être amélioré depuis les dernières escales, ceci en raison de la hausse d’activité du port mais aussi du remplacement des anciens moyens portuaires par de plus modernes.
+
+3.4. Conditions d'accostage
+Les quais 3 et 4 sont généralement réservés aux bâtiments de guerre de passage. Le quai 3 permet aux autorités locales de mieux assurer un périmètre de sécurité.
+En 2006, les services de lamanages sont efficaces et fiables.
+En 2006, la cohérence des sondes lors de l’approche a pu être vérifiée, la profondeur dans les passes est de 14,5 m au lieu des 13 m annoncés par les cartes. La profondeur au quai n°3 est de 11,5m au lieu de 10m. Les autres sondes sont apparues cohérentes.
+Lors de la manœuvre d’appareillage du Montcalm en 2006, l’évitage a vu le cul lancé vers la base navale. Les remous provoqués et les remontées de fond confirment les sondes faibles de 7 m.
+Mars 2010, le JEAN BART s’est accosté Tb à quai au quai n°1. 
+Juin 2013-LV Lavallée : bâtiment accosté bâbord au poste n°6. Le plan du port a changé depuis les dernières escales et les numéros de postes ne sont plus les mêmes.
+
+3.5. Amarrage.
+
+3.6. Equipement des postes d'amarrage
+Le port d’Iskenderun ne dispose pas de défenses type Yokohama, mais sur demande dans la lettre d’escale, celles ci peuvent être facilement expédiées à partir d’un autre port.
+Les observations suivantes ont pu être notées en septembre 2006 (voir fichier photos en annexe):
+Tous les quais sont en bon état et propres. Ils sont généralement bien défendus mais les défenses sont néanmoins détériorées par endroits. Ils sont constitués d’un tablier de deux mètres d’épaisseur de béton posé sur des pilotis disposés à près d’un mètre en retrait. La paroi naturelle est quelques mètres en retrait des pilotis en surface et les rejoint à 8.50 mètres de profondeur environ. Le fond présente ensuite une légère pente rocheuse, terminée par un fond vaseux qui ne contient pas de débris apparents. 
+- Quai n°3 et 4 (quai d’amarrage) :
+Il est bien défendu par des pneus de camion disposés en alternance avec des défenses cylindriques de 3 m de long et d’un diamètre de 40cm (cylindres suspendus horizontalement). Les bittes sont espacées de 23 m. Présence de 3 sorties d’eau au quai n°4, entre les bittes 7 et 8 et entre les bittes 12 et 13. Six grues électriques (CMU 5 tonnes) sont disposées sur des rails à 1,5m du bord du quai. 
+On peut noter également la présence d’anneaux d’amarrage inégalement répartis et d’une résistance inconnue.
+- Quai n°2
+Quai protégé à l’identique des quai n°3 et 4. Les bittes sont espacées de 23m. 2 sorties d’eau sont présentes au niveau des bittes 11 et 13. 3 grues des 3 tonnes de CMU sur rails.
+- Quai n°1 :
+Quai d’accostage des remorqueurs du port. Quai également bien protégé et équipé de bittes tous les 23 m. Pas de sortie d’eau.
+- Quai n° 5 et 6 :
+Ces quais sont bien défendus mais apparaissent en moins bon état. Le fond y est plus faible dans l’est. 
+ - Quai n°7,8,9 et 10 :
+Ils forment deux grands quais ro ro (la hauteur du « beaching » est de 1,5m). Les bittes sont espacés d’environ 30m (plus resserrées coté mer). Un grand tapis roulant sépare les quais 7 et 8 des quais 9 et 10. 1 prise d’eau par quai. Quais bien défendus.  Un grand parking est situé en tête de quai. Ce quai est prévu pour le déchargement des céréales (présence de silos en tête de quai). L’épi des postes 7 à 10 est associé aux silos par une rampe de chargement. En 2006, durant trois jours d’escale, cette rampe n’a pas été vue en fonction et les silos semblent vides.
+Par ailleurs, les velléités d’extension du port par un terminal pour conteneurs au nord est semblent avoir périclité à la fin des années 80.
+Juin 2013-LV Lavallée : Le poste n°6 et l’ensemble du quai était défendu par des pneus de petite dimension et donc inutiles. Le nouveau quai est lui équipé de défenses plates type ferry.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Pas de restriction pour la mise à l’eau d’embarcations autour du bâtiment.
+
+4.2. Circulation du personnel
+Un filtrage permanent est mis en place sur le quai, par la marine turque, pour assurer la protection du bâtiment. (2002)
+Juin 2013-LV Lavallée : la circulation du personnel dans le port est interdite. Un système de navettes a du être organisé pour permettre à l’équipage de se rendre en ville. L’accès en taxi n’est pas toléré, par contre les voitures de location peuvent entrer sans problème.
+
+4.3. Horaire des permissionnaires
+Sans restriction.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Iskenderun est une ville sûre, il est toutefois conseillé de ne pas s’aventurer dans les régions de « Yildirim Tepe » et « d’Esentepe ». Ces quartiers n’ont rien à offrir et sont éloignés du centre ville.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Voir le paragraphe 6.5 annuaire téléphonique.
+
+4.8. Douane – Police
+En 2006, l’EMT B était en vigueur. L'officier de liaison turc a été particulièrement attentif aux besoins du bâtiment touchant à la protection défense. Un protocole concernant les mesures force protection a été signé entre le bâtiment et les autorités turques lors du briefing prodef de début d'escale. Ce protocole engage les autorités turques à prendre différentes mesures afférentes à la prodef durant l'escale ( bon éclairage du quai, patrouilles nautiques permanentes, contrôles des personnes et de marchandises entrant dans le port, établissements d'un périmètre de sécurité nautique et terrestre autour du bâtiment...). Le trafic (maritime, routier, piéton) est quasi nul dans le port. Différents éléments doivent être néanmoins soulignés:
+- le périmètre de sécurité sur le quai est délimité par un ruban plastique (pas de ceinture de conteneurs), ce qui n'assure pas de protection étanche contre une attaque par véhicule suicide.
+- la prise en charge du bâtiment par la patrouille nautique a débuté des l'arrivée au point de prise de pilote. A l’issue de l’accostage, ces patrouilles se sont avérées plus irrégulières.
+- l'installation d'un périmètre nautique de 50 m (ligne de bouées) autour du bâtiment a été autorisé par les autorités turques.
+- la présence d'un factionnaire du bord à l'entrée du port a été requise par les autorités turques (filtrage du personnel bord et liaison entre le bâtiment et les autorités portuaires).
+- la surveillance du quai par des factionnaires en armes turques est visible et dissuasive. Cependant celle-ci présente parfois quelques lacunes (notamment la nuit).
+L’ensemble du dispositif laisse une impression favorable car la faiblesse des trafics terrestres et nautiques et l’espace dégagé autour du bâtiment laissent un préavis sur les éventuelles menaces
+
+En mars 2010, le zodiac des garde-côtes n’est venu à la rencontre du JEAN BART qu’à l’intérieur du port. Il est cependant resté en patrouille autour du bâtiment pendant toute la durée de l’escale. L’armement était constitué de deux personnes.
+Il y a eu également un briefing avec les autorités turques en début d’escale, avec la signature d’un protocole concernant les mesures de sécurité. Le trafic maritime et terrestre est relativement faible et ne nécessite pas de protection supplémentaire par rapport au dispositif prévu :
+Un périmètre de sécurité sur le quai a été mis en place avec des barrières de police. L’entrée s’y faisant par un seul endroit contrôlé par la police turque.
+Une permanence sur l’eau (zodiac garde-côtes) et à l’entrée du dispositif de filtrage avait été convenue avec les autorités avant l’escale.
+Le personnel à l’entrée du port contrôlait les cartes d’identités militaires et fouillait les coffres de voiture.
+Juin 2013-LV Lavallée : les dispositions en matières de sécurité prises par les autorités ont été globalement les mêmes que durant les précédentes escales. Les déplacements officiels étaient sous escorte policière. En raison du climat politique tendu en Turquie, les autorités ont souhaité prendre toutes les dispositions nécessaires afin qu’aucun incident vienne troubler notre séjour.
+
+4.9. Autorisations diverses
+Plongée
+La plongée est autorisée tous les jours par les autorités du port sous surveillance d’un ou plusieurs plongeurs turcs. (réglementation turque) Ces derniers sont très disponibles. Ils sont entraînés et appliquent les méthodes type US NAVY. (tables de décompression, procédures).
+En 2006, les modalités des plongées ont été réglées au début de l’escale avec l’officier de liaison. Durant l’escale, deux plongées de jour et une plongée de nuit ont été effectuées.
+Deux plongeurs turcs bien équipés et bien entraînés en accompagnement à chaque fois. Ils se sont montrés très ponctuels et très a l’aise dans l’eau. Un plongeur démineur turc restait en surface pour la surveillance. Pas de curiosité ou recherche de renseignement de leur part. De très bons rapports professionnels et civils se sont noués entre les plongeurs du bord et les plongeurs locaux (sortie commune, échanges de cadeaux). La visibilité est d’environ cinq mètres. L’eau est relativement saine, la température était de 30° en septembre.
+Les plongées ont été réalisées avec les plongeurs militaires Turcs. Ils viennent de Mersin et disposent d’une embarcation dédiée.	
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Consul honoraire d’ISKENDERUN: Monsieur Raymond MAKZUME (également agent maritime). Homme d’affaire, levantin, sa connaissance et son influence dans la ville et la région en font un contact très privilégié. Il est propriétaire depuis 1985 de la société « LAM – Lyonel A. Makzume Shipping agencies » créée par son père et qui est présente dans toute la Turquie et le Caucase (Géorgie).
+b) Militaire
+En 2010, la mission militaire à Ankara est représentée par le LCL de La Ruelle, attaché de défense. 
+c) Personnalités françaises diverses
+Pas d’information
+
+5.2. Autorités locales
+En 2013 :
+- monsieur Ali İhsan SU, Sous-préfet d’İskenderun ;
+- monsieur Yusuf Lütfi CİVELEK, Maire d’İskenderun ;
+- le Contre-amiral Haken ATINÇ, Commandant de la garnison d’İskenderun ;
+- le Contre-amiral Nejat Atilla DEMİRHAN, Commandant de la base navale d’İskenderun ;
+- le Colonel Fırat BAĞLARLIOĞLU, Chef d’état-major auprès de la Base navale d’İskenderun.
+
+5.3. Visites
+En 2006, une seule visite officielle, au commandant de la base navale, colonel Resat Küçükerol le dernier jour, suivie d’une visite en retour du colonel. Pas d'autres visites en raison du très court délai entre la confirmation officielle de l'escale et l'accostage (moins de 24h). Les autorités turques sont très sensibles au protocole et ont besoin d'un préavis important avant toute manifestation officielle (environ 15 jours selon l'ADA). Une visite au directeur du port eut été clairement souhaitable. Pas de déjeuner officiel mais un déjeuner informel avec monsieur et madame Makzumé et l’attaché de défense adjoint. 
+En 2010, déplacement de SEM L’Ambassadeur de France, Monsieur Bernard Emié, à Iskenderun. Visites officielles en sa présence au commandant de la garnison, au sous-préfet ainsi qu’au maire. Déjeuner officiel à bord puis dépôt d’une gerbe au Cimetière militaire français de la ville en présence d’une délégation d’une dizaine de marins de l’équipage. Le soir, coquetel à bord en présence de 150 invités environ. 
+Juin 2013-LV Lavallée : Une visite a été rendue au Tugamiral Nejat Atilla DEMIRHAN commandant la base naval d’Iskenderun. Dans la même matinée, deux autres visites ont été rendues au sous-préfet Ali İhsan SU et au maire de la ville Yusuf Lütfi CİVELEK. En retour, ces personnalités ont été invitées à déjeuner à bord avec en plus : le Colonel Fırat BAĞLARLIOĞLU, Chef d’état-major auprès de la Base navale d’İskenderun et monsieur Raymond MAKZUME, Consul honoraire près l’Ambassade de France.
+Le commandant et un groupe d’officiers ont été invités le soir à diner au club des officiers de la base navale d’Iskenderun par le Tugamiral Nejat Atilla DEMIRHAN dans un cadre informel.
+Un petit déjeuner à également était partagé avec le maire, le sous-préfet et le commandant de la base navale.
+
+5.4. Presse et information
+On trouve dans de rares endroits les presses française et étrangère à Iskenderun.
+En 2006, la visite du Montcalm a été signalée à la télévision et des articles de journaux sont parus.
+En 2010, présence de la presse locale lors de la cérémonie au Cimetière militaire français. 
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est la Livre Turque (on n’utilise plus l’appellation de « Nouvelle Livre Turque – NLT ») mais des paiements plus avantageux en euros ou en dollars sont acceptés.
+Au 1er février 2010, 1 Livre Turque = 0.478 Euros  
+De nombreux distributeurs automatiques de billet sont disponibles dans les banques. Ils acceptent les cartes françaises.
+En 2006, les devises ont été apportées à bord à l'accostage par l'agent maritime (société Lionel A. Makzume). Le reliquat de l'avance consulaire a été reversé au même agent avant l'appareillage. L'état des monnaies reçues n'était pas conforme à celui demandé (coupures de 100 NLT uniquement). Afin de permettre aux permissionnaires de disposer de plus petites coupures lors de futures escales, il conviendra d'insister sur le respect sur ce point auprès de l'agent maritime.
+En 2010, les devises ont été apportées à bord à l’accostage par l’agent maritime (société Lionel A. Makzume). Le reliquat de l’avance consulaire a été reversé au même agent avant l’appareillage. 
+
+6.2. Postes – Courrier
+Il n’y a pas d’autres boîtes aux lettres que celles de la Poste au centre ville. Celle-ci est ouverte jusqu'à 17h30 local. La vente de timbres se fait uniquement à la poste
+Une dépêche postale a été récupérée par le shipchandler et remis au bord à l’arrivée.
+
+6.3. Téléphone
+En 2006, pas de lignes fixes disponibles, le Montcalm a reçu 6 téléphones avec chargeurs et cartes prépayées.
+Portables : la couverture du réseau est permanente et de très bonne qualité. Aucune zone d’ombre entre Iskenderun et Antioche.
+
+6.4. Transports locaux
+L’agence HEMDEM propose la location de voiture ; il est fortement conseillé de les louer avec chauffeur, le prix pour une Toyota 5 places à la journée assurance comprise et chauffeur est de l’ordre de 65 euros. Les chauffeurs ne parlent en général pas le français ni l’anglais.
+En 2006, pour la location d’une petite berline compter environ 80 YTL TTC par jour. L’essence est très chère (2.9 YTL/litre en 2006).
+Le trajet en bus est moins sûr et aussi coûteux voire plus cher.
+Les taxis sont équipés de compteur. Possibilité de négocier le prix de la course.
+
+6.5. Annuaire :
+Agents maritime : 
+En 2013, l’agent maritime était Cem ISMEN : +90 533 293 1049 - +90 216 591 0183       
+Société: Lyonel A. Makzume shipping Agencies Co. Inc (présents à Mersin et Iskenderun au moins)
+Le directeur: Ronald L. Makzume
+tel: +90 326 6138190 
+ligne directe: 231 49 61
+fax: +90 (324) 232 01 44
+GSM: +90 (533) 239 44 14
+email: ronaldmak@tnn.net
+
+Adjoint de l’agent maritime
+Bülent Parmaksiz
+tel et fax idem
+GSM +533 593 21 81
+email: bulentparmaksiz@lam.com.tr
+Plongée :
+Chef de détachement plongée couvrant les zones d’iskenderun et mersin : Mr OZER oktay (Coast guard) : (+90) 032423711919 (ligne fixe), (+90) 05438064616 (portable)
+Vivres : 
+Société HASIMOGLU : 231 74 00 - 237 37 09, fax : 232 04 09 - 237 37 09, email : hasimoglu@superonline.com
+Société ELA SHIP SUPPLY CO. LTD.
+Tel: 00 90 326 614 15 51-614 33 08, email: elaship@superonline.com
+Numéros divers :
+Préfecture du HATAY : 0-326- 214 6213
+Commandement maritime Méditerranée : 0-326- 614 2373
+Mairie : 0-326- 613 4990
+Direction de la sûreté : 0-326- 614 2123
+Commandement de la Gendarmerie : 0-326- 614 3974 (156)
+Direction du port (ligne fixe) : 0-326- 614 0047
+Direction du port (portable) : 0-532- 305 1718
+Pompiers : 0-326- 614 1000 (1010)
+Hôpital public : 0-326- 615 3750
+Hôpital privé : 0-326- 618 6666
+Ambulance (urgence) : 112
+Croissant rouge : 0-326- 613 6327
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Le gazole est d’excellente qualité. 75 tonnes ont été ravitaillées par barge en 1h30.
+Le raccord disponible sur la barge est compatible avec les installations du bord. Le ravitaillement peut se faire par camion si la quantité demandée est faible. Coordonnées du ravitailleur :
+PETROL OFISI
+ : (90) 212 251 5878
+L’embarquement de gazole est effectué à partir de camions (pour 90 tonnes : 05 en deux rotations). Le débit moyen lors du pompage est d’environ 24 m3 /heure. Les raccords utilisés sont de type OTAN. 
+Coordonnées du ravitailleur :
+ENERGY PETROLEUM
+ : (90) 216 49 25 243
+Fax : (90) 216 49 25 249Il convient d’insister dans la lettre d’escale pour effectuer le ravitaillement par barge. Les détails se traitent avec les représentants du shipchandler qui sont présents sur le quai quasiment toute la journée.
+
+2010
+Gazole de bonne qualité, conforme aux normes OTAN. Ravitaillement de 320 tonnes effectué par 15 camions (de 25 à 30 m3 par citerne) en 8 heures. L’entreprise a fourni un raccord triple (les joints sont à la charge du bateau) pour vider 3 camions en même temps. Mais la pompe de certains camions ne marchant pas, il a fallu les mettre en série. Débit maximum de 60 m3/h mais débit moyen d’environ 30 m3/h.
+Coordonnées du ravitailleur ;
+A B PETROL
+info@abpetrol.com.tr
+M. CEM OZORAL
+(90) 532 244 8191 « 
+Juin 2013 –LV Lavallée : Ravitaillement effectué par 4 camions en ligne qui disposaient de leurs propres raccords. La qualité était très bonne et conforme aux normes de l’Union Européenne. Un officier des douanes était présent pour vérifier que les quantités livrées étaient conformes à celles demandées. 
+
+7.2. Eau
+Bouches disponible sur le quai. La demande se fait par lettre d’escale. Le fournisseur est le shipchandler.
+En 2006, l’eau est potable.
+La pression sur le quai est insuffisante.
+
+2010
+En l’absence de bulletin d’analyse, l’eau est considérée comme non potable. L’eau est claire et sans odeur.
+Le raccordement s’effectue à partie d’un tube (diamètre 75mm) en sortir d’un compteur d’eau mobile disposé par un service portuaire.
+Le point d’alimentation est éloigné d’environ 100 mètres du quai. Une longueur de 50 mètres de manches dia 75 rapproche le compteur.
+Prévoir des colliers de serrage 60-90, une première manche à eau de raccordement dia 90 équipée d’un seul raccord et une longueur 60 mètres de manches.
+La pression d’alimentation est correcte entre 2,8 et 3 Bars. 
+Juin 2013-LV Lavallée : Raccordement via le quai. L’eau était ni potable ni traitée et aucune analyse n’avait été réalisée au préalable.
+
+7.3. Electricité
+Le seul courant disponible est le suivant : 380V/50Hz/600 triphasé.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+En septembre 2006, le ravitaillement en vivres s’est fait auprès de la société HASIMOGLU. Le représentant parle anglais. Les produits commandés ont été livrés en camion bi frigo/congelés. Ils sont de bonne qualité, les horaires de livraison ont été respectés et les prix pratiqués sont trés raisonnables.
+En mars 2010, la FAA Jean Bart a été ravitaillée par la société  ‘ELA SHIP SUPPLY CO.LTD’. Les vivres sont de bonnes qualités et les horaires de livraison ont été respectés.
+
+7.5. Fournitures diverses
+Le shipchandler centralise toutes les demandes. L’approvisionnement est rapide lorsque le matériel demandé est disponible sur le marché local.
+Par contre, le Ship ne semble pas connaître la procédure de mise à disposition de téléphones portables pour la durée de l’escale. Ceux-ci étaient uniquement proposés à la vente et ont finalement fait l’objet d’une location simple mais au prix de longues négociations et abhorrant des tarifs élevés. 
+
+7.4. Soutien 
+Les moyens de soutien portuaires : barges pour peinture , chaland à eaux usées ou eaux mazouteuses, défenses Yokohama ne sont pas directement accessibles. En cas de nécessité, ils sont loués à d'autres ports.
+
+2010
+La vidange des caisses à eaux usées s’est faite quotidiennement par camion de 25 m3 environ.
+Les horaires ont été fixés à l’arrivée. 
+REPARATIONS
+
+Pour les réparations,  un préavis important semble nécessaire. En 2006, une demande de rembobinage de moteur électrique n'a pu aboutir. Cette capacité de réparation n'était pas disponible sur Iskenderun et un délai de cinq jours était demandé. 
+Un chantier naval récent de construction et réparation dispose d’infrastructures neuves pour mettre au sec des unités d’environ 50 mètres. En 2006, un caboteur de 92 m de long y était en construction.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pour la ville d’Iskenderun : démographie médicale très faible. Les médecins ne sont pas signalés en ville par des plaques professionnelles. Il faut connaître leur adresse. Il en existe un proche de la mairie sur le même côté de la rue une centaine de mètres au-dessus quand on sort. La seule pharmacie observée comporte surtout des produits para-pharmaceutiques.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Pas d’information.
+
+9.4. Hôpitaux et formalités d'admission
+Voir annuaire au paragraphe 6.5.
+Il existe deux centres hospitaliers, un privé et un public, qui aux dires des différentes personnes rencontrées sont de très faible niveau technique: il vaut mieux se faire soigner à Ankara en prenant l’avion.
+En septembre 2006 :
+- la faible densité médicale est toujours patente. Le problème majeur, surtout en ce qui concerne les trois hôpitaux (deux civils - privé et public, un militaire), est la difficulté de communication (pas de personnel francophone et peu d’anglophones). Les moyens techniques de ces structures sont très faibles. Un service d'ambulance est à priori disponible en ville, assurant les urgences.
+- Aucun contact n'a pu être pris avec le corps médical des différentes structures de soins de la ville.
+En mars 2010 :
+Possibilité de réalisation de scanner (radios et bilans sanguins également) à l’hôpital privé (Gelisim Hastanesi) ; passage par un petit service d’accueil des urgences avec examen succinct. Compte-rendu en turc, mais les médecins ont des notions d’anglais ; récupération d’un CD-Rom des images. Niveau d’hygiène correct, capacités techniques à priori en progression. 
+
+9.5. Drogue
+Posséder, consommer, revendre des drogues sont des délits.
+
+DISTRACTIONS
+
+10.1. Sport
+Durant les escales, des matchs de football ont été disputé avec une équipe de la base navale.
+Les installations sportives situées à l'entrée du port (stade de football) ont été utilisées sans restriction par le bord durant l'escale du Montcalm. Les installations sportives de la base navale ont été mises à la disposition de l’équipage tous les jours de 15h00 à 17h00.
+Le cyclotourisme est limité aux environs immédiats de la ville; la gendarmerie refoule fermement les cyclistes tentant de s’en éloigner par crainte d’actes de terrorisme.
+
+10.2. Clubs officiers - Foyers du marin
+La marine turque met à disposition ses installations sportives de la base navale, et, pour les officiers, son cercle d’ARSUZ, situé à une trentaine de kilomètres. Ce dernier (hôtel et restaurant) est ouvert de mars à novembre et semble offrir des prestations intéressantes (occupe la meilleure partie de la plage considérée comme la plus belle station balnéaire des environs).
+
+10.3. Excursions
+La corniche, longue de quatre kilomètres, a été gagnée sur la mer au cours des dernières décennies. Elle est semée de terrasses et de bars. Juste en retrait, le centre ville d’Iskenderun est vivant et agréable. Les infrastructures datent pour certaines de la période française.
+Il est également intéressant de chercher à rejoindre Antioche ou Adana pour trouver des lieux surprenants à visiter.
+
+La visite d’ANTAKYA, ancienne Antioche (distance 60 kms) est intéressante : musée de mosaïque (le deuxième du monde par la quantité de mosaïques présentées) pour un prix de 5 YTL. L’église St Pierre, une des plus anciennes de l’Eglise catholique, est située à 2 kms dans le nord (prix 5 YTL). La ville dispose également d’un petit souk. Il semble préférable de s’y faire déposer en bus et de visiter seul la ville plutôt que d’opter pour une visite touristique qui n’apporte pas de plus-value. L’accès en voiture est également relativement facile et le centre ville d’Antioche est à 40 min de celui d’Iskenderun.
+Voir aussi à 30 kms dans le sud ouest, près de Samandag, l’ancien port d’Antioche, désormais dans les terres de la petite station balnéaire de Celnik, le tunnel de Titus, les tombeaux de roche. Tout ce site est le long d’une belle plage faisant face au « Mont Chauve » qui marque la frontière syrienne. Très beau site. Il est aussi possible de visiter des ruines laissées à l’abandon mais signalées à partir des routes par des panneaux marron. Les plus impressionnantes sont les ruines du monastère de Saint Siméon. Elles se situent à 20 min de la sortie d’Antioche en allant vers Samandag. Les ruines du château de Bakras sont situées à mi-chemin entre Antioche et Iskenderun. Dans les deux cas, les sites sont sur des montagnes et sont accessibles en voiture, mais sont laissés à l’abandon. Il est donc possible de se promener partout dans les ruines.
+Adana est à 1h30 d’Iskenderun. La ville est bien plus importante et on s’y perd assez facilement. La circulation est difficile et la signalisation n’aide pas beaucoup. La Grande Mosquée mérite le détour et se visite sans difficulté. Elle est la plus grande de Turquie !
+Arsuz : agréable station balnéaire à 30 kms dans le sud ouest d’Iskenderun. Plages, hôtels.
+Nombreux bars et restaurants.
+Septembre 2006 : Une excursion a été proposée par l’agence ‘Tia Tour’. Bonne réactivité du personnel pour organiser une sortie d’une journée en moins de 24h.
+Mars 2010 – De manière générale, la langue pose problème : une seule représentante de l’agence étant anglophone. Le guide proposé pour l’excursion est présenté comme anglophone. Il parle cependant très approximativement anglais et ne semble pas bien maîtriser son domaine. De même le chauffeur de la navette ne parlait pas du tout anglais ! Il faut alors s’exprimer avec des signes.
+La région a un passé historique important mais les vestiges de cette histoire sont parfois insuffisamment mis en valeur. L’excursion a permis la visite d’Antioche (musée, basilique St Pierre, centre ville), de Samandag (tunnel de Titus, tombeaux, plages…). Le repas est compris dans le forfait ainsi que les déplacements et l’entrée sur les différents sites. Le rapport qualité/prix est décevant : environ 40 euros. 
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+Compter entre 5 (boutique rapide) et 25 YTL (restaurant pour touristes)(2006) par repas.
+ Bon repas copieux au SARAY RESTAURANT, sorte de cantine conviviale au milieu de la corniche. Compter environ 15 YTL (2006)(gratuit pour les mariés en tenue mais il faut choisir les dates d’escale en conséquence)
+Le "HASAN BABA"
+Dans centre-ville, cadre agréable, pas d'alcool, copieux pour environ 12 livres turque (2006)
+Le « HADRA » restaurant
+très bon resto typique
+Savas mah.N.Kemal Cad No :28
+ISKENDERUN
+Tél (0326)6178633 / 6174583 /6142858
+Le « FEMME »
+Restaurant, bar, boite très agréable situé à ARZUZ. Très bonne ambiance le samedi soir. La nourriture est bonne mais les portions assez petites. Possibilité boire des cocktails et de fumer la chicha couché dans des coussins. Tout un programme.
+
+Si vous aimez les produits de la mer, allez manger du poisson grillé au restaurant ‘SIRIMYER’, situé à quelques kilomètres au sud d’Iskenderun, au bord de la mer avec une belle terrasse ‘pieds dans l’eau’.
+Pour y aller, suivre le front de mer, puis rester toujours au plus près de la mer jusqu’à trouver des panneaux fléchés.
+Compter 30 livres turques/personne, vin compris. 
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaire
+La cathédrale catholique d'Iskenderun propose un office quotidien ainsi qu'une messe dominicale (11H30) en langue turque.
+Il y a également des messes à Antioche. Leurs horaires sont à confirmer sur place en frappant à la porte de l’église catholique du centre ville. En 2010, les horaires étaient 17h00 en hiver et 16h00 en été. 
+
+b) Cimetière catholique
+Une délégation du CDT BLAISON a déposé une gerbe au cimetière 
+Un cimetière militaire français très bien entretenu par du personnel turc employé par l’ambassade.. La famille Makzumé qui semble s’y investir régulièrement, y met un point d’honneur.
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Voir le paragraphe 2.1.
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: moyens (NXPowerLite).ppt
+Remorqueur Sonduren
+Remorqueur VOIGHT en juin 2013
+
+### SOURCE: AMERS (NXPowerLite).ppt
+ATTERRISSAGE
+
+### SOURCE: quais (NXPowerLite).ppt
+Bollard et défense

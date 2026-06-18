@@ -1,0 +1,377 @@
+### SOURCE: Argostoli.doc
+
+Guide particulier du port de ARGOSTOLI
+(Grèce – Céphalonie)
+
+Edition : 1997                                                 
+
+Dernière correction : 
+Avril 2005                    
+
+Derniers Bâtiments ayant fait escale dans ce port :
+CHEVREUIL:                                                      Avril 2005
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Avec une superficie de 781 km2 et 254 km de côtes, CEPHALONIE (KEFALONIA) est la plus grande des 7 îles qui composent la région insulaire de la mer ionienne. Située à l’Ouest de la Grèce occidentale, du Péloponnèse et de l’épire, l’île compte un population de 32 000 habitants. 
+CEPHALONIE et ITHAQUE constituaient selon Homère avec ZANTE, LEUCADE et une partie de l’ARCANIE continentale, le royaume d’Ulysse. C’est à l’époque Mycénienne que l’île connaît son plus grand essor, marqué par un grand progrès culturel et social tandis que les habitants deviennent de grands navigateurs. L’archipel était le carrefour commercial de la Grèce occidentale et de CORINTHE. L’état Céphallène est un des plus puissants de l’époque L’île de Céphalonie était divisée en quatre provinces (KRANI, SAMI, PALI, et PRONNON). Le nom des provinces provient du prénom des fils du héros Céphalos à qui l’île doit son nom. Pendant la période Dorique les guerres forcent l’île à se retrancher derrière des remparts  dont il reste quelques vestiges. La domination romaine provoque le déclin de l’île. Pendant la période Byzantine de très lourdes taxes sont imposées alors que les raids des pirates dévastent le territoire. L’île fut conquise par les normands, les francs, les vénitiens puis les turcs. A la fin 18ème siècle les forces républicaines  françaises imposent un protectorat. Ils sont accueillis par les habitants comme des libérateurs. Les français modernisent l’administration. Les anglais prennent l’île en 1809. Ils font construire une multitude d’ouvrages dont le pont Drapano qui relie ARGOSTOLIE à la citée opposée (1813). En 1815 les îles Ioniennes sont soumises à un protectorat anglais. Le gouverneur Charles Napier, Philhellène célèbre, développe l’archipel. En 1864 après de multiples batailles CEPHALONIE est rattachée à la Grèce. En 1943 les troupes d’occupation italiennes de la division alpine AQUI refusent de se rendre aux troupes allemandes. Après une semaine de combat les survivants seront fusillés par les nazi.   
+De la vieille ville d’ARGOSTOLI, chef lieu de cette île détruite par un tremblement de terre en 1953, il ne reste aujourd’hui qu’un pont aux arches caractéristiques et un obélisque qui rappelle l’année de sa fondation.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Cartes: GB 203 - GB 2402.
+- Instructions nautiques: série D - vol.5.
+- Livre des feux: DE.
+
+2.2. Caractéristiques particulières
+Entrée dans le golfe consul
+Amers remarquable
+- phare de Théororon
+- Obélisque sur le pont au sud de la baie
+- Eglise de Belfry : Vue de l’église BELFRY. Son clocher dépasse légèrement la ligne de crète à gauche des cuves. Ces dernières ne sont pas indiquées sur la carte.)
+Météo:
+- Eté : vent thermique de secteur NW soufflant jusqu’à 20 nd se levant en milieu d’après midi.
+- Hiver : vent NE pouvant être fort, rabattant sur le quai.
+
+2.3. Mouillages extérieurs
+Mouillage par fonds de 25/30m dans la baie d’Aghios Constantinos utilisé par des frégates américaines et italiennes.
+
+2.4. Heure en service
+L'heure d'hiver en vigueur est l'heure Bravo  (G.M.T.  + 2) 
+L'heure d'été en vigueur est l'heure Charlie (G.M.T. + 3) du dernier dimanche de mars au dernier dimanche d'octobre.
+
+2.5. Veille radio
+Capitainerie VHF chenaux 16, 12 (pas de veille permanente).
+
+ 
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Néant
+
+3.2. Pilotage
+Pas de service de pilotage organisé, il n’existe pas de service de pilotage à ARGOSTOLI. 
+En 2005 le maître du port s’est contenté de communiquer par VHF le poste à quai.
+
+3.3. Remorquage
+Présence de 2 remorqueurs de puissance inconnue dans le port
+
+3.4. Conditions d'accostage
+La carte GB 2402 ne permettant pas d’utiliser des distances radar ni de s’aider avec le GPS, la navigation du Chevreuil s’est faite uniquement par points optiques et relèvements constants (130 sur l’église Belfry et 190 su l’angle sud est du quai commercial.
+ 
+3.5. Amarrage
+Quai de la capitainerie du port long de 214m.
+Les profondeurs le long de ce quai sont à minorer d’un mètre, d’après l’adjoint au commandant du port car il n’y a pas de dragage.
+Les défenses sont des vieux pneus de tracteurs.
+Juillet et août sont des mois à éviter en raison du trafic important des ferries.
+Les profondeurs notées sur le schéma ci-dessous ont été relevées sur un plan de la capitainerie non daté. De plus, une plongée effectuée le dimanche 13 avril 1997 à 12h00C (pression atmosphérique 1012 Hpa, vent de Nord Ouest 35 noeuds établi) n’a pas permis de mettre en valeur d’obstruction majeure ou de sonde inférieure à 6 m le long de la partie Est du quai. 
+Par ailleurs, les 80 m les plus Nord de cette partie du quai sont inutilisables parce qu’équipés de deux plans inclinés sur lesquels se présentent régulièrement des bacs en position de beaching. Des bollards sont disposés tous les 30 m. Le quai est très mal défendu. Il est d’autre part exposé au vent de Nord.
+
+3.6. Equipement des postes d'amarrage
+Les quais sont défendus par des gros pneus ainsi que des défenses en caoutchouc de faible diamètre.
+
+3.7. Escales de SNA
+Pas d'information.
+
+3.8. Escales de TCD/BPC
+Pas d'information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie : "Harbour Master": : (0671) 22224
+Permanence assurée 24/24. contrôle bientous les mouvements de personnel dans le port.
+
+4.2. Circulation du personnel
+Libre circulation du personnel
+
+4.3. Horaire des permissionnaires
+A la diligence du Commandant.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+S’adresser directement à la capitainerie
+
+4.8. Douane – Police
+L’hôtel de police est situé à proximité immédiate du quai principal.
+
+4.9. Autorisations diverses
+Pas d'information.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaisesa)    
+ Diplomatique et consulaire.
+Ambassade:
+5-7, Avenue Vasileos Constantinou
+10674 ATHENES
+      : (00 30 210) 339 10 00
+Email : adathenes@wahoo.fr
+Autorités diplomatiques : 
+Mme Lise-Marie Tsitselis, agent consulaire.
+1, rue Ithaki
+28100 ARGOSTOLIE
+b)    Militaire.
+- AD:                    : (00 30 210) 724 02 57
+- Secretariat :       : (00 30 210) 724 44 68 
+c) Caummunauté française peu importante présente sur l’île.
+Néant
+
+5.2. Autorités locales
+- Préfet
+- Maire
+- Chef de police
+- Commandant du port.
+
+5.3. Visites
+En 2004 aucune visite effectuée par le commandant du chevreuil (Le bâtiment étant arrivé un samedi matin). Néanmoins l’ensemble des autorités locales (préfet,maire, député,et militaires) étaient présent au coquetèle le soir même.
+En 2005, compte tenu de l’arrivée en escale à midi, pas de visite effectuée. Le commandant à reçus à sa table , le jour de l’arrivée, la consul honoraire, le commandant du port et l’agent maritime.
+Le dernier jour, dîner en ville offert par MR Zambelli , agent maritime, pour la consul honoraire, le commandant et l’officier en second.
+
+5.4. Presse et information
+Il est possible de trouver des magazines de langue française, anglaise et allemande dans la rue piétonne MITHOSTROTO. Magazines français en vente: l’Express, Le Nouvel Observateur, Vogue, Elle, Marie France, Paris Match, le Monde.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l’euro.
+
+6.2. Postes – Courrier
+Courriers aériens : présence d’un aéroport. Deux liaisons quotidiennes avec Athènes.
+Courriers maritimes. Liaisons quotidiennes : 
+- en 1h30 entre consul (70 km de Patras) et Poros (45km consul).
+- en 3h30 entre Patras et Sami (25 km consul).
+Vente de timbres dans toutes les boutiques vendant des cartes postales. Bureau De poste situé, rue LITHOSTROTO ouvert  de 07h30 à 14h00, fermé le week end..
+De nombreuses boîtes aux lettres sont implantées dans la ville.
+
+6.3. Téléphone
+Possibilité de disposer d’une ligne téléphonique avec accès à l’international. 
+De nombreuses cabines téléphoniques sont implantées en ville. Ventes de cartes dans les kiosques à journaux (ouverts tard y compris les week-ends).
+Présence de deux cabines téléphoniques et d’un kiosque à journaux à proximité du quai principal.
+
+6.4. Transports locaux
+Moyens maritimes:
+Une rotation de bac toutes les 30 min. pour LIXOURI jusqu’à 20h30 (hiver)ou 22h30 (été). 
+Locations de voiture:
+Il existe de nombreuses agences de location de véhicules, motos et scooters (15 euros la journée de scooter en avril 2005). 
+
+6.5. Agent maritime
+Un agent maritime commandité par milfrance athène est au service du bord pour quoi que ce soit, très disponible il a su répondre à toutes les sollicitations rapidement.
+MR Emmanouil Zambelli  (propriétaire d’une agence de voyage), son épouse parle le français.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas de ravitaillement.
+
+7.2. Eau
+Eau non potable, branchement de type tuyau d’arrosage utilisé pour le dessalage.
+
+7.3. Electricité
+Branchement 380V /50HZ au compteur situé sur la façade du poste de police ( ampérage limité à 32A).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Absence de shipchandler. 
+En 2004 le chevreuil s’est approvisionné en fruits et légumes de très bonne qualité sur le marché local. La facture établie en euros était rédigée en grec. L’agent maritime a accompagné le bord dans ses démarches.
+En 2005, achat de pain et viennoiseries, bonnes prestations.
+
+7.5. Fournitures diverses
+En 2004, fourniture de six tables en plastique pour le coquetèle le jour de l’arrivée, restitution le lendemain (pas de facturation)
+
+8. REPARATIONS
+Pas de chantier naval.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Aucune recommandation préalable.
+
+9.2. Règlement de santé
+Pas d'information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Urgences .: 22 515 ou 24 641.
+Téléphone SAMU : 166
+Ambulance : 23230
+Hôpital     : rue de Suède (26710, 24641)
+Au service des urgences, le DR Pascal Gavrielidis est francophon ( tel 69778262253)
+Il existe de nombreuses pharmacies en ville. Celles-ci sont fermées le week end. Les horaires d’ouverture sont: de 08h00 à 14h00 et de 17h00 à 21h00.
+Pharmacies: rue VYRONOS, Avenue ANTONI TRISTI, rue ANDREA CHOIDA.
+
+9.4. Hôpitaux et formalités d'admission
+L’hôpital d’ ARGOSTOLI se situe rue SOUIDIAS. 
+Aucune formalité particulière à l’admission. Les formalités sont réglées a posteriori par l’agent consulaire. Il n’y a pas de caisson de traitement pour les accidents de plongée (les pompiers possèdent un camion de transport).
+La Grèce ne possède que deux caisson hyperbares (Athènes et Kalymnos).
+
+9.5. Drogue
+Pas d'information.
+
+DISTRACTIONS
+
+10.1. Sport
+Nombreux clubs de plongée. Circuits pédestres et VTT à proximité du port.
+
+10.2. Clubs officiers - Foyers du marin
+Locaux de l’alliance française implantés sur le port après le marché principal.
+
+10.3. Excursions
+Sites remarquables sur l’île de CEPHALONIE:
+- grotte DROGORATI
+- lac gouffre de MELISSANI, 
+- site de KATAVOTHRES.
+- plage de MYRTOS
+- Ville de POROS
+
+10.4. Spectacles
+Pas d'information.
+
+10.5. Hôtels Restaurants
+Il existe de nombreux hôtels le long du port et dans le centre ville. Certains hôtels sont dotés d’un bureau de change.
+
+10.6. Cérémonies et fêtes locales
+Fêtes religieuses d’obédience orthodoxe.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d'information.
+
+CULTES – CIMETIERES
+Pas d'information.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes - Plans
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: environnement et amers (NXPowerLite).ppt
+Entrée baie
+Belfry
+Obélisque
+Phare theodoron
+Partie nord du port
+Partie sud du port
+Quai commercial

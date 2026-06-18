@@ -1,0 +1,94 @@
+{
+  "port": {
+    "nom": "Myrina Lemnos",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 39.8833,
+    "lon": 25.0667
+  },
+  "quais": [
+    {
+      "nom": "Quai principal",
+      "axe": "",
+      "type": "",
+      "longueur": "80 à 90",
+      "hauteur": "",
+      "bollards": "Bittes espacées de 20 mètres environ",
+      "defenses": "Le quai n'est pas défendu",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "39.8833, 25.0667",
+    "port_apercu": "Lemnos, située dans le nord-est de la mer Égée, est une île grecque peu touristique et très militarisée. Myrina, sa capitale, est une cité coquette et accueillante, construite sur les ruines de la ville antique du même nom. L'île est connue pour ses paysages pittoresques, ses ressources agricoles riches et son histoire antique. Elle se trouve à 70 km de la Turquie et à 54 nautiques des Dardanelles.",
+    "att_carac": "",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Veille VHF"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "Vedette de Coast-Guard Grecs",
+    "ep_pilotage_obs": "Une vedette de Coast-Guard Grecs vient à la rencontre du bâtiment pour le guider jusqu'au port.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Un remorqueur civil peut être disponible pour aider à l'appareillage.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Il n'y a pas de bouches de ravitaillement sur le quai.",
+    "rav_eau_dispo": "Non",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Pas de branchement possible.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de branchement électrique.",
+    "med_ssp": "",
+    "med_hopitaux": "Un hôpital général sur l'île, à Myrina.",
+    "telephones": [
+      [
+        "Commandant du Port",
+        "0254 / 22823",
+        ""
+      ],
+      [
+        "Consul Honoraire de Mitylène",
+        "",
+        ""
+      ],
+      [
+        "Ambassade de France en Grèce",
+        "(00 30 210) 339 10 00",
+        ""
+      ],
+      [
+        "Attaché de Défense à Athènes",
+        "724 02 57",
+        ""
+      ],
+      [
+        "Secrétariat",
+        "724 44 68",
+        ""
+      ]
+    ],
+    "cp_autorites": "Commandant du Port : M KOUDERIS Angelo",
+    "cp_circulation": "Aucune restriction de la part des autorités.",
+    "cp_locales": "",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Autorisation de plonger mais sans bouteilles.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "PLUTON",
+      "Juin 1995"
+    ]
+  ]
+}

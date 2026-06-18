@@ -1,0 +1,626 @@
+### SOURCE: Valence.doc
+
+Guide particulier du port de Valence
+(Espagne)
+
+Edition : 1992 
+                                           
+Dernière correction :                                 
+Janvier 2005
+
+Derniers bâtiments ayant fait escale dans ce port :
+GUEPRATTE :				         Juin 2005
+GUEPRATTE : 				         Mai 2008
+VERSEAU :				  	         Juin 2008
+JEAN BART :				   Octobre 2008
+SIROCO :                                                                   Juillet 2009
+MARNE :					        Mars 2010
+CDT BIROT :			              Novembre 2010
+MARNE					        Mars 2013
+LV LAVALLEE				         Aout 2013
+GUEPRATTE				Novembre 2013
+ 
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 	– PA
+III.II. 	– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 	– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.	– CMT
+III.X. 	– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+Généralités historiques et géographiques
+Valence : troisième ville d'Espagne (740 000 habitants). Elle a le tempérament d'une grande cité méditerranéenne, agréable par la douceur de son climat et la lumière qui la baigne.
+Valence est la capitale d'une province riche par son agriculture et les activités industrielles (construction navale, métallurgie, meubles, chimie, papier, textiles, etc...) que dessert son port, le GRAO (4 km), très actif, surtout pour les exportations (agrumes, primeurs, vins, etc...).
+- Capitale de la province du même nom
+- Commandement maritime de 1ère classe
+- Archevêché
+- Siège de la 3ème région militaire et de la 3ème région aérienne.
+Les terres occupées par la ville étaient jadis traversées par les divers bras de la rivière Turia. Valence fut fondée en 138 avant J.C. par BRUTUS, consul ; elle prit parti pour SERTORIUS contre POMPEE qui la détruisit, mais redevint rapidement florissante.
+Avec l'invasion arabe, elle devint la tête d'un émirat important pendant lequel elle assimila la culture musulmane et donna des enfants illustres (AVERROES). Puis vint l'éphémère domination du CID, après laquelle elle retombe à nouveau aux mains des Musulmans jusqu'en 1238.
+A cette date, le Roi d'ARAGON, JAIME 1er, la conquit définitivement et en fit une ville occidentale. Elle fut la capitale d'un royaume indépendant, doté de lois propres, pendant plus de 4 siècles et demi. Cette stabilité lui assure prospérité et grandeur.
+Au début du XVIIIème siècle, elle soutint l'influence de l'Archiduc CHARLES d'Autriche, lors de la guerre de Succession. Celui-ci ayant été battu, PHILIPPE V retira à VALENCE tous ses anciens privilèges. Elle connut, cependant, une certaine richesse, grâce à la culture de la soie tandis que la vie intellectuelle reprenait peu à peu son éclat.
+Au XIXème siècle, elle participe à la Guerre de l'Indépendance et reflète tous les événements généraux du pays. Son importance s'accroît toujours, grâce au développement des industries agricoles. Sa population augmente surtout au début de ce siècle.
+La ville en elle-même offre deux aspects très nets : la ville moderne, avec son administration et tous les bâtiments publics qui s'y rattachent, la ville ancienne qui garde son caractère et son histoire.
+La population, plus espagnole que catalane (malgré la proximité de la Catalogne) est laborieuse et active tout en aimant se divertir ; les fêtes y sont nombreuses et variées, allant de la féria populaire, avec ses grandes corridas en passant par les célèbres "fallas" (12 - 19 mars), la bataille de fleurs jusqu'aux fameuses processions religieuses, autant d'éléments divers qui, tout au long de l'année, donnent à VALENCE son charme et sa beauté toujours renouvelés.
+L'activité touristique s'est aussi développée de façon importante du fait de sa situation sur la Costa del Azahar. Ce nom poétique qui signifie "côte de la fleur d'oranger" évoque la frange sablonneuse qui se développe au Nord et au Sud de VALENCE. Cette côte très ensoleillée, protégée par les sierras des vents venus de la Meseta, est devenue l'un des grands centres du tourisme estival en Espagne. Dans les stations balnéaires : Benicasim, Oropesa, Peniscola, Benicarlo et Vinaros au Nord, El Saler, Culléra, Gandia, Olint au Sud, les immeubles se sont multipliés formant un insolite paysage urbain entre les longues plages de sable et les orangeraies.  Ce développement anarchique de l'immobilier côtier a pour conséquence fâcheuse la pollution de l'eau de mer dans laquelle se déversent toutes les eaux usées sans aucune épuration préalable : la baignade est interdite environ 30 km au Nord et au Sud de VALENCE et des douches rafraîchissent les estivants sur les plages où ils ne peuvent profiter de l'eau de mer.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques série D1 
+- Carte 4720
+- Carte 7276 (Valence).
+- Carte anglaise 562
+
+2.2. Caractéristiques particulières
+Valence est un port artificiel, sans marées.
+C’est principalement port de commerce spécialisé dans l'exportation des fruits. C'est aussi un port qui importe du bois. Une dizaine de bâtiments de moyen tonnage entrent ou sortent chaque jour. Il existe deux formes de construction de cargos d'un tonnage pouvant aller jusqu'à10 000 tonnes.
+Le port de commerce est également spécialisé dans l'exportation de véhicules légers (rotation journalière de roll on / roll off).
+Liaison régulière par car ferry avec les Iles Baléares (1 ou 2 rotations par jour en été).
+Le plan d’eau assez large, même lorsque des bâtiments sont accostés aux différents quais.
+Par vent d'Est, un léger ressac peut-être ressenti par les bâtiments accostés au quai MUELLE DEL PONIENTE.
+Approches du large : par temps clair, le feu blanc de la jetée est visible très tôt (portée théorique : 30 nautiques).
+Venant de Toulon, on atterrit sur le feu du Cap Canet situé à 13 nautiques au Nord de Valence.
+L'atterrissage ne présente pas de difficulté. Les jetées du port apparaissent sur l'image radar à une dizaine de nautiques.
+L’amer TORRE DEL MIGUELETE n’est pas visible du large. Un grand immeuble carré blanc, bien éclairé, surmonté de deux feux aéro visibles à 10nq, n’est pas répertorié sur les différentes cartes.
+
+2.3. Mouillages extérieurs
+Le port est très abrité mais la rade dangereuse. Le mouillage extérieur n'est pas pratiqué.
+La zone de mouillage d'attente des bâtiments se trouve dans le Sud-Ouest de l'extrémité du "Nuevo Dique Del Este" à l'Ouest du chenal dragué à 15 m.
+
+2.4. Heure en service
+L’heure en service est la même qu’en France.
+
+2.5. Veille radio
+Le port assure une veille radio chenal 16. Le trafic pour le pilotage est assuré sur le chenal 14. L'indicatif d'appel est "VALENCIA PRACTICOS".
+Les vedettes de la GUARDIA CIVIL escortant les bâtiments militaires veillent VHF chenal 08.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le port de VALENCE ne possède pas de batterie de salut.
+
+3.2. Pilotage
+Prendre contact avec le pilote sur VHF chenal 16 puis sur chenal 14.
+La pilotine est un bateau à coque noire, pont rouge et des superstructures blanches avec une inscription « PILOTO » apparente, qui sort des passes sur un demi-nautique.
+Elles sont au nombre de 3 et l’une d’elle s’appelle « EL CABALLERO DEL INFERNO ».
+
+3.3. Remorquage
+- Remorqueurs :
+                   - 2 remorqueur de  3 000 CV)
+                   - 2 remorqueurs de 2 200 CV)    à hélices à pas variable
+                   - 2 remorqueurs de 1 200 CV)
+                   - 2 remorqueurs de 800 CV à hélices à pas fixe.
+Le port dispose aussi de 5 remorqueurs (5 voith de 400 ch). Ils sont en très bon état général, de couleur blanc avec une coque bleue. Trois d’entre eux portent les noms suivants « VB HUELVA – VB ANIBAL – VB ADRIATICO – VB BRIO».
+
+3.4. Conditions d'accostage
+Les manœuvres de port ne présentent pas de difficultés particulières. Généralement accostées dans la darse du Levant, les grandes unités de la Marine Nationale disposent d'espace suffisant pour s'éviter seules ou avec l'aide des remorqueurs. Les unités de plus petite taille peuvent s'accoster dans la darse intérieure. Pour les bâtiments de plus grande taille (type frégate), la manœuvre dans la darse est plus délicate. l’Utilisation de deux remorqueurs  pour la manœuvre de retournement est alors indispensable.
+Marne – Mars 2010 : les hauteurs d’eau dans le port sont bien supérieures à celle que mentionnent les documentations nautiques (guide des informations nautiques, cartes). L’ensemble du port est désormais dragué à 17 m.
+Le BCR Marne s’est accosté bâbord à quai au « Muelle de Turia Norte » avec 12 m de fond.
+
+3.5. Amarrage
+- MUELLE DEL GRAO – en janvier 2005 des travaux d’agrandissement de cette                                                                 darse étaient en cours pour accueillir les voiliers de l’america cup 2006 .
+
+3.6. Equipement des postes d'amarrage
+Les bollards sont espacés de 25 mètres. Les défenses sont constituées de silent blocs de gros diamètres en position horizontale sur lesqules sont fixées des plaques de protection. Les défenses sont espacées de 5 mètres.
+- MUELLE DE PONIENTE : le quai est équipé de défenses Gibraltar.
+- DARSE INTERIEURE : les quais sont remarquablement défendus par d'excellentes défenses souples.
+- DARSENA DEL SUR : le quai MUELLE DEL SUR est protégé par des défenses souples. En l'absence de grue, la manutention des coupées s'effectue avec les moyens du bord.
+- ESPIGON DE TURIA : le quai est protégé par des défenses souples. Grues le long du quai.
+- Quai ESTACION : Possibilité de stockage de matériel le long du quai.
+La hauteur du quai est de 2 m. Les défenses de 1,2 m de diamètre sont constituées d’une ligne de pneu de 1,5 m de long sur axe en bois et chaîne. Elles sont disposées à chaque bollard soit tous les 25 m.
+- MUELLE DE TURIA NORTE : Bien protégé, bollards bien espacé pour assurer l’amarrage.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Avenue Manuel Soto (à proximité du MUELLE DE NAZARET).
+
+4.2. Circulation du personnel
+La circulation est libre mais il est conseillé de ne pas circuler isolément la nui
+
+4.3. Horaire des permissionnaires
+Normalement à la convenance du bord.
+
+4.4. Tenue des permissionnaires
+Généralement tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Pas de patrouille ni de lieux interdits.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+Pompiers : tél - 080.
+
+4.8. Douane – Police
+Protection civil               : 1006
+Police Nationale              : 091
+Police municipale             : 092
+Préfecture de police        : 96 351 86 10
+Garde civile                    : 062
+
+4.9. Autorisations diverses
+Plongée : aucune autorisation n’est nécessaire. Il  convient seulement de prévenir pour la forme la capitainerie. L’eau très trouble n’offre aucune visibilité pour les plongeurs.
+Des vols locaux d’hélicoptère peuvent être accordés sur demande par message.
+Marne – Mars 2010 : l’autorisation de plongée a été laborieuse. Il faut appeler « Valencia Emergency » sur VHF.
+RELATIONS EXTERIEURES 
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire :
+- Ambassade de France à Madrid
+Calle Salustiano Olozaga n° 9
+28001 MADRID
+( : (00 34) 91 423 89 00
+Fax : (00 34) 91 423 89 01
+- Consulat Général de France (ALICANTE)
+Calle Arquitedo Morell, 8 -Aptdo 75 
+03003 ALICANTE
+( : (00 34) 6 592 18 36
+Télécopie : (00 34) 6 592 18 32
+- Antenne consulaire de France à VALENCE
+( : (00 34) 96 351 03 59
+FAX : (00 34) 96 352 71 46
+GSM : (00 34) 639 40 69 53
+b) Militaire :
+- Attaché de Défense : CV 
+( : (00 34) 91 423 89 70
+c) Personnalités françaises diverses :
+- Proviseur du lycée français
+- Directeur de l'Institut français.
+
+5.2. Autorités locales
+a) Civiles :
+- Délégué du Gouvernement
+- Maire
+- Président de la Generalidad (conseil régional)
+- Président de la Deputacion provinciale (conseil général).
+b) Navales :
+- Commandant militaire de la Marine à VALENCE (en jan.2005 CV Alejandro de Ory).
+c) Militaires :
+- Gouverneur militaire de VALENCE (général de division)
+- Commandant de la région militaire du Levant (général de corps d’armée)
+- Commandant du régiment d'infanterie basé à VALENCE.
+
+5.3. Visites
+- Représentant du gouverneur civil
+- adjoint au capitaine général de la région militaire du Levant
+- gouverneur militaire
+- commandant militaire de la marine à Valence
+- déléguée du gouvernement
+Déjeuner officiel à bord en présence de
+- gouverneur militaire
+- adjoint au capitaine général de la région militaire du Levant
+- commandant militaire de la marine
+- consul honoraire de France à Valence
+- directeur de l’institut français de Valence
+Marne – Mars 2010 : Le commandant du BCR Marne a rendu visite au commandant militaire de la marine à Valence - CV Antonio Ribas et au gouverneur militaire - GBR Carlos Diaz Diel Rio.
+Un déjeuner officiel a été donné à bord en présence du CV Antonio Ribas (commandant militaire de la marine à Valence) et Mme Nadine Llombert (consul honoraire).
+Une délégation de réservistes et de militaires de l'OTAN en provenance de Madrid a effectué une visite du bâtiment (une vingtaine de personnes).
+
+5.4. Presse et information
+Pas d’information.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Adresse poste centrale : Plaza del Ayuntamiento.
+
+6.3. Téléphone
+Le raccordement téléphonique du bâtiment ne pose pas de problème. Plusieurs lignes internationales sont fournies. A noter que les services locaux du téléphone ne semblent pas travailler l’après-midi.
+
+6.4. Transports locaux
+Transports en commun :
+Port relié à la ville par bus : lignes 3,4 et 19 de 05H30 à 22H30 .
+Taxis :
+- Appel de taxi par téléphone : 257 13 13.
+- Radio-taxi : 370 33 33.
+Location de voitures :
+- HERTZ
+( : 341 50 36.
+L'agence de VALENCE fait 15 % de réduction aux bâtiments français.
+- EUROPCAR
+( : (96) 374 15 12 - (96) 152 18 72
+ FAX : (96) 374 72 34
+- L'agence "Inter Valencia Viajes Travel SA" représentée par MM. Miguel NAVARRO et Jose VIVES est déconseillée.
+Communications intérieures :
+- Maritimes : gare maritime
+( : 323 75 80
+- Compagnie Transméditerranéea
+( : 367 07 04.
+- Aériennes : aérodrome à Manises (15 km de la ville).
+- Routières
+- Gare routière : Menendez Pidal, 13
+( : 349 72 22.
+Services journaliers.
+ Gare des autobus        : 96 349 72 22
+ Gare SNCF                : 96 352 02 02
+ Taxis                         : 96 357 13 13 – 96 370 33 33
+ Aéorport                    : 96 370 95 00
+RAVITAILLEMENT
+
+7.1. Combustible
+Ravitaillement par camions citernes (capacité 30 tonnes, débit 30 à 40 m3/h). Pas de problème de raccordement, gazole de bonne qualité.
+Vérifier le bulletin d’analyse, qui est parfois incomplet.
+
+7.2. Eau
+Le quai est équipé d'une bouche à eau potable (traitée) de bonne qualité. Pression de 4 bars. 
+Raccord DN 56 - M 10 - 111 PL 4. Le prestataire fournit un adaptateur entre le raccord visse du compteur et la manche du bord.
+Pas de raccordement possible dans la darse intérieure. Le ravitaillement se fait quotidiennement par barge en état moyen (nombreuses fuites).
+Evacuation des eaux usées par camion.
+Juin 2000 - FOCH - SUFFREN : La qualité médiocre de l'eau distillée n'a pas permis de s'approvisionner (4 mg/l).
+
+7.3. Electricité
+Pas d’information.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Marchés :
+"Marché couvert" (plaza del Mercado). Produits variés, de qualité (fruits, légumes, jambon de pays) et à des prix équivalents aux cours français.
+Fournisseurs :
+FAMAR suministros navales SL PLAZA JUAN ANTONIO BENLLIURE, 7 46011 VALENCIA - tel : 96 367 62 00 Fax : 96 367 08 94 . Produits de bonne qualité, bien emballés. Livraisons ponctuelles. Accepte d’être payé par chèque en euros.
+     -   MARITIMA DEL MEDITERRANEO  
+         WWW.MARITIMA- MEDITERRANEO.COM 
+     -   Tel: 00 34 96 324 12 50 – fax: 00 34 96 324 12 74 / 75
+          ptbl  00 34 609 64 17 58
+Marne – Mars 2010 : Approvisionnement auprès de la société "EMS SHIP SUPPLY" : l'agent s'est présenté le jour de l'arrivée sans catalogue et sans idée sur les prix. Malgré un  manque de professionnalisme les produits commandés ont tous été livrés et ont été de bonne qualité.
+
+7.5. Fournitures diverses
+Pas d’information.
+REPARATIONS
+
+Possibilités conformes aux observations des instructions nautiques.
+Cales sèches - docks flottants :
+- Société : Union Naval del Levante.
+Cet organisme englobe dans ses activités : VALENCIA - BARCELONA et CARTAGENA.
+- Dock flottant de 8 000 T. La société indique les délais pour passage au dock. En cas d'urgence, la décision est prise par l'Amirauté.
+- Procédure à suivre : lettre à la Société et au Consulat.
+Moyens de renflouement et sauvetage :
+- Pas de moyens de renflouement.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire de la ville est normale. Les recommandations sont les suivantes :
+- éviter de boire une eau non réglementaire (fontaine, sans indication "eau potable) ;
+- laver les crudités et les fruits.
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+- Services d'urgence du port : EMERGENCY CONTROL CENTRE 96 393 95 73
+- Service médical d'urgence de Valence : PROTECTION CIVILE 112
+- Service d'urgence de la Croix Rouge : 96 360 10 00.
+- Ambulances de la Croix Rouge : 96 360 62 11.
+- Urgence médicale : 96 34 86 000 – 96 32 25 159
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital militaire : 
+VASQUEZ BERNABEU Quartier Poblet MISLATA
+ : 963 79 37 16.
+Cruz Roja (Croix Rouge) : - Flora, n° 7  : 963 60 68 00.
+Hôpitaux civils :
+En cas de demande soins dans un hôpital civil, ne pas omettre de se munir des formulaires de sécurité sociale permettant le remboursement de soins à l’étranger.
+- Clinic Universari Av. Blasco Ibanez, n° 17 : 90 86 60 952.
+Service d’urgence de bonne qualité. Un service d’urgence et de radiographie est assuré le week-end.
+Deux hôpitaux disposent actuellement de services médicaux et chirurgicaux d'excellente qualité : 
+- Hôpital "LA FE" Av. Campaner, n° 21  : 963 86 27 00.
+- Ambulances :   : 963 50 01 00 – 963 55 39 26.
+Autres hôpitaux de Valence :
+- Hôpital Peset Alexander - ( : 38 62 500
+- Hôpital Arnau de Vilanova - ( : 38 68 500
+- Hôpital Général -  : 38 62 900
+- Ambulance Civera (Mobil Phone) -  : 38 62 600
+- HOPITAL GENERAL UNIVERSITARIO AV TRES CRUCES TEL: 96 38 62 900
+- HOPITAL CASA DE SALUD 41, MANUEL CANDELA 46021 VALENCIA                     TEL: 963 897 700
+- CLINICA VIRGEN DEL CONSUELO 12 CALLOSA DE ENSARRIA: TEL: 963 177 800
+- HOPITAL VALENCIA AL MAR  1 RIO TAJO 46011 VALENCIA: TEL: 179 100 OU 963 179 200
+- CLINICA QUIRON VALENCIA  14 AV BLASCO IBANEZ 4601 VALENCIA: TEL: 963 390 400 OU 963 690 600
+Médecins agrées :
+* Dr RICARDO SALOM                    :  96 362 70 00
+* Hospital Dr PESET                         :  96 386 25 93
+* Dr FRANCOIS VIDAL                   :  96 361 69 60
+Calle BACHILLER Nmr 28 Porte 15
+46010 Valencia
+
+9.5. Drogue
+Méfiance - Très répandue, spécialement dans le quartier de “ la ruta de bacalao ”. - Détention et consommation tolérées.
+
+DISTRACTIONS
+
+10.1. Sport
+Impossibilité de prendre des bains de mer à VALENCE en raison de la pollution. Il faut s'éloigner de 50 km pour trouver une eau propre.
+Piscine de LAS ARENAS : playa del Levante.
+
+10.2. Clubs officiers - Foyers du marin
+Clubs pour les officiers :  
+         - Real Club Nautico, sur invitation ;
+         - Club espagnol de tennis.
+Foyer du marin : néant.
+Société royale hippique - 30, calle de la Pez
+(se faire introduire par un membre du club).
+
+10.3. Excursions
+Visites locales :
+- Centre ville pittoresque, plaza de la Virgen, plaza de la Reina et ses alentours, (nombreux centres commerciaux de la chaîne "CORTE INGLES)
+- Musée des céramiques, musée de la science
+- La gare ferroviaire et les arènes
+- La "rivière verte"
+- Le marché couvert
+Le centre ville ainsi que la cote sont relativement attrayant ce qui n'est pas le cas de l'arrière pays.
+Excursions :
+- Lagune de l'Albufera
+- MANISES célèbre pour sa céramique
+- Stations balnéaires du sud de Valence : BENIDORM, BENICASIM
+Les propositions d’excursion sont généralement peu nombreuses. Plusieurs sociétés (INTERLINE TRAVE, LUZ…) proposent des locations de bus mais pas d’excursions.
+Conditions d'organisation :
+- Office du Tourisme : Oficéras de Informacion Turistica.
+Plaza de Ayuntamiento  
+ : 351 28 82.
+
+10.4. Spectacles
+Arènes : arènes de JATIVA à VALENCE.
+Discothèques : on trouve de nombreuses discothèques à VALENCE. Elles sont principalement dans les quartiers suivants :
+- Playa CANOVAS DEL CASTILLO ;
+- Calle EUGENIO VINES ;
+- Calle ISABEL DE VILLENA.
+Bar : Calle Caballeros
+
+10.5. Hôtels Restaurants
+Hôtels :                        
+          Nom                            Adresse                                         (
+Monte Picayo (Puzol)       Urb. Monte Picayo                             142 01 00   
+Sidi Saler Sol                 Playa des Saler, s/n                           161 04 11   
+P.N. Luis Vives                Ctra. Saler, Km 16            
+Astoria Palace                 Pza. Rodrigo Botet, 5                         352 67 67   
+Azafata Sol (Manises)     Autop. Aeropuerto, s/n                      154 61 00  
+Dimar                             G.V. Marquès del Turia, 80                 334 48 07  
+Reina Victoria                 Barcas, 4 y 6                                     352 04 87  
+Rey Dom Jaime               Avda. Baléares, 2                               360 73 00 
+Excelsior                        Barcelonia, 5                                     351 46 12   
+Expo                               Avda, Pio XII, 4                               347 50 51   
+Feria-Sol                        Avda, de Las Ferias, 2                        364 44 11   
+Inglès                             Marquès de Dos Aguas, 6                   351 64 26   
+Garguantua                     Navarro Reverter                             334 68 49
+Lehos                              General Urrutia, s/n                          334 78 00   
+Lido (Torrente)               Vecat de Torrent                               155 15 00   
+Llar                                Colon, 46                                           352 84 60   
+Metropol                        Jativa, 23                                        351 26 12   
+Oltra                             Pza, del Pais Valencia, 4                     352 06 12   
+Renasa                            Avda, de Cataluna, 5                           369 24 50   
+Sorolla                           Convento Santa Clara, 5                     352 33 92   
+Florida                           Padilla, 4                                           351 12 84   
+Londres                          Hermana Chabas, 1                             315 22 44   
+Mediterraneo                  Avda, Baron de Carcer, 45                  351 01 42   
+Nombreux restaurants autour de la "Plaza de la Reina" et près de la basilique de Los Desemparados.
+
+10.6. Cérémonies et fêtes locales
+Janvier : 22 JANVIER: FETE DE LA SAINT VINCENT (FETES DES SAINT PATRONS)
+   Défilé et nuit des rois mages.
+Février : Carnaval.
+   Mars :Semaine des "fallas" du 12 au 19. Les fêtes du feu les plus importantes du monde.
+               Plus de 360 "fallas" ou mannequins satirisant des thèmes d'actualité, dont quelques uns de 
+               plus de 15 m de haut, sont brûlés dans la nuit du 19 mars, faisant de Valence un immense
+               bûcher. Durant la Semaine des "fallas" ont lieu d'innombrables festivités, telles que la
+               cavalcade du "nino", l’offrande de fleurs, des pièces de feux d'artifice, des concours de
+               "paella", des courses de taureaux, etc...
+Avril :- Pâques dans les villages maritimes. Processions de personnages bibliques avec
+ congrégations, confréries et corporations de plus de 2000 personnes.
+- Saint Vincent Ferrer. Mise en scène de "el miracles" de Saint Vincent.
+Mai : Vierge des Désemparés, patronne de la ville, dont la fête est célébrée le deuxième dimanche 
+	du mois.
+Juin : Corpus Christi. Les origines de cette procession remontent à l'an 1355 ; défilé intéressant de 
+          chars gothiques "ROCAS".
+Juillet :Fêtes de juillet. Durant la deuxième quinzaine, programme serré d'activités dans les rues et 
+           jardins de la ville : théâtre, ballets, récitals, courses de taureaux et la typique bataille de
+           fleurs. Les feux d'artifice et les manifestations sportives, ainsi qu'un concours international 
+           de fanfares constituent d'autres attraits de ces fêtes.
+Septembre :"Trobada" de musique de la Méditerranée.
+Octobre :- Saint Dionis, le 9 commémoration de la conquête de la ville par Jacques 1er.
+               - Mostra de Valencia, cinéma méditerranéen, participation internationale, projections,
+                  séances d'étude et colloques.
+               - Festival international de pyrotechnie
+Décembre :- Foire de Noël
+                  - Expo-Joven  
+      
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information
+
+CULTES – CIMETIERES
+a) Lieux de culte - horaires :
+Sur le pont del Grao :
+- Eglise del Santissimo Cristo del Grao, 
+Calle del Santissimo Crito del Grao
+Messes de 06H30 à 12H00, toutes les demi-heures.
+- Eglise Santa Maria del Grao
+Calle San Casull, 1
+Messes à 06H30 - 08H30 - 10H00 - 11H00 - 12H00 - 13H00.
+b) Cimetière français
+Pas d’information.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+
+III – V : BRC - PR
+
+### SOURCE: Valence mrn 2010 (NXPowerLite).ppt
+VALENCE
+Contact sur VHF marine chenal 16/14/12/11 indicatif «Valencia Practicos » vers 07h00A pour confirmer prise de pilote
+Isobathe de 20m parallèle à la côte, à environ 1 nq
+Pas de dangers avant l’entrée dans le port
+relève de quart avancé à 07h15A, branle bas à 07h30A
+rappel des Navres à 07h40A pour être paré à 08h10A
+PDMG et prise du pilote à 08h30A, embarquement à 1.5 nq de la jetée
+Escorte possible par vedettes Guardia Civil VHF 8
+Accostage prévu à 09h00A au quai Turia Norte 
+axe du quai au 292, longueur 250m, profondeur de 11 à 7m
+VALENCE
+Rappel Navres
+Contact VHF « Valencia Practicos »
+VHF 16/14/12/11 vers 07h00A
+Pour confirmer prise de pilote
+Franchissement méridien 
+de Greenwich
+12 nq
+W   E
+1 nq
+Navres paré
+Escorte possible
+Par vedettes Guardia Civil
+VHF 8
+318
+255
+250 m
+500 m
+003
+330
+Axe du quai 292°
+318
+Prise des moyens
+250 m
+330
+003
+300 yd
+À droite 25° => 003°
+268
+250 yd
+A gauche 25° => 330°
+292
+250 yd
+A gauche 25° => 292°
+250m
+
+### SOURCE: quai (NXPowerLite).ppt
+Muelle del Turia
+Quai estacion
+Quai Turia Norte
+Amarrage avant quai Turia Norte
+Amarrage arrière quai Turia Norte
+
+### SOURCE: moyens (NXPowerLite).ppt
+pilotine
+Remorqueur

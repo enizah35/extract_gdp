@@ -1,0 +1,232 @@
+{
+  "port": {
+    "nom": "marmaris",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.8561,
+    "lon": 28.2739
+  },
+  "quais": [
+    {
+      "nom": "Quai FERIBOT RIHTIMI",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Bien défendu par des pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°2",
+      "axe": "305",
+      "type": "",
+      "longueur": "",
+      "hauteur": "2,15 m à BM et 2,55 m à PM",
+      "bollards": "12 bollards espacés de 30 m",
+      "defenses": "Bien défendu. Deux défenses Yokohama ont été disposées (0,75 m x 1,75 m).",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai n°1",
+      "axe": "",
+      "type": "",
+      "longueur": "134 m",
+      "hauteur": "2,4 m à BM et 2,6 m à PM",
+      "bollards": "5 bollards espacés de 30 m",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai de 135 mètres",
+      "axe": "074°",
+      "type": "",
+      "longueur": "135 m",
+      "hauteur": "6,90 m de hauteur d’eau à l’avant et 9 m à l’arrière",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/bateau-garde-cote-marmaris.jpeg",
+    "photos/bateaux-garde-cote-port-marmaris.jpeg",
+    "photos/batiments-jetee-port-marmaris-montagne.jpeg",
+    "photos/carte-nautique-port-marmaris-amers.jpeg",
+    "photos/navire-accostant-jetee-port-marmaris.jpeg",
+    "photos/panorama-cotier-marmaris-montagnes.jpeg",
+    "photos/panorama-port-marmaris-montagnes.jpeg",
+    "photos/paysage-cotier-marmaris-montagnes-mer-2.jpeg",
+    "photos/paysage-cotier-marmaris-montagnes-mer-3.jpeg",
+    "photos/paysage-cotier-marmaris-montagnes-mer-4.jpeg",
+    "photos/paysage-cotier-marmaris-montagnes-mer.jpeg",
+    "photos/paysage-marin-port-marmaris-montagnes.jpeg",
+    "photos/paysage-maritime-marmaris-montagnes-lointaines.jpeg",
+    "photos/paysage-montagneux-cote-marmaris.jpeg",
+    "photos/plan-amarrage-port-marmaris.jpeg",
+    "photos/remorqueur-en-mer-marmaris.jpeg",
+    "photos/remorqueur-port-marmaris-calme.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8561, 28.2739",
+    "port_apercu": "Marmaris est une petite ville touristique située dans la province de Muğla, au sud-ouest de la Turquie, à la jonction de la mer Égée et de la Méditerranée. La ville compte environ 10 000 habitants, mais sa population peut dépasser 100 000 en été. Le port est principalement un port de plaisance, avec une base militaire située à 10 km, à Aksaz.",
+    "att_carac": "L'entrée de la baie est spectaculaire, avec des côtes abruptes et des fonds accores. Les vents dans la baie sont perturbés par le relief, avec des vents omnidirectionnels observés. La navigation peut se faire par dannings en direction CO. La sortie de Marmaris se fait en relèvement constant sur l'îlot Kargatasi Ad.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.800",
+        "Contact initial avec le pilote"
+      ],
+      [
+        "14",
+        "156.700",
+        "Dégagement après contact initial"
+      ],
+      [
+        "8",
+        "156.400",
+        "Contact avec les gardes-côtes"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Le pilote embarque au sud de Keci Island. Pas de permanence à la capitainerie hors saison estivale.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs disponibles sont de faible puissance (environ 20 tonnes). Ils peuvent être utilisés comme pousseurs ou tireurs.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le quai dispose de bouches d'alimentation en eau tous les 100 mètres. Pression de 3 bars. Branchement : raccord mixte NATO DN40 M10-111 PL2 USA/Guillemin 045.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "SAMU : 112 (interlocuteur parlant turc ; contacter le shipchandler qui pourra faciliter les échanges).",
+    "med_hopitaux": "Ahu Hastanesi Hospital : +90 252 417 77 77, Yucelem Hopital : +90 252 222 8040",
+    "telephones": [
+      [
+        "Capitainerie",
+        "0252/4113320",
+        ""
+      ],
+      [
+        "M Barboros KOC",
+        "+ 90 252 412 0330",
+        ""
+      ],
+      [
+        "Portable M Barboros KOC",
+        "+ 90 530 148 72 65",
+        ""
+      ],
+      [
+        "Email M Barboros KOC",
+        "operations@marmariscruiseport",
+        ""
+      ],
+      [
+        "Police",
+        "155",
+        ""
+      ],
+      [
+        "Gouverneur de la Province",
+        "11001",
+        ""
+      ],
+      [
+        "Maire de Marmaris",
+        "11005",
+        ""
+      ],
+      [
+        "Chef de la police de Marmaris",
+        "11494",
+        ""
+      ],
+      [
+        "Gendarmerie",
+        "11004",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "(00 90) (312) 438 82 09",
+        ""
+      ],
+      [
+        "Fax Attaché de défense",
+        "(00 90) (312) 441 12 44",
+        ""
+      ],
+      [
+        "SAMU",
+        "112",
+        "Interlocuteur parlant turc"
+      ],
+      [
+        "Ahu Hastanesi Hospital",
+        "+90 252 417 77 77",
+        ""
+      ],
+      [
+        "Yucelem Hopital",
+        "+90 252 222 8040",
+        ""
+      ],
+      [
+        "Shipchandler Mr Cem Ismen",
+        "+90 532 275 16 32 ou +90 533 293 10 49",
+        "Francophone"
+      ],
+      [
+        "Hôpital de la base navale d’Aksaz",
+        "+ 90 255 421 01 61",
+        "Caisson hyperbare"
+      ],
+      [
+        "Caisson hyperbare civil à Bodrum",
+        "+90 252 313 14 20",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie : 0252/4113320. M Barboros KOC : + 90 252 412 0330. Portable : + 90 530 148 72 65. Email : operations@marmariscruiseport",
+    "cp_circulation": "Restriction dans un rayon de 200 km autour de Marmaris. Pas de restriction en 2009 (excursions organisées à Ephèse).",
+    "cp_locales": "Aucun rejet n'est autorisé dans la baie.",
+    "cp_incendie": "",
+    "cp_douane": "Police : 155. Check point à la sortie de la ville durant la nuit.",
+    "cp_autorisations": "Les plongées s’effectuent sous la surveillance des autorités turques qui doivent être informées du jour et de l’heure de chaque plongée dès l’arrivée en escale.",
+    "cultes_lieux": "Seules des mosquées existent dans la province de Muğla.",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "PROVENCE",
+      "Mars 2024"
+    ],
+    [
+      "VAR",
+      "Avril 2014"
+    ],
+    [
+      "SURCOUF",
+      "Novembre 2013"
+    ],
+    [
+      "CHEVALIER PAUL",
+      "Octobre 2013"
+    ],
+    [
+      "CASSARD",
+      "Novembre 2009"
+    ],
+    [
+      "CDT BOUAN",
+      "Mai 2005"
+    ]
+  ]
+}

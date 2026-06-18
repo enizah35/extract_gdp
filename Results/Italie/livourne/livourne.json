@@ -1,0 +1,272 @@
+{
+  "port": {
+    "nom": "livourne",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 43.5417,
+    "lon": 10.3083
+  },
+  "quais": [
+    {
+      "nom": "Quai Andana degli Anelli",
+      "axe": "354 - 174",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Bollards espacés de 20 mètres.",
+      "defenses": "Pas de défenses.",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle de la capitainerie",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Bollards tous les 20 mètres.",
+      "defenses": "Très bien défendu.",
+      "coupee": ""
+    },
+    {
+      "nom": "Calata Sgarallino",
+      "axe": "",
+      "type": "plein",
+      "longueur": "220",
+      "hauteur": "",
+      "bollards": "Huit bollards régulièrement espacés (environ 25 mètres).",
+      "defenses": "Défendu par de petites défenses cylindriques (1 mètre de diamètre) enfilées sur des chaînes.",
+      "coupee": "Coupées fournies par le port étaient vieilles (en bois) mais dans un état correct."
+    },
+    {
+      "nom": "Quai Calata Punto Franco",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Correctement défendu. L’extrémité sud-ouest ne possède pas de défense.",
+      "coupee": ""
+    },
+    {
+      "nom": "Moles Elba et Capiteneria",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Très bien défendus par des défenses bélier d'un m2 environ.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "BEAUTEMPS-BEAUPRE",
+      "Août 2021"
+    ],
+    [
+      "BISON",
+      "Octobre 2011"
+    ],
+    [
+      "ETOILE",
+      "Juillet 2011"
+    ],
+    [
+      "ARAGO",
+      "Mars 2011"
+    ],
+    [
+      "CDT DUCUING",
+      "Mars 2011"
+    ],
+    [
+      "PLUTON",
+      "Novembre 2010"
+    ],
+    [
+      "LYRE",
+      "Juin 2010"
+    ],
+    [
+      "SOMME",
+      "Juin 2008"
+    ],
+    [
+      "CAPRICORNE",
+      "Mars 2008"
+    ],
+    [
+      "GREBE",
+      "Mars 2008"
+    ],
+    [
+      "GEAOM",
+      "Avril 2007"
+    ],
+    [
+      "GREBE",
+      "Décembre 2006"
+    ],
+    [
+      "VERSEAU",
+      "Mars 2006"
+    ],
+    [
+      "CDT BOUAN",
+      "Décembre 2005"
+    ],
+    [
+      "ARAGO",
+      "Août 2005"
+    ],
+    [
+      "DUQUESNE",
+      "Mars 2005"
+    ],
+    [
+      "GREBE",
+      "Mars 2005"
+    ],
+    [
+      "SABRE",
+      "Janvier 2005"
+    ],
+    [
+      "ORAGE",
+      "Novembre 2004"
+    ]
+  ],
+  "photos": [
+    "photos/amers-entree-port-livourne.jpeg",
+    "photos/amers-entree-port-pilastro-vegliaia.jpeg",
+    "photos/amers-maritime-phare-livourne-curvilinea.jpeg",
+    "photos/amers-torretta-digue-curviligne-livourne.jpeg",
+    "photos/bateau-meteorologique-quai-livourne-beaupre.jpeg",
+    "photos/bateau-militaire-quai-livourne-forklift.jpeg",
+    "photos/bateaux-pilotes-port-livourne.jpeg",
+    "photos/bateaux-port-livourne-quai-ensoleille.jpeg",
+    "photos/bollards-defenses-quai-port-livourne.jpeg",
+    "photos/bouee-abimee-quai-livourne-a1.jpeg",
+    "photos/ferry-moli-capitania-sud-livourne.jpeg",
+    "photos/feu-vert-digue-port-livourne.jpeg",
+    "photos/feu-vert-digue-velitia-port-livourne.jpeg",
+    "photos/gratteciel-repere-port-grebe-livourne.jpeg",
+    "photos/mesurage-captanerie-porto-guardia-costiera.jpeg",
+    "photos/panorama-clocher-cupole-port-livourne.jpeg",
+    "photos/phare-et-cranes-port-livourne.jpeg",
+    "photos/phare-molo-difesa-port-livourne.jpeg",
+    "photos/remorqueur-entrant-port-livourne.jpeg",
+    "photos/remorqueur-port-livourne-marina-fond.jpeg",
+    "photos/vigie-nord-molo-mediceo-gerbe.jpeg",
+    "photos/vue-aerienne-port-livourne-bateaux.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "43.5417, 10.3083",
+    "port_apercu": "Livourne, ville industrielle et portuaire de Toscane, est située au sud de l'embouchure de l'Arno. Chef-lieu de la province, elle abrite l'Académie Navale Italienne. Son port, en constante expansion, est un hub pour les porte-conteneurs et les ferries vers la Corse. Proche de Pise (21 km) et Florence (110 km), Livourne offre des liaisons ferroviaires fréquentes vers ces villes.",
+    "att_carac": "Les amers remarquables incluent l'île de Gorgone, la Torre del Boccale et le phare principal molo di Difesa. Deux chenaux d'accès existent : un au nord et un au sud, ce dernier accessible aux bâtiments de tirant d'eau importants (20 à 30 pieds). Le courant du nord, estimé à 2 nœuds, et le vent violent du sud-ouest (Libeccio) sont des caractéristiques notables.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "PORT CONTROL",
+        "",
+        "Contact une heure avant l'arrivée"
+      ],
+      [
+        "LIVORNO PILOT",
+        "",
+        "Contact une heure avant l'arrivée"
+      ]
+    ],
+    "ep_salut": "21 coups de canon depuis la batterie de l'Académie Navale.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF",
+    "ep_pilotage_obs": "Le pilote embarque à l'intérieur des passes par mauvais temps d'Ouest. Certains pilotes peuvent être très directifs.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "11",
+    "ep_remor_obs": "Le port dispose de 11 remorqueurs (9 de 2000 CV, 2 de 1000 CV). Les remorqueurs peuvent être trop puissants pour certains bâtiments.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, Gazole",
+    "rav_comb_obs": "Les livraisons de combustibles ne sont pas honorées entre le vendredi 17h00 et le lundi 08h00. Le ravitaillement est effectué par camion citerne équipé d’une pompe d’un débit d’environ 30m3/h.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Tous les quais possèdent des bouches d'eau. Seuls les raccords NATO sont utilisables.",
+    "rav_elec_dispo": "Partiel",
+    "rav_elec_spec": "380V/50 Hz",
+    "rav_elec_obs": "Le seul point de branchement électrique à quai (môle Médicis) est réservé aux bâtiments de commerce.",
+    "med_ssp": "Ambulances : Publica Assistenza (88 88 88), Misericordia (88 33 33).",
+    "med_hopitaux": "Hôpital civil : Viale Alfieri 36 - 57100 Livorno, Tél : 418 111 (standard), 418 329 (urgences), 418 337 (réanimation).",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "897190",
+        ""
+      ],
+      [
+        "Consulat de France",
+        "00 39 0586/88 23 48",
+        "Secrétaire Mlle MORUCCI"
+      ],
+      [
+        "Hôpital civil",
+        "418 111",
+        "Standard"
+      ],
+      [
+        "Urgences médicales",
+        "418 329",
+        ""
+      ],
+      [
+        "Réanimation",
+        "418 337",
+        ""
+      ],
+      [
+        "Publica Assistenza (ambulances)",
+        "88 88 88",
+        ""
+      ],
+      [
+        "Misericordia (ambulances)",
+        "88 33 33",
+        ""
+      ],
+      [
+        "Infirmerie de l'Académie Navale",
+        "23 89 00",
+        "Opérateur"
+      ],
+      [
+        "Médecin de garde de l'Académie Navale",
+        "23 82 34",
+        ""
+      ],
+      [
+        "Police Secours",
+        "113",
+        "Urgences, incendie, blessé"
+      ],
+      [
+        "Gendarmerie",
+        "112",
+        ""
+      ]
+    ],
+    "cp_autorites": "La capitainerie du port est commandée par le Major Général du port, \"Commandante compamare Livorno\".",
+    "cp_circulation": "Aucune restriction n'est imposée à la circulation du personnel.",
+    "cp_locales": "",
+    "cp_incendie": "La réaction la plus rapide est obtenue par le n° 113.",
+    "cp_douane": "Le poste de douane de l'entrée du port est armé en permanence.",
+    "cp_autorisations": "Plongée : téléphoner à la capitainerie du port (n° militaire : 23 80 29) et prévenir via VHF (12, 13 ou 16) des débuts et fin de plongée.",
+    "cultes_lieux": "De nombreuses églises catholiques. Culte protestant et israélite.",
+    "cultes_cimetiere": "Les cercueils ont été transférés au cimetière militaire de Rome. Seul subsiste un monument aux morts entretenu par les soins du Consulat."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "cp_locales"
+    ],
+    "champs_incertains": []
+  }
+}

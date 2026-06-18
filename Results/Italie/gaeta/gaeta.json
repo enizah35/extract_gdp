@@ -1,0 +1,128 @@
+{
+  "port": {
+    "nom": "gaeta",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 41.2167,
+    "lon": 13.5833
+  },
+  "quais": [
+    {
+      "nom": "Môle SANT' ANTONIO",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2.5",
+      "bollards": "Espacés tous les 20 mètres à environ 80 cm sous le niveau du quai.",
+      "defenses": "Aucune défense sur le quai.",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LA MOTTE PIQUET",
+      "Septembre/Octobre 2004"
+    ],
+    [
+      "THETIS",
+      "Mai 2002"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "41.2167, 13.5833",
+    "port_apercu": "Gaeta est une petite ville italienne de 24 000 habitants située sur la côte ouest, entre Rome et Naples. Connue pour son riche patrimoine historique et ses plages, elle est un site touristique majeur de la région. La ville offre des équipements modernes et une hospitalité traditionnelle.",
+    "att_carac": "La côte de la baie de Gaeta offre une bonne image radar, notamment en venant de l'ouest ou du sud-ouest. Les principaux amers sont le phare du Monte Orlando, le feu rouge de la pointe Dello Stendardo et le clocher S.Maria la Noce. La carte 1964 de la baie est suffisante pour l'arrivée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "8 MHz",
+        "8",
+        "Journée"
+      ],
+      [
+        "2 MHz",
+        "2",
+        "Nuit"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16, dégagement canal 12",
+    "ep_pilotage_obs": "La pilotine est blanche à coque noire et porte l'inscription 'PILOTI'. Les pilotes parlent anglais et français.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Un remorqueur civil est présent à l'arrivée et au départ. Il est utilisé en pousseur pour l'accostage.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Bouche d'alimentation sur le quai avec raccord OTAN à vis. Pression faible, bord alimenté par hydrophore.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/60Hz triphasé, intensité max. 300A",
+    "rav_elec_obs": "Présence d'une barge flottante équipée de groupes électrogènes.",
+    "med_ssp": "Infirmerie de la base militaire pendant les heures ouvrables. Polyclinique de Gaeta. Ambulance Lazio Soccorso à Formia - Tel: 0771 770 770 24H/24.",
+    "med_hopitaux": "Infirmerie sur la base militaire, Polyclinique de Gaeta, Hôpital AZIENDA USL LATINA Via APPIA LATO - NAPLES. Tel: 0771 7791, Centre hyperbare S.S PONTINA 148 - LATINA. Tel: 0773 6511.",
+    "telephones": [
+      [
+        "Capitainerie du port",
+        "0771 460100",
+        ""
+      ],
+      [
+        "Base OTAN",
+        "0771 460559",
+        ""
+      ],
+      [
+        "Pompiers",
+        "915",
+        ""
+      ],
+      [
+        "Ambulance Lazio Soccorso",
+        "0771 770 770",
+        "24H/24"
+      ],
+      [
+        "Hôpital AZIENDA USL LATINA",
+        "0771 7791",
+        ""
+      ],
+      [
+        "Centre hyperbare",
+        "0773 6511",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port - Tel: 0771 460100, Base OTAN - Tel: 0771 460559",
+    "cp_circulation": "Les permissionnaires sortent par la porte de l'arsenal située en face du bâtiment. Ils doivent être munis de la photocopie de leur carte d'identité.",
+    "cp_locales": "",
+    "cp_incendie": "Pompiers - Tel: 915",
+    "cp_douane": "Faction assurée par les militaires italiens à la porte de l'arsenal et les carabinieri.",
+    "cp_autorisations": "Autorisation de mise à l'eau des plongeurs avec un préavis préalable au responsable de la base OTAN et de la capitainerie du port.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.75,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "cp_locales",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "port": {
+    "nom": "golcuk",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 40.7222,
+    "lon": 29.825
+  },
+  "quais": [
+    {
+      "nom": "Quai 1",
+      "axe": "216°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses carrées à poste fixe disposées tous les deux mètres.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 2",
+      "axe": "216°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses carrées à poste fixe disposées tous les deux mètres.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 3",
+      "axe": "216°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses carrées à poste fixe disposées tous les deux mètres.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 4",
+      "axe": "216°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses carrées à poste fixe disposées tous les deux mètres.",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 5",
+      "axe": "216°",
+      "type": "plein",
+      "longueur": "140",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses carrées à poste fixe disposées tous les deux mètres.",
+      "coupee": ""
+    }
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "40.7222, 29.8250",
+    "port_apercu": "Golcuk est une base navale turque située en Anatolie, dans la province de Kocaeli, au fond du golfe d'Izmit. Elle a été construite en 1934 et est la plus grande base navale de Turquie. La base est moderne et bien entretenue, avec des infrastructures militaires permettant le soutien logistique de la flotte turque.",
+    "att_carac": "L'arrivée dans le port de Golcuk s'effectue après un chenalage d'une vingtaine de nautiques dans le golfe d'Izmit. Le golfe s'étend sur 27 nautiques d'Ouest en Est et se compose de trois bassins naturels séparés par deux passages resserrés. Pas de courant observé.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 8",
+    "ep_pilotage_obs": "Un officier de liaison peut être embarqué pour faciliter les communications. Un pilote civil peut être embarqué sur demande.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Le port dispose d'un remorqueur côtier, de deux remorqueurs portuaires et de trois pousseurs.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Pas de possibilité de faire le plein de combustible à quai pour des raisons de sécurité. Possible au mouillage.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Eau de la ville non potable, consommer de l’eau en bouteilles. Javellisation de l'eau nécessaire.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "440V 60 Hz",
+    "rav_elec_obs": "Nécéssité d'employer un adaptateur (prises Hazmeyer avec connexion directe). Nombreuses coupures de courant.",
+    "med_ssp": "Infirmerie de garnison sur la base navale (téléphone marine : 3051).",
+    "med_hopitaux": "Hôpital naval situé sur la base (téléphone : (90) 414 67 99, urgences : 07, officier de garde : 3815).",
+    "telephones": [
+      [
+        "Ambassadeur de France à Ankara",
+        "(00 90) 312 455 45 45",
+        ""
+      ],
+      [
+        "Consul Général de France à Istanbul",
+        "0 (212) 243 18 52 - 0 (212) 243 18 53",
+        ""
+      ],
+      [
+        "Attaché de Défense près l'Ambassade de France en Turquie",
+        "312 491 79 09",
+        ""
+      ],
+      [
+        "Mission militaire à Ankara",
+        "19 90 312 438 82 09 et 438 87 51",
+        "Fax : 19 90 312 441 12 44"
+      ],
+      [
+        "Association Démocratique des Français à l’Etranger (ADFE)",
+        "(0212)243.37.17",
+        ""
+      ],
+      [
+        "Fédération Nationale des Anciens Combattants Résidant hors de France",
+        "(0212)248.42.58",
+        ""
+      ],
+      [
+        "Le Souvenir Français",
+        "(0212)248.42.58",
+        ""
+      ],
+      [
+        "Union des Français de l’Etranger",
+        "(0212)248.89.18",
+        ""
+      ]
+    ],
+    "cp_autorites": "VA BALKIS, Commandant la base navale de GOLCUK. VA OZBEY, Commandant la force de guerre des mines turque. CV GULLAPOGLU, Commandant une flottille de la guerre des mines.",
+    "cp_circulation": "Une liste de tous les membres d’équipage des bâtiments doit être fournie à l’arrivée. Cette liste est renouvelée chaque jour. Un exemplaire est déposé à la porte d’accès la plus proche (EAST 1 GATE) et un autre au poste de contrôle intermédiaire (SHIPYARD A ENTRANCE).",
+    "cp_locales": "Les militaires Turcs sont très respectueux de la hiérarchie. De nuit, des patrouilles nautiques avec embarcations sont effectuées par les Turcs. Les bâtiments turcs sont fortement gardés.",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "passages": [
+    [
+      "LOIRE",
+      "Mars 1999"
+    ]
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "port": {
+    "nom": "tarragone",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 41.1122,
+    "lon": 1.2456
+  },
+  "quais": [
+    {
+      "nom": "Quai Costa",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Défenses Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai NAVARRA",
+      "axe": "",
+      "type": "plein",
+      "longueur": "440",
+      "hauteur": "14.4",
+      "bollards": "Tous les 15 mètres",
+      "defenses": "Défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Dique Rompeolas",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 23m",
+      "defenses": "Défenses cylindriques",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle ARAGON",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 20m",
+      "defenses": "Pneus reliés par de la ferraille",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Costa",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de REUS",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de LLERIDA",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pantalon EMPETROL",
+      "axe": "165",
+      "type": "creux",
+      "longueur": "1180",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Pantalon ASESA",
+      "axe": "165",
+      "type": "creux",
+      "longueur": "600",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CMT LYRE",
+      "Novembre 2018"
+    ],
+    [
+      "RC BISON",
+      "Juin 2015"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Avril 2015"
+    ],
+    [
+      "CDT BOUAN",
+      "Septembre 2014"
+    ],
+    [
+      "VAR",
+      "Mai 2012"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-francais-quai-tarragone-port.jpeg",
+    "photos/bateau-garde-civile-port-tarragone.jpeg",
+    "photos/bateau-militaire-pont-port-tarragone.jpeg",
+    "photos/bateau-militaire-quai-port-tarragone-2.jpeg",
+    "photos/bateau-militaire-quai-port-tarragone-3.jpeg",
+    "photos/bateau-militaire-quai-port-tarragone.jpeg",
+    "photos/bateau-militaire-quai-tarragone-p679.jpeg",
+    "photos/bateau-militaire-quai-tarragone.jpeg",
+    "photos/bateau-pilotage-port-tarragone.jpeg",
+    "photos/bateaux-pont-levant-port-tarragone.jpeg",
+    "photos/bateaux-quai-promenade-tarragone.jpeg",
+    "photos/blason-prefet-maritime-mediterrannee.jpeg",
+    "photos/bouee-protection-quai-port-tarragone.jpeg",
+    "photos/brouillard-activite-port-tarragone.jpeg",
+    "photos/brouillard-cranes-port-tarragone.jpeg",
+    "photos/cargo-quai-port-tarragone.jpeg",
+    "photos/crane-navire-quai-port-tarragone.jpeg",
+    "photos/entretien-quai-tuyaux-tarragone.jpeg",
+    "photos/grue-et-jetee-port-tarragone.jpeg",
+    "photos/jetee-commerciale-port-tarragone.jpeg",
+    "photos/marins-manuvrant-port-tarragone-accostage.jpeg",
+    "photos/navire-militaire-entree-port-tarragone-2.jpeg",
+    "photos/navire-militaire-entree-port-tarragone.jpeg",
+    "photos/patrouilleur-militaire-quai-tarragone-p679-2.jpeg",
+    "photos/patrouilleur-militaire-quai-tarragone-p679.jpeg",
+    "photos/phare-collinaire-port-tarragone-batiments.jpeg",
+    "photos/phare-entree-port-tarragone.jpeg",
+    "photos/piliers-levants-entree-port-tarragone.jpeg",
+    "photos/plan-amarrage-darsena-varadero.jpeg",
+    "photos/plan-amarrage-port-tarragone-balises.jpeg",
+    "photos/plan-approche-port-tarragone-amers-balises.jpeg",
+    "photos/plan-dragage-darsenes-port-tarragone.png",
+    "photos/proue-bateau-drapeau-port-tarragone.jpeg",
+    "photos/quai-barge-fenders-port-tarragone.jpeg",
+    "photos/raccord-carburant-quai-tarragone.jpeg",
+    "photos/raccord-hydrant-quai-port-tarragone.jpeg",
+    "photos/remorqueur-accompagnant-navire-port-tarragone.jpeg",
+    "photos/remorqueur-port-tarragone-assistance-maritime.jpeg",
+    "photos/robinet-incendie-quai-tarragone.jpeg",
+    "photos/rollercoaster-plage-tarragone-panorama.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "41.1122, 1.2456",
+    "port_apercu": "Tarragone, située en Espagne, est la capitale de la province catalane la plus méridionale. C'est un port majeur de la Méditerranée occidentale, divisé en plusieurs zones : port pétrolier, port de commerce, port de pêche et port de plaisance. La ville est entourée de stations balnéaires et possède une riche histoire romaine.",
+    "att_carac": "La passe d'entrée du port est large et profonde, sans alignement d'entrée. Les amers portuaires sont peu visibles de jour. Une zone de mouillage interdit s'étend au sud du terminal pétrolier. Les courants et houles peuvent affecter l'accostage.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "14",
+        "156.700",
+        "Pilotage"
+      ],
+      [
+        "16",
+        "156.800",
+        "Pilotage"
+      ],
+      [
+        "74",
+        "156.725",
+        "Capitainerie"
+      ],
+      [
+        "12",
+        "156.600",
+        "Pilotage"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 14, 16",
+    "ep_pilotage_obs": "Les pilotes sont disponibles 24h/24 et parlent anglais et français. Ils sont compétents mais peuvent être directifs.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "8",
+    "ep_remor_obs": "Les remorqueurs sont disponibles et peuvent être utilisés en pousseurs. Ils sont habitués aux bâtiments de fort tonnage.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Mazout, Gazole",
+    "rav_comb_obs": "Bouches sur le quai du môle transversal et au quai pétrolier. Ravitaillement possible par barge ou remorqueurs.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Prises d'eau sur les quais, mais souvent en mauvais état. Qualité moyenne à médiocre.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "125 V - 220 V/50 Hz",
+    "rav_elec_obs": "Prises de courant sur tous les quais.",
+    "med_ssp": "Centre médical du port : 22.99.00",
+    "med_hopitaux": "Hôpital SANTA TECLA : +34 977 25 99 00",
+    "telephones": [
+      [
+        "Capitainerie du port civil",
+        "977.24.09.55",
+        ""
+      ],
+      [
+        "Pilotes du port",
+        "977.24.02.07",
+        ""
+      ],
+      [
+        "Tarragone port control (bureaux)",
+        "977.25.94.25",
+        ""
+      ],
+      [
+        "Tarragone port control (urgences)",
+        "977.25.94.24",
+        ""
+      ],
+      [
+        "Officier de service",
+        "23.20.11",
+        ""
+      ],
+      [
+        "Urgences (tour de contrôle)",
+        "22.99.00",
+        "Accessible 24h/24"
+      ],
+      [
+        "Ambassade de France à Madrid",
+        "(00 34) 91 423 89 00",
+        ""
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        ""
+      ],
+      [
+        "Bureau de renseignements du tourisme",
+        "23.89.22",
+        ""
+      ],
+      [
+        "MELIA - Agence de voyage",
+        "20.42.90 - 20.56.67",
+        ""
+      ],
+      [
+        "VIAJES EQUADOR - Agence de voyage",
+        "22.62.52",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitaine de vaisseau, commandant militaire du port de Tarragone. Président du port, officier de service, président de la \"Deputación\", maire de Tarragone, président du tribunal, délégué du gouvernement, gouverneur militaire, colonel commandant la base aérienne de REUS.",
+    "cp_circulation": "L'entrée du port est gardée. Présentation de la carte d'identité ou d'un badge peut être demandée. Les taxis sont autorisés à rentrer dans l'enceinte du port.",
+    "cp_locales": "Un plan d'évacuation (plan PLASEQTA) existe en raison des installations pétrochimiques.",
+    "cp_incendie": "Urgence : 22.99.00. Plus de 300 extincteurs et bouches à incendie sont répartis le long des quais.",
+    "cp_douane": "Douane située dans le port. La police locale est ferme et virulente en cas d'incident.",
+    "cp_autorisations": "Plongée autorisée sous coque après accord du Commandant de la Marine. Prévenir les autorités portuaires sur VHF 14 et 74 avant chaque plongée.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.875,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "quais[3].type",
+      "quais[5].type",
+      "quais[6].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[2].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.700)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.725)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      },
+      {
+        "champ": "quais[1].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai NAVARRA: 14.4)"
+      }
+    ]
+  }
+}

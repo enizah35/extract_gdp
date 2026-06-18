@@ -1,0 +1,950 @@
+### SOURCE: Koper.doc
+
+Guide particulier du port de Koper
+(Slovénie)
+
+Edition : 1994 
+                                                   
+Dernière correction :                                       
+Mars 2014
+			                                                	
+
+Derniers bâtiments ayant fait escale dans ce port :
+PM L’HER:                                                                  Mai 2000
+JEAN BART:                                                               Juillet 2001
+PLUTON :         				    	Avril 2008
+CDT BIROT :					Mars 2009
+LYRE :						Juin 2011
+ORION :					Février 2014
+PLUTON :					Juin 2017
+TAAPE                                                                        Février 2018
+LYRE						Septembre 2021
+CDT BOUAN					Décembre 2024
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+La Slovénie, ancienne république yougoslave, est un petit état de l'Europe centrale de  20000 km² limitrophe de l'Italie, de l'Autriche, de la Hongrie et de la Croatie. Elle a fait scission de la fédération en 1991 à la suite d'une courte guerre de dix jours contre l'armée fédérale yougoslave. La jeune démocratie de type parlementaire et multipartite n'a pas été soumise à des conflits interethniques comme d'autres états de l'ex-Yougoslavie. Elle a été reconnue comme état souverain par la communauté internationale (dont la France) dès le début de l'année 1992. Sa population d’environ 2, 2 millions d'habitants, est très homogène. Les minorités, représentant moins de 10 % de la population, sont principalement italienne et hongroise. Son unité s'est aussi forgée grâce à sa langue propre, le slovène. La plupart des habitants parlent également l'anglais, l'italien et l'allemand.
+Au cours de son histoire, la Slovénie a subi une occupation austro- hongroise et vénitienne pour sa partie littorale. Elle en a conservé des traces architecturales importantes mais aussi un esprit occidental et germanophile. Sa partie nord, montagneuse et superbe, est très semblable aux paysages autrichiens. On y trouve le point culminant de l'ex-Yougoslavie. Cette montagne fait partie d'une chaîne de trois pics nommée " Triglav " qui est l’emblème du pays et que l'on retrouve sur le drapeau slovène. L'autre symbole est la feuille de tilleul.
+Economiquement, la Slovénie est dans un état satisfaisant par rapport à d'autres pays de l'Est. Elle est nettement plus développée que toutes les autres ex-républiques yougoslaves. Son indépendance et la guerre civile lui ont néanmoins fermé beaucoup de marchés dans ces républiques. Son industrie automobile est significative et possède de nombreuses affinités avec l'industrie française (Renault & Citroën). La société a, jusqu'à maintenant, été préservée des nombreux fléaux (drogue, prostitution...) qui frappent ces nouveaux pays libres.
+Ce petit pays côtier de l'Adriatique du nord possède 46 kilomètres de côtes. Koper est le port principal et commercial. Les eaux territoriales, coincées entre celles de l'Italie et de la Croatie sont l'objet de tensions diplomatiques ; la flotte de pèche slovène ne peut pas librement travailler dans les eaux croates. La marine de guerre est très réduite et ne comporte, pour le moment, qu'une seule embarcation de type zodiac. Un contentieux existe également avec la Croatie au sujet de l'emploi de la centrale nucléaire de KRSKO. L'Italie exerce des revendications territoriales sur la Slovénie. Le tracé des frontières entre ces deux pays est fixé par l'accord Dossimo de 1975, reconnu par la France.
+Capitale de la Slovénie, Ljubljana, est forte de ses 280 000 habitants. C'est dans cette ville estudiantine que sont nées les idées d'indépendance, de démocratisation et d'ouverture économique du pays. On y a toujours critiqué la mollesse du pouvoir et la faiblesse des institutions de l'ex-Yougoslavie.
+La vieille ville de Koper est très italienne, avec ses vieux quartiers typiques. Elle prend des allures de véritable musée avec ses demeures du XVème. Hélas, le développement de son industrie dans la partie moderne en fige un peu le charme. En plein centre ville, se trouve une splendide loggia de style gothique vénitien du XVème siècle. Le palais Tacc, toujours dans la vieille ville, de style Renaissance, présente une collection de peintures italiennes du XVIème siècle. De nombreux bars et quelques restaurants jalonnent la vieille ville piétonne.
+Juin 2017 – Pluton : Arbitrage rendu par la cour de La Haye le 29/06/17 sur le différend croato-slovène portant sur la baie de Pirana et l’accès aux eaux territoriales. Jugement rendu en faveur des slovènes (non reconnu par les croates).
+
+ATTERRISSAGE
+
+ 
+
+2.1. Documentation à utiliser
+- Cartes anglaises 1471 et 1426 (à demander au SHOM).
+   
+- GB 1461 -  GB 1426 - SL1440
+- ENC SI3TZ003 – SI500001
+- NP 47 Mediterranean Pilot Volume 3
+- LB : Méditerranée occidentale (du détroit de Gibraltar au canal de Sicile) – Syrie - Liban.
+
+2.2. Caractéristiques particulières
+Atterrissage au radar à 11 M de la pointe de RT FAR.
+- Amers 1 – 2 – 3 - 4
+- Amers 5 -6 -7
+La côte slovène est bien découpée à la distance de 11 M et donne une bonne image radar.
+Conforme aux cartes anglaises 1471 et 1426.
+Mai 2000 : lors de l’escale du « PM L’HER », les éléments suivants ont été observés :
+- Le poste RO-RO sur la carte GB 1426 à la position 45°33.04N et 013°44E n’existe plus. Ce poste (1A VEZ) sert de base pour les trois remorqueurs de port, KIKLOP, KOMET et MARS(plan C). 
+- Les silos portés sur la carte GB 1426 à la position 45°33.42N et 013°44.4E n’existent pas. En revanche, on trouve à cette même position un groupe de citernes.
+Juillet 2001 "Jean Bart": Lors de l'arrivée en escale, une bouée marque spéciale était mouillée dans le 336 de la pointe MADONA pour 1,22 nautique.
+
+Lyre Septembre 2021 :
+La petite église servant de relèvement constant pour une route d’entrée au 116.5° se voit mal, elle est alignée avec de grands immeubles et surtout le matin quand le soleil est placé derrière. Le but de cette route était d’avoir un amer et non une bouée de chenalage fictive comme préconisé dans les IN.
+D’importants travaux de prolongement sur la partie Nord du terminal containers sont en cours. 
+Pose des piliers métalliques pour les supports (septembre 2021).
+
+CDT BOUAN – Décembre 2024 :
+Chenalage
+Le chenal d’entrée est bien balisé, il est dragué à 15m. La vitesse est limitée à 6nd, cependant avec l’autorisation du pilote nous avons pu chenaler à 7.5nd (AV1).
+
+2.3. Mouillages extérieurs
+La baie est accessible aux navires de toutes dimensions mais le mouillage n’y est pas recommandé; les fonds de vase jaune ne sont pas, en général, de bonne tenue.
+Par vents de Nord-Est (Bora), le meilleur mouillage est par 18 à19 m d’eau, dans l’Ouest ou le sud-Ouest du couvent de Sveti Nikola. Les petits navires peuvent mouiller par 8 à 10 m d’eau, dans le Sud de couvent. Le mouillage devant la côte Sud de la baie est déconseillé à cause des vents de Nord et d’Ouest.
+De nombreux navires sont au mouillage devant Koper au point de prise de pilote. Tous ces navires sont au mouillage d’attente dans le nord de la baie. Ils ne gênent pas le chenal d’accès.
+
+2.4. Heure en service
+Alfa en hiver, Bravo en été du dernier dimanche de mars au dernier dimanche d’octobre.
+
+2.5. Veille radio
+Port : VHF 16 puis dégagement 12 sur demande du port
+Pilote : VHF 8 (Capitainerie - Pilotage)
+
+Lyre Septembre 2021 : 
+A 23H30 LT (9 heures avant son arrivée) et à une distance de 28 nq de Koper dès la sortie du DST Croate Nord ; « Koper Pilot Station » a contacté la LYRE sur VHF 16 puis dégagée 12 afin de confirmer notre ETA du lendemain. 
+Montrant ainsi qu’une veille attentive est effectuée sur les approches côtières Slovènes. 
+Le bâtiment émettait AIS « FRENCH WARSHIP » 
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à terre.
+
+3.2. Pilotage
+Appel de KOPER PORT CONTROL sur VHF 16 puis dégagement sur 12 une heure avant l’heure prévue de prise de pilote. La prise de contact avec le pilote se fait directement sur 8, sur demande du port de KOPER.  Rappel à 2 nq du point d’embarquement. Le pilote embarque entre la « fairway buoy » et le port. Toutes les communications ont eu lieu en anglais.
+Il faut insister pour avoir un interlocuteur à l’appel de « KOPER PORT CONTROL ».
+A contrario, aucunes difficultés pour joindre le service de pilotage.
+La pilotine est une vedette de 8m à coque bleue avec un P rouge sur fond blanc, ses superstructures sont blanches. Elle est équipée d'un GPS, d'un radar plein jour, d'un sondeur numérique.
+La prise de pilote est obligatoire pour les navires de plus de 500 t.
+
+TAAPE Février 2018
+Le pilotage était obligatoire, appareillage et accostage. Ils sont compétents et se sont très bien adaptés aux exigences du bord. Contact 2 heures avant l’accostage. A l’heure à la prise de pilote.
+
+Lyre Septembre 2021
+Pilotine : vedette de 8 mètres environ à coque bleue et superstructure blanche portant les inscriptions « PILOT » en noir et un P noir sur le toit. 
+Elle est équipée d’un petit radar de navigation et d’un projecteur.
+Une deuxième d’environ 10m a également été aperçue avec équipements similaires, même couleur mais avec un P blanc sur fond bleu.
+
+CDT BOUAN – Décembre 2024 :
+Avant d’arriver à KOPER, quelques navires de commerces sont au mouillage, dont certains sont hors zones de mouillages. 
+3.3. Remorquage
+Le pilotage est obligatoire pour les navires de plus de 500 tonneaux de jauge brute. Prévenir le service de pilotage au moins 24 heures à l’avance par ‘’Luka Koper’’. Le port dispose de 3 remorqueurs, un de 2000 CV (orange) et deux de 4000 CV (verts). Ils sont très efficaces manœuvrent bien, et sont équipés pour la lutte contre les incendies ils arrivent après appel sur VHF 16 (jour et nuit). En avril 2008, seuls les deux remorqueurs 2000 CV (orange) ont été observés.
+Les remorqueurs d’une puissance de 4000 chevaux sont de couleur coque verte et fournissent la remorque, les remorqueurs de 2000 chevaux sont de couleur coque orange et ne fournissent pas la remorque.
+En juin 2017 le Pluton a observé 4 remorqueurs de couleur orange.
+
+TAAPE Février 2018
+4 remorqueurs de forte puissance (~80 tonnes) de propulsion voith-schneider étaient présents. Lors des manœuvres observées sur les bâtiments de commerce, ils ont montré de très bonnes capacités manœuvrières
+
+Lyre Septembre 2021 : Liste des remorqueurs présents à Koper
+Nom remorqueur
+Indicatif radio
+IMO
+
+MERCUR
+S5EK2
+9801823
+
+NEPTUN
+S5EK8
+9584932
+
+ZEUS
+S5EK9
+9395513
+
+MAKS
+S5EC2
+9161924
+
+WOTAN
+S5ER8
+7305992
+
+SIRIUS
+S5ER9
+7612632
+
+
+
+
+3.4. Conditions d'accostage
+Les bâtiments de guerre sont prévus accoster dans le bassin n°1. Les autres bassins (2 et 3) sont a priori réservés aux bâtiments de commerce. Un faible courant de SW est observé en entrant dans le bassin n°1
+Le bassin est dragué à 8m.
+
+Mars 2009 : L’aviso Commandant Birot était accosté bâbord au quai des passager du port de Koper. Les fonds sont faibles (7m) a ce quai et remontent rapidement à proximité de la marina. Marnage de 1 mètre observé dans le port de Koper.
+Février 2014 : L’Orion était accosté bâbord à quai au quai à passagers n°1A. Le quai est bien défendu et l’amarrage facilité par la présence de bollards espacés de 15m environ.
+Le quai est bien abrité et adapté pour un CMT.
+Juin 2017 : Le Pluton était accosté tribord à quai au quai à passagers n°1A. Le quai est mal abrité lors de coups de Bora ou même de forts grains venant de l’W. La mer se lève rapidement sur une courte de durée, mais elle est capable de malmener le bâtiment ainsi que les embarcations à couple ou embossées. A titre d’exemple, lors de fort grain, la marine Slovène a appelé les pompiers en urgence afin de vider une de leur embarcation semi-rigide qui était entre deux eaux.
+TAAPE Février 2018 : 
+Le bâtiment était accosté babord à quai au quai n°1A. Durant les 3 jours d’escale le Bora (NE) a soufflé entre 20 et 25 nd (rafales pouvant atteindre 40 nd).  Peu de ressac dans le port, globalement ce poste est bien défendu et abrité
+
+Lyre Septembre 2021 :
+Bâtiment accosté au quai 1 Alfa, tribord à quai, cap à l’est. Excellentes conditions météorologiques à l’accostage. Aucun ressac.
+
+3.5. Amarrage
+Le quai des postes 11 et 12 mesure 400 m de long. Il est dragué à 8m minimum (sur sa partie ouest) et très bien défendu : gros pneus au niveau de chaque bollard, un bollard tous les 20 mètres.
+Il faut utiliser les défenses du bord, celles du quai étant trop basses.
+Quai au « Container terminal » du Mole 1 poste 7B :  Le bassin est dragué dans cette partie à 11 mètres. Le bâtiment s’évite devant le bassin avant les deux bouées de chenalage.
+Le « Container Terminal » mesure six cents mètres de long, il est très bien défendu par de nombreuses défenses et des bittes tous les vingt mètres facilitent l’amarrage.
+Quai passager (A1), sud du bassin n°1 : quai plein très bien défendu et neuf (Cf annexe III - XIII)
+longueur : 420 m
+hauteur : 2 à 3 m (selon marnage)
+profondeur mini : 08 m
+numérotation des bollards : d’W en E
+espacement des bollards de couleur rouge: 15 m 
+emplacement des défenses : une sous chaque bollard
+W du quai, présence du port de plaisance avec une forte remonté de fond aux abords. 
+Sous les bollards 1 et 2, les défenses sont des cylindres en caoutchoucs
+Sous les autres bollards, les défenses sont des plaques rigides
+Deux bollards intermédiaires de couleurs jaunes sont disposés entre les bollards rouges 2/3 et 4/5
+
+Lyre Septembre 2021 :
+Le quai est bien défendu par des défenses dynamiques (tous les 20m). Bolards tous les 20m.
+
+Taape février 2018 :
+Le quai est bien défendu par des défenses (tampon espacées tous les 20m). Bolard tous les 20m.
+
+
+
+      
+      
+
+3.6. Equipement des postes d'amarrage
+Taape Février 2018 : 
+Branchement électrique par le quai (380V  - 50 Hz – 125 A). En fonction de la longueur de cable, la position des prises limite le positionnement à quai.
+Ravitaillement en eau douce par le quai.
+Pas de récupération d’eau usée fixe, obligation de le faire par camion.
+
+Lyre Septembre 2021 : 
+Ravitaillement en eau douce par le quai.
+Récupération des eaux noires effectuées par le moyen d’une citerne déposée sur le quai par un camion au début de l’escale. Un personnel est passé chaque jour pour contrôler le niveau.
+Le bâtiment est resté sur courant bord (TAG) durant toute l’escale.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Slovenian Maritime Administration, Ukmarjev trg 2 – 6000 Koper 
+05 6632 100/05 6632 106 (Harbour master office)
+
+Le Directeur du port, est Mr Bruno KORELIC. Un de ses adjoints s'occupe de la mise en place du téléphone.
+Située au début de la jetée à POTNISKO PRISTANISCE, la Capitainerie du Port (PRISTANISKA KAPITANIJA KOPER) dispose d'une vedette  très bien équipée (tel : 066 - 21 - 216).
+La police maritime dépend de la police du port de Koper.
+Pour satisfaire au mieux les demandes des bâtiments, la marine slovène a recours à un agent maritime qui prend en charge toutes les demandes (téléphone, vivre, poubelles eaux...). 
+
+Lyre Septembre 2021 :
+Comme pour toutes les escales précédentes, un périmètre sécurisé (avec plongée préalable) est établi avant l’arrivée du bâtiment. Il est quai surveillé en permanence par deux militaires Slovènes en arme. Un zodiac de la garde côtière slovène effectue également des patrouilles nautiques à des horaires aléatoires le long du bord. (2 personnels à bord).
+
+
+4.2. Circulation du personnel
+Aucun document n’a été demandé pour entrer ou sortir du port.
+Les portes du port restent ouvertes toute la nuit. Les véhicules de location peuvent entrer dans le port sans difficulté. Le vigile de la porte n'est pas pointilleux.
+Les contrôles routiers sont très fréquents pour sensibiliser les conducteurs au port de la ceinture de sécurité.
+
+4.3. Horaire des permissionnaires
+Pas de restrictions imposées par les autorités.
+
+4.4. Tenue des permissionnaires
+Tous les permissionnaires sont en tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+- Pas de patrouille,
+- Pas de lieux interdits.
+
+4.6. Consignes locales
+Néant.
+
+4.7. Incendie
+- Pompiers urbains : GASILSKA BRIGADA KOPER   : 93-112
+- Service incendie du port : 24H/24H (: 066.456.213).
+- 2 remorqueurs (VEGA et ALTAIR) sont très bien équipés pour la lutte contre les incendies et peuvent intervenir sur appel CH 16.
+
+4.8. Douane – Police
+- Douanes CARINA KOPER
+ : UPRAVA 066.32.321.
+ : IZPOSTAVA 066.92.461.
+
+-Police (Policijska postaja Koper)
+Ljubljana cesta 8, -6000 Koper
+ 05 611 67 00
+
+ Police urgence : 
+92 – 113
+
+Chef de la police  : M. BOZIC          
+ : (00386) 066 391 110 (Bureau)     
+ : (00386) 069 624 464 (Privé)
+
+4.9. Autorisations diverses
+Pour les plongées sous coques et des mouvements d’embarcations informer l’officier de liaison 2 heures avant. Puis demander l’autorisation avant le mouvement à l’autorité portuaire « KOPER PORT CONTROL » sur VHF 8 ou 16.
+Une plongée au profit des plongeurs du bord a été organisée par les plongeurs de bord slovènes sur une épave à la position 45°33’25N-013°37’746E .
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a)     Diplomatique et consulaire : 
+Pas de représentant à KOPER, l'ambassade et le consulat de France sont à LJUBJLANA 
+ : (00 386 61) 126 45 25 (ambassade)
+
+Attaché de défense : +43 6 99 16 777 455
+Assistant attaché de défense : +43 6 99 16 777 456
+Ambassade de France à Ljubljana : 01 479 04 07
+
+b) Militaire :
+L'attaché de défense non résident auprès de l'ambassade de France à LJUBJLANA est un officier supérieur de l’armée de terre en poste à Budapest.
+ : (00 43 1) 502 75 184
+c) Personnalités françaises diverses / sociétés françaises
+Pas d’information.
+
+5.2. Autorités locales
+- Député-Maire de la ville.
+- Commandant de la 43ème section de la défense territoriale.
+- Chef de la police.
+- Général Commandant le 4ème district.
+
+5.3. Visites
+Juillet 2001: JEAN BART: Le commandant a rendu visite :
+- au premier adjoint du maire de KOPER, Mr DINO PUCER
+au Commander BORIS GERSAK, Chef du détachement naval
+Avril 2008 : Pluton
+Un coquetel a été organisé à bord du Pluton les personnes suivantes étaient présentes :
+M. Anton Anderlic, président de la commission de défense du parlement ;
+M. Mayan Senica, adjoint au directeur de la direction logistique ;
+Capitaine de vaisseau Edi Jeran, chef du bureau de coopération internationale au commandement des forces ;
+Lieutenant Ludovik Kozar, bureau de coopération internationale ;
+Capitaine de frégate Andrej Androjna, commandant du 430ème détachement naval, chef d’état major de la marine slovène ;
+Capitaine de frégate Bojan Pistan ;
+Lieutenant de vaisseau Valdi Pucer, officier de liaison ;
+M. Uros Zorko, traitant France au département de politique de défense ;
+M. Uros Portornik, chargé de l’Europe au département de politique de défense ;
+Colonel Jugovec représentant du commandant des forces armées, deputy joint force commander.
+
+5.4. Presse et information
+* Juillet 2001 : JEAN BART
+-Conférence de presse du commandant en présence des représentants des organismes de presse suivants:.
+-TV KOPER, télévision régionale slovène.
+-Radio KOPER, radio slovène régionale.
+-DELO, quotidien principal, rédaction à KOPER.
+-SLOVENSKA VOJSKA, magazine militaire.
+Avril 2008 - Pluton : conférence de presse le vendredi d’où un reportage diffusé en boucle dès le lendemain sur Pop TV (2ème chaîne privée regardée en Slovénie) et deux articles de presse (DELO/national et PRIMORSKE NOVICE/local). Reportage le samedi par une équipe d’Info TV.
+Mars 2009 : conférence de presse à bord du bâtiment pour 15 journalistes de différents organismes de presse (Internet, journaux libres …)
+Juin 2017 – PLUTON. Reportage TV à bord, avec la presse locale de la ville de Medvode (ville jumelée avec Crest, la ville marraine du bâtiment).
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l’euro depuis juillet 2006.
+
+Juin 2017 – PLUTON.  Avance de solde avant le départ, 90€/pers.
+Septembre 2021 – LYRE. Aucune avance sur solde n’a été donnée avant le départ.
+
+6.2. Postes – Courrier
+Postna poslovalnica, Muzejski trg 3, 05 666 66 90
+Ouvert de 08h00 à 18h00
+(timbrenvers la France = 0.50 €)
+
+Poste centrale :
+adresse : MUZEJESKI TRE ou PIASSALE DEL MUSEO (les indications sont en slovène et italien)
+A 3 minutes à pied de la Marina.
+Horaires d'ouverture :     
+du lundi au vendredi de 07H00 à 19H00.
+samedi de 07H00 à 13H00.
+(non apprécié)
+
+6.3. Téléphone
+Juin 2017 – PLUTON : Indicatif international : +386. Téléphones portables loués par le bord et achat      
+d’une carte SIM prépayées avec 50Go d’Internet 4G (pour utilisation dédiée VPN Intradef).
+Réseau MOBITEL
+Septembre 2021 – LYRE. Une carte prépayée avec 100 Go de data a été mise à disposition du personnel via un réseau wifi bord.	.
+
+6.4. Transports locaux
+Location de voiture :
+Plusieurs succursales de location de voiture à proximité du port de plaisance de KOPER. Ces bureaux sont fermés les dimanches et jours fériés.
+- A KOPER : Autotehna-Istra    Ferrarska, 14        066/391-098 (tarif ex : R 19=10.400SIT/j).
+- A PORTOROZ : Credex, Lucija, Seca, 194a   386/66/70-993.
+- HERTZ : Pristaniska 15 066/22558.
+Juillet 2001 : prêt gracieux de 4 véhicules Xantia par M.WALCH (directeur CITROEN Slovénie) pour la durée du séjour.
+Mars 2009 : Prêt gracieux d’une Citroën C6 par le directeur de Citroën en Slovénie au commandant
+Septembre 2021 – LYRE. Comme pour les escales précédentes, prêt gracieux d’une Renault Talisman par le directeur de Renault en Slovénie, au commandant. 
+Taxi : 
+Les taxis ne sont pas difficiles à trouver. Il faut compter 30 euros pour aller jusqu’à PORTOROZ. Il est préférable de négocier le prix de la course avant le départ.
+Circulation :
+Un autoroute permet d’accéder à LUBLJANA en mois d’une heure et demie. Il est aussi possible de s’y rendre par un service de bus ou par le train.
+RAVITAILLEMENT
+
+7.1. Combustible
+Juillet 2001: Le JEAN BART a été ravitaillé par barge par la société AGIP PETROLI.
+Mars 2009 : le CDT BIROT a été ravitaillé par barge par la société ENI. Les autorités portuaires se sont montrées pointilleuses sur les procédures d’embarquement visant à limiter les risques de pollution (obturation des goulottes au niveau du point d’embarquement, limitation du débit). Par ailleurs, le bord a du confirmer à plusieurs reprises que la quantité demandée allait bien être totalement embarquée (problème de douane et risque de débordement) avant d’obtenir l’aval du capitaine du port (plus d’une heure d’attente avant d’avoir l’autorisation d’embarquement).
+La barge était en provenance d’Italie (port de Trieste).
+Février 2014 : Le CMT Orion a été ravitaillé par camion citerne de 13 m3 par la Société OMV
+Juin 2017 – PLUTON. Ravitaillement en GO via une barge remorquée d’Italie (30 m3). (Cf annexe III - XIII)
+Septembre 2021 – LYRE. Le bâtiment a été ravitaillé par camion-citerne de 8 m3 en début et fin d’escale par la Société PETROL, débit de 520 l/min, raccord fournis par la compagnie (voir photo)
+
+
+
+7.2. Eau
+Ravitaillement par le quai avec des raccords italiens. La pression est de 4.5 bars.
+Mai 2000 et juillet 2001 : ravitaillement par bouche de quai avec compteur. La qualité de l’eau est bonne.
+Avril 2008 : Pluton  Une alimentation par le quai a été mise en place à l’aide d’un raccord OTAN fourni par le port, qui a par ailleurs installé un compteur.
+Mars 2009 : Ravitaillement par le quai avec des raccords OTAN à oreilles et installation d’un compteur par le port. La pression est faible, le bord est resté sur hydrophore. La qualité de l’eau est bonne.
+Février 2014 : Ravitaillement par le quai par raccord OTAN. Cependant l’addition de deux compteurs (un sur le quai partie port et un sur le quai partie ville) nous donnait la consommation du bateau. Une erreur de 100m3 a été constatée.
+Juin 2017 – PLUTON. Ravitaillement par le quai. (Cf annexe III - XIII)
+Septembre 2021 – LYRE. Ravitaillement par le quai via un compteur (situé derrière un portail fermé à clé), raccord OTAN. Pression satisfaisante.
+
+7.3. Electricité
+Juin 2017 – PLUTON. Branchement sur le quai. Prise type-industriel en 3ph et terre. Câble branché en 3ph + terre 125 A, protégée par disjoncteur 125A. Coffret récent et en bonne état. Défaut d’isolement permanent, très certainement à cause du couplage du transfo de quai. (Cf annexe III - XIII)
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Le shipchandler utilisé est
+"OLMAR"
+OSKRBA LADIJ D.O.O.
+SHIPSUPPLY
+SLOVENIJA
+tel : ++386 66 273 237
+Fax : 066.32.896.
+Il est capable de fournir pratiquement toutes les denrées nécessaires. Prix intéressant pour les fruits et légumes mais assez cher pour les viandes.
+Bonne qualité des produits, horaires respectés rigoureusement.
+
+Mars 2009 – Commandant Birot
+OMNIS d.o.o.General ship supply LtdVojkovo nabrezje 38, PO BOX 1336000 KOPER, SLOVENIJAwww.omnis.sitel:   00 386  5 630 11 56fax:  00 386  5 630 11 57cell: 00 386  41 545 525
+Le shipchandler s'appelle Gregor Furlan. Il ne parle pas français. La communication se fait en anglais.Les prix sont très intéressants et les produits sont de très bonnes qualités.
+
+Avril 2008 et Juin 2017– Pluton :
+
+Septembre 2021 – LYRE.
+Le shipchandler utilisé est :
+MERIDIANA SHIPPING AGENCY D.O.O.
+M. Bertok Mauro
+Tél : ++386 (0)5 6632030/1/2/3/5/6
+Fax : ++386 (0)5 6632034
+bmmeri@atnet.si
+Shipchandler très efficace et sait parfaitement répondre aux différentes sollicitations dans un délai parfois très court.
+
+7.5. Fournitures diverses
+* Ordures :
+Une benne à ordures est présente sur le quai durant toute l’escale. Celle-ci est vidée quotidiennement.
+Juin 2017 – PLUTON. Benne à ordure présente sur le quai pour les ordures ménagères et plusieurs fûts blancs pour les déchets alimentaires. 
+Septembre 2021 – LYRE.
+Deux bennes à ordures on était disposé sur le quai ainsi qu’une benne grise réservée aux déchets alimentaires.
+
+
+* Eau usées :
+Une barge à eaux noire d'une capacité totale de 100 m3 a été amarrée à couple du "JOAO BELLO", lui-même à couple du "JEAN DE VIENNE". La barge est arrivée six heures après l'accostage et a été enlevée deux heures avant l'appareillage.
+Mars 2009 : vidange des caisses à eaux usées par camion tous les jours en milieu d ‘après midi. Refoulement des pompes du bord et mise en place de la manche dans la cuve par la trappe d’accès supérieure.  
+
+Septembre 2021 – LYRE.
+Récupération des eaux noires effectuée par le moyen d’une citerne déposée sur le quai par un camion au tout début de l’escale.
+Récupération des eaux de cales effectuée par un camion.
+
+  
+
+REPARATIONS
+Il existe un dock flottant dans le port d'ISOLA (15 km) (capacité 25000 tonnes).
+On ne peut actuellement qu’y effectuer des travaux de peintures et quelques menus travaux de peinture.
+Décembre 1997 : escale du « LA MOTTE PICQUET » : à la suite d’une fausse manœuvre d’un remorqueur, la barge à eaux usées a heurté la coque et provoqué une brèche d’une longueur de 1 m, le long du bordé. Les réparations ont été réalisées par la société HIDRO KOPER qui a effectué une prestation de bonne qualité.
+Mars 2009 : L’aviso CDT Birot a approvisionné des rechanges pour l’EDO par procédure FIN3 chez un concessionnaire VOLVO-PENTA. Le concessionnaire s’est montré très professionnel et réactif. La concession est située à proximité de la capitainerie dans le port de plaisance.
+Sté NAUTIC Service / info@nautic-service.net / Tel : +386 (0)5 626 10 91
+Juin 2017 – PLUTON. Intervention d’un technicien frigoriste sur réfrigérateur cuisine et refroidissement immunisation. Excellente prestation.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Septembre 2021 – Lyre. Escale effectuée pendant la crise sanitaire du COVID. Port du masque obligatoire à l’intérieur et dès lors que la distanciation sociale ne pouvait plus être respectée. Contrôle aléatoire du pass sanitaire pour accéder aux restaurants.
+
+9.2. Règlement de santé
+Pas de particularités en regard des autres escales.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'existe pas de garde médicale dans l'enceinte du port. Sur KOPER même on bénéficie d'un dispensaire où un groupement de médecin effectue des vacations (ZDRAVSTVENI DOM KOPER tel 22.261). En cas de problème mineur ou de nécessité de soins dentaires il est envisageable de passer par cet intermédiaire.
+En ce qui concerne le transport médical, une ambulance peut être appelée en composant le 94.
+Un caisson de re compression dans le cas d'un accident de plongée serait disponible à KOPER.
+
+9.4. Hôpitaux et formalités d'admission
+Dans le domaine des urgences ou des pathologies plus lourdes il faudra s'adresser directement à l'hôpital d'IZOLA (BOLNICA IZOLA tel :(066)32607)  dernier étant en fait, l'hôpital régional de cette zone de la Slovénie et Izola n'est distant que de 5km de KOPER. Situé sur les hauteurs de la ville on l'aperçoit en arrivant par mer sous l'aspect d'un bâtiment moderne vert et bleu. De construction récente (1980) il dispose de 300 lits, d'un service d'urgence avec multiples salles de petite chirurgie, salle de décochage ainsi qu'un bloc opératoire au sein même du service réservé à l'urgence uniquement.
+On trouve également de multiples services de médecine lente (cardiologie, médecine interne, dermatologie, HGE etc...), services de chirurgie (orthopédie, urologie, viscérale, vasculaire : pas de neurochirurgie en dehors des urgences), un service de réanimation polyvalente et postopératoire ainsi qu'une unité de soins intensifs cardiologie, un service d'hémodialyse, enfin un service de radiologie comprenant hormis la radiologique conventionnelle deux salles d'échographie, deux salles d'endoscopie, un scanner. (Le cas échéant une IRM existe à LJUBLJANA)
+
+9.5. Drogue
+Immanquablement présente mais très discrète, aucune manœuvre ostentatoire.
+Par contre, lors des périodes estivales et en particulier à PORTOROZ, haut lieu du tourisme de masse, à seulement 10 km de KOPER, il est probablement aisé de s'en procurer.
+
+DISTRACTIONS
+
+10.1. Sport
+Juillet 2001:"JEAN BART" : Un match de football a eu lieu sur la pelouse du stadium de Koper (1ère division nationale) montée par une équipe militaire. Le correspondant slovène était le commandant du port.
+Cyclotourisme : une attention particulière doit être apportée au parcours et au respect des frontières. Deux sorties cyclotouristes ont été organisées par le "Jean Bart" en juillet 2001 Les routes sont en très bon état !
+Avril 2008 - PLUTON : un après-midi d’échange sportif a été organisé par la marine slovène dans un centre de loisirs proche de la base navale (matches de football et de volley-ball).
+Mars 2009 – COMMANDANT BIROT- Une rencontre de football à 6 à eu lieu. Initialement prévue sur herbe cette rencontre s’est finalement déroulée en salle du fait du mauvais temps. A l’issu du match il y a eu échange de cadeaux
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’observation.
+
+10.3. Excursions
+Mars 2009 : -« COMMANDANT BIROT »- L’agence de tourisme « TRAVEL AGENCY PARTNER D.O.O » est très réactive. Une personne de l’agence était présente lors de l’accostage du bâtiment. Le prix des excursions restent néanmoins assez cher.
+
+10.4. Spectacles
+* Boites de nuit :
+- ELITE est un night-club à la réputation surfaite et peu prisé des Slovènes en raison de la présence d’entraîneuses ukrainiennes et russes (comme la plupart des night-clubs de la région). Facile à trouver à quinze minutes du port. Les boissons et l’entrée sont peu chères.
+- TIVOLI CLUB situé à Portoroz à 15 Km de Koper. Il faut compter 20 euros de taxi environ. Il s’agit de la boite la plus connues des étudiants. Le mardi et les week-ends il y a foule. L’entrée est de 3 euros et les boissons peu chères (Entre 2 et 3 euros le verre).
+- MIDCLUB RIZANA, sur la route près de CRNIKAL après Rizana 00 386/609/612-920.
+* Bar : 
+Juste à la sortie du port, le PIRATA est un pub de nuit, avec une très bonne ambiance.
+* Musée :
+A KOPER le musée régional de CAPODISTRIA comprend quelques toiles et reproductions archéologiques intéressantes de la région de KOPER. Il se trouve dans un palais du XVIème dans l'une des rues piétonnes qui mènent à la place principale de KOPER.
+
+10.5. Hôtels Restaurants
+* Hôtel : 
+- hôtel TRIGLAV 23.771 - 23.792
+- hôtel ZUSTERNA 34.112 - 34.255
+- Motel RIZANA  59-150
+- hôtel ADRIA CONVENT ANKARAN 526.444 - 528.321.
+* Restaurants :
+Il y a peu de restaurants dans la vieille ville de KOPER ouverts le soir. Citons pour mémoire
+- VODISEK SAMO VANGANELSKA 2         
+ : 00 386 66 31 335 un peu excentré de la vieille ville.
+- TAVERNA
+situé sur le port en bordure de la vieille ville, propose une cuisine traditionnelle.
+
+10.6. Cérémonies et fêtes locales
+Jours fériés :
+- 8 février
+- 27 avril
+- 1 et 2 mai
+- 25 juin (fête nationale slovène)
+- 15 août
+- 31 octobre et 1er novembre
+- 25 et 26 décembre : fête nationale.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+KOPER : Cathédrale de l’Assomption : messes en semaine à 9h00 et 19h00.
+                   messes le dimanche à 8h, 10h, et 19h.
+                   messes en italien le samedi à 18h.
+Pas de lieux de culte protestant, israélite ni musulman à Koper.
+
+LUBLJANA : messes en anglais le dimanche à 11h chez les franciscains.
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres et RETEX
+III – VII – CDT BIROT – Mars 2009
+III – IX – ORION – Avril 2007
+III – XIII – PLUTON – Juin 2017
+
+### SOURCE: Fiche_MAN_PLT_KOPER.docx
+FICHE MANŒUVRE BBPD PLUTON ACCOSTAGE DATE ET HEURE 24/06/2022 – 15 h00 B LIEU KOPER (SLOVENIE) POSTE 10 - BASSIN 2 METEO W 10nds – Bonne visibilité CONFIGURATION 2 MPX / 2 LA (HPOR) / PE disponible à 100% Officier à la manœuvre CO MOPS CARACTERISTIQUES BBPD Accostage de façon autonome. Pil ote à bord avec remorqueur Voith en spare . PLAN DU QUAI FOURNI PAR LE SHIPCHANDLER PRESENTATION ACCOSTAGE Hauteur du quai : 2 m Marnage : 1 m (juin 2022) PRISE S DE VUE Branchement Eau douce
+
+### SOURCE: III – XIII – PLUTON – KOPER – Juin 2017-RETEX MAN-NAVRES-LOG pour quai TERMINAL PASSENGERS - vld CDT.pptx
+RETEX NAVRES/MANŒUVRE/LOG KOPER KOPER QUAI TERMINAL PASSAGERS - POSTE 1A
+NAVRES-ACCOSTAGE KOPER du 25 /06/20167 - EMT N MANOEUVRE CRENEAU HORAIRE : 0745B – 0830B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2DP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB sur GE Td PDS		: 5,60 m ( sde 10m) PDG		: 10 m SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV15 = 6,5 nds (cf. pilote) DISTANCE ARRET	: Immédiat SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 18m avant le quai : 10m au quai : 14 m moyenne GENERALITES VENT : S E 5 NDS HOULE	: NEANT NEBU : 5 VISI	: BV SITUATION	: jour MARNAGE : BM donc 3m de hauteur de quai 0830B 	 0,46 m ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : AV AR TENUE DU PERSONNEL	   : TPB ( coiffure au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « KOPER port control» puis 12 1H avant accostage VHF 08 « PILOT KOPER » Rappel 2 Nq avant prise Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage Coupée : OBLIGATOIREMENT pont teugue SENIN :	20°/5’ DMP: 200 Yd MATERIEL A/O « Capitainerie de KOPER » INFONAUT A/O « Capitainerie de KOPER » 0745B/0800B – Acc navire de croisière THOMPSON ARROUND MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS
+120° 116° 028° (Cheminée) 0,72 Nq (digue) Entrée NAVRES 0,10 Nq 0,53 Nq PDS = 5,60 m PDG = 10 m Route XTE PPD PMD Distance 120° 200 m 1785 m 116° (église) 70 m 299,5° 294° 1745 m
+LE PILOTE / QUAI
+Accostage td à quai, le plus proche de l’accès extérieur du port (demander au pilote). Quai passagers POSTE 1A 116
+Idée de manœuvre 116 De la barre à gauche puis coup de fouet sur le MP TD Passage de la garde avant Passage du traversier arrière Si présentation en AV, terminer parallèle au quai car risque de faire toucher le pavois avec une pointe trop forte ( hauteur du quai importante pour les petites unités ) Bien repérer les barrières de délimitation du quai  pour reconnaitre notre position d’accostage Eglise non visible Difficulté pour faire désigner le bollard de la garde par le pilote (même avec le plan d’amarrage du briefing) Le bâtiment devant être place le plus à l’ouest possible (volonté du pilote), prévoir un éventuel accostage en marche AR au briefing (reconfiguration de la séquence de passage des aussières).
+Quai des passagers – POSTE A1 Longueur totale du quai: 420 m Orientation du quai: 087°, 267° Profondeur mini du quai : 08 m Bollards rouges, numérotés d’W en E tous les 15 m D éfenses rigides sous chaque bollards rouges Défenses en caoutchouc sous les 2 premiers bollards Hauteur de quai, 2,50 m à 3,00 m ORDRE DE PASSAGE DES AUSSIERES (TBC): - GARDE AV / TRAVERSIER AR TRAVERSIER AV / GARDE AR POINTE AV / POINTE AR Attention au marnage qui peut atteindre un mètre Le quai est très exposé au coups de vents (Bora venant du N et grains venants de l’W). La mer peut se lever très rapidement et les bâtiments de faible tonnage peuvent taper assez fort sur les défenses. PLUTON
+Avarie impactant la SECUNAUT avant accostage A/O CDT Contre indication capitainerie Koper Absence du pilote Quai encombré CAS REACTIONS CONSEQUENCES CAS NON CONFORMES NO GO Avarie de barre		perte de la manœuvrabilité		              commande secours HLM			personnel en danger		               marquer l’homme, zodiac à l’eau Avarie électrique totale		perte de la barre commande secours, différentier, ralentir Avarie MP			perte de manœuvrabilité		               réduire l’allure, aide avec PE Avarie Loch mauvaise appréciation vitesse utiliser vitesse GPS  (FX412) puis les filets 						               d’eau Puissance du  courant		accélération en phase d’accostage	               rester vigilant  - accoster en arrière  à 						               contre  courant Pas de courant (info PILOTE)
+NAVRES-APPAREILLAGE KOPER du 28 /06/20167 - EMT N MANOEUVRE CRENEAU HORAIRE : 0900B – 0930B INDICATIF PLT		: (FY) CN DISPOSITION PROPULSION	: 2DP + PE DISPOSITION ELECTRIQUE	: 2GE DISPOSITION BARRE	: 1MB PDS		: 6 ,00 m (sonde des 10m) PDG		: 10 m SNR		: GPS VISUALISATION	: ECDIS VITESSE CHENALAGE : AV20 DISTANCE ARRET	: longueur bateau SITUATION D'ETANCHEITE	: 3 RESTRICTION DE CIRCULATION : Passerelle / Plage AV PROFONDEUR MOYENNE : 18m avant le quai : 10m au quai GENERALITES VENT : SE 5Nds HOULE	: NEANT NEBU : 8 VISI	: BV SITUATION	: jour MAREE             :  0805B 	 0,10 m 1519B             0,95m ENVIRONNEMENT OCDQ : MAN		   : OFF MAN		   : RENFORT SENIN / VHF : RESPONS AIRE DE MAN	   : AV AR TENUE DU PERSONNEL	   : TPB ( casquette au 		     PDMG) PERSONNEL
+Internes ICOM P8 (plage AV) Externes de travail VHF 16 « KOPER port control» puis 12 1H avant appareillage VHF 08 « PILOT KOPER » APPAREILLAGE SANS PILOTE Sécurité VHF 16 (BAT-BAT) LIAISONS Plage AV: Ancres en mouillage Coupée : pont teugue sur Td SENIN :   pas de détection de danger DMP: 50 Yd MATERIEL A/O « Capitainerie de KOPER » INFONAUT A/O « Capitainerie de KOPER » MOUV PORT DG NAUT CAHIER DE MANŒUVRE RPC IP MER In D4 Rsx 92.1 et 93.2 IP 311 SENIN DOCUMENTATIONS
+296 027° (Cheminée) sortie NAVRES PDS = 5 m PDG = 10 m Route XTE PPD PMD Distance 300° 200 m 1785 m 296° (église) 70 m 299,5° 294° 1745 m 300
+Idée de manœuvre 116 Faire croupiat Virer sur place DQP – PROP toute G – barre tout à gauche – Td AV 15/Bd AR5
+Quai des passagers – POSTE A1 Culer en choquant la garde à la demande, jusqu’à mettre le cul au niveau de la défense en caoutchouc du bollard rouge N°2. Faire croupiat en prenant un angle de 40 à 45°. Mettre en avant pour se dégager du quai Virer sur place  par Bd ORDRE DE LARGUAGE DES AUSSIERES : - POINTE AV / POINTE AR GARDE AV / TRAVERSSIER AR TRAVERSSIER AV / GARDE AR PLUTON PLUTON 9 m de fond au niveau de la défense en caoutchouc (mesure plongeurs bord à marrée basse) Défense plastique
+AUTRES RETEX Le pilote a pris en charge le bâtiment après l’accostage du navire de croisière blanc, accosté Bd à quai au quai Terminal passagers ( Cf photo diapo 6) Prétextant d’autres mouvements programmés, son impatience était assez palpable. Ses interventions n’ont eu que peu d’incidence sur l’idée et l’exécution de la manœuvre.
+Raccordement ED Raccordement GO
+Ravitaillement en GO Barge avec remorqueur à couple en provenance d’Italie Le remorqueur reste jusqu’à la fin du plein
+Branchement électrique Prise type-industriel en 3ph et terre. Câble branché en 3ph + terre 125 A, protégée par disjoncteur 125A. Coffret récent et en bon état. Défaut d’isolement permanent, très certainement à cause du couplage du transfo de quai.
+9
+
+### SOURCE: Koper Bd à quai aviso CDT Birot Mars 2009.doc
+Date :
+Accostage le 24 mars 2009
+Appareillage le 26 mars 2009
+Port de :
+Koper
+Quai :
+Des passagers
+
+
+DESCRIPTION ACCOSTAGE
+( Plan détaillé de la manoeuvre )
+
+
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 268°
+Vent : 150/7Kt
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2000CV
+
+Idée de Manœuvre pour l’accostage : 
+Ne pas prendre les moyens ;
+Prendre du champ pour venir s’axer au 253° avec 15° de pointe
+Manœuvre conforme. Les fonds remontent rapidement à proximité de la marina. La garde doit être passée au plus tôt pour que l’étrave ne dépasse pas la bitte n°5 en partant de l’ouest (juste avant la sculpture en escargot). Un remorqueur a été utilisé en pousseur sur l’AR.
+
+DESCRIPTION APPAREILLAGE
+( Plan détaillé de la manoeuvre )
+
+ 
+
+
+
+CONDITION DE LA MANOEUVRE
+
+Axe du quai : 268
+Vent : nul
+Courant : nul
+Moyens portuaires : 2 remorqueurs 2000CV
+
+Idée de Manœuvre pour l’appareillage : 
+Prendre de la pointe en différenciant Tb pas + 2, Bd pas -1 ;
+Culer vers le milieu de rade ;
+S’éviter aux machines pour prendre le cap de sortie.
+
+Manœuvre conforme. La garde AV passée sur le chaumard axial a permis de prendre 18° de pointe.
+
+
+
+
+CI CONTRE LE PLAN D’AMARRAGE
+
+Bollards tous les 15m
+Quai à 2m au-dessus de l’eau
+Quai bien défendu
+coupée passe bâbord.
+
+
+
+
+
+
+
+OBSERVATIONS
+( danger, courant, vent, pilotage, moyens portuaires ... )
+
+Ne pas dépasser la bitte n°5, les fonds remontent rapidement (1m sous le dôme sonar à notre position). Attention jusqu’à 80cm de marnage dans le port (il faut surélever la coupée sur le passe).
+
+
+	L’Officier de manoeuvre									Le Commandant
+	CC PETITJEAN										CC POITOU
+
+### SOURCE: Logistique.pptx
+Citerne eaux noires
+Benne à ordures (vert) Benne alimentaire (grise)
+
+### SOURCE: Revue d'amers (NXPowerLite).ppt
+présentation
+1
+2 à 4
+5 à 6
+7 à 17
+18 à 20
+21 à 25
+***rt savedrija***
+1
+1 feu
+2
+3
+***piran***
+4
+2 Feu
+3&4 église et antenne 
+3
+4
+***zola***
+5
+6
+5 cheminée
+6 clochet
+7
+9
+10
+11
+12
+13
+14
+15
+16
+17
+***Port de koper***
+8
+7 bazen III (alignement)
+8 marque d'eau saine et chenalage
+Latéral Bd 
+Latéral Td
+alignement
+9 bazen II
+Bazen II en travaux
+Ducs d’albe
+10 bazen I(poste 1)
+16
+11 hôpital
+12 pont
+13 stara luka et port de plaisance
+Stara luka
+Port de plaisance
+14 capitainerie
+15 clochet principal
+16 petit clochet
+17 antenne de sermin
+18
+19
+20
+***Entre koper et triest***
+18 cheminée d’ankaran 
+19 cardinal W
+20 baia di muggia
+Cheminée au fond de la baie
+21
+22
+***Triest à montfalcone***
+23
+24
+25
+21 antenne de triest
+22 faro della vitoria
+23 château de duino
+feux
+24 tour
+25 cheminée
+
+### SOURCE: fiche manoeuvre Koper Orion - Avril 2007 (NXPowerLite).ppt
+Arrivée à KoperJeudi 12 avril 2007
+Date et Heure  : Vendredi 06 avril 2007 à 09h10B
+Météo : Vent nul sans impact sur la manœuvre
+Lieu et Quai  : Port de KOPER  Bassin n°2 poste 8 bis (voir carte GB n°1426)
+Orientation du quai  : 089°/269°
+Moyens  : Pilote 
+Intentions de manœuvre : 
+Qui : CDT
+Comment : Se présenter parallèlement au quai, stabiliser le bâtiment et translater 
+Déroulement de la manœuvre :
+		Le pilote nous demande d’arrondir le franchissement des bouées latérales marquant 	l’entrée du bassin n°2 pour se placer sur une route au 089° en ZC sur un pylône 	Télécom situé sur un promontoire dans le prolongement du bassin.La route et l’axe du 	quai sont confondues, en finale prendre un peu d’angle et corriger l’inertie et l’abattée.
+Observations de l’officier de manœuvre :
+		Cette manœuvre n’a pas été préparé car le poste à quai ne correspondait pas à nos 	informations. La reconfiguration n’a pas posé de problèmes, les abords du port sont 	clairs et les accès bien balisés. 
+		Pas de difficultés particulière pour la manœuvre, l’axe du quai est le même que l’axe 	de présentation, vent et dérive nuls. Quai bien défendu avec des « néoprènes » un 	bollard tous les 8m. La longueur est juste de 40m, la plage avant déborde de 10m 	sur une petite darse qui n’est pas utilisée pour un amarrage de barge. La pointe est 	envoyé loin sur l’avant et n’est pas doublée. Garde descendante  et traversier montant. 	A l’arrière amarrage sur traversier par axial, une garde montante et une pointe embelle.   
+Observations du commandant :
+		RAS
+                 
+Physionomie générale du port de Koper
+089°
+101°
+118°
+église
+Pylône
+Télécom
+Koper le port
+089°
+église
+Entrée au port de Koper Basin n°2 :
+De la route au 101° qui qui mène au point
+Prise de pilote venir sur une route au 118° 
+En ZC sur une église qui se détache des immeubles
+Puis quand on relève l’antenne Télécom sur un promontoire
+dans le fond du bassin (voir photo) n°2 au 091° venir au 
+089° axe du bassin. Viser le poste 08bis des quais à bois
+Pour se présenter en parallèle au quai
+
+Laisser la bouée d’atterrissage marque eaux saine
+sur Bd et passer entre les quatre marques latérales
+aux abords du bassin
+089°
+269°
+Vers pylône
+Séquence de passage des aussières :
+
+1 – Garde descendante  / Traversier arrière 
+
+2 – Traversier montant / garde montante
+
+3 – Pointe avant / Pointe embelle arrière
+PARTICULARITES de la manoeuvre
+
+Le bassin est dragué à 12m sur sa partie sud et le pilote nous indique une sonde à 7,30m au poste 8 bis. Des travaux d’aménagement ont eu lieu au fond du bassin, le trait de côte est modifié par un enrochement et le quai nord a été prolongé d’environ 170m
+
+Pilotage obligatoire. Prise du pilote a proximité de la bouée d’atterrissage – contact VHF 16 puis 8 « Koper Port Control »- échelle de pilote sous le vent et accompagnement du pilote vers la passerelle.
+
+Le quai fait 40m de long et est bien défendu. Un bollard tous les 8m. Accostage Td à quai 
+
+Toutes les bouées sont en places conformément à la cartes GB 1426
+
+Il y a des remorqueurs de 2000CV et 4000CV 
+
+Le demi- tour des bâtiment se fait avant les marques latérales à l’entrée du bassin. La largeur du bassin est de 150m pour un CMT le retournement est possible aux abords des quai.  Au niveau du poste 8 bis la largeur résiduelle est de 70m
+DEPART de KoperDimanche 15 avril 2007
+Date et Heure  : dimanche 15 avril 2007 à 09h00B
+Météo : Vent nul sans impact sur la manœuvre
+Lieu et Quai  : Port de KOPER  Bassin n°2 poste 8 bis (voir carte GB n°1426)
+Orientation du quai  : 089°/269°
+Moyens  : Pilote 
+Intentions de manœuvre : 
+Qui : CDT
+Comment : Translater pour décoller le Poste 8bis et culer puis se retourner par la droite quand la 	 raquette sera suffisante au niveau des silos au nord du bassin
+Déroulement de la manœuvre :
+		Le pilote est présent et d’accord avec la manœuvre de retournement proposé par le 	commandant. Après avoir largué les aussières, GA AG70 AR2 et PE Bd 2/4. Quand 	l’arrière est décollé, barre à Zéro et culer de 200m  dans la raquette de retournement 	puis viens en grand par la droite PE Td 4/4 et GA AD70 puis AD 50 puis zéro la barre 	et PE stop pour venir sur la route au 269° sortie de bassin n°2  
+		
+Observations de l’officier de manœuvre :
+		Manœuvre conforme a ce qui a été décidé au briefing. Météo sans impact sur la 	navigation, pas de difficulté particulière   
+
+Observations du commandant :
+		RAS
+                 
+Koper le port
+089°
+église
+Sortie du port de Koper Bassin n°2 :
+Du quai et quand les aussières sont rentrées translater
+En culant dans le nord du bassin pour dégager 
+l’embouchure de la rivière et prendre de l’eau pour
+ se retourner.Entamer le demi-tour en envoyant 
+l’avant sur Td et stabiliser le cul au niveau des silos 
+sur le quai nord.
+Dès que l’avant à franchi le 180° GA AD 50 et AV3
+PE Td ¾ pour tourner très court et reprendre la route
+de sortie du bassin au 270°  
+passer entre les quatre marques latérales
+aux abords du bassin et incurver la route au 303° 
+pour rejoindre le point de débarquement du pilote
+en laissant la bouée d’atterrissage sur Td
+
+089°
+269°
+Séquence de largage des aussières :
+
+1 –                                  / Garde montante
+
+2 – Traversier montant / Pointe embelle 
+
+3 – Garde descendante/ Traversier arrière
+Physionomie générale du port de Koper
+269°
+église
+Pylône
+Télécom
+268°
+PARTICULARITES de la manoeuvre
+
+Le bassin est dragué à 12m sur sa partie sud et le pilote nous indique une sonde à 7,30m au poste 8 bis. Des travaux d’aménagement ont eu lieu au fond du bassin, le trait de côte est modifié par un enrochement et le quai nord a été prolongé d’environ 170m
+
+Pilotage obligatoire. Prise du pilote à quai et jusqu’à proximité de la bouée d’atterrissage – contact VHF 16 puis 8 « Koper Port Control »- échelle de pilote sous le vent et accompagnement du pilote vers la plage arrière.
+
+Toutes les bouées sont en places conformément à la cartes GB 1426
+
+Il y a des remorqueurs de 2000CV et 4000CV 
+
+Le demi- tour des bâtiment se fait avant les marques latérales dans le bassin. La largeur du bassin est de 150m pour un CMT le retournement est possible aux abords des quai.  Au niveau du poste 8 bis la largeur résiduelle est de 70m
+Axe 089°/269°
+POSTE 08 Bis
+POSTE 8 Bis
+40m de long un bollard tous les 8m
+Une barge en tableau à l’arrière
+Une darse sur l’avant et le poste 
+à quai des plongeurs de Koper
+Poste à Quai
+Antenne télécom
+Pilotine

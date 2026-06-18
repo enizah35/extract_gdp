@@ -1,0 +1,454 @@
+### SOURCE: Oran.doc
+
+Guide particulier du port de Oran
+(Algérie)
+
+Edition : 1982
+
+Dernière correction :    Février  2015
+
+Bâtiments ayant fait escale dans ce port :
+CDT BOUAN :				Novembre 2006
+CDT BIROT :				Janvier 2008
+GUEPRATTE :				Février 2009
+GERMINAL :				Mars 2010
+LA FAYETTE :				Avril 2011
+GUEPRATTE :				Avril 2015
+
+Sommaire
+
+1. APERCU GENERAL
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+ANNEXES
+
+Biographies
+Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans – Photos 
+III - Fiches de manoeuvre
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+ORAN, 1 700 000 d'habitants en 2006 (la population varie de 70 000 habitants par an environ). Deuxième ville d'Algérie et capitale de la 2ème région maritime et militaire est un des ports de commerce les plus actifs de l'Algérie.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D6 ;
+Livre des Feux DD ;
+Cartes françaises : n° 5948, 5762 (atterrissage) et 5763 (port) ;
+Ouvrages : n° 92.1(page 33), n° 93.2 (page 444) ;
+Documents étrangers : Guide to port Entry, World port index, Ports of the World, Lloyd's Register appendix.
+
+2.2. Caractéristiques particulières
+De nuit, les torchères d'ARZEW, constituent d'excellents amers visibles de très loin.
+Amers remarquables : immeuble, cheminée de l’usine électrique, jetée.
+Atterrissage difficile malgré des amers bien visibles de loin mais non répertoriés sur la carte.
+Lors du passage du Guépratte en 2009, les torchères n’étaient pas allumées. La carte est en Système Géodésique VOIROL 1875 et il a été constaté un décalage du mobile SENIN dans le SW pour 190 mètres des points optiques. La carte ARCS du port d’Oran ne précise pas le système géodésique employé (à ALGER, aucun décalage n’a été observé : la carte papier est aussi en VOIROL et la carte ARCS est en Europe 50, les corrections se font automatiquement).
+Guépratte 2015 : La carte ENC GB500812 est de bonne qualité et aucun décalage n’a été observé. Les épaves reportées dans les passes ont été retirées (information du pilote). (cf annexes)
+
+L’export SENIN (cf annexes) montre que la trace passe sur la jetée en entrant et à l’accostage réel poste 9 « quai Casablanca », la trace nous met à 190 mètres vers le SW au poste 7 « quai conakry ».
+
+2.3. Mouillages extérieurs
+La zone de mouillage autorisée en rade d'Oran est délimitée par :
+- le parallèle de la pointe 612 M de Djebel Khar
+- le méridien 000°39,0 W
+
+2.4. Heure en service
+L’heure en service est l’heure Alfa.
+
+2.5. Veille radio
+Veille VHF chenal 16, dégagement chenal 14.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut, les autorités locales ne peuvent le rendre.
+
+3.2. Pilotage
+Le pilotage est obligatoire. Prendre contact avec la station de pilotage sur VHF chenal 16, dégagement chenal 14. La station de pilotage est située sur le môle du centre, quai de plaisance. Le pilote se prend dans le nord de l'extrémité de la "jetée du large" à 1 ou 2 nautiques. Par mauvais temps, il demande à être embarqué le plus proche possible des passes. Confirmer l’heure d’arrivée dans les passes 30 minutes avant. Les pilotes parlent très bien français.
+
+3.3. Remorquage
+Le port dispose de 3 remorqueurs. Tous les trois sont de la même classe et développent environ 2000 CV.
+RETEX 2009 : Le pilote a demandé au Guépratte de fournir la remorque. Puissants, les remorqueurs ont du mal à tirer lente : il faut donc systématiquement rappeler au pilote de demander un « minimum à tirer » pour éviter de casser nos remorques et de mettre en danger le personnel. La remorque est crochée sur leur avant et non sur leur croc plage arrière.
+
+3.4. Conditions d'accostage
+Le plan d’eau de 125 ha est délimité :
+- au Sud et à l'Ouest par des quais et installations construites en bordure de la ville d'ORAN ;
+- au Nord par une jetée de plus de 3 km de long dite "jetée du large" enracinée sur la pointe Mona (Fort LAMOUNE) et orientée d'abord au 080°, puis au 060°.
+- à l'Est par la "traverse du large" orientée au 330°.
+L'activité du port concerne essentiellement le trafic de marchandises (2,5 millions de tonnes par an) et de voyageurs. ORAN est un port civil sans activité militaire. La base navale est à Mers-el-Kebir dans une rade naturelle située à 2,8 nautiques plus à l'Ouest de l'autre côté de l'avancée formée par le massif de Santa-Cruz.
+
+Par fort vent d'Ouest, la houle entre très rapidement dans le port. La jetée est fréquemment submergée par les paquets de mer. Il est plus sûr d'être accosté le nez vers la sortie du port. L’évitage se fait sans difficulté dans le bassin d’Arzew. Cette manœuvre est envisageable sans l’aide des remorqueurs pour les bâtiments de taille inférieure ou égale à celle d’une frégate ASM. Le quai Casablanca est bien abrité par deux hangars par vent d’ouest.
+
+Avril 2015 : Guépratte.
+Accostage :
+Le pilote a été embarqué avec 10 minutes de retard 1000 yds avant l’entrée du port, obligeant le GPE à stopper à proximité des passes pour attendre la pilotine. Le pilote s’est montré calme et compétent.
+Conditions météorologiques : vent de Nord Est inférieur à 5 nds.
+Les remorqueurs AV et AR ont été pris en fléchards et le GPE a fourni les remorques (environ 30m de longueur). Les moyens se sont montrés prudents et se sont conformés aux directives des pilotes. Seul le fléchard arrière a été légèrement utilisé en final pour aider à coller le cul.
+En finale, le pilote a modifié la position à quai en raison de l’accostage d’un patrouilleur des Gardes-côtes prévu à l’avant du GPE (initialement, tout le quai était disponible pour le GPE).
+Une fois le GPE à environ 30 (AV) /70 (ARR) yds du quai, le PE et les machines ont été utilisés pour « craber », puis le rapprochement final du quai s’est effectué aux aussières.
+Malgré l’absence de défenses « Yokohama », l’accostage au quai « Casablanca » ne présente pas de difficulté particulière pour une FLF. Par prévention, 100% de cogite avait été ordonné sur Bd. Cette mesure n’est finalement pas nécessaire.
+Les lamaneurs ont agit avec professionnalisme conformément aux ordres des plages.
+Amarrage aisé en raison des nombreux bollards espacés tous les 25 mètres.
+Appareillage :
+Conditions météorologiques : vent de Nord Est inférieur à 6 nds.Le pilote (différent de celui de l’accostage), s’est montré tout aussi professionnel et compétent qu’à l’accostage
+Les deux remorqueurs (identiques à ceux de l’accostage) ont été pris en fléchards avec les mêmes modalités que pour l’accostage.
+Le pilote a souhaité utiliser les moyens pour décoller le bâtiment puis le faire éviter par la gauche pour l’amener dans le chenal d’accès. La manœuvre a été réalisée en douceur et sans danger.
+Les moyens ont ensuite été libérés juste après s’être évité dans la darse. Axe de sortie du port conseillé par le pilote au 060°.
+Le pilote a débarqué à la sortie du port par pilotine.
+
+3.5. Amarrage
+Les bâtiments de guerre français accostent au Quai Cadix ou Quai Casablanca.Le Quai Cadix est orienté au 083° et long de 140 m. Une banquette de 50 cm de large à 5 mètres de profondeur s'étend sur toute la longueur du quai.
+Le Quai Casablanca est orienté au 172° et long de 230m. Le pilote a proposé au Guépratte de s’accoster bâbord à quai cap au Nord mais le CDT a préféré une manœuvre plus classique,  tribord à quai, cap au sud. Le pilote l’a acceptée.
+
+3.6. Equipement des postes d'amarrage
+Le quai Cadix est défendu par des défenses creuses et cylindriques en caoutchouc. Le nombre de bittes est suffisant pour s'amarrer correctement. Pas d'échelle pour les plongeurs.
+Le quai Casablanca est équipé de bollards et est défendu par des défenses cylindriques creuses dépassant du quai de 50 cm et espacées de 20m entre elles. Voir le RETEX de la manœuvre du Guépratte en 2009 pour les FLF.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Direction du port autonome d'ORAN  : 33.53.52.
+
+4.2. Circulation du personnel
+La présence d’un important dispositif de sécurité empêche la circulation sur le quai de personnel non autorisé.
+
+4.3. Horaire des permissionnaires
+En raison des risques d’attentats, il n’y a pas de permissionnaires. Cependant, des visites sont organisées et encadrées par les services de sécurité algériens.
+
+4.4. Tenue des permissionnaires
+Tenue civile lors des visites organisées par les autorités locales.
+
+4.5. Patrouilles - Lieux interdits
+Il n'y a pas de patrouille en ville.
+Pas de lieux interdits.
+
+4.6. Consignes locales
+Pas d’information.
+
+4.7. Incendie
+On trouve dans l'enceinte du port un bureau de prévention et une antenne d'intervention incendie qu'il est souvent difficile de joindre par téléphone (numéro très variable). En cas de sinistre, les pompiers de la ville renforcent l'action du port.
+Chaque quai possède 2 bouches incendies de 100 mm de diamètre alimentées sous une pression de 4 à 5 bars.
+Le port ne possède pas de bateau-pompe (délai de plus de 2 heures pour faire rallier celui d'ARZEW).
+En novembre 2006, un camion pompiers avec 3 personnes à bord est resté stationné à proximité du CDT Bouan durant toute l’escale.
+
+4.8. Douane – Police
+Direction Régionale des Douanes gare maritime
+Port d'Oran : 39.31.73 - 31.33.73.
+Sûreté nationale : Château Neuf : 34.88.23.
+
+4.9. Autorisations diverses
+Des plongées sous coque quotidiennes ont été effectuées. Ces plongées sont réalisées en commun avec des plongeurs algériens. En 2009, il n’a pas été possible de réunir les conditions locales nécessaires pour conduire une plongée. Il n’y a pas eu d’autorisation pour mettre les embarcations à l’eau. Le barrage de bouées promis par les autorités n’était pas présent.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+
+a) Diplomatique et consulaire
+Consulat Général de France
+3, Square Emile Cayla : 33.55.75.
+Ouverture de 08h00 à 12h00 et de 15h00 à 18h00 - Permanences jeudi et vendredi
+Consul Général (en 2008) : Monsieur René Levaray.
+Consul Général adjoint : 33.54.96
+Vice-Consul : 33.37.98.
+Ambassade de France en Algérie
+25 chemin Abdelkader GADOUCHE - HYDRA - ALGER 1600
+(00 213) 21 69 24 88 (depuis la France) - Fax : 21 69 13 69
+
+b) Militaire
+Attaché de Défense : COL (Terre) COLIN Dominique : 21 69 42 93 - 69 27 28 (domicile)
+Attaché de Défense adjoint : 21 69 43 18
+
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+Commandant de la base navale de Mers-El-Kébir
+Base : 33.22.99 ou 39.74.44.
+Les grades et appellations sont ceux de l'Armée de Terre.
+
+5.3. Visites
+Visite officielle au Commandant de la façade maritime ouest, au Commandant des gardes côtes de la région ouest   et au Commandant de la base navale de Mers-El-Kebir. Pour ces visites, un véhicule blindé avec chauffeur a été fourni par les Algériens. Pas de visite aux autorités civiles lors des escales de routine.
+
+5.4. Presse et information
+La presse française, distribuée en faible quantité, est difficile à trouver.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie officielle de l'Algérie est le Dinar, elle est très difficilement convertible en France. Etant donné la faiblesse des dépenses susceptibles d'être engagées, il est recommandé de limiter ses besoins en devises.
+
+Février 2008 : pas de mise en place de devises (pas de permissionnaires).  De même en 2009
+
+6.2. Postes – Courrier
+Un bureau des P.T.T. se trouve sur le quai Cadix. Les horaires d'ouverture sont de 10h00 à 12h00 et de 14h00 à 16h00. Il y a trois levées de courrier par jour, possibilité de téléphoner par l'intermédiaire d'une opératrice.
+La Poste Navale n’envoie pas de courrier officiel à destination de l’Algérie. D’autre part, il paraît déconseillé et très difficile d’expédier une dépêche à destination de la France (les dépêches en timbres français ne sont pas acceptées par la poste algérienne et le consulat semble ignorer le mode d'expédition de ces dépêches).
+
+6.3. Téléphone
+En général, 4 téléphones portables sont  fournis par le ship pour la durée de l’escale.
+
+6.4. Transports locaux
+Pour quitter le port il est conseillé d'emprunter la porte principale, ouverture 24H/24. Trajet : tout droit en quittant le bord puis à gauche au bout de la rue : distance environ 700 m (en partant du quai de Cadix).
+En marchant, prendre l’escalier ace à la porte principale. Celui-ci mène directement au centre ville. Il n'est pas conseillé d'emprunter ce chemin la nuit.
+
+Bus
+Arrêt près de la 2ème porte, bus environ toutes les 30 mn de 05H00 à 20H00. Prendre le bus n° 23. Arrêt place du 1er novembre.
+Changer de ticket à chaque changement de bus. 
+
+Taxis
+La station de taxis se trouve à la Sotac. 
+Prix du trajet la Sotac/port : 5 dinars. Prix des autres trajets au compteur.
+Maximum 4 personnes par taxis.
+Environs
+- Pour aller à SANTA-CRUZ, prendre le bus n°15 Place du 1er Roi.
+- Corniche Mers-El-Kébir. Plaine des Andalouses (station balnéaire) : possibilité de prendre le car (car SNTV orange) rue des Sœurs DENSLIMANE. Toutes les demi-heures environ.
+
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Gazole : ravitaillement par barges.
+
+7.2. Eau
+Pas de raccordement sur le quai, le ravitaillement s’est fait par camions citernes.
+Le « Guépratte » a été ravitaillé par camion citerne de 10 T.
+
+7.3. Electricité
+Pas de raccordement possible sur le quai.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+D'une manière générale : possibilités de ravitaillement limitées, produits chers, manque de variété, qualité et salubrité médiocres.
+A noter cependant :
+- Boulangerie BEN AHMED - "Le Cygne Bleu" - 3, rue Chebini Ghaouti
+Pain, gâteaux - très bonne qualité (prix moins élevés qu'au SAO de TOULON).
+- Marché Michelet - bien achalandé mais cher.
+- Poissons à la criée au port de pêche - très frais au Marché Michelet - très frais mais très cher.
+Novembre 06, la société de shipchandlers Walship présente à notre arrivée sur le quai a offert un service de qualité.
+En 2008, livraisons en pains et en viennoiseries auprès de WORMS ALGERIE SHIPPING. Produits de bonne qualité et très bons marchés. Ship de confiance.
+La facture des vivres a été laissée à la charge de l’autorité consulaire puisque aucune devise n’avait été délivrée.
+
+7.5. Fournitures diverses
+Mise en place de bennes sur le quai pour l’enlèvement des déchets ménagers.
+Camion citerne pour eaux usées de 7 m3.
+ 
+
+REPARATIONS
+
+Un petit chantier naval de réparations appartenant à l'ONP (Office National des Ports algériens). Il possède 3 slipways pour la mise à sec d'unités de petits tonnages dont :
+
+- 1 slip de 187 m de long,
+- 2 slips de 117 m de long.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+/  
+
+9.2. Règlement de santé
+Règlement international.
+Certificat de dératisation demandé.
+
+9.3. Service sanitaire du port : urgences, ambulances
+La Compagnie Nationale Algérienne (CNAN) dispose d'une ambulance.
+ CNAN : 39.39.31 ou 39.39.32.
+ Ambulance : 39.25.18 ou 39.30.26.
+Aucun débarquement pour raison sanitaire ou médicale ne peut être effectué sans autorisation de la Santé Maritime. Le recours à l'ambulance de la CNAN est indispensable pour tout transport vers un hôpital ou une clinique
+.     
+9.4. Hôpitaux et formalités d'admission
+Oran dispose depuis 2005 d’un hôpital militaire (construit par une entreprise canadienne) appelé Hôpital Militaire Régional Universitaire d’Oran très moderne (IRM, scanner, angiographie, service de réanimation, chirurgie -orthopédique, etc..). Lors de notre escale en janvier 2008, une demande de consultation en service de stomatologie, demande faite à notre arrivé auprès de l’officier de liaison, s’est déroulé  sans problème. Le patient a été pris en charge par ambulance médicalisée avec médecin et infirmier et il a été soigné de façon remarquable.  Les soins sont gratuits.
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Rencontres de football et de volley-ball avec la Marine algérienne. Les rencontres ont lieu dans les installations sportives omnisports de la IIème   Région.
+En novembre 2006, un match de football a été organisé au profit du commandant Bouan, à l’issue l’équipe a pu se baigner dans la piscine du complexe omnisport.
+
+10.2. Clubs officiers - Foyers du marin
+Clubs officiers : il existe un club interarmées mais son accès n'a pas été proposé par la Marine algérienne.
+Le foyer du marin de la base de MERS-EL-KEBIR n'a pas été proposé non plus.
+
+10.3. Excursions
+Oran
+- N-D de Santa-Cruz (magnifique vue sur Oran et Mers El-Kébir).
+- musée (centre ville)
+-  parc zoologique (ville nouvelle)
+Alentours
+- chantier naval de Mers El-Kébir
+- visite au complexe chimique d'ARZEW - durée 1 journée.
+- plage aux Andalouses
+
+La marine algérienne a mis à disposition du bord un bus pour les différentes activités de l’équipage. Tous les déplacements se sont effectués sous escorte policière.
+
+10.4. Spectacles
+/
+
+10.5. Hôtels Restaurants
+Pas d’information.
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+
+a) Lieux de culte - Horaires
+- Eglise St. Eugène
+- La cathédrale du Sacré Coeur, place de la Kahnia est fermée (à confirmer).
+- Eglise méthodiste, 2, Bd. Abane Ramdane.
+
+b) Cimetière français
+Les deux cimetières militaires français d'ORAN (le "Petit Lac", environ 20 000 tombes) et de MERS-EL-KEBIR) (environ 1 100 tombes dont celle de l'Amiral DARLAN) sont entretenues par 8 jardiniers appointés par le Ministère des Anciens Combattants.
+
+Annexe – I
+Biographies
+Pas d’information
+
+Annexe – II
+Cartes - Photos (moyens portuaires – amers – quais)
+
+Annexe – III
+Fiches de manœuvres
+Pas d’information
+
+Export SENIN 2015
+
+
+### SOURCE: MOYENS PORTUAIRES (NXPowerLite).ppt
+PILOTINE
+REMORQUEUR
+REMORQUEUR
+27/01/2008
+27/01/2008
+27/01/2008
+
+### SOURCE: QUAIS (NXPowerLite).ppt
+QUAI CADIX
+27/01/2008
+QUAI CASABLANCA
+27/01/2008
+
+### SOURCE: AMERS (NXPowerLite).ppt
+CAPITAINERIE
+CHEMINEE DE LA CENTRALE ELECTRIQUE
+PASSES D’ENTREE DU PORT
+EXTREMITE DE LA GRANDE JETEE
+27/01/2008
+27/01/2008
+27/01/2008
+27/01/2008
+FORT DE SANTA CRUZ
+FORT DE SANTA CRUZ & 
+EGLISE
+IMMEUBLE REMARQUABLE
+(axe de présentation au 180°)
+IMMEUBLE REMARQUABLE
+(axe de présentation au 180°)
+Immeubles en construction en 2008
+27/01/2008
+27/01/2008
+27/01/2008
+27/01/2008

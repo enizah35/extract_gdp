@@ -1,0 +1,261 @@
+{
+  "port": {
+    "nom": "rhodes",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 36.4333,
+    "lon": 28.2167
+  },
+  "quais": [
+    {
+      "nom": "Quai San Angelo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "régulièrement espacés (25 mètres)",
+      "defenses": "épais amortisseurs",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Kolossos",
+      "axe": "131",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "régulièrement espacés (25 mètres)",
+      "defenses": "pneu simple",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des pétroliers (quai Diagoras)",
+      "axe": "180",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "régulièrement espacés (25 mètres)",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Kolona",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "régulièrement espacés (25 mètres)",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Angelo Sud",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "régulièrement espacés (25 mètres)",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai AGELI (rebaptisé MILI)",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "défenses en mauvais état et vieillissantes",
+      "coupee": ""
+    }
+  ],
+  "photos": [
+    "photos/bateau-accoste-quai-rhodes-fenders.jpeg",
+    "photos/bateau-pilote-port-rhodes-navigation.jpeg",
+    "photos/batiment-historique-front-mer-rhodes.jpeg",
+    "photos/batiment-port-rhodes-vue-mer.jpeg",
+    "photos/batiments-cotiers-port-rhodes-panorama.jpeg",
+    "photos/batiments-cotiers-port-rhodes-vue.jpeg",
+    "photos/conteneurs-quai-port-rhodes-ville.jpeg",
+    "photos/cruisiere-quai-port-rhodes-ville.jpeg",
+    "photos/eglise-port-rhodes-batiments-cote.png",
+    "photos/fortification-cotiere-port-rhodes-ville.jpeg",
+    "photos/fortresse-medievale-port-rhodes-tours.jpeg",
+    "photos/homme-observant-port-rhodes-marina.jpeg",
+    "photos/infrastructures-portuaires-rhodes-vue-mer.jpeg",
+    "photos/jetee-port-rhodes-batiments-fond.jpeg",
+    "photos/panorama-cotier-ville-rhodes-port.jpeg",
+    "photos/panorama-cotier-ville-rhodes.jpeg",
+    "photos/patrouilleur-garde-cotiere-rhodes-mer.jpeg",
+    "photos/paysage-cotier-port-rhodes-ville.jpeg",
+    "photos/paysage-urbain-port-rhodes-jetee.jpeg",
+    "photos/quai-navire-rhodes-structure-maritime-endommagee.jpeg",
+    "photos/remorqueur-port-rhodes-mer-egee-2.jpeg",
+    "photos/remorqueur-port-rhodes-mer-egee.jpeg",
+    "photos/vue-cotiere-fort-rhodes-port.jpeg",
+    "photos/vue-cotiere-port-rhodes-fort.jpeg",
+    "photos/vue-jetee-port-rhodes-ville.jpeg",
+    "photos/vue-port-rhodes-tour-historique-jetee.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.4333, 28.2167",
+    "port_apercu": "Rhodes est la plus grande île du Dodécanèse, située à 18 km de la côte turque. Son climat est chaud et humide, avec une végétation luxuriante. La ville de Rhodes, capitale de l'île, est un important centre touristique avec une vieille ville médiévale et une ville nouvelle moderne. L'île a une histoire riche, marquée par diverses occupations et influences culturelles.",
+    "att_carac": "Le port de Rhodes est un port artificiel avec trois bassins principaux : Mandhraki, Emborikos et Acandia. L'accès est aisé mais le port est exposé aux vents de secteur Nord-Ouest, Nord-Est, Est et Sud-Est. Un courant giratoire de 0,7 nd a été observé dans le port d'Emporikos. Les amers sont regroupés sur la ville de Rhodes.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "2624 kHz",
+        "2624",
+        "RODOS RADIO"
+      ],
+      [
+        "VHF 12",
+        "156.6 MHz",
+        "RODOS PILOT"
+      ],
+      [
+        "VHF 12",
+        "156.6 MHz",
+        "RODOS POLICE"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Le pilotage est assuré de jour uniquement. Le pilote est embarqué dans le nord/nord-est de la jetée du port d'Acandia. Le pilote est nerveux et peu aidant lors des manœuvres.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Les remorqueurs sont relativement anciens et manœuvrent énergiquement. Les bords fournissent la remorque de port. Ils sont généralement utilisés en flèche et très rarement en pousseur.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le ravitaillement se fait par camion. Aucun ravitaillement possible par collecteur de quai. Le raccordement se fait à l'aide d'un pistolet.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le ravitaillement en eau potable est possible par branchement sur le quai. Un compteur est installé sur la bouche du quai. La pression de refoulement peut être faible ou élevée.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de fourniture d'électricité possible. Un groupe électrogène autonome peut être mis à disposition du bord.",
+    "med_ssp": "Tél. : 166 ou 22 410 22 222 (hôpital) et demander le poste 59 (service des urgences qui gère les ambulances).",
+    "med_hopitaux": [
+      {
+        "nom": "Hôpital général de Rhodes",
+        "coordonnées": "Tél. : 22 410 22 222"
+      },
+      {
+        "nom": "Hôpital militaire de Rhodes",
+        "coordonnées": "Situé dans la banlieue sud-est de la ville. Officiellement, il s'agit d'un hôpital pour les \"unités de la police\" et ne peut accueillir de marins français."
+      }
+    ],
+    "telephones": [
+      [
+        "Capitainerie - Harbour Master",
+        "22 410 27 695",
+        "VHF 12, permanence 24h/24h"
+      ],
+      [
+        "Pompiers",
+        "199",
+        ""
+      ],
+      [
+        "Police",
+        "100",
+        "Commissariat 23.297"
+      ],
+      [
+        "Consul honoraire de France",
+        "22 410 22 318",
+        ""
+      ],
+      [
+        "Consul honoraire de France",
+        "22 410 33 360",
+        ""
+      ],
+      [
+        "Consul honoraire de France",
+        "+ 30 6948037200",
+        "Portable"
+      ],
+      [
+        "Ambulance",
+        "166",
+        "Ligne peu fiable, préférer composer le 22 410 22 222 (hôpital) et demander le poste 59"
+      ],
+      [
+        "Dentiste",
+        "24 516",
+        "Dr. PAPAZACHARINI, 32, Iroon Politehniou"
+      ],
+      [
+        "Aéroport",
+        "91 771 - 93 838 - 92 839",
+        ""
+      ],
+      [
+        "Olympic Airways",
+        "24 571/5",
+        "9, rue Lohou"
+      ],
+      [
+        "Hertz",
+        "25.888-21.819",
+        "10, rue Griva"
+      ],
+      [
+        "Avis",
+        "92 897",
+        "9, rue Gallia"
+      ],
+      [
+        "Avis",
+        "82 897",
+        "Aéroport International"
+      ],
+      [
+        "Autorent",
+        "24 008",
+        "26, rue E Dodekanission"
+      ],
+      [
+        "Budget",
+        "22 508",
+        "Avenue Lalisson"
+      ]
+    ],
+    "cp_autorites": "Capitaine de vaisseau, Capitainerie - Harbour Master. Poste de chef de l’échelon de la marine grecque à Rhodes, établi dans les locaux de la capitainerie.",
+    "cp_circulation": "Pas de restriction particulière. Des factionnaires étaient présents en bout de quai la plupart du temps, auprès de barrières installées pendant tout le temps de l’escale. Le filtrage était cependant assez lâche et le contrôle quasi inexistant.",
+    "cp_locales": "Le ramassage des ordures est effectué par camion tous les matins vers 10h00. En période estivale, le ramassage des ordures n’est pas régulier.",
+    "cp_incendie": "Prévenir la capitainerie du port. Tél. : 22 410 22 220 ou VHF Ch 12 (anglais). Tél pompier : 199.",
+    "cp_douane": "Généralement, pas de contact avec la douane.",
+    "cp_autorisations": "Les autorisations de plongée et de mise à l'eau d'embarcations sont facilement obtenues par contact direct avec la capitainerie du port. Un programme de principe des plongées est demandé par la direction du port.",
+    "cultes_lieux": [
+      {
+        "nom": "Eglise de la Vierge de Filerimos",
+        "adresse": "Colline Filerimos, Ialyssos"
+      },
+      {
+        "nom": "Eglise byzantine souterraine",
+        "adresse": "Mont Philerimos"
+      }
+    ],
+    "cultes_cimetiere": "Cimetière catholique de Rhodes (tombes de 13 marins du croiseur léger \"INDIEN\" torpillé en septembre 1915)."
+  },
+  "passages": [
+    [
+      "MONTCALM",
+      "Mars 2017"
+    ],
+    [
+      "TAAPE",
+      "Avril 2015"
+    ],
+    [
+      "DUPUY DE LOME",
+      "juin 2014"
+    ],
+    [
+      "CASSARD",
+      "février 2014"
+    ]
+  ]
+}

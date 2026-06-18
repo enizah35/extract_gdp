@@ -1,0 +1,299 @@
+{
+  "port": {
+    "nom": "Corfou",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 39.62,
+    "lon": 19.92
+  },
+  "quais": [
+    {
+      "nom": "Quai des caboteurs",
+      "axe": "140/320",
+      "type": "plein",
+      "longueur": "280",
+      "hauteur": "10",
+      "bollards": "Espacés de 26m",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des transbordeurs ou quai de BRINDISI",
+      "axe": "095/275",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "8",
+      "bollards": "",
+      "defenses": "Petites défenses fonctionnelles (boudins cylindriques en caoutchouc)",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai de la Douane",
+      "axe": "096/276",
+      "type": "plein",
+      "longueur": "220",
+      "hauteur": "10",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Est",
+      "axe": "065/245",
+      "type": "plein",
+      "longueur": "110",
+      "hauteur": "4",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Kefalo Mandouha ou quai des paquebots",
+      "axe": "174/354",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "10",
+      "bollards": "Tous les 20m",
+      "defenses": "Protection par pneus tous les 10 à 15m environ",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai New Jet",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 25m",
+      "defenses": "Défendu par des séries de 4 plaques métalliques (2 m2) enrobées de caoutchouc espacées tous les 36 m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai poste 06",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Bien défendu par des défenses dynamiques neuves",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ORION",
+      "Juin 2010"
+    ],
+    [
+      "GAZELLE",
+      "Mai 2010"
+    ],
+    [
+      "CDT BIROT",
+      "Juin 2009"
+    ],
+    [
+      "BEAUTEMPS BEAUPRE",
+      "Octobre 2007"
+    ],
+    [
+      "CASSARD",
+      "Septembre 2007"
+    ],
+    [
+      "MEUSE/DUQUESNE",
+      "Avril 2006"
+    ],
+    [
+      "COURBET",
+      "Mai 2004"
+    ]
+  ],
+  "photos": [
+    "photos/alignement-feu-brise-lame-corfou.jpeg",
+    "photos/alignement-feu-brise-lames-corfou.jpeg",
+    "photos/alignement-feu-est-jetee-corfou.jpeg",
+    "photos/alignement-fort-feu-est-corfou.jpeg",
+    "photos/amarrages-paquebots-port-corfou-emplacements.jpeg",
+    "photos/amer-entree-port-corfou.png",
+    "photos/amers-entree-port-corfou.jpeg",
+    "photos/bateau-chargement-bagages-port-corfou.jpeg",
+    "photos/bateau-garde-cotes-grece-corfou.jpeg",
+    "photos/bateau-garde-cotes-port-corfou.jpeg",
+    "photos/bateau-garde-cotier-limeniko-soma-corfou.jpeg",
+    "photos/bateau-militaire-quai-port-corfou-2.jpeg",
+    "photos/bateau-militaire-quai-port-corfou-m645.jpeg",
+    "photos/bateau-militaire-quai-port-corfou.jpeg",
+    "photos/bateau-pilot-coroufou-en-mer.jpeg",
+    "photos/bateaux-et-quai-corfou-montagne.jpeg",
+    "photos/bateaux-quai-port-corfou-montagne.jpeg",
+    "photos/batiment-cotier-vieux-port-corfou.jpeg",
+    "photos/batiment-portuaire-corfou-avant-port.png",
+    "photos/batiments-historiques-port-corfou-remorqueur.jpeg",
+    "photos/batiments-industriels-cote-port-corfou.png",
+    "photos/batiments-portuaires-quai-corfou-cote-eau.png",
+    "photos/bouee-rouillee-quai-port-corfou.jpeg",
+    "photos/capitainerie-et-cheminee-port-corfou.jpeg",
+    "photos/capitanerie-et-cheminee-port-corfou.jpeg",
+    "photos/carte-bathymetrique-port-corfou.jpeg",
+    "photos/carte-maritime-amers-approche-corfou-2.png",
+    "photos/carte-maritime-amers-approche-corfou.png",
+    "photos/citadelle-corfou-vue-mer-port.jpeg",
+    "photos/ecart-quai-amarrage-corfou-0603.jpeg",
+    "photos/emplacement-meuse-quai-paquebots-corfou.jpeg",
+    "photos/emplacement-meuse-quai-paquebots-ne.jpeg",
+    "photos/engins-chantier-port-corfou.png",
+    "photos/ferry-approche-port-corfou-brise-lames.jpeg",
+    "photos/ferry-bleu-quai-caboteurs-corfou.jpeg",
+    "photos/ferry-union-lines-jetee-corfou.png",
+    "photos/feu-ouest-jetee-port-corfou.jpeg",
+    "photos/fort-ancien-corfou-vue-mer-2.jpeg",
+    "photos/fort-ancien-corfou-vue-mer.jpeg",
+    "photos/generateur-quai-port-corfou-juin-2010.jpeg",
+    "photos/groupe-electrogene-quai-port-corfou.jpeg",
+    "photos/ile-vido-vue-sud-corfou.jpeg",
+    "photos/ile-vidou-approche-sud-corfou.jpeg",
+    "photos/moine-copiste-ancien-manuscrit-religieux.jpeg",
+    "photos/navire-militaire-arrivee-port-corfou.jpeg",
+    "photos/panorama-vieille-ville-corfou.jpeg",
+    "photos/paysage-maritime-port-corfou-loin.jpeg",
+    "photos/phare-cotier-cap-corfou.jpeg",
+    "photos/phare-forteresse-corfou-vue-lointaine.png",
+    "photos/phare-ile-vido-corfou-cote.jpeg",
+    "photos/phetase-antique-port-corfou-symboles.jpeg",
+    "photos/port-corfou-cheminee-feu-ouest.jpeg",
+    "photos/port-corfou-jetee-arriere-plan.jpeg",
+    "photos/ravitaillement-eau-quai-navire-otan.jpeg",
+    "photos/remorqueur-baie-corfou-fond-montagne.jpeg",
+    "photos/remorqueur-port-corfou-accostage.jpeg",
+    "photos/remorqueur-port-corfou-assistance.jpeg",
+    "photos/remorqueur-port-corfou-batiments-cotiers.jpeg",
+    "photos/remorqueur-port-corfou-paysage-marin.jpeg",
+    "photos/remorqueur-port-corfou-vue-aerienne.jpeg",
+    "photos/vue-aerienne-port-corfou-amers-trajets.png",
+    "photos/vue-aerienne-port-sud-corfou.jpeg",
+    "photos/vue-cotiere-pointe-mouragia-corfou.jpeg",
+    "photos/vue-port-corfou-depuis-navire.jpeg",
+    "photos/vue-port-ville-corfou-cote.jpeg",
+    "photos/zone-parking-quai-mandouha-corfou.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "39.62, 19.92",
+    "port_apercu": "Corfou est une île grecque située au nord de la mer Ionienne, près de la côte albanaise. Elle est connue pour ses paysages verdoyants, ses plages et son riche patrimoine historique. Le port de Corfou est un port civil très fréquenté, surtout en été, avec un trafic important de ferries et de paquebots.",
+    "att_carac": "Le port de Corfou est accessible par deux canaux, nord et sud. Le canal nord est surveillé par un système VTS. Les approches sont généralement sûres, mais il faut faire attention à certains bancs et rochers. Le port est étroit et peut être encombré.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "13",
+        "156.65 MHz",
+        "Contact initial avec Kerkira Traffic"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Contact avec Kerkira Port Control"
+      ]
+    ],
+    "ep_salut": "Pas de salut à la terre.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 12, indicatif « KERKIRA PORT CONTROL »",
+    "ep_pilotage_obs": "Le pilotage est recommandé pour les bâtiments de taille supérieure à un aviso. Les pilotes sont généralement disponibles de 10h00 à 22h00.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs disponibles sont le DIAZ et le DOXA, de 1500 CV chacun. Un troisième remorqueur peut être demandé en provenance du port d’Igoumenitsa.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole, Essence",
+    "rav_comb_obs": "Le gazole est fourni par SHELL, l'essence est délivrée par l'intermédiaire de l'Ambassade de France à Athènes.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Ravitaillement en eau douce possible par le quai par manche de 45MM, raccord OTAN de 45 MM. Débit par bouche variable de 15 à 25 T/H.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "En 2010, un groupe électrogène a été loué par l’Orion pour permettre d’économiser le potentiel des TAG, le DA étant indisponible.",
+    "med_ssp": "Ambulance - 199",
+    "med_hopitaux": "Hôpital Général de Corfou \"AGIA-IRINIE\", Rue Polila Constanta - Corfou, Tél: (0661) 45811 – 45812 – 45813 – 45814 - 45815; Clinique générale de Corfou, Route de Paleokastritsa, Tél: 36044; Clinique psychiatrique, 10 rue Dimoulitsa, Tél: 38254 - 30164 - 39102",
+    "telephones": [
+      [
+        "Pompiers",
+        "199",
+        "Urgence"
+      ],
+      [
+        "Bureau de tourisme",
+        "30.520 ou 39.730",
+        ""
+      ],
+      [
+        "Hôpital",
+        "30.562",
+        ""
+      ],
+      [
+        "Urgences",
+        "39.403",
+        ""
+      ],
+      [
+        "Police du port",
+        "32.655",
+        ""
+      ],
+      [
+        "Police",
+        "23661",
+        ""
+      ],
+      [
+        "Ambulance",
+        "166",
+        ""
+      ],
+      [
+        "Clinique générale",
+        "36.044 ou 22.098",
+        ""
+      ],
+      [
+        "Agent local",
+        "44.656 ou 37.967",
+        ""
+      ],
+      [
+        "Trafic police",
+        "22.353 ou 25.532",
+        ""
+      ],
+      [
+        "Base navale de Corfou",
+        "44000",
+        ""
+      ]
+    ],
+    "cp_autorites": "Le commandant du port est un capitaine de frégate de la marine marchande. La capitainerie se trouve à droite de l’entrée du port.",
+    "cp_circulation": "Le port est entièrement clos. L'accès des passagers et des véhicules se fait par la gare maritime. Les portes d’accès au port sont ouvertes en permanence. L’accès des véhicules et des deux-roues est libre.",
+    "cp_locales": "Les bâtiments transportant des liquides inflammables ou des explosifs ne peuvent accoster et doivent mouiller entre l'île du Lazaret de l'entrée du port.",
+    "cp_incendie": "Pompiers de la ville peuvent être joints par téléphone - 199",
+    "cp_douane": "Police du port - 32655 - 3O481, Police - 23661, Numéro d’urgence - 100",
+    "cp_autorisations": "Plongées sous coque sont autorisées après demande à la capitainerie sur VHF chenal 12 ou VHF 13.",
+    "cultes_lieux": "Eglise catholique : \"Cathédrale de METROPOLE St Jean et St Christophe\" (située derrière la mairie, donnant sur la rue Voulgareos); Eglise orthodoxe : \"Saint Spiridon\" (dans la vieille ville); Eglise anglaise : \"La Sainte Trinité\" (près de la poste centrale)",
+    "cultes_cimetiere": "Cimetière français d'ACHILLION : 210 tombes de marins tués entre 1916 et 1918."
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.65)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

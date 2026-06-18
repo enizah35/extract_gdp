@@ -1,0 +1,343 @@
+### SOURCE: Myrina Lemnos.doc
+
+Guide particulier du port de Myrina-Lemnos
+(Grèce)
+
+Edition :1995 
+                                                   
+Dernière correction :                                       
+Juin 1995
+
+Derniers bâtiments ayant fait escale dans ce port :
+PLUTON:                                                                      Juin 1995
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Lemnos fait partie d'un ensemble hétérogène d'îles, regroupées sous la désignation commune d'île du nord et de l'est de la mer Egée. Lemnos, ce sont des plaines et des collines tranquilles, une verdure clairsemée, et pourtant des paysages étonnamment pittoresques. 
+Ses 476 kms en font la 8ème île grecque. Le sommet le plus élevé est le mont Skopia, haut de 470 mètres. Lemnos se trouve à 70 km de la Turquie et à 54  nautiques des Dardanelles. Elle compte 16000 habitants. 
+C'est une île aux ressources agricoles riches et diverses : vigne, fruits, tabac, miel, thym, coton, oliviers, légumes... La pêche fournit poissons et crustacés en abondance. 
+L'histoire de Lemnos remonte à la plus haute antiquité. C'est en effet sur cette île que, selon Homère, vivait Héphaïstos, le dieu forgeron ; l'ancienne capitale de l'île s'appelait d'ailleurs Héphaïsta. Lemnos fût un grand centre religieux durant l'antiquité, dédié aux " grands dieux " ou Cabyres. Au VI°siècle avant J.C., Lemnos fût conquise par l'athénien Miltiade, puis devînt membre de la 1ère confédération maritime athénienne, ce qui lui permit d'exporter des céramiques recherchées et la fameuse "lemna gê", argile médicinale. Lemnos fût ensuite conquise successivement par les Macédoniens, les Romains, les Byzantins, les Vénitiens, et les Turcs en 1478. Elle ne redevint grecque en 1912, libérée par la flotte de l'amiral Kountouriotis. La baie de Moudros servit de base aux Alliés pendant la 1ère guerre mondiale, en particulier lors de la bataille des Dardanelles. 
+Lemnos donne aujourd'hui l'image d'une île essentiellement agricole, très peu touristique, tranquille quoique très militarisée, dont l'activité s'organise autour de sa jolie petite capitale, Myrina.
+Myrina est une cité coquette et accueillante avec ses ruelles pavées bordées de maisons aux balcons de bois ; elle est construite sur les ruines de la ville antique du même nom, au bord d'une baie merveilleuse. Elle est dominée par une imposante forteresse vénitienne ( Kastro ) peuplée de biches, d'où l'on a une très belle vue sur le mont Athos distant de 66 km.
+        
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions Nautiques D 5
+- Livre des feux DE
+- Cartes Françaises n° 1292 et 1790
+
+2.2. Caractéristiques particulières
+Pas d'information.
+
+2.3. Mouillages extérieurs
+Pas d'information.
+
+2.4. Heure en service
+L'heure en service est l'heure Charlie en été et l'heure Bravo en hiver. Le changement d'heure a lieu le dernier dimanche de mars et d'octobre.
+
+2.5. Veille radio
+Veille VHF chenal 16.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Néant.
+
+3.2. Pilotage
+Pas de station de Pilotage.
+Une vedette de Coast-Guard Grecs vient à la rencontre du bâtiment pour le guider jusqu'au port.
+
+3.3. Remorquage
+Juin 1995 - PLUTON : Lors de l'appareillage, il y avait un vent collant de 15 nœuds. Un remorqueur civil qui travaillait dans l'avant port, à des travaux d'agrandissement, est venu nous accoster pour nous aider à décoller du quai.
+
+3.4. Conditions d'accostage
+Une équipe de quai présente à l’accostage.
+
+3.5. Amarrage
+Quai d'environ 80 à 90 mètres.
+
+3.6. Equipement des postes d'amarrage
+Le quai n'est pas défendu et il y a une marche entre le quai et l'aplomb du quai.
+Les bittes sont espacées de 20 mètres environ.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant du Port : M KOUDERIS Angelo
+ : 0254 / 22823
+
+4.2. Circulation du personnel
+Aucune restriction de la part des autorités.
+
+4.3. Horaire des permissionnaires
+Pas de consigne particulière.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Pas d'information.
+
+4.7. Incendie
+Pas d'information.
+
+4.8. Douane – Police
+Pas d'information.
+
+4.9. Autorisations diverses
+Autorisation de plonger mais sans bouteilles.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+- Consul Honoraire de Mitylène :
+Mr KAPSALIS (professeur de Français)
+32, Théodoron - 81100 MITILENI                                                                              
+- Ambassade de France en Grèce
+5 - 7, Avenue Vasileos Constantinou - 10674 ATHENES
+ : (00 30 210) 339 10 00 (depuis la France) - Fax : 339 10 09
+b) Militaire
+Attaché de Défense à Athènes : COL (Air)  : 724 02 57 – 
+Secrétariat : 724 44 68
+
+5.2. Autorités locales
+Chef du détachement de la Marine grecque : 
+
+5.3. Visites
+Visite à bord sur invitation du Commandant du Capitaine du port et de représentants de la douane.
+
+5.4. Presse et information
+Presse française avec environ 48 heures de retard.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l'Euro.
+Il y a plusieurs banques acceptant la carte VISA et EUROCARD.
+
+6.2. Postes – Courrier
+Il existe une poste à Myrina ouverte tous les jours ouvrables.
+Pas de dépôt ni de retrait de dépêches à Myrina.
+On peut se procurer des timbres dans tous les petits kiosques.
+
+6.3. Téléphone
+Il est très facile de téléphoner en France (00+33+N°) depuis toutes les cabines téléphonique à cartes installées dans la ville (Cartes en vente dans les kiosques et dans les magasins).
+Juin 1995 - PLUTON : Le branchement téléphonique a été fait dès notre arrivée (21h00). Ligne téléphonique demandée par l'Agent Consulaire de Mitilène.
+
+6.4. Transports locaux
+Locations de motos et de voitures à des prix très raisonnables.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Il n'y a pas de bouches de ravitaillement sur le quai.
+
+7.2. Eau
+Pas de branchement possible.
+
+7.3. Electricité
+Pas de branchement électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Pas de shipchandler.
+Ravitaillement en fruits, légumes et pain frais auprès des petits commerces locaux. Marchandise d'excellente qualité à des prix très raisonnables.
+
+7.5. Fournitures diverses
+Néant.
+
+REPARATIONS
+Pas d'information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire est excellente. Aucunes recommandations particulières avant l'arrivée du bâtiment à quai.
+
+9.2. Règlement de santé
+Aucune vérification sanitaire du bâtiment et du personnel.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'y a ni service médical ni ambulance du port.
+
+9.4. Hôpitaux et formalités d'admission
+Un hôpital général sur l'île, à Myrina.
+
+9.5. Drogue
+Pas d'information.
+
+DISTRACTIONS
+
+10.1. Sport
+Plage…
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Pas d'excursion organisée. Il est conseillé de louer un véhicule pour visiter l'île ; il est possible de louer scooters, motos, et automobiles dans les agences situées sur le port. Attention toutefois au choix du véhicule : les distances peuvent être importantes et la plupart du trajet se fait sur des chemins non goudronnés. 
+Sites archéologiques  ( attention, fermeture à 15 h 30 ) : la visite est gratuite.
+- Le plus intéressant est le site de Poliochni, situé non loin de Moudros: ruines d'une cité d'époque troyenne; beau site, très bien aménagé .
+- Kabirion ou Chloi, situé au nord-est de l'île : ancien sanctuaire des Cabyres .
+- Ifestia, situé face à Kabirion : ruines de l'ancienne capitale de l'île (habitations, théâtre, acropole…) site extraordinaire, mais malheureusement pas grand chose à voir.
+Un peu partout, de nombreux autres vestiges témoignent de la riche histoire de Lemnos . 
+Tout autour de l'île, très belles plages quasi désertes, qui raviront les amateurs de sable fin et de solitude ; les autres iront plutôt sur les plages situées aux alentours de Myrina (en particulier au Nord), qui sont  plus fréquentées. 
+A Myrina, musée archéologique très intéressant et citadelle vénitienne 
+A Néa Koutali, petit musée consacré à la pêche aux éponges ( toujours pratiquée ici ) , créé et tenu par un ancien scaphandrier : original, belles pièces et accueil inoubliable. Il est possible d'acheter des éponges naturelles pêchées à Lemnos .  
+
+10.4. Spectacles
+Pas d'information.
+
+10.5. Hôtels Restaurants
+Nombreuses tavernes sur le port où il est possible de déguster un grand choix d'excellents poissons, calamars et crustacés, pour un prix modique (ne pas hésiter à aller choisir en cuisine).
+Pour une ambiance moins traditionnelle, mais tout aussi animée et agréable, nombreux restaurants et bars, le long de la grande plage nord de Myrina, de l'autre côté de la citadelle. 
+Hôtel Akti Myrina : bungalows, plage privée, sports nautiques… Très bel hôtel, belle terrasse (un des plus beaux hôtels de Grèce ).
+
+10.6. Cérémonies et fêtes locales
+Pas d'information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d'information.
+
+CULTES – CIMETIERES
+Pas d'information.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

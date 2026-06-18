@@ -1,0 +1,201 @@
+{
+  "port": {
+    "nom": "pula",
+    "pays": "Croatie",
+    "zone": "MEDCENT",
+    "lat": 44.8667,
+    "lon": 13.85
+  },
+  "quais": [
+    {
+      "nom": "Quai Cadavica",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2 m",
+      "bollards": "",
+      "defenses": "Type \"Gibraltar\" en bon état",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai passager Gate Rijeka",
+      "axe": "",
+      "type": "plein",
+      "longueur": "100 m",
+      "hauteur": "1 m",
+      "bollards": "Espacement des bollards de couleur noir: 25 m",
+      "defenses": "Cylindriques en caoutchouc, de faible épaisseur",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des passagers – Poste A1",
+      "axe": "101°, 281°",
+      "type": "plein",
+      "longueur": "100 m",
+      "hauteur": "0,7 m",
+      "bollards": "Tous les 25 m",
+      "defenses": "Tous les 5 m",
+      "coupee": "Plage AR"
+    }
+  ],
+  "passages": [
+    [
+      "PLUTON",
+      "Juin 2017"
+    ],
+    [
+      "QM ANQUETIL",
+      "Mars 2000"
+    ]
+  ],
+  "photos": [
+    "photos/amarrage-bateau-quai-pluton.jpeg",
+    "photos/amarrage-bateau-quai-pula.jpeg",
+    "photos/amers-jetee-port-pula.png",
+    "photos/batiments-historiques-bord-mer-pula.png",
+    "photos/bollards-jetee-port-pula.png",
+    "photos/compteur-eau-trottoir-port-pula.png",
+    "photos/connecteur-electrique-bateau-maintenance.jpeg",
+    "photos/connecteur-electrique-industriel-125a.jpeg",
+    "photos/connecteur-electrique-marin-rouge-use.jpeg",
+    "photos/dalle-port-avec-regard-pula.png",
+    "photos/defenses-jetee-port-pula-photos.png",
+    "photos/entree-terminal-ferry-pula.png",
+    "photos/equipements-portuaires-quai-pula-abri.png",
+    "photos/infrastructures-utilitaires-port-pula-eau-electricite.png",
+    "photos/moorage-quai-pula-bateau-gros.jpeg",
+    "photos/panorama-port-pula-amers-urbains.jpeg",
+    "photos/panorama-urbain-port-pula.jpeg",
+    "photos/plan-amarrage-gate-rijeka-pula.png",
+    "photos/plan-routage-maritime-pula.jpg",
+    "photos/pluton-amarrage-quai-port-pula.jpeg",
+    "photos/plutonium-controle-jetee-port-militaire.png",
+    "photos/promenade-cotiere-port-pula-bollards.png",
+    "photos/sites-militaires-port-pula-croatie.png",
+    "photos/support-filtre-pulverulateur-aluminium.png",
+    "photos/vue-aerienne-amphitheatre-pula-port.png"
+  ],
+  "guide_port": {
+    "port_coords": "44.8667, 13.8500",
+    "port_apercu": "Pula est située sur la côte sud-ouest de l'Istrie, en Croatie. La ville s'étend sur une baie de presque 5 km de long et 2 km de large, entourée de collines basses. Pula est le centre économique, politique et culturel le plus important du nord-ouest de la Croatie, avec un passé riche en occupations variées.",
+    "att_carac": "La côte se découpe bien au radar, facilitant l'atterrissage. Plusieurs amers sont visibles, dont le feu de la pointe de Peneda et le château de Muzilj. Le courant porte vers l'Ouest avec environ 1 nd. Le marnage maximal observé était de 0,80 m.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Contact avec \"LUKA PULA PILOTS\""
+      ]
+    ],
+    "ep_salut": "Pas salué au canon. Accueil par l'ambassadeur de France en Croatie et une délégation composée de plusieurs autorités locales.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF chenal 12 avec \"LUKA PULA PILOTS\"",
+    "ep_pilotage_obs": "Le pilote embarque 0,5 nq avant les passes. Il semble que le pilotage ne fait pas de veille la nuit quand aucun trafic n'est prévu.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "0",
+    "ep_remor_obs": "Aucun remorqueur n’est affecté à Pula, ils viennent de Rijeka. Pour l'accostage, le bâtiment avait demandé deux remorqueurs, puis un seul pour l'appareillage, qui n’a pas été utilisé.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole MGO DMA - ISO 8217/96",
+    "rav_comb_obs": "La qualité du gazole proposé n'était pas satisfaisante. La livraison minimale est de 40 m3.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le ravitaillement en eau s'effectue par l'installation du quai Cadavica. Elle est équipée d'un compteur fiable et nécessite l'emploi d'un raccord OTAN. Le débit est de 8 T/h, la pression de 2 bars.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "Prise type industriel en 3ph+N et terre. Câble branché en 3ph + terre. 125 A protégé par disjoncteur 125A + différentiel 30mA.",
+    "rav_elec_obs": "Le disjoncteur différentiel est trop sensible pour le démarrage de certaines installations. Défaut d’isolement permanent, très certainement à cause du couplage du transfo de quai.",
+    "med_ssp": "Ambulance - Tel: 194-94",
+    "med_hopitaux": "Hôpital général de Pula, Zagrebacka 30, +385 52 376 000. Polyclinique avec caisson de recompression : 217-877",
+    "telephones": [
+      [
+        "Ambassade de France en Croatie",
+        "+385 1 4893 600 / +385 1 4893 604",
+        "Depuis la France"
+      ],
+      [
+        "Attaché de Défense",
+        "+385 98 45 6464",
+        "Colonel Duda"
+      ],
+      [
+        "Police",
+        "192 / +385 52 532 629-92",
+        "Commissariat de Pula"
+      ],
+      [
+        "Douane",
+        "212 977",
+        ""
+      ],
+      [
+        "Pompiers",
+        "193-93",
+        ""
+      ],
+      [
+        "Hôpital général de Pula",
+        "+385 52 376 000",
+        ""
+      ],
+      [
+        "Polyclinique avec caisson de recompression",
+        "217-877",
+        ""
+      ],
+      [
+        "Hôtel RIVIERA",
+        "+385 21 1166",
+        ""
+      ],
+      [
+        "Hôtel PALMA",
+        "+385 590 760",
+        ""
+      ],
+      [
+        "Restaurant FANTAZIJA",
+        "+385 506 306",
+        ""
+      ],
+      [
+        "Restaurant MILAN",
+        "+385 210 200",
+        ""
+      ],
+      [
+        "Restaurant KARLO",
+        "",
+        ""
+      ],
+      [
+        "Restaurant STARIGRAD",
+        "+385 386 640 / +385 213 808",
+        ""
+      ],
+      [
+        "Restaurant BORGHESE",
+        "+385 215 255",
+        ""
+      ],
+      [
+        "Restaurant OAZA",
+        "+385 534 043",
+        ""
+      ]
+    ],
+    "cp_autorites": "Pas d'information.",
+    "cp_circulation": "L’accès du port est libre la journée mais fermé la nuit. Un gardien ouvre la porte aux permissionnaires sans aucune difficulté et sans demander de papiers d’identité.",
+    "cp_locales": "Le port de la carte de circulation est obligatoire (la photocopie de la carte militaire suffit).",
+    "cp_incendie": "Pompiers - Tel: 193-93",
+    "cp_douane": "Douane - Tel: 212 977",
+    "cp_autorisations": "Les plongées sous la coque sont autorisées et ne nécessitent pas la présence de plongeurs croates. Le programme de plongée doit cependant être fourni à l'officier de liaison le jour de l'accostage.",
+    "cultes_lieux": "Chapelle Vierge de la mer à environ 500 m du port. Cathédrale : Trg sv. Tome 2. Eglise Saint-Antoine : Scalierova ul. 22A. Mosquée : Ul. Leonarda da Vincija 11.",
+    "cultes_cimetiere": "Néant."
+  },
+  "fiabilite": {
+    "score_global": 0.969,
+    "champs_absents": [
+      "att_senin"
+    ],
+    "champs_incertains": []
+  }
+}

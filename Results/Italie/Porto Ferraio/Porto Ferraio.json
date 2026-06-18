@@ -1,0 +1,154 @@
+{
+  "port": {
+    "nom": "Porto Ferraio",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 42.8133,
+    "lon": 10.3217
+  },
+  "quais": [
+    {
+      "nom": "Mole de la Veille darse",
+      "axe": "210°",
+      "type": "plein",
+      "longueur": "44",
+      "hauteur": "6,20 m",
+      "bollards": "2 bollards et des anneaux",
+      "defenses": "Aucune",
+      "coupee": ""
+    },
+    {
+      "nom": "Calata Mattéotti",
+      "axe": "",
+      "type": "plein",
+      "longueur": "30",
+      "hauteur": "",
+      "bollards": "Petits bollards tous les dix mètres, deux bollards en acier et en béton",
+      "defenses": "Aucune",
+      "coupee": ""
+    },
+    {
+      "nom": "Mollo Elba",
+      "axe": "Sud",
+      "type": "plein",
+      "longueur": "45",
+      "hauteur": "",
+      "bollards": "Cylindres de béton",
+      "defenses": "Aucune",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "TAAPE",
+      "Janvier 2017"
+    ],
+    [
+      "BELIER",
+      "Avril 2014"
+    ],
+    [
+      "BISON",
+      "Mai 2008"
+    ],
+    [
+      "ACHERON",
+      "Décembre 2007"
+    ],
+    [
+      "HALLEBARDE",
+      "Juin 2006"
+    ],
+    [
+      "ARAGO",
+      "Décembre 2005"
+    ],
+    [
+      "ACHERON",
+      "Septembre 2005"
+    ],
+    [
+      "ESTEREL",
+      "Janvier 2005"
+    ],
+    [
+      "GREBE",
+      "Août 2004"
+    ]
+  ],
+  "photos": [
+    "photos/barriere-port-acces-porto-ferraio.jpeg",
+    "photos/bateau-militaire-quai-porto-ferraio.jpeg",
+    "photos/borne-raccordement-quai-porto-ferraio.png",
+    "photos/ilot-monument-port-toscan.png",
+    "photos/panorama-port-batiments-colores-elbe.jpeg",
+    "photos/panorama-port-porto-ferraio-darsena-medicea.png",
+    "photos/panorama-ville-port-porto-ferraio.png",
+    "photos/phare-historique-porto-ferraio-vue-mer.png",
+    "photos/pilote-maritime-porto-ferraio-en-action.png",
+    "photos/port-porto-ferraio-jetees-batiments.png"
+  ],
+  "guide_port": {
+    "port_coords": "42.8133, 10.3217",
+    "port_apercu": "Portoferraio est situé sur l'île d'Elbe en Italie, dans l'archipel toscan. C'est le principal port de l'île, avec une vieille ville fortifiée et une darse historique. L'île est une destination touristique prisée pour son climat doux et ses paysages variés.",
+    "att_carac": "L'atterrissage radar se fait sur le mont Giove. Les côtes sont accores et les fonds ne représentent pas de dangers immédiats. De nombreux feux et amers permettent une navigation aisée.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "11",
+        "",
+        "Trafic commercial"
+      ],
+      [
+        "16",
+        "",
+        "Pilote"
+      ],
+      [
+        "9",
+        "",
+        "Plongée"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF: chenal 16, dégagement 12 et 14 \"PILOTI PORTO FERRAIO\"",
+    "ep_pilotage_obs": "Le pilotage est offert à titre gracieux pour l'entrée. La plus-value est discutable.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Pas de remorqueur attitré à Portoferraio. En cas de besoin, la capitainerie fait appel à un remorqueur de Piombino.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Pas de raccord OTAN. Un raccord de type Gardena est disponible au pied de la borne de raccordement électrique. Eau livrée par camion (très chère).",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/60A max",
+    "rav_elec_obs": "Le branchement électrique a été possible après avoir obtenu une tête de raccordement adaptée (prise mâle) auprès des représentants de l'agent maritime.",
+    "med_ssp": "Reverenda Misericordia (0565 914009), SS. Sacramento (0565 914010), Croce Verde (0565 917070)",
+    "med_hopitaux": "Hôpital de Portoferraio, situé à 500m du port. Possède un caisson de traitement pour accidents de plongée. (0565 938511)",
+    "telephones": [],
+    "cp_autorites": "Commandant du port : CF Andréa Stéfanini, commandant du port et chef du département maritime de Porto Ferraio. Punta della Linguella,4 – 57037 Porto Ferraio. Tél : 0565-914030.",
+    "cp_circulation": "Aucune restriction.",
+    "cp_locales": "Aucune restriction.",
+    "cp_incendie": "Un bureau de la Croce Verde est présent dans l’angle Nord-Est de la Darsena Medicea.",
+    "cp_douane": "La Gardia di Finanzia se situe sur le port, au NE de la punta Del Torrione.",
+    "cp_autorisations": "Une plongée sous coque a été réalisée après l’accostage après accord verbal de l’agent maritime (Société GDL) contact VHF pris avec « Capitainerie » et « Darsena ».",
+    "cultes_lieux": "",
+    "cultes_cimetiere": "Néant"
+  },
+  "fiabilite": {
+    "score_global": 0.781,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "telephones",
+      "cultes_lieux"
+    ],
+    "champs_incertains": []
+  }
+}

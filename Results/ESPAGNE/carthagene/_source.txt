@@ -1,0 +1,2938 @@
+### SOURCE: GDP Carthagene.doc
+
+Guide particulier du port de Carthagène
+(Espagne)
+Edition : 1990 
+                          
+                    
+Dernière correction :                                    
+Mai 2019
+                                                                                       					
+Derniers bâtiments ayant fait escale dans ce port :
+CHARLES DE GAULLE :                                          Juin 2012
+CAPRICORNE				             Avril 2013
+GAZELLE				               Juin 2013
+L’ADROIT				         Octobre 2013
+PLUTON :				            Juillet 2016
+LOIRE                                                                         Mai 2019
+Sommaire
+
+1. APERCU GENERAL.
+
+1.1. - Généralités historiques et géographiques.
+
+2. ATTERRISSAGE.
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT.
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC
+
+4. CONSIGNES DU PORT.
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales.
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES.
+
+5.1. – Représentation Française.
+       5.1.1. Diplomatique et consulaire.
+       5.1.2. Militaire.
+       5.1.3. Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES.
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT.
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION.
+
+9. POSSIBILITES MEDICALES.
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS.
+
+10.1. – Sport.
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la 
+réception, langues utilisées).
+
+11. CULTES – CIMETIERES.
+
+12. ANNEXES.
+
+I 	- Biographies.
+II 	- Cartes – Plans.
+III 	– Fiches de manœuvre.
+
+III.I. 		– PA.
+III.II. 		– FAA – FLM.
+III.III. 	– FASM.
+III.IV. 	– TCD.
+III.V. 		– BCR – PR.
+III.VI. 	– FLF.
+III.VII. 	– A69.
+III.VIII. 	– FS.
+III.IX.		– CMT.
+III.X. 		– PSP – P 400.
+III.XI. 	– Bâtiments hydrographiques / océanographiques.
+III.XII. 	– BATRAL.
+III.XIII. 	– Bâtiments plongeurs.
+III.XIV. 	– EDIC – CDIC.
+III.XV. 	– Remorqueurs.
+III.XVI. 	– SNA.
+III.XVII.	– Autres.
+1.	APERÇU GENERAL.
+
+1.1. Généralités historiques et géographiques.
+
+Carthagène a été fondée en 223 avant J.C. par le Général carthaginois ASDRUBAL. On y trouve à cette époque un temple, un palais, un forum et de splendides thermes. La ville s'embellit encore sous la domination de Rome entre 200 avant J.C. et le Vème siècle après J.C., mais ce siècle voit déferler sur la péninsule ibérique Suèves, Vandales et Wisigoths. Ces derniers restent deux siècles à Carthagène avant de céder la place aux Arabes. La ville perd alors de son importance, elle ne la retrouvera qu'en partie à l'époque byzantine. Au XIIIème siècle, Alphonse X y construit de nombreux couvents, les collines sont fortifiées sous le règne de Philippe II, père de l'invincible Armada et Charles III crée l'arsenal militaire au XVIIIème siècle. Pendant la guerre civile, Carthagène républicaine, est le premier refuge du gouvernement républicain.
+Géographie :
+Carthagène est, au Sud de la province du Levant dans la région de Murcie, entourée de collines et au fond d'une rade naturelle : à 48 km de Murcie, 109 d'Alicante, 230 d'Alméria et 440 de Madrid.
+Economie :
+Importante raffinerie dans la baie d'Escombreras (9 km).
+Débouché maritime des ressources de l'arrière pays essentiellement agricoles et artisanales.
+L'agriculture tend vers une activité agro-industrielle.
+Usine de plomb et d'argent de Penaroya (la première d'Europe).
+Marine :
+Carthagène principal port militaire de la côte Est est le siège de la région maritime de Méditerranée de Gibraltar à la frontière française.
+Les secteurs sont : Carthagène - Alicante - Valence - Castellon - Palma de Majorque (dragueurs de mines basés à Mahon).
+Une dizaine de bâtiments sont rattachés à la base navale qui comprend en outre : 
+- la base sous-marine (8 sous-marins) ;
+- l'école de navigation sous-marine ;
+- le groupe naval d'instruction ;
+- le centre d'entraînement de la flotte ;
+- les chantiers navals NAVANTIA (SCORPENE, chasseurs de mines type SEGURA, 
+DESCUBERTIA, sous marins AGOSTA, corvette type Infante type Infante HELENA) ;
+- le tertio de Levante (infanterie de marine) ;
+- la base des nageurs de combat ;
+- les parcs à munitions, à combustibles et magasins divers.
+Armée de Terre :
+Un régiment d'artillerie.
+Armée de l'Air :
+- base aérienne de San Javier ;
+- base d'hélicoptères ASM à Santa Anna (rattachée à la Marine).
+
+Nb : La station de calibration magnétique de Punta de Trinca Bojitas n’est plus en service, les marques spéciales délimitants la zone de manœuvre sont en revanche toujours en place.
+
+2.	ATTERRISSAGE.
+
+2.1. Documentation à utiliser.
+- carte électronique ES504642 pour le chenalage et le port de Carthagène
+- carte n° 4718 pour l’atterrissage et l'approche.
+- carte n° 7642 pour le chenalage et le port d'Escombreras – Carthagène.
+(La carte espagnole n° 4642 (INT 3165) se révèle plus pratique que la carte française n° 7642. Avec la construction d’une nouvelle digue qui ferme l’Ensenada de Escombreras, il convient de se présenter au NNE sur la cheminée qui se situe à l’Est de la digue de la Curra et non au Nord sur le fort de la Conception. Cette digue est signalée par une marque latérale tribord de petite taille dans sa partie NW. Les zones de mouillages portées sur la carte n° 7642 sont toujours en vigueur.)
+- instruction Nautique D1 ;
+- livre des Feux DC ;
+- carte espagnole n° 46a pour l'approche et les zones d'exercice 'm' espagnoles (voir photo jointe) ;
+- carte espagnole n° 464a (int 3164) pour l'atterrissage et l'approche (voir photo jointe) ;
+- carte n° 4642 (int 3164) pour le chenalage et le port de Carthagène (voir photo jointe).
+
+2.2. Caractéristiques particulières.
+
+Approche du large :
+La différence d’échelle entre la carte n° 4719 et la carte n° 7642 est importante, ce qui rend la navigation peu précise. La carte n° 7642 ne s’utilise qu’à partir de 3 nautiques du port.
+Amers, points particuliers :
+- côte très découpée (image radar excellente) ;
+- présentation au Nord par le Fort de la Conception ;
+- Sémaphore sur le Fort de Galeras (blanc et non rayé noir et blanc comme l’indiquent les I.N) ;
+- cheminée remarquable à l'Est de la digue de la Curra (cet amer est recommandé 
+pour le chenalage d’entrée au port avec un axe de présentation au NNE).
+-les espars rouillés de la pointe Terrosa et de l'ilot de Las Palomas sont peu visibles ;
+-la digue fermant l'ensenada de escombreras est terminée (pointe la plus au nord 3734.03n / 	00058.78w) ;
+- pointe la plus au sud 3733.59n / 00058.32w - axe 140/320 - longueur 0,57 nq) ;
+- le chenalage est court mais proche des côtes. en particulier, se méfier de la route au nord, 
+préconisée par les espagnols, qui fait passer près de la bouée du chenal tribord'
+Janvier 2009 :
+La carte française est maintenant à jour de la nouvelle digue de l’Ensenada de Escomberas. Le Guépratte a utilisé un relèvement constant au 000 sur le CG du fort de Galleras pour respecter le passage à 1 Nq de l’île de Escomberas, puis une route au NE sur la cheminée à l’Est de la digue de la Curra, puis une route au nord sur le fort de la conception avant de se présenter dans les passes.
+
+Les différents amers
+
+Vue générale de la baie 
+
+
+ CG du fort de Galleras
+
+Cheminée à l’Est de la digue de la Curra
+
+                    
+Les passes.
+
+
+Darse militaire
+
+Type de port :
+
+Le port a trois vocations :
+a) le port militaire est situé dans la partie Nord-Ouest et comprend l'arsenal. Deux abris pour sous-marins (baie del Espalmador grade) ; La digue de la Curra fait également partie des installations militaires. Le port est gardé 24h/24h et contient le CEVACO (division entraînement espagnole). 
+b) le port de commerce,un port de pêche dans la partie Nord-Est ;
+c) le port pétrolier baie d'Escombreras permettant l'accostage de tankers de 30 000 tonnes.
+Météo - marées - courants.
+Zones d’exercices :
+Il existe un "ZONEX" espagnol au large de Carthagène. Les coordonnées et les noms des différents secteurs figurent sur la carte jointe in fine du guide.
+
+2.3. Mouillages extérieurs.
+
+- Mouillage devant ALZAMBRA GRANDE dans l'Ouest de la pointe PODARERA fond de vase 40 m. (mouiller en faisant penaud).
+- Observation : par temps calme on ne peut pas juger la qualité du mouillage.
+- Deux coffres existent au Sud de la baie ALGAMEGA GRANDE.
+Juin 2012 :PA CDG
+Le PA  mouille à la position 37°34,328N 001°00,175W (WGS 84) sur demande des autorités portuaires. Ce mouillage situé à l’ouest de la baie facilite, selon eux, les manœuvres d’appareillages et d’accostages du port de commerce de « Escombreras ».
+Le mouillage s’est avéré être de bonne tenue malgré un vent de force 5 de secteur Nord.
+Deux remorqueurs, de 35 tonnes de poussée, étaient parés en alerte à 20 min (accostés dans le port de « Escombreras ») durant toute l’escale.
+
+2.4. Heure en service.
+
+Les heures "A" et "B" changent de concert avec les autres pays européens.
+
+2.5. Veille radio.
+
+Les autorités maritimes espagnoles sont très discrètes sur les fréquences qu'elles emploient. Elles préfèrent que les bâtiments appellent la station marine sur 500 Kc/s. Après la prise de contact, la station fait dégager les bâtiments sur 425 kc/s.
+Les autorités espagnoles conseillent d'appeler la station ERENA (indicatif : EBD) en AL sur 500 Khz et de lui demander une fréquence de dégagement.
+- La liste des fréquences est classée en confidentiel défense.
+- L'altitude des antennes VHF placées sur le fort de Galeras assurerait une portée considérable.
+La liste des fréquences d'émission autorisées en Espagne est donnée par l'accord technique entre la marine française et la marine espagnole :
+- HF A1A : 4183,4 - 6278,2 - 8367,2 - 12551,4 - 16734,4 - 22281,8 Khz.;
+- HF F1B : 63O7 - 6311,5 - 8400,5 - 8411,5 - 1256O - 12568 - 16787,5 - 16791,5 - 22364 - 22372 
+Khz;
+- VHF guerre : les 6 chenaux TRPP 11 ;
+- UHF A3E : 277,1 - 350,9 - 374,6 - 386,5 Mhz ;
+- SHF : 7275 - 7350 Ghz.
+
+Pluton - juillet 2016 :
+Prise de contact VHF 12 avec « CARTAGENA PORT CONTROL ». Il était prévu de contacter les lamaneurs militaires pour un accostage à la digue de la Curra sur VHF 08, indicatif « CARTAGENA NAVY ». Pas de contact VHF, « CARTARENA PORT CONTROL » a fait le relai via contact téléphonique.
+
+3.	ENTREE AU PORT.
+
+3.1. Salut et honneurs.
+La batterie de salut est installée dans la partie Sud de l'arsenal.
+Heure des couleurs :
+- le matin : 8 heures locales ;
+- le soir  : au coucher du soleil (même lorsque celui-ci a lieu après 2O heures).
+Signaux préparatoires : les bâtiments espagnols hissent la flamme "préparative".
+Signal d'envoyer : coup de canon tiré de la batterie de salut ou a l'imitation des autres bâtiments sans diffusion.
+
+3.2. Pilotage.
+
+Le pilotage est obligatoire.
+La station de pilotage se trouve à l'extrémité Ouest de la digue de la CURRA.
+Signaux du code international.
+Le pilote embarque par le travers de la pointe de PODARERA.
+La vedette de pilotage porte la lettre P dans la mature.
+Pilote militaire pour amarrage aux quais de la Marine ou pour l'Arsenal. Contact sur VHF 16 ou VHF 09, indicatif « CARTHAGENA PILOT » ou « CARTHAGENA PRACTICOS », les pilotes utilisées pour les navires de guerre sont militaires, compétents et parlent l’Anglais.
+Demande de pilote civil sur le canal 16, ou VHF 12 “Cartagena Control”. 
+Tél pilotage civil: 968.12.12.25 (à jour janvier 2009). Pilote et moyens civils pour un accostage au Muelle de Cruceros (Quai des bateaux de croisière).
+
+Janvier 2009 :
+En cas de vent d’ouest, la houle se fait sentir jusqu’à la pointe de PODARERA et le pilote ne peut embarquer avant le franchissement des passes. Il avait en revanche demandé de prendre les remorqueurs sans sa présence.
+Juin 2012 :
+Le PA CDG prend contact avec « CARTAGENA PORT CONTROL » sur VHF12 deux heures puis vingt minutes avant le mouillage.  Le pilote est récupéré par hélicoptère une heure et demie avant le mouillage à l’héliport de Carthagène. 
+
+Mai 2019 :
+La Loire a accosté dans l’arsenal militaire au quai Mole nord de l’arsenal. La navigation a été conforme à la navigation faite par le Guépratte. Deux pilotes ont embarqué à l’heure (un personnel civil et un militaire).
+Les pilotes ont laissé faire le bord sans intervenir. L’accostage et l’appareillage se sont effectués sans encombre malgré la présence d’un bâtiment militaire espagnol sur l’arrière et le travers du BSAM, laissant un espace de manœuvre restreint.
+
+3.3. Remorquage.
+
+Remorqueurs civils :
+- 8 remorqueurs sont basés au port d'ESCOMBRERAS de puissance : 2 OOO CV chacun. Un de 
+ces huit remorqueurs possède une tuyère Kort et s’appelle « VOLUDA LEBECHE », un autre est un Voith Schneider et s’appelle « VB CARTHAGENA ».
+- 1 remorqueur est basé au port de CARTHAGENE de puissance : 1 5OO CV.
+Les remorqueurs civils sont puissants et compétents a l'inverse des militaires qui ne sont capables de fournir qu'un 1800 cv et un 500 cv. Compte tenu de l'évitage nécessaire dans le port, un 500 cv est notoirement insuffisant pour un bâtiment de type frégate.
+Juin 2012 (PA CDG): Deux remorqueurs de 35 tonnes de poussée sont en attente à proximité du « report point » (37°32N 001°00W). Ils accompagneront le PA jusqu'au point de mouillage.
+A l’appareillage, un des deux remorqueurs est pris en flèche arrière (le remorqueur fournit sa remorque) afin d’aider le PA à s’éviter.
+
+3.4. Conditions d'accostage.
+
+Les navires de guerre sont en général accostés à la digue de la Curra. Ce quai est en très bon état et est défendu par des défenses cylindriques en caoutchouc, situées à l’aplomb de chaque bollard. L’espacement entre chaque bollard est de 25 m et la hauteur du quai est de 2 m.
+La mise en place de défense type yokohama pour les FLF est nécessaire sur ce quai lors de la prise de contact avec le pilote militaire une heure avant l’accostage car les « défenses permanentes » (trains de pneus) ne permettent pas d’effectuer un appareillage sans moyen portuaire.
+En janvier 2009, pour une escale étendue à 5 jours, le Guépratte s’est accosté au Muelle de Cruceros, quai civil pour bateaux de croisière. Ce quai orienté EST/OUEST et dragué à 12m fait environ 340m de long. Il est séparé en 2 par une grille, et est isolé de la ville par une autre grille (la police locale est venue proposer de fermer cette grille sans la cadenasser, dissuadant les promeneurs de s’approcher du bateau mais permettant néanmoins une circulation simple des marins). Il donne directement sur le port de plaisance et le Yacht Club, à deux pas du centre ville. Au mois de janvier, ce quai semble peu utilisé : seul le Guépratte et un patrouilleur militaire espagnol s’y sont accostés durant l’escale du Guépratte.
+
+3.5. Amarrage.
+
+Désignation	Longueur	Profondeur	Observations 
+
+	(m)	à quai (m)	
+
+ Muelle de Alfonso XII	817	9,8 
+
+ Muelle del Nautico	106	7,5	Navires de plaisance 
+
+ Darsena Pesquera	-	4	
+
+ Muelle de Santa Lucia	35	9	
+
+ Muelle de Figueroa	120	11,7	
+
+ Muelle de San Pedro	340	11,7	 
+
+ Darsena de Santa Lucia	-	6
+
+ Muelle de la Curra de Levante )	600	11,7	Réservés à la Marine de
+	guerre
+
+ Muelle de la Curra de Poniente)
+
+ Muelle del Carbon (muelle n° 3)	225	9
+
+ Muelle del Enlace (muelle n° 4)	430	8 à 9
+
+ Muelle del Espalmador	55	-
+
+
+3.6. Equipement des postes d'amarrage.
+
+Tous les quais du port de commerce possèdent :
+- l'eau douce ;
+- des poubelles métalliques ;
+- de nombreux lampadaires ;
+- de solides défenses Gibraltar (tous les 10 m.) ;
+- des bollards (tous les 20 m.) ;
+- de nombreuses grues (sauf celui de la CURRA), celles du quai Alfonso XII sont très proches du 
+bord du quai et peuvent constituer une gêne pour l'accostage du bâtiment.
+Le Muelle de Cruceros, nouveau quai auquel le Guépratte s’est accosté en janvier 2009 (partie ouest, le patrouilleur espagnol était dans la partie est), comporte des défenses cylindriques du même type que celles des quais Milhaud. Elles sont amplement suffisantes en diamètre pour un accostage de FLF. Le quai comporte un point d’eau douce, mais les raccords espagnols sont incompatibles avec les nôtres. Les bollards sont répartis tous les 30m environ. 
+
+Le quai militaire (digue de la Curra) possède : 
+- l'eau douce et l’électricité (en bleu sur la photo);
+- des poubelles métalliques ;
+- de nombreux lampadaires ;
+- défenses cylindriques en caoutchouc à l’aplomb des bollards (tous les 25 m.)
+- Numérotage des bollards de l’Est vers l’Ouest et parfaitement visible (Numéros sur photo)
+- 2 m de hauteur de quai.
+
+MAI 2019 :
+La Loire a accosté dans l’arsenal militaire au Mole nord de l’arsenal. Quai de 190 m orienté au 076°/256°. Ce quai est en très bon état et est défendu par des défenses cylindriques en caoutchouc (1.50 m pour 1 m de diamètre), situées à l’aplomb de chaque bollard. L’espacement entre chaque bollard est de 25 m et la hauteur du quai est de 1 m. La hauteur d’eau est comprise entre 5.5m à l’aplomb direct du quai et 8 m dès que l’on s’en éloigne un peu.
+
+
+
+
+
+3.7. SNA, BPN (SNA, PAN) au mouillage.
+3.7.1. Choix de la zone de stationnement.
+Juin 2012(PA CDG) : D’après le MOU et les instructions nautiques) il existe trois points de mouillage pour les BPN dans la baie de carthagène  En 2012, pour le PA CdG, le point de mouillage finalement imposé par les autorités espagnoles (Fondeo D (poste de mouillage D) LAT. 37 34.4'N - LONG. 001 00.1'W) n’est aucun de ceux-ci. Ce poste D a l’avantage d’éloigner le PA d'environ 1000 yards des dangers potentiels représentés par les activités pétrolières du port de commerce de Carthagène (ESCOMBERAS). Situé à distance des routes d’entrée et de sortie de ce port qui voit un trafic important de pétroliers et de méthaniers (GNL) est donc plus sûr mais reste proche des côtes (900 yards environ). Ce point est celui retenu par les autorités espagnoles pour les porte-avions américains.
+Les autorités espagnoles ont réalisé des prélèvements d’eau de mer à des fins d’analyse radiochimique quasi quotidiennement, sans pour autant prévenir le bord lors de leur réalisation. 
+
+3.7.1.1. Généralités.
+En juin 2012, deux semaines avant l’arrivée du Charles de Gaulle au mouillage, les services de l’ambassade ont fait parvenir le protocole du port (version certifiée en langue anglaise) et la réglementation en vigueur pour les déchets et le rejet des eaux usées ou huileuses (« prescripciones particulares del servicio portuario de recepcion de desechos generados por buques en el puerto de Cartagena » prises par l’autorité portuaire de Carthagène, édition septembre 2011, disponible en langue espagnole uniquement).
+Cette réglementation est strictement conforme aux annexes MARPOL et interdit tout rejet de quelque nature qu’il soit.
+
+3.7.1.2. Sûreté du mouillage.
+
+L'anse d'ALGAMECA, très ouverte sur le Sud, soumise à des vents variables, à du courant et parfois à une houle courte, n'est pas un mouillage sûr pour un sous-marin amarré à couple d'un bâtiment de surface. 
+
+3.7.1.3. Trafic portuaire.
+
+Il y a en permanence deux à trois cargos au mouillage dans une zone située à environ 2 000 m dans le sud du coffre.
+Juin 2012 (PA CDG) : Entre quatre et six navires (GNL et pétroliers) sont en permanence au mouillage dans la  zone d’attente, à une distance d’au moins 1000 yards du BPN.
+
+3.7.2. Facilités portuaires.
+
+3.7.2.1.- Les services d'une entreprise civile ont été utilisés pour assurer les liaisons par 
+vedette avec la terre, la Marine espagnole ne pouvant assurer ce concours.
+
+3.7.2.2- Le ravitaillement en eau de lavage par citerne est possible.
+Juin 2012 (PA CDG): Non utilisé par le porte-avions, la profondeur sous quille et la qualité sanitaire de l’eau de mer permettant de garder deux bouilleurs en fonction au mouillage pour les besoins du bord.
+3.7.2.3 – vidange des caisses à eaux usées
+Juin 2012(PA CDG), le porte avions a utilisé les services du shipchandler « ALEJANDRO SANCHEZ RUIZ E HIJOS, S.L » qui avait fait l’effort de venir accompagné d’une interprète qui a servi de contact toute la durée d’escale. La prestation de vidange des eaux usées (noires + grises) a été ponctuelle et de qualité : deux rotations (une à 06h00/08/h00, la seconde de 17h00 à 19h00) avec une barge de 250 m3 (vidange de 200 m3/jour nécessaire) ont permis de recueillir l’ensemble du contenu des caisses à eaux usées. Cependant, contrairement à la volonté du bord, cette barge n’est pas restée à couple entre les deux rotations prévues. La barge accostait par la suite au sein du port de commerce pour y transvaser ses eaux dans des camions vers l’usine de retraitement.
+
+3.7.2.4 – vidange des poubelles
+Juin 2012 (PA CDG) : un service de vidange des poubelles par barge a été mis en place dès le second jour d’escale. Prestation efficace. 
+Juillet 2016 (BBPD PLUTON) : mise en place par le ship d’un conteneur à poubelle en début d’escale. Le conteneur est vidé tous les jours pour raison sanitaire. 
+
+3.7.3. Remorquage.
+
+Un pousseur et un remorqueur étaient présents pour la manœuvre d'accostage à couple du "DUPERRE" qui s'est déroulée sans difficultés par vent faible et mer plate.
+
+MAI 2019 :
+La Loire a bénéficié sans le demander du concours de deux pousseurs qui sont restés en standby aux ordres du pilote. Ils ont manœuvré le même jour très efficacement un sous-marin classique dans la darse.
+
+3.8. Escales de TCD/BPC.
+
+4.	CONSIGNES DU PORT.
+
+4.1. Autorités du port.
+Tél. Marine	/Tel civil
+Capitania général	1167	50.11.25
+Chef d'Etat-Major	1127	50.37.29
+Amiral, Chef de l'Arsenal (ALARCART)	1402	50.14.98
+COMAR CARTHAGENE	1337	50.11.33
+OFF de garde EM	1121	52.19.76
+OG Arsenal	1300	52.19.76
+OG SM	1521	52.19.76
+OFF de service SM	1513	50.16.08
+Infirmerie BSM	1528	50.16.08
+Police navale	1157	50.28.28
+Standard		50.20.00
+
+4.2. Circulation du personnel.
+
+Une autorisation est nécessaire pour pénétrer dans l'arsenal. Pour les bâtiments amarrés au quai de la Curra, la carte d'identité militaire suffit. Le quai de la Curra est gardé par l’infanterie de marine.
+L'accès de l'arsenal des voitures officielles est libre. Les véhicules personnels doivent recevoir des autorisations temporaires d'accès. La circulation des véhicules civils est interdite la nuit dans l'arsenal.
+Le véhicule militaire du bord peut être débarqué. Une assurance complémentaire peut être contractée après demande aux autorités consulaires.
+
+4.3. Horaire des permissionnaires.
+
+Le personnel est autorisé à découcher.
+
+4.4. Tenue des permissionnaires.
+
+Le personnel de la marine espagnole porte la tenue blanche du 1er mai au 31 octobre. Le personnel est autorisé à sortir en civil.
+
+4.5. Patrouilles - Lieux interdits.
+
+Pas de lieux interdits, mais vente de drogue courante, à la sortie de la Curra, dans le quartier piétonnier et le quartier du centre ville juste au-dessus du port de commerce : présence de gitans avec risques de vols sous menace de couteaux (environs du fort de la Conception jusqu’à l’hôpital militaire.
+La marine espagnole recommande de se promener prudemment et de se méfier des pickpockets. Il faut aussi se méfier des provocations de certaines jeunes femmes qui n'hésitent pas à porter plainte pour tentative de viol afin de monnayer le retrait de leur plainte contre une somme d'argent assez importante.
+La route reliant la ville au quai de la Curra est fréquentée la nuit par des prostituées d’origine africaine, qualifiées de dangereuses à l’égard du risque MST par le consignataire.
+
+4.6. Consignes locales.
+Eaux usées : vidangées dans une citerne (env. 15000 l ) posée sur le quai.
+
+4.7. Incendie.
+
+Au poste de la "NAVSTA ROTA DETACHEMENT" la sécurité incendie est assurée par la "Fire Station" tel : 222.
+Le factionnaire espagnol à l'entrée de l'enceinte pétrolière possède une ligne directe.
+A l'arrivée, un représentant de la "NAVSTA ROTA", remet 2 documents, l'un en anglais l'autre en espagnol comportant les consignes incendie-sécurité, à l'officier sécurité du bord.
+Arsenal :
+Servicio de "Contraincendios" : poste 1477.
+Pompiers civils :
+Parque de Bomberos - Calle Real : 5O.80.86
+Calle Ramony Cajal : 51.25.96
+
+4.8. Douane – Police ( à jour 2009).
+
+Urgences générales: 	112
+Hopital naval (Carretera de Tentegorra s/n): 	+34 968 32 74 00
+Hopital Sta Maria del Rosell (Paseo de Alfonso XIII, 61): 	+34 968 32 50 00
+Police national: 	+34 968 32 07 22
+Guardia civil  : 	+34 968 50 19 73
+Police local   : 	+34 968 12 88 77
+Seguridad naval: 	+34 676 48 79 49
+Radio Taxi: 	+34 968 51 00 05
+
+4.9. Autorisations diverses.
+
+Les plongées sous coque sont autorisées sur demande formulée auprès de l’officier de liaison. Des plongeurs militaires espagnols (du Centro de Buceo de la Armada) soit surveillent les plongeurs depuis leur zodiac, soit plongent avec eux mais ne plongent pas avec eux : ils nous ont demandé de contacter sur VHF13 le port civil pour signaler la plongée.
+
+5.	RELATIONS EXTERIEURES.
+
+5.1. Représentation française.
+
+5.1.1. Diplomatique et consulaire.
+
+Il n’y a pas de représentation consulaire française à Carthagène. Le consulat honoraire se trouve à Murcie (50 Kms de Carthagène). Le consul honoraire est Mme Florés (Dom 968 34 50 97 – Port 609 56 72 84). Les escales sont préparées par sa secrétaire, Mlle Martinez (629 92 27 15), dévoué et efficace. Un consignataire est généralement mandaté par le consulat, Mr Alejandro Sanchez Ruiz. Il rend de très bons services (payants).
+Portable : 	636 48 77 60
+Bureau : 	968 50 17 24 – 968 50 17 45
+Fax : 	968 50 58 49
+Mail : 	asanchez@preynet.com
+Pluton 2016 : Mr Rafael Vargas Anton, société consignataire a été désigné par l’ambassade (n° 0034 610 263 767).
+
+5.1.2. Militaire.
+
+L’escale a été préparée par l’adjoint de l’attaché naval, responsable escales à la mission de défense de Madrid.
+Coordonnées : 0034 651 981 120.
+
+5.1.3. Personnalités françaises diverses.
+
+Sans observations.
+
+5.2. Autorités locales.
+
+5.2.1. Autorités navales et militaires.
+
+- un amiral, chef de la zone maritime
+- un contre-amiral, chef d'Etat-Major de la zone maritime de la Méditerranée ;
+- un général, gouverneur militaire ;
+- un vice-amiral, chef de l'arsenal de Carthagène ;
+- un capitaine de vaisseau, commandant la base sous-marine ;
+- un capitaine de vaisseau, commandant la force de guerre des mines (COMTEMECOM).
+
+5.2.2. Autorités civiles.
+
+- le maire de Carthagène ;
+- le président de l’assemblée régionale de la région de Murcie.
+
+5.3. Visites.
+
+Selon leurs disponibilités et le motif de l’escale, il est généralement prévu une visite :
+- à l’amiral commandant la zone maritime (ALMART) ou à son CEM ;
+- au VA commandant l’arsenal (ALACART) ;
+- le cas échéant, au CV commandant la BSM ou la FGM.
+
+MAI 2019 :
+Le CDT de la Loire et l’officier français d’échange affecté sur un sous-marin classique ont été présentés au roi Felipe VI qui venait assister à l’exercice Cartago 19.
+
+5.4. Presse et information.
+
+- journal local : EL FARO;
+- journaux espagnols les plus lus : EL PAIS - LA VERDA ;
+Il est parfois possible de trouver quelques journaux français dans les kiosques.
+
+6.	RENSEIGNEMENTS PRATIQUES.
+
+6.1. Monnaie.
+
+L’Euro.
+
+6.2. Postes – Courrier.
+
+Poste principale : Plaza San Francisco YJ 
+Antonio, 6 / Tel : 50.15.27.
+
+6.3. Téléphone.
+
+La Marine espagnole fournit deux lignes téléphoniques raccordées au réseau PTT international en passant par le standard Marine. L’accès aux réseaux civils se fait en composant le « 0 ». Des portables peuvent être loués. Il est impossible de téléphoner de la poste, bureaux de téléphone : Calle CARLOS III.
+Il est possible d'utiliser les cabines téléphoniques (nombreuses dans la Calle Mayor). On trouve également de nombreuses cabines à carte. L’achat de cartes téléphoniques se fait à la poste principale et dans les bureaux de tabac. Il est également possible de téléphoner du club des régates ou de certains grands hôtels en réglant une taxe supplémentaire.
+Pour communiquer avec la FRANCE, il faut faire le 00 33 suivi des 9 derniers chiffres du numéro de téléphone.
+Le plan des numéros de raccordement téléphonique aux différents quais est donné in fine. Un extrait de l'annuaire téléphonique de l'arsenal est donné au chapitre 4.
+
+Pluton - juillet 2016 :
+Connexion 3G pour intramar et mise à disposition d’un routeur Wifi 11 postes, sont possibles via l’agent consignataire. 
+Ref de la clé 3G : Lebara movil capacité 5 Go (compatible dans tout le territoire espagnole, îles comprises)
+
+6.4. Transports locaux.
+
+Taxi : peu coûteux (compter 7€ pour un trajet centre ville – Digue de la Curra en 2016) ;  Union radio taxi : 24H/24 - tel : 52.04.04 ou 58.04.08.
+Réseau de bus urbain : mais ceux-ci ne vont pas jusqu'au quai de la Curra. Carthagène - Alicante par bus : environ deux heures - départ près de la porte principale de l'arsenal.
+Villes desservies par autobus :
+- MADRID : 52.95.61 départ 8 H et 14 H
+- BARCELONE : 52.95.61 départ 9 H
+- ALICANTE : 50.15.43 départ 7 H, 9H, 10H30, 12H - 14H, 16H, 18H30.
+- ALMERIA  : 50.69.62 départ 8 H
+- GRANADA MALAGA : 52.16.96 départ 9 H 
+- MAZARRON : 52.16.96 (du lundi au vendredi) 9H, 12H, 14H, 15H, 18H, 20H.
+ Samedi 9H, 11H, 14H, 15H, 18H.
+ Dimanche et fêtes : 9H, 11H, 18H.
+Vers ALICANTE : ligne Costa Azul calle Real - prise des billets place de Castellini (50.15.43).
+Vers MURCIE calle angel Bruna, 12 (départs et billets) tel : 50.14.29.
+Location de voiture :
+Juin 2012 (PA CDG) Société Europcar :  ESTACION DE AUTOBUSES AVD, TRAVERO MARIN,3 30202 CARTAGENA 
+Tél. : 968 50 43 70
+Ouvert  de 09h00 à 13h00 puis de 16h30 à 19h30 pré-réservation possible via internet sur le site Europcar France.
+
+Société Diesel Car. Plaza de Mexico, 1 – Bajo CP 30203 Cartagena
+Tél : 968 50 50 29 (livraison et récupération des véhicules sur le quai, à partir de 126 Euros pour le week-end).
+Trains : gare place Estation Avenida de America.
+Informations tel : 50.60.27. - vente de billets calle Cuarto Santos, 15.
+TRAINS	DEPART CARTHAGENE	ARRIVEE MADRID
+Rapide	09 H 35	18 H 14
+	15 H 30	22 H 00
+Express	22 H 15	09 H 00
+DEPART MADRID	ARRIVEE CARTHAGENE 
+Rapide	10 H 55	18 H 15
+	15 H 45	22 H 00
+Express	23 H 00	09 H 00
+Avions : aéroport à SAN JAVIER (commun avec la ville de MURCIE) :
+Horaires	Départ	Arrivée
+(excepté les dimanches)
+Vers MADRID	09 H 15	10 H 05
+Vers BARCELONE	20 H 35	21 H 25
+de MADRID	19 H 05	20 H 25
+de BARCELONE	07 H 45	08 H 45
+Agence IBERIA à CARTHAGENE : Plaza del Candillo, 2 - tel : 50.18.88.
+
+7.	RAVITAILLEMENT.
+
+Message LOGREQ adressé 48 heures ouvrables avant l’escale :
+L'adresse télégraphique à mettre en action du LOGREQ est ALARCART. ALMART est à mettre en info. La réponse au LOGREQ n’est pas systématique, en revanche toutes les demandes sont prises en compte.
+
+7.1. Combustible.
+
+Raccords nécessaires : prise femelle - pas whitworth 8 - 3.175.
+Diamètre intérieur 53 mm. Sans raccord, le ravitaillement de gazole se fait par gravité.
+Les bâtiments espagnols s'approvisionnent  à Escombreras.
+Le quai de la Curra dispose, dans sa partie Est, de cinq postes de ravitaillement en combustible (normes OTAN) espacés tous les 100 mètres environs. Celui en service est signalé par un pavillon rouge. le ravitaillement en gazole peut se faire également par barge (raccord femelle pas withworth). Si les bâtiments ne possèdent pas de raccord withworth, une tape avec raccord Guillemin peut être adaptée. le bulletin d'analyse n'est fourni qu'au premier ravitaillement, il faut insister pour l'obtenir systématiquement.
+
+7.2. Eau.
+
+Raccordement au quai de la Curra sans difficulté : raccord vissé de 80mm/Guillemin de 45mm vers le bord, disponible auprès des autorités locales. Présence d’un compteur, bride plate DN80 ISO PN16 en sortie. La pression au collecteur est élevée (9 bars).
+
+7.3. Electricité.
+
+Pas d’alimentation électrique fournie au quai de la Curra.
+Le bord ne peut être alimenté par le courant du bord en raison d'une incompatibilité entre le réseau fourni et le régime de neutre de la marine nationale.
+Une alimentation  par le quai en 440V/60Hz au moyen d’une roulotte est possible.
+
+Pluton - juillet 2016 :
+Alimentation possible sur le quai en 380/50Hz, à condition de posséder un câble OTAN.
+
+Abri pour l’électricité.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs.
+
+Shipchandler à Carthagène :
+LA MARINA - Plaza AYUNTAMENTO 1 
+Tel : 968.501.745 - GSM : 929.266.424 – FAX : 968.505.849
+Rapport qualité/prix : correct (légumes bon marchés et de très bonne qualité – viandes et poissons, prix variables et de qualité moyenne – épicerie et boissons de bonne qualité mais prix variables).
+Possibilité de passer commande par fax deux jours avant l’accostage, possibilité de commander en urgence à l’accostage avec le shipchandler (le Courbet en escale inopinée a pu se réapprovisionner en légumes, fruits et épicerie sans préavis et sans délais : la livraison a eu lieu le lendemain matin)
+DDG (Daniel GOMEZ – GOMEZ SA) – Mayor 6, 30201 Carthagéna.
+Tél : 968.505.750 ou 968.503.333
+Pas de livraison de pain :
+- les dimanches et jours fériés ;
+- avant 08h00 dans tous les autres cas.
+Impossibilité d’approvisionner du beurre demi-sel.
+Possibilité d’acheter du poisson frais à la criée du port.
+Pour les commandes d’alcool et de tabac en export :
+Merlia Sa – Calle Mayon 19-4 A – 30201 Carthagène – Tél : 968.507.658
+ALEJANDRO SANCHEZ RUIZ E HIJOS, S.L. 
+Répond très rapidement aux demandes (Cassard en escale inopinée a pu se réapprovisionner en légumes et fruits sans difficulté et sans préavis). Prix raisonnables, prestations très correctes.
+Représentant de la société : Javier Sanchez Garcia
+Portable : 699 46 66 37
+E.mail : asrconsignaciones@preynet.com
+EMS SHIP SUPPLY (Escale du Charles de Gaulle juin 2012)
+Cette société dispose de 20 agences en Espagne (dont une à Carthagène) et travaille avec la marine américaine basée à La Rota. Une personne affectée au siège social de Barcelone et parlant le français s’est déplacée spécialement sur Carthagène pour répondre au mieux aux besoins du porte-avions. Très réactif à nos demandes, le shipchandler les a toutes honoré et n’a pas hésité à mettre gracieusement à disposition un Fenwick et une grue pour faciliter l’embarquement des vivres à bord du PR Meuse. Sur ce dernier point, la situation du Charles de Gaulle au mouillage a conduit à privilégier une livraison sur la Meuse pour transfert ultérieur sur le porte-avions par RAM.
+Possibilité de passer commande par internet et de commander sous faible préavis à l’accostage. Répond très rapidement aux demandes.
+Les prix pratiqués sont raisonnables et les prestations très correctes.
+Rapport qualité/prix : correct pour tous les produits proposés au catalogue (légumes – viandes et poissons – épicerie et boissons).
+Livraison de pain et de viennoiseries possible tous les jours de la semaine. Qualité correcte de ces produits.
+Tel :(34) 934 43 97 97 – FAX : (34) 934 43 40 56 – MOB: (34) 670 22 19 57
+POLIGONO INDUSTRIAL CABEZO BEAZA
+C/ HLESINKI 107-108 - 30395 Cartagena.
+Pain livrable a 06h30, sauf le dimanche.
+
+Pluton - juillet 2016 :
+-Erhardt Mediterraneo
+Ship est totalement disponible. Il est compétent dans tous les domaines (Téléphonie, soutien technique et réparation diverses).
+Coordonnées du Ship :
+Société Erhardt Mediterraneo
+Raphael Vargas - Tel :0034 968 12 21 00 / Mobile : 0034 610 26 37 67
+Email : rvargas@erhmed.com
+Website : www.erhmed.com
+-Provisiones Pagan S.L.
+Ship non présent le jour de l’arrivée. Présent le lendemain, muni de son catalogue, après prise de contact téléphonique. Prix très corrects et produits de bonne qualité. Réactivité immédiate et facture reçu le dernier jour avant l’appareillage.
+Coordonnées du Ship :
+Sociéte Pagnan Provisiones
+Tel : 0034 968 50 50 32 / 0034 968 08 40 01 / FAX : 0034 968 50 70 48
+Email : rpagnan@provisionespagnan.com
+Website : www.provisionespagnan.com
+
+7.5. Fournitures diverses.
+
+Une citerne (routière) est fournie sur demande pour l'enlèvement des eaux noires et/ou des eaux mazouteuses.
+ALEJANDRO SANCHEZ RUIZ E HIJOS, S.L. 
+Juin 2012, escale du « Charles de Gaulle » : cette entreprise n’a pas fourni les vivres, approvisionnés auprès d’EMS Ships Supply (voir para 7.4; également prestataire d’excursions). En revanche, Alejandro Sanchez Ruiz e Hijos, S.L. a joué le rôle de consignataire, en fournissant au porte-avions la quasi-totalité des prestations de son escale : pilote, remorqueurs, coupées, ras-débordoirs, bus, navettes maritimes, roulages, téléphonie, barge d’enlèvement des eaux noires et des déchets… Tant dans la préparation que dans l’exécution, la qualité de son intervention s’est révélée très satisfaisante. A l’exception des navettes maritimes et des bus pour les permissionnaires, le prix des prestations n’était cependant pas connu à la fin de l’escale pour juger du rapport qualité/prix. A plus de 52 000 € pour 4 jours, les navettes maritimes étaient considérées coûteuses ; mais l’escale s’est déroulée alors que la saison touristique avait démarré et les embarcations venaient de Bénidorm. Il semble qu’elles aient été facturées beaucoup plus cher aux porte-avions américains lors de leurs passages à Carthagène.
+
+8.	REPARATIONS.
+
+Cales sèches - docks flottants : chantiers NAVANTIA.
+Ils détiennent la presque totalité des moyens de réparation et construction du port.
+Dock flottant  (4 300 t)
+Grue de 100 t.
+Bassin de radoub (216 m X 27,9 m)
+5 cales de lancement
+Synchrolift (10 000 t).
+
+9.	POSSIBILITES MEDICALES.
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables.
+
+Situation sanitaire comparable à la France.
+A titre de précautions :
+- mise en place de pare-rats sur les aussières (les bateaux espagnols les mettent). Le niveau d'infestation semble élevé.
+- chloration de l'eau de boisson : l'eau délivrée sur le quai était déjà chlorée.
+
+9.2. Règlement de santé.
+
+Pas d’informations.
+
+9.3. Service sanitaire du port : urgences, ambulances.
+
+URGENCES CIVILES :
+112 ou 061
+
+URGENCES :
+Infirmerie de l'arsenal tel : 1427
+infirmier présent 24H/24
+médecin présent aux heures ouvrables
+(il est préférable de leur amener le malade, ils peuvent exceptionnellement assurer le transport).
+AMBULANCES :
+Appeler le médecin de garde de l'hôpital maritime qui envoie une ambulance (voir ci-dessous).
+- MARTINEZ MARTINEZ Calle Pradera, 10
+Tel : 52.17.36 - 51.40.97 - 50.39.80.
+
+9.4. Hôpitaux et formalités d'admission.
+
+Privilégier l’HOPITAL CIVIL SANTA LUSIA (Hopital datant de 2011 avec services médicaux récents et adaptés)
+N° civil : +34 968 12 86 00
+
+HOPITAL DE MARINA : SUBIDA Calle Dr FLEMING
+N° militaire : 1938 - 1939 - 1940 - 1990 - 1991.
+N° civil : 53.11.11.
+Demander le médecin de garde (poste 249) ou les urgences (poste 268). Hôpital ultra-moderne possédant un scanner, assurant toutes les spécialités médicales et chirurgicales. Seuls les problèmes neuro-chirurgicaux nécessitent un transport vers MURCIE.
+HOPITAL CIVIL : Instituto Nacional Salud, Paseo Alfonso 59, Carthagène -
+Tel : 52.15.31.
+Hopital de « El Rosell » : 968 50 48 00
+Cet hôpital est situé à l'extérieur de la ville (environ 6 km du port de plaisance). Il dispose d'un héliport.
+CROIX ROUGE : Avenue San Anton, 6 - Carthagène. - Tel : 50.27.50.
+Hôpital naval “ Caretera de tentegora ” à 6 kms du centre ville.
+Tél : 968 12 72 00 ou 968 12 72 91
+Service des urgences : 968 12 72 26 : médecin de garde 24H/24H. Spécilaistes d’astreinte à domicile. 
+Pas de formalités d’admission.
+Le pharmacien Luis Maria de Escondrillas parle le français et est “ l’interprète officiel ” de l’hôpital.
+TDM mais pas de services de brûlés.
+Le numéro d'urgence de l'hôpital militaire de la marina est le 968 12 72 26 ou le 968 12 72 91' et après la phrase 'toute spécialité médicale et chirurgicale présente' rajouter 'absence de chirurgien orthopédique de garde sur place le dimanche
+
+CAISSONS de plongée :
+Deux caissons disponibles à l’école de plongée, à 1.5 nautiques du port de Carthagène.
+Positon géographique : port Alganeca grande
+Personnel sur place : 2 médecins et 4 infirmiers hyperbaristes.
+
+9.5. Drogue.
+
+Pas d’informations.
+
+10.	DISTRACTIONS.
+
+10.1. Sport.
+
+Nombreux terrains de sport (football, handball, volley-ball, basket-ball) dans l'arsenal, au campo de la Junca et à la base des sous-marins, qui dispose en plus de tennis, d'une piscine et d’une salle de sport attenante ouvertes du lundi au samedi.
+
+Terrains militaire de handball sur le quai de la Curra. S'adresser à l'officier de liaison pour y avoir accès.
+A 30 km à l'Est de Carthagène, la station balnéaire de la MANGA est dotée de nombreuses installations sportives : golf (18 trous), piscine, tennis, loisirs nautiques
+Un vieux terrain de sport mixte en extérieur est disponible à l’extrémité de la digue de la Curra dans l’enceinte militaire.
+
+10.2. Clubs officiers - Foyers du marin.
+
+Club Naval de Oficiales : "Casa del Marques" - Carretera de Tentagorra - (tel : 51.00.30) à 5 km de Carthagène. Cadre agréable, 4 tennis, 1 piscine (accès libre, restaurant fermé le dimanche).
+Résidencia de Oficiales : "Residencia Chereguini" dans l'enceinte de l'arsenal - tel : 50.20.00. puis : poste 1662 (réception) - poste 1653 (bar).
+Club Naval de Suboficiales : Carretera de la Algameca. Excellent accueil, cadre luxueux, 2 tennis éclairés, 1 piscine et 1 discothèque.
+Club de Régates : Paseo Alfonso XIII, à l'extrémité Ouest du quai commercial, Tel : 50.46.85 (sur invitation).
+Foyer du marin : Calle Ramon Y Cajal S/N - Tel : 53.23.46.
+
+10.3. Excursions.
+
+Le Consul mande un représentant d'une compagnie de tourisme auprès des bâtiments en escale.
+Autre possibilité : Bureau du tourisme - Mairie (concejalia de turismo - tel : 50.64.83) loue aux coopératives des cars de 30 places pour une excursion à Alicante.
+Excursions - Circuits touristiques :
+- ALICANTE : 1O8 km, belle ville, semble être le seul but d'excursion valable.
+- MURCIA : 48 km, capitale de la province de MURCIE, ville universitaire et très animée, magnifique cathédrale.
+- La Manga del Mar Menor : cordon littoral de 21 km de long et d’une largeur de cent à huit cents mètres séparant la lagune de la Mar Minor de la Mer Méditerranée. Cette lagune entièrement dédiée au tourisme possède deux plages : une côté mer et une côté lagune.
+- BENIDORM : station balnéaire très prisée située à mi chemin entre Carthagène et Alicante.
+
+Centre d'initiative touristique :
+- Calle de Castellini, 5, rez de chaussée - Tel : 50.75.49.
+La ville de LORCA possède un centre ville ancien très bien conservé (situé à 5O km environ).
+Agences de voyages :
+- Viajes Carthago - Major 2 - tel : 52.21.00.
+- Viajes Hispania S.A. - Plaza des Candillo 7 - tel : 50.78.50.
+- Viajes Moreno S.A. - Plaza de la Merceded 15 - Tel : 50.20.53.
+- ECUADOR
+Musées :
+- Musée archéologique Municipal - Ramon - Cajal 45 - tel : 51.21.37.
+ Horaires : de 1O à 13 H et de 16 à 18 H. Fermé l'après-midi, lundi et les jours fériés. Pendant le mois d'août, le musée est ouvert du lundi au samedi de 9 à 14 H.
+- Musée du Centre National de Recherches Archéologiques Sous-Marines - Digue de Navidad - Puerto de Cartagena - tel : 50.84.15. Le musée est ouvert du mardi au samedi de 1O à 14 H et de 16 à 18 H ; les dimanches de 10 à 14 H.
+- Musée naval de la Marine espagnole - Calle Real - Carthagène, ouvert du mardi au vendredi de 10 à 12 H. 
+- ballade dans le vieux centre passant par les hauts du théâtre romain, par la cathédrale détruite durant la guerre civile et montant au château de la conception.
+
+10.4. Spectacles.
+
+- Nombreux cinémas (9 salles) et discothèques.
+- Corridas au printemps et en été.
+- Théâtres et opéras en plein air : juillet et août.
+Discothèques :
+- Sibélius : Calle Arena
+- Olympia  : Barno de peral (3 salles de danse).
+- 1900 : Entrée 900 pesetas avec consommation.
+De nombreux bars animés existent sur le front de mer face à la calle mayor (coyote bar).
+
+10.5. Hôtels Restaurants.
+
+Hôtels :
+- Hôtel R. Cartagonova (3 étoiles) - Marcos Redondo 3, tel : 50.42.00.
+- Hôtel Alfonso XIII (2 étoiles) - Paseo Alfonso XIII 30, tel : 50.00.00.
+- Hostal "La Purisima" - Major 33, tel : 51.02.81.
+- Hôtel Méditerranéo : Puertos de Murcia 11, tel : 50.74.00.
+- Hôtel Manolo - Av. Munoz Grandes 7, Tel : 51.15.00 ou 51.00.11.
+- Hôtel Los Habaneros - San Diego 60, tel : 50.52.50.
+
+Restaurants :
+- Chamonix - Puerta de Murcia 11 (mouton)
+- Don Peppino - Principe Vergara (pizzeria)
+- Tinos - Escosal 13 (pizzeria)
+- Bahia - Calle Esconal 6 (poisson)
+- Mare Nostrum - Paseo del Puerto (poisson)
+- Denver - Puerta del Murcia
+- Casa Pepe - Pl. José M. Artes
+- Florida - Marcos Redondo 3.
+- Bodega Nicolas – Calle del Carmen (tapas)
+- El pincho de Castilla – angle de Calle alfonso XIII et Angel bruna (viande) 
+- Petit déjeuner (el desayuno) de 07H30 à 10H00
+- Déjeuner (la comida) de 13H30 à 15H30
+- Dîner (la cena) de 21H00 à 24H00.
+2019 : rue Jara, plusieurs bars à tapas animés dont le « Uva Jumilla »
+
+10.6. Cérémonies et fêtes locales.
+
+- 12 février : fêtes du Carnaval ;
+- 25 mars : fête de la patronne de la ville, la vierge de la charité. Offrande de fleurs de la foule.
+- Semaine sainte : célèbres processions déclarées d'intérêt touristique. Confrérie de Californios, de 
+Massojos et du Christ ressuscité.
+- 25 juillet Fêtes de l'apôtre Saint Jacques (Santiago) concours national de la chanson d'amour
+(trovo) : vers improvisés en compétition ardente.
+- 1er quinzaine de novembre : semaine internationale du cinéma naval et de la mer, 20 pays 
+participants : présence de quelques bâtiments de guerre étrangers.
+- Crêche municipale, glorieta de San Francisco.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, 
+langues utilisées).
+
+- SOLO RADIO - 88.900 - musique espagnole
+- RNE 5 - 92.100 - musique internationale
+- RNE CLAS - 94.400 - musique classique
+- CAD DIAL - 95.400 - musique internationale
+- RNE 3 - 96.000 - musique internationale
+- MEDITERRANEO - 97.000 - musique espagnole
+- NRJ - 103.200 - musique internationale
+- FLAIX FM - 106.300 - musique techno
+
+11.	CULTES – CIMETIERES.
+
+11.1. Lieux de culte – horaires.
+
+Juin 2012 (PA CDG) : Les églises catholiques du centre ville de Carthagène sont :
+La Caridad (Calle de la Caridad)
+Santa Maria de Gracia (Calle San Miguel)
+Nuestra Señora del Carmen (Calle Carmen)
+Santo Domingo (Calle Mayor)
+Les horaires de messe changent tous les six mois. Ils sont consultables sur le site internet du Diocèse de Carthagène, http://www.diocesisdecartagena.org (onglet « Horario de Misas »)
+
+12.	ANNEXES.
+
+12.1.Annexe I – Biographies.
+
+Pas d’information.
+
+12.2.Annexe II – Cartes.
+
+Pas d’information.
+
+12.3.Annexe III – Fiches de manœuvres.
+
+Pas d’information.
+
+12.4.Annexe IV – .protocole du port.
+
+12.5 Annexe V – règlementation de la gestion des déchets.
+
+### SOURCE: Protocole du port de Carthagene.pdf
+CARTAGENA PORT CONTROL
+(CPC)
+Performance Protocol
+Traducido por Edward Poropat Lázaro
+Revisado por Juan J. Gómez Ayala
+CARTAGENA PORT CONTROL
+(CPC)
+Performance Protocol
+Cartagena Port Control. Performance Protocol Page 2 to 27.
+INDEX
+1) COMMUNICATIONS WITH CARTAGENA PORT CONTROL.
+2) GROSS TONNAGE OVER 500 TONS SHIPS
+2.1.- ARRIVAL REPORT WAY POINT
+2.2.- INWARD BOUND VESSELS
+2.3.- OUTWARD BOUND VESSELS
+2.4.- UNFORESEEN CALLS
+2.5.- EMERGENCY CALLS
+2.6.- SHIFTINGS
+2.7.- PORT ENTRANCE PROHIBITION
+2.8.- PORT DEPARTURE PROHIBITION
+2.9.- VESSELS WITH DEFICIENCIES/ANOMALIES ON BOARD.
+2.10.- ON BOARD WORKS AT PORT
+2.11.- VESSELS CONTAINING DANGEROUS GOODS NOT DECLARED.
+3) PILOTAGE EXEMPTION VESSELS.
+3.1.- ARRIVALS.
+3.2.- DEPARTURES.
+3.3.- SHIFTINGS.
+4) GROSS TONNAGE UNDER 500 TONS SHIPS.
+4.1.- INWARD & OUTWARD BOUND VESSELS
+4.2.- INNER PORT TRAFFIC & NAUTICAL-SPORTING ACTIVITIES.
+5) TRAFFIC PORT CLOSING
+5.1.- PILOTAGE SERVICE SUSPENSION.
+5.2 – PORT CLOSING.
+6) MILITARY VESSELS INFORMATION.
+7) TRANSMISSION OF INFORMATION.
+8) MODIFICATIONS OF THIS PROTOCOL.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 2
+1) COMMUNICATIONS WITH CARTAGENA PORT CONTROL
+All the communications referring to Maritime Traffic, afloat Port
+Services and Port-Nautical Operations, will be funneled through
+Cartagena Port Control (CPC).
+The following shall be used for communication:
+TELEPHONES: 968 32 58 00 / 01
+968 52 95 94
+FAX: 968 32 58 37 / 24
+968 52 97 48
+EMAIL: cpc@apc.es
+VHF: 16, 12, 10
+Channel 12 VHF is established as a working channel for Cartagena Port
+Control, within the domain of the waters of Cartagena Port Control.
+For maneuvers use channel 13 or 14 VHF.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 3
+2) GROSS TONNAGE OVER 500 TONS SHIPS
+2.1.- ARRIVAL REPORT WAY POINT:
+Arrival report way point of Cartagena harbor is located at:
+LATITUDE: 37º-32’ N
+LONGITUDE: 001º-00’ W.
+Ships from offshore, bound for Cartagena, shall head for arrival report
+way point.
+2.2.-INWARD BOUND VESSELS:
+1) Any ship coming from offshore and with the intention of entering
+Cartagena harbor shall contact Cartagena Port Control, at least two
+hours before arriving to arrival report way point, report the following:
+1) Ship Name
+2) Call Sign
+3) Confirm E.T.A. Cartagena
+4) Confirm Maximum Draft
+5) Last Port of Call
+6) IMDG Cargo, YES / NO.
+2) CPC shall report to the traffic ship the approximation and the
+anchoring or berthing instructions, indicating to proceed to arrival
+report way point and indicating to contact again when it is 2 miles or
+20 minutes from arrival report way point. Stand by on channels 16 and
+12 VHF. Additionally, CPC shall inform the on-duty pilot.
+3) CPC will perform a follow-up VTS (RADAR/AIS) of the ship, from the
+first contact until it has berthed or anchored and during the entire call
+in Cartagena.
+4) When the ship makes contact at 2 miles or 20 minutes of arrival
+report way point, CPC shall indicate to stand by on VHF 16/12 and
+shall instruct to head for the pilot’s boarding point, contact Cartagena
+pilots on channel 12 VHF and follow their instructions. Additionally,
+CPC will report to the on-duty pilot.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 4
+5) The on-duty pilot shall report to CPC embarking & disembarking
+time, and VHF channel of maneuvering, 13 or 14. Additionally, he will
+report to CPC the special or anomalous circumstances that can be
+observed in relation to port traffic, the maritime safety and/or the
+pollution of the marine vessel (VHF 10/12) in the case that these
+circumstances require immediate action.
+6) Once the berthing maneuver has been performed, CPC shall require
+the tugboats, the number and name of the tug participants in the
+maneuver, as well as the time that the first tow line is fastened on
+board and the time that the last tow line is cast off, on channel 12
+VHF.
+7) If there had not been berthing instructions upon arrival, or
+there is no available berthing place, CPC shall indicate to the ship
+to proceed to anchorage, indicating the anchoring area, according to
+the type of vessel and type of goods that she carries.
+CPC shall also tell the vessel to report the time of anchoring and to
+remain standing by on VHF 16 and 12.
+CPC shall maintain the on-duty pilot informed concerning the ships
+movements within the anchorage areas, as well as the location and
+time of anchor of every vessel.
+If the ship needs technical assistance from the inshore pilotage, CPC
+shall indicate to contact Cartagena Pilots on channel 12 VHF.
+AS A BYLAW THE ANCHORING OF THOSE SHIPS THAT DO NOT HAVE
+MAIN ENGINE READY TO MANEUVER SHALL NOT BE AUTHORIZED.
+Whichever exception to the norm shall be subjected to the specific
+instructions demanded by the Harbor Master’s Office or by the Port
+Authority.
+8) CPC shall have all the anchored ships identified in the RADAR and
+AIS screens and shall verify that they maintain in their positions,
+reporting them any significant variation in their anchoring position
+because of dragging or any other circumstance. Such action shall be
+communicated to the on-duty pilot.
+9) CPC shall supply the information that the ships request in terms of
+berthing prospects, quays, meteorological forecasting, or other similar
+ones that may be of interest.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 5
+10) CPC shall be informed of the ETB (Expected Time of Berthing), as
+well as any modification by the Port Authority of Cartagena, shipping
+agents and/or terminals; this information shall be transmitted to the
+on-duty pilots.
+11) CPC shall facilitate this information to the vessel, indicating that it
+has to contact the on-duty pilots on channel 12 VHF, to receive
+instructions (time to start heaving up the anchor, pilot’s ladder side,
+etc.), indicating again to stand by on channels 16 and 12 VHF.
+12) CPC shall request the vessel to report the time of “anchor up” on
+channel 12 VHF and the pilotage service shall indicate to proceed to
+the pilots boarding point. CPC shall perform a follow-up VTS of the
+vessel from “anchor up” until berthing.
+13) Proceed following sections 5 and 6.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 6
+2.3.-OUTWARD BOUND VESSELS
+1) Two hours, or at least one hour before finalizing operations or being
+ready for departure, the vessel, preferably through its shipping agent,
+shall contact CPC, reporting the following:
+1) Next port of call and ETA
+2) Departure Maximum draft.
+3) Number of persons on board (crew & passengers).
+4) The updating of AIS parameters.
+2) If there is no impediment to leave, CPC shall require the vessel to
+stand by on channel 12 VHF and to contact Cartagena Pilots on
+channel 12 VHF, half hour before beginning the maneuver.
+Subsequently CPC shall report to the on-duty pilots the ship request.
+3) CPC shall keep the Pilot informed of the situation of maritime traffic
+which there may be before and after the maneuver.
+4) The pilot shall report to CPC the time of embarking & disembarking
+time, and VHF channel of the maneuver, 13 or 14. Additionally he
+shall report to CPC the special and anomalous circumstances that can
+be seen in relation to port traffic, maritime safety and/or the pollution
+of the marine vessel (VHF 10/12) in the case that these circumstances
+require immediate action.
+5) Once the unmooring maneuver has been finalized, CPC shall require
+the tugs, the number and name of the tug assistants in the maneuver,
+as well as the time that the first tow line is fastened on board and the
+time that the last tow line is cast off, on channel 12 VHF.
+6) CPC shall perform a follow-up VTS (RADAR/AIS) of the vessel from
+the unmooring until it exceeds the arrival report way point.
+7) The vessel shall report to CPC the crossing of the arrival report way
+point and will stand by again on channel 16 VHF.
+8) If the vessel requests to anchor during the departure
+maneuver, CPC shall report to the vessel the authorization to do so.
+CPC shall indicate to the vessel to proceed to anchor, indicating the
+anchoring area, according to the type of vessel
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 7
+and type of goods that it carries. CPC shall also tell the vessel to report
+the time of anchoring and to remain standing by on VHF 16 and 12.
+CPC shall maintain the on-duty pilot informed of the ships movements
+in the anchorage areas, as well as the location and time of anchor of
+every vessel.
+If the ship needs technical assistance from the inshore pilotage, CPC
+shall indicate to contact Cartagena Pilots on channel 12 VHF.
+AS A BYLAW THE ANCHORING OF THOSE SHIPS THAT DO NOT HAVE A
+MAIN ENGINE READY TO MANEUVER SHALL NOT BE AUTHORIZED.
+Whichever exception to the norm shall be subjected to the specific
+instructions demanded by the Harbor Master’s Office or by the Port
+Authority.
+09) CPC shall supply the information the ships request in terms of
+meteorological forecasting, or other similar ones that may be of
+interest.
+10) CPC shall require the vessel to report when it has abandoned the
+anchoring area, the time of “anchor up” and to stand by on channels
+16 and 12 VHF. CPC shall report to the on-duty pilot.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 8
+2.4.- UNFORESEEN CALLS.
+When a ship requests to enter Cartagena Port waters, for whichever
+reason, CPC shall obey the following steps:
+1) CPC shall instruct the ship to keep a minimum of five miles south of
+arrival report way point, and to contact the shipping agent to perform
+the process of entrance authorization.
+2) Once the shipping agent has fulfilled all of the procedures for the
+entrance authorization, CPC shall follow the guidelines from section
+“2.2.- INWARD BOUND VESSELS”
+3) If it is not possible for the vessel to appoint a shipping agent, CPC
+shall collect the following information at least one hour before the
+arrival of arrival report way point:
+1) Ship Name
+2) Call Sign / IMO number
+3) E.T.A. Cartagena
+4) Last Port of call.
+5) Maximum Draft
+6) Cargo on board (If IMDG cargo & ONU Number)
+7) Crew
+8) Passengers
+9) Deficiencies
+10) Reason for the call
+11) Local Shipping Agent
+12) ISPS Code Certificate(yes/no)
+13) Ship Security Plan on board (yes/no)
+14) Ship Security Level (1, 2 or 3).
+4) Once all the information has been collected, CPC shall report to the
+Harbor Master and the Head of Port Operations of the Port Authority.
+5) Once the Harbor Master authorizes the entrance of the ship in
+Spanish waters, CPC shall report to the Head of Port Operations of the
+Port Authority, who shall authorize the ship’s anchoring within the port
+waters or the berthing if it proceeds. CPC shall assign the ship an
+anchoring area and shall perform the following guidelines of sections
+2, 3, 7, 8, 9 and 10, from the
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 9
+epigraph “2.2.- INWARD BOUND VESSELS”. In the case that the
+berthing is authorized CPC shall be aware of sections 4, 5, and 6 of
+such epigraph.
+6) Once the vessel is anchored, it shall be required to appoint a
+shipping agent as soon as possible. CPC shall keep the on-duty pilot
+informed of the ship’s movement in its anchoring, reporting the
+anchoring location and time of anchoring.
+CPC, in compliance with the established in Code ISPS, shall require the
+ship the data from form SHIP PRE-ARRIVAL SECURITY INFORMATION
+FORM (this data might be required by means of SMS messages
+through the AIS). If the vessel does not supply this data, the
+anchoring shall not be allowed and the vessel shall be ordered to
+abandon Cartagena port waters.
+7) CPC shall follow the guidelines from sections 10, 6 and 7 from
+epigraph “2.3.- OUTWARD BOUND VESSELS”.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 10
+2.5.- EMERGENCY CALLS
+1) When in the case of bad weather or an emergency on board, a
+vessel requests to enter Cartagena port waters, CPC collects the
+information described in section 3 from epigraph “2.4.- UNFORESEEN
+CALLS” and shall contact the Harbor Master and the Head of Port
+Operations of the Port Authority.
+2) Once the Harbor Master authorizes the entrance of the vessel into
+Spanish waters, CPC shall report to the Head of Port Operations of the
+Port Authority, who will authorize the ship’s anchoring within the port
+waters or the berthing if it proceeds. CPC shall assign the ship an
+anchoring location and shall perform the following guidelines in section
+2, 3, 4, 7, 8, 9, and 10, from the epigraph “2.2.- INWARD BOUND
+VESSELS”. In the case that the berthing is authorized CPC shall be
+aware of sections 4, 5, and 6 of such epigraph.
+3) Once the vessel is anchored, it shall be required to appoint a
+shipping agent as soon as possible. CPC shall keep the on-duty pilot
+informed of the ship’s movement in its anchoring, reporting the
+anchoring location and time of anchoring.
+CPC, in compliance with the established in Code ISPS, shall require the
+ship the data from form SHIP PRE-ARRIVAL SECURITY INFORMATION
+FORM (this data might be required by means of SMS messages
+through the AIS). If the vessel does not supply this data, the
+anchoring shall not be allowed and the vessel shall be ordered to
+abandon Cartagena port waters.
+3) CPC shall follow the guidelines from sections 10, 6 and 7 from
+epigraph “2.3.- OUTWARD BOUND VESSELS”.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 11
+2.6.- SHIFTINGS.
+1) CPC shall control all those ship movements in navigation in the
+Cartagena port waters.
+2) EVERY SHIP, before beginning any maneuver, shiftings, pier
+change or movement within the port area, must contact CPC by means
+of channels 12 or 16 VHF, reporting the foreseen movement. If the
+maneuver requires the use of pilotage service, CPC shall indicate to
+the ship to contact Cartagena pilots on channel 12 VHF.
+3) CPC shall check if the ship that requests the movement is
+authorized by Port Authority to carry out such maneuver and shall give
+the permission to the vessel to proceed, in coordination with the rest
+of the foreseen maneuvers, informing the request ship that it must
+report to CPC the completion of the activity.
+4) EVERY SHIP OPERATING IN CARTAGENA PORT MUST STAND
+BY ON CHANNELS VHF 16/12
+5) EVERY SHIP IN NAVIGATION AROUND THE DOCKS OF CARTAGENA
+PORT SHALL TRY TO NAVIGATE MAXIMUM OF THREE KNOTS OF
+SPEED, TRYING NOT TO CAUSE ANY HARM OR DISTURBANCES TO
+THE OTHER VESSELS, SMALL CRAFTS, STRUCTURES OR
+INSTALLATIONS, AND WHATEVER THE CASE, SHALL EVOLVE AT A
+MINIMAL STEERING SPEED.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 12
+2.7.- PORT ENTRANCE PROHIBITION.
+1) When CPC receives the communication from the Harbor Master’s
+Office or the Port Authority, agreeing the port entrance prohibition in
+port waters of a vessel, this action shall be communicated to such
+vessel ordering it to stay away from these waters, awaiting any
+instructions.
+2) Once the prohibition is removed, CPC shall communicate to the
+ship, instructing it according to the indicated information in the
+epigraph “2.3.- INWARD BOUND VESSELS” of this protocol.
+3) CPC shall keep the on-duty pilot informed via fax or email of all the
+prohibitions of the port entrance, as well as the removal of these
+prohibitions.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 13
+2.8.- PORT DEPARTURE PROHIBITION.
+1) When CPC receives the communication from Harbor Master’s Office
+or from the Port Authority, agreeing on the port departure prohibition
+of a ship, it shall proceed to communicate this action to the shipping
+agent of the vessel, ordering the vessel to remain at berth awaiting
+further instructions.
+2) If due to reasons of port operating capacity, the vessel has to
+change its berth, the Port Authority shall report appropriately to CPC.
+3) CPC shall inform such vessel that it has to change its berth and
+proceed in compliance with what is indicated in epigraph 2.5.
+SHIFTINGS.
+4) Once the prohibition is removed, CPC shall communicate this to the
+ship, instructing it in compliance with what is indicated in epigraph
+“2.3.- OUTWARD BOUND VESSELS”.
+5) CPC shall keep the on-duty pilot informed via fax or email of all the
+prohibitions of the port departure as well as the removal of these
+prohibitions.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 14
+2.9.- VESSELS WITH DEFICIENCIES/ANOMALIES ON BOARD.
+1) When a vessel reports anomalies, deficiencies or breakdowns on
+board, the CPC operator shall proceed to collect the maximum
+information about the anomaly, deficiency or breakdown by means of
+channels 16, 12, and 10 VHF and shall make sure this information
+reaches the Harbor Master’s Office and Port Authority as prompt as
+possible.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 15
+2.10.- WORKS ON BOARD OF VESSELS AT PORT.
+1) Any vessel interested in fulfilling works on board while it is at berth
+or anchored, must request to do so by means of its shipping agent at
+the Harbor Master’s Office or at the Port Authority.
+2) Once the Harbor Master’s Office authorizes the works on board, CPC
+shall report such authorization to the Port Authority, to the shipping
+agent of the vessel and to the vessel itself, if it requests the
+information by means of channel 12 VHF.
+3) The vessel must inform, on channel 12 VHF, to CPC the beginning
+and the end of the works on board, reporting additionally that it is fully
+operative.
+4) REGARDLESS OF WHAT THE SAFETY NORMS STIPULATE IN THE
+TANKER TERMINAL, FULFILLING WELDING OR WORKS THAT MAY
+GENERATE COMBUSTION SOURCES WILL NOT BE ALLOWED, NOR
+WORKS THAT IMPLY THE IMMOBILIZATION OF SHIPS AT BERTH IN
+THE BERTHS E001, E003, AND FROM E-010 TO E-018, BOTH
+INCLUDED.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 16
+2.11.- VESSELS CONTAINING DANGEROUS GOODS NOT
+DECLARED.
+1) When a ship declares, according to section 1 of epigraph “2.2.-
+INWARD BOUND VESSELS”, that it contains dangerous goods and they
+were not declared previously or CPC did not have written proof of it,
+CPC shall inform the ship that it must stay away from Cartagena port
+waters.
+2) When the shipping agent of the vessel presents the declaration of
+dangerous goods according to what is stipulated in R.D. (Royal
+Decree) 145/189, and R.D. (Royal Decree) 210/2004, CPC shall
+perform according to what is established in epigraph “2.2.- INWARD
+BOUND VESSELS”.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 17
+3) PILOTAGE EXEMPTION VESSELS.
+CPC is responsible for maintaining up to date the relative information
+at this point, starting with the exemptions in force that would have
+been communicated by the Port Authority. Prior to the maneuver, the
+Agent shall inform CPC about the corresponding exemption, and shall
+confirm that it has requested the mooring service and tug assistance if
+it is needed.
+3.1.-ENTRANCE
+1) Any vessel that is exempted from the Pilot Service shall follow the
+guidelines in section 1 of epigraph INWARD BOUND VESSELS, and
+shall report the condition of the exemption to CPC. This information
+must be transferred by the CPC to the Chief of Maritime Safety from
+the Harbor Master’s Office and the Port Authority Head of Port
+Operations, with which shall be considered fulfilled in paragraph 3º of
+article 9.2 the General Pilotage Regulations.
+2) CPC, shall verify that the vessel and its captain are exempted from
+using the pilot service and shall follow the guidelines of sections 2 and
+3 of epigraph “2.2.- INWARD BOUND VESSELS”.
+3) When the vessel contacts at two miles from the arrival report way
+point, CPC shall indicate her to stand by on channels 12 and 16 VHF,
+shall report her the maneuvers on course, buoy situation, dredgers,
+etc., and shall instruct so that it heads for berthing or anchoring area if
+there is no free berthing place available or instructions to berth.
+4) CPC shall report the arrival of the vessel to Pilots when it reports its
+position at two miles of the arrival report way point.
+5) CPC shall instruct the ship and the pilot service to establish the
+priorities that CPC considers convenient depending on the
+circumstances, and thus shall notify it to both on channel 12.
+6) CPC shall inform the vessel to contact the mooring service and tug
+assistance if they are necessary, since previously they had been
+requested by the Agent.
+7) The guidelines of sections 7, 8, 9, and 10 from epigraph “2.2.
+INWARD BOUND VESSELS” shall be followed.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 18
+3.2.- DEPARTURE
+1) Any vessel that is exempted from the Pilot Service shall follow the
+guidelines from section 1 in epigraph “2.3.- OUTWARD BOUND
+VESSELS”, and shall report to CPC its condition of exemption.
+2) CPC, shall verify that the vessel and its captain are exempted from
+using the pilot service, shall indicate to stand by on channels 12 and
+16 VHF, shall report the maneuvers on course, buoy situation,
+dredgers, etc., and shall indicate to begin the maneuver of departure
+and to head for arrival report way point, or to anchorage if it requests
+so.
+3) CPC shall report to the Pilots before beginning the maneuver of the
+ship.
+4) CPC shall instruct the ship and the pilot service to establish the
+priorities that CPC considers convenient depending on the
+circumstances, and thus shall notify it to both on channel 12.
+5) CPC shall inform the vessel to contact the mooring service and tug
+assistance if they are necessary, since previously they had been
+requested by the Agent.
+6) The guidelines from sections 5, 6, 7, 8, 9, and 10 of epigraph “2.3.
+OUTWARD BOUND VESSELS ” shall be followed.
+3.3.- SHIFTINGS.
+1) Any ship exempted from Pilot Service shall perform according to
+what is established in section 2 in epigraph “2.6.- SHIFTINGS”.
+2) CPC, shall verify that the vessel and its captain are exempted from
+using the pilot service, shall indicate it to stand by on channels 12 and
+16 VHF.
+3) CPC shall verify if the vessel that requested the movement is
+authorized to carry out such maneuver, shall report to the ship the
+maneuvers on course, the buoy situation, dredgers, etc., shall give the
+approval for the beginning of the maneuver, and shall inform the
+vessel to report the completion of the movement.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 19
+4) The guidelines of sections 3, 4, and 5 in epigraph, “3.2
+DEPARTURE” shall be followed.
+5) The guidelines of sections 4 and 5 in epigraph “2.6.- SHIFTINGS”
+shall be followed.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 20
+4) GROSS TONNAGE UNDER 500 TONS SHIPS.
+4.1.- INWARD & OUTWARD BOUND VESSELS.
+1) CPC shall control those movements of all navigating boats in
+Cartagena port waters.
+2) ALL OF THE VESSELS, with a gross tonnage under 500 tons,
+before proceeding to enter or leave Cartagena port waters must
+contact CPC by means of channels 16 and 12 VHF, reporting the
+foreseen movement. CPC shall also contact any vessel, if it has not
+made previously any report of the movement that it begins. The boats
+of pilots and mooring men are exempted from this obligation during
+their service.
+3) CPC shall verify if the vessel that requests the entrance or
+departure is authorized and shall give the approval, provided that
+there is no order that opposes the Harbor Master’s Office or the Port
+Authority, and shall coordinate the maneuver with the rest of the
+foreseen maneuvers, or on course, informing the vessel that requests
+to maneuver to report when it is at berth or is clear, to CPC.
+4) With the exception of the small vessels exempted from having VHF,
+ALL THE VESSELS OPERATING IN THE PORT OF CARTAGENA
+MUST STAND BY ON CHANNELS 16/12 VHF.
+5) ALL THE SHIPS IN NAVIGATION AROUND THE DOCKS OF THE PORT
+OF CARTAGENA ARE REQUIRED TO NAVIGATE A MAXIMUM OF THREE
+KNOTS OF SPEED, AND WHATEVER THE CASE, SHALL EVOLVE AT THE
+MINIMAL STEERING SPEED. CPC shall report the speed limit when the
+vessel makes contact.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 21
+4.2.- INNER PORT TRAFFIC & NAUTICAL-SPORTING ACTIVITIES.
+1) CPC shall follow the guidelines from section 1 in the former
+epigraph.
+2) EVERY VESSEL, before beginning any maneuver, shifting or
+movement within the port area, must contact CPC on channels 12 or
+16 VHF, reporting the foreseen movement.
+3) CPC shall verify if the vessel requesting the movement is authorized
+to fulfill such maneuver and shall give the approval, in coordination
+with the rest of the foreseen maneuvers, informing the vessel
+requesting to report the completion of the activity to CPC.
+4) Sections 4 and 5 in the former epigraph are applied.
+5) All of the nautical-sporting activities must be authorized by the Port
+Authority and the Harbor Master’s Office for its fulfillment. Copy of the
+written authorization shall be supplied to CPC.
+6) The Coordinator in charge of safety must compulsorily, be standing
+by on channel 12 VHF during the duration of the nautical-sporting
+event.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 22
+5) TRAFFIC PORT CLOSING
+5.1 – SUSPENSION OF PILOTAGE SERVICE.
+1) When the on-duty pilot considers that the meteorological conditions
+are not favorable to fulfill the service, he shall notify with a suggestion
+to suspend the pilotage service to the Port Authority through CPC via
+fax or email.
+2) The CPC operator shall report to the Head of Port Operations.
+3) The Port Authority shall decide the suspension of pilotage service.
+To all effects a port closing shall come into force for those vessels with
+a GT (more than 500 GT) which may have the obligation to use such
+service. This suspension of pilotage service shall not affect those
+vessels less than 500 GT, vessels exempted from pilotage, nor military
+vessels that do not have the obligation to use such pilotage service.
+4) The CPC operator shall notify the suspension of the pilotage service
+to vessels that intended to enter or leave the port and furthermore,
+following the instructions given by the Head of Port Operations, he
+(CPC operator) shall notify this suspension to the maritime community
+by means of fax or email
+5) The on-duty pilot, by means of fax or email, shall notify the
+proposal of resumption for the pilotage service to the Port Authority
+through CPC.
+6) The CPC operator shall notify the resumption of the pilotage service
+to the ships that intended to enter or leave the port, to the Head of
+Port Operations, and furthermore, notify this resumption to the
+maritime community by means of fax or email.
+7) Any discrepancy may arise between the Pilotage Corporation and
+Port Authority, in relation to the suspension of the pilotage service,
+shall be arbitrated by the Harbor Master’s Office.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 23
+5.2 – PORT CLOSING.
+1) The Harbor Master shall propose the port closing to the Port
+Authority when the conditions of maritime safety and struggle against
+pollution thus advise it.
+2) If the Cartagena Port Authority resolves the port closing, the CPC
+operator shall issue Warnings to the Navigators reporting this
+circumstance every two hours; unless another periodicity in the closing
+resolution is established. The port closing entails the suspension of
+the pilotage service, the one which shall be communicated by CPC to
+the Maritime community following what is specified in point 5.1.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 24
+6) MILITARY VESSELS INFORMATION.
+1) In all intents to travel through the Cartagena port waters, all the
+military vessels, Spanish and foreign, must contact CPC on channels
+16 and 12 VHF indicating time of arrival or time of departure.
+2) The CPC operator shall inform the vessel about the traffic, the
+maneuvers on course and/or any other circumstance related to
+maritime traffic.
+3) If the vessel had to use pilotage service, she should follow the
+procedure of section INWARD BOUND VESSELS acknowledging that
+the communication with the civil or military pilotage service will be
+executed in compliance with what is established in the Military Pilotage
+Regulations, that is, if the vessel proceeds as far as, or from, a
+berthing location in military zone, communicating the military pilotage
+service must be made on channel 9 VHF, and on the other hand if the
+berthing location is in civil zone, communicating the Cartagena
+pilotage service must be made on channel 12 VHF.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 25
+7) TRANSMISSION OF INFORMATION.
+All of the information referred to port maritime traffic shall be
+transmitted to Cartagena Port Authority, either verbally or by means of
+a written report, at its request, and by virtue of the Collaboration
+Agreement signed between SASEMAR and CARTAGENA PORT
+AUTHORITY, on May, 17, 2007.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 26
+8) MODIFICATIONS OF THIS PROTOCOL
+The modifications of this Protocol must be approved jointly by Port
+Management and by the Harbor Master Office.
+Alameda de San Antón . C/ Soldado Rosique, 1, 1º D . 30205- CARTAGENA. Tlf y Fax: 968 – 502538 www.cee-english.com 27
+
+### SOURCE: Reglementation dechets.pdf
+Autoridad Portuaria de CARTAGENA
+PRESCRIPCIONES PARTICULARES
+DEL SERVICIO PORTUARIO DE
+RECEPCIÓN DE DESECHOS
+GENERADOS POR BUQUES
+EN EL PUERTO DE CARTAGENA
+Conforme a la Ley 33/2010, de 5 de agosto, de modificación de la Ley
+48/2003
+(Aprobado por el Consejo de Administración de fecha 29 de
+septiembre de 2011)
+Septiembre, 2011
+Í N D I C E
+Cláusula 1.- FUNDAMENTO LEGAL ........................................................................... 3
+Cláusula 2.- DEFINICIÓN ............................................................................................ 3
+Cláusula 3.- OBJETO .................................................................................................. 5
+Cláusula 4.- ÁMBITO GEOGRÁFICO .......................................................................... 5
+Cláusula 5.- REQUISITOS DE ACCESO ..................................................................... 5
+Cláusula 6.- SOLVENCIA ECONÓMICO-FINANCIERA, TÉCNICA Y
+PROFESIONAL ....................................................................................... 7
+Cláusula 7.- OBLIGACIONES DE CARÁCTER FISCAL, LABORAL Y DE
+SEGURIDAD SOCIAL ............................................................................. 8
+Cláusula 8.- PRESENTACIÓN DE SOLICITUDES ...................................................... 9
+Cláusula 9.- CONDICIONES DE PRESTACIÓN ........................................................ 13
+Cláusula 10.- MEDIOS HUMANOS Y MATERIALES ................................................... 25
+Cláusula 11.- OBLIGACIONES DE SERVICIO PÚBLICO............................................ 36
+Cláusula 12.- CRITERIOS DE DISTRIBUCIÓN DE LAS OBLIGACIONES DE
+SERVICIO PÚBLICO ............................................................................. 38
+Cláusula 13.- CRITERIOS DE CUANTIFICACIÓN Y DISTRIBUCIÓN DE LAS
+COMPENSACIONES POR LAS OBLIGACIONES DE SERVICIO
+PÚBLICO ............................................................................................... 38
+Cláusula 14.- OBLIGACIONES DE PROTECCIÓN MEDIOAMBIENTAL Y DE
+CONTRIBUCIÓN A LA SOSTENIBILIDAD ............................................ 38
+Cláusula 15.- OBLIGACIONES SUMINISTRO DE INFORMACIÓN A LA
+AUTORIDAD PORTUARIA .................................................................... 40
+Cláusula 16.- INVERSIÓN SIGNIFICATIVA ................................................................ 43
+Cláusula 17.- PLAZO DE DURACIÓN DE LA LICENCIA ............................................. 44
+Cláusula 18.- ESTRUCTURA TARIFARIA, TARIFAS MÁXIMAS Y CRITERIOS DE
+REVISIÓN ............................................................................................. 44
+Cláusula 19.- TARIFAS POR INTERVENCIÓN EN EMERGENCIAS, EXTINCIÓN DE
+INCENDIOS, SALVAMENTO O LUCHA CONTRA LA
+CONTAMINACIÓN ................................................................................ 56
+Cláusula 20.- TASAS PORTUARIAS ........................................................................... 57
+Cláusula 21.- GARANTÍA ............................................................................................ 59
+Cláusula 22.- COBERTURA DE RIESGOS ................................................................. 60
+Cláusula 23.- DERECHOS Y DEBERES DE LOS PRESTADORES ............................ 61
+Cláusula 24.- PENALIZACIONES ................................................................................ 63
+Cláusula 25.- CAUSAS DE EXTINCIÓN DE LA LICENCIA ......................................... 63
+Cláusula 26.- MODIFICACION DE ESTAS PRESCRIPCIONES PARTICULARES Y
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+DE LAS LICENCIAS .............................................................................. 65
+Cláusula 27.- TRANSMISIÓN DE LAS LICENCIAS ..................................................... 66
+Cláusula 28.- RÉGIMEN DE INCOMPATIBILIDADES ................................................. 67
+ANEXO I .......................................................................................................... 68
+ANEXO II .......................................................................................................... 74
+2
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+PRESCRIPCIONES PARTICULARES DEL SERVICIO PORTUARIO
+DE RECEPCIÓN DE DESECHOS GENERADOS POR BUQUES EN
+EL PUERTO DE CARTAGENA
+Cláusula 1.- FUNDAMENTO LEGAL
+De conformidad con lo dispuesto en el artículo 62 de la Ley 48/2003, de 26 de noviembre,
+de régimen económico y de prestación de servicios en los puertos de interés general, en
+su redacción modificada por la Ley 33/2010, de 5 de agosto, corresponde a la Autoridad
+Portuaria de Cartagena la aprobación de las presentes prescripciones particulares para la
+prestación del servicio de recepción de desechos generados por buques en el puerto de
+Cartagena.
+Todas las menciones realizadas en estas prescripciones particulares a la Ley 48/2003, se
+refieren a su redacción modificada por la Ley 33/2010, de 5 de agosto, de modificación de
+la Ley 48/2003, de 26 de noviembre, de régimen económico y de prestación de servicios
+en los puertos de interés general.
+Cláusula 2.- DEFINICIÓN
+Se entiende por servicio de recogida de desechos aquél cuyo objeto es la recogida de
+desechos generados por buques, su traslado a una instalación de tratamiento autorizada
+por la Administración competente y, en su caso, el almacenamiento, clasificación y
+tratamiento previo de los mismos en la zona autorizada por las autoridades competentes,
+según lo dispuesto en el artículo 80 de la Ley 48/2003, modificada por la Ley 33/2010.
+Se entiende por desechos generados por buques, todos los producidos por el buque, que
+están regulados por el Convenio internacional para prevenir la contaminación ocasionada
+por los buques de 1973, modificado por su Protocolo de 1978, en su versión vigente
+(MARPOL 73/78) y por su Protocolo de 1977, en los siguientes anexos:
+• Anexo I: hidrocarburos
+• Anexo IV: aguas sucias
+• Anexo V: basuras
+• Anexo VI: residuos de los sistemas de limpieza de los gases de escape
+Los desechos generados por buques se considerarán residuos en el sentido del párrafo
+a) del artículo de la Ley 10/1998, de 21 de abril, de Residuos.
+3
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+En relación con los desechos del anexo I:
+Están incluidos en este servicio de recepción de desechos generados por buques, las
+aguas oleosas de sentinas, los fangos resultantes de la purificación de combustibles,
+aceites y lubricantes y de las fugas de hidrocarburos que se producen en los espacios de
+máquinas, así como otras aguas oleosas distintas de los residuos de carga.
+Los restos de carga, las lavazas de los tanques de carga, las aguas de la sentina de la
+cámara de bombas y las aguas contaminadas de lastre, no están incluidos en este
+servicio de recepción de desechos.
+Las aguas oleosas que también contengan productos químicos correspondientes al
+anexo II del Convenio, que se consideren pertenecientes a dicho anexo II, tampoco están
+incluidas en este servicio de recepción de desechos generados por buques.
+En relación con los desechos del anexo V:
+De acuerdo con las Directrices para la implantación del Anexo V del Convenio MARPOL,
+en el término “basuras” se incluyen:
+• los desechos domésticos (desechos de alimentos y los producidos en los
+espacios de alojamiento del buque)
+• los resultantes del trabajo rutinario del buque en condiciones normales de servicio
+(desechos relacionados con la carga y los resultantes del mantenimiento habitual
+del buque)
+Son desechos domésticos, toda clase de desechos de alimentos y desechos producidos
+en los espacios de alojamiento a bordo del buque.
+Los desechos de alimentos, se definen como toda clase de vituallas estropeadas o no,
+tales como frutas, verduras, productos lácteos, aves, productos cárnicos, restos de
+comida, partículas de alimentos y todas las materias contaminadas por tales desechos,
+producidos a bordo del buque, principalmente en las zonas de cocinas y comedores.
+Se entiende como desechos relacionados con la carga los restos de embalajes,
+elementos de trincado o sujeción, y otros, que se encuentran a bordo en bodegas de
+carga o tanques, que permanecen una vez completados los procedimientos de descarga,
+según se definen en las Directrices para la implantación del Anexo V de MARPOL 73/78.
+De acuerdo con las definiciones indicadas en dichas Directrices, son desechos
+relacionados con la carga, todos los materiales que se convierten en desechos al ser
+utilizados a bordo para estibar y manipular la carga, como por ejemplo, maderas de
+estiba, puntales, paletas, soleras y materiales de embalaje, madera contrachapada,
+papeles, cartones, alambres, clavos y flejes de acero.
+Así mismo, son desechos resultantes del mantenimiento, incluidos en el anexo V, los
+materiales acumulados por las secciones de máquinas y de cubierta, que resultan del
+mantenimiento y la operación del buque, como por ejemplo, hollín, depósitos formados en
+las máquinas, raspaduras de pintura, barreduras de las cubiertas, restos de limpieza,
+trapos, etc.
+En relación con los desechos del anexo VI:
+Las sustancias que se consideran incluidas en este servicio de recepción de desechos
+generados por buques, correspondientes al anexo VI del Convenio MARPOL, son los
+residuos resultantes de los sistemas de limpieza de los gases de escape de los buques.
+4
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+No se consideran desechos generados por buques, y por tanto no están incluidos en este
+servicio, los residuos de la carga de cualquier anexo, entendiendo como tales los restos
+de cualquier material de carga que se encuentren a bordo de bodegas de carga o tan-
+ques y que permanezcan una vez completados los procedimientos de descarga y las
+operaciones de limpieza, ni los derrames del material de carga. A los efectos de esta Ley
+no estará incluida en el servicio portuario de recepción de desechos generados por los
+buques, la recogida de los residuos de carga y de las sustancias que agotan la capa de
+ozono y los equipos que las contienen, a los que se hace referencia en el artículo 130 de
+la Ley 48/2003, modificada por la Ley 33/2010.
+De acuerdo con lo establecido en el artículo 60.2 de la Ley 48/2003, modificada por la
+Ley 33/2010, podrá otorgarse licencias para la prestación del servicio correspondiente a
+los desechos de un único Anexo, de varios o de todos los indicados anteriormente.
+Teniendo en cuenta el bajo nivel de demanda de descargas para los Anexos IV y VI, que
+hace inviables económicamente los servicios de estos anexos de forma individual, las
+solicitudes de licencias para los servicios Marpol se deberán realizar para la prestación
+conjunta de los Anexos I y IV y de los Anexos V y VI.
+Cláusula 3.- OBJETO
+El objeto de estas Prescripciones Particulares es la regulación del otorgamiento de
+licencias y de la prestación del servicio de recepción de desechos generados por buques
+al que se refiere el artículo 59 de la Ley 48/2003, modificada por la Ley 33/2010, en el
+puerto de Cartagena.
+Cláusula 4.- ÁMBITO GEOGRÁFICO
+El ámbito geográfico de prestación de éste servicio es el área portuaria delimitada por la
+zona de servicio del puerto de Cartagena vigente en la fecha de aprobación de este
+pliego.
+Cláusula 5.- REQUISITOS DE ACCESO
+La prestación del servicio de recepción de residuos generados por buques requerirá la
+obtención de la correspondiente licencia que se otorgará por la Autoridad Portuaria con
+sujeción a lo dispuesto en la Ley 48/2003, modificada por la Ley 33/2010 y en este Pliego
+de Prescripciones Particulares. La licencia para la prestación del servicio portuario será
+siempre de carácter específico.
+La prestación del servicio se regirá por el sistema de libre concurrencia. Las licencias
+5
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+tendrán carácter reglado. Toda persona física o jurídica que acredite el cumplimiento de
+las condiciones y los requisitos previstos en la Ley 48/2003, modificada por la Ley
+33/2010, y en este Pliego de Prescripciones Particulares para la prestación del servicio
+portuario podrá solicitar la licencia correspondiente en cualquier momento y tendrá
+derecho su otorgamiento, salvo cuando esté limitado el número de prestadores.
+Podrán solicitar la licencia para la prestación del servicio las personas físicas o jurídicas,
+españolas, de otros países de la Unión Europea o de terceros países, condicionadas
+estas últimas a la prueba de reciprocidad, salvo en los supuestos en que los
+compromisos de la Unión Europea con la Organización Mundial del Comercio no exijan
+dicho requisito, que tengan plena capacidad de obrar y no estén incursas en causa de
+incompatibilidad.
+En todo caso, de acuerdo con lo previsto en la Disposición Transitoria Segunda de la Ley
+33/2010, las empresas que a la entrada en vigor de la Ley 33/2010 fueran titulares de
+licencias de prestación de servicios portuarios básicos, accederán directamente a la
+correspondiente licencia del servicio portuario otorgada por la Autoridad Portuaria.
+Las licencias para la prestación del servicio de recepción de residuos generados por
+buques tendrán el plazo de duración establecido en estas Prescripciones Particulares.
+Las licencias se renovarán por dicho plazo cuando no exista limitación del número de
+prestadores, previa acreditación por el titular del cumplimiento de los requisitos previstos
+en la Ley y en estas Prescripciones Particulares.
+El personal de las empresas prestadoras del servicio de recepción de residuos generados
+por buques deberá cumplir los requisitos de titulación y la cualificación profesional
+procedentes, según lo establecido en la legislación aplicable así como en estas
+prescripciones particulares.
+El prestador del servicio deberá disponer de los medios humanos y materiales suficientes
+que permitan desarrollar las operaciones unitarias normalmente esperadas en el puerto,
+tanto las más simples como las más complejas, en condiciones de seguridad, calidad,
+continuidad y regularidad en función de las características de la demanda.
+6
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Cláusula 6.- SOLVENCIA ECONÓMICO -FINANCIERA, TÉCNICA Y
+PROFESIONAL
+A – Solvencia económico-financiera
+Las empresas solicitantes acreditarán su solvencia económico-financiera por los
+siguientes medios:
+1. Se exigirá a las empresas solicitantes que cuenten con unos fondos propios que
+representen, al menos, el 20% del valor de los activos necesarios para la
+prestación del servicio, que será debidamente justificado en la solicitud y que
+deberá ajustarse a lo establecido en la cláusula de medios materiales y humanos.
+Este requisito se acreditará por los medios siguientes:
+a) Informe de instituciones financieras, o en su caso, justificante de la
+existencia de un seguro de indemnización por riesgos profesionales cuya
+cuantía mínima será de 300.000 .€
+b) Tratándose de personas jurídicas, presentación de las cuentas anuales
+auditadas o extracto de las mismas, en el supuesto de que la publicación
+de éstas sea obligatoria en los Estados en dónde aquellas se encuentren
+establecidas.
+c) Declaración relativa a la cifra de negocios global y, en su caso, del servicio
+portuario prestado por la empresa en los tres últimos años y copia de la
+liquidación del impuesto sobre sociedades.
+Si por razones justificadas un empresario no puede facilitar las referencias solicitadas,
+podrá acreditar su solvencia económica por cualquier otra documentación considerada
+como suficiente por la Autoridad Portuaria.
+B – Solvencia técnica
+La solvencia técnica de la empresa se valorará teniendo en cuenta los conocimientos
+técnicos, eficacia, experiencia y fiabilidad, lo que se acreditará por los medios siguientes:
+1. Una relación de los principales servicios o trabajos que hayan sido
+realizados en los últimos tres años que incluya importe, fechas y
+beneficiarios públicos o privados de los mismos. El volumen de negocio
+medio anual de dichos servicios deberá ser igual o superior al 50 % del
+volumen total del servicio correspondiente en el Puerto de Cartagena.
+2. Documentación acreditativa y descripción del equipo técnico y del material
+e instalaciones de que disponga la empresa para la prestación del servicio
+y de su titularidad. Se deberá disponer como mínimo del personal
+especificado en este Pliego.
+7
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+3. Una declaración que indique el promedio anual de personal, con mención,
+en su caso, del grado de estabilidad en el empleo y la plantilla del personal
+directivo durante los últimos tres años. Se deberá disponer como mínimo
+del personal determinado en este Pliego.
+4. Una declaración de las medidas adoptadas por los empresarios para
+controlar la calidad, así como de los medios de estudio y de investigación
+de que dispongan. Se deberá disponer como mínimo de los medios
+especificados en este Pliego.
+C – Solvencia profesional
+Como requisito de solvencia profesional, el solicitante deberá acreditar que el servicio
+será realizado por trabajadores que cumplan los requisitos establecidos en estas
+prescripciones particulares, por lo establecido por la Dirección General de la Marina
+Mercante para el personal embarcado y por lo que, en su caso, establezca la
+administración competente en materia de gestión de residuos.
+En el manejo de embarcaciones, la titulación requerida será la adecuada al tamaño y
+tráfico de las mismas. De acuerdo a las disposiciones legales emanadas de la Dirección
+General de la Marina Mercante en lo referente a titulaciones profesionales de la misma.
+De acuerdo con lo establecido en la Ley 10/1998 de Residuos, artículos 13.1 y 22, las
+actividades de recogida, transporte, almacenamiento, valorización y eliminación de los
+residuos oleosos de las sentinas de los buques, están sometidas a régimen de
+autorización por el Órgano Ambiental de la Comunidad Autónoma, debiendo obtener de
+la misma la autorización de gestor de residuos oleosos correspondiente, ya que los
+residuos citados están calificados como peligrosos, de acuerdo con la Disposición
+adicional primera del R.D. 952/1997 de 20 de junio.
+Cláusula 7.- OBLIGACIONES DE CARÁCTER FISCAL, LABORAL Y DE
+SEGURIDAD SOCIAL
+Los solicitantes deberán acreditar estar al corriente del cumplimiento de las obligaciones
+de carácter fiscal, laboral y de seguridad social exigidas por la legislación vigente.
+a) Se considerará que los solicitantes se encuentran al corriente de las obligaciones de
+carácter fiscal, cuando concurran las circunstancias previstas en el apartado 1 del artículo
+13 del Real Decreto 1098/2001, de 12 de octubre, por el que se aprueba el Reglamento
+General de la Ley de Contratos de las Administraciones Públicas. La acreditación del
+cumplimiento de dichas circunstancias se efectuará de conformidad con lo regulado en el
+8
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+apartado 2 de dicho artículo.
+b) Se acreditará el cumplimiento de las obligaciones de carácter laboral mediante la
+presentación de certificados oficiales o declaración responsable relativa a aspectos
+laborales de los servicios a prestar, en los que, como mínimo, se especificarán:
+1. Cumplimiento de la legislación de prevención de riesgos laborales.
+2. Cumplimiento de la legislación sobre seguridad y salud en el trabajo.
+3. Jornadas de los trabajadores y turnos para la cobertura del servicio.
+c) Se considerará que los solicitantes se encuentran al corriente de las obligaciones con
+la Seguridad Social, cuando concurran las circunstancias previstas en el apartado 1 del
+artículo 14 del Real Decreto 1098/2001, de 12 de octubre, por el que se aprueba el
+Reglamento General de la Ley de Contratos de las Administraciones Públicas. La
+acreditación del cumplimiento de dichas circunstancias se efectuará de conformidad con
+lo regulado en el apartado 2 de dicho artículo.
+Los titulares de licencias para la prestación del servicio mantendrán al corriente del
+cumplimiento de las obligaciones fiscales, laborales y de seguridad social indicadas
+anteriormente durante todo el periodo de duración de la licencia.
+De acuerdo con lo establecido en el apartado 5.a) del artículo 62 de la Ley 48/2003,
+modificada por la Ley 33/2010, la Autoridad Portuaria no responderá en ningún caso de
+las obligaciones de cualquier naturaleza que correspondan al prestador del servicio frente
+a sus trabajadores, especialmente las que se refieran a relaciones laborales, salario,
+prevención de riesgos o seguridad social.
+Cláusula 8.- PRESENTACIÓN DE SOLICITUDES
+Los interesados en obtener una licencia para la prestación del servicio portuario de
+recepción de desechos generados por buques podrán presentar sus solicitudes ante la
+Autoridad Portuaria en cualquier momento, salvo que esté limitado el número de
+prestadores, en cuyo caso el acceso a la prestación se adjudicará mediante concurso,
+que se regirá por lo establecido en el pliego de bases correspondiente.
+La licencia se otorgará con carácter reglado, previa acreditación del cumplimiento por el
+solicitante de las condiciones y requisitos previstos en la Ley y en estas Prescripciones
+Particulares.
+Las solicitudes deberán contener los datos señalados en el artículo 70.1 de la Ley
+9
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y
+del Procedimiento Administrativo Común y la siguiente documentación:
+A. Documentación Administrativa, que estará integrada por los documentos que a
+continuación se relacionan y que podrán aportarse en original o copia auténtica:
+1. Documentación acreditativa de la capacidad de obrar del solicitante.
+Si se trata de una persona física, documento nacional de identidad o, en el supuesto
+de ciudadanos extranjeros, el documento equivalente.
+Las personas jurídicas se acreditarán mediante la escritura o documento de
+constitución, los estatutos o el acto fundacional, en los que consten las normas por
+las que se regula su actividad, debidamente inscritos, en su caso, en el Registro
+público que corresponda, según el tipo de persona jurídica de que se trate.
+Cuando se trate de empresarios no españoles que sean nacionales de Estados
+miembros de la Unión Europea se acreditará por su inscripción en el registro
+procedente de acuerdo con la legislación del Estado donde están establecidos, o
+mediante la presentación de una declaración jurada o un certificado, en los términos
+que se establezcan reglamentariamente, de acuerdo con las disposiciones
+comunitarias de aplicación.
+Los demás empresarios extranjeros deberán acreditar su capacidad de obrar con
+informe de la Misión Diplomática Permanente de España en el Estado
+correspondiente o de la Oficina Consular en cuyo ámbito territorial radique el
+domicilio de la empresa.
+2. Documentos que acrediten la representación. Los que comparezcan o firmen
+solicitudes en nombre de otros, deberán presentar poder bastante al efecto, en su
+caso, debidamente inscrito en el Registro Mercantil, y el documento nacional de
+identidad o, en el supuesto de ciudadanos extranjeros, el documento equivalente.
+3. El solicitante designará un representante, con facultades suficientes y con
+domicilio en el ámbito territorial de competencias de la Autoridad Portuaria, a los
+efectos de establecer una comunicación regular con dicho organismo.
+4. Declaración de someterse a la jurisdicción de los Juzgados y Tribunales españoles
+de cualquier orden para todas las incidencias que, de modo directo o indirecto,
+pudieran surgir de la licencia concedida, con renuncia, en su caso, al fuero
+jurisdiccional extranjero que pudiera corresponder al solicitante. Los solicitantes
+españoles no deberán presentar esta declaración.
+5. Declaración expresa de conocer y aceptar las cláusulas de estas prescripciones
+10
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+particulares.
+6. Documentación acreditativa de la solvencia económica del solicitante, de acuerdo
+con lo establecido en la cláusula 6 de estas prescripciones particulares.
+7. Documentación acreditativa de la solvencia técnica y profesional del solicitante, de
+acuerdo con lo establecido en la cláusula 6 de estas prescripciones particulares.
+8. Documentación acreditativa del cumplimiento de las obligaciones de carácter
+fiscal, laboral y de seguridad social establecidas en la cláusula 6 de estas
+prescripciones particulares.
+9. Documentación acreditativa de la composición accionarial de la empresa, así
+como declaración responsable del cumplimiento de las obligaciones previstas en el
+artículo 70 de la Ley 48/2003, modificada por la Ley 33/2010, y de no estar incurso
+en las causas establecidas en el artículo 49.1 de la Ley 30/2007, de 30 de Octubre,
+de Contratos del Sector Público.
+10. Compromiso de notificar a la Autoridad Portuaria cualquier modificación que
+afecte a lo previsto en los párrafos anteriores y se produzca con posterioridad a la
+solicitud.
+11. Domicilio, teléfono, fax y correo electrónico a efectos de recibir toda clase de
+comunicaciones relacionadas con la solicitud.
+B. Documentación Técnica, que estará integrada por los documentos que a continuación
+se relacionan:
+1. Descripción de las actividades que integran la prestación del servicio que se solicita,
+con la propuesta de organización y procedimiento, así como la indicación del plazo
+por el que se solicita la licencia y, en su caso, de la vinculación de la misma con el
+uso privativo de una determinada superficie del puerto.
+2. Estudio económico-financiero de las actividades e inversiones a desarrollar y
+justificación de las tarifas propuestas que no podrán incluir conceptos distintos ni
+superar las cuantías máximas establecidas en estas prescripciones particulares,
+cuando sean de aplicación.
+3. Descripción de los medios humanos y materiales para la prestación del servicio,
+indicando su cualificación y características, respectivamente, de acuerdo con lo
+establecido en la cláusula 10, así como acreditación específica de disponer de los
+citados medios materiales mínimos que se adscribirán al servicio del puerto, previstos
+en la cláusula 10, así como de los indicados en la solicitud. Los vehículos habrán de
+estar homologados y las embarcaciones, que tendrán su base en el puerto de
+11
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Cartagena salvo autorización de la Autoridad Portuaria por razones de explotación,
+estarán debidamente despachadas por la Capitanía Marítima y dispondrán de las
+homologaciones y los certificados correspondientes, cumpliendo con lo dispuesto en
+la normativa vigente en materia de seguridad.
+4. Declaración responsable de disponer de los permisos, autorizaciones y licencias
+legalmente exigibles para el ejercicio de la actividad, entre las que se citan las
+siguientes:
+Para los residuos líquidos
+(cid:1) Autorización de gestor intermedio y de transportista de residuos peligrosos,
+expedido por la Comunidad Autónoma de Murcia.
+(cid:1) Visado de transporte para este tipo de Mercancías, expedido por la
+Comunidad Autónoma de Murcia.
+(cid:1) Certificado de Aptitud de Medios Flotantes de Recepción de Desechos de los
+buques, expedido por la Dirección General de la Marina Mercante.
+(cid:1) Autorización de Medios Auxiliares y condiciones de seguridad de las
+instalaciones, conforme a lo indicado en el artículo 13 del R.D. 438/89 de la
+Dirección General de la Marina Mercante, o comprometerse a aportarla con
+anterioridad al comienzo de la actividad.
+(cid:1) El titular del servicio solicitará las autorizaciones y licencias que sean precisas
+de acuerdo con la legislación vigente, ante los órganos administrativos que,
+por razón de la materia, corresponda.
+Para los residuos sólidos
+(cid:1) Las autorizaciones otorgadas de conformidad con lo establecido en la Ley
+10/1998, de Residuos, o en las normas que, en su desarrollo, dicte la
+Comunidad Autónoma de la Región de Murcia.
+(cid:1) Los operadores de las instalaciones portuarias receptoras que utilicen medios
+flotantes para prestar servicios de recepción a los buques deberán obtener un
+certificado de aptitud expedido por la Dirección General de la Marina
+Mercante, según modelo que figura en el anexo IV del Real Decreto
+1381/2002. Asimismo deberán disponer de Despacho emitido por la Capitanía
+Marítima y de las demás autorizaciones que resulten preceptivas.
+(cid:1) Autorización de gestor de residuos peligrosos y no peligrosos , expedido por
+la Comunidad Autónoma de la Región de Murcia
+(cid:1) Autorización de medios auxiliares y condiciones de seguridad de las
+instalaciones, indicadas en el artículo 13 del R.D. 438/89 de la Dirección
+General de la Marina Mercante, o comprometerse a aportarla con anterioridad
+al comienzo de la actividad.
+(cid:1) El titular del servicio solicitará las autorizaciones y licencias que sean precisas
+de acuerdo con la legislación vigente, ante los órganos administrativos que,
+por razón de la materia, corresponda.
+5. Compromiso de cumplir los niveles de calidad, productividad y rendimiento requeridos,
+así como de los ofrecidos, de acuerdo con la propuesta de organización y
+12
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+procedimientos para la prestación del servicio, indicando parámetros objetivables y
+medibles de la calidad.
+6. La restante documentación cuya presentación se requiera en las presuntas
+Prescripciones Particulares.
+Cuando el número de licencias para la prestación del servicio haya sido limitado de
+conformidad con lo previsto en el artículo 64 de la Ley 48/2003, modificada por la Ley
+33/2010, las licencias se otorgarán mediante concurso. El pliego de bases del concurso
+contendrá, al menos, la determinación del número de licencias a otorgar, los requisitos
+para participar en el concurso, el plazo de la licencia, la información a facilitar por el
+solicitante y los criterios de adjudicación. Las condiciones de prestación y los medios
+mínimos exigidos serán los establecidos en estas prescripciones particulares
+Cláusula 9.- CONDICIONES DE PRESTACIÓN
+El titular de la licencia prestará el servicio según lo previsto en la Ley 48/2003,
+modificada por la Ley 33/2010, en las condiciones establecidas en las presentes
+Prescripciones Particulares y en la licencia otorgada por la Autoridad Portuaria, conforme
+a los principios de objetividad y no discriminación.
+1. Cobertura universal. Alcance el servicio
+El prestador del servicio deberá dar cobertura a toda demanda razonable en condiciones
+no discriminatorias.
+La prestación del servicio se realizará de forma regular y continua, salvo causa de fuerza
+mayor, en cuyo caso el prestador del servicio estará obligado, sin derecho a
+indemnización alguna, a adoptar las medidas exigibles a un empresario diligente para
+hacer frente a las circunstancias adversas y asegurar la reanudación inmediata del
+servicio. Lo anterior se entiende sin perjuicio de las instrucciones que la Autoridad
+Portuaria y/o la Capitanía Marítima pudieran impartir por razones de seguridad del
+puerto y control de emergencias.
+Los servicios de recepción de desechos generados por buques se prestarán a solicitud
+del usuario. No obstante, el uso del servicio será obligatorio según lo dispuesto en el
+artículo 61 de la Ley 48/2003, modificada por la Ley 33/2010, salvo los supuestos
+previstos en la normativa aplicable.
+2. Operaciones requeridas por el servicio
+El servicio de recepción de desechos generados por buques requiere realizar las
+13
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+siguientes actividades:
+a) Actividad de recogida
+La empresa prestadora dispondrá de los medios necesarios para la recogida de
+los desechos del buque, bien sea a flote mediante gabarras, bien sea al costado
+del buque mediante camión o cisterna, conforme a lo indicado en estas
+prescripciones particulares.
+Los medios flotantes destinados al servicio deberán cumplir la normativa vigente,
+disponiendo del correspondiente certificado de la Capitanía Marítima según se
+especifica en la Articulo 4 del Real Decreto 1381/2002.
+La posición de atraque de los medios flotantes deberá ser asignada por la
+Autoridad Portuaria, así como cualquier cambio que se considere conveniente. El
+abandono de la zona de servicio por parte de los mismo, deberá ser autorizada
+previamente por la Autoridad Portuaria. No obstante lo anterior, siempre y cuando
+que el tiempo de respuesta para prestar este servicio portuario sea inferior al
+máximo establecido, podrán abandonar la zona de servicio del puerto y/o prestar
+servicios distintos
+Si la solicitud del servicio se realiza conforme a lo indicado en estas
+Prescripciones Particulares y la Ordenanza Portuaria referida al mismo, los
+medios destinados al servicio deberán atender prioritariamente la prestación del
+mismo.
+Los prestadores del servicio de recepción de los desechos del Anexo V deberán
+seguir en todo momento, en lo que aplica a este servicio el protocolo de actuación
+de Cartagena Port Control y lo especificado en la Ordenanza portuaria referida a
+las prescripciones particulares del servicio portuario de recepción de desechos
+sólidos (Marpol V). A la llegada del buque, la empresa prestadora del servicio
+colocará un módulo con cinco contenedores de 800 litros en distintos colores para
+la recogida selectiva a pie de muelle, lo más próximo posible al mismo, para que
+cada uno de los buques realice la descarga de las basuras, salvo en los casos de
+recogida mediante gabarra o de recogida en la zona de seguridad de las
+terminales de hidrocarburos, donde los contenedores estarán situados lo más
+próximo posible a la zona de seguridad, si no es indicada por parte del capitán del
+buque o del concesionario de la terminal la recogida mediante gabarra.
+Las operaciones de recogida se realizarán cumpliendo las condiciones técnicas
+recogidas en el Anexo I de estas Prescripciones Particulares, así como los
+requisitos que, en su caso se establezcan en el Reglamento de Explotación y
+14
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Policía y en las Ordenanzas Portuarias.
+Finalizada la operación de recogida, el prestador del servicio expedirá los Recibos
+MARPOL a petición de los capitanes de los buques y sin recargo alguno, según el
+modelo recogido en el Anexo III del Real Decreto 1381/2002, modificado por el
+Real Decreto 1084/2009, tramitando el refrendo correspondiente ante la Autoridad
+Marítima para los buques mercantes.
+Para los buques pesqueros o embarcaciones de recreo habilitará un
+procedimiento que permita la autojustificación de las cantidades entregadas por la
+embarcación y la expedición del Recibo que corresponda tras comprobar que los
+volúmenes retirados por el prestador para su tratamiento coinciden con la suma
+de los justificantes individuales, de acuerdo con lo establecido en el convenio que
+la Autoridad Portuaria tenga suscrito con las Cofradías y operadores de las
+dársenas o las instalaciones náutico-deportivas, en virtud de los puntos c) y d) del
+artículo 80.11 de la Ley 48/2003, modificada por la Ley 33/2010.
+A los buques y embarcaciones al servicio de la Autoridad Portuaria o asociadas a
+la realización de obras en la zona del servicio del puerto, las embarcaciones al
+servicio de las Administraciones Públicas que tengan base en el puerto, así como
+las que formen parte de un servicio portuario y los destinados al avituallamiento y
+al aprovisionamiento de buques, con los que el prestador tenga firmado un plan
+que asegure la entrega periódica de desechos y residuos generados por el buque,
+validado por la Administración marítima, deberá expedir con carácter trimestral un
+Recibo de entrega al objeto de obtener la exención del pago de la tarifa fija,
+conforme a lo establecido en el apartado b) del artículo 80.11 de la Ley 48/2003,
+modificada por la Ley 33/2010.
+Igualmente, el prestador deberá expedir, sin recargo alguno, un Recibo de entrega
+anual de los residuos recogidos por la instalación durante dicho periodo, al objeto
+de tramitar la solicitud de exención o de bonificación, de acuerdo con los artículos
+9 del Real Decreto 1381/2002 y 80 de la Ley 48/2003, modificada por la Ley
+33/2010.
+b) Actividad de almacenamiento temporal y tratamiento previo o primario
+Licencias que habilitan para la recogida de desechos del Anexo I
+La empresa prestadora dispondrá de instalaciones de almacenamiento temporal y
+de tratamiento previo o primario con una capacidad de 600 metros cúbicos. Este
+tipo de instalaciones deberá estar debidamente homologadas y contar con la
+autorización de la Autoridad Medioambiental y Municipal correspondiente.
+15
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Mediante el tratamiento previo o primario se separará el agua de los residuos de
+hidrocarburos por filtrado, decantación, separación hidrodinámica o centrifugación;
+el agua tratada podrá ser vertida al medio acuático siempre que sus estándares
+de calidad cumplan los establecidos en el Anexo II de estas Prescripciones
+Particulares. Los residuos de hidrocarburos deberán transportarse hasta una
+planta de tratamiento integral.
+En el caso de que la empresa prestadora disponga de una planta de tratamiento
+propia o acredite, mediante la presentación de un contrato, que tiene la capacidad
+de procesar los desechos recogidos, no será obligatoria la existencia de dicha
+planta.
+Licencias que habilitan para la recogida de desechos del Anexo IV
+La empresa prestadora podrá disponer de instalaciones de almacenamiento
+temporal y de tratamiento previo o primario con una capacidad de 20 metros
+cúbicos. Este tipo de instalaciones deberá estar debidamente homologadas y
+contar con la autorización de la Autoridad Medioambiental y Municipal
+correspondiente.
+Licencias que habilitan para la recogida de desechos de los Anexos V y VI
+No está permitido el almacenamiento de desechos de estos tipos en la zona
+portuaria por lo que éstos deben ser transportados diariamente fuera de dicha
+zona y entregados a la planta de tratamiento o vertedero. La empresa prestadora
+deberá acreditar la existencia de un contrato con un gestor final de dichos
+residuos.
+c) Actividad de transporte
+La empresa prestadora dispondrá de medios suficientes para el transporte de los
+productos hasta la planta de tratamiento integral, esté o no situada dentro de la
+zona de servicio del puerto.
+En el caso extraordinario en el que la Aduana o la Entidad competente lo requiera,
+los citados medios serán precintados a la salida del puerto y su desprecintado se
+realizará en la citada instalación de tratamiento integral. En ella deberá
+garantizarse el control de los precintos, manteniendo dicha información a
+disposición de la Autoridad Portuaria.
+Las cubas y camiones de transporte deberán cumplir con la legislación vigente en
+materia de transporte por carretera para las mercancías de la naturaleza que
+16
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+corresponda según el Anexo de que se trate. Ello con independencia del resto de
+las autorizaciones necesarias. Si la planta de recepción estuviera fuera del recinto
+portuario deberá cumplimentar la Hoja de Seguimiento de transporte de residuos
+especiales, de conformidad con la normativa aplicable en la Comunidad
+Autónoma.
+d) Condiciones especiales para los desechos del anexo V
+Las empresas prestadoras deberán realizar las operaciones de recogida,
+transporte y tratamiento de desechos de cocina que contienen productos de
+origen animal de los buques procedentes de países extracomunitarios,
+cumpliendo los requisitos exigidos en el Reglamento 1069/2009(EC), en el Real
+Decreto 1481/2001 y en el Real Decreto 1429/2003, al requerir éstos la aplicación
+de una serie de medidas especiales. La recogida, manipulación y eliminación de
+este tipo de desechos se realizará de acuerdo con lo indicado en el Anexo III de
+este pliego.
+Las empresas prestadoras deben disponer de los medios adecuados y organizar
+la realización de las operaciones en la forma adecuada para garantizar la recogida
+selectiva de los desechos según los tipos que se recogen en el cuadro del anexo
+II del Real Decreto 1381/2002, modificado por el Real Decreto 1084/2009, así
+como lo establecido en la Regla 6 de las Directrices para la implantación del
+Anexo V del Convenio MARPOL73/78:
+• Orgánicas: restos de alimentos (separando los procedentes de buques en
+viaje internacional)
+• Desechos relacionados con la carga ( flejes, palets, embalajes, etc.)
+• Plásticos
+• Otros
+3. Coordinación del servicio
+El prestador del servicio deberá atender todas las peticiones de prestación que reciba,
+en las condiciones establecidas en estas prescripciones particulares.
+El prestador deberá permanecer en contacto en los servicios con gabarra con Cartagena
+Port Control ó el Centro de Control del Servicio de Explotación de la Autoridad Portuaria,
+comunicando la programación de los servicios y avisando de los momentos de inicio y
+finalización de cada operación de recogida, así como de las incidencias que surjan y
+seguirá las instrucciones que desde dicho centro o servicio se impartan. Para ello,
+dispondrá y utilizará los medios de comunicación establecidos y seguirá los
+17
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+procedimientos operativos que la Autoridad Portuaria establezca.
+4. Condiciones operativas
+El servicio portuario de recepción de desechos generados por buques se prestará de
+forma regular y continua, debiendo estar operativo las veinticuatro horas del día durante
+todos los días del año, salvo causa de fuerza mayor.
+Marpol I
+La prestación del servicio se realizará con la máxima diligencia evitando retrasos en el
+inicio del mismo, debiendo responder a cualquier petición de servicio, si se realiza la
+solicitud del servicio conforme a lo establecido en estas Prescripciones Particulares y la
+Ordenanza Portuaria referida a este servicio, con el tiempo máximo de respuesta de una
+(1) hora, en cualquier punto de las aguas portuarias. En el caso de que no exista
+preaviso, deberá responder a cualquier petición de servicio con el tiempo máximo de
+respuesta de diez (10) horas. En el caso de que no exista preaviso, pero la Autoridad
+Marítima o Portuaria decida que el buque deba entregar residuos, el tiempo máximo de
+respuesta será de cinco (5) horas. A estos efectos se considera tiempo de respuesta al
+transcurrido desde que se realiza la petición del servicio hasta que el prestador tiene
+dispuestos todos los medios necesarios, humanos y materiales, en el lugar requerido y
+están en condiciones de iniciar el servicio, excluyéndose las demoras debidas a causas
+de fuerza mayor, imprevistas o las debidas a que los medios se encuentren ocupados en
+otro servicio de recogida de residuos, todas ellas debidamente justificadas a juicio de la
+Autoridad Portuaria.
+Cuando el prestador no esté utilizando todos los medios adscritos al servicio en la
+realización de una maniobra, existiendo medios disponibles para ejecutar otras
+operaciones, deberá cumplir el tiempo máximo de respuesta.
+Marpol V
+La prestación del servicio se realizará con la máxima diligencia evitando retrasos en el
+inicio del mismo, debiendo responder a cualquier petición de servicio, si se realiza la
+solicitud del servicio conforme a lo establecido en estas Prescripciones Particulares y la
+Ordenanza Portuaria referida a este servicio, con el tiempo máximo de respuesta de una
+(1) hora, en cualquier punto de las aguas portuarias, todos los días del año, incluso
+festivos, en horario de 07:00 a 21:00 horas. Si la escala se efectuase por la noche, el
+servicio se prestará antes de las 09:00 horas de la mañana siguiente. En el caso de que
+no exista preaviso, deberá responder a cualquier petición de servicio con el tiempo
+máximo de respuesta de diez (10) horas, dentro del horario anterior. A estos efectos se
+18
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+considera tiempo de respuesta al transcurrido desde que se realiza la petición del servicio
+hasta que el prestador tiene dispuestos todos los medios necesarios, humanos y
+materiales, en el lugar requerido y están en condiciones de iniciar el servicio,
+excluyéndose las demoras debidas a causas de fuerza mayor, imprevistas o las debidas
+a que los medios se encuentren ocupados en otro servicio de recogida de residuos, todas
+ellas debidamente justificadas a juicio de la Autoridad Portuaria.
+La solicitud del servicio, estableciendo la hora de inicio de la prestación del mismo, se
+procurará que se realice junto con la Notificación de Residuos, regulada en el Anexo II
+del Real Decreto 1084/2009, de 3 de julio. En estos casos, no existirá tiempo de
+respuesta, computando las posibles demoras a partir de la hora establecida.
+La Autoridad Portuaria fijará el orden de prelación de las maniobras, teniendo en cuenta
+las prioridades que la Autoridad Marítima dispusiera, en su caso, a efectos de seguridad.
+Si durante el período de vigencia de la licencia, se modificasen las condiciones generales
+del puerto, o por razones de emergencia fueran necesarios más medios de los previstos
+en situación ordinaria, el prestador deberá disponer, con carácter eventual, de medios
+materiales y humanos suficientes para garantizar una correcta prestación del mismo.
+Cuando las modificaciones supongan un aumento o disminución de las obligaciones de
+los prestadores y afecten al equilibrio económico del servicio, la Autoridad Portuaria
+tendrá en consideración tal circunstancia procediendo, en su caso, a la revisión
+extraordinaria de las tarifas, con arreglo a lo establecido en estas Prescripciones.
+El prestador podrá suspender el servicio excepcionalmente por causas de fuerza mayor,
+previa comunicación a la Autoridad Portuaria, debiendo adoptar en este caso las medidas
+de emergencia que la Dirección de la misma imponga o, en su caso, la Capitanía
+Marítima, para la reanudación inmediata del servicio sin derecho a indemnización alguna.
+5. Condiciones técnicas
+El servicio dispondrá de un sistema de comunicaciones, conforme al procedimiento que
+haya autorizado la Autoridad Portuaria, que garantice el funcionamiento ordinario del
+servicio durante las 24 horas del día y su coordinación en los servicios con gabarra con el
+Centro de Control de Emergencias Portuarias y Cartagena Port Control, y en su caso, la
+relación con el Servicio de Explotación Portuaria, como centro responsable de la
+coordinación del conjunto de las operaciones. Las navegaciones por las aguas interiores
+portuarias de las embarcaciones destinadas a este servicio, no deberán superar la
+velocidad máxima establecida en las Ordenanzas Portuarias, Reglamento de Explotación
+y Policía del Puerto de Cartagena o la que establezca la Autoridad Portuaria, previo
+informe de la Capitanía Marítima, procurando que no favorezca la generación de oleaje
+19
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+que perturbe el normal amarre de las embarcaciones atracadas en los muelles
+adyacentes.
+La prestación del servicio se realizará de acuerdo con lo indicado en los anexos I, II y III
+de este pliego.
+6. Condiciones de seguridad
+La empresa prestadora deberá integrarse en el Plan de Emergencia Interior de la
+Autoridad Portuaria y, en su caso, en el Plan de Protección del puerto, con todos sus
+medios, tanto humanos como materiales, al efecto de ponerlos a disposición de la
+Dirección del correspondiente Plan , y de acuerdo con las órdenes y prioridades
+emanadas de él, para lo cual, en el plazo no superior a 3 tres meses desde el
+otorgamiento de la licencia deberá presentar ante la Autoridad Portuaria su
+correspondiente Plan de Emergencia. En él se precisará el inventario de medios, su
+localización, su permanencia, horarios y demás requisitos.
+7. Condiciones ambientales
+La empresa prestadora cumplirá en todo momento, con lo establecido en la normativa
+medioambiental vigente, en especial, con aquella relacionada con la contaminación de
+aguas y suelos, así como la que regula la gestión de residuos.
+La empresa prestadora deberá adoptar las medidas oportunas para no producir episodios
+de contaminación de las aguas portuarias, evitando cualquier vertido en la dársena,
+debiendo integrarse en el Plan de Contingencias o de lucha contra la contaminación
+marina. Las empresas prestadoras del servicio de recepción de residuos del Anexo I del
+Convenio Marpol, deberán tener aprobado un Plan de Contingencias por contaminación
+marina accidental, como requisito previo al inicio de su actividad.
+La empresa prestadora deberá adoptar las medidas oportunas para no rebasar los límites
+de emisión de contaminantes a la atmósfera y de ruido que establezca la normativa
+medioambiental vigente, evitando que se produzcan o puedan producir episodios de
+contaminación atmosférica o acústica y adoptando las medidas técnicas necesarias para
+la reducción de la emisión de partículas contaminantes procedentes de los motores.
+La empresa prestadora controlará en todo momento el funcionamiento correcto del
+proceso, manteniendo informado al Capitán del buque de los ritmos de descarga y de las
+presiones máximas admisibles, en el caso de desechos líquidos, para evitar en todo
+momento cualquier tipo de fuga o derrame de residuo.
+Si se produjeran fugas o derrames se deberá parar inmediatamente el trasvase y actuar,
+en su caso, según el Plan de Contingencias por Contaminación Marina Accidental.
+20
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Una vez finalizado el trasvase, se procederá a la desconexión y el prestador limpiará las
+zonas manchadas durante las operaciones.
+El residuo se trasladará, según la normativa vigente, a las instalaciones propias o de un
+gestor de residuos autorizado para su almacenamiento y/o tratamiento final.
+La prestación del servicio se realizará, en todo caso, con estricto cumplimento de las
+normas medioambientales que se establezcan en la cláusula 14 de estas Prescripciones
+Particulares, en el Reglamento de Explotación y Policía, en las Ordenanzas Portuarias y
+los sistemas de gestión ambiental que, en su caso, adopte la Autoridad Portuaria, con
+arreglo a sus objetivos e indicadores de sostenibilidad ambiental.
+Si la empresa prestadora observara deficiencias en los medios u operativa del buque que
+incumplan la normativa medio ambiental aplicable, lo notificará a la Autoridad Portuaria y
+a la Capitanía Marítima, al objeto de que esta última adopte en su caso las medidas
+oportunas de control o de inspección del buque. También deberá de notificar las
+diferencias que observe entre la cantidad de entrega prevista en la solicitud del servicio y
+la realmente descargada.
+8. Nivel de productividad o rendimiento
+En cumplimiento de lo establecido en el artículo 62.2.d) de la Ley 48/2003 modificada por
+la Ley 33/2010), se deberá prestar este servicio con unos niveles mínimos de
+productividad conforme con lo establecido en estas Prescripciones Particulares.
+9. Indicadores del nivel de calidad del servicio
+El prestador del servicio deberá desarrollar las operaciones en un tiempo razonable
+acorde con las características del buque y las condiciones operativas, atendiendo en su
+caso a las posibles instrucciones que emanen de la Autoridad Portuaria.
+Para el desarrollo de las actividades previstas, el prestador del servicio observará las
+buenas prácticas del oficio, disponiendo de los medios materiales y humanos necesarios
+para ello.
+El prestador deberá disponer, a partir del otorgamiento de la licencia, de una certificación
+de servicios, conforme al ”Manual del servicio de de recepción desechos generados por
+buques” establecido para el sistema portuario, en el plazo máximo de un año a partir de
+la publicación del Manual, o conforme a la adaptación que del mismo realice, en su caso,
+la Autoridad Portuaria de acuerdo con sus circunstancias particulares, emitida por una
+entidad debidamente acreditada y deberán mantenerla durante todo el periodo de
+vigencia de la licencia. El Manual formará parte de estas Prescripciones Particulares.
+21
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+La certificación de servicios debe estar emitida por una entidad acreditada a tal efecto por
+ENAC conforme a la norma UNE-EN-45011 o aquélla que la sustituya, o por una entidad
+cuyo sistema de emisión cumpla los requisitos de la misma.
+Los prestadores del servicio deberán disponer en el momento de otorgamiento de la
+licencia, de una certificación de calidad ISO 9001 que comprenda la operativa de este
+servicio portuario y deberán mantenerla durante todo el periodo de vigencia de la licencia.
+El prestador del servicio tendrá la obligación de colaborar con la Autoridad Portuaria en el
+estudio de mejoras en la prestación del servicio y en la planificación de acciones futuras.
+Cuando las modificaciones supongan un aumento o disminución de las obligaciones del
+prestador y afecten al equilibrio económico del prestador, la Autoridad Portuaria tendrá en
+consideración tal circunstancia procediendo, en su caso, a la revisión extraordinaria de
+las tarifas, de acuerdo con lo establecido en estas Prescripciones
+Además podrá, por propia iniciativa, proponer cambios que, en ningún caso, podrán
+implicar deterioro o pérdida de calidad en la prestación del servicio.
+En todo caso, mantendrá los estándares de calidad establecidos por la Autoridad
+Portuaria en estas Prescripciones Particulares, y los respetará, con carácter de mínimos,
+durante el desarrollo de las actividades comprendidas en la prestación del servicio.
+Los indicadores considerados para evaluar la prestación del servicio serán:
+• Disponibilidad de los medios mínimos exigidos para la prestación del servicio
+• Número de servicios no atendidos, excluyéndose los debidos a causas de
+fuerza mayor. En cómputo anual deberá ser inferior al 0,5 %.
+• Número de operaciones que se hayan iniciado con un retraso superior a 15
+minutos, transcurrido el tiempo de respuesta según lo establecido en esta
+cláusula, El porcentaje anual de retrasos máximo admisible será del 1 %.
+• Porcentaje de operaciones libres de cualquier incidencia en el servicio tanto en
+medios humanos y materiales (grado de disponibilidad de las embarcaciones.
+En cómputo anual deberá ser superior al 99 %.
+• El tiempo medio de respuesta y su variabilidad
+• Número de reclamaciones y quejas por prestación del servicio y su grado de
+importancia y que su resolución final sea imputable al prestador. Medido en
+número de reclamaciones y quejas anuales. En caso de producirse quejas o
+22
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+reclamaciones por deficiencias en la prestación del servicio, la Autoridad
+Portuaria decidirá, tras el correspondiente expediente informativo, si dichas
+reclamaciones o quejas suponen una deficiencia grave en la prestación del
+servicio, y adaptará las medidas oportunas. Este indicador se medirá por el
+número anual de reclamaciones y quejas procedentes.
+• La disposición y mantenimiento en vigor de la certificación del tipo ISO 9001 y
+ISO 14.001, según lo señalado en estas Prescripciones Particulares.
+En caso de que durante la prestación del servicio se produzca una demora en el inicio
+del servicio, se reciban reclamaciones o quejas por la prestación del servicio, etc., se
+deberán registrar las causas que han provocado las desviaciones, para conocimiento de
+la Autoridad Portuaria.
+Asimismo, el prestador adquirirá el compromiso de participar en cualquier iniciativa que la
+Autoridad Portuaria promueva para la mejora de la calidad de los servicios
+10. Riesgo y ventura. Impuestos y gastos derivados de la prestación del servicio.
+Responsabilidad.
+El servicio se realizará por el titular de la licencia bajo su exclusivo riesgo y ventura.
+Serán por cuenta del prestador del servicio los consumos de combustible, agua y
+electricidad, así como cualquier otro servicio que pueda utilizar en el puerto y todos los
+demás gastos que ocasione la prestación y que sean necesarios para el funcionamiento
+del servicio, incluidos, en su caso, la entrega al gestor de residuos y el tratamiento final
+de los desechos.
+Serán por cuenta del titular de la licencia todos los impuestos, arbitrios o tasas derivadas
+de la prestación del servicio, con arreglo a la legislación vigente en cada momento.
+La Autoridad Portuaria no será responsable, en ningún caso, de los daños producidos a
+las instalaciones portuarias ni a terceros como consecuencia de la prestación del servicio,
+siendo, en su caso, responsabilidad del titular de la licencia los daños y perjuicios que
+pudieran producirse durante el desarrollo del mismo.
+El titular de la licencia será responsable de adoptar las medidas necesarias para prevenir
+y paliar los efectos medioambientales resultantes de la prestación del servicio.
+11. Adaptación al progreso
+El prestador del servicio deberá incorporar durante el plazo de la licencia las
+innovaciones tecnológicas básicas que, a juicio de la Autoridad Portuaria, puedan
+contribuir a una mejora en la calidad de la prestación del servicio.
+La Autoridad Portuaria podrá introducir las variaciones que estime oportunas para la
+23
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+mejor prestación del servicio. Cuando las modificaciones supongan un aumento o
+disminución de las obligaciones del prestador y afecten al equilibrio económico del
+prestador, la Autoridad Portuaria tendrá en consideración tal circunstancia procediendo,
+en su caso, a la revisión extraordinaria de las tarifas, de acuerdo con lo establecido en
+estas Prescripciones.
+A los anteriores efectos, cualquier modificación en el procedimiento operativo será
+debidamente justificada y precisará de su previa aprobación por la Autoridad Portuaria, y
+previa experimentación de su puesta en uso.
+Al tratarse de una modificación de las condiciones establecidas en estas Prescripciones
+Particulares, ésta se realizará con idénticos trámites que los seguidos para su
+aprobación.
+En todo caso, los estándares de calidad, productividad y rendimiento establecidos en
+estas Prescripciones Particulares serán respetados por el titular de la licencia con el
+carácter de mínimos, durante el desarrollo de las actividades comprendidas en la
+prestación del servicio.
+12. Suspensión temporal del servicio a un usuario
+El prestador del servicio podrá suspender temporalmente la prestación del servicio a un
+usuario cuando haya transcurrido al menos quince días desde que se le hubiese
+requerido fehacientemente el pago de las tarifas, sin que el mismo se haya hecho
+efectivo o haya sido garantizado suficientemente. A estos efectos, el requerimiento se
+practicará por cualquier medio que permita tener constancia de la recepción por el
+usuario, así como de la fecha, identidad y contenido del mismo. Una vez realizado el
+pago de lo adeudado por el usuario suspendido del servicio, se prestará el servicio
+solicitado.
+El abono de las facturas por el servicio de recepción de desechos de buques deberá
+efectuarse antes de los 30 días de la fecha de emisión de la factura
+La suspensión del servicio por impago sólo podrá ejercerse previa autorización de la
+Autoridad Portuaria y siempre que no lo impidan razones de seguridad. Se establece un
+plazo máximo de 15 días para la resolución a partir de la acreditación de la reclamación
+por el impago de los servicios prestados, siempre que no existan razones de seguridad
+marítima, debiendo presentarse, en estos casos. un depósito previo de las tarifas a
+devengar, mientras se autoriza la suspensión del servicio
+La posibilidad de suspensión deberá ser objeto de publicidad, de modo que el usuario
+haya podido tener acceso a esta información.
+24
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+13. Inicio de la prestación del servicio
+El servicio comenzará a prestarse en el plazo máximo de un mes a partir de la fecha de
+notificación del otorgamiento de la licencia.
+Previamente al inicio de la prestación servicio, la Autoridad Portuaria procederá a
+inspeccionar los medios materiales mínimos exigidos y comprometidos por el prestador y
+a comprobar los medios humanos, para verificar que cumplen los requisitos exigidos.
+14. Medición de los volúmenes efectivamente recogidos
+El prestador del servicio deberá disponer de los elementos necesarios y ejecutará las
+tareas precisas para realizar la medición estricta de las cantidades efectivamente
+recogidas en cada servicio.
+Los medios y procesos de medición deberán contar con las características técnicas
+necesarias para garantizar la exactitud y confiabilidad exigidas por la Autoridad Portuaria,
+debiendo ser verificados y aprobados por la misma previamente a su utilización.
+La Autoridad Portuaria podrá inspeccionar y someter a verificación los elementos de
+medición en cualquier momento que considere oportuno, así como supervisar las
+operaciones de descarga y de medición y comprobar las cantidades que le hayan sido
+comunicadas.
+Las cantidades medidas serán las que figuren en el Certificado de recogida expedido al
+buque y deberán ser comunicadas a la Autoridad Portuaria de acuerdo con lo establecido
+en el la cláusula 15 de estas Prescripciones Particulares.
+Cualquier irregularidad que sea detectada podrá ser objeto de aplicación de la
+penalización que corresponda según lo establecido en la cláusula 24, sin perjuicio de las
+sanciones u otras responsabilidades que se puedan derivar de la misma.
+Cláusula 10.- MEDIOS HUMANOS Y MATERIALES
+El prestador del servicio deberá disponer de los medios humanos y materiales necesarios
+para la prestación del servicio en las condiciones requeridas de seguridad, calidad,
+continuidad y regularidad, conforme a las características de la demanda.
+Los medios materiales y humanos serán los estrictamente necesarios para realizar las
+operaciones unitarias normalmente esperadas en el puerto, tanto las más simples como
+25
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+las más complejas, quedando adscritos al ámbito geográfico de prestación del servicio
+definido en la cláusula 4.
+A estos efectos, la operación más compleja consistirá en realizar a la vez, Anexo I y
+Anexo V, un servicio prestado en tierra con camión y otro servicio en fondeo o pantalán,
+prestado mediante gabarra, sin entorpecer el funcionamiento de cualquier muelle del
+puerto de Cartagena, tenga o no acceso a camión, incluso en cualquier área de fondeo.
+De acuerdo con lo anterior, dichos medios serán, como mínimo, los determinados a
+continuación:
+1.- En relación con el equipo humano:
+El personal asignado a la prestación del servicio será el necesario para el manejo
+de los medios materiales asignados al servicio y para el cumplimiento de los
+turnos de trabajo necesarios para la prestación del servicio en las condiciones
+exigidas en estas prescripciones particulares, garantizado en todo caso, el
+cumplimiento de las obligaciones de servicio público de cobertura universal y de
+continuidad y regularidad.
+El titular de la licencia dispondrá de personal con idoneidad técnica y en número
+suficiente para atender las operaciones que constituyan la actividad normal del
+puerto. Este personal formará parte de la plantilla de la empresa y se ajustará a la
+oferta formulada en la petición de la licencia.
+En ningún caso los medios humanos disponibles serán inferiores a los necesarios
+para la realización de la operación más compleja.
+Dicho personal estará vinculado a la empresa prestadora a través de las distintas
+modalidades contractuales vigentes, sin que exista relación laboral alguna con la
+Autoridad Portuaria. En caso de cese de la prestación del servicio, la Autoridad
+Portuaria no se hará cargo de dicho personal, ni asumirá ninguna obligación
+laboral respecto del mismo, de acuerdo con lo establecido en la cláusula 7.
+Asimismo, en virtud de lo establecido en el artículo 64.3 de la Ley 48/2003,
+modificada por la Ley 33/2010, el prestador podrá contratar personal debidamente
+cualificado y por el tiempo que resultara necesario, para atender los aumentos
+temporales de actividad, si el personal de plantilla fuera insuficiente.
+En el caso de que la modificación de la actividad tenga carácter estable, la
+Autoridad Portuaria podrá adaptar los medios mínimos exigidos mediante la
+modificación de las prescripciones particulares, quedando el titular de la licencia
+obligado a variar la plantilla de personal en la proporción adecuada para
+26
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+garantizar que todos los servicios queden debidamente atendidos.
+Al frente del personal, y para todas las relaciones con la Autoridad Portuaria,
+deberá encontrarse una persona con suficientes competencias delegadas para la
+gestión ó un técnico especializado en las actividades que comprende el servicio.
+Además, se tendrá en cuenta lo siguiente:
+La responsabilidad de la explotación requerirá un técnico con formación y
+titulación suficiente.
+El resto del personal tendrá una formación y experiencia acordes con sus
+funciones, debiendo estar en posesión de las titulaciones y de las
+certificaciones que la normativa en vigor imponga.
+La empresa prestadora del servicio cumplirá con lo dispuesto en la Ley de
+Prevención de Riesgos Laborales (Ley 31/1995, de 8 de noviembre) y en la
+normativa complementaria que la desarrolla, asumiendo las obligaciones que se le
+exijan por la Autoridad Portuaria en relación con su normativa específica y por la
+aplicación y desarrollo de su Sistema de Gestión de la Prevención de Riesgos
+Laborales. Antes del inicio de la prestación del servicio, deberá tener actualizada
+su evaluación de riesgos. El personal deberá estar formado, informado de los
+riesgos a los que está sometido y declarado apto para el desempeño de su
+función. Además deberá tener aprobado el Plan de Prevención de Riesgos.
+Posteriormente comunicará las variaciones, alteraciones, ampliaciones ó
+modificaciones de dicho Plan.
+El prestador del servicio se comprometerá, expresamente, a adoptar los
+procedimientos y medidas establecidos y a cumplir los pactos y normas que, en
+relación con la seguridad y salud de los trabajadores, se implanten dentro de la
+zona portuaria.
+El personal deberá conocer los medios de que dispone la empresa, su localización
+y el uso de los medios destinados a las labores de salvamento, extinción de
+incendios, lucha contra la contaminación y a la prevención y control de
+emergencias y a la seguridad del puerto y estará entrenado en su utilización.
+El prestador del servicio cumplirá la legislación laboral vigente en cada momento y
+deberá mantener la formación continua de su personal, de acuerdo con las
+previsiones formativas que se establezcan y con los planes que, en su caso,
+determine la Autoridad Portuaria en este ámbito o con carácter general.
+27
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Como garantía de la adecuación de los medios humanos y materiales y su
+operatividad, el titular deberá adjuntar un plan de organización de los servicios en
+el que se detallen los procedimientos implicados, la asignación de recursos
+humanos, turnos de trabajo y plan de respuesta a las emergencias.
+El personal se identificará inequívocamente por su vestimenta, según propuesta
+de la empresa.
+La tripulación de las embarcaciones será la necesaria de acuerdo con el cuadro
+de tripulación establecido por la Administración marítima. Asimismo, se estará a lo
+dispuesto por la reglamentación vigente sobre la utilización del material de
+seguridad por parte de la tripulación de todas las embarcaciones.
+2.- Medios materiales mínimos para la prestación del servicio:
+Durante toda la duración de la licencia, el prestador del servicio dispondrá de los
+medios adecuados para una eficaz prestación del mismo, y como mínimo cumplirá
+lo indicado a continuación:
+En ningún caso los medios materiales disponibles serán inferiores a los
+necesarios para la realización de la operación más compleja.
+a) Prestadores del servicio de recepción de desechos del anexo I
+Los medios mínimos exigidos para la prestación del servicio serán los
+siguientes:
+Marpol I
+• Medios de recogida, transporte y almacenamiento:
+(cid:2) Una gabarra aljibe de 240 t autopropulsada, equipada con
+grúa y cabestrante de 1.000 kg.
+(cid:2) Dos cisternas semirremolque de 32.000 litros en acero
+inoxidable, calorifugadas, presurizables y calefactables,
+homologadas para transporte de residuos tóxicos y
+peligrosos.
+(cid:2) Una cisterna semirremolque, succionadora/impulsora con
+motor independiente, depresor de 2.000 m3/hora y bomba
+de 750 kg/cm2 de presión, y con capacidad de carga de
+18.000 litros.
+(cid:2) Una cabezas tractoras.
+(cid:2) Planta de tratamiento de residuos oleosos, homologada
+por la D.G.M.M, con capacidad de tratamiento de 10
+m3/hora.
+28
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+(cid:2) Depósitos fijos de al menos 60 m3 de almacenamiento.
+(cid:2) La capacidad total de almacenamiento para estos
+residuos será de al menos 600 m3, contando tanto las
+instalaciones móviles (camión, gabarra) como las fijas.
+•
+Equipos de lucha contra la contaminación marina accidental, según el
+siguiente detalle:
+(cid:2)
+1.300 m de barrera de cédula cerrada, 203 franco bordo +
+305 faldilla.
+(cid:2)
+Dos Skimmers, rendimiento recogida de hidrocarburos
+cada uno de: 30 m3/h.
+(cid:2)
+Barrera autoajustable entre casco buque y cantil muelle de
+varias medidas para contención de hidrocarburos
+buque/muelle.
+(cid:2) Dos embarcaciones rápidas de primera intervención, para
+tendido de barreras y pequeños episodios de
+contaminación, independientes de las embarcaciones
+grandes.
+(cid:2) Materiales absorbentes hidrófobos y oleofílicos como
+mínimo de 400 m2.
+(cid:2) Dos tanques de almacenamiento temporal autoportantes
+con cubierta –fast tanks- de 10.000 litros.
+• Tanto la/s embarcación/es como el/los camión/es cisterna deberá/n
+contar con:
+o Equipo capaz de medir correctamente las cantidades
+descargadas:
+(cid:1) Caudalímetro adecuado para los productos que se
+descargan habitualmente
+(cid:1) Sistema de varillas para sondeo, calibrado para cada
+uno de los depósitos
+o Un equipo de bombeo aspirador-impulsor con una capacidad de
+bombeo de al menos 5 m3/hora (en condiciones normales de
+viscosidad y temperatura del residuo, con una aspiración
+máxima de 3 m de altura y una longitud de expulsión que no
+supere los 50 m). Dicho equipo estará disponible para su
+utilización, a petición del Capitán del buque, en apoyo a la
+bomba del buque.
+o Un equipo de conexión con los tanques del buque con la
+longitud y características necesarias que permitan en cualquier
+29
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+caso las operaciones de descarga. Dicho equipo estará dotado
+de una brida de conexión universal, con las características
+establecidas en la Regla 19 del Anexo I del Convenio MARPOL.
+Dicho equipo contará con un reductor de presión con su
+correspondiente manómetro, con el fin de evitar que se superen
+las presiones máximas admisibles produciéndose la rotura de la
+manguera y el vertido de los residuos.
+b) Prestadores del servicio de recepción de desechos del anexo IV
+Los medios mínimos exigidos para la prestación del servicio serán los
+siguientes:
+Marpol IV
+• Medios de recogida, transporte y almacenamiento:
+(cid:2) Una gabarra aljibe de 240 t autopropulsada, equipada con
+grúa y cabestrante de 1.000 kg.
+(cid:2) Dos cisternas semirremolque de 32.000 litros en acero
+inoxidable, calorifugadas, presurizables y calefactables,
+homologadas para transporte de residuos tóxicos y
+peligrosos.
+(cid:2) Camión succionador/impulsor, depresor de 2.000 m3/hora,
+y bomba de 750 kg/cm2 de presión, homologado para
+transporte de residuos tóxicos y peligrosos, con capacidad
+de carga de 7.500 litros.
+(cid:2) Una cisterna semirremolque, succionadora/impulsora con
+motor independiente, depresor de 2.000 m3/hora y bomba
+de 750 kg/cm2 de presión, y con capacidad de carga de
+18.000 litros.
+(cid:2) Una cabezas tractoras.
+• Tanto la/s embarcación/es como el/los camión/es cisterna deberá
+contar con:
+o Equipo capaz de medir correctamente las cantidades
+descargadas:
+(cid:1) Caudalímetro adecuado para los productos que se
+descargan habitualmente
+(cid:1) Sistema de varillas para sondeo, calibrado para cada
+30
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+uno de los depósitos
+o Un equipo de bombeo aspirador-impulsor con una capacidad de
+bombeo de al menos 5 m3/hora (con una aspiración máxima de
+3 m de altura y una longitud de expulsión que no supere los 50
+m). Dicho equipo estará disponible para su utilización, a petición
+del Capitán del buque, en apoyo a la bomba del buque.
+o Un equipo de conexión con los tanques del buque con la
+longitud y características necesarias que permitan en cualquier
+caso las operaciones de descarga. Dicho equipo estará dotado
+de una brida de conexión universal, con las características
+establecidas en la Regla 10 del Anexo IV del Convenio
+MARPOL. Dicho equipo contará con un reductor de presión con
+su correspondiente manómetro con el fin de evitar que se
+superen las presiones máximas admisibles y pueda producirse
+la rotura de la manguera y el vertido de los residuos.
+c) Prestadores del servicio de recepción de desechos del anexo V
+Los medios mínimos exigidos para la prestación del servicio serán los
+siguientes:
+Marpol V
+• Gabarra y pontona para la recogida de basuras mediante contenedores en
+cubierta.
+• Plataforma semirremolque con caja abierta de 10.50 m y volquete,
+homologada para el transporte de residuos tóxicos y peligrosos.
+• Camión basurero compactador con capacidad de 30 m3.
+• Camión basurero compactador con capacidad de 14 m3.
+• Camión portacontenedores con una capacidad de elevación de 16 t.
+• Camión caja cubierto con toldo y plataforma elevadora trasera,
+homologado para el transporte de residuos tóxicos y peligrosos de 18 t.
+• 2 furgonetas auxiliares.
+• 58 contenedores de 4.5 m3 troncopiramidales.
+• 25 jaulas portacontenedores para basuras segregadas.
+• Al menos 200 contenedores de 0.8 m3 de distintos colores para
+segregación de basuras.
+Los medios materiales anteriores tendrán las características necesarias para
+cumplir con lo indicado en el Anexo III de este pliego.
+31
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+d) Prestadores del servicio de recepción de desechos del anexo VI
+Los medios mínimos exigidos para la prestación del servicio serán los
+siguientes:
+• Camión caja cubierto con toldo y plataforma elevadora trasera,
+homologado para el transporte de residuos tóxicos y peligrosos de 18 t.
+• 2 furgonetas auxiliares.
+e) Para todos los prestadores del servicio de recepción de desechos de
+cualquier anexo
+• Medios de seguridad: Cada trabajador dispondrá de los EPIs
+necesarios para la prestación del servicio y manejo de productos
+englobados en los anexos correspondientes. Ropa adecuada al manejo
+de dichos desechos, casco, gafas protectoras, botas de seguridad,
+chalecos reflectantes, auriculares, etc. En el caso de las
+embarcaciones, cada tripulante contará con chaleco salvavidas con luz
+y silbato, y con todos los medios de seguridad especificados en los
+certificados de cada embarcación.
+• Medios de comunicación:
+o Cada equipo de recogida, camiones y embarcaciones, debe
+estar dotado de:
+(cid:1) Teléfono móvil, en escucha permanente las 24 horas al
+día.
+(cid:1) Equipo VHF de banda marina
+o Conexión a Internet en la oficina del prestador y en la base para
+acceso a las aplicaciones y herramientas de gestión de la
+comunidad portuaria y correo electrónico.
+• Las embarcaciones, además de lo indicado, deberán cumplir con los
+siguientes requisitos:
+a) Disponer de buena visibilidad y adecuada plataforma de trabajo.
+d) El material adecuado para la recepción de desechos líquidos y/o
+sólidos debe ser adecuado y con la resistencia necesaria.
+b) Deben estar equipadas con las defensas adecuadas.
+c) Dotación mínima de personal según normativa de la Dirección
+32
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+General de la Marina Mercante.
+Las embarcaciones estarán dotadas de equipos del Sistema de
+Identificación Automático (AIS o SIA) con el fin de facilitar a la
+Autoridad Portuaria las tareas de seguimiento y control del tráfico
+portuario, de las operaciones portuarias y de la prestación del servicio.
+Las embarcaciones deberán cumplir los requisitos específicos que
+exija la Administración marítima y contar con el Certificado de aptitud
+de medios flotantes de instalaciones receptoras portuarias, expedido
+por la Capitanía Marítima, conforme al modelo del anexo IV del Real
+Decreto 1381/2002, modificado por el Real Decreto 1084/2009.
+Deberán estar convenientemente despachadas por la Capitanía
+Marítima y hallarse en posesión de todos los certificados necesarios
+de acuerdo con la normativa vigente, los cuales podrán ser solicitados
+por la Autoridad Portuaria en todo momento. Deberán disponer
+igualmente de los seguros necesarios de acuerdo con la normativa
+española de navegación y con los convenios suscritos por España. Se
+deberán acreditar las hojas de asiento de las embarcaciones, o
+documentación equivalente expedida por el Estado de
+abanderamiento.
+Las embarcaciones adscritas al servicio deberán mantener sus
+Certificados en vigor durante todo el plazo de la licencia y cumplir,
+además con las condiciones establecidas en estas Prescripciones
+Particulares.
+En caso de embarcaciones de bandera no española, la
+documentación de las embarcaciones y sus tripulantes será la misma
+que la exigida por el estado de abanderamiento para este tipo de
+embarcaciones, que sean de su correspondiente registro ordinario.
+El cambio en la asignación de embarcaciones al servicio deberá ser
+previamente aprobado por la Autoridad Portuaria.
+Las embarcaciones destinadas al servicio tendrán necesariamente su
+base en el puerto y su puesto de atraque deberá aprobarse por la
+Autoridad Portuaria así como cualquier cambio al respecto. Dichos
+medios no podrán abandonar la zona de servicio del puerto, ni
+prestar servicios distintos de los establecidos en estas Prescripciones
+33
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Particulares, salvo autorización previa de la Autoridad Portuaria.
+• Los camiones contarán con los certificados ADR y las autorizaciones
+para el transporte de residuos que correspondan, expedidos por la
+Comunidad Autónoma.
+3.- Medios necesarios para el cumplimiento de la obligación de servicio público de
+cooperar en las operaciones de salvamento, extinción de incendios, lucha contra la
+contaminación, así como en prevención y control de emergencias:
+Los medios humanos y materiales exigidos a los prestadores del servicio de
+recepción de desechos generados por buques, en cumplimiento de la obligación
+de servicio público de cooperar en las labores de salvamento, extinción de
+incendios, lucha contra la contaminación así como en prevención y control de
+emergencias y seguridad del puerto serán los siguientes:
+a) Prestadores del Anexo I: Medios para la lucha contra la contaminación, entre
+los que se contará al menos con:
+(cid:2)
+1.300 m de barrera de cédula cerrada, 203 franco bordo + 305
+faldilla.
+(cid:2)
+Dos Skimmers, rendimiento recogida de hidrocarburos cada uno
+de: 30 m3/h.
+(cid:2)
+Barrera autoajustable entre casco buque y cantil muelle de varias
+medidas para contención de hidrocarburos buque/muelle.
+(cid:2) Dos embarcaciones rápidas de primera intervención, para tendido
+de barreras y pequeños episodios de contaminación, independientes
+de las embarcaciones grandes.
+(cid:2) Materiales absorbentes hidrófobos y oleofílicos como mínimo de
+400 m2.
+(cid:2) Dos tanques de almacenamiento temporal autoportantes con
+cubierta –fast tanks- de 10.000 litros.
+b) El prestador del servicio, mientras dure la emergencia, queda obligado a
+mantener a su cargo los elementos anticontaminación y contraincendios que
+le sean suministrados por la Autoridad Portuaria o por quien disponga de ellos
+y para su uso, el prestador, como parte del grupo de intervención, actuará
+siguiendo las instrucciones de la Dirección de la emergencia.
+c) Los prestadores del servicio de recepción de desechos de los Anexos IV, V y
+34
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+VI no están obligados a disponer de medios adicionales para operaciones de
+lucha contra la contaminación aunque deberán aportar todos los medios
+habituales disponibles para la prestación del servicio, en el caso de que sean
+requeridos para ello.
+4.- Consideraciones generales sobre los medios materiales
+Todos los medios materiales deberán estar homologados para el uso al que se destinan y
+contarán con las autorizaciones y certificaciones que sean exigibles por la autoridad
+competente, en especial la competente en materia de gestión de residuos.
+Cuando se otorgue una licencia para la prestación del servicio para más de un Anexo, los
+medios materiales mínimos no tendrán que ser necesariamente la suma de los
+establecidos en esta cláusula para cada uno de los anexos individualmente, sino que
+podrá optimizarse la cantidad total de forma que se cumpla lo exigido para cada anexo,
+pudiendo utilizarse un mismo medio para varios anexos simultáneamente, en función de
+la demanda habitual existente en el puerto y garantizado, en todo caso, que no se
+ocasiona demora a los buques.
+Si durante el periodo de vigencia de la licencia se produjese una variación del tráfico o un
+cambio en la forma de prestación, la Autoridad Portuaria podrá comunicarlo a las
+empresas prestadoras para que tengan la posibilidad de poner medios adicionales a los
+exigidos en su licencia para garantizar que todos los servicios queden debidamente
+atendidos.
+Cuando las modificaciones supongan un aumento o disminución de las obligaciones de
+los prestadores y afecten al equilibrio económico del servicio, la Autoridad Portuaria
+tendrá en consideración tal circunstancia procediendo, en su caso, a la revisión
+extraordinaria de las tarifas, de acuerdo con lo establecido en estas Prescripciones.
+Cuando la variación del tráfico o los cambios en la prestación del servicio sean
+sustanciales, la Autoridad Portuaria podrá adaptar los medios mínimos exigidos mediante
+la modificación de estas prescripciones particulares, quedando los titulares de licencia
+obligados a variar los medios adscritos al servicio, con arreglo a lo establecido en la Ley
+48/2003, modificada por la Ley 33/2010, y en la Cláusula 26.
+Una vez finalizado el plazo de la licencia, la Autoridad Portuaria no se hará cargo de los
+medios materiales de que disponga el prestador del servicio. La inversión realizada en
+tales medios durante la vigencia de la licencia, y que esté pendiente de amortizar a su
+término, no generará derecho a indemnización alguna.
+35
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Si las embarcaciones o restantes medios materiales adscritos al servicio portuario no
+fueran propiedad de la empresa titular de la licencia, ésta última deberá presentar
+además de los requerimientos antes indicados, los contratos de arrendamiento
+correspondientes durante un plazo igual o superior al de la licencia solicitada
+La sustitución de cualquier medio por otro de características similares deberá ser
+previamente autorizada por la Autoridad Portuaria.
+El titular deberá mantener en buen uso y estado de conservación los medios materiales
+propuestos y aprobados por la Autoridad Portuaria para la prestación del servicio.
+Cláusula 11.- OBLIGACIONES DE SERVICIO PÚBLICO
+1.- Obligación de servicio público de cobertura universal
+El prestador del servicio estará obligado a atender toda demanda razonable en
+condiciones no discriminatorias.
+No obstante lo anterior, el prestador del servicio podrá suspender temporalmente la
+prestación a un usuario por impago reiterado de servicios anteriores según lo establecido
+en el artículo 60.5 de Ley 48/2003, modificada por la Ley 33/2010, y en la cláusula 9.12
+de estas Prescripciones Particulares.
+2.- Obligaciones de servicio público para que el servicio se preste en condiciones de
+regularidad y continuidad.
+El prestador del servicio estará obligado a mantener la continuidad y regularidad del
+servicio en función de las características de la demanda, salvo fuerza mayor, en las
+condiciones indicadas en la cláusula 10.
+Para garantizar la continuidad en la prestación del servicio, la Autoridad Portuaria podrá
+establecer servicios mínimos de carácter obligatorio.
+3.- Obligaciones de servicio público relacionadas con la colaboración en la formación
+práctica en la prestación del servicio.
+El prestador del servicio tendrá la obligación colaborar en la formación práctica en la
+prestación del servicio con los medios adecuados en el ámbito del puerto en el que
+desarrolle su actividad.
+Dado el carácter de colaborador en la formación práctica, no se contempla compensación
+económica alguna para este servicio
+4.- Obligaciones de servicio público de cooperar en las operaciones de salvamento,
+36
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+extinción de incendios, lucha contra la contaminación, así como en prevención y control
+de emergencias.
+Los medios humanos y materiales exigidos al prestador para cooperar con la Autoridad
+Portuaria y la Administración Marítima y, en su caso, con otros prestadores de servicios,
+en las labores de salvamento, extinción de incendios, lucha contra la contaminación así
+como en prevención y control de emergencias y seguridad del puerto serán, además de
+los habituales para la prestación del servicio, los específicos establecidos en estas
+prescripciones particulares.
+Las intervenciones realizadas como resultado de estas obligaciones devengarán las
+tarifas establecidas en estas prescripciones particulares..
+5.- Sometimiento a la potestad tarifaria
+Los prestadores del servicio de recepción de desechos de los Anexos I y V deberán
+sujetarse siempre a las tarifas establecidas en estas prescripciones particulares,
+independientemente del número de prestadores existente o de que se haya limitado o no
+el número de prestadores.
+Las licencias de prestación del servicio correspondiente a otros Anexos y los servicios
+correspondientes a los Anexos I y V que no estén comprendidos en la tarifa fija
+establecida en el artículo 80.8 de la Ley 48/2003, modificada por la Ley 33/2010, deberán
+sujetarse a las tarifas máximas establecidas estas prescripciones particulares cuando el
+número de prestadores haya sido limitado por la Autoridad Portuaria o sea insuficiente
+para garantizar la competencia.
+En cumplimiento de lo establecido en el artículo 74.2.d) de la Ley 48/2003, modificada por
+la Ley 33/2010, cuando se den circunstancias en las que no exista competencia, el
+Consejo de Administración de la Autoridad Portuaria, tras la aprobación de las
+Prescripciones Particulares, aprobará la obligatoriedad de las tarifas máximas.
+Así mismo, si con posterioridad se produjeran cambios en el número de prestadores o en
+alguna otra circunstancia que afectara a la existencia de competencia en la prestación del
+servicio, la Autoridad Portuaria, mediante una nueva resolución, aprobará los cambios
+que fueran oportunos en relación con la obligatoriedad de la aplicación de las tarifas
+máximas.
+Asimismo, la Autoridad Portuaria controlará la transparencia de las tarifas y los conceptos
+que se facturen.
+37
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Cláusula 12.- CRITERIOS DE DISTRIBUCIÓN DE LAS OBLIGACIONES DE
+SERVICIO PÚBLICO
+De acuerdo con lo establecido en el artículo 62.2.q) de la Ley 48/2003, modificada por la
+Ley 33/2010, las obligaciones de servicio público se distribuirán entre los prestadores del
+servicio con criterios objetivos, transparentes, proporcionales, equitativos y no
+discriminatorios, entre los que se tomará en consideración la cuota de mercado de cada
+uno de ellos.
+Los medios destinados a la obligación de servicio público de cooperar en las operaciones
+de salvamento, extinción de incendios, lucha contra la contaminación, así como en
+prevención y control de emergencias y en la formación práctica, de que deberán disponer
+los titulares de licencias, se determinarán en cada caso en función de las características
+de los tráficos habituales del puerto y de los Anexos del Convenio MARPOL incluidos en
+las licencias, quedando establecidos en cada licencia correspondiente, con arreglo a lo
+establecido en la cláusula 10.3 y 11.
+A todos los titulares de licencias, se les exigirá el cumplimiento del resto de las
+obligaciones de servicio público en igualdad de condiciones, según lo establecido en la
+11.
+Cláusula 13.- CRITERIOS DE CUANTIFICACIÓN Y DISTRIBUCIÓN DE LAS
+COMPENSACIONES POR LAS OBLIGACIONES DE
+SERVICIO PÚBLICO
+Al no existir para este servicio licencias de autoprestación e integración de servicios y al
+exigirse a todos los prestadores del servicio correspondiente a cada uno de los Anexos
+del Convenio MARPOL las mismas obligaciones de servicio público, no es de aplicación
+la compensación por dichas obligaciones, ya que éstas afectan a todos los prestadores
+de cada Anexo por igual, cumpliéndose los criterios de objetividad, transparencia,
+proporcionalidad, equidad y no discriminación entre los mismos.
+Cláusula 14.- OBLIGACIONES DE PROTECCIÓN MEDIOAMBIENTAL Y DE
+CONTRIBUCIÓN A LA SOSTENIBILIDAD
+Las empresas prestadoras deberán cumplir la normativa aplicable en materia
+medioambiental así como las normas medioambientales específicas que, en su caso, se
+38
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+establezcan en el Reglamento de Explotación y Policía, en las Ordenanzas Portuarias y
+en las instrucciones que pueda dictar la Autoridad Portuaria, así como en los sistemas de
+gestión ambiental que pudiera presentar ante la Autoridad Portuaria, o que ésta tenga
+implantada, con arreglo a los objetivos e indicadores de sostenibilidad ambiental, y serán
+las responsables de adoptar las medidas necesarias para prevenir y para paliar los
+efectos medioambientales resultantes de la prestación de los servicios. Las Ordenanzas
+Portuarias podrán establecer las medidas operativas mínimas que dichas empresas
+deben adoptar con este fin.
+En el momento de otorgamiento de la licencia, los prestadores tendrán implantado y
+certificado un sistema de gestión medioambiental ISO-14001:2004 cuyo alcance
+comprenda todas las actividades relacionadas con la prestación de servicio regulada por
+esta licencia. En el plazo de un año a partir de la fecha de otorgamiento de la licencia, los
+prestadores deberán estar inscritos en el registro del sistema comunitario de gestión y
+auditoría ambiental EMAS. El alcance de estos sistemas de gestión debe comprender
+todas las actividades relacionadas con la prestación de servicio regulada por estas
+prescripciones particulares, incluidas el transporte y entrega a gestores autorizados. Así
+mismo, el control operacional de los éstos sistemas deberá recoger los requisitos
+operativos estipulados, tanto por el Plan de Recepción y Manipulación de Desechos,
+como en las prescripciones particulares, así como la dotación de medios establecida en
+las presentes prescripciones particulares.
+De acuerdo con lo establecido en el artículo 11 de la Orden FOM 1392/2004, las
+embarcaciones auxiliares deberán disponer de un plan de entrega de desechos a las
+instalaciones portuarias receptoras autorizadas por la Autoridad Portuaria, debiendo estar
+dicho plan aceptado por las instalaciones afectadas. Además, presentarán
+trimestralmente ante la capitanía marítima una relación de las entregas de desechos
+efectuadas durante dicho periodo, con el refrendo de la citada instalación.
+Así mismo, los prestadores deberán cumplir las condiciones técnicas de prestación de los
+servicios recogidas en el anexo I de estas prescripciones particulares como prevención
+de que se puedan producir episodios de contaminación y deberán disponer de un
+protocolo o, en su caso, un Plan de Contingencia para posibles vertidos, tanto propios
+como para intervención a solicitud de la administración competente, que será incluido o
+integrado dentro del Plan de contingencias de la Autoridad Portuaria. En dicho protocolo
+figurará la disponibilidad de medios materiales y humanos de actuación, el procedimiento
+de activación y respuesta.
+39
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+Cláusula 15.- OBLIGACIONES SUMINISTRO DE INFORMACIÓN A LA
+AUTORIDAD PORTUARIA
+1.- Información general sobre las instalaciones y los medios
+El prestador del servicio deberá facilitar a la Autoridad Portuaria información detallada
+sobre los medios humanos y materiales destinados al servicio. Además, cualquier
+alteración de los mismos deberá ser notificada con antelación y deberá contar con la
+conformidad expresa de la Autoridad Portuaria.
+Con el fin de que la Autoridad Portuaria pueda elaborar el Plan de Recepción y
+Manipulación de acuerdo con lo establecido en el Real Decreto 1381/2002, el prestador
+deberá facilitar a la Autoridad Portuaria una descripción pormenorizada de los medios y
+de los procedimientos de recogida, almacenamiento, transporte y eliminación de los
+desechos y residuos.
+Así mismo, el prestador del servicio presentará anualmente, a la Autoridad Portuaria, un
+informe detallado sobre la prestación del servicio, en el plazo de tres meses a contar a
+partir de la finalización de cada ejercicio económico, que contendrá, como mínimo:
+(cid:1) Las cuentas anuales de la empresa con estricta separación contable entre el
+servicio y otras actividades que pudiera desarrollar el prestador, de conformidad
+con lo dispuesto en el artículo 71 de la Ley 48/2003, modificada por la Ley
+33/2010.
+(cid:1) Estructura de costes, reflejando los elementos principales de coste, atendiendo a
+criterios económicos, necesarios para poder determinar de manera razonable el
+coste real del servicio; en concreto, se deberán detallar y justificar las siguientes
+partidas: amortizaciones, gastos de personal, suministros, seguros y gastos de
+mantenimiento, entre otras.
+(cid:1) Promedio de equipos materiales y humanos utilizados en la actividad, en cómputo
+anual para los medios materiales .
+(cid:1) Situación e inventario de los equipos materiales.
+(cid:1) Inversiones planificadas para los dos próximos ejercicios.
+(cid:1) Estándares de calidad del servicio asociados a:
+- Servicios no atendidos
+- Tiempo medio de respuesta.
+- Puntualidad en el inicio de los servicios.
+40
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+- Tiempo medio de duración de los servicios agrupados por tramos de arqueo
+bruto de los buques atendidos.
+- Volúmenes descargados y tiempos de operación.
+- Listado de reclamaciones y quejas por prestación del servicio
+(cid:1) Siniestralidad laboral asociada a la prestación del servicio.
+(cid:1) Información que permita evaluar el cumplimiento de los indicadores de calidad y
+productividad:
+- Listado de servicios no atendidos, indicando el número de escala y el motivo.
+- Listado de operaciones que se hayan iniciado con retraso, indicando el
+número de escala, la fecha y hora en que se comprometió el inicio del
+servicio, la fecha y hora de inicio real del servicio y la causa del retraso.
+- Listado de operaciones en las que se hayan producido episodios de
+contaminación, derrames o vertidos
+- Listado de operaciones en las que se hayan producido accidentes laborales
+que sean considerados graves por la Inspección de Trabajo, indicando
+número de escala y descripción del accidente.
+- Listado de servicios con volúmenes descargados y tiempos de operación.
+- Listado de reclamaciones y quejas por prestación del servicio deficiente.
+2.- Información detallada sobre los servicios prestados
+Teniendo en cuenta las necesidades de información de la Autoridad Portuaria para la
+gestión del servicio portuario, para la realización de estudios que permitan la mejora en el
+servicio, para la planificación futura del mismo, así como a efectos estadísticos, el
+prestador del servicio deberá cumplimentar documentalmente un registro informatizado
+con datos de los servicios que presta a los buques.
+Dicho Registro debe contener los siguientes datos:
+a) Número de escala asignado por la Autoridad Portuaria
+b) Tipo de servicio (atraque fondeo, ………)
+c) Fecha y hora de solicitud del servicio
+d) Fecha y hora y lugar de comienzo de la prestación del servicio
+e) Fecha y hora y lugar de finalización del servicio
+f) Nombre, bandera y tamaño (GT) del buque
+g) Tipo de desecho recogido
+h) Cantidad recogida
+i) Documento de control y seguimiento de los residuos del anexo I
+j) Documento de aceptación de los residuos del anexo I
+41
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+k) Certificado o documento de aceptación por parte del gestor final de residuos
+(Anexos IV y V).
+l) Cantidad facturada
+m) Incidencias acaecidas durante la prestación del servicio
+La información contenida en el registro deberá ser facilitada a la Autoridad Portuaria con
+una periodicidad mensual.
+El registro informatizado podrá ser consultado por las autoridades portuarias, y la
+información en él contenida estará disponible para dichas consultas durante un período
+mínimo de cuatro años.
+Las reclamaciones presentadas al prestador deberán ser trasladadas de forma inmediata
+a la Autoridad Portuaria, donde se tramitarán de acuerdo con las normas y
+procedimientos aplicables a su naturaleza.
+3.- Facultades de inspección y control
+La Autoridad Portuaria podrá inspeccionar en todo momento los medios adscritos a la
+prestación del servicio y su correcto funcionamiento, así como comprobar el pesaje, el
+volumen y los tipos de residuos recogidos y transportados, todo ello con cargo a la
+empresa prestadora.
+A tal fin, el prestador del servicio facilitará el acceso al registro contemplado en el
+apartado anterior a la Autoridad Portuaria en cualquier momento que ésta lo requiera.
+4.- Información sobre las tarifas aplicadas
+El prestador del servicio deberá facilitar a la Autoridad Portuaria información detallada
+sobre sus tarifas, que deberán ser públicas, con el fin de que ésta pueda verificar que no
+son superiores a las tarifas máximas, así como para verificar la transparencia de las
+tarifas y de los conceptos que se facturan al objeto de poder analizar las condiciones de
+competitividad en relación con los precios y la calidad de los servicios.
+5. Observatorio Permanente del Mercado de los Servicios Portuarios
+Toda la información suministrada por el prestador será remitida a Puertos del Estado para
+que sirva de base en la elaboración del informe anual de competitividad a partir del
+análisis y las conclusiones del Observatorio Permanente del Mercado de los Servicios
+Portuarios con arreglo a lo previsto en el artículo 72 de la Ley 48/2003, modificada por la
+Ley 33/2010.
+6. Información relativa a la gestión ambiental realizada por el prestador del servicio.
+El prestador del servicio pondrá a disposición de la Autoridad Portuaria el informe anual
+42
+Prescripciones Particulares del servicio portuario Autoridad Portuaria de Cartagena
+de recepción de desechos generados por buques
+de la auditoria externa realizado sobre su sistema de gestión ambiental. Dicho informe
+deberá incluir, entre otros, los siguientes aspectos:
+(cid:1) Posibles no conformidades detectadas en el cumplimiento de la normativa
+ambiental que le sea de aplicación
+(cid:1) Balance entre los residuos recogidos de todos los anexos, debidamente
+documentados (recibos Capitanía, documentos control y seguimiento,
+documentos aceptación residuos, etc), que demuestre la correcta gestión final de
+los mismos.
+Así mismo, los prestadores del servicio correspondiente a los Anexos I y V deberán
+facilitar a la Autoridad Portuaria información detallada sobre las tarifas que aplican a los
+servicios que facturan directamente a los buques por no estar dichos servicios incluidos
+en el pago de la tarifa fija del artículo 80.8 de la Ley 48/2003, modificada por la L

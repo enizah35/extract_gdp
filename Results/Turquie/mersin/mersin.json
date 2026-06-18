@@ -1,0 +1,434 @@
+{
+  "port": {
+    "nom": "mersin",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.8,
+    "lon": 34.6333
+  },
+  "quais": [
+    {
+      "nom": "Poste 1",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 2",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 3",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 4",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 5",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 6",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 7",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 8",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 9",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 10",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 11",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 12",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Amortisseurs espacés tous les 30 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 13",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 14",
+      "axe": "024",
+      "type": "",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Gros pneus",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 15",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 16",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 21 mètres",
+      "defenses": "Tous les 5 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 17",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 18",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": "Plage AR"
+    },
+    {
+      "nom": "Poste 19",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 20",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 21",
+      "axe": "360",
+      "type": "",
+      "longueur": "",
+      "hauteur": "2 mètres au-dessus de l’eau",
+      "bollards": "Tous les 20 mètres",
+      "defenses": "Pneus de camion tous les 20 mètres",
+      "coupee": "Plage AR"
+    }
+  ],
+  "photos": [
+    "photos/acces-maritime-jetee-port-mersin.jpeg",
+    "photos/activites-industrielles-jetee-port-mersin.jpeg",
+    "photos/activites-portuaires-mersin-cranes-bateaux.png",
+    "photos/activites-portuaires-mersin-cranes-navires.jpeg",
+    "photos/activites-portuaires-mersin-grues-conteneurs.jpeg",
+    "photos/activites-portuaires-mersin-vue-large.jpeg",
+    "photos/bateau-commercial-quai-port-mersin.jpeg",
+    "photos/bateau-garde-cote-mersin-108.jpeg",
+    "photos/bateau-garde-cote-port-mersin.jpeg",
+    "photos/bateau-militaire-port-conteneurs-mersin.jpeg",
+    "photos/bateau-pilotage-port-mersin-navigation.jpeg",
+    "photos/bouee-jaune-triangulaire-mer-mersin.jpeg",
+    "photos/bouee-maritime-rouge-mersin.jpeg",
+    "photos/bouee-metallique-entree-port-mersin.jpeg",
+    "photos/bouee-naviguation-navire-port-mersin.jpeg",
+    "photos/bouee-rouge-entree-port-mersin.jpeg",
+    "photos/bouee-verte-entree-port-mersin.jpeg",
+    "photos/brise-lame-port-mersin-ville.jpeg",
+    "photos/cargo-quai-port-mersin-industriel.png",
+    "photos/carte-nautique-port-mersin-amarrage.png",
+    "photos/carte-nautique-port-mersin-limites-maritimes.png",
+    "photos/chantier-naval-port-mersin-grues.jpeg",
+    "photos/cranes-bateaux-port-mersin-brumeux.jpeg",
+    "photos/cranes-bateaux-port-mersin-industriel.jpeg",
+    "photos/cranes-conteneurs-quai-mersin.jpeg",
+    "photos/cranes-navires-port-mersin-brumeux.jpeg",
+    "photos/debarquement-marins-quai-port-mersin.jpeg",
+    "photos/debarquement-navire-quai-mersin-personnel.jpeg",
+    "photos/installations-portuaires-mersin-quai-chargement.jpeg",
+    "photos/installations-portuaires-mersin-quai-industriel.jpeg",
+    "photos/jetee-acces-port-mersin-bateau.jpeg",
+    "photos/mosquee-urbaine-port-mersin.jpeg",
+    "photos/panorama-industriel-port-mersin.jpeg",
+    "photos/panorama-urbain-port-mersin-brumeux.jpeg",
+    "photos/panorama-urbain-port-mersin.jpeg",
+    "photos/paysage-brumeux-port-mersin-bateaux.jpeg",
+    "photos/paysage-industriel-port-mersin-brumeux.jpeg",
+    "photos/paysage-maritime-mersin-brumeux-matinal.jpeg",
+    "photos/plan-balisage-port-mersin-amarrage.png",
+    "photos/pneu-protection-quai-port-mersin.jpeg",
+    "photos/promenade-jetee-port-mersin-personnes.jpeg",
+    "photos/remorqueur-port-mersin-arriere-plan.jpeg",
+    "photos/remorqueur-port-mersin-eau-calme.jpeg",
+    "photos/remorqueur-port-mersin-turquie-accostage.jpeg",
+    "photos/remorqueur-port-mersin-turquie.jpeg",
+    "photos/structure-portuaire-mersin-bateaux.jpeg",
+    "photos/travaux-quai-port-mersin-inspection.jpeg",
+    "photos/travaux-quai-port-mersin-ouvriers.jpeg",
+    "photos/usine-portuaire-mersin-brumeux.jpeg",
+    "photos/vue-urbaine-port-mersin.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8000, 34.6333",
+    "port_apercu": "Mersin est une ville du sud-est de la Turquie, située sur la Méditerranée. C'est le principal port de commerce de la région, moderne et bien équipé, capable de recevoir des grands navires jusqu'à 11,6 mètres de tirant d'eau. L'économie repose principalement sur le commerce maritime, avec des raffineries, un terminal de conteneurs et une zone franche.",
+    "att_carac": "Le port est situé au fond du golfe de Mersin et est bien abrité. Les amers remarquables incluent un phare, une mosquée aux deux minarets, un silo et la tour de l'hôtel Taksim. Un haut-fond couvert de 9,5 mètres d'eau est situé à 0,4 nautique au SSE du feu rouge de la jetée d'entrée du port.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Contact avec la capitainerie et les pilotes"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12",
+    "ep_pilotage_obs": "Les pilotes sont prudents et compétents. Ils dirigent correctement les remorqueurs et les pousseurs.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "3",
+    "ep_remor_obs": "Deux remorqueurs de 3500 CV et un remorqueur classique de 35 tonnes.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement par chaland ou camions. Bonne ponctualité du prestataire.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Raccordement par branchement sur le quai. Eau déconseillée à la consommation.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V",
+    "rav_elec_obs": "Prises OTAN disponibles sur les quais.",
+    "med_ssp": "Pompiers : tél : 110 et 0.324.238.16.49, Ambulance d'état : tél : 112",
+    "med_hopitaux": [
+      {
+        "nom": "Ozel Dogus Hastanesi",
+        "coordonnées": "Kiremithane mah. 177 sokak nmr 21, Mersin, tél : 0.324.238.49.49 / fax : 0.324.237.09.32"
+      },
+      {
+        "nom": "International Medical Center (IMC)",
+        "coordonnées": "Iskiklal cadessi nmr 252/254, Mersin, tél : 0.324.238.00.95 / fax : 0.324.238.00.99"
+      },
+      {
+        "nom": "Ozel Yeneshir Hastanesi",
+        "coordonnées": "Guvenevler mah. 20 cadessi, nmr 4 yeneshir, Mersin, tél : 0.324.329.39.00 / fax : 0.324.329.34.51"
+      }
+    ],
+    "telephones": [
+      [
+        "Ambassadeur de France",
+        "0.312.455.45.45",
+        "Ankara"
+      ],
+      [
+        "Consul Honoraire à Iskenderun",
+        "0.326.613.81.90",
+        "Iskenderun"
+      ],
+      [
+        "Attaché de défense",
+        "0.533.725.66.92",
+        "Ankara"
+      ],
+      [
+        "Gouverneur de la région",
+        "0.324.237.42.43",
+        "Mersin"
+      ],
+      [
+        "Maire de Mersin",
+        "0.324.231.88.80",
+        "Mersin"
+      ],
+      [
+        "Amiral commandant la zone méditerranéenne",
+        "0.324.237.89.65",
+        "Mersin"
+      ],
+      [
+        "Commandant le port militaire de Mersin",
+        "0.324.238.33.61",
+        "Mersin"
+      ],
+      [
+        "Pompiers",
+        "110 et 0.324.238.16.49",
+        "Mersin"
+      ],
+      [
+        "Ambulance d'état",
+        "112",
+        "Mersin"
+      ]
+    ],
+    "cp_autorites": "La capitainerie du port veille VHF chenal 12, indicatif \"MERSIN PILOT\".",
+    "cp_circulation": "La circulation du personnel dans le port est interdite. Location d’une navette obligatoire.",
+    "cp_locales": "Respecter les symboles nationaux et l'effigie d'Ataturk. Éviter d'évoquer les questions kurde, arménienne et grecque.",
+    "cp_incendie": "Les pompiers peuvent être contactés au 110 et 0.324.238.16.49.",
+    "cp_douane": "Le service d'immigration fait remplir une fiche à l'arrivée et au départ. La police et la gendarmerie sont intransigeantes sur l'application des règlements.",
+    "cp_autorisations": "L'autorisation de plonger est généralement accordée facilement par l'officier de liaison.",
+    "cultes_lieux": "Cathédrale catholique latine St Antoine, 85 Uray Caddesi, Mersin. Tél. : (0.324).231.32.27.",
+    "cultes_cimetiere": "Des tombes de soldats français se trouvent à 30 km au nord de Mersin et à Iskenderun."
+  },
+  "passages": [
+    [
+      "ACONIT",
+      "Aout 2013"
+    ],
+    [
+      "LV LAVALLEE",
+      "Juillet 2013"
+    ],
+    [
+      "CDT BOUAN",
+      "Février 2013"
+    ],
+    [
+      "DUPUY-DE-LÔME",
+      "Novembre 2012"
+    ],
+    [
+      "CDT BIROT",
+      "Février 2009"
+    ],
+    [
+      "DEGRASSE",
+      "Janvier 2009"
+    ],
+    [
+      "LATOUCHE TREVILLE",
+      "Novembre 2008"
+    ],
+    [
+      "ACONIT",
+      "Septembre 2008"
+    ],
+    [
+      "SOMME :\t\t\t\tSeptembre –",
+      "Octobre 2008"
+    ],
+    [
+      "LA FAYETTE",
+      "Juillet 2008"
+    ],
+    [
+      "MONTCALM",
+      "Avril 2008"
+    ],
+    [
+      "MONTCALM",
+      "Août 2006"
+    ],
+    [
+      "JEAN BART",
+      "Août 2006"
+    ],
+    [
+      "JEAN DE VIENNE",
+      "Août 2006"
+    ],
+    [
+      "MISTRAL",
+      "Juillet 2006"
+    ]
+  ]
+}

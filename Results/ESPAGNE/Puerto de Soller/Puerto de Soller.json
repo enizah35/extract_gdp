@@ -1,0 +1,182 @@
+{
+  "port": {
+    "nom": "Puerto de Soller",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 39.7853,
+    "lon": 2.6864
+  },
+  "quais": [
+    {
+      "nom": "Digue Este",
+      "axe": "SSE",
+      "type": "plein",
+      "longueur": "150",
+      "hauteur": "",
+      "bollards": "Espacement entre les bollards de l'ordre de 20 à 25 m.",
+      "defenses": "Défenses constituées de pneus.",
+      "coupee": "Le quai arrive au niveau de la coupée."
+    }
+  ],
+  "passages": [
+    [
+      "GREBE",
+      "Août 2001"
+    ],
+    [
+      "BUFFLE.",
+      "Mai 1998"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "39.7853, 2.6864",
+    "port_apercu": "Puerto de Soller est un port naturel situé sur la côte nord-ouest de Majorque, dans l'archipel des Baléares. Il est le seul abri sûr de cette côte et offre une protection contre les vents du nord. Le port est divisé en deux parties par une base navale espagnole et est entouré de côtes élevées et découpées. La ville de Soller, située à 4 km, est reliée au port par un tramway.",
+    "att_carac": "L'entrée du port est peu visible depuis le nord-ouest et peut être dangereuse par gros temps. Une fois à l'intérieur, le port offre un mouillage sûr. Les côtes environnantes sont élevées et découpées, avec des falaises et des caps remarquables.",
+    "att_senin": "",
+    "veille_radio": [],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "",
+    "ep_pilotage_obs": "Il n'y a pas de station de pilotage. La base navale n'assure pas de veille radio.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Aucun moyen de remorquage dans le port.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Ravitaillement en gazole sur le môle commercial.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Bouches à eau du quai obsolètes. Une solution de fortune a été utilisée grâce à un tuyau d'arrosage.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V",
+    "rav_elec_obs": "Aucune alimentation électrique n'est possible. Seul du 220V est disponible sur le quai. Le consulat a loué un groupe électrogène pour la venue du BUFFLE en mai 1998.",
+    "med_ssp": "En cas d'accident, prévenir le gouverneur militaire - Tel: 46 36 54 qui contacte l'hôpital militaire pour envoyer une ambulance. Centre médical d'urgence: Secteur Naval à Porto Pi - Tel: 70.99.00",
+    "med_hopitaux": "{'nom': 'Hôpital militaire', 'coordonnées': 'Calle San Miguel, Tel: 71 71 07'}; {'nom': 'Hôpital SON DURETA', 'coordonnées': 'Rue Andréa DORIA,55, Tel: 17 50 00 ou 17.50.09'}; {'nom': 'Hôpital général', 'coordonnées': 'Place Misericordia, Tel: 17 35 01'}; {'nom': 'Casa de socorro', 'coordonnées': 'Place Santa Eulalia, Tel: 22 21 79'}; {'nom': 'Centro medico', 'coordonnées': '18 Paséo Maritimo, Tel: 23 00 23'}; {'nom': 'Clinica Rotger', 'coordonnées': 'C/Santiago Russinal,9, Tel: 40 41 12'}; {'nom': 'Policlinica Miramar', 'coordonnées': 'Camino Vecinal de la Vita, Tel: 45 02 12'}; {'nom': 'Clinica Juaneda', 'coordonnées': 'Tel: 73 16 47'}; {'nom': 'Clinica Rotger', 'coordonnées': 'Général Piera,7, Tel: 71 66 00'}; {'nom': 'Clinica Femenia', 'coordonnées': 'C/C Jose Cela,20, Tel: 45 23 23'}",
+    "telephones": [
+      [
+        "Consulat de France",
+        "73 03 01 ou 73 03 02",
+        "Secrétariat"
+      ],
+      [
+        "Ambassade de France en Espagne",
+        "(00 34) 91 423 89 00",
+        "Depuis la France"
+      ],
+      [
+        "Attaché de Défense",
+        "91 423 89 70",
+        ""
+      ],
+      [
+        "Location de voitures ALPHA JET S.A",
+        "63 28 00 ou 63 15 13",
+        ""
+      ],
+      [
+        "Maritima del Mediterraneo, S.A.",
+        "34 71 455026 ou 34 71 780212",
+        "Fournitures"
+      ],
+      [
+        "Gouverneur militaire",
+        "46 36 54",
+        "Urgences"
+      ],
+      [
+        "Centre médical d'urgence",
+        "70.99.00",
+        ""
+      ],
+      [
+        "Hôpital militaire",
+        "71 71 07",
+        ""
+      ],
+      [
+        "Hôpital SON DURETA",
+        "17 50 00 ou 17.50.09",
+        ""
+      ],
+      [
+        "Hôpital général",
+        "17 35 01",
+        ""
+      ],
+      [
+        "Casa de socorro",
+        "22 21 79",
+        ""
+      ],
+      [
+        "Centro medico",
+        "23 00 23",
+        ""
+      ],
+      [
+        "Clinica Rotger",
+        "40 41 12",
+        ""
+      ],
+      [
+        "Policlinica Miramar",
+        "45 02 12",
+        ""
+      ],
+      [
+        "Clinica Juaneda",
+        "73 16 47",
+        ""
+      ],
+      [
+        "Clinica Rotger",
+        "71 66 00",
+        ""
+      ],
+      [
+        "Clinica Femenia",
+        "45 23 23",
+        ""
+      ],
+      [
+        "Médecin du consulat",
+        "71 66 23",
+        "Dr Maria Apolonia GIL PALMER"
+      ],
+      [
+        "Restaurant EL GUIA",
+        "63.02.27",
+        "Cuisine familiale"
+      ],
+      [
+        "Restaurant BALEAR",
+        "63.15.24",
+        ""
+      ]
+    ],
+    "cp_autorites": "Militaire: CF Miguel Boch Flexas, chef du détachement de la marine de Puerto de Soller (août 2001). L'officier commandant la base navale est aussi chargé de la gestion du port civil.",
+    "cp_circulation": "Aucune restriction imposée par les autorités. Accès à la base: accès facile au centre ville. Une distance d'environ 400m sépare le poste d'amarrage de la porte principale.",
+    "cp_locales": "Ordures: une benne à ordures sur le quai, à la disposition du bord. Enlèvement quotidien prévu.",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "Autorisation de plongée sans problème, sous réserve de prévenir la base navale au début de l’escale.",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.719,
+    "champs_absents": [
+      "att_senin",
+      "veille_radio",
+      "ep_salut",
+      "ep_pilotage_contact",
+      "ep_remor_nb",
+      "cp_incendie",
+      "cp_douane",
+      "cultes_lieux",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": []
+  }
+}

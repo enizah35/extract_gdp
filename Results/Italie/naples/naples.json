@@ -1,0 +1,291 @@
+{
+  "port": {
+    "nom": "naples",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": 40.8333,
+    "lon": 14.25
+  },
+  "quais": [
+    {
+      "nom": "Molo Angionio",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Espacés de 20 mètres",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Molo San Vincenzo",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 5",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Poste 8",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses de type Gibraltar sur le tableau arrière",
+      "coupee": ""
+    },
+    {
+      "nom": "Ras débordoir",
+      "axe": "",
+      "type": "creux",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Nombre suffisant de bollards",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LA FAYETTE",
+      "Mai 2015"
+    ],
+    [
+      "CDT BIROT",
+      "Novembre 2011"
+    ],
+    [
+      "ARAGO",
+      "Septembre 2008"
+    ],
+    [
+      "ORION",
+      "Mars 2008"
+    ],
+    [
+      "TONERRE",
+      "Décembre 2007"
+    ],
+    [
+      "GREBE",
+      "Novembre 2007"
+    ],
+    [
+      "CDT DUCUING",
+      "Mars 2005"
+    ],
+    [
+      "FOUDRE",
+      "Octobre 2004"
+    ],
+    [
+      "MONTCALM",
+      "Mai 2004"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-amarre-quai-grebez-naples.jpeg",
+    "photos/bateau-amarre-quai-port-naples.jpeg",
+    "photos/bateau-militaire-quai-port-naples-2.jpeg",
+    "photos/bateau-militaire-quai-port-naples.jpeg",
+    "photos/bateaux-militaire-et-port-castle-nuovo.jpeg",
+    "photos/bollard-quai-port-naples-eau.jpeg",
+    "photos/embarcadere-ferry-port-naples-batiment.jpeg",
+    "photos/mouillage-corrode-quai-naples.jpeg",
+    "photos/panorama-mont-vesuve-naples.jpeg",
+    "photos/quai-ouest-port-naples-bateaux.jpeg",
+    "photos/remorqueur-port-naples-anacapri.jpeg",
+    "photos/vue-aerienne-port-naples-amers-jetees.jpeg",
+    "photos/zone-debarquement-port-naples-equipement.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "40.8333, 14.2500",
+    "port_apercu": "Naples est située en Italie, sur la côte ouest, entre les collines volcaniques et la mer. C'est la capitale de la Campanie et le deuxième port de commerce italien après Gênes. La ville est densément peuplée et connue pour son patrimoine historique et culturel, ainsi que pour son activité industrielle diversifiée.",
+    "att_carac": "Le port de Naples est encombré avec une circulation intense de ferries, hydroptères et navires de pêche. Les amers notables incluent le phare de Capo Miseno, le couvent de Camaldoli et le phare de Punta Carena. La luminosité et la brume peuvent rendre certains amers difficiles à exploiter.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "chenal 16",
+        "",
+        "Direction du port"
+      ],
+      [
+        "chenal 11",
+        "",
+        "Direction du port"
+      ],
+      [
+        "chenal 12",
+        "",
+        "Pilotage"
+      ],
+      [
+        "chenal 08",
+        "",
+        "Fréquence de travail"
+      ],
+      [
+        "chenal 10",
+        "",
+        "Fréquence de travail"
+      ],
+      [
+        "chenal 74",
+        "",
+        "Société portuaire (barges - pontons)"
+      ]
+    ],
+    "ep_salut": "Salut à la terre effectué à proximité du Castel dell'Uovo. Réponse de la terre par la batterie du môle San Vicenzo.",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF 16 puis VHF 12",
+    "ep_pilotage_obs": "Les pilotes parlent parfois français, mais leur valeur est variable. Les liaisons pilote-remorqueurs sont généralement bonnes, mais peuvent être retardées.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Les remorqueurs peuvent être indispensables en cas d'embossage cul à quai ou par fort vent traversier. Ils sont souvent trop puissants pour les petits bâtiments.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76, GO, MDO",
+    "rav_comb_obs": "Le ravitaillement en combustible peut se faire par barge avec des pompes de 120 m3/h. Les raccords OTAN sont utilisés.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Tous les postes à quai sont équipés de bouches d'eau avec une pression de l'ordre de 3 bars. Le débit est de 60 m3/h.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "440V/60Hz",
+    "rav_elec_obs": "Le courant électrique est fourni par un diesel de quai de 800 kW. Les câbles de raccordement sont fournis avec le groupe.",
+    "med_ssp": "Vigili del Fuoco - Catala - Tél. 445 555 ou 115",
+    "med_hopitaux": "Hôpital international – Tél. 081 761 20 60 – 081 761 26 36; Hôpital « Dei Pellegrini » - Tél. 081 254 33 49; Hôpital « Cotugno » (pour les maladies infectieuses) – Tél. 081 590 81 11; Hôpital « Loreto Mare » (plus proche du port) – Tél. 081 254 27 43; Hôpital militaire américain (près du NEX - Agnano)",
+    "telephones": [
+      [
+        "Ufficiale di collegamento",
+        "4574",
+        ""
+      ],
+      [
+        "Centralino civile",
+        "2510/111",
+        ""
+      ],
+      [
+        "Commandante",
+        "4302",
+        ""
+      ],
+      [
+        "Capo Ufficio TLC",
+        "4406",
+        ""
+      ],
+      [
+        "Ingresso Base Navale",
+        "4524",
+        ""
+      ],
+      [
+        "Ufficio Porto",
+        "4530",
+        ""
+      ],
+      [
+        "Autoreparto MM",
+        "4252",
+        ""
+      ],
+      [
+        "Direttore Centro Sportivo",
+        "4596",
+        ""
+      ],
+      [
+        "Marinferm Napoli (pronto soccorso)",
+        "4277",
+        ""
+      ],
+      [
+        "Servizio Sanitario C/C apparecchiature",
+        "4291",
+        ""
+      ],
+      [
+        "Capitaneria di Porto centralino",
+        "4528 – 4520 - 4381",
+        ""
+      ],
+      [
+        "Capo serv. Technico Capitaneria",
+        "4577",
+        ""
+      ],
+      [
+        "Presidio M.M.",
+        "081 244 53 50 – Mil. 4281",
+        ""
+      ],
+      [
+        "Piloti di Porto",
+        "081 563 40 45",
+        ""
+      ],
+      [
+        "Polizia",
+        "113",
+        ""
+      ],
+      [
+        "Servizio Ambulanza",
+        "081 752 08 50",
+        ""
+      ],
+      [
+        "Vigili del Fuoco",
+        "115 446 555",
+        ""
+      ],
+      [
+        "Carabinieri",
+        "112",
+        ""
+      ]
+    ],
+    "cp_autorites": "Directeur du port : Tél. 081.251 04 66 (poste 302), Capitainerie du port - Tél. 4528 (ligne militaire), tel: 206 261 (ligne civile), Pilotes du port (ligne civile) tel: (55) 27175",
+    "cp_circulation": "La circulation dans le port est dense et très bruyante. Les Carabinieri ou la police gardent en permanence la porte depuis le 11 septembre 2001.",
+    "cp_locales": "Les détritus sont enlevés soit par une barge qui accoste, soit par camionnette chaque jour. Les sacs plastique sont fournis par la société.",
+    "cp_incendie": "Brigade des Pompiers - Vigili del Fuoco - Catala - Tél. 445 555 ou 115",
+    "cp_douane": "Un bureau dans la gare maritime, Direction générale des douanes - via Maritima, en face de la deuxième entrée du port.",
+    "cp_autorisations": "L’autorisation de mise à l’eau des plongeurs peut être demandée aux autorités militaires maritimes italiennes par l’intermédiaire de l’officier de liaison.",
+    "cultes_lieux": "Duomo - Via Duomo - tél: 081 449 097; Santa Chiara - Via Benedetto Croce - tél: 081 552 62 09; Gesù Nuovo - Piazza del Gesù - tél: 081 551 86 13; San Domenico Maggiore - Piazza San Domenico - tél: 081 459 188; San Giovanni a Carbonara - Via carbonara - tél: 081 295 873; San Lorenzo Maggiore - Piazza San Gaetano - tél: 081 290 580; San Paolo Maggiore - Piazza San Gaetano - tél: 081 454 048; Sant’Anna dei Lombardi - Piazza Monteoliveto - tél: 081 551 33 33; Santa Maria del Carmine - Piazza del Carmine - tél: 081 200 605; San Francesco di Paola - Piazza Plebiscito - tél: 081 764 51 33",
+    "cultes_cimetiere": "MIANO (9 km de Naples) : 1630 tombes françaises; VENAFRO (100 km de Naples) : 4000 tombes des troupes françaises ayant participé à la campagne d’Italie 1943/1944; MONTE MARIO (Rome) : cimetière militaire français"
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "ep_remor_nb",
+      "quais[2].type",
+      "quais[3].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "quais[0].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      },
+      {
+        "champ": "quais[1].type",
+        "severite": "deduit",
+        "raison": "type deduit (non explicite dans le guide)"
+      }
+    ]
+  }
+}

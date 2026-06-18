@@ -1,0 +1,811 @@
+### SOURCE: Naples.doc
+
+Guide particulier du port de Naples
+(Italie)
+Edition : 2002    
+                                              
+Dernière correction :                                      
+Juin 2015
+
+Derniers bâtiments ayant fait escale dans ce port :
+MONTCALM :				Mai 2004
+FOUDRE :				Octobre 2004
+CDT DUCUING :			Mars 2005
+GREBE :				Novembre 2007
+TONERRE :				Décembre 2007
+ORION :				Mars 2008
+ARAGO :				Septembre 2008
+CDT BIROT :				Novembre 2011
+LA FAYETTE				Mai 2015
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+C'est un groupe de Colons grecs qui fonde Naples vers 600 avant J.C. Gardant des traditions helléniques sous la domination romaine, la ville est un centre résidentiel et culturel apprécié. Après la chute de l'Empire Romain, elle devient la capitale d'un royaume sur lesquelles règnent diverses familles princières dont celle des Bourbons de 1504 à 1860, date de son rattachement au royaume d'Italie. L'histoire de Naples est toute entière contenue dans ses monuments (églises, palais, places, rues...) qui lui donnent un grand intérêt touristique, de l'Antiquité (Pompéi, Herculanum) à nos jours.
+Aujourd'hui, Naples est la capitale de la Campanie ; cette région du Sud de l'Italie englobe six provinces et a une population de plus de 5 millions d’habitants. Naples est également le 2ème port de commerce italien après Gênes et le grand centre industriel du Mezzogiorno. L'agriculture est de type méditerranéen (blé, vigne, olivier) et l'industrie diversifiée: sidérurgie, pétrochimie, électronucléaire mettant à profit l'intense activité du port.
+La ville est étranglée entre les collines volcaniques et la mer. Son urbanisation sauvage a drainé des catégories sociales défavorisées et la principale conséquence de ces mouvements est que Naples détient aujourd’hui l'une des plus fortes densités de population d'Italie. Par ailleurs, le contraste est grand entre le quartiers modernes et les ruelles étroites de la vieille ville. La circulation automobile est bruyante et intense, même dans les vieux quartiers, et tout cela engendre, pour qui y séjourne d’une manière temporaire, une atmosphère parfois familière, parfois inquiétante, mais toujours très animée.
+L'artisanat est bien développé (camées, travail de coraux) et la réputation gastronomique de Naples – elle serait la ville où a été inventée la vraie pizza italienne - n'est plus à faire. De même, la tradition artistique, lyrique (rappelons-nous tous les grands chanteurs napolitains) ou poétique s'est perpétuée jusqu'à nos jours.
+Ville au climat agréable, ville latine aimant la fête et la vie nocturne, ville à la fois vive et nonchalante, Naples est particulièrement attrayante.
+Naples est la capitale administrative de la province (département) qui porte son nom et de la région de Campanie.
+Naples est, sur le plan militaire national italien, le siège du commandement de la région militaire méridionale (armée de terre).
+Depuis 2000, la « Marina Militare Italiana » ne dispose plus à Naples que d’un commandement local de la marine (district – MARIDIST NAPOLI), dépendant de la région maritime de Tarente (MARIDIPART TARANTO).
+Enfin, l’Ecole de l’Air italienne (Academia aeronautica) est installée à Pozzuoli, à 10 km à l’ouest de Naples et l’école nationale des sous-officiers de l’armée de l’air est située à Caserta (à 35 km au nord-est de Naples).
+Naples reste cependant une base militaire importante car sont implantés, dans la partie ouest de la ville (quartiers de Bagnoli et d’Agnano) :
+- L’état-major du Commandant en chef OTAN du théâtre Sud-Europe (CINCSOUTH). Commandant régional, CINCSOUTH est également le commandant en chef des forces navales américaines en Europe (CINCUSNAVEUR) ;
+- Les états-majors des commandants de composantes qui lui sont subordonnés : COMAIRSOUTH (composante air), COMNAVSOUTH (composante mer), et COMSTRIKFORSOUTH (forces aéronavales de projection). Ce dernier est également le commandant en chef de la 6ème Flotte américaine, présente en Méditerranée (CINCUS6thFLEET), dont la port de soutien est Gaeta (100km au NW de Naples) ;
+- La base de soutien de ces états-majors, sous tutelle de l’US Navy.
+Nota - A l’horizon 2007/2008, l’état-major du CINCSOUTH (EM AFSOUTH) déménagera vers le site de Lago Patria (à 35 km au nord-ouest de Naples) et le soutien sera assuré à partir des installations de l’US Navy situées à Gricignano (40 km au nord de Naples), actuellement en phase finale de construction.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques - D.3.
+- Livre des feux - Volume DD.
+- Cartes : N° 7500, port de Naples, n° 6711, golfe de Naples.
+
+2.2. Caractéristiques particulières
+Présence de pêcheurs, nombreux ferries et hydroptères de liaison avec les îles du golfe de Naples (Capri, Ischia et Procida).
+Les amers les plus remarquables sont, du Nord au Sud :
+- Le phare de CAPO MISENO ;
+- Le couvent de CAMALDOLI ;
+- Le phare de PUNTA CARENA sur l'île de Capri.
+On peut en outre, utiliser :
+- Le gratte-ciel de Naples, facilement identifiable par sa couleur gris-bleu isolé, nettement à l’Ouest d’un groupe de plusieurs grattes-ciel.
+- L'observatoire du Vésuve, construction blanche à mi-pente du volcan, très facilement repérable par temps clair.
+- Le fort CASTEL S. ELMO qui se situe à l'ouest du port et qui est facilement identifiable.
+Juin 2001 - Charles de Gaulle- Perte de la réception GPS en rade de Naples (corrélé par le remorqueur Bison et les systèmes embarqués sur les aéronefs du bord). La luminosité et la brume n’ont pas permis d’exploiter les amers sur la partie Est de la rade (observatoire, couvent...). Les portées des différents feux du port ont semblé bien inférieures à celles annoncées par la carte 7500 et ces feux sont noyés par la lumière ambiante de la ville ou des différentes installations portuaires (projecteur de grues, de cheminée, de hangar... )
+
+2.3. Mouillages extérieurs
+Les navires de toutes tailles peuvent mouiller en rade de Santa Lucia. Les fonds de vase sont de bonne tenue mais encombrés de carcasses métalliques diverses qui  peuvent engager les lignes de mouillage.
+En outre, de nombreux navires marchands sont généralement mouillés à l'extérieur, attendant le jour pour entrer dans le port de Naples. Il faut donc prêter une attention particulière aux mouvements d'entrée-sortie lorsqu'on se présente vers 08h00.
+Juin 2001 - Charles de Gaulle - A mouillé à proximité du poste X4 (40°48,3N - 014°14,7E) par des fonds de 82 m. Fonds de vase de bonne tenue. Axe de présentation à privilégier sur le gratte-ciel de l’hôtel "Jolly Napoli".
+
+2.4. Heure en service
+Le changement d'heure en Italie à lieu en même temps qu'en France (fuseaux A et B).
+L’heure d’été (UT + 2) est en usage entre le dernier dimanche de mars et dans la nuit du samedi au dimanche avant le dernier dimanche d’octobre.
+
+2.5. Veille radio
+DIRECTION DU PORT
+- chenal 16 - chenal 11, indicatif “ Napoli harbour master ”
+- pilotage chenal 12,
+- fréquences de travail, chenaux 08 et 10.
+- fréquence société portuaire (barges - pontons) : chenal 74.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Salut à la terre : saluer avant de se présenter dans les passes lorsque l'on est à proximité du "Castel dell'Uovo", sachant qu’aucun salut n'est effectué à l'intérieur du port (emplacement de la batterie de salut : môle San Vicenzo).
+L'opportunité de saluer dépend du caractère de la visite et des accords préalables pris par l'attaché naval lors de la préparation de l’escale.
+Réponse de la terre : les saluts sont rendus par la batterie du môle San Vicenzo.
+D’une manière générale, il faut s'attendre à la présence dans le port de Naples de bâtiments étrangers, le plus souvent américains et/ou de l’OTAN. Les escales de bâtiments-amiraux sont fréquentes.
+Novembre 2007-PSP Grèbe : Une vedette des gardes côtes (Guardia Costiera) de type CP 801 (voir flotte de combat) est venue à notre rencontre à 2nq des passes et nous a escorté jusque dans l’entrée du port.
+
+3.2. Pilotage
+Le pilotage à l'intérieur du port est obligatoire pour les navire de commerce et chaudement recommandé aux bâtiments de guerre en escale compte tenu du trafic et de l'espace relativement limité pour la manœuvre.
+L'embarcation du pilote attend à l'entrée des passes. Le règlement des frais est effectué par le consulat général de France de Naples. Certains pilotes parlent français, mais leur valeur est variable. Les liaisons pilote-remorqueurs sont en général bonnes mais on constate parfois un certain retard dans l'exécution des ordres du pilote par les remorqueurs.
+En cas de vent fort et de mer de sud-ouest, la réflexion de la houle sur le môle San Vincenzo (sud) rend la mer peu maniable : aucun bord n'est abrité et l'embarquement du pilote est délicat. Il est nécessaire de prévoir plusieurs échelles de pilote réparties le long du bord, pour offrir le choix du point d'embarquement.
+Novembre 2007-PSP Grèbe: Contact pris sur VHF 16 avec « Napoli port control » pour confirmer l’HPA à la prise de pilote. On nous a ensuite informé de contacter « Napoli pilot » sur VHF 12 pour la demande de moyens et l’horaire.
+Le pilote fut ponctuel et a embarqué à 1 nq des passes pour notre arrivée et débarqua avant les passes pour notre sortie.
+LA FAYETTE, Mai 2015  : Bon contact avec Napoli Port Control sur VHF 16 puis Napoli Pilot sur VHF 12. Embarquement initialement demandé via échelle de pilote, 1m au-dessus de l’eau. Cependant, le pilote s’est montré très frileux pour monter à bord. Malgré une mer belle, il a refusé d’embarquer via l’échelle de pilote et a demandé l’ouverture de la porte de bordé. 
+
+3.3. Remorquage
+La présence de remorqueur(s) peut s'avérer indispensable en cas d'embossage cul à quai, ou même s'éviter par fort vent traversier. La demande de concours doit être adressée en temps utile à la capitainerie (COMPAMARE NAPOLI). Par mer agitée, les remorqueurs, du type classique à une ligne d'arbre hésitent, à sortir du port.
+Par ailleurs, ils ne fournissent généralement pas de remorque (la fourniture des remorques est facturée). Leur présentation est souvent laborieuse et ils manœuvrent brutalement. Pour un grand bâtiment il est nécessaire de prévoir des remorques longues en fibre synthétique.
+Enfin, il arrive que le paiement soit réclamé bien que les remorqueurs n'aient pas été utilisés.
+Novembre 2007-PSP Grèbe : Le remorqueur, s’il avait du être utilisé lors de la manœuvre d’accostage se serait avéré trop puissant et volumineux pour un PSP. Celui-ci nous a accompagné des l’entrée dans le port jusqu’au quai molo Angionio.
+LA FAYETTE, Mai 2015  : Un pousseur en voltigeur était à notre disposition comme demandé. Non utilisé
+
+3.4. Conditions d'accostage
+Il peut recevoir les plus grands navires. Les gros pétroliers et les grands porte-avions mouillent en rade de Santa Lucia. Il est possible aux pétroliers, moyennant déclaration certifiant que les soutes de combustible sont vides et dégazées, de s’amarrer en pointe près de l’extrémité du môle San Vicenzo, un ponton assurant la liaison avec le quai.
+L'accès au port est aisé, mais il est toujours très encombré car les ferries manœuvrent à l'intérieur du port et dans les passes à des vitesses comprises entre 10 et 15 nœuds.
+La plupart des bâtiments sont embossés cul à quai. Les remorqueurs sont indispensables, la manœuvre est délicate par fort vent traversier (SW). Se méfier du pilote qui, s'il présente bien le bâtiment, a toujours tendance à faire mouiller trop tôt.
+Avril 1999 - Commandant Bouan - Présence d’un coffre non porté sur la carte 7500, à 100 yards de la partie sud du môle Cesario Console.
+Octobre 1999 - Jean Bart - A pris deux fléchards dont l’un avait initialement refusé de prendre la remorque du bord (œil soi-disant trop petit). Le bâtiment s’est évité à l’ouest de la digue Antemurale Thaon de Revel, a mouillé son ancre axiale, puis a reculé aux moteurs et avec l’aide des remorqueurs pour être cul à quai au môle Angioino. Les lamaneurs ont ensuite refusé de prendre l’aussière car elle n’était pas flottante. Le bâtiment a tiré au lance-amarre, l’équipe de quai a refusé d’embraquer à la main et a utilisé un croc de remorque de caravane d’un véhicule pour tirer sur le bout. A l’issue de la manœuvre d’accostage, le Jean Bart avait 6 maillons sur le pont. Le bâtiment a pris une ancre de port. La capitainerie avait mis une défense type Yokohama sur le quai.
+Juin 2001 - Bison - Etait accosté dans le Bacino Angioino au môle San Vincenzo. Le quai ne comporte aucune protection. De plus, un décrochement empêche le bâtiment de se tenir collé au quai entièrement. Ce quai peut être soumis à un ressac assez inconfortable dû en grande partie aux nombreux trafics.
+Octobre 2001 - Bélier - Etait accosté au môle San Vicenzo dans la base navale (à 400 m de la porte). Le quai n’est pas défendu mais reste sain. Les mouvements du bâtiment peuvent être important en raison du ressac crée par les nombreux ferries manœuvrant à vitesse élevée.
+Novembre 2007 – PSP Grèbe: le bâtiment a accosté tribord à quai Molo Angionio au niveau du poste 5. La rotation de nombreux ferries accostant au fond du Bacino Angionio peuvent gêner la présentation d’accostage.
+
+3.5. Amarrage
+Les bâtiments de guerre étrangers en escale sont amarrés généralement :
+Au môle Angioino (gare maritime), l'arrière à quai, l'avant sur deux ancres (postes Q70 à Q73), exceptionnellement à quai le long de ce môle ou au môle Pisacane.
+PORTE-AVIONS
+Sur coffre au nord de la partie Est du môle San Vicenzo (postes A1, A2, A3).
+A quai, postes 9 et 10 du môle Angioino (nord du môle).
+TCD
+Evitage à  l'intérieur du port. L'arrière à quai au poste 8 (môle Angioino).
+BATIMENTS DE PETIT TONNAGE
+L'arrière à quai au môle San Vicenzo (postes Q1 à Q49 dans la base militaire, 250 à 269 dans le port de commerce). Ce quai est très exposé aux vents du sud/sud-est. Par contre, il permet l'alimentation des bâtiments en eau et dispose de lignes téléphoniques.
+PETROLIER-RAVITAILLEURS 
+Janvier 1998 - BCR Var - Le Var était amarré au môle San Vicenzo dans le 282/feu rouge musoir de la jetée/380 m - cul à quai, avec un ponton débordoir de 10x20 m, le tableau arrière à la verticale de la ligne de sonde des 21,5 à 23,5 m. Le pilote a eu tendance à faire mouiller trop tôt (huit maillons à tribord et sept à bâbord). De plus un amarrage fourni par le port a été déployé sur longueur d’environ 100m à bâbord.
+Novembre2007 –PSP Grèbe : Les nombreux mouvements de ferries à proximité immédiate du poste 5 ont crée un ressac pouvant s’avérer ponctuellement inconfortable pour un bâtiment de la taille du Grèbe.
+LA FAYETTE, Mai 2015  : Les lamaneurs méritent un point d’attention particulier : présents mais d’une lenteur extrême, ils ont refusé d’obéir aux ordres des chefs de plage. Ils n’ont accepté que les directives du pilote, tous les ordres devant alors être relayés par la passerelle.
+Ils ont quitté leur poste alors que les doubles n’étaient pas encore passés. Nous avons dû envoyer du personnel sur le quai pour les remplacer. 
+
+3.6. Equipement des postes d'amarrage
+Des bollards sont présents sur le môle Angioino. Leur faible écartement n'assure pas un amarrage entièrement satisfaisant pour un bâtiment de gros tonnage par fort vent traversier. En outre, pour un bâtiment à fort dévers comme la Jeanne d’Arc, la mise en place de défenses type Gibraltar au môle Angioino est souhaitable.
+Le môle San Vincenzo, non éclairé, est souvent en travaux. Ces conditions rendent difficiles l'accès tant à pied qu'en voiture de la porte de l'arsenal située à 2 km.
+Pour un accostage cul à quai au poste n° 8 du môle Angioino, la mise en place de défenses de type Gibraltar sur le tableau arrière est recommandée. Ce poste reste très exposé aux passages fréquents des ferries qui traversent le port à vitesse élevée, soulevant ainsi une vague d’étrave importante. De plus, de mauvaises conditions météorologiques sont à l’origine de mouvements d’eau importants à l’intérieur du port. De par son orientation, et pour ces deux raisons, ce poste est très inconfortable pour des bâtiments de petit tonnage accostés de manière classique. Les autres quais appartenant à des compagnies privées, ce poste reste néanmoins le seul qui permet aux petits bâtiments de ne pas être déplacés au gré de la volonté de ces mêmes compagnies
+Novembre 2007 –PSP Grèbe : Les bollards sont espacés de 20 mètres au Molo Angionio.
+
+3.7. Escales de SNA
+Les escales de SNA sont autorisées dans la mesure où un bâtiment français, apte à remorquer le SNA au-dehors des eaux territoriales en cas d’incident ou d’accident nucléaire, est simultanément présent à Naples. Ce rôle peut être tenu par un BSR ou un remorqueur.
+Une liaison radio VHF doit être maintenue pendant toute le durée de l’escale avec la capitainerie du port (COMPAMARE NAPOLI). Un contact est effectué deux fois par jour.
+Ces dispositions particulières aux SNA font l’objet d’une fiche remise au début de l’escale par l’officier de liaison. Les sous marins à propulsion nucléaire n’ont le droit d’accoster qu’entre 11h00 et 14h00, créneau pendant lequel le trafic dans le port est théoriquement réduit au strict nécessaire.
+Manœuvre de l’antenne linéaire remorquée (ALR)
+Les hydroptères qui naviguent entre les ports de la baie présentent un réel danger pour l’ALR : en effet, ces bâtiments ont une faible signature radar, une vitesse de transit élevée (» 30 nds) et ils ont de surcroît l’habitude de viser l’arrière des bâtiments en CPA faible. Toutefois, ils veillent correctement la VHF 16 et acceptent facilement de faire un large tour sur l’arrière.
+Les moyens fournis par la marine italienne pour la surveillance du plan d’eau sont limités à une vedette de police, le BSR (et/ou remorqueur) français présent fournissant, à chaque fois, les plongeurs et un zodiac. Compte-tenu du trafic et des pêcheurs, le fond de la baie, à l’est de l’axe Capri/Naples, semble le plus adapté pour ce type de manœuvre. Un vent de SW modéré lève cependant une houle suffisante dans la baie pour interdire accès aux plages et les mouvements d’antenne.
+Mai 2001 - SNA Saphir - A effectué ses manœuvres d’ALR dans la zone de mouillage située au sud du Molo San Vicenzo – Axe au 238 – Fonds 50 m.
+Entrée de la zone 200/Feu vert Molo San Vicenzo/0,4nq.
+Sortie de la zone 228/Feu vert Molo San Vicenzo/1,4nq.
+Cette zone est à l’écart de l’axe d’entrée du port mais il faut bien veiller les hydroptères Mergellina/Naples qui peuvent passer assez près de la zone. Un zodiac et des plongeurs du Tourville ont été utilisés pour la remontée de l’antenne. Pour la mise à l’eau, un LCPS, un zodiac et des plongeurs du Tourville ont apporté leur concours. La vedette de police italienne n’a pas été d’une grande efficacité. Les conditions d’environnement clémentes (mer 1) ont favorisé la manœuvre.
+Pilotage et remorquage
+Le pilote embarque et débarque dans les passes. Les remorqueurs (1500 et 2500 CV) sont pris en flèche dès l’embarquement du pilote. Quoique très manœuvrant, ils s’avèrent trop puissants pour un SNA, dont ils intègrent mal la fragilité de la structure et des apparaux de manœuvre, ainsi que la présence d’appendices débordants (hélice).
+A effectué ses mouvements dans les passes entre 11 et 13 heures. Le trafic reste dense mais la présence du pilote est utile pour placer les bâtiments en attente.
+Le pilote a voulu passer la remorque dès l’entrée des passes. Un seul remorqueur (celui de l’arrière)a fourni sa remorque et le sous-marin a fourni la remorque à l’avant. Les 2 remorqueurs ont été utilisés en flèche pour retourner le SNA par la droite. Le remorqueur arrière pris en flèche fait faire un 90° au sous-marin puis le repositionne parallèlement au ras débordoir à une cinquantaine de mètres avec l’aide du fléchard avant qui tient le nez du sous-marin. Deux traversiers sont passés (prévoir une aussière de 120 m) à l’aide d’une vedette de lamaneurs. Le sous-marin se rapproche alors à l’aide de ses guindeaux (cette manœuvre est réalisable uniquement par bonnes conditions météo).
+Amarrage
+Le poste habituel des SNA est un ras débordoir amarré sur la partie est du môle San Vincenzo, où l’on s’accoste tribord à quai. Ce poste est bien défendu et adapté aux SNA. Il est équipé d’un nombre suffisant de bollards pour passer traversiers et gardes, les pointes l’étant directement sur le quai.
+Le poste est gréé d’aussières de diamètre trop important pour les apparaux de manœuvre qui n’ont donc été passés qu’après l’accostage. Le coffre mouillé en face du poste n’a pas été utilisé. En revanche, deux ancres de jet ont été mouillées à 100 m par le travers pour stabiliser le sous marin au passage des ferries.
+Mai 2001 – SNA Saphir - A fourni toutes les aussières pour s’amarrer sur le ras débordoir installé au môle San Vicenzo. Une ancre de jet a été mouillée parle travers par une barge après l’accostage. Sur le ras débordoir, il manquait une bitte pour la garde avant et il a été nécessaire de surélever la coupée afin de faire passer l’aussière plus en arrière.
+Soutien logistique
+Courant alternatif : le courant 440V/60Hz est fourni par un diesel de quai de 800 kW dont l’isolement peut se révéler médiocre (100 kW au mieux, 30 kW après la pluie). Les câbles de raccordement ont été fournis avec le groupe. Ce dernier peut alimenter deux terres alternatives sous une intensité maximale de 500A par bord.
+Mai 2001 – SNA Saphir - Lors de l’escale du Saphir, aucune manche pour l’eau douce n’a été fournie. La distance des prises d’eau étant d’environ 130 m, il a fallu récupérer des manches supplémentaires sur le Tourville. L’eau déminéralisée était de qualité très passable. 
+Le quai n’est pas équipé de courant continu. A noter l’extrême amabilité de M. Raffaele Iliceto de l’entreprise SARGENAVI, qui parle un bon français et dont la grande disponibilité est un atout précieux pour les bâtiments en escale.
+Surveillance radiologique du site
+Elle est assurée par: 
+- Des mesures atmosphériques effectuées une fois par jour sur le quai. 
+- Des prélèvements d’eau de mer et de la biote effectués trois fois par jour (07h00Z, 15h00Z et 21h00Z) par une embarcation des garde-côtes ou de la marine italienne.
+
+3.8. Escales de TCD/BPC
+Pas d’informationCONSIGNES DU PORT
+
+4.1. Autorités du port
+- Directeur du port : Tél. : 081.251 04 66 (poste : 302 
+- Capitainerie du port - Tél. 4528 (ligne militaire), tel: 206 261 (ligne civile);
+- Pilotes du port (ligne civile) tel: (55) 27175.
+
+4.2. Circulation du personnel
+Depuis le 11 septembre 2001, les Carabinieri (Gendarmerie) ou la police (Polizia) gardent en permanence la porte.
+LA FAYETTE, Mai 2015  : Attention à la circulation dans le port. Demander aux autorités locales l’ouverture des portes les plus proches du quai, afin d’éviter le recours à des navettes de permissionnaires. 
+
+4.3. Horaire des permissionnaires
+Pas d'horaire imposé.
+
+4.4. Tenue des permissionnaires
+Pour la tenue, libre choix est laissé au bâtiment en escale, mais le port de la tenue civile est recommandée. L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant en dehors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action. Ces poursuites se sont toujours traduites par des condamnations, les amendes et les frais d’avocats souvent élevés étant à la charge des intéressés.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille n'est a priori demandée. Un officier ou un officier-marinier parlant si possible italien se tiendra à bord pour une intervention rapide éventuelle avec les autorités italiennes. En outre, des patrouilles sont systématiquement effectuées par la police locale dans les lieux habituellement fréquentés par les permissionnaires.
+La règle générale à respecter est de ne pas tenter le voleur potentiel. La fauche est une institution locale, bien que la majorité des vols soit réalisée sans violence (pour l’instant). Il faut se méfier également des nombreux mendiants, en provenance des Balkans pour la plupart, qui officient aux carrefours de la ville. Enfin, il est recommandé de se déplacer en groupe et d'observer les consignes censées prémunir les permissionnaires des vols.
+
+4.6. Consignes locales
+L'enlèvement des détritus s'effectue :
+- soit par une barge qui accoste. Les heures et la fréquence des rotations sont fixées par entente directe avec son responsable ;
+- soit par camionnette qui vient chaque jour pour enlever les détritus enfermés dans les sacs plastique fournis par la société ;
+DIVERS
+SARGENAVI : 081 553 59 20.
+La société SARGENAVI est l’agent maritime auprès du consulat général de France pour tout ce qui concerne l’escale des bâtiments français à Naples. Cette société est le point de contact pour tout problème portuaire pouvant intervenir durant l’escale (amarrage, téléphone, poubelles, eau, etc...). En règle générale, le préposé vient faire signer un bon à l'officier de garde.
+Un chaland à eaux usées a été disposé le long du bord pendant deux jours ; la société fournisseuse est "SOC.COOP.di LAVORO R.L. - SERVIZI LAMPO – Piazza le Varco Carmine - Napoli – tél : 081 28 80 20.
+
+4.7. Incendie
+BRIGADE DES POMPIERS
+Vigili del Fuoco - Catala - Tél. 445 555 ou 115.
+Possibilités d'appel direct par chenal 16 vers station technique de la capitainerie du port - Tél. 4577 - qui fait intervenir la section d'alerte  du port.
+
+4.8. Douane – Police
+DOUANE
+Un bureau dans la gare maritime,
+Direction générale des douanes - via Maritima, en face de la deuxième entrée du port.
+NB : la douane peut réclamer les papiers des véhicules débarqués.
+Avril 1999 – A69 Cdt Bouan - La zone sous douane du môle Angioino peut se voir appliquer une tarification pour le stationnement des véhicules. Ce point est à prendre en compte lors de l’organisation de réceptions, la meilleure solution consistant à négocier avec les douanes le libre accès des véhicules, ou une forfaitisation.
+POLICE
+Tél. 113, Carabinieri: 112.
+NB : voir la liste des numéros de téléphones utiles en annexe.
+
+4.9. Autorisations diverses
+L’autorisation de mise à l’eau des plongeurs peut être demandée aux autorités militaires maritimes italiennes par l’intermédiaire de l’officier de liaison. Avant chaque plongée, il est demandé de prévenir la capitainerie du port.
+Le chargement des blocs de plongée peut être assuré par la marine italienne après avoir formulé la demande auprès de l’officier de liaison. Le numéro de téléphone du bureau concerné est le 251.03.06.
+L’hôpital Santo Bono (tél : 081 22 05 712 ou 081 22 05 889) possède un caisson de décompression.
+Novembre 2007 –PSP Grèbe : l’autorisation de plongée sous coque a été directement demandée aux autorités portuaires sur VHF 12.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France à Rome (permanence) : 06.68.60.11
+Trésorerie de Rome 06 682 101 78
+Mission militaire auprès de l’ambassade de France (Rome) : 
+* Adresse télégraphique : MILFRANCE ROME ;
+* Attaché de Défense (général de brigade) : 06.684.032.21 ;
+* Attaché Naval (capitaine de vaisseau) : 06.684.032.24 ;
+* Secrétariat : 06.684.032.29
+* Fax clair : 06.687.15.43 – fax chiffré : 06.687.15.43 (préavis au 06.684.032.29)
+   E-mail : mmf.rome@tuttopmi.it
+* Consulat général de France à Naples : 081 598 07 11 (répondeur HNO avec numéro de téléphone du permanent à contacter en cas d’urgence) - Fax : 081 598 07 30 – E-mail : cogefrna@tin.it - Horaires d’ouverture: 08h30 - 13h30 et 14h30 - 16h30.
+Adresse : Via Francisco Crispi, 86 - 80 121 Napoli (Italie).
+NB : Les cartons d’invitation à un coquetèle doivent être adressés au consulat général de France.
+b) Militaire
+Depuis 1966, date à laquelle la France a quitté l’organisation militaire intégrée de l’OTAN, une mission militaire française est stationnée auprès de l’état-major du CINCSOUTH (cf para. 1). La MMF CINCSOUTH, organisme interarmées sous tutelle de l’état-major des Armées (EMA), est commandée par un officier général (contre-amiral ou général de brigade), qui est le représentant à Naples du CEMA. Cet officier général a autorité sur l’ensemble des personnels militaires français affectés auprès des organismes de l’OTAN à Naples.
+Au sein même de la mission militaire, il a sous ses ordres directs :
+Un colonel (ou capitaine de vaisseau), 1er adjoint et chef d’état-major ;-
+Trois officiers supérieurs (dont un capitaine de frégate) qui assurent une fonction de liaison auprès des commandements subordonnés au CINCSOUTH en plus de leurs tâches interarmées auprès de l’état-major AFSOUTH ;
+Quatre sous-officiers (ou officiers mariniers) qui assurent le bon fonctionnement courant de la mission.La MMF ne dispose ni des moyens en personnels, ni des moyens matériels pour assurer un quelconque soutien logistique aux unités en escale (hôtellerie, transport, restauration, vivres, demandes de concours, etc …) dont les demandes sont à adresser :
+aux autorités diplomatiques françaises (attaché de Défense, consulat général de France à Naples) : cas général ;
+aux autorités maritimes italiennes (MARIDIPART TARANTO, MARIDIST NAPOLI, COMPAMARE NAPOLI) : y compris quand l’Italie est désignée comme nation hôte (host nation) d’un exercice OTAN dans lequel sont intégrées des unités navales françaises.Cependant, sur demande du poste de l’attaché de Défense et si accord du chef de la MMF, les marins affectés à la mission militaire peuvent être amenés à conseiller le consulat général dans la préparation d’une escale de bâtiment de guerre français.En revanche, la MMF est l’interlocuteur incontournable des bâtiments de guerre français en escale pour tout ce qui concerne les visites auprès des autorités de l’OTAN présentes à Naples ou les visites du bord par des membres des états-majors de l’OTAN. En outre, les éventuelles demandes d’accès aux PX (OTAN et US Navy), comprenant une liste à jour de l’équipage, doivent être adressées directement à la MMF CINCSOUTH avec un préavis minimum de 15 jours ouvrables. Il faut savoir que cet accès est souvent refusé, en particulier si le bâtiment n’est pas directement engagé dans une activité OTAN (opération et/ou exercice).
+Numéros de téléphone de la MMF CINCSOUTH :
+Ligne Marine nationale française :       (73) 22 551 – réseau Marine Toulon.
+Ligne PNIA (interarmées) :                831 732 25 51
+Lignes Télécom Italia :                      (+ 39) 081 721 22 21
+                                                        (+ 39) 081 721 22 58
+                                                        (+ 39) 081 721 26 59
+Ce numéro est celui auquel est relié le répondeur de la MMF (HNO) ; il donne le numéro de téléphone de l’officier ou du sous-officier d’astreinte à contacter en cas d’urgence justifiée.
+Adresse Internet de la MMF (e-mail) : cincsouthmmf@libero.it
+NB : Comme l’état-major du CINCSOUTH, la mission militaire française déménagera de Naples à l’horizon 2007/2008 vers le site de Lago Patria (35 km au nord-ouest de Naples).
+c) Personnalités françaises diverses
+Directeur de l’institut français - Via Francisco Crispi, 86 – Tél : 081 66.96.65 (co-localisé avec le consulat général).
+
+5.2. Autorités locales
+a) Civiles
+Maire - Palazzo San Giacomo - Piazza Municipio – Tél : 081 795 40 00 (filtré par le secrétariat),
+Vice-maire – Tél. : 081 552 47 01
+Préfet - Palazzo della Prefettura – Tél : 081 794 35 42 – 081 794 33 01 – 081 794 33 75 – 081 794 35 47
+Directeur du tourisme - Via Partenope, 10 – Tél : 081 252 57 11 – 081 410 72 11,
+Questeur (chef de la police) - Palazzo della Questura, Via Medina – Tél : 081 794 17 27 – 081 794 11 11 – 113 (urgence),
+Commandant du port – Tél : 081 20 70 56,
+Capitainerie du port – Tél. : 081 20 70 56 – 081 20 61 33 – 081 20 62 31 – 081 20 67 10
+Pilotes du port – Tél. : 081 552 09 54 
+Remorqueurs – Tél. : 081 552 73 88 – 081 552 21 44 – 081 551 80 47
+Directeur des R.A.I. - Via G. Marconi – Tél : 081 61 01 22
+Affaires maritimes – Tél. : 081 769 04 92
+
+b) Navales
+Maridipart Taranto : Tél. : 099 775 24 79
+Commandant du district de la Marine à Naples - capitaine de vaisseau - Via Santa Lucia, 2 Tél. : 081 40 52 05,
+Chef de cabinet - capitaine de corvette - Via Santa Lucia, 2 – Tél : 081 40 35 37.
+c) Militaires
+Commandant militaire de la région méridionale - adresse : Palazzo Salermo – tél : 081 764 64 60 - chef d'état-major – tél : 081 704 31 11;
+nspecteur des douanes pour l'Italie méridionale - général de division (Gardia finanzia) - Via A. de Gasperi, 4 – tél : 081 552 17 59 – 081 28 22 48  ;
+Commandement inter-régional de carabiniers « OGADEN » - tél :081 548 11 11 
+Académie aéronautique – tél : 081 735 51 11,
+d) Religieuse
+Cardinal-archevêque de Naples – 22, Largo Donna Regina – 80 134 Napoli – Tél : 081.44.91.18.
+e) Etrangères (OTAN)
+NB : Dans la mesure du possible et en dehors des cas cités au para. 5.1.b, pour tout contact avec les autorités OTAN, passer par la mission militaire française.
+CINCSOUTH - amiral (US Navy – également commandant des forces navales américaines en Europe [CINCUSNAVEUR]) – état-major basé à Bagnoli – Tél : chef de cabinet (capitaine de vaisseau) : 081 721 23 02 ; aide de camp (capitaine de frégate) : 081 721 32 15.
+COMNAVSOUTH - vice-amiral d’escadre (Marina Militare Italiana) – état-major basé sur la presqu’île de Nisida (quartier de Bagnoli) – Tél : chef de cabinet (capitaine de vaisseau) : 081 721 62 39 ; aide de camp (capitaine de frégate) : 081 721 62 40.
+COMAIRSOUTH – général de corps d’armée aérienne (US Air Force - également commandant de la 16ème US Air Force) - Tél : chef de cabinet (colonel) : 081 721 25 38 ; aide de camp (commandant) : 081 721 26 32.
+COMSTRIKFORSOUTH - vice-amiral (US Navy – également commandant de la 6ème Flotte américaine [COMUS6thFLEET]) – Présent le plus souvent à bord de son bâtiment-amiral américain dont le port d’attache est à Gaeta, le Deputy COMSTRIKFORSOUTH (contre-amiral – Royal Navy) assure dans les faits la permanence à Naples – Tél : aide de camp du DCOMSTRIKFORSOUTH (capitaine de corvette) : 081 721 32 67.
+COMSUBSOUTH - contre-amiral (US Navy - également CTF 69 [US] – forces sous-marines) – état-major situé sur la base aérienne américaine de Capodichino – est placé sous l’autorité de COMNAVSOUTH.
+COMMARAIRSOUTH - contre-amiral (US Navy - également CTF 67 [US] – aviation de patrouille maritime) – état-major situé sur la base aérienne américaine de Capodichino – est placé sous l’autorité de COMNAVSOUTH.
+
+5.3. Visites
+Elles sont réglées par le consulat général de France. Les visites minimum recommandées sont rendues :
+au consul général de France ;
+au contre-amiral (corps des officiers de port), directeur du port de Naples ;
+au capitaine de vaisseau, commandant le district de la marine italienne à Naples.
+Avril 1999 - Cdt Bouan : Le commandant, accompagné de l’officier de liaison italien, a rendu visite aux personnalités suivantes :
+au consul général de France ;
+au contre-amiral, directeur du port de Naples ;
+au capitaine de vaisseau, commandant le district de la marine italienne à Naples.
+Octobre 2001 - Bélier - Le commandant a rendu visite :
+à la consule générale de France à Naples ;
+au capitaine de vaisseau, commandant le district de la Marine à Naples.
+Novembre 2007 – PSP Grèbe : Le commandant a rendu visite au CV Puzone Bifulco, commandant la marine à Naples, puis au maire de la ville représenté par Mme Valente, conseiller au tourisme.
+Le jour de l’arrivée sont montés à bord, Mr Cousin, consul général de France et le CA Vichot, chef  de la mission militaire française à Naples.
+Un coquetèle fut organisé à bord, la veille du départ en présence de Mr Cousin, consul général, du Ca Vichot et du CV Puzone Bifulco.
+
+5.4. Presse et information
+a) Organes de presse
+IL MATTINO - Journal local - Edition du matin (modéré) ;
+CORRIERE DI NAPOLI - Journal local - Edition de l'après-midi (modéré) ;
+IL TEMPO - Edition locale (droite) ;
+L'UNITA - Edition locale (communiste) ;
+ROMA - Edition locale - Propriété de l'armateur LAURO (droite).
+b) Chaînes de radio et de télévision
+Entre 88 et 108 mHz, une pléthore de radios privées. Le procédé italien de télévision hertzienne est le PAL.
+c) Journalistes
+Chef du service de presse - Région Campanie – Tél : 081 796 91 11,
+IL MATTINO (salle de presse) - Tél. 081 245 15 60,
+ROMA - Tél. 081 734 10 0
+.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+l’euro. 
+.Avril 2000 - GEAOM - Les devises ont été amenées à bord le premier jour de l’arrivée deux heures après l’HPA par convoyeurs de fonds de l’agence locale du Credito Italiano. La restitution des devises a été effectuée à bord aux convoyeurs une heure avant l’appareillage, sauf si ce dernier a lieu un jour férié. Dans ce cas, le reliquat des devises doit être reversé à la banque de France au retour au port base. Cette solution est également recommandée lorsque les fonds restitués sont de faible importance, au regard notamment au coût du déplacement des convoyeurs.
+L’état des factures réglées et non réglées mais certifiées avant l’appareillage ainsi que le relevé des services rendus doivent être adressés par courrier à Mme le trésorier près l’ambassade de France à Rome – Piazza Farnese, 67 – 00186 Roma – ou par message à AMBAFRANCE ROME (intéresse Mme le trésorier) MILFRANCE ROME en info. (sur ces états doivent figurer le nom de tous les prestataires ou intervenants ainsi que les numéros des lignes téléphoniques attribuées.
+
+6.2. Postes – Courrier
+POSTE PRINCIPALE : place Matteoti (à la hauteur du milieu de la Via Roma)
+Heures d'ouverture : 08h30 à 13h00 – 15h00 à 20h30.
+Une lettre d'habilitation remise au vaguemestre ou à l'agent postal par le consulat permet de retirer le courrier à la poste centrale de Naples. Le dépôt des sacs s'effectue au guichet n° 15. Le retrait des sacs a lieu dans un local situé à l'arrière de la poste centrale. Les délais d'acheminement sont corrects : 2 jours pour une lettre, 5 à 6 jours pour un colis léger.
+
+6.3. Téléphone
+NB : Tous les numéros de Naples commencent par 081.
+Indicatif pour téléphoner de la France vers l’Italie : 00 39 + le numéro (à 9 ou 10 chiffres).
+Indicatif pour téléphoner de l’Italie vers la France : 00 33 + le numéro français amputé du zéro.
+Un central téléphonique public Via Agostino Depretis (à 300 m de l'entrée du port) est ouvert jour et nuit même les jours fériés. La gare maritime (môle Angioino) possède un central téléphonique international de très bonne qualité. On y trouve de nombreuses cabines à carte à l’extérieur.
+La plupart des cabines téléphoniques sont équipées pour fonctionner avec des cartes téléphoniques que l'on peut acheter dans les bureaux de tabac (Tabacchi). Par ailleurs, la plupart des opérateurs de téléphonie mobile français proposent une couverture européenne applicable dans les pays de l’UE, à base d’accords particuliers signés avec un opérateur local, ce qui permet de s’affranchir complètement du système à carte. Il convient de se renseigner auprès de son opérateur avant de quitter la France pour activer ce service.
+Enfin, des télécartes d’une valeur de 5 euros (carta Eurocity), disponibles dans les bureaux de tabac, permettent de téléphoner en Europe et aux USA (environ 1 heure) en se connectant sur un service privé pour le prix d’une communication locale.
+Des lignes téléphoniques sont mises à la disposition des bâtiments, sur demande préalable, dès leur arrivée à quai.
+Le Georges Leygues a disposé de 5 lignes filaires internationales et d’un téléphone cellulaire.
+Juin 2001 – remorqueur Bison : le bâtiment a loué auprès de l'agence portuaire T.L.S. (Tyrrhenian Logistic Services) un téléphone portable avec carte prépayée. (facture excessive).
+NUMEROS DE TELEPHONE UTILES
+Les numéros militaires sont à 4 chiffres ; pour obtenir le numéro civil correspondant, faire le 2510 suivi des trois derniers chiffres du numéro militaire.
+- Ufficiale di collegamento                                              4574
+- Centralino civile (in grado di passare i numeri militari)   2510/111
+- Commandante                                                               4302
+- Capo Ufficio TLC                                                        4406
+- Ingresso Base Navale                                                   4524
+- Ufficio Porto                                                               4530
+- Autoreparto MM                                                         4252
+- Direttore Centro Sportivo                                           4596
+- Marinferm Napoli (pronto soccorso)                          4277
+- Servizio Sanitario C/C apparecchiature                      4291
+- Capitaneria di Porto centralino                                    4528 – 4520 - 4381
+- Capo serv. Technico Capitaneria                                 4577
+- Presidio M.M.                                                               081 244 53 50 – Mil. 4281
+- Piloti di Porto                                                                081 563 40 45
+CHIAMATE DI EMERGENZA
+- Polizia                                                                        113
+- Servizio Ambulanza                                                   081 752 08 50
+- Vigili del Fuoco                                                          115 446 555
+- Carabinieri                                                                  112
+
+6.4. Transports locaux
+La ville est bien desservie : tramways, autobus, filobus (trolleys) taxis et funiculaires.
+Tramways - Autobus
+L'utilisation de ces moyens exige une certaine connaissance de la ville.
+Métros (Metropolitano) et RER (Ferrovia Cumana et Ferrovia Circumflegrea)
+La ville de Naples est desservie par deux lignes de métros : Metronapoli linea 1, Metronapoli linea 2 - cette dernière passant dans la basse-ville permet d’accéder à la base de l’OTAN (direction : Pozzuoli – arrêt : Bagnoli) – et deux lignes de chemin de fer s’apparentant au RER parisien, desservant l’ouest et le nord-ouest de Naples (Cumana et Circumflegrea), dont la gare principale est situé dans le quartier Montesanto.
+En fonction de ce que l’on veut faire dans Naples, il est possible d’acheter soit un billet valable 90 mn (biglietto da novanta minuti – 0.77€) soit un billet à la journée (biglietto giornalero – 2,32€) qui permettent d’accéder à l’ensemble du réseau métro + RER + funiculaire.
+Taxis
+De nombreuses cabines téléphoniques (la plupart à cartes) permettent d’appeler les compagnies de radio-taxi suivantes :
+Consortaxi       :     081.552.52.52 ;
+Cotana             :     081.570.70.70 ;
+Free                :     081.551.51.51 ;
+Napoli             :     081.556.44.44 ;
+Partenope        :     081.556.02.02.
+Par ailleurs de nombreuses places sont des stations de taxis. Le prix à payer est celui indiqué au compteur. Un supplément est demandé pour certaines destinations, dont la liste doit être affichée ou disponible dans le véhicule, et entre 22h00 et 07h00 locales 
+Un supplément est parfois demandé au delà d'une certaine limité géographique  et à destination de l’aéroport En cas de différent avec le chauffeur, prendre le numéro du taxi et protester auprès du "Corso Publico" (mairie) ; l'argent perçu en trop est remboursé et une sanction est réellement prise à l'encontre du chauffeur.
+Les chauffeurs ont tendance à ramener le compteur à zéro avant que le client ait pu le consulter. Veiller à ce que le compteur soit toujours en fonction lors du paiement.
+Location de véhicules sans chauffeur
+A déconseiller quand on ne maîtrise pas la conduite à la napolitaine, surtout après quelques jours de mer (cf para. circulation routière).
+Assurance tous risques à exiger lors de la signature du contrat de location.
+Maggiore :
+Via Cervantes, 92 (tél : 081 552 19 00) ; Stazione centrale Piazza Garibaldi (tél : 081 287 858).
+Hertz:
+Piazza Garibaldi, 91 (tél: 081 206 228).
+Avis:
+Via Pedigrotta, 44 (tél : 081 761 13 65) ; Stazione centrale Piazza Garibaldi (tél : 081 554 30 20).
+Interrentacar :
+Via Partenope, 37 (tél : 081 764 50 60).
+Train
+Un train de banlieue appelé "Circumvesuviana" peut être pris soit dans une petite gare située "Corso Garibaldi", soit à la gare centrale de Naples (non loin du port). Très pratique pour faire du tourisme, la ligne qui mène à Sorrento (Sorrente) permet de se rendre rapidement et pour le prix d'un ticket de métro à Pompéi, Herculanum et au pied du Vésuve.
+Un train tous les quarts d'heure environ.
+Circulation routière
+La circulation dans Naples est dense et très bruyante (klaxons) à toute heure. Elle devient complètement engorgée aux heures de pointe et elle a comme axiome principal le non-respect du code de la route (voitures roulant sans assurance, feux rouges brûlés, sens uniques à contresens, scooters et motos passant à frôler les véhicules, pas de casque).
+Les accrochages plus ou moins graves sont nombreux et l’attitude des Napolitains vise à faire porter tous les torts aux étrangers qui sont par nature assurés, contrairement à eux. C’est pourquoi, en cas d’accident ou d’accrochage, différents procédés peuvent être utilisés pour mettre les étrangers en tort :
+faux témoins appelés immédiatement en « renfort » grâce au téléphone portable; menaces ou violences afin de forcer le conducteur étranger à déplacer son véhicule, ce qui le place immédiatement en tort vis-à-vis de la justice italienne, notamment en cas d’accident corporel. En cas d’incident avec un véhicule de location, il est donc recommandé d’avoir avec soi un appareil photo qui permettra de prendre les clichés nécessaires avant toute contestation potentielle.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+L'US NAVY se ravitaille en produits aux normes OTAN auprès de la société Mobil Oil Italiana - 233 via Nuova della Brecce - Tél. : 800 011 723
+Darse pétrolière, postes 59 à 70, quais Vigliena et Progresso ; zone portuaire San Vicenzo pour les bâtiments de guerre.
+D’autres fournisseurs approvisionnent la marine italienne, en particulier :
+Garolia F. LLI. Pontille P Giora - Tél. 081 260 203,
+Esso Italia - 4 via Nuova della Brecce - Tél. 081 752 88 43.
+Avril 1999 – Cdt Bouan - Délivrance par la société Kuwait Petroleum Italia de 50 tonnes de gazole F76. Le ravitaillement s’est effectué par barge ayant une pompe de 120 m3/h, avec une manche de 80 mm et un raccord réducteur 80/100 mm fournis. Le bord a utilisé un raccord OTAN.
+Avril 2000 – GEAOM - Le ravitaillement en gazole par barge s’est effectué auprès de la société Kuwait Petroleum Italia. Bon déroulement du ravitaillement.
+
+7.2. Eau
+Eau douce
+Tous les postes à quai sont équipés de bouches d'eau, avec une pression de l'ordre de 3 bars. Le raccord vissé en sortie est fourni par la marine italienne. Le débit est de 60 m3/h.
+Société de l’eau (A.R.I.N.) : Tél. : 081 781 81 11
+Branchement payé par le consulat français ou la marine italienne.
+Avril 2000 – GEAOM - L’alimentation en eau douce a été réalisée à partir d’un collecteur de quai (by-pass). La prévision à la distribution était de 2 à 3 bars (en passant par une traversée de la Jeanne d’Arc, bâtiments à couple). Une manche de 70 mm, fournie par le bord, a été utilisée pour le raccordement de la Jeanne d’Arc au quai. Le raccord flexible vissé installé par la société livrancière s’est parfaitement adapté à celui du bord. La différence était de l’ordre de 10%. La qualité de l’eau est bonne. Néanmoins, il a été décidé de traiter l’eau à 10ml de javel par tonne dès le premier jour.
+Eaux usées
+Avril 1999 – Cdt Bouan - Le bord a vidangé ses eaux dans une barge d’une capacité de 50 m3.
+Avril 2000 – GEAOM - Les eaux grises ont été rejetées à la mer et les eaux noires ont été collectées par citerne flottante pendant toute la durée de l’escale, citerne fournie par l’entreprise SERVIZI LAMPO, Piazza Molo Carmine, 80 133 Porto di Napoli – Tél : 081 28 80 20.
+Eau distillée 
+Livraison par camion de 17 m3 possible au prix de 120 € le m3. Fournisseur : Société FORINA (Forniture Industriali e Navali) ; Via Loffredo, 6 ; 80 141 Napoli.
+Pas de stock chez le fournisseur ; capacité de production : 5 T/h environ.
+
+7.3. Electricité
+Pas de fourniture d’électricité à partir du quai, sauf zone militaire et zone industrielle (môle Caesaro Console).
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Société PUCCI Brothers ; Piazza Immacola delle Nuova ; Molo Carlo Piscane ; P.O. BOX 307 ; 80 100 Napoli - Tél : 081 205 144 - 081 205 699 – 081 205 415 – 081 205 521
+Cette société a l’habitude de travailler avec la Marine nationale.
+Vivres : Les fruits et légumes sont en général de bonne qualité et les prix supérieurs aux prix 1ère catégorie du SAO d'environ 15%. Le conditionnement est excellent et la qualité du pain type ROSETTA est bonne (de même que la conservation).
+Juin 1998 – Suffren - Des produits surgelés (beurre, glaces) et réfrigérés (yaourts) livrés par camion bâché ont été refusés à la société PUCCI BROTHERS. 
+LA FAYETTE, Mai 2015  : Un intermédiaire en la personne de Roberto OBINU (franco-italien) avait été proposé par la mission militaire. Chaque demande, dans n’importe quel domaine, passait par lui afin d’éviter toute méprise voire abus de la part des agents locaux. Intermédiaire efficace, rigoureux et attentif au bon déroulement de l’escale.
+
+ Voici les coordonnées de Roberto Obinu (société GDL )
+r.obinu@gdlgroup.eu 
+11 impasse Henri Barbusse
+06340 LA TRINITE
+Tel: +33 (0) 493 88 80 85
+Fax: +33 (0) 493 88 80 85
+Cell: +33 (0) 637 22 66 04
+
+Avril 2000 – GEAOM – La Jeanne d’Arc a fait appel aux services de la société PUCCI BROTHERS recommandés par le consulat. La prestation a été en tous points satisfaisante : les fruits et légumes sont d’excellente qualité, le conditionnement et la livraison des denrées sont sans défaut. Messieurs PUCCI ont en outre fait preuve de diligence et de disponibilité. En raison des fêtes de Pâques, l’ensemble des commandes de pain a dû être livré au bord le premier jour de l’escale.
+Coopérative
+Les prestations fournies en ce domaine sont parfois mauvaises.
+NB : Les livraisons ne peuvent pas être assurées le samedi après-midi et ni le dimanche.
+Novembre 2007 – PSP Grèbe : Les services du shipchandler (‘Fratelli Sciotto’) proposés par l’agence TLS ont été jugés onéreux. Ainsi, aucune denrée ne lui a été acheté.
+
+7.5. Fournitures diverses
+Nombreuses blanchisseries, s'adresser soit au consulat, soit à la capitainerie du port.
+Shopping
+Dans tous les achats, le marchandage est parfaitement admis, sauf dans les magasins à prix fixes (genre grandes surfaces). Ce marchandage est d’autant plus conseillé que dans la majorité des magasins, les prix ne sont pas affichés.
+PX (cf. para. 5.1.b : représentation militaire française)
+- OTAN (SAVE CENTER) : sur le site de l’EM AFSOUTH.
+Horaires d’ouverture : 09h30-17h15 (Vendredi : 09h30 – 16h30 - Samedi : 09h30-14h00)
+Fermé les dimanche et lundi.
+- US NAVY (NEX) : à Agnano.
+Horaires d’ouverture : jours ouvrables : de 10h00 à 19h00 
+(samedi et dimanche : 10h00 - 17h00).
+Pour s’y rendre, utiliser le bus de la ligne 102 (départ : au pied du Castel Nuovo, sur la “ piazza del plebiscito ” près de la sortie du port – arrivée : station Agnano).
+L'accès à ce PX est devenu très difficile depuis le 11 septembre 2001 du fait des mesures de protection adoptées. Contrôle très serré à l'entrée de la base et du magasin. 
+Accès (si acceptation par autorités US) : original de pièce d'identité militaire obligatoire, paiement en dollars (change possible à la banque située à l'intérieur du P.X.) ou par cartes de crédit (Visa).
+Avril 2000 – GEAOM - L’accès au NEX a été autorisé aux marins détenant leur carte d’identité militaire ou leur badge, après fourniture des listes d’équipage des bâtiments. Il faut noter que le magasin ne possède pas de rayon habillement militaire.
+Société multiservices
+La Jeanne d’Arc a eu recours à l’agent maritime représentant la société TLS. TLS a fourni au bord des lignes téléphoniques et des téléphones cellulaires, des services de pilotage et de remorquage, d’enlèvement des ordures ménagères, de pompage des eaux usées et de fourniture d’eau potable.
+Adresse : TLS – TYRRHENIAN LOGISTIC SERVICES SRL; Stazione Maritima 95/96; 80133 Napoli Porto; Tél : 081 552 43 43 – 081 552 45 02; Fax : 081 552 4343; E-mail : tlsna@tin.it
+Novembre 2007 –PSP Grèbe : La location d’un téléphone cellulaire étant jugé trop onéreux, seule une ligne de téléphone fixe a été installée durant l’escale.
+
+REPARATIONS
+Les réparations se font par contact entre les entreprises de réparation et le bâtiment, l'autorité portuaire servant de liaison. La S.E.B.N (Societa Esercizio Bacini Napolitani) est responsable de la mise en œuvre des bassins et des docks flottants (caractéristiques ci-dessous).
+Nom
+Longueur (m)
+Largeur (m)
+Profondeur (m)
+Moyens de levage
+
+Bassin 1
+113
+16
+06
+2 x 5 T
+
+Bassin 2
+202
+20
+08
+1 x 1,5 T
+1 x 10 T
+
+Bassin 3
+335
+40
+11,5
+1 x 25 T
+2 x 5 T
+
+Dock 1
+233
+37
+  
+2 x 10 T
+
+Dock 2
+227
+35
+  
+2 x 15 T
+
+Une intervention doit être sollicitée par message vers les autorités du port qui règlent les modalités :
+From : FNS "nom du bâtiment"  To : MARIDIST NAPOLI – COMPAMARE NAPOLI.
+La principale société de réparation navale est : "CARINO GIOVANNI, general engineering and ship repairs" (tel : 081 752 45 82 - 081 752 46 01 - 081 752 09 45). Elle est capable d'intervenir sur des moteurs, des machines à vapeur et du matériel électrique.
+Autre société : 
+- LANAVALE : Tél. : 081 553 73 61
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Les prestations fournies par le système de santé publique italien à Naples ne sont pas aussi satisfaisantes que celles du système français. Les urgences sont gratuites mais cela a pour conséquence principale un afflux massif de Napolitains qui s’y rendent pour un simple bobo. De plus, l’accès au système privé est difficilement envisageable compte-tenu de son coût. A l’heure actuelle, l’hôpital militaire américain semble la meilleure structure en cas de gros problème de santé 
+En cas de problème important survenu pendant l’escale en-dehors du service, il est recommandé de souscrire une assurance complémentaire personnelle « rapatriement ».
+
+9.2. Règlement de santé
+Déclaration maritime de santé : à remplir par le médecin major ou le commandant en second pour les bateaux sans médecin ; rarement demandée ;
+Certificat de dératisation ou d'exemption de dératisation en cours de validité.
+Vaccinations exigées : celles réglementaires dans la Marine ; les certificats de vaccination ne sont pas demandés.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Infirmerie de la marine italienne (Maridist Naples) : Tél. : 081 251 02 77
+Dans tous les cas, il est préférable de passer par l'officier de liaison italien.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital international – Tél. : 081 761 20 60 – 081 761 26 36 (pendant la nuit)
+Hôpital « Dei Pellegrini » - Tél. : 081 254 33 49 (urgences)
+Hôpital « Cotugno » (pour les maladies infectieuses) – Tél. : 081 590 81 11
+Hôpital « Loreto Mare » (plus proche du port) – Tél. : 081 254 27 43
+NB : Les ambulances fournies par la Marine italienne (MARINFERM) sont de type fourgon non médicalisé pour malade allongé. Prévoir un accompagnement en personnel et matériel médical. Chaque fois que possible, il est préférable de faire appel à la base navale ou à l'infirmerie autonome de la marine.
+Hôpital militaire américain (près du NEX - Agnano) : possibilités d’accueil après accord téléphonique ; niveau technique identique à la France, personnel parlant anglais, très accueillant.
+
+9.5. Drogue
+Naples est sûrement une ville à haut risque mais les autorités restent discrètes à ce sujet. Il importe de mettre en garde l'équipage.
+Les places Garibaldi et San Domenico Maggiore sont un lieu de rassemblement de toxicomanes dès la tombée de la nuit.
+
+DISTRACTIONS
+
+10.1. Sport
+Les équipements sportifs du cercle naval de Naples peuvent être mis à la disposition des officiers de la marine française.
+MARINE
+Voile : dans la base, cercle de voile de la marine, possède 7 bateaux dont 2 six mètres et 2 stars ; yoles pour l'aviron.
+Tennis : la marine a une convention avec le club des Canottieri Napoli permettant l'utilisation des courts de ce club non loin de la base.
+Football  - Rugby - Athlétisme - Terrain de sport militaire de l'Arenaccia. Rencontres de football à 6 à la base navale.
+Pour toutes les questions sportives, prendre contact avec l'officier des sports de MARIDIST NAPOLI.
+Complexe sportif de l’US Navy ouverte aux membres de l’OTAN (Carney Park) : il dispose d'un parcours de golf, 9 trous (le seul dans la région de Naples). L'accueil y est cordial et les prix modiques. Adresse : AFSOUTH GOLF CLUB ; Via Campana ; Pozzuoli (15 km à l'Ouest de Naples) ; Tél. 081.867.42.96.
+NB : Il faut être en possession d’une carte d’identité militaire pour y accéder.
+CIVILS
+Voile
+Plusieurs clubs de voile plus ou moins élevés dans la hiérarchie aristocratique (Italia, Savoia, Napoli, Posilippo), ces clubs acceptent généralement les membres de passage.
+Tennis
+Tennis Club di Napoli, villa communale, très bons courts (des courts sont disponibles).
+Equitation
+Ecole d’équitation d'Agnano (près de l’EM AFSOUTH).
+Piscine
+Piscine olympique de la Mostra d'Oltremare (avec restaurant).
+Football
+Stade de Vomero.
+Hippodrome
+A Agnano.
+
+10.2. Clubs officiers - Foyers du marin
+Cercle militaire : Piazza Plebiscito, 38.
+Cercle naval : Palazzo Nuovo Marina ; via Cesare Console, 3bis ; restaurant, bar, salle de lecture ; fort bien tenu comme tous les cercles navals de la marine italienne ; cadre somptueux, atmosphère accueillante ; les officiers français sont invités permanents à titre gracieux.
+Toutefois, ne pas perdre de vue le caractère strictement national de ce cercle. Pour les locations de chambres, celles-ci, peu nombreuses, ne peuvent  être accordées à des officiers français de passage (et à leurs familles) que très exceptionnellement.
+NB : Ne jamais écrire directement au Cercle Naval
+Présidence du cercle naval exercée par le capitaine de vaisseau, commandant le district maritime de Naples (COMMARIDIST NAPOLI).
+Les officiers français sont souvent invités aux cercles civils suivants :
+Circolo Nazionale Unione 270, riviera di Chiala.
+Tennis club, villa communale.
+Circolo della stampa, villa communale.
+Circolo canottieri Savoia, Boggo S. Lucia.
+Circolo canottieri Napoli, Mollo Suglio.
+Circolo canottieri Italia, Banchina S. Lucia.
+Circolo canottieri Posilippo, 3 via Posilippo.
+Club Nautico, Piazza Trente Trieste.
+Sezione Velica Marina Militare, Molo Siglio.
+Cercle des sous-officiers
+Via San Antonio, 2a rampa (dans le quartier de Mergellina). Bar restaurant, salle de lecture.
+Cercle des marins
+Palazzo Nuovo Marina, entrée via Santa Lucia, 1. Salle de lecture et correspondance, télévision, bar, billard, ping-pong, bibliothèque.
+
+10.3. Excursions
+Agences de voyage :
+Des excursions de qualité convenable sont organisées par des agences de voyages. La mise en concurrence de plusieurs agences est souhaitable. On peut citer : Naples DOVINO TOURS, Via degli Astronauti, 38 ; 84 012 Angri ; Tél : 081 48 02 13 ; Fax : 081 48 02 40.
+
+Si on a le temps, plutôt que de s'intégrer dans des visites organisées, on aura tout intérêt à compulser un bon guide pas trop touffu (voir par exemple l'excellent Guide Vert Italie publié par Michelin) et à faire un choix selon ses préférences et le temps dont on dispose.
+On peut se procurer gratuitement à l'office du tourisme le guide touristique « Qui Napoli », édité mensuellement (italien et anglais). Enfin, pour ceux qui feraient venir des membres de leur famille, il faut savoir que sur de nombreux sites (y compris archéologiques), les visites sont gratuites pour les ressortissants des pays de l’Union Européenne âgés de moins de 18 ans, en fonction des périodes de l’année (se faire reconnaître comme Français et prévoir une carte d’identité).
+A titre indicatif, voici quelques rues à voir en ville, avec leur attrait principal (un plan du vieux Naples est joint en annexe) :
+-  Piazza Plebescito - Palais royal.
+-  Piazza Trieste e Trento - Eglise S. Ferdinando.
+-  Via San Carlo - Théâtre San Carlo - Jardin royal.
+-  Piazza Municipio - Château San Giacomo.
+-  Via Duomo - Cathédrale - Eglise Santa Chiara.
+-  Via Roma - Grande artère commerçante, bordée de rues pittoresques.
+-  Via Partenope - Castel dell'Ovo, bord de mer.
+-  Via Posillipo, Via Petrarca - Points de vue sur la baie.
+-  Via Toledo - Longue rue pittoresque et vivante, boutiques de mode, bibelots.
+-  Galleria Umberto : Derrière place Vittorio Emmanuele II, magasins de luxe.
+-  Via Chiaia - Perpendiculaire à la via Toledo. Elle débute au pied de l'ancien palais royal et mène à la place des 4 lions ou commence le quartier des antiquaires.
+-  Via Santa Maria di Constantinopoli : boutiques d'antiquaires où, d'une manière générale, les prix sont élevés, à l'image des prix français.
+A ne pas manquer :
+-  La Galleria Umberto ;
+-  Le théâtre San Carlo ;
+-  La citadelle Sant’Elmo (quartier du Voméro), prendre le funiculaire via Toledo en face de la Galeria Umberto. Panorama de 360° sur le Vésuve et la baie de Naples.
+-  Le quartier des antiquaires.
+Parmi les musées :
+-  Musée archéologique national (Piazza Museo ; tél : 081 440 166) : le plus important musée archéologique d’Europe, il contient de nombreuses œuvres d'art prélevées sur les sites de Pompéi et d’Herculanum ; ouvert tous les jours (sauf le mardi) de 09h30 à 19h30 ; 
+- Musée et Galerie nationale de Capodimonte (Parco di Capodimonte ; tél : 081 749 91 11) : il contient de nombreuse collections de peintures, de porcelaines et d’armures ; ouvert tous les jours (sauf le lundi) de 08h30 à 19h30 ; 
+- Musée national de San Martino (quartier du Voméro, accolé à la citadelle Sant’Elmo ; tél : 081 578 17 69) : musée dédié au folklore italien, avec une vue imprenable sur la baie de Naples ; ouvert tous les jours (sauf le lundi) de 08h30 à 19h30 (09h00 les jours fériés) ; 
+Site de Pompéi
+25 km au Sud-Est de Naples (tél : 081 857 53 47 ; accès par le train Circumvesuviana - station Pompéi Scavi). Certaines maisons de l'antique agglomération ne sont accessibles qu'avec un guide. Ouvert de 08h30 à 19h30 (avril à octobre) et de 08h30 à 17h00 (novembre à mars). 
+Site d’Herculanum (Ercolano)
+12 km au Sud-Est de Naples (tél : 081 857 53 47 ; accès par le train Circumvesuviana - station Ercolano). Détruite en même temps que Pompéi en 79 après J.C ; ici, les structures en bois et les meubles ont été transformés en carbone solidifié. Les fouilles se poursuivent dans la partie suburbaine afin de localiser l'ancien port.
+Rome
+Excursion d'une journée à Rome par autobus très confortable avec guide parlant français : visites des catacombes, de la basilique Saint-Pierre, du Capitole, du forum romain, du Panthéon et de la fontaine de Trévi. Très bonnes prestations.
+Par le train : départ possible de la garde principale (au haut de Umberto Corso) toutes les demi-heures entre 06h00 et 10h00 vers Roma termini. Durée du trajet : entre 2 et 3 heures.
+Le Vésuve
+12 km de Naples. Excursion intéressante par beau temps. C'est le seul volcan continental qui soit en activité en Europe. Après avoir laissé le véhicule au pied du volcan (on y arrive également par train, puis bus à la sortie de la gare), ascension à pied (90mn aller-retour, bonnes chaussures de marche indispensables) ou en télésiège (20 mn aller-retour s'il re-fonctionne un jour !).
+A 500 m du haut du volcan, péage : il faut payer pour voir l'intérieur du volcan.
+Capri
+Embarcadère à côté du port : 30 mn de traversée par Aliscafo (hydroptère), 80 mn par transporteur (ferry).
+Sur l'île de Capri, on trouve un très bon réseau d'autobus desservant toute l'île (6 km de long, 3 km de large). Il est déconseillé de s’en passer pour aller d’une ville à l’autre. Visite du village de Capri, du village d'Anacapri, de la villa San Michele, de la "Grotta Azzura" (à voir absolument). Excursion très appréciée par l'équipage.
+NB : En général, des moyens de transport (1 ou 2 cars) sont mis à la disposition des bords par la marine italienne pour effectuer des visites à Herculanum ou Pompéi. Quant aux agences de voyage, elles proposent pour ces destinations des excursions à des prix généralement très élevés et une prestation médiocre, alors qu’il est très facile de prendre le train par soi-même et de s’y rendre pour la modique somme d’un billet aller-retour.
+LA FAYETTE, Mai 2015  : Attention à bien clarifier ce qui est compris dans la prestation de l’excursion. Dans notre cas, contrairement à ce qui avait été annoncé, les entrées sur les sites et les repas ont dû être rajoutés aux tarifs. Le prix payé au total est rapidement plus du double de celui annoncé.
+
+10.4. Spectacles
+Théâtre :
+Théâtre San Carlo : un des plus célèbres d'Europe (près du Palais Royal) : saison lyrique renommée, concerts ; Tél : 081 797 21 11.
+Cinémas
+De nombreux cinémas sont répartis en ville. Les films sont en langue italienne ; certains cinémas diffusent des films en langue anglaise sous-titrés en italien.
+Cabarets
+GAMBRINUS, piazza Trieste e Trento
+TROCADERO, via N. Sauro.
+DEL GALTO MERO, via Genersini.
+CAFLISH, 15-18 via Partenope.
+SANGIULIANO, 287 piazza Vittoria.
+VITTORIA, 7 via Partenope.
+FONTANA, 12 piazza Torreta.
+MOULIN ROUGE, 26 via G. Sanfelice.
+
+10.5. Hôtels Restaurants
+
+10.6. Cérémonies et fêtes locales
+- Fête de Saint Janvier (San Genaro -19 septembre) : patron de la ville (miracle de l'ampoule de sang).
+- Fête de Piedigrotta (début septembre) : réjouissances qui durent une semaine ;
+- 31 décembre : bruyantes démonstrations de fin d'année (les pétards et feux d’artifice artisanaux, donc dangereux, sont une institution) ;
+Jours de fête auxquels il est déconseillé aux bâtiments de guerre d’arriver dans un port italien ou d'en appareiller : fête nationale italienne (2 juin) : proclamation de la République.
+Autres jours fériés : 1er janvier, 6 janvier (Epiphanie), 25 avril, lundi de Pâques, Ascension, Fête Dieu (le jeudi 10 jours après la Pentecôte), 1er mai, 15 août, 1er novembre, 8 décembre (Immaculée Conception), 25 décembre, 26 décembre.
+NB : Le lundi de Pentecôte n'est pas férié.
+Fêtes de la Marine : 10 juin (fête de la Marina Militare italiana), 4 décembre (Santa Barbara).
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+La religion catholique est très dominante dans cette partie de l’Italie, et les fêtes chrétiennes, associées parfois à des manifestations miraculeuses, sont très suivies. On peut citer, parmi les nombreuses églises :
+Duomo                             : Via Duomo                         tél : 081 449 097.
+Santa Chiara                   : Via Benedetto Croce          tél : 081 552 62 09.
+Gesù Nuovo                     : Piazza del Gesù                 tél : 081 551 86 13.
+San Domenico Maggiore   : Piazza San Domenico         tél : 081 459 188.
+San Giovanni a Carbonara : Via carbonara                   tél : 081 295 873.
+San Lorenzo Maggiore     : Piazza San Gaetano           tél : 081 290 580.
+San Paolo Maggiore          : Piazza San Gaetano           tél : 081 454 048.
+Sant’Anna dei Lombardi   : Piazza Monteoliveto          tél : 081 551 33 33.
+Santa Maria del Carmine  : Piazza del Carmine            tél : 081 200 605.
+San Francesco di Paola     : Piazza Plebiscito               tél : 081 764 51 33.
+Autres cultes
+De nombreux lieux de culte, représentant des religions très diverses, sont installés à Naples. On retiendra, pour ceux susceptibles d’intéresser les marins en escale :
+Eglises réformées
+Eglise chrétienne adventiste du 7ème jour : Via Tomaso Campanella, 10 ; Tél : 081 766 38 77.
+Eglise évangélique luthérienne : Largo Terracina, 1 ; Tél : 081 660 909.
+Eglise méthodiste : via Vaccaro, 20 ; Tél : 081 556 42 63.
+Culte Israelite
+Synagogue : Via Santa Maria a Cappella Vecchia, 31 (près de la Piazza dei Martiri) ; Tél : 081 764 34 80.
+Culte Musulman
+Mosquées : Via Piazza Larga al Mercato, 33 – Corso Arnaldo Lucci.
+b) Cimetières français
+MIANO (9 km de Naples) : 1630 tombes françaises ; le cimetière est  entretenu par le consulat (notamment avant les cérémonies officielles).
+VENAFRO (100 km de Naples) : 4000 tombes des troupes françaises ayant participé à la campagne d’Italie 1943/1944. Une cérémonie commémorative a lieu le 2 novembre (fête des Morts), en présence du consul général de France à Naples et des autorités militaires françaises stationnées en Italie.
+MONTE MARIO (Rome) : cimetière militaire français (tombes du CC Amyot d’Inville et de l’ASP Herbout).
+NB : Lors d’une escale officielle à Naples, il est traditionnel de déposer une gerbe au monument aux morts italiens du Posillipo. Les honneurs sont rendus par un détachement italien et une délégation française (sans armes).
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information
+
+### SOURCE: QUAI (NXPowerLite).ppt
+Quai molo Angionio
+
+### SOURCE: MOYENS (NXPowerLite).ppt
+REMORQUEURS

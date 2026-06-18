@@ -1,0 +1,186 @@
+{
+  "port": {
+    "nom": "Monaco",
+    "pays": "Monaco",
+    "zone": "MEDOC",
+    "lat": 43.7384,
+    "lon": 7.4246
+  },
+  "quais": [
+    {
+      "nom": "Digue semi-flottante",
+      "axe": "",
+      "type": "plein",
+      "longueur": "350",
+      "hauteur": "15",
+      "bollards": "Tous les 30 mètres",
+      "defenses": "4 défenses type Yokohama",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Janvier 2014"
+    ],
+    [
+      "ORION",
+      "Décembre 2013"
+    ],
+    [
+      "CDT BIROT",
+      "Janvier 2013"
+    ],
+    [
+      "LA FAYETTE",
+      "Avril 2012"
+    ],
+    [
+      "GEORGES LEYGUES",
+      "Mars 2012"
+    ],
+    [
+      "ETOILE",
+      "Juillet 2011"
+    ],
+    [
+      "ORION",
+      "Mars 2011"
+    ],
+    [
+      "GUEPRATTE",
+      "Septembre 2010"
+    ],
+    [
+      "CDT BIROT",
+      "Décembre 2009"
+    ],
+    [
+      "ABEILLE FLANDRE",
+      "Octobre 2008"
+    ],
+    [
+      "ACHERON",
+      "Octobre 2008"
+    ],
+    [
+      "GREBE",
+      "Septembre 2007"
+    ],
+    [
+      "CAPRICORNE",
+      "Avril 2007"
+    ]
+  ],
+  "photos": [
+    "photos/bateau-pilote-port-monaco-devota.jpeg",
+    "photos/carte-geographique-port-monaco-details.png",
+    "photos/plan-amarrage-port-hercule-monaco.png",
+    "photos/port-monaco-soiree-jetee-militaire.jpeg",
+    "photos/protections-flottantes-quai-port-monaco.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "43.7384, 7.4246",
+    "port_apercu": "Monaco est une principauté indépendante située sur la Méditerranée, enclavée dans les Alpes-Maritimes françaises. Le port est divisé en plusieurs zones, dont Fontvieille et La Condamine. Le climat est méditerranéen, avec des étés chauds et des hivers doux.",
+    "att_carac": "Les amers remarquables incluent la chapelle de la pointe Saint Hospice, le radiophare aéronautique de Silva Mari, et le feu du cap Ferrât. Les vents tourbillonnants peuvent rendre les manœuvres délicates, surtout près de la nouvelle digue.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "VHF",
+        "Pilotage Monaco"
+      ],
+      [
+        "12",
+        "VHF",
+        "Capitainerie du port"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Recommandé",
+    "ep_pilotage_contact": "VHF canal 12",
+    "ep_pilotage_obs": "Le pilote est de bon conseil et indique des amers spécifiques.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs disponibles sont lents et peu habitués aux gros bâtiments.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "GO",
+    "rav_comb_obs": "Le GO est de bonne qualité et la livraison est ponctuelle.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le service est de bonne qualité et les intervenants sont ponctuels.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 V / 50 Hz",
+    "rav_elec_obs": "L'équipe portuaire n'avait pas la clé pour accéder à la borne du quai.",
+    "med_ssp": "Médecin régulateur des pompiers : (377) 93 30 19 45",
+    "med_hopitaux": "Hôpital Princesse Grâce : (377) 93 25 90 00",
+    "telephones": [
+      [
+        "Ambassade de France",
+        "(00377) 92 16 54 60",
+        "Standard"
+      ],
+      [
+        "Pompiers",
+        "112 ou (377) 93 15 66 99",
+        "Urgences"
+      ],
+      [
+        "Division police maritime et aéroportuaire",
+        "(00 377) 9315 3016",
+        "VHF 16/72"
+      ],
+      [
+        "Direction de la sûreté publique",
+        "(00 377) 9315 3015",
+        ""
+      ],
+      [
+        "Douanes françaises",
+        "97 97 02 30",
+        "6, quai Antoine 1er"
+      ],
+      [
+        "Officier pilote",
+        "(00 377) 9315 8577",
+        "M. Lionel Avias"
+      ],
+      [
+        "Pilote du Georges Leygues",
+        "+377 98 98 22 80",
+        "M. Pierre Bouchet"
+      ],
+      [
+        "Directeur du port",
+        "(377) 98 98 22 80",
+        "M. Gilles Blanchi"
+      ],
+      [
+        "Shipchandler Monaco Maritime",
+        "(377) 93 50 34 00",
+        "9, avenue Président J.F. Kennedy"
+      ],
+      [
+        "Boulangerie Costa",
+        "(377) 92 05 24 38",
+        "7, rue de l'industrie"
+      ]
+    ],
+    "cp_autorites": "Directeur du port : M. Gilles Blanchi (377) 98 98 22 80",
+    "cp_circulation": "La circulation est libre dans la principauté, mais surveillée par des caméras.",
+    "cp_locales": "Il est interdit de rejeter des eaux noires dans le port.",
+    "cp_incendie": "Pompiers de Monaco : 112 ou (377) 93 15 66 99",
+    "cp_douane": "Douanes françaises : 6, quai Antoine 1er, (377) 97 97 02 30",
+    "cp_autorisations": "Autorisations de plongée accordées suite à la lettre d'escale. Contacter Monaco Port sur VHF 12 avant et après toute plongée.",
+    "cultes_lieux": "Cathédrale de Monaco : Monaco-Ville (Rocher)",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": []
+  }
+}

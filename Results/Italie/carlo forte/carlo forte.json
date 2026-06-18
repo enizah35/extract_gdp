@@ -1,0 +1,126 @@
+{
+  "port": {
+    "nom": "carlo forte",
+    "pays": "Italie",
+    "zone": "MEDOC",
+    "lat": 39.107,
+    "lon": 8.333
+  },
+  "quais": [
+    {
+      "nom": "Quai de la station maritime",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Nombre non spécifié",
+      "defenses": "Grosses défenses de type Gibraltar",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "TIANEE",
+      "Août 1997"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "39.107, 8.333",
+    "port_apercu": "Carloforte est le port principal de l'île de San Pietro, située au sud-ouest de la Sardaigne. L'île est caractérisée par des falaises abruptes à l'ouest et de belles plages de sable fin à l'est. La population est principalement active dans le domaine maritime.",
+    "att_carac": "Le port est bien protégé des vents d'ouest, nord et sud. La houle d'est est limitée par la largeur du canal de San Pietro. La profondeur minimale du canal est de 7 mètres. Les amers incluent la tour de San Vittorio et une balise blanche et noire au sud-est du port.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Contact initial avec la capitainerie"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Non",
+    "ep_pilotage_contact": "VHF canal 12 ou téléphone 85 40 23",
+    "ep_pilotage_obs": "La capitainerie du port de Carloforte doit être informée.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "Contacter le port de Porto Vesme sur le canal 12 ou au 85 40 23.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Les ravitaillements en combustible se font à Porto Vesme. Contacter la capitainerie de Carloforte au 85 40 23.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L'eau est disponible sur le quai via un raccord aux normes OTAN.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V - 50/60 Hz",
+    "rav_elec_obs": "Le quai dispose de prises électriques standard.",
+    "med_ssp": "Cabinet médical (tel: 85 62 28), Croix Azur (tel: 85 52 70)",
+    "med_hopitaux": "Hôpital le plus proche à Iglesias en Sardaigne (tel: 40 605)",
+    "telephones": [
+      [
+        "Capitainerie",
+        "85 40 23",
+        ""
+      ],
+      [
+        "Carabiniers",
+        "85 58 21",
+        "De 08h00 à 22h00"
+      ],
+      [
+        "Carabiniers",
+        "112",
+        "Après 22h00"
+      ],
+      [
+        "Maire de Carloforte",
+        "85 65 66",
+        ""
+      ],
+      [
+        "Cabinet médical",
+        "85 62 28",
+        ""
+      ],
+      [
+        "Croix Azur",
+        "85 52 70",
+        ""
+      ],
+      [
+        "Hôpital d'Iglesias",
+        "40 605",
+        ""
+      ],
+      [
+        "Entreprise SALIU",
+        "85 40 33",
+        "Réparations"
+      ]
+    ],
+    "cp_autorites": "Directeur du port : Lieutenant de Vaisseau de la Marine italienne (tel: 85 40 23)",
+    "cp_circulation": "Une photocopie de la carte d'identité civile ou militaire suffit.",
+    "cp_locales": "Attention aux infractions (ivresse, tapage) constatées par les forces de l'ordre italiennes. La justice italienne engage systématiquement des poursuites.",
+    "cp_incendie": "Contacter la capitainerie au 85 40 23 ou les carabiniers au 85 58 21 (de 08h00 à 22h00) ou au 112 (après 22h00).",
+    "cp_douane": "La douane est à Porto Vesme.",
+    "cp_autorisations": "La capitainerie a donné son accord pour que les plongeurs du bord effectuent une plongée sous coque.",
+    "cultes_lieux": "Église catholique : Chiesa San Carlo, Chiesa Novelli Innocenti, Chiesa San Pietro",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.844,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "ep_remor_nb",
+      "rav_comb_types",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      }
+    ]
+  }
+}

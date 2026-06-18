@@ -1,0 +1,512 @@
+### SOURCE: Rhodes.doc
+
+Guide particulier du port de Rhodes
+(Grèce)
+
+Edition : 1990                                                
+
+Dernière correction :                                     
+Mars 2017
+
+Derniers bâtiments ayant fait escale dans ce port :
+CASSARD				            février 2014
+DUPUY DE LOME		          	                juin 2014
+TAAPE :					Avril 2015
+MONTCALM				              Mars 2017
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Caractéristiques particulières.
+2.2. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Consignes locales. 
+4.4. – Incendie.
+4.5. – Douane – Police.
+4.6. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+
+6. TELEPHONES UTILES
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+
+8. INFRASTRUCTURES MEDICALES
+
+8.1. – Service sanitaire du port: urgences, ambulances.
+8.2. – Hôpitaux et formalités d’admission.
+
+9. DISTRACTIONS
+
+9.1. Liens internet vers les sites utiles :sport, clubs officiers, foyer du marin, excursions, spectacles, hôtels, restaurants.
+
+10. CULTES – CIMETIERES
+
+
+1.APERÇU GENERAL
+
+Le cœur de l'île de Rhodes est formé de trois massifs montagneux dont le plus élevé, le mont ATABYROS atteint 1 200 m. Des collines vallonnées font le piédestal de ces monts, bordés de plaines littorales qui confèrent au tracé des côtes un dessin peu découpé. Le climat est chaud et humide, d'où une végétation luxuriante qui contraste avec l'aridité des Cyclades.
+
+RHODES est la plus importante des îles du Dodécanèse (1 400 km2), province insulaire par excellence de la Grèce d'Asie. Si par l'histoire, la région a une attache hellénique, par le sol ses iles SAMOS, ICARIA, PATMOS, RHODES dépendent de l'Asie Mineure.
+
+Rhodes est située à 18 km seulement de la côte d'Asie, 600 km la séparent d'Athènes, capitale de la Grèce à laquelle elle est rattachée depuis 1948, retrouvant ainsi sa place au sein  de la communauté hellénique, dont elle était séparée depuis sept siècles. Son histoire est mouvementée, tour à tour égéenne, métropole hellénique, base des chevaliers de Saint Jean au moyen - âge.
+
+C'est en effet en 1261 que l'empereur Michel PALEOLOGUE la cède aux Gênois qui, ne pouvant la défendre contre les Turcs, favorisent l'implantation dans l'île des Chevaliers de l'Ordre des Hospitaliers de Saint - Jean de Jérusalem qui s'y installèrent en 1309. L'île connut alors deux siècles d'influence française puisque sur les 19 Grands Maîtres qui se succédèrent jusqu'en 1522, 14 furent d'origine française.
+En 1522, RHODES est prise, après un long siège, par le sultan SOLIMAN, mais les Chevaliers survivants obtinrent de quitter l'île avec 4 000 habitants. Ils s'installèrent 7 ans plus tard à MALTE qu'ils ne devaient plus quitter jusqu'en 1798.
+Après 4 siècles de domination turque, les îles du Dodécanèse sont saisies en 1912 par les Italiens qui s'efforcent sans succès de les italianiser. Elles sont libérées de l'occupation italienne par l'armistice de 1945. Les troupes britanniques y tiennent garnison jusqu'en 1947 et ce n'est que le 28 octobre 1947 qu'elles sont officiellement rattachées à la GRECE.
+La population de l'île est d'environ 110 000 habitants dont 80 000 pour la ville de RHODES. La France y est représentée par un agent consulaire qui relève de la circonscription consulaire d'Athènes. 
+La ville de RHODES a conservé des vestiges très importants de l'époque où elle appartenait aux Chevaliers de Saint-Jean de Jérusalem, dont l'auberge de France qui regroupait les chevaliers de l'ordre d'origine française. Sérieusement endommagée pendant la dernière guerre à la suite d'un bombardement de l'île, l'auberge de France a été restaurée. Elle abrite depuis le 16 mai 1983 un centre culturel français et depuis quelques années l’agence consulaire. Elle est propriété de l'Etat français.
+Les frères des écoles chrétiennes ont à Rhodes une école primaire où ils enseignent le français à 2OO élèves (mai 1983). Rhodes est le siège des relais de la VOIX de l'AMERIQUE vers les pays d'Europe de l'Est et du Moyen-Orient. Une station radio à grande puissance est installée près de la ville.
+C'est une île morte en dehors de la saison touristique. Restent ouverts les magasins de la rue commerçante, quelques restaurants et tavernes, 3 ou 4 hôtels et 1 ou 2 night-clubs. Les cabarets sont fermés.
+2. ATTERRISSAGE
+
+2.1. Caractéristiques particulières
+Le port de Rhodes est un port artificiel, dont l'accès est aisé et sans danger en l'absence de balisage latéral. Il est le foyer d'une activité commerciale limitée à l'approvisionnement des îles secondaires du Dodécanèse et d'un trafic touristique intense en période estivale (10 paquebots par jour en moyenne).
+Le port se compose de trois bassins :
+- le port de mandhraki au Nord-Ouest est réservé à la pêche et la plaisance.
+- le port d'emborikos au centre (ou port de commerce), utilisé également par les chalutiers
+- le port d'acandia au sud-est, séparé du précédent par le quai San Angelo et protégé à l'Est par une grande jetée accostable, le quai Kolossos orienté au 131 et le quai des pétroliers (quai Diagoras)  orienté au 180.
+
+
+
+D'une façon générale, les amers sont regroupés sur la ville de Rhodes et ne permettent des points optiques qu'à proximité de cette dernière (voir annexe 2).
+
+Météo - marées - courants :
+La Grèce compte 300 jours de soleil par an. A Rhodes le soleil chauffe fort dès les premiers jours de printemps jusqu’au mois d’Octobre. L’été les températures oscillent entre 27°C et 31°C mais cette chaleur ne se fait pas véritablement ressentir à cause d’un puissant vent du nord, le meltemi qui peut atteindre 30 - 40 nds. Le meltemi souffle généralement de mai à octobre et s’oriente au Nord -Ouest dans l’après-midi. 
+De fort coup de vent du Nord, d’Est et du Sud sont fréquents en hiver et au printemps. En automne les vents sont plutôt variés et modérés (octobre et novembre). 
+Le marnage est nul. Un faible courant portant au nord a été observé près de la cote. Le pilote a indiqué qu'il y avait un courant giratoire de 0,7 nd dans le port d'emporikos.
+
+Mars 2011 – EV Jacoubet : Suite à appel téléphonique avant l’accostage, la capitainerie du port a confirmé le marnage négligeable dans le port.
+
+2.2. Veille radio
+La station radio de Rhodes assure une veille permanente sur 2624 kHz. Indicatif "RODOS RADIO".
+La capitainerie du port veille la VHF chenal 12, indicatif "RODOS PILOT", mais le contact est souvent difficile à établir. Une veille permanente est assurée par les « Coast Guards » sur Ch12, indicatif « RODOS POLICE » qui transmet le cas échéant les appels vers la capitainerie du port. 
+La vigie du phare de San Nicolas assure une veille optique permanente (signaux lumineux).
+
+Juin 2014 – Dupuy de Lôme : Contact difficile avec « Rodos Pilot », pour un accostage à 09h00LT le contact n’a été établi que vers 0800LT. Pas de contact avec les garde-côtes, indicatif « VITA PORT POLICE » sur VHF 12.
+
+3. ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de batterie de salut.
+
+3.2. Pilotage
+Le pilotage est assuré en principe de jour uniquement et le port ne dispose que d'un seul pilote. Le pilote ainsi que les remorqueurs sont obligatoires pour les navires de plus de 1000 tonnes. Ce dernier parle anglais et quelques mots de français en 2004 mais de bon conseil, il fait manœuvrer ses remorqueurs sans problème même si en 2004 le positionnement de ces derniers en final a été contraire au briefing. Le pilote est embarqué dans le nord/nord-est de la jetée du port d'acandia pour 1000yds environ. La pilotine est une vedette noire et blanche arborant la marque hôtel.
+
+Mars 2017 - FASM MONTCALM. Il n’y a qu’un seul pilote pour le port. Il embarque à 1 nq de l’entrée du port. Il était nerveux, très bruyant et d’aucune aide pour le CDT dans la manœuvre. Il ne maitrise pas ses remorqueurs. L’emplacement à quai a été changé à la dernière minute.
+
+
+
+3.3. Remorquage
+Le port dispose de trois remorqueurs relativement anciens, a propulsion classique (une hélice et un safran, a l'exception du HERAKLES 3 qui dispose de deux hélices et de deux safrans) :
+HERAKLES I   :  800CV
+HERAKLES II  : 1200 CV
+HERAKLES III : 1700 CV
+
+Ces remorqueurs manœuvrent énergiquement (peut être trop) et les bords fournissent la remorque de port. Ils sont généralement utilisés en flèche et très rarement en pousseur.
+
+Mars 2017 - FASM MONTCALM. A l’appareillage, le bord a fourni les remorques. Le remorqueur arrière HERAKLES III est très énergique et a tiré avec force. Le largage des remorques s’est fait en sécurité.
+
+3.4. Conditions d'accostage
+
+
+
+Extrait d’une brochure de présentation du port – Mars 2017
+
+Port d’Acandia :
+Le port est très exposé aux vents de secteur Nord-Ouest, Nord-Est, Est et même Sud-Est. En particulier, les coups de vent habituels de Nord-Ouest lèvent une grosse houle dans la baie et provoquent un ressac important dans le port de commerce qui peut gêner la manœuvre voire le séjour à quai.
+En mars 2017, les patrouilleurs militaires grecs ont appareillés pour se mettre à l’abri dans l’île de Symi alors qu’un coup de vent d’Est arrivait.
+L’accostage au quai des pétroliers ne présente pas de difficultés particulières. 6.7 m mesuré avec une « patate » à 6.1m à 35 m de son extrémité nord (attention dôme sonar). Il a également pour inconvénient d’être plus éloigné de la vieille ville. Certains bâtiments accostés tribord à ce quai ont utilisé la ligne de mouillage bâbord. Il a été signalé une mauvaise tenue des fonds pouvant nécessiter de mouiller 4 maillons. 
+L’accostage au quai KOLOSSOS (extrémité de la jetée Est, prolongement du quai des pétroliers) ne pose pas de difficulté. Le ressac est assez sensible, mais le poste protège bien des vents de secteur Est (TVL-25/30 nd).
+Attention, ce quai n’est pas vertical; il est formé de blocs de béton de 2 mètres d’épaisseur empilés, mais les blocs inférieurs (sous la flottaison) débordent et forment des petites banquettes dangereuses pour les ailerons de stabilisation ou les hélices.
+
+Octobre 2013 – DUPUY DE LOME :
+La sonde de 5.70m à l’intérieur du quai (36°26.9N – 028°14.25E) n’existe plus. Cette sonde est rayée sur la carte britannique GB 1532 (cartouche B NISOS RODOS) au GAN 23 de 2013. A quai une hauteur d’eau de 18m a été relevée par les sondeurs avant et arrière. Mention en a été faite au SHOM.
+
+Port d’Emporikos :
+Il est à éviter lors de la saison touristique en raison de son fort encombrement.
+Accostage possible au quai Kolona (déconseillé pour une frégate si le vent est supérieur à 10 nds).
+Compte tenu de l’exiguïté du plan d’eau, il est préférable d’exécuter la manœuvre à l’aide de deux remorqueurs.
+Le rayon d'évitage est de 110m. La manœuvre d’accostage à l’aide d’un seul remorqueur peut consister à prendre un remorqueur en flèche à l’arrière et à mouiller la ligne tribord (1,5 à 3 maillons) en s’évitant au milieu du port.
+
+Mars 2011 –  EV Jacoubet :
+Accostage Port d’Emborikos, quai Kolona bâbord à quai cap au nord. La présentation par vent faible de nord s’est faite perpendiculairement  au quai pour se stopper et tenir une position étrave à 10 m du quai. Une pointe avant a été passée rapidement (fusil lance amarre nécessaire) puis un remorqueur a collé le bâtiment  à quai après avoir différencié (danger sur l’arrière à moins de 15 mètres).
+Quai Angelo sud : 
+Avril 2015 – TAAPE
+Accostage au quai Angelo Sud (poste Prométhée) tribord à quai. L’existence de hauts fonds au Sud rend la manœuvre d’accostage délicate. L’accostage s’est fait sans l’aide de remorqueur ni de pilote. La présentation s’est faite par un vent décollant (NW3) : elle a été rendue plus difficile en raison de la présence d’un paquebot accosté au quai Angelo Nord (à 40 mètres) et d’un ferry accosté en tableau au quai parallèle à l’Est de la darse.
+
+3.5. Amarrage
+En été, les bâtiments de guerre sont accostés dans le port d’Acandia, quai Angelo ou plus généralement quai des pétroliers. Le quai Kolona est occupé par des yachts et les quais commerciaux (dont le quai Angelo fait partie), par des ferries ou des paquebots. Ils accostent souvent en tableau, et peuvent ainsi entraver pendant quelques heures l’accès au port d’Emporikos ou au poste sud du quai Angelo.
+En hiver, les bâtiments de guerre peuvent se voir attribuer indifféremment un poste dans le port d’Emporikos ou le port d’Acandia.
+Compte tenue de l’encombrement du port d’Emporikos l’été et du mauvais abri que procure le port d’Acandia, l’automne reste la période la plus favorable pour accoster dans le port de Rhodes.
+
+En juin 2004, le pilote précise qu'au quai SAN ANGELO le fond est drague a 7 mètres environ sur une largeur de 50 mètres (7,9m mesurée dans la partie sud, sur 130 mètres de long). Au-delà la remontée de fond est sensible (3 mètres environ) et représente un danger a ne pas occulter, surtout par vent fort décollant.
+Le quai KOLOSSOS et les quais du port d'Emporikos sont peu défendus (pneu simple). 
+Le quai SAN ANGELO est correctement défendu par d'épais amortisseurs et est bien adapté à des bâtiments d'un tonnage inférieur ou égal à celui d'une FLF.
+ 
+Les unités peuvent bénéficier de défenses type Yokohama (2,5 mètres de diamètre ou plus)sur demande. Elles sont en provenance du Pirée. Il faut donc anticiper le type de défenses souhaitées. Ces défenses, si elles sont inutiles au quai SAN ANGELO même pour les FLF, restent indispensables aux autres quais pour les FLF. Tous les quais disposent de bollards régulièrement espacés (25 mètres). 
+
+Juin 2014 – DPL : En cas d’accostage au quai Kolossos, le bâtiment peut être exposé à une houle venant du large. Il faudra donc surveiller l’amarrage, le bâtiment a tendance à prendre un mouvement de « tangage » avec une houle qui peut être prononcée, il n’est pas nécessaire de renforcer l’amarrage. Ne pas brider les aussières, les laisser légèrement molles.
+
+Mars 2017 - FASM MONTCALM. Le quai AGELI (rebaptisé MILI sur les derniers plans) est moyennement défendu (défenses en mauvais état et vieillissantes). Deux défenses Yokohamas (ᴓ 3mètres) sont indispensables pour un accostage et un amarrage optimals.
+
+
+
+3.6. Equipement des postes d'amarrage
+Le quai Angelo est large et dégage et permet le stationnement des véhicules.
+Il ne dispose pas d'alimentation électrique, ni de grue de manutention. En revanche le branchement en eau est possible.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de BPC
+Pas d’information.
+
+4. CONSIGNES DU PORT
+
+4.1. Autorités du port
+Autorité du port, un capitaine de vaisseau.
+Capitainerie - Harbour Master - Tél. : 22 410 27 695  ou VHF 12, permanence 24h/24h.
+Elle se tient place Eleftherias à côté de la poste en face du port de Mandraki. A la porte d'accès du port de commerce se trouve une permanence d'où l'on peut  téléphoner. Un poste de chef de l’échelon de la marine grecque à Rhodes est en place, il est établi dans les locaux de la capitainerie. Mêmes coordonnées téléphoniques
+.
+4.2. Circulation du personnel
+Pas de restriction particulière. Il n’est pas nécessaire de fournir une liste du personnel à la sécurité du port. Des factionnaires étaient présents en bout de quai la plupart du temps, auprès de barrières installées pendant tout le temps de l’escale. Le filtrage était cependant assez lâche et le contrôle quasi inexistant.
+Mars 2017 - FASM MONTCALM. Des barrières ont été installées sur toute la longueur du bâtiment. Un contrôle est effectué  par la police au bout du quai.
+.
+4.3. Consignes locales
+Le ramassage des ordures est effectué par camion tous les matins, vers 1OHOO.
+En période estivale le ramassage des ordures n’est pas régulier.
+
+Mars 2017 - FASM MONTCALM. Une benne à ordure a été disposée sur le quai le premier jour de l’escale et a été enlevée à l’appareillage.
+
+4.4. Incendie
+La seule consigne en cas d'incendie est de prévenir la capitainerie du port. - Tél. : 22 410 22 220 ou VHF Ch 12 (anglais).
+Tél pompier : 199
+
+4.5. Douane – Police
+DOUANE : généralement, pas de contact avec la douane.
+POLICE : commandant de la police, un colonel.
+Tel : 100. Commisariat 23.297. Intervention immédiate.
+
+4.6. Autorisations diverses
+Les autorisations de plongée et de mise a l'eau d'embarcations sont facilement obtenues par contact direct avec la capitainerie du port (le personnel de quart ne parle pas toujours anglais). 22 410 22 220 ou VHF 12. Un programme de principe des plongées est demande par la direction du port. En juin 2004, ce programme a été fourni par le Cdt lors de sa visite aux autorités portuaires. La plongée reste néanmoins autorisée sous la coque uniquement.
+
+5. RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France à Athènes.
+Agent consulaire : 
+Consul honoraire de France à Rhodes Mme Aliki Moschis-Gauguet
+Auberge de France, Rue des chevaliers
+Tel : 22 410 22 318
+       22 410 33 360
+Port : + 30 6948037200
+Madame Moschis-Gauguet, femme énergique, respectée et cultivée est extrêmement efficace et connaît parfaitement l’ensemble des autorités locales.
+
+b) Militaire
+- Ambassade de France à Athènes -
+7, rue Vassilissis Sophias - 106 71 ATHENES
+Tél. 01/922.66.82 - 922.66.83.
+- Colonel (air), attaché de défense à Athènes-Tél. 69 37 05 43 08
+- Major adjoint AD : 210 724 02 57 / 69 32 19 41 36
+NOTA : Il n'y a plus d'Attaché Naval depuis l'été 1989 et l'Attaché de Défense cumule les deux fonctions. Le seul représentant Marine en Grèce est un O.M.S. adjoint naval.
+Une quinzaine de français vivent dans l'île dont M. Jean GRELAUD ancien pharmacien, restaurateur dans la vieille ville, ainsi que M. Yann MAUGUIERE, charter de croisières à la voile.
+
+c) Personnalités françaises diverses
+Association des amis de la langue française, siège Auberge de France, rue des Chevaliers (Consul Vice-Président).
+Ecole de langue française : 58, Alexandre Dincou (Frères des Ecoles chrétiennes).
+Cours pour enfants à l'Auberge de France.
+Mr Yves Gaurget, president de l’association des francais de Rhodes
+
+5.2. Autorités locales
+
+Contact utile : monsieur Christos D. Zavorianos (Orfanidou 10, Rodos 85100 ; tel 29336), passionné de marine de guerre et président d’une amicale de gens de mer est très serviable et susceptible d’apporter son aide au bâtiment (ex : août 2000 : craignant que le fort ressac n’entraîne des difficultés, il s’est présenté spontanément pour se proposer comme intermédiaire avec les autorités du Port). Sa gentillesse un peu envahissante (il couvre les bords de souvenirs locaux) est récompensée d’une tape de bouche et d’une lettre de remerciement qu’il archive précieusement.
+Il est un intime du CEMM (qu’il appelle volontiers pour le passer au cdt français…), du CEMA et de nombreuses autorités civiles et militaires. Passionné de photo, il offre traditionnellement aux bâtiments une photo légendée, prise lors de l’arrivée, avec un angle de vue présentant en premier plan la statue « la gloire couronnant les guerriers de la Paix » et en arrière-plan le bâtiment. Il est d’usage à l’appareillage de hisser les codes BZ – CDZ (ses initiales), lui permettant d’alimenter un impressionnant press book (présidents français, US…).
+
+5.3. Visites
+Les visites sont rendues aux autorités locales dans l'ordre de préséance. Les cocktails peuvent avoir lieu dans l'auberge de France (propriété de l'état français, restaurée en 1932 et 1980), cadre médiéval prestigieux.
+En période estivale, les activités protocolaires et de représentation sont réduites au maximum.
+Février 2014 : le CDT accompagné de Mme Moschis Gauguet, consule honoraire, a rendu visite aux personnalités suivantes :
+MAHERIDIS Ioannis : président de la région  
+KOUSOURNAS Stahis : maire de Rhodes
+MASTROGIANNIDIS Ioannis : commandant de la marine
+VLAHAKIS Antonis : directeur de la police
+Il a ensuite reçu les personnes suivantes à déjeuner :
+MASTROGIANNIDIS Ioannis : commandant de la marine
+ZAVORIANOS Christos : président de la ligue navale (constat cité plus haut confirmé)
+MOSCHIS-GAUGUET Aliki : consule honoraire de France a Rhodes.
+Une vingtaine de membres de l’association française de Rhodes est venue visiter le bord le vendredi à 16h (présidente de l'association : Mme Corinne Mesnil).
+
+6. TELEPHONES UTILES
+
+Le préfixe depuis une ligne bord avec accès à l’international est le 00 30. 
+L'O.T.E, office des télécommunications de Grèce (ouvert de O6 HOO à 24HOO) à l'angle de la rue Amerikis et Ierou Lohou. Nombreuses cabines téléphoniques à proximité du port.
+Wi-Fi : Restaurant Casa La Femme 25 ou 26 rue Martiou
+Octobre 2013 : Pour le bord possibilité d'avoir six téléphones portables. 
+Transport :
+PAR AIR :
+Tous les jours, 6 vols par jour d'Athènes Heleinikon et davantage dans le sens Rhodes - Athènes.
+N° de téléphone de l'aéroport : 91 771 - 93 838 - 92 839.
+Siège de l'OLYMPIC AIRWAYS : 9, rue Lohou (aéroport 16 km de RHODES).
+Tél. : (O241) 24 571/5  - Réservation : 24 555 - Frêt : 21 992 - 22 532.
+PAR MER :
+Du Pirée à Rhodes et vice versa : 4 fois/semaine (avec escales)
+LOCATION DE VEHICULES
+(Prendre impérativement une assurance tous risques).
+Nombreuses agences de location :
+HERTZ, 1O, rue Griva, tel : 25.888-21.819 (consent une réduction de  3O % aux bâtiments de la Marine Nationale, prendre impérativement une assurance tous risques).
+En Octobre 2013 la location de véhicules s’est faite via le shipchandler qui traite avec l’agence Hertz.
+
+Tarifs : Catégorie A (type Hundai) 35 euros par jour
+            Catégorie B (type Ibiza)      38 euros par jour
+            Mini-Van                             65 euros par jour
+Assurance incluse et kilométrage illimité.
+AVIS, 9, rue Gallia, tel : 92 897.
+Aéroport International, tel : 82 897.
+AUTORENT, 26, rue E Dodekanission, tél. : 24 OO8.
+BUDGET, avenue Lalisson, tél. : 22 5O8.
+A Rhodes les pompes à essence ferment à 19HOO. Il ne reste alors que deux ou trois pompes de garde.
+La société des taxis de Rhodes située place RIMINI (sortie nord de la vieille ville), propose des courses au forfait à bon marché.
+Des lignes régulières de bus desservent l'île, avec une grande régularité et pour un prix modique (à titre d'exemple au moins 10 liaisons avec Lindos).
+Escale du « Cassard » février 2014 
+Une voiture a été louée au profit du CDT par l’intermédiaire du shipchandler. D’une manière générale, plusieurs compagnies proposent des locations à partir de 45 euros par jour.
+
+Nombreux taxis à toute heure et à prix plus intéressants que ceux pratiqués en France. Les taxis peuvent rentrer dans l’enceinte du port.
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+FOURNISSEUR :
+BP MARINE INTERNATIONALE
+METHODE DE RAVITAILLEMENT :
+Par camion. Aucun ravitaillement possible par collecteur de quai.
+RACCORDEMENT :
+Il se fait à l'aide d'un pistolet. Il est nécessaire de démonter le pistolet et de l'enfoncer dans le collecteur de remplissage afin d'éviter des remontées de gazole sur le pont.
+NOTA : le consul possède un raccord d'adaptation pour le ravitaillement des sous-marins.
+Juin 2001 – LV LAVALLEE - Ravitaillement de 50 tonnes de gazole par camions citernes (3 camions de 20 m3). Raccord vissé fournit par le ravitailleur (société EKO). Faible débit (durée 5 heures). 
+
+7.2. Eau
+quantités initiales de 60 Tonnes ont été transmises en m3 à la société délivrancière.
+Le ravitaillement en eau potable est possible par branchement sur le quai. Un compteur est installe sur la bouche du quai.
+Le raccordement est effectue au moyen d'un raccord OTAN (2004), parfois fourni par la compagnie des eaux, mais il peut aussi être nécessaire de monter une manche de 45 avec des serflex sur le raccord fourni par la compagnie des eaux (1998).
+La pression de refoulement peut être faible (2,5 bars - 2004) ou bien au contraire élevée (8 bars - 1997) : le bord remplit ses soutes mais ne peut alimenter le bord en continu. En période sèche, alimentation de 07h00 a 19h00.
+
+7.3. Electricité
+Pas de fourniture d'électricité possible.
+Avril 2015 – TAAPE : un groupe électrogène autonome en provenance du Pirée a été mis à la disposition du bord ; le bord a fourni le gasoil l’alimentant.
+
+8. INFRASTRUCTURES  MEDICALES
+
+8.1. Service sanitaire du port : urgences, ambulances
+Aucun service sanitaire au niveau de la direction du port. Par contre un service sanitaire est en fonction à la préfecture de l'île. Il ne s'est pas manifesté.
+Les urgences sont à adresser à l'hôpital général de Rhodes (cf. 9.4.).
+Ambulance, stationnée à l'hôpital - tel : 1 66.
+Mais de l'avis même de l'hôpital la ligne ne fonctionne pas bien. Il est préférable de composer le 22 410 22 222 (hôpital) et de demander le poste 59 (service des urgences qui gère les ambulances).
+Dentiste, Dr. PAPAZACHARINI, 32, Iroon Politehniou, tél. 24 516. Il est préférable de passer par l'intermédiaire du Consul.
+Juin 2001 – LV LAVALLEE : deux consultations dentaires ont été effectuées dans un cabinet civil (dentiste du consul)(paiement par l’avance consulaire).
+
+Octobre 2013 – DUPUY DE LOME : 1 RDV dentaire et 1 RDV de kinésithérapie ont été effectués en ville. Les RDV ont pu avoir lieu malgré l’arrivée en escale un vendredi, veille de week-end prolongé (fête nationale). Le roulage a été pris en compte par le shipchandler et le paiement s’est fait par l’avance consulaire.
+- 1 MEDEVAC (P3) a été réalisé depuis Rhodes. L’aéroport n’a pas de médecin dédié. S’il existe un doute sur la capacité de l’intéressé à prendre le vol, la décision sera prise par un médecin de l’hôpital de Rhodes.
+
+9.4. Hôpitaux et formalités d'admission
+Août 2000 : hopital general de Rhodes 
+Numéro en cas d'urgence : 22 410 22 222
+Standard : 22 410 80 000 
+HOPITAL MILITAIRE DE RHODES
+Situé dans la banlieue sud-est de la ville.
+Existence "secrète" du fait de la non-militarisation de l'île. Officiellement, il s'agit donc d'un hôpital pour les "unités de la police" et qui ne peut de ce fait accueillir de marin français.
+
+9. DISTRACTIONS
+
+Sport
+Un stade avec terrain de football et basket.
+Courts de tennis dans les hôtels.
+Location de planche à voile sur toutes les plages aménagées. Un loueur de planches et de jet-skis se trouve non loin du port, sur la route menant à l’aéroport sur la côte ouest.
+Ski nautique praticable à Ialissos et à Lindos.
+Golf - route de Lindos (23 km de Rhodes) - Club Afandou (18 trous) - Téléphone : 51.451.
+Avril 1999 - CDT BOUAN - Les remparts du château sont un lieu agréable pour courir à proximité du port.
+Mars 2017 – FASM MONTCALM
+Match de rugby à 15 le 05/02 à 14h contre l’équipe Attica Springboks Rugby d’Athènes. 
+Ce groupe, se déplace volontiers partout en Grèce et est très preneur de rencontres sposritves.
+POC :  Anna Gounari / President Attica Springboks Rugbywww.atticaspringboks.gr / gounari1@otenet.gr
+τηλ  + 30 2106254023   εσωτερικο 14
+
+Clubs officiers - Foyers du marin
+Pas d’information.
+
+Excursions
+UNE ILE DU DODECANESE - RHODES
+Rhodes, capitale de l'île est une ville de plus de 80 OOO habitants, située à la pointe nord de l'île. La cité nouvelle et la ville ancienne nettement délimitées deviennent un grand centre de tourisme qui, d'année en année, prend plus d'importance. Nous conseillons aux touristes faisant une escale à Rhodes, de consacrer la majeure partie de leur temps à la visite du Collachium, de la vieille ville et des remparts.
+LE COLLACHIUM
+Il était le quartier habité par les Chevaliers, où se trouvaient le palais des grands maîtres, la cathédrale Sainte-Marie d'origine byzantine, les "auberges" ou résidences de chaque "langue" qui pour la plupart s'alignaient dans la rue des chevaliers. Cette dernière évoque fidèlement l'aspect architectural d'une importante artère du XVème siècle.
+L’auberge de France qui s’y trouve est également le consulat.
+
+LA VIEILLE VILLE
+L'on remarquera la porte de la marine (1478), le tribunal de commerce (bel édifice du XVIème siècle), l'archevêché (XVème siècle).
+LES REMPARTS
+L'enceinte extérieure de Rhodes se développe sur un circuit d'environ 4 km de longueur. Elle remplaça l'enceinte byzantine et fut construite dès le début du XIVème siècle et sans cesse remaniée depuis. On remarquera la porte d'Amboise, la tour Saint-Georges, la petite mosquée Hamza-Bey, la tour Sainte-Marie, la porte de Koskinou.
+LA VILLE NOUVELLE
+Elle montre une intéressante réalisation moderne en matière d'urbanisme.
+LA VILLE ANTIQUE
+Construite à partir de 408 avant J.C., on visitera particulièrement le stade, le théâtre, les ruines d'un temple d'Apollon.
+Le célèbre colosse de Rhodes, gigantesque statue dédiée à Hélios, le dieu solaire, se serait élevé à Mandraki, sur le site où les croisés bâtirent le port Saint-Nicolas. On sait que cette statue de bronze fut célébrée par les anciens comme l'une des sept merveilles du monde. Elle sortit des mains de Charès de Lindos, disciple de Lysippe et de ses fondeurs entre 304 et 292 AV. J.C. Le colosse fut renversé par un tremblement de terre en 227 AV.J.C. et, en application d'un oracle de Delphes, il ne fut pas relevé. Lors de l'invasion arabe de 654, ses débris furent vendus à un juif, en SYRIE où leur transport nécessita 900 chameaux.
+LES PLAGES
+En plus de son patrimoine historique, la capitale a la chance de disposer de deux immenses plages de galets plats. Les plages, situées de part et d’autre du Cap Mili, à la pointe de l’île , offrent une vue panoramique sur la Turquie. A l’Ouest, la baie de Trianda file sur 10 km. A l’est, la plage longeant la rue Cos s’étend jusqu’au port de la ville. De taille plus modeste, elle a cependant l’avantage d’être plus proche de la vieille ville et d’être abritée des vents soufflant l’été vers le nord-ouest. Toutes deux se rejoignent au niveau de l’aquarium, placé à l’extrémité du centre-ville moderne.
+LA TOUR DE L’HORLOGE
+Ouvert tous les jours de 09h à 01h l’été, sinon jusqu’à 17h. Entrée 6 Euros avec une boisson gratuite sur la terrasse du café, réductions et gratuit pour les enfants.
+Depuis le sommet de l’horloge, la vue panoramique sur la ville est magnifique.
+LES COLONNES DU CERF ET DE LA BICHE
+Elles marquent l’entrée du port de Mandraki. On a longtemps pensé que c’est à leur emplacement que le Colosse de Rhodes posait ses pieds pour s’élever à 31 mètres de hauteur (un immeuble de 12 étages). Une thèse battue en brèche par tous les archéologues.
+
+LE RESTE DE L'ILE
+-Trianta
+Autrefois appelée Ialyssos, c’était, avec Lindos et Kamiros, l’une des trois grandes cités prospères de l’île. Il ne reste plus grand-chose de l’antique acropole sur la colline Filerimos. Visitez tout de même, juste à côté, l’intéressante église de la vierge de Filerimos, construite par les Chevaliers au XVè siècle. L’église et le monastère adjacent ont été édifiés à l’emplacement d’un temple d’Athéna du IIIè siècle avant J.-C. L’immense plage de la ville moderne de Ialyssos, Trianta, à 13 km de la ville de Rhodes, est le centre par excellence de l’hôtellerie touristique de luxe.
+-Kalithea
+A 10 km de Rhodes-Ville. Dans un paysage sauvage, ce village près de la mer est entouré d’une pinède. Vous pouvez y voir les vestiges d’une station thermale aménagée par les Italiens
+en 1929. Ambiance rétro. Consacrez quelques heures à une balade autour des thermes de Kalithea.
+-Afandou
+A 20 km de Rhodes, un très vieux village construit de façon à ne pas être visible (afando) des pirates. S’y trouve également un parcours de golf.
+-Tsambika
+A 29 km de Rhodes, une très belle plage de sable où l’on trouve également un monastère byzantin qui domine le mont Tsambika. Vue panoramique splendide. Vous pourrez faire une partie du chemin en voiture, mais il vous faudra parcourir les 15 dernières minutes à pied.
+-Epta Piges
+Pour atteindre Epta Piges, il vous faudra quitter la grande route Rhodes-Lindos et rentrer dans les bois.Ce petit coin de verdure situé à l’abri de la côte doit son nom aux sept sources de l’endroit. Belle promenade entre fraîcheur et végétation.
+-Archangelos
+Village renommé pour ses manufactures de tapis et de bottes, il attire de plus en plus de touristes, peut-être à cause de sa forteresse, de ses jolies ruelles blanches autour de l’église. Il commence à déborder de tavernes et de boutiques.
+-Haraki
+A 40 km de Rhodes-Ville, c’est le port des villages de Malona et de Massai. Sur un rocher à gauche se trouve la forteresse médiévale de Feraklos dominant la mer. A proximité d’Haraki, une multitude de plages sont accessibles par des sentiers au départ de la route pour Lindos et méritent d’être visitées, car elles sont souvent un peu plus calmes qu’ailleurs au nord-ouest.
+-Lindos
+A 46 km de la capitale, c’est peut-être le plus bel endroit de l’île. Vous pouvez difficilement rester insensible au charme de ce promontoire coiffé d’une citadelle médiévale ocre avec, en contrebas, le village fleuri et ses maisons blanches décorées de manière traditionnelle.
+L’endroit est habité dès l’époque préhistorique. Au VIè siècle, Cléobule un tyran éclairé qui compte parmi les 7 sages de Grèce, embellit le sanctuaire du Xè s. dédié à Athéna. Les Byzantins et les Chevaliers de Saint-Jean ont fortifié la ville en y construisant une imposante citadelle.
+Vous trouverez aussi deux plages, de part et d’autre de l’acropole. A gauche, celle connue sous le nom de « plage de Lindos » est la plus fréquentée, mais idéale pour surfer. A droite, la plage de Saint-Paul est étroite et plus sauvage.
+-Lardos
+Le petit hameau commerçant de Lardos, avec sa plage à proximité, peut-être un bon point de départ pour l’exploration du sud de l’île. A l’intérieur des terres, se trouve le très beau village de montagne d’Asklipios, riche de plusieurs musées, d’une église, d’une forteresse. 
+-Prassonissi
+La pointe de l’île. La presqu’île est reliée à la terre par une grande étendue de sable. Celle-ci est bordée de chaque côté par la mer : à l’est la mer est calme, à l’ouest elle est agitée. Avec ses dunes de sable et un phare habité, c’est un endroit magique. En hiver, lorsque les eaux montent, le village se détache du littoral et devient une île. Ecole internationale de surf et spot de kitesurf et de planche à voile renommé.
+-Mont Philerimos - A 15 km de Rhodes-Ville. Un sublime cloître médiéval sur une colline boisée, ainsi qu’une église byzantine souterraine. De la grande croix la vue est superbe.
+
+L'agence de voyage MOSCHATOS TRAVEL, 10, rue Carpathou - tél. 22 866 propose des excursions. Prix intéressant si on remplit le bus de 5O places forfaitairement facturé.
+
+Spectacles
+SON ET LUMIERE
+Des spectacles son et lumière sont organisés chaque année dans le parc de la citadelle. Une représentation est faite en particulier en français le mercredi et le dimanche à 20h15. Prix 1000 drachmes. "Son et lumière" du 1er avril au 31 octobre tous les soirs au "théâtre antique" dès le début de juin.
+Toutes les distractions d'une ville entièrement tournée vers le tourisme (dancings, discothèques, tavernes avec orchestre de musique locale).
+Tous les grands hôtels de première classe possèdent des night-clubs. Nombreuses boîtes de nuit dans la ville moderne.
+
+Hôtels Restaurants
+HOTELS 
+Nombreux hôtels de toutes les catégories.
+RESTAURANTS
+ADAMS - dans le nouveau marché : accueil très sympathique du patron qui vous offre l'ouzo et vous fait goûter avant de choisir. Plats copieux - prix raisonnables.
+TAVERNA PYTHAGORAS - 22 Pythagoras Street - Ippocartous square - Tenu par un Grec ayant vécu trois ans en France (Agen).
+CASA CASTELLANA
+ALEXIS (fermé le dimanche)
+Taverne du Dodécanèse (ancien quartier juif), spécialités de poissons.
+Taverne SOCRATES (ancien quartier turc - cuisine rhodésienne).
+MYCONOS - 31 vas Konstantinou Street - tél. 27 287 - La meilleure table et un service de premier ordre.
+CYRPUS TAVERNA - 38 Ialyssos avenue - Tél. 32 574 - Spécialités
+chyprio-grecques (plus modeste).
+PALOMA - route de Lindos (par la côte), type taverne avec orchestre (musique grecque), cuisine de qualité, accueil sympathique mais bruyant.
+Restaurant L'AUBERGE BISTROT, 21 rue Praxitelous (vieille ville près de la porte Kostinou) tél. 34292, tenue par M. GRELAUD (français), cuisine française.
+Restaurant MELAS, 6 rue Orpheos dans la vieille ville, taverne grecque traditionnelle, cadre sympathique ou il est possible d'organiser des sorties, bon rapport qualité/prix 
+Juin 2001 - Il existe un nombre très important de restaurants à Rhodes comme dans toute ville touristique. Les prix et la qualité sont corrects. Privilégier ceux situés dans la vieille ville pour leur cadre.
+ELLINIKON RESTAURANT – 6 rue Papanikolaou Spécialités grecques, poissons, grillades
+TAVERNA PYTHAGORAS « Chez Tonton »- 22 rue Pythagoras  - Tenu par une famille francophone d’origine grecque – Poissons, grillades, langoustes
+ALEXIS (fermé le dimanche) – 18 rue Sokratous www.alexis-restaurant.com – Spécialités de poissons
+
+Cérémonies et fêtes locales
+Deuxième quinzaine de février - fête et carnaval masqué précèdent le carême.
+Journée du 6 mars– présence de hautes autorités grecques – président de la république Pavlopoulos - CEMA Amiral Apostolakis – CEMAT – Ministres du gouvernement grec.
+Le président de la République est célébré en tant que citoyen de RHODES. Les clés de la cité lui sont remises.
+Journée du 7 mars : Célébration de la réunification du Dodécanèse. Programme de principe :
+10h00 : cérémonie religieuse / discours / dépôt de gerbe
+11h00 : défilé terrestre et meeting aérien
+12h00 : cocktail
+En raison de ces manifestations, la densité de forces de police dans la ville est particulièrement élevée.
+Pâques Orthodoxe.
+30 juillet - fête de Saint-Saulas.
+15 août - fête de Crémastie.
+Ce sont des cérémonies traditionnelles de l'église orthodoxe pendant lesquelles les Rhodiens exhibent des costumes régionaux et présentent des danses populaires.
+28 octobre – seconde fête nationale grecque.
+
+CULTES – CIMETIERES
+Cinq cimetières (2 orthodoxes, 1 catholique, 1 musulman, 1 israélite) pas de cimetière français.
+Toutefois au cimetière catholique de Rhodes se trouvent les tombes de 13 marins du croiseur léger "INDIEN" torpillé par un sous-marin allemand en septembre 1915 devant le port de Rhodes. Le commandant du croiseur-auxiliaire l'INDIEN était le Lieutenant de Vaisseau FORGET.
+Il est d’usage que les commandants des bâtiments français en escale déposent une gerbe sur ces tombes au cours d’une brève cérémonie militaire, en présence des autorités consulaires et locales.
+L’appendice joint fournit quelques éléments historiques.
+Octobre 1998 - BERRY : Cérémonie à la mémoire des marins de l'INDIEN. Rappel bref de l'historique de l'INDIEN. Dépôt de gerbe par le commandant. Le gardien du cimetière a diffusé "La Marseillaise" sur son radio-cassette.
+Avril 1999 - Tourville et CDT Bouan - Cérémonie à la mémoire des marins de l’Indien. Dépôt d’une gerbe par une délégation sans armes des deux bâtiments.
+
+Mars 2011 – EV JACOUBET : Cérémonie à la mémoire des marins de L’INDIEN : rappel de l’historique de L’INDIEN, sonnerie aux morts, minute de silence, Marseillaise diffusée par le radiocassette du gardien, dépôt de gerbe par le commandant et la consule honoraire. 
+Allocution du commandant :
+Officiers, officiers mariniers, quartiers maîtres et matelot du Jacoubet, nous sommes réunis aujourd’hui en mémoire des marins du croiseur auxiliaire L’INDIEN.
+Lors du premier conflit mondial, le navire, alors petit paquebot mixte nommé INDIANA portant sans droit le pavillon américain et se livrant à la contrebande d’armes, est contrôlé en avril 1915 par un bâtiment de la Marine Nationale et saisi comme prise de guerre. Il est rebaptisé l'INDIEN. Au mois de juin 1915, il est armé en Egypte à Port Saïd comme croiseur-auxiliaire. Long de 85 mètres, jaugeant 1800 tonnes, armé de deux pièces de 65mm et de deux pièces de 47mm prélevées sur le JAUREGUIBERRY, son équipage était de 60 hommes.
+Affecté à la 3ème escadre et placé sous les ordres du LV FORGET, Il patrouille en Méditerranée orientale le long des côtes Syriennes. L’INDIEN se distingue alors particulièrement pour sa hardiesse, modifiant son aspect pour débusquer les agents ennemis, débarquant les escouades aux endroits les plus imprévus, luttant à la fois contre les forceurs de blocus et les trafiquants d’armes et recherchant les sous-marins allemands.
+Le 8 septembre, au mouillage devant Rhodes au retour d'une patrouille, une explosion formidable retentit sur l'avant de la passerelle. L'INDIEN vient d'être torpillé par le sous-marin allemand U34. Eventré, il pique du nez. L'impact a eu lieu dans les soutes à munitions. Le bâtiment coule en mois d'une minute.
+Le 15 octobre de cette même année 1915, les rescapés pouvaient lire au journal officiel une citation à l’ordre du jour de l’Armée navale :
+"Est cité à l'ordre du jour de l'armée le croiseur-auxiliaire l'INDIEN :
+Après une croisière dangereuse et utile, a été coulé au mouillage de Rhodes, le 8 septembre 1915, par un sous-marin ennemi. Tout le personnel a fait preuve de calme et de sang-froid."
+13 marins périront dans cette tragédie. Ces français sont morts au combat, ont servi leur patrie jusqu'au bout et méritent notre respect.
+Messieurs, saluons la mémoire de nos camarades. 	
+"Bas les bonnets. Sonnerie aux morts suivie d'une minute de silence. Dépôt de gerbe.
+
+Le 28 octobre 2013, à l’invitation de l’attaché de défense et du consul honoraire, une délégation du Dupuy de Lôme a déposé une gerbe au mémorial de l’Indien à l’issue des cérémonies de la fête nationale grecque.
+
+### SOURCE: amers (NXPowerLite).ppt
+Entree du port d’Acandia
+Jetée Nord Est du port d’Acandia
+Aménagement du port d’Acandia
+Partie Sud
+Partie Sud Est
+Akra Loimokathartiriou
+aquarium et phare d’Akra Mylon
+Beffroi 
+Fort Agiou Nikolaou 
+Cap Zonari et aquarium
+Moulin a vent du port de Mandhraki
+Château fort
+Clocher San Giovanni et palais du gouverneur
+Fort San Nicola
+Coupole
+
+### SOURCE: quai (NXPowerLite).ppt
+Quai San Angelo
+Partie Nord
+Partie Sud Est
+Quai San Angelo
+Yokohama et amortisseurs
+
+### SOURCE: moyens (NXPowerLite).ppt
+Gardes cotes
+Pilotine
+Remorqueur

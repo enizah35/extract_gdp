@@ -1,0 +1,549 @@
+### SOURCE: Lattaquie.doc
+
+Guide particulier du port  Lattaquié
+(Syrie)
+
+Edition : 1992  
+                                               
+Dernière correction :                                     
+Juin 2003
+
+Derniers Bâtiments ayant fait escale dans ce port :
+GERMINAL:                                                               Juin 2003
+CDT BIROT :					Mai 2010
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+La Syrie 
+La Syrie s'étend sur 185 OOO km² et comprend 7 millions d'habitants. Elle est bordée au nord par la Turquie, à l'Est par l'Irak, au Sud par la Jordanie, à l'Ouest par Israël et le Liban.
+La Méditerranée la lie au monde occidental. Son littoral au sable fin doré, baigné de couleurs et de chaleur s'étend sur 183 km.
+La Syrie belle en toutes saisons, pétrie de lumière et de chaleur présente des visages multiples enchanteurs et fascinants.
+Cette terre chargée d'histoire, charnière de l'Orient et de l'Occident, berceau des vieilles civilisations, n'a pas cessé d'intriguer les archéologues et les savants.
+L'histoire de la Syrie, son passé riche en civilisations, en traditions et en culture a fait sa renommée touristique. Les monuments historiques et les vestiges qui jalonnent la Syrie sont des témoins de la vie sociale, religieuse, militaire et artistique.
+Les dates clés de l'histoire de la Syrie sont les suivantes :
+de 3000 av. J.C. à 1700 av. J.C. : civilisation d'Ugarit - Mari - Sumer ;
+1700 à 1200 av. J.C. : Empire hittite ;
+333 av. J.C. : conquête de la Syrie par Alexandre ;
+64 av. J.C. : la Syrie devient province romaine ;
+630 ap. J.C. : la Syrie est arrachée à l'empire byzantin par les Arabes ;
+1098 ap. J.C. : prise de Jérusalem par les Croisés. La Syrie reste sous la domination des Chrétiens occidentaux jusque vers 1300.
+1300 à 1918 : occupation ottomane ;
+1920 à 1946 : mandat français.
+De nos jours, la Syrie compte un peu plus de 12 millions d'habitants. En 1992, l'armée emploie 400 000 hommes et peut mobiliser autant de réservistes. Le pays qui vit en état de guerre depuis 1948 dispose de puissantes forces policières. La défense absorbe les trois quarts du budget.
+Le président Al-Assad, au pouvoir , bénéficie de l'appui du parti Baath qui domine la vie politique en Syrie. Le président tente de sortir son pays de l'isolement. Cette nation multiconfessionnelle et socialiste ne finit pas de surprendre. On compte pour ne citer que les religions principales : 65 % de musulmans sunnites, 12 % d'alaouites et 10 % de chrétiens.
+A noter que depuis la guerre du Golfe en 1991, la Syrie tente de se rapprocher des nations occidentales.
+La Syrie étend son domaine d'influence dans la région par le contrôle notamment du Liban. Elle n'entretient pas de bonnes relations avec ses voisins (Turquie, Irak) et Israël demeure l'ennemi privilégié.
+LATTAQUIEH
+200 OOO habitants, premier port syrien. Lattaquieh est le port militaire le plus important de Syrie. En 1992, il y avait présent au port 10 vedettes lance-missiles OSA II, un dragueur de mines de type NATYA, un patrouilleur type T43 et le bâtiment-école "AL-ASSAD".
+Lattaquieh, centre économique, a également vocation touristique. L'agglomération ne possède pas en soi de caractère distractif particulier mais elle constitue une excellente base d'excursions à travers la Syrie maritime.
+Ancienne Laodicée, la ville est bâtie depuis 23 siècles.
+On y a découvert des ruines de l'époque romaine (2ème siècle après J.C.) dont le Tétraphyle, les 4 colonnades du temps de Bacchus, les cimetières, le lion colossal en pierre (actuellement au musée de Damas).
+Lattaquieh est aujourd'hui un des grands débouchés de la Syrie sur la Méditerranée. Son climat est doux et tempéré (été 32° à 25°, hiver 12° à 2°).
+Lattaquieh est à : 365 km de Damas - 183 km d'Alep - 200 km d'Homs - 90 km de Tartous.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D6 (édition 1981)
+Livre des feux DE (édition 1992)
+Cartes françaises n° 7513
+Carte anglaise n° 1036.
+-  MARNE (2000) : Le passage de la navigation de la cartouche C vers la cartouche B (carte 7513 – INT 3669) est délicat, car la position des amers varie légèrement d’une cartouche à l’autre.
+
+2.2. Caractéristiques particulières
+La côte est bien découpée et l'écho radar excellent. D'autre part, les bâtiments en attente devant Lattaquieh, constituent un excellent repère.
+Les seuls amers remarquables sont le phare de Ras Ibn Hâni (portée de nuit 12 nautiques), visible de jour à 10 nautiques) et le silo bleu et jaune du port de commerce (visible de jour à 10 nautiques). On aperçoit également très bien le Marabout de la pointe Ras el Kneda près de l'endroit où est échoué un navire de commerce.
+L'approche du port est assez délicate car les amers remarquables sont peu visibles. Outre le silo très remarquable, le fort d'El Burj surmonté d'une maison blanche est un peu visible à environ 4 nautiques.
+L'accès obligatoire au port se fait par un chenal long de 12 Nq orienté au 090, large de 2 nautiques, indiqué dans les instructions nautiques. Le feu de la jetée, (isophase vert) n'existe plus et la bouée rouge est un simple coffre non éclairé.
+La bouée BRB dans le 275 du feu vert de la jetée à 1,6 Nq marquant un fond de 12,6 m sur les cartes 5970 et 1036 (GB) n'existe plus.
+Par fort vent d'ouest, le port peut être fermé. Une houle assez courte vient en effet en compliquer l'accès, le virage vers le sud est difficile à négocier par mer de l'arrière et vitesse faible.
+.Il existe un alignement d’entrée dont le relèvement n’a pas été observé, qui se trouve dans l’est/sud-est du pylône vert sur la jetée du port. Cet alignement est formé par deux pylônes noirs comportant une bande blanche, verticale avec un voyant cylindrique blanc.
+A 10 Nq des côtes, on aperçoit le château d’eau dont la position est bien approximative (ne pas s’en servir comme amer). L’hôtel MERIDIEN se distingue également bien (forme de vague). L’alignement est visible assez tardivement : l’amer antérieur se détache bien, en revanche, l’amer postérieur se distingue très mal, il se fond sur des immeubles sombres.
+Les amers remarquables se distinguent tardivement et certains, tel que le château d'eau, ont des positions apparemment approximatives. Le coffre, sensé remplacer la bouée rouge d'entrée, était inexistant. L’alignement d’entrée au 115,6° constitué de deux panneaux noirs à bande verticale blanche est bien visible. 
+Amers remarquables non portés sur la carte :
+  
+position approximative
+visible à
+
+stade
+35°33,6N  035°44,6E
+10 Nq
+
+hôtel pyramidale
+35°35,2N  035°44,3E
+5 Nq
+
+château d’eau
+35°33,2N  035°44,9N
+10 Nq
+
+Tour grise (en construction)
+35°34,0N  035°44,5E
+13 Nq
+
+bouée latérale bâbord
+35°32,2N  035°42,2E
+2 Nq
+
+Trois coffres dans le nord- est du feu vert de la jetée à 0.3 Nq axés au 333,5.
+Un alignement d’entrée axé au 120° de tours carrées noires avec une bande verticale blanche et le haut blanc.
+De nombreux bâtiments sont embossés côté Est de la jetée.
+
+2.3. Mouillages extérieurs
+De nombreux bâtiments sont mouillés en attente d'un poste à quai juste devant l'entrée du port. Le poste de mouillage est indiqué par le pilote.
+
+2.4. Heure en service
+L'heure légale en service est l'heure BRAVO.
+
+2.5. Veille radio
+La station de pilotage (Lattaquieh Port Control) assure la veille et le trafic sur VHF canal 16.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Le salut à la terre est effectué juste avant l'entrée dans le port. Une batterie de salut ou située sur une plage près des réservoirs à pétrole au nord du port, occasionnellement le navire école Al Assad  répondent au salut. 
+En 2003, une fanfare était présente sur le quai, à l'accostage et à l'appareillage. Quatre amiraux sont montés à bord dès l’accostage pour souhaiter la bienvenue.
+
+3.2. Pilotage
+Il existe plusieurs pilotes qui parlent plus ou moins bien le français ou l'anglais. L'embarquement du pilote a lieu pratiquement à l'intérieur des jetées. Contact avec le pilote sur 16, dégagement éventuel sur 17.
+En 1997, à l’arrivée, le pilote a voulu prendre en contrôle serré la manœuvre : la lui laisser n’aurait pas été judicieux car il ne connaît pas les réactions du bâtiment. Au départ, il ne commandait les remorqueurs qu’à la voix et au geste. Rapidement, il a été débordé, devant traverser sans cesse la passerelle, courant d’un aileron à l’autre et ayant du mal à se faire comprendre par le remorqueur placé à l’arrière. Très tôt, le commandant a manœuvré en parallèle de l’action du pilote, et selon son propre avis, laissant croire au pilote qu’il suivait ses instructions : utilisation délicate mais finalement efficace.
+En 2000, à l’arrivée le pilote a embarqué à l’extérieur de la jetée, le bâtiment étant venu en route sur l’alignement. Au départ, il a quitté le bord à l’intérieur du port. Pour les deux mouvements le pilote était le même : peu compétent et manœuvrant le(s) remorqueur(s) à la voix et au sifflet.
+En 2003, les contacts VHF avec les autorités du port et le pilote ont été très laborieux. Le pilote a embarqué à l’intérieur du port. A l’appareillage, le pilote ne s’étant pas présenté, le Germinal a appareillé sans.
+
+3.3. Remorquage
+Plusieurs remorqueurs sont utilisables dans le port de Lattaquieh. Ils sont en bon état et travaillent bien, en pousseur ou en traction. Ils sont commandés par les pilotes de la voix et du geste (prévoir un porte-voix).
+Il existe également des embarcations de lamaneurs pour porter les aussières à terre.
+-  Avril 2000 – les deux remorqueurs, utilisés lors de l’appareillage du port de Lattaquie, ont été pris en flèche à l’avant et à l’arrière (remorques fournies par le bord). Ils ont été commandés au sifflet par le pilote. Utilisation efficace dans des conditions très favorables (météo et faible encombrement du port.).
+-  MARNE (2000) : Pour l’accostage, un seul remorqueur (donné pour 800 Cv ) était présent. Sur les 4 remorqueurs du port, 3 étaient en panne. Le remorqueur ne possède pas de VHF, il s’est positionné en final pour coller le bâtiment (pousseur au centre du bâtiment). Pour l’appareiillage, deus remorqueurs étaient présent : l’un pris en flèche avant, l’autre en tireur sur tribord arrière. Au début de la manœuvre, alors que le bâtiment commençait à l’écarter du quai, le remorqueur de l’arrière a largué sans prévenir la remorque sous tension. La manœuvre d’évitage dans le port s’est poursuivie avec l’aide des machines et du fléchard avant. La coordination pilote/remorqueurs est très mauvaise en raison de l’absence de VHF sur les remorqueurs.
+- GERMINAL (2003) : un seul remorqueur était présent. Il a été laissé en stand by sur l’arrière bâbord (accostage tribord au quai des passagers avec 8 nds de vent décollant).
+
+3.4. Conditions d'accostage
+Le port est encombré. Certains bâtiments sont embossés, arrière amarré à la jetée brise-lames dans sa partie Nord.
+Un dock flottant (120m x 30m) se trouve amarré dans le coude de la grande jetée.
+Au quai des passagers, les grues sur rails sont très proches du bord (le MONTCALM a dû mettre des défenses pour s’en protéger durant sa manœuvre d’accostage).
+Le quai lui-même est bien défendu et les fonds y sont sains.
+
+3.5. Amarrage
+L'amarrage au quai principal ne présente aucune difficulté.
+Le quai est droit en maçonnerie et bien équipé. (bollards tous les 20 m - défenses légères).
+En raison de l'encombrement du port, il est certain qu'un poste à quai est une faveur surtout pour un séjour de plusieurs jours.
+Le quai des passagers est droit et équipé de défenses tous les 5m et de bollards tous les 20 m.
+Au nord de l’alignement, devant le terminal pétrolier, il y 6 coffres.
+MARNE (2000) : La MARNE était accostée au poste n° 10, bâbord à quai. Les fonds sont cohérents avec les valeurs de la carte (11 mètres).
+
+3.6. Equipement des postes d'amarrage
+Les quais sont bien équipés. Ils disposent de grues mobiles plus ou moins modernes.
+En outre le port dispose de deux grues flottantes de forte puissance.
+Il n'y a pas de ras débordoirs. Pour les bâtiments munis d'ailerons de stabilisation, les défenses Gibraltar sont suffisantes compte-tenu du fait que les quais sont accores.
+Le port ne fournit pas de coupée de quai.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Pas d’information
+
+4.2. Circulation du personnel
+Aucune restriction à la circulation du personnel sur le territoire syrien.
+L'accès au port est tenu par un poste de garde, composé de miliciens qui contrôlent l'identité des personnes.
+L’accès dans le port ne pose pas de problèmes particuliers pour les marins qu’ils soient à pied ou en taxi, vraisemblablement en raison de consignes venant des autorités portuaires.
+Avril 2000 – Les déplacements individuels des permissionnaires en-dehors de Lattaquie n’ont pas été encouragés par la marine syrienne, a priori par peur d’incidents et non par volonté politique. Ils n’ont cependant pas été interdits.
+MARNE (2000) : Aucune restriction à la circulation du personnel par les autorités syriennes. Les permissionnaires isolés ont été interdits par CECMED en raison des événements en Israël.
+GERMINAL (juin 2003) : La circulation du personnel s’est limitée à la seule ville de Lattaquié en dehors des excursions organisées. L’utilisation des bicyclettes a été proscrite compte tenu des dangers liés à la circulation routière.
+
+4.3. Horaire des permissionnaires
+Avril 2000 – G.L – les découchés ont été autorisés et aucune limite n’a été fixée pour la rentrée des permissionnaires. La liste du personnel avec le nom de l’hôtel a été fournie quotidiennement à la marine syrienne. 
+MARNE (2000) : La rentrée des permissionnaires a été fixée à 01h 00 par le bord.
+GERMINAL (juin 2003) : La dernière rentrée des permissionnaires a été fixée à 01h00, à l’exception d’une journée où elle a été fixée à 07h30. contrairement a ce qui avait été dit initialement, l’accès au port est permanent.
+
+4.4. Tenue des permissionnaires
+La tenue civile est autorisée durant l’escale.
+
+4.5. Patrouilles - Lieux interdits
+Aucune patrouille n'est demandée. La ville est suffisamment sillonnée par des patrouilles de police ou de l’armée pour maintenir le calme en permanence. Pas de lieux sont interdits ; éviter cependant les abords du port militaire (hommes en armes).
+
+4.6. Consignes locales
+La circulation des véhicules "marine" embarqués est subordonnée à l'accord des autorités syriennes.
+Deux officiers de liaison et un interprète sont présents pendant toute l’escale.
+
+4.7. Incendie
+Numéros de téléphone utiles :  Standard : 24096
+PC SECURITE : 23900/23901 ; demander le poste 512 : on n'est pas certain d'y être compris en français ou en anglais - Prévenir en arrivant.
+Pour lutter contre l'incendie, le port militaire dispose de 4 camions pompes dont 3 sont dans un état ancien, ainsi qu’un véhicule incendie MERCEDES relativement récent.
+
+4.8. Douane – Police
+Plusieurs postes de police sont situés à l'extérieur du port. La douane est inexistante. En cas de problème, s'adresser aux autorités françaises.
+
+4.9. Autorisations diverses
+Plongée : les autorisations de plongée sont directement prises en compte par l'officier de liaison. Celles-ci s’effectuent en présence de plongeurs syriens 
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+L’ambassade de France se trouve à Damas.
+Adresse : rue espace / ayoubi – BP 769 - DAMAS - tél. : 00 963 11 333 98.74 (de France).
+La France est représentée à Lattaquieh par M. AL CHARIF ZAID EL FADEL, consul honoraire.
+Les ressortissants français établis à Lattaquieh sont administrés par le consulat de France à Alep qui n’est pas partie prenante pour l’organisation des escales de bâtiments.
+Il existe un consulat de France à Alep mais ni Lattaquieh, ni Tartous n'en dépendent. Immeuble Fatari - quartier Sebil - BP 768 Alep.
+b) Militaire
+L'attaché de défense réside à DAMAS et peut être joint au n° de Tél. de l’ambassade de France. 
+
+5.2. Autorités locales
+Amiral, commandant les forces navales de la république arabe syrienne : Amiral Waouel Nasser
+l’amiral commandant adjoint de la force navale, Amiral Mohamed Ibrahim al Ali;
+l’amiral chef d’état-major de la force navale, Amiral Hassan Abou Assali ;
+Gouverneur de la ville, M. Mouhsen ALKHAEIR ;
+Le gouverneur du gouvernorat et province de Lattaquieh, Monsieur Mounaim EL HANOUNI
+le préfet ; 
+le Général de division chef régional de la police: Monsieur Mansou EL SALAMAT.
+Gouverneur de Lattaquie, M Al Fares
+Général de brigade Ibrahim Abou Quffe, chef de la police de Lattaquie
+
+5.3. Visites
+Des visites officielles sont rendues à l’amiral, commandant en chef les forces navales, et au gouverneur du district. Elles font l’objet de visites en retour à l’occasion du déjeuner officiel.
+Le médecin-major rend également une visite de courtoisie au directeur de l’hôpital militaire, suivie d’une visite de cet établissement..
+GERMINAL (2003) : Des visites officielles ont été rendues au commandant la Marine et au gouverneur de Lattaquié. Un déjeuner officiel à bord a eu lieu en retour des visites.
+- commandant en second de la marine : VA Mohammad Kassem
+- gouverneur de Lattaquié : Haj Moussa Zahed Said (ancien général de l’armée de terre)
+- ambassadeur de France : M. Jean-François Girault
+- attaché de défense :  Colonel Luc Batigne
+- première secrétaire chancellerie politique : Mlle Sabrina Grenet
+- La marine syrienne a reçu une délégation de 30 marins du Germinal à dîner. Des cadeaux ont été remis au commandant, au commandant en second et à 3 représentants du personnel.
+
+5.4. Presse et information
+On trouve un échantillon varié de journaux :
+Quotidien libanais en langue française : l'"Orient du Jour".
+Quotidien en langue anglaise : "Syrian Time".
+Quotidien syrien de Lattaquieh : "Al Wahda" (l'unité).
+
+MARNE (2000) : Une interview télévisée de l’amiral et du commandant, ainsi qu’une interview par un journaliste de la presse écrite ont eu lieu.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie en cours en Syrie est la livre syrienne ; divisée en 100 piastres.
+Seuls les billets de valeur supérieure à 5 LS sont utilisées.
+
+6.2. Postes – Courrier
+La poste centrale se situe Yaman street non loin de la gare (ouverte même le vendredi). Une dépêche postale a été reçue via l’ambassade.
+
+6.3. Téléphone
+Deux lignes téléphoniques sont installées, une en émission et l'autre en réception. L’usage des téléphones portables personnels est quasi impossible à partir de 18h00 du fait de la saturation des réseaux GSM sous dimensionnés .
+
+6.4. Transports locaux
+Le réseau routier est satisfaisant sur les grands axes. En particulier une autoroute est presque achevée entre les villes du littoral et Damas. Toutefois, le marquage horizontal fait souvent défaut. Quelques travaux d'aménagement du réseau routier sont prévus en 1993, notamment sur le réseau secondaire, qui est en très mauvais état.
+La circulation en ville est assez dense. Se méfier des véhicules militaires qui ont aux yeux des agents de la circulation la priorité absolue. Le piéton doit faire attention avant de traverser à un feu rouge. Beaucoup d'entre eux ne fonctionnent d'ailleurs pas. Le klaxon est utilisé assez fréquemment pour avertir l'entourage.
+Les taxis, de couleur jaune, sont recommandés pour se déplacer. Ils sont très bons marchés : (marques : PONTIAC, BUICK, DODGE ou MERCEDES des années 50).
+L'officier de liaison n'hésite pas à mettre un autobus à la disposition du bord ou pour quelques officiers afin d'effectuer des courses ou une visite en ville.
+Il existe un aéroport civil, de taille modeste, à Lattaquieh. Il couvre uniquement des liaisons intérieures. A l'avenir un projet d'aménagement sera entrepris.
+Avril 2000 – G. LEYGUES – deux bus ont été mis en place pour les permissionnaires (rotations toutes les deux heures). Un véhicule avec chauffeur venant de DAMAS, a été mis à la disposition du commandant. Le capitaine de frégate, officier de liaison, a accompagné le commandant dans ses déplacements.
+Germinal (juin 2003): deux bus ont été mis en place pour les permissionnaires, rotations sur demande vers le centre, destination à la carte. Un véhicule avec chauffeur et traducteur a été mis à la disposition du commandant. Le CV officier de liaison, a accompagné le commandant dans tous ses déplacements.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas d’information
+
+7.2. Eau
+L'eau douce s'approvisionne soit à partir du quai ou soit par citerne flottante.
+L’eau est de qualité médiocre et doit être abondamment traitée à l’eau de Javel. Les citernes à eau accostent le long du bord sans préavis. Aucun horaire précis ne peut être fixé. Le nom de la compagnie est LATAKIA PORT.
+En 2000, le branchement en eau douce (impropre à la consommation) est sur le quai. Le règlement de la facture d’eau a été pris en charge gracieusement par la marine syrienne. La pression délivrée est faible en journée (< 2 bars) et plus forte la nuit. La collecte des eaux noires s’est faite par camion citerne (deux fois pendant l’escale).
+
+7.3. Electricité
+Pas de fourniture d'électricité sur les quais.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+aux olives, au chocolat, pain très parfumé) à des prix raisonnables, dans un conditionnement moyen.
+GERMINAL (2003) :  3 shipchandlers se sont présentés la jour de l’arrivée après demande du consul honoraire. 
+Shipchandler choisi : FINIKIA CO. MARINE SERVICE 
+Tel : 00963 41 469875
+Fax : 00963 41 466233
+Les fruits et les légumes sont d’une excellente qualité mais tous les prix sont à négocier. La crémerie est inexistante. Les surgelés sont à éviter (emballages douteux, incertitude sur la qualité sanitaire et pas de camion réfrigéré pour le transport ).
+
+7.5. Fournitures diverses
+Enlèvement des ordures : chaque matin entre 09H00 et 11H00 par camion-benne. Prendre les précautions d'usage pour ne jeter aucun papier intéressant le bord.
+Artisanat : dans le centre ville, beaucoup de boutiques ouvrent la journée à partir de 09H00. A 22H00, les magasins ferment et les rues se vident. Le tapis n'est pas une production syrienne. Toutefois, quelques artisans aleppins sont spécialisés dans la confection de carpettes. Les brocarts : sorte de tissus lamés, en soie naturelle. Les châles : en coton ornés de motifs dorés. Des cuivres, or et argent pour les bijoux (bon marché à Alep), objets en marqueterie, coffres.
+GERMINAL (2003): L'entreprise Mr Clean, recommandée par le consul, s'est chargée du lavage des draps et nappes. Bonne prestation mais non-respect des délais.
+
+REPARATIONS
+
+Il existe à Lattaquieh des chantiers de réparations navales de faibles dimensions et une petite base navale. Les possibilités de réparation de ces chantiers ne sont pas connues.
+Présence d’une vingtaine de grues mobiles sur des rails disposés le long des principaux quais destinés au débarquement des containers, elles possèdent une capacité de levage de 6 tonnes à 27,5 mètres.
+Le port dispose d’un dock flottant (capacité probable, non confirmée: 120 mètres, 3000 tonnes).
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation est assez bonne dans l'ensemble (plan de réaménagement de la ville en cours).
+Une réserve seulement, en ce qui concerne l'hygiène alimentaire, moins rigoureuse, témoin les parasitoses et les petites épidémies toxi infectieuses régulières (d'après les médecins locaux).
+
+9.2. Règlement de santé
+Pas d’information.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Les urgences sont assurées par l'hôpital militaire. Il n'existe pas de structure sanitaire dans le port. Il est impératif de s'adresser à l'officier de liaison pour tout problème.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital militaire :  : 32603
+Hôpital de 200 lits
+De nombreux médecins de l’hôpital, dont le médecin colonel Ali Seuliman Issam (chirurgie viscérale), ont été formé en France et maîtrisent assez bien le français.
+Services présents à l’hôpital militaire :
+Médecine interne                               Chirurgie
+- endocrinologie                                 - générale et viscérale
+- gastro-entérologie (+endoscopie)       - orthopédie et traumatologie
+- pneumologie (+ bronchoscopie)          - urologie
+- cardiologie                                      - chirurgie dentaire et stomatologie
+- rhumatologie                                    - anesthésie
+- ophtalmologie                                  - ORL
+- radiologie
+- CAT                                               -scan
+- échographie 
+Pas de soins intensifs : si les soins intensifs s’imposent les patients sont adressés à l’hôpital universitaire de Lattaquieh.
+Pas de neurologie ou neurochirurgie : les patients sont adressés  à l’hôpital universitaire ou à l’hôpital militaire de Damas.
+Pas de psychiatrie : les patients sont adressés à l’hôpital militaire de Damas.
+Infrastructure : 
+l’hôpital est en voie de rénovation. Deux des quatre salles d’opérations ont été récemment rénovées (carrelage et peinture), avec du matériel bon marché qui se dégradera vite et peu d’attention pour la finition.
+La propreté et l’entretien des locaux sont convenables pour un hôpital de pays en voie de développement, mais ne correspondent pas encore malgré les efforts au critères occidentaux.
+L’hôpital convient pour effectuer des opérations urgentes ou en attendant une évacuation sanitaire vers la France. En cas de nécessité, procéder à une évacuation vers l’hôpital CHAMI à Damas qui correspond aux normes en vigueur en Europe.
+Hôpital AL ASSAD : tel : 38782 - 38783
+Hôpital AL WATANI : tel : 33101
+Cliniques :
+ALTABIAT: 33 000
+ALNISSAIE: 30 497
+AL AHLI: 39 631
+AL SANOURI: 36 171
+BAHRO: 31 604
+HBICHI: 39 022
+ALMARKAZI: 38 291
+AL SOUFI: 34 100
+- GERMINAL (2003): 
+Hôpital Al Assad: (041) 478 782
+Hôpital militaire: (041) 216 502
+
+9.5. Drogue
+Pas d’information.
+
+DISTRACTIONS
+
+10.1. Sport
+Présence à Lattaquieh d'un grand complexe sportif, pouvant accueillir une manifestation de grande envergure.
+Ce complexe comprend :
+- 1 grand stade de football 50 000 places
+- 2 ou 3 petits stades annexes
+- 1 grande salle couverte 5 000 places
+- de nombreux cours de tennis
+- 2 piscines
+- 1 studio T.V.
+- 1 infirmerie
+- logements pour les athlètes.
+Il a été construit pour l'organisation des jeux méditerranéens de 1987.
+Le représentant des autorités syriennes était disposé à nous faire rencontrer l'équipe syrienne de football. Il aurait fallu organiser les rencontres avant l'escale par le biais de l'ambassade. D'autre part, la Syrie n'apparaît pas comme un grand pays sportif, le sport n° 1 est le football.
+GERMINAL (2003): un match de volley-ball a été organisé avec la marine syrienne. Excellent accueil.
+
+10.2. Clubs officiers - Foyers du marin
+Il existe un cercle des officiers sur la corniche Gamal Abdel NASSER mais l'accès n'en a pas été offert aux officiers.
+Avril 2000 : le dîner offert par le CEMM a lieu au cercle officiers.
+
+10.3. Excursions
+Les excursions sont organisées par la marine syrienne qui met à la disposition du bâtiment 2 bus  de 32 places et un interprète accompagnateur.
+Deux circuits principaux sont proposés et présentent un grand intérêt touristique :
+TARTOUS/Krack des chevaliers,
+UGARIT/Château de Saladin
+Autour de Lattaquieh, il existe plusieurs lieux touristiques :
+Tartous : deuxième port syrien à 90 km au Sud de Lattaquieh. A voir, la cathédrale de Tartous et le musée avec ses collections d'antiquités.
+Arwad : unique île de la Syrie, en face de Tartous.
+Amrit : Sud de Tartous - temple pittoresque sculpté et entouré d'eau (Vème siècle) - Amphithéâtre du XVI S. Av. J.C.
+Ugarit : siège du royaume d'Ugarit (XVI S. Av. J.C.) curiosités : l'alphabet le plus ancien du monde gravé sur un cylindre en argile séché. (9 km de Lattaquieh au Nord).
+Jableh : village côtier à 28 km au Sud de Lattaquieh.
+Kassab : située au milieu des forêts de Jabd El Aqraa à 65 km au Nord de Lattaquieh, à 800 m. d'altitude face à la mer.
+Alep : 183 km, citadelle ancienne. Les plus beaux souks du monde arabe, on y trouve de splendides bijoux.
+Palmyre : à 360 km, une des cités du moyen orient les plus belles, en été il y fait très chaud, 45° C en moyenne.
+Damas : 365 km, pas d'excursion organisée dans la capitale.
+GERMINAL (2003): Des excursions ont été organisées à Alep, Palmyre ainsi qu'au Krak des Chevaliers. L'ensemble du groupe était accompagné d'un guide et d’un officier de liaison.
+
+10.4. Spectacles
+Aucun spectacle à Lattaquieh.
+10.5. Hôtels Restaurants
+L'ouverture de la plupart des hôtels et grands restaurants se fait au printemps. La saison dure jusqu'à l'automne. La plupart des restaurants se situent sur la corniche Gamel Abdel Nasser.
+Quelques hôtels - restaurants :
+LE MERIDIEN (chaîne Air France)
+littoral au nord de la ville
+BP 473
+Piscine, congrès (400 places), piano bar
+274 chambres
+Tél. : 29 000
+Télex : 451 064.
+En 1992 et en 1995, le coquetel de l'attaché de défense a eu lieu dans cet hôtel de grand luxe.
+MAIALI (RIVIERA), rue du 14 Ramadan
+Tel : 21803
+100 chambres
+AD DUWALI : (international), rue du 8 mars (Mar Tapla - 8)
+Tel : 24635
+60 chambres.
+HOTEL CHAM PALACE COTE D’AZUR
+La table : 
+Les produits, les mets composant la table sont toujours appétissants par leur couleur, leur présentation, leur multiplicité. Citons :
+LES MEZZA : ensemble de hors d'œuvre servis dans de petites assiettes (40 variétés).
+L'HOMMOS : purée de pois chiches au citron et à l'huile de sésame.
+LE TOUM : ail dilué dans du lait et de l'huile (pour accompagner une viande).
+LE BABA CHANOUGE : purée d'aubergines avec citron, huiles.
+et de multiples poissons de mer grillée...
+Tous ses plats s'accompagnent d'Arak (eau de vie anisée), de la bière nationale (Stella), d'eau minérale et d'un café turc.
+Hôtel Riviera 421 803
+
+10.6. Cérémonies et fêtes locales
+Les fêtes religieuses chrétiennes font l’objet d’importants reportages télévisés et les autorités locales rendent régulièrement visite aux différentes communautés à l’occasion de Noël et de Pâques.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+T.V. - RADIO : chaque jour des émissions en français sont diffusées pendant une durée de 2 heures avec en particulier le journal de France 2 à (13H00).
+Les radios libanaises en langue française peuvent être captées. Enfin, une radio locale à l'usage des étrangers diffuse des émissions en anglais et en français.
+
+CULTES – CIMETIERES
+a) Lieux de culte horaires
+Il existe une église catholique latine rue de Bagdad, il s'agit de l'église latine du Sacré Coeur de Jésus, proche du port principal.
+La messe est dite en français tous les samedis à 18H00 et tous les dimanches à 10H00.
+Un père franciscain parlant parfaitement le français réside au presbytère (tél. : 20 750).
+D'autres confessions chrétiennes sont également présentes à Lattaquieh :
+église grecque orthodoxe
+église catholique maronite
+église arménienne
+église réformée.
+Les messes ont lieu le dimanche de 07h30 à 09h30. Il n’y a plus de messe en français. Cependant, un père franciscain, parlant parfaitement le français, réside au presbytère et peut être joint (20750) pour célébrer une messe en français.
+b) Cimetière français
+Pas d’information.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

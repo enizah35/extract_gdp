@@ -1,0 +1,362 @@
+### SOURCE: Imperia.doc
+
+Guide particulier du port de Imperia
+(Italie)
+
+Edition : 1998     
+                                               
+Dernière correction :                                       
+Avril 2014
+
+Derniers bâtiments ayant fait escale dans ce port :
+TIANEE :                                                                     Avril 1998
+VCSM VESUBIE :				Mai 2009
+BELIER					              Avril 2014
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Photos du port 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Chef-lieu de la Riviera di Fiori et lieu de villégiature privilégié, Impéria s’étend le long de la baie comprise entre les pentes du Cap Berta et la pittoresque Tour de la Prarola. Protégée par une chaîne de collines qui la défendent des vents froids du nord, la ville donne sur un golfe d’une incomparable beauté. La configuration géographique particulière de la région lui donne certains traits qui la distinguent parmi les villes de la côte ligurienne : longues plages de sable fin, un bord de mer propice aux promenades, jardins aux mille fleurs et autres plantes exotiques, vieilles places pittoresques qui appellent à des pérégrinations qui se prolongent le plus souvent aux alentours boisés de la ville. Imperia jouit par ailleurs d’un climat clément qui justifie qu’elle se targue de ses “ 3 000 heures de soleil ” annuelles...
+Imperia est dotée de deux ports équipés pour recevoir des yachts de tout tonnage. La ville offre des possibilités d’activités sportives diverses à proximité du port de tourisme (Porto Maurizio) : voile, ski nautique, natation (la ville est dotée d’une piscine couverte avec plusieurs bassins), tennis, hippisme, pêche sous-marine et de haute-mer, etc.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Cartes n° 7020 et 7017.
+- Carte GB 351(incohérence de position observée entre l’optique et le GPS d’environ 80 mètres –la carte n’indique pas de système géodésique et de corrections à porter.)
+- IN D3
+
+2.2. Caractéristiques particulières
+Pas d'information.
+
+2.3. Mouillages extérieurs
+Pas d'information.
+
+2.4. Heure en service
+L'heure  d'hiver en vigueur est l'heure ALFA (GMT + 1) 
+L'heure d'été en vigueur est l'heure BRAVO (GMT + 2) du dernier dimanche de mars au dernier dimanche d'octobre.
+
+2.5. Veille radio
+- La capitainerie veille la VHF 16 et décroche vers le chenal 12.
+- Le chenal d’urgence HF de la capitainerie est veillé sur la fréquence de 2 182 MHz.
+
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Aucun salut n’est rendu avant l’arrivée à quai devant la capitainerie.
+
+3.2. Pilotage
+3 pilotes se relaient pour assurer le pilotage vers Porto Maurizio ;
+
+3.3. Remorquage
+Pas d’information.
+
+3.4. Conditions d'accostage
+Les informations sur la carte sont conforme - darse dragué à 9 mètres de fond. 
+Le RC Bélier s’est accosté à l’angle nord-ouest du quai G.B Cunéo et du molo Aicardi (cf photo 1, 2 et 3). 
+Le quai molo Aicardi est orienté nord/sud (cf photo 4 : molo Aicardi) il se trouve dans une zone enclose.
+Le quai CALATA G.B CUNEO mesure 2,5 m de haut (cf photo 1). A fleur d’eau, un bajoyer d’une largeur de 50 cm étend sur toute la longueur du quai. 
+Des yachts y sont amarrés cul à quai cependant il est possible de s’y amarrer bâbord ou tribord à quai. 
+
+3.5. Amarrage
+Le quai dispose de bollards de 50 tonnes espacés de 15 mètres sur toute la longueur du quai.
+Des défenses Gibraltar, espacées de 15 mètres, permettent aux bâtiments même de petite taille d’être bien accostés.
+
+3.6. Equipement des postes d'amarrage
+Alimentation électrique de 380 VOLTS 50 HZ 120 AMPERES tous les 50 mètres.
+Robinet d’eau douce (type plaisance) tous les 50 mètres.
+
+3.7. Escales de SNA
+Pas d'information.
+
+3.8. Escales de TCD/BPC
+Pas d'information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Capitainerie du port, commandée par le Capitaine de frégate Ruffini. Une permanence est assurée jour et nuit, l’officier de garde ne devant pas s’éloigner à plus de 20 minutes de transport de la capitainerie et pouvant être joint sur portable.
+
+4.2. Circulation du personnel
+Pas de consignes particulières.
+
+4.3. Horaire des permissionnaires
+Aucune contrainte particulière.
+
+4.4. Tenue des permissionnaires
+Pas de restriction.
+
+4.5. Patrouilles - Lieux interdits
+Appliquer les consignes de MILFRANCE ROME.
+Les autorités locales déconseillent les sentiers en bord de mer mal éclairés de nuit.
+
+4.6. Consignes locales
+L’attention des permissionnaires doit être attirée sur les risques encourus en cas d’infractions (ivresse, tapage …) constatées par les forces de l’ordre italiennes. La justice italienne, compétente de plein droit pour le personnel agissant hors du service, engage systématiquement des poursuites sans qu’aucune intervention ne puisse limiter son action ; ces poursuites se sont toujours traduites par des condamnations, les amendés et les frais d’avocats souvent élevés étant à la charge des intéressés.
+
+4.7. Incendie
+Pas d'information.
+
+4.8. Douane – Police
+Pas d'information.
+
+4.9. Autorisations diverses
+Pas d'information.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade de France à Rome (permanence) : 06.68.60.11
+Vice-consul : Mme. Colette BOURVIC (03 47 48 66 300)
+b) Militaire
+L'Attaché naval réside à Rome : 
+Piazza Farnese, 67 - 00186 Rome 
+ : 00 390 66 87 16 23
+(Il se déplace si l'importance de l'escale le justifie.)
+c) Personnalités françaises diverses
+Néant.
+
+5.2. Autorités locales
+- Maire d’Impéria : Doctore Davide BERIO
+- Préfet de la province d’Impéria
+- Commissaire du département
+
+5.3. Visites
+- Au Maire
+- A la Capitainerie
+
+5.4. Presse et information
+Pas d’information
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie est l'euro.
+
+6.2. Postes – Courrier
+Office postale à peu de distance du port de plaisance.
+
+6.3. Téléphone
+Pour téléphoner en France, faire le 00 33 puis le numéro français sans le 0 de la région.
+
+6.4. Transports locaux
+Train:
+La gare est proche du port de plaisance. Une liaison est assurée avec la majeure partie des villes de la côte. Pas de trains entre 00h00 et 05h00.
+Bus:
+Des bus réguliers permettent de se rendre partout en ville. Des bus bleus assurent la desserte des principales villes de la côte. Pas de service de nuit.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+Pas d'information.
+
+7.2. Eau
+Alimentation par le quai - robinet d’eau douce type plaisance.
+Utilisation d’un tuyau d’arrosage pour remplir les soutes - débit très faible. 
+
+Prêt d’une prise 380 volts par la capitainerie.
+Prise : 125 ampères, 3 phases neutre + terre Type Hypra IP 44.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Approvisionnement dans les commerces locaux.
+
+7.5. Fournitures diverses
+Poubelles sur le quai, enlèvement quotidien.
+
+REPARATIONS
+Pas d'information.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Equivalente à celle de la France. Ville propre.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Tous ces problèmes sont réglés par la permanence de la Capitainerie, assurée jour et nuit.
+. : 666 333
+N° vert : 167 0900 90
+Quelques numéros utiles : 
+- Pompiers 115 (caserne à 5 minutes du port de plaisance)
+- Police 113
+- Carabiniers 112
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital rue Santa Agata ( : 0183 79 41).
+Médecin de garde : 167 55 44 00 (N° vert).
+Urgences : 118
+
+9.5. Drogue
+Néant.
+
+DISTRACTIONS
+
+10.1. Sport
+Piscine et terrains de sport à proximité de Porto Maurizio.
+
+10.2. Clubs officiers - Foyers du marin
+Association des anciens marins italiens de San Remo (jumelée avec celle des anciens marins Français de Nice).
+Président : Amiral MARULLI.
+
+10.3. Excursions
+Possibilités par le biais de la Capitainerie .
+
+10.4. Spectacles
+Night clubs : TANGO et SORTILEGIO à Diano Marina. Peu d’activité nocturne à Impéria même ; il faut trouver à se véhiculer pour se rendre en discothèque...
+
+10.5. Hôtels Restaurants
+- Nombreuses pizzerias
+- Il est conseillé de réserver à l’avance dans la plupart des restaurants de la ville en saison touristique. De l’avis des locaux, les restaurants en bord de mer sont souvent fort onéreux pour une cuisine laissant parfois à désirer.
+- pour les amateurs d’antipasti, le restaurant “ Al Santuario ” à 7 km. du centre Porto Maurizio est conseillé.
+
+10.6. Cérémonies et fêtes locales
+Bien que fête nationale, le 25 avril donne lieu à des cérémonies particulières selon les régions.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d'information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Néant.
+b) Cimetière français
+Néant
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+Pas d’information
+
+Photo 1 : calata G.B Cunéo.
+
+Photo 2 : calata G.B Cunéo, en arrière plan grue à l’angle des quais Aicardi et Cunéo. Le slip fait 15 m de large.
+
+
+Photo 3 : calata G.B Cunéo, défendu par des défenses gibraltar espacées de 15 mètres. Vu vers l’est.
+
+
+Photo 4 : Molo Aicardi
+
+
+Photo 5 : calata G.B Cunéo, alignement de bornes de branchement électri

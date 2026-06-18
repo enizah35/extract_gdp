@@ -1,0 +1,111 @@
+{
+  "port": {
+    "nom": "milazzo",
+    "pays": "Italie",
+    "zone": "MEDCENT",
+    "lat": null,
+    "lon": null
+  },
+  "quais": [
+    {
+      "nom": "Quai XX Luglio",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "LYRE",
+      "Mai 1990"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "",
+    "port_apercu": "Port classique limité aux bâtiments de moins de 120 mètres, situé en Italie. Activités de ferries et d'hydroptères vers Napoli et les îles Eoliennes. Port en extension avec une jetée Nord et un quai XX Luglio.",
+    "att_carac": "Approches du large avec attention aux bâtiments au mouillage masquant les feux d'entrée. Feux d'entrée difficiles à apercevoir. Amers visibles de jour : torchère au Sud-Est et château dominant la ville.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "",
+        "Capitainerie CIRCOMARE MILAZZO"
+      ],
+      [
+        "14",
+        "",
+        "Capitainerie CIRCOMARE MILAZZO"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "Appel CIRCOMARE",
+    "ep_pilotage_obs": "Prise du pilote à la position 082 / Feu vert entrée du port de MILAZZO / 0,75.",
+    "ep_remor_oblig": "",
+    "ep_remor_nb": "",
+    "ep_remor_obs": "",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Ravitaillement combustible par citernes possible, capitainerie sert d'intermédiaire.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "",
+    "rav_eau_obs": "Ravitaillement en eau par citernes possible.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "Pas de prises sur le quai XX Luglio.",
+    "med_ssp": "",
+    "med_hopitaux": "",
+    "telephones": [
+      [
+        "Consulat Général de France à Naples",
+        "081-598-07-11",
+        ""
+      ],
+      [
+        "Consulat Général de France à Naples (Fax)",
+        "081-598-07-30",
+        ""
+      ]
+    ],
+    "cp_autorites": "",
+    "cp_circulation": "",
+    "cp_locales": "Risques encourus en cas d'infractions (ivresse, tapage) constatées par les forces de l'ordre italiennes. La justice italienne engage systématiquement des poursuites.",
+    "cp_incendie": "",
+    "cp_douane": "",
+    "cp_autorisations": "",
+    "cultes_lieux": "",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.438,
+    "champs_absents": [
+      "port_coords",
+      "att_senin",
+      "ep_salut",
+      "ep_remor_oblig",
+      "ep_remor_nb",
+      "ep_remor_obs",
+      "rav_comb_types",
+      "rav_eau_qualite",
+      "rav_elec_spec",
+      "med_ssp",
+      "med_hopitaux",
+      "cp_autorites",
+      "cp_circulation",
+      "cp_incendie",
+      "cp_douane",
+      "cp_autorisations",
+      "cultes_lieux",
+      "cultes_cimetiere",
+      "port.lat",
+      "port.lon",
+      "quais[0].type"
+    ],
+    "champs_incertains": []
+  }
+}

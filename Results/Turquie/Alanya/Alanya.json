@@ -1,0 +1,219 @@
+{
+  "port": {
+    "nom": "Alanya",
+    "pays": "Turquie",
+    "zone": "MEDOR",
+    "lat": 36.5333,
+    "lon": 32.0
+  },
+  "quais": [
+    {
+      "nom": "Quai croisière",
+      "axe": "045°",
+      "type": "plein",
+      "longueur": "533",
+      "hauteur": "2 m au-dessus du niveau de la mer",
+      "bollards": "Espacés de 40 mètres sur la partie ancienne et de 10 mètres sur la partie moderne.",
+      "defenses": "Pneus sur la partie ancienne (sud-ouest) et défenses cylindriques sur la partie récente (nord-est).",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/bateau-garde-cote-sahil-guvenlik-alanya-2.jpeg",
+    "photos/bateau-garde-cote-sahil-guvenlik-alanya.jpeg",
+    "photos/bateau-pilotage-port-alanya.jpeg",
+    "photos/bateaux-passagers-jetee-alanya-2005.jpeg",
+    "photos/bateaux-passagers-port-alanya-vue-large.jpeg",
+    "photos/bateaux-passagers-quai-alanya-2005.jpeg",
+    "photos/batiments-cote-jetee-port-alanya.jpeg",
+    "photos/batiments-port-marina-alanya-accueil.jpeg",
+    "photos/carte-marine-routage-port-alanya.png",
+    "photos/carte-maritime-distances-ports-alanya.jpeg",
+    "photos/carte-nautique-port-alanya-jetee-2.jpeg",
+    "photos/carte-nautique-port-alanya-jetee.jpeg",
+    "photos/carte-routiere-port-alanya-turquie-2.png",
+    "photos/carte-routiere-port-alanya-turquie.png",
+    "photos/cruise-bateaux-port-alanya-vue-aerienne-2.jpeg",
+    "photos/cruise-bateaux-port-alanya-vue-aerienne.jpeg",
+    "photos/ferries-port-alanya-vue-large.jpeg",
+    "photos/fond-marin-port-alanya-rochers.jpeg",
+    "photos/jetee-port-alanya-vue-aerienne.jpeg",
+    "photos/jetee-port-alanya-vue-mer.jpeg",
+    "photos/minaret-urbain-fond-port-alanya.jpeg",
+    "photos/panorama-cotier-port-alanya.jpeg",
+    "photos/panorama-port-et-montagnes-alanya.jpeg",
+    "photos/plan-amarrage-croisiere-alanya-port.jpeg",
+    "photos/plan-localisation-hopitaux-cliniques-port-alanya.jpeg",
+    "photos/plongee-sousmarine-port-alanya-turquie.jpeg",
+    "photos/port-alanya-nuit-bateau-jetee-eclaire.jpeg",
+    "photos/port-alanya-soir-bateau-jetee-eclaire.jpeg",
+    "photos/raccords-uses-equipement-port-alanya.jpeg",
+    "photos/remorqueur-port-alanya-vue-mer.jpeg",
+    "photos/robinets-sol-port-equipement-technique.jpeg",
+    "photos/schema-amarrage-port-alanya-postes.jpeg",
+    "photos/vue-aerienne-port-alanya-jetees.jpeg",
+    "photos/vue-aerienne-port-alanya-ville.jpeg",
+    "photos/vue-panoramique-port-alanya.jpeg",
+    "photos/vues-port-cruise-alanya-marina-2.jpeg",
+    "photos/vues-port-cruise-alanya-marina.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.5333, 32.0000",
+    "port_apercu": "Alanya est une ville balnéaire turque située sur la côte méditerranéenne, dans la baie d'Antalya. Elle est protégée par un promontoire de 250 mètres de haut et est un point stratégique pour les routes maritimes de la Méditerranée orientale. Le port est bien abrité et accessible aux navires de croisière et ferries rapides.",
+    "att_carac": "Les amers sont regroupés et permettent des points optiques à proximité. La côte est bien découpée côté ouest, permettant de bons points radar. Le château fort est l'amer le plus remarquable. Les minarets sont nombreux mais difficiles à identifier. Les amers côté fortifications se détachent uniquement lors de la présentation du bâtiment sur le quai.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "12",
+        "156.600",
+        "Contact pilote"
+      ],
+      [
+        "16",
+        "156.800",
+        "Contact pilote et urgences"
+      ]
+    ],
+    "ep_salut": "Aucun salut à la terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 12 et 16",
+    "ep_pilotage_obs": "Le pilote embarque à 1 Nq au Sud de l’extrémité de la jetée extérieure du port de plaisance. L’heure d’arrivée doit être donnée 24h en avance et confirmée 4 heures avant l’accostage.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "1",
+    "ep_remor_obs": "Le port dispose d’un seul remorqueur de 2600cv, d’une poussée de 30t, à propulsion classique. Il est utilisé en complément pour aider à la manœuvre.",
+    "rav_comb_dispo": "Non",
+    "rav_comb_types": "",
+    "rav_comb_obs": "Le ravitaillement en gasoil peut être réalisé par camion uniquement. Le port se charge de la mise en place d’un filet antipollution ainsi que de boudins flottants autour de tout le bâtiment.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Branchement au quai pour l’eau douce, avec service continu à une pression d’environ 3-4 bars. Les analyses sont bonnes, à l’exception du chlore, non présent dans l’eau.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Ambulance : 112",
+    "med_hopitaux": "Baskent University Hospital : +90 (242) 511 25 11; Can Private Hospital : +90 (242) 522 62 62; Hayat Private Hospital : +90 (242) 512 42 51; State Hospital : +90 (242) 513 48 41",
+    "telephones": [
+      [
+        "Customs Guard",
+        "+90 (242) 513 21 78",
+        ""
+      ],
+      [
+        "Customs House",
+        "+90 (242) 519 11 80",
+        ""
+      ],
+      [
+        "Governor",
+        "+90 (242) 512 57 17",
+        ""
+      ],
+      [
+        "Immigration",
+        "+90 (242) 512 78 59",
+        ""
+      ],
+      [
+        "Municipality",
+        "+90 (242) 513 21 11",
+        ""
+      ],
+      [
+        "Port Health",
+        "+90 (242) 513 19 08",
+        ""
+      ],
+      [
+        "Local Police",
+        "155",
+        ""
+      ],
+      [
+        "Military Police",
+        "156",
+        ""
+      ],
+      [
+        "Municipal Police",
+        "153",
+        ""
+      ],
+      [
+        "Traffic Police",
+        "154",
+        ""
+      ],
+      [
+        "Ambulance",
+        "112",
+        ""
+      ],
+      [
+        "Coast Guard",
+        "158",
+        ""
+      ],
+      [
+        "Fire",
+        "110",
+        ""
+      ],
+      [
+        "Forest Fire",
+        "177",
+        ""
+      ],
+      [
+        "Baskent University Hospital",
+        "+90 (242) 511 25 11",
+        ""
+      ],
+      [
+        "Can Private Hospital",
+        "+90 (242) 522 62 62",
+        ""
+      ],
+      [
+        "Hayat Private Hospital",
+        "+90 (242) 512 42 51",
+        ""
+      ],
+      [
+        "State Hospital",
+        "+90 (242) 513 48 41",
+        ""
+      ]
+    ],
+    "cp_autorites": "Direction du port : +90 242 511 94 98, Police du port : 155, Caserne des pompiers : 110",
+    "cp_circulation": "Pour circuler dans le port, le personnel doit se munir de sa carte d’escale ou de sa carte militaire d’identité. La liste d’équipage à jour est envoyée par le bâtiment à la mission militaire avant l’arrivée en escale et visée par les autorités portuaires et le commissaire à l’accostage.",
+    "cp_locales": "Le respect des emblèmes nationaux (drapeau, statues, etc) est très fort en Turquie, et toute atteinte aux symboles représente un incident potentiellement grave.",
+    "cp_incendie": "Ambulance : 112, Coast Guard : 158, Fire : 110, Forest Fire : 177",
+    "cp_douane": "Customs Guard : +90 (242) 513 21 78, Customs House : +90 (242) 519 11 80",
+    "cp_autorisations": "Plongée : En théorie, les plongées quotidiennes pour les contrôles de sécurité et de la coque sont autorisées avec les moyens du bord et sont effectuées sous le contrôle et la surveillance des gardes côtes.",
+    "cultes_lieux": "De nombreuses mosquées sont présentes dans la ville. Une église chrétienne se situerait à l’extérieur de la ville dans le quartier d’Oba.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.844,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_types",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.600)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.800)"
+      }
+    ]
+  }
+}

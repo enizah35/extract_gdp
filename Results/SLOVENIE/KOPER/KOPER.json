@@ -1,0 +1,408 @@
+{
+  "port": {
+    "nom": "KOPER",
+    "pays": "Slovénie",
+    "zone": "MEDOC",
+    "lat": 45.5472,
+    "lon": 13.7294
+  },
+  "quais": [
+    {
+      "nom": "Quai des passagers - Poste 1A",
+      "axe": "087°, 267°",
+      "type": "plein",
+      "longueur": "420",
+      "hauteur": "2 à 3 m",
+      "bollards": "rouges, numérotés d’W en E tous les 15 m",
+      "defenses": "rigides sous chaque bollard rouge, cylindres en caoutchouc sous les 2 premiers bollards",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des passagers - Poste 10",
+      "axe": "088°",
+      "type": "plein",
+      "longueur": "400",
+      "hauteur": "",
+      "bollards": "un bollard tous les 20 mètres",
+      "defenses": "gros pneus au niveau de chaque bollard",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Container Terminal - Mole 1 Poste 7B",
+      "axe": "",
+      "type": "plein",
+      "longueur": "600",
+      "hauteur": "",
+      "bollards": "tous les vingt mètres",
+      "defenses": "nombreuses défenses",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai passagers (A1), sud du bassin n°1",
+      "axe": "",
+      "type": "plein",
+      "longueur": "420",
+      "hauteur": "2 à 3 m",
+      "bollards": "rouges, numérotés d’W en E tous les 15 m",
+      "defenses": "rigides sous chaque bollard rouge, cylindres en caoutchouc sous les 2 premiers bollards",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des passagers - Poste 8 bis",
+      "axe": "089°/269°",
+      "type": "",
+      "longueur": "40",
+      "hauteur": "",
+      "bollards": "un bollard tous les 8 m",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Décembre 2024"
+    ],
+    [
+      "LYRE",
+      "Septembre 2021"
+    ],
+    [
+      "TAAPE",
+      "Février 2018"
+    ],
+    [
+      "PLUTON",
+      "Juin 2017"
+    ],
+    [
+      "ORION",
+      "Février 2014"
+    ],
+    [
+      "LYRE",
+      "Juin 2011"
+    ],
+    [
+      "CDT BIROT",
+      "Mars 2009"
+    ],
+    [
+      "PLUTON",
+      "Avril 2008"
+    ],
+    [
+      "JEAN BART",
+      "Juillet 2001"
+    ],
+    [
+      "PM L’HER",
+      "Mai 2000"
+    ]
+  ],
+  "photos": [
+    "photos/acces-quai-port-koper-vehicules.jpeg",
+    "photos/activites-industrielles-port-koper-bateau.jpeg",
+    "photos/activites-industrielles-port-koper-cranes.jpeg",
+    "photos/amarrage-bateau-quai-koper.png",
+    "photos/amarrage-navire-quai-koper.jpeg",
+    "photos/amarrage-quai-bateau-koper.jpeg",
+    "photos/amarrage-quai-port-koper.jpeg",
+    "photos/amers-port-et-church-belfry-koper.jpeg",
+    "photos/approche-quai-port-koper-bateau.png",
+    "photos/bac-ordures-dock-navire-koper.jpeg",
+    "photos/barge-quai-zone-industrielle-koper.jpeg",
+    "photos/bateau-militaire-quai-port-koper.jpeg",
+    "photos/bateau-pilot-port-koper-quai.png",
+    "photos/bateau-pluton-quai-port-koper.png",
+    "photos/bateau-sauvetage-lyre-quai-koper.jpeg",
+    "photos/bateaux-secours-port-koper-paysages.jpeg",
+    "photos/batiment-administratif-port-koper-voitures.jpeg",
+    "photos/batiments-portuaires-colline-koper-arriere-plan.jpeg",
+    "photos/batiments-rive-port-koper-vue-eau.jpeg",
+    "photos/bittage-amarre-quai-bateau-lyre-koper.jpeg",
+    "photos/bittes-amarrage-quai-koper.jpeg",
+    "photos/bollard-amarre-navire-port-koper.jpeg",
+    "photos/bollard-et-navire-port-koper.jpeg",
+    "photos/bouee-isolee-baie-koper.jpeg",
+    "photos/brume-cote-port-koper.jpeg",
+    "photos/carte-maritime-amers-approche-koper.jpg",
+    "photos/carte-maritime-bouee-bazen-i-koper.png",
+    "photos/carte-maritime-port-koper-slovenie.jpeg",
+    "photos/carte-maritime-port-koper-zones-navigation.jpeg",
+    "photos/carte-nautique-port-koper-bazen.jpeg",
+    "photos/carte-nautique-port-koper.jpeg",
+    "photos/carte-routage-maritime-pilotage-koper.jpeg",
+    "photos/chateau-mer-arriere-plan-koper.jpeg",
+    "photos/chaussure-accrochee-quai-port-koper.png",
+    "photos/connecteur-electrique-industriel-scame-rouge-2.jpeg",
+    "photos/connecteur-electrique-industriel-scame-rouge.jpeg",
+    "photos/conteneurs-dechets-port-koper-zone-industrielle.jpeg",
+    "photos/conteneurs-et-benne-port-koper.jpeg",
+    "photos/cote-urbaine-pont-port-koper.jpeg",
+    "photos/crane-port-koper-vue-large.jpeg",
+    "photos/cranes-navires-port-koper-paysage.jpeg",
+    "photos/cranes-port-koper-fond-urbain.jpeg",
+    "photos/cruiser-quai-ville-koper.jpeg",
+    "photos/deversement-carburant-quai-koper.jpeg",
+    "photos/embarquement-pilote-port-koper.jpeg",
+    "photos/entretien-robinetterie-quai-koper.jpeg",
+    "photos/equipement-amarrage-quai-port-koper.jpeg",
+    "photos/equipement-quai-port-koper.jpeg",
+    "photos/fenders-protection-quai-port-koper.jpeg",
+    "photos/grue-lyre-quai-port-koper.jpeg",
+    "photos/grues-bateau-port-koper-ville.jpeg",
+    "photos/grues-portuaires-koper-fond-urbain.jpeg",
+    "photos/infrastructures-portuaires-koper-quai-couvert.png",
+    "photos/installations-portuaires-koper-mats-signalisation.jpeg",
+    "photos/jetee-avec-bateau-port-koper.jpeg",
+    "photos/mouvements-remorqueurs-port-koper.png",
+    "photos/navire-militaire-quai-port-koper.jpeg",
+    "photos/panorama-cotier-koper-antenne-mer.jpeg",
+    "photos/panorama-industriel-port-koper.jpeg",
+    "photos/panorama-urbain-port-koper.jpeg",
+    "photos/panorama-ville-port-koper-clocher.jpeg",
+    "photos/paysage-cotier-koper-antennes-collines.jpeg",
+    "photos/paysage-cotier-lointain-koper-montagnes.jpeg",
+    "photos/paysage-cotier-marina-koper-bateaux.jpeg",
+    "photos/paysage-industriel-port-koper-lointain-2.jpeg",
+    "photos/paysage-industriel-port-koper-lointain.jpeg",
+    "photos/paysage-industriel-port-koper-smokestack.jpeg",
+    "photos/pilote-maritime-approche-koper.jpeg",
+    "photos/pilote-port-koper-bateau-service.jpeg",
+    "photos/plan-amarrage-bazen-1-koper.png",
+    "photos/plan-amarrage-poste-pluton-koper.png",
+    "photos/plan-bateau-propulsion-electrique.png",
+    "photos/plan-port-koper-bazens-silos.png",
+    "photos/plan-port-koper-numerote-amers.jpeg",
+    "photos/port-koper-mat-marina-clocher.jpeg",
+    "photos/prise-eau-quai-port-koper.png",
+    "photos/prise-electrique-voiture-koper.jpeg",
+    "photos/quai-bateaux-parking-port-koper.jpeg",
+    "photos/quai-ensoleille-port-koper-vue-eau.jpeg",
+    "photos/quai-port-koper-vehicules-fenders.jpeg",
+    "photos/remorqueur-port-cranes-koper.jpeg",
+    "photos/remorqueur-port-koper-mer-calme.jpeg",
+    "photos/remorqueur-port-koper-navigation-cotiere.jpeg",
+    "photos/remorqueur-port-koper-navigation-rapide.jpeg",
+    "photos/remorqueur-port-koper-neptune-msc.jpeg",
+    "photos/remorqueur-port-koper-operation.jpeg",
+    "photos/remorqueur-port-koper-sirius.jpeg",
+    "photos/remorqueur-port-koper-vue-mer.jpeg",
+    "photos/remorqueurs-port-koper-quai-industriel.jpeg",
+    "photos/remorqueurs-portuaires-koper-assistance-maritime.jpeg",
+    "photos/remorqueurs-portuaires-koper-assistance-navire.jpeg",
+    "photos/reservoir-carburant-quai-koper-tuyaux.jpeg",
+    "photos/schema-amarrage-quai-port-koper.png",
+    "photos/transbordement-passagers-bateau-port-koper.jpeg",
+    "photos/tug-bateau-port-koper-quai.jpeg",
+    "photos/tugs-port-koper-montagne-arriere-plan.jpeg",
+    "photos/usine-cheminee-arriere-plan-koper.jpeg",
+    "photos/vue-aerienne-port-koper-amers-acces.jpeg",
+    "photos/vue-aerienne-port-koper-conteneurs.png",
+    "photos/vue-aerienne-port-koper-installations.jpeg",
+    "photos/vue-aerienne-port-koper.png",
+    "photos/vue-cotiere-port-koper-2.jpeg",
+    "photos/vue-cotiere-port-koper.jpeg",
+    "photos/vue-cotiere-ville-koper.jpeg",
+    "photos/vue-eloignee-koper-clocher-mer.jpeg",
+    "photos/vue-generale-port-koper-ville.jpeg",
+    "photos/vue-lointaine-port-koper-monument.jpeg",
+    "photos/vue-lointaine-port-koper-ville.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "45.5472, 13.7294",
+    "port_apercu": "Le port de Koper est situé en Slovénie, sur la côte Adriatique. C'est le principal port commercial du pays, avec une topographie marquée par une vieille ville italienne et des infrastructures modernes. Le climat est méditerranéen, avec des vents comme la Bora pouvant affecter les opérations portuaires.",
+    "att_carac": "La côte slovène est bien découpée et offre une bonne image radar. Les amers sont conformes aux cartes anglaises 1471 et 1426. Le chenal d'entrée est bien balisé et dragué à 15 mètres. La vitesse est limitée à 6 nœuds, mais peut être augmentée avec l'autorisation du pilote.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Dégagement sur demande du port"
+      ],
+      [
+        "8",
+        "156.4 MHz",
+        "Contact avec le pilote"
+      ]
+    ],
+    "ep_salut": "Pas de salut à terre.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 8",
+    "ep_pilotage_obs": "Le pilotage est obligatoire pour les navires de plus de 500 tonneaux de jauge brute. La pilotine est une vedette de 8 mètres à coque bleue avec un P rouge sur fond blanc.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "4",
+    "ep_remor_obs": "Le port dispose de 4 remorqueurs, dont un de 2000 CV (orange) et trois de 4000 CV (verts). Ils sont très efficaces et manœuvrent bien, équipés pour la lutte contre les incendies.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "GO",
+    "rav_comb_obs": "Ravitaillement en GO via une barge remorquée d'Italie. La barge reste jusqu'à la fin du plein.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Ravitaillement par le quai avec des raccords OTAN. La pression est satisfaisante.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V - 50 Hz – 125 A",
+    "rav_elec_obs": "Branchement électrique par le quai. Prise type industriel en 3 phases et terre. Câble branché en 3 phases + terre 125 A, protégée par disjoncteur 125A.",
+    "med_ssp": "Service sanitaire du port : ZDRAVSTVENI DOM KOPER tel 22.261. Ambulance : 94.",
+    "med_hopitaux": "Hôpital d'Izola (BOLNICA IZOLA) situé à 5 km de Koper. Tel : (066)32607. Hôpital moderne avec 300 lits, service d'urgence, salles de chirurgie, service de réanimation polyvalente et unité de soins intensifs cardiologie.",
+    "telephones": [
+      [
+        "Slovenian Maritime Administration",
+        "05 6632 100/05 6632 106",
+        "Harbour master office"
+      ],
+      [
+        "Capitainerie du Port",
+        "066 - 21 - 216",
+        "PRISTANISKA KAPITANIJA KOPER"
+      ],
+      [
+        "Pompiers urbains",
+        "93-112",
+        "GASILSKA BRIGADA KOPER"
+      ],
+      [
+        "Service incendie du port",
+        "066.456.213",
+        "24H/24H"
+      ],
+      [
+        "Douanes CARINA KOPER",
+        "066.32.321",
+        "UPRAVA"
+      ],
+      [
+        "Douanes CARINA KOPER",
+        "066.92.461",
+        "IZPOSTAVA"
+      ],
+      [
+        "Police (Policijska postaja Koper)",
+        "05 611 67 00",
+        ""
+      ],
+      [
+        "Police urgence",
+        "92 – 113",
+        ""
+      ],
+      [
+        "Chef de la police",
+        "066 391 110",
+        "Bureau"
+      ],
+      [
+        "Chef de la police",
+        "069 624 464",
+        "Privé"
+      ],
+      [
+        "Ambassade de France à Ljubljana",
+        "01 479 04 07",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "+43 6 99 16 777 455",
+        ""
+      ],
+      [
+        "Assistant attaché de défense",
+        "+43 6 99 16 777 456",
+        ""
+      ],
+      [
+        "Attaché de défense non résident",
+        "(00 43 1) 502 75 184",
+        ""
+      ],
+      [
+        "Poste centrale",
+        "05 666 66 90",
+        ""
+      ],
+      [
+        "OLMAR (Shipchandler)",
+        "++386 66 273 237",
+        ""
+      ],
+      [
+        "OMNIS d.o.o. (Shipchandler)",
+        "00 386 5 630 11 56",
+        ""
+      ],
+      [
+        "MERIDIANA SHIPPING AGENCY D.O.O.",
+        "++386 (0)5 6632030/1/2/3/5/6",
+        ""
+      ],
+      [
+        "NAUTIC Service",
+        "+386 (0)5 626 10 91",
+        ""
+      ],
+      [
+        "Autotehna-Istra (Location de voiture)",
+        "066/391-098",
+        ""
+      ],
+      [
+        "Credex (Location de voiture)",
+        "386/66/70-993",
+        ""
+      ],
+      [
+        "HERTZ (Location de voiture)",
+        "066/22558",
+        ""
+      ]
+    ],
+    "cp_autorites": "Slovenian Maritime Administration, Ukmarjev trg 2 – 6000 Koper. Directeur du port : Mr Bruno KORELIC.",
+    "cp_circulation": "Aucun document n’a été demandé pour entrer ou sortir du port. Les portes du port restent ouvertes toute la nuit. Les véhicules de location peuvent entrer dans le port sans difficulté.",
+    "cp_locales": "Néant.",
+    "cp_incendie": "Pompiers urbains : GASILSKA BRIGADA KOPER (93-112). Service incendie du port : 24H/24H (066.456.213). 2 remorqueurs (VEGA et ALTAIR) équipés pour la lutte contre les incendies.",
+    "cp_douane": "Douanes CARINA KOPER (UPRAVA 066.32.321, IZPOSTAVA 066.92.461).",
+    "cp_autorisations": "Pour les plongées sous coques et des mouvements d’embarcations, informer l’officier de liaison 2 heures avant. Puis demander l’autorisation avant le mouvement à l’autorité portuaire « KOPER PORT CONTROL » sur VHF 8 ou 16.",
+    "cultes_lieux": "Cathédrale de l’Assomption à Koper : messes en semaine à 9h00 et 19h00, le dimanche à 8h, 10h et 19h, en italien le samedi à 18h.",
+    "cultes_cimetiere": "Pas de cimetière français mentionné."
+  },
+  "fiabilite": {
+    "score_global": 0.969,
+    "champs_absents": [
+      "att_senin",
+      "quais[4].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "telephones",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (med_hopitaux: Hôpital d'Izola (BOLNICA IZOLA) situé à 5 km de Koper. Tel : (066)32607. Hôpital moderne avec 300 lits, service d'urgence, salles de chirurgie, service de réanimation polyvalente et unité de soins intensifs cardiologie.)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.4)"
+      },
+      {
+        "champ": "quais[2].longueur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai Container Terminal - Mole 1 Poste 7B: 600)"
+      }
+    ]
+  }
+}

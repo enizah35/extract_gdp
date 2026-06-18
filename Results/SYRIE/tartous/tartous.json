@@ -1,0 +1,154 @@
+{
+  "port": {
+    "nom": "tartous",
+    "pays": "Syrie",
+    "zone": "MEDOR",
+    "lat": 34.875,
+    "lon": 35.875
+  },
+  "quais": [
+    {
+      "nom": "Môle B nord",
+      "axe": "",
+      "type": "plein",
+      "longueur": "550",
+      "hauteur": "3",
+      "bollards": "Tous les 20 m",
+      "defenses": "Longs boudins disposés tous les 3 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Môle C bassin 3",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "2",
+      "bollards": "",
+      "defenses": "Boudins",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai nord môle 0",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 m",
+      "defenses": "Défenses ‘yokoama’ espacées de 10 mètres",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CASSARD",
+      "Février 2004"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "34.875, 35.875",
+    "port_apercu": "Tartous est un port syrien situé sur la Méditerranée orientale. La ville, d'environ 80 000 habitants, est entourée de collines et possède un littoral sablonneux. Le port, d'origine phénicienne, a une histoire riche et est aujourd'hui un important port pétrolier.",
+    "att_carac": "Le port de Tartous s'étend sur environ 1 mile nautique. Les conditions d'atterrissage par mauvais temps sont médiocres. Un chenal balisé de 10,5 nautiques est imposé pour entrer dans le port. La rade est mal abritée des vents d'ouest à sud-ouest.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "VHF 16",
+        "156.8",
+        "Contact avec Tartous Pilot"
+      ]
+    ],
+    "ep_salut": "Aucun salut ni honneurs.",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16",
+    "ep_pilotage_obs": "Les pilotes sont calmes, compétents et manœuvrent bien les remorqueurs. Ils utilisent la VHF du bord pour les manœuvres.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "6",
+    "ep_remor_obs": "Le port dispose de 2 remorqueurs de 1000 CV et de quatre remorqueurs de 600 CV. Par mauvais temps, le remorquage est nécessaire.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Marine Gasoil",
+    "rav_comb_obs": "Le gazole fourni contient 1 % de soufre. La qualité du gasoil n’est pas compatible avec celle requise pour les bâtiments de la Marine nationale.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "Embarquement d'eau par bouche sur le quai au moyen d'un compteur avec raccord adaptable au raccord Guillemin.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380 v/50 hz ou 220 v/50 hz",
+    "rav_elec_obs": "Pas d'alimentation possible par la terre en 440 v/60 hz.",
+    "med_ssp": "Urgences, ambulance - Tel: 110",
+    "med_hopitaux": "Hôpital civil Bassel - Tel: 317 900 à 317 910, Hôpital militaire Dr Mahmoude Chahede Khalil - Tel: 311 105 à 311 156",
+    "telephones": [
+      [
+        "Attaché de Défense à Damas",
+        "333 98 74 ou 612 40 80",
+        ""
+      ],
+      [
+        "Consulat de France à Lattaquie",
+        "041 231 294",
+        ""
+      ],
+      [
+        "Consulat de France à Alep",
+        "021 211 829",
+        ""
+      ],
+      [
+        "Société livrancière Arwad Marine Works Company",
+        "21 800 - 21 906",
+        ""
+      ],
+      [
+        "Fournisseur Tishreen office",
+        "71 54 46 ou 71 49 02",
+        ""
+      ],
+      [
+        "Fournisseur Sabra and co",
+        "328121",
+        ""
+      ],
+      [
+        "Société Shalimar Shipping co. ltd",
+        "00963 43 314 999",
+        ""
+      ],
+      [
+        "Urgences, ambulance",
+        "110",
+        ""
+      ],
+      [
+        "Hôpital civil Bassel",
+        "317 900 à 317 910",
+        ""
+      ],
+      [
+        "Hôpital militaire Dr Mahmoude Chahede Khalil",
+        "311 105 à 311 156",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie du port.",
+    "cp_circulation": "L'accès au port n'est autorisé que par la porte principale qui reste ouverte toute la nuit. Les taxis ne peuvent pas entrer.",
+    "cp_locales": "",
+    "cp_incendie": "Pompiers - Tel: 91",
+    "cp_douane": "Les policiers de la porte sont aussi des douaniers.",
+    "cp_autorisations": "Plongées sous la coque autorisées avec la présence de plongeurs de la marine syrienne.",
+    "cultes_lieux": "Notre Dame de Tartous (église maronite)",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "cp_locales",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      }
+    ]
+  }
+}

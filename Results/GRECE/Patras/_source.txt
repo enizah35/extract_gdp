@@ -1,0 +1,568 @@
+### SOURCE: Patras.doc
+
+Guide particulier du port de Patras
+(Grèce – Péloponnèse)
+
+Edition : 1989                                                  
+
+Dernière correction :                                       
+Mars 2023
+
+Derniers bâtiments ayant fait escale dans ce port :
+L’AIGLE :                                                   Mars 	2000
+JEAN BART:                                              Juillet 	2001
+CAPRICORNE :				Octobre 2007
+CAPRICORNE : 				Mai 	2009
+BELIER					Avril 	2013
+LYRE						Mars 	2023
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3.a. ENTREE DANS L’ANCIEN PORT
+
+3.a.1. – Salut et honneurs.
+3.a.2. – Pilotage.
+3.a.3. – Remorquage.
+3.a.4. – Conditions d’accostage.
+3.a.5. – Amarrage.
+3.a.6. – Equipement des postes d’amarrage.
+3.a.7. – Escales de SNA.
+3.a.8. – Escales de TCD/BPC.
+3.b. ENTREE AU NOUVEAU PORT
+
+3.b.1. – Salut et honneurs.
+3.b.2. – Pilotage.
+3.b.3. – Remorquage.
+3.b.4. – Conditions d’accostage.
+3.b.5. – Amarrage.
+3.b.6. – Equipement des postes d’amarrage.
+3.b.7. – Escales de SNA.
+3.b.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT 
+
+4.1. – Autorités du port.
+4.2.– Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Capitale  du  Péloponnèse, Patras est, avec 140 000 habitants,  la troisième ville de Grèce.
+Proche  du Canal de Corinthe qui a insularisé le Péloponnèse il y a cent ans (1882-1893),  Patras est le plus grand centre de communications de la Grèce occidentale. Son activité maritime traditionnellement basée sur le commerce des  ressources agricoles et sur la pêche, s'est intensifiée avec le tourisme. Patras est en effet le port de débarquement de nombreux car-ferries en provenance d'Italie et ainsi lieu de transit d'innombrables touristes.
+Patras  tient son nom du roi qui s'installa en 1082 avant J.C.,  dans cette ville nommée Aroe. Son peuple pacifique ne prend pas part aux  guerres civiles et s'unit à neuf autres villes pour former la confédération Archaïque (280 av. J.C.).
+Saint-André  y a souffert le martyre en 68 après J.C. et son nom y  est omniprésent.
+Outre un violent tremblement de terre en 551, la ville est soumise à l'occupation des Romains (146 av. J.C.), des Goths (395 ap. J.C.),  des Sarrasins (872), des Bulgares (924), des Francs (1205) et des  Turcs (1458)  avant d'être  détruite  en  1770  au cours des batailles  livrées aux  Turcs  par l'amiral ORLOV.
+Patras se soulève contre l'occupation turque le 25 mars 1821, est libérée en 1828 par le général français MAISON pour être unie à la Grèce libre.
+
+2. ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D5 : Grèce, Turquie
+Livre des feux série DE
+Cartes françaises n° 3210, 7272 et 7253
+Cartes anglaises n° 1676 et 2404
+Cartes grecques n° 046 et 040/1.
+Les documents français sont suffisants. Toutefois, la carte  grecque 040/1 permet  d'obtenir une plus grande précision sur le port et ses abords immédiats.
+
+2.2. Caractéristiques particulières
+Il n'y a pas d'atterrissage sur Patras puisque tous les accès possibles imposent une navigation côtière sur plus de 60 nautiques. Le port de Patras est à contre jour le matin; de ce fait, les amers ne sont visibles qu’à 3 nautiques de la côte.
+Le dôme de l'église Saint-André est un amer remarquable.
+Un phare, tour cylindrique et une bâtisse carrée en pierres grises se trouvent à proximité du feu vert de l’entrée sud. Cet amer remarquable n’est pas porté sur la carte FR 7235 mais permet de localiser l’entrée de la passe.
+Les bâtiments empruntent généralement le chenal sud, dragué à 8 m.
+Un petit port de plaisance est aménagé 500 m au Nord du port de commerce.
+Mars 1998 - QM ANQUETIL - Le feu vert de la jetée nord n’existe plus.
+Juillet 2001 – JEAN BART - La bouée cardinale SUD indiquée sur la carte française 7253 dans le sud de la pointe de AKRA EVINOS a été observée comme étant une cardinale OUEST (jaune - noire - jaune pas de voyant.)
+
+2.3. Mouillages extérieurs
+Pas d’information.
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et l’heure Bravo en hiver. Le changement d’heure à lieu le même jour qu’en France.
+
+2.5. Veille radio
+Contact sur VHF chenal 12 et 18, indicatif « PATRAS PORT AUTHORITY ».
+Le pilote veille le chenal 12.
+
+3.a. ENTREE DANS L’ANCIEN PORT
+
+3.a.1. Salut et honneurs
+Pas d’information.
+
+3.a.2. Pilotage
+La station de pilotage est située dans la capitainerie du port au niveau de la passe Sud. Le port dispose de quatre pilotes qui parlent anglais. Le pilote se présente à bord d'une pilotine et rejoint le bâtiment dans le 280 du feu de l'entrée Nord pour environ 1 nautique.
+Les pilotes sont de qualité inégale. Généralement ponctuels et efficaces, ils sont parfois peu coopératifs. Les petits bâtiments peuvent manœuvrer sans recours au pilote.
+
+3.a.3. Remorquage
+Le port dispose de 4 remorqueurs (AMAZON, DELFINI, HERMES, PEGASUS) de 1 500 à 2 500 CV, à propulsion classique. Ils sont en bon état, manœuvrent très bien et prennent des remorques longues. Le bord fournit les remorques.
+
+3.a.4. Conditions d'accostage
+Les bâtiments de guerre accostent môle Saint-Nicolas normalement aux postes 7, 8 cap au Sud-Est (136) tribord à quai, éventuellement aux postes  5, 6 bâbord à quai.
+Pour  les  bâtiments dont la longueur est supérieure à 160 m  ou  le tirant d'eau supérieur à 8 m, le seul poste possible est le n° 13. Les porte-avions doivent mouiller.
+Le môle Saint-Nicolas ne présente pas de difficultés de manœuvre (profondeur égale à 9 m.). Il faut laisser libre au moins 20 m côté ville pour l'accostage des car-ferries aux postes 4 et 9, car leurs portes reposent sur le môle. 
+
+3.a.5. Amarrage
+Quai n° 1 dépourvu de défenses à son extrémité Ouest.
+Attention à l'amarrage ! Le passage des ferries crée une aspiration puis repousse le bâtiment le long du quai.
+
+3.a.6. Equipement des postes d'amarrage
+Les quais sont munis de défenses type pneu de tracteur espacées de 30 mètres environ et de quelques rares défenses type Gibraltar. Les bittes sont espacées de 25 mètres. Il ne faut pas passer de pointe à l’avant pour ne pas engager les postes 4 et 9. Le quai est à 1 m au dessus du niveau de la mer.
+Il possède aussi un collecteur d'eau douce et une infrastructure téléphonique.
+
+3.a.7. Escales de SNA
+Pas d’information.
+
+3.a.8. Escales de TCD/BPC
+Pas d’information.
+
+Mars 2023 – CMT Lyre :
+3.b. ENTREE DANS LE NOUVEAU PORT
+
+3.b.1. Salut et honneurs
+Pas d’information.
+
+3.b.2. Pilotage
+Le port industriel se trouve sur la côte à environ 2 nautiques au sud de l’ancien port.
+
+Port industriel
+La station de pilotage est identique à celle de l’ancien port. Le pilote se présente à bord d'une pilotine et rejoint le bâtiment dans le 299 du feu de l'entrée Sud pour environ 0,5 nautique. Le téléphone du pilote est le 28 21 08 23 53.
+
+3.b.3. Remorquage
+Identique à celle de l’ancien port
+
+3.b.4. Conditions d'accostage
+
+Les bâtiments pénètrent par l’entrée sud et s’accostent tribord à quai cap au 005. Le fond est dragué à 9 mètre au niveau des quais. Il y a cinq quais alignés du sud vers le nord. 
+
+A
+B
+C
+E
+D
+
+Largeur (m)
+40
+40
+40
+40
+40
+
+Longueur (m)
+210
+210
+210
+180
+160
+
+
+L’accostage ne présente pas de difficulté de manœuvre. Lors de son accostage, la Lyre n’avait pas utilisé de pilote. 
+
+3.b.5. Amarrage
+Attention à l'amarrage, les ferries venant s’amarrer dans le port créent une aspiration puis repoussent le bâtiment le long du quai, de même que le passage du bateau citerne. 
+
+3.b.6. Equipement des postes d'amarrage
+
+
+
+Les quais sont munis de défenses type tampon. Elles sont regroupées par quatre sur vingt mètres et chaque groupe est espacé de 45 mètres. Il y a en tout, trois groupes : un à l’avant, un au milieu et un au début du quai. Les bittes sont espacées de 25 mètres. Le quai est à 1 m au-dessus du niveau de la mer. 
+
+
+Le quai possède un collecteur d'eau douce mais aucune infrastructure de raccordement électrique ni électrique.   
+
+3.b.7. Escales de SNA
+Pas d’information.
+
+3.b.8. Escales de TCD/BPC
+Pas d’information.
+
+4. CONSIGNES DU PORT
+
+4.1. Autorités du port
+Commandant du port (capitaine de frégate des garde-côtes): 27.19.44 (108)
+Service du port : 32.91.37
+Capitainerie du port – Pilotage : 28 21 08 23 53
+
+4.2. Circulation du personnel
+Ancien port : Aucune restriction. 
+
+Mars 20223 – CMT Lyre
+Nouveau port : Il entouré d’une enceinte grillagée contrôlée par des guérites. Il est interdit de stationner dans l’enceinte du port. Il ne peut seulement être traversé que pour se rendre du quai à la guérite. 
+
+4.3. Horaire des permissionnaires
+Dernière rentrée des permissionnaires laissée à l’initiative des bords, découché autorisé.
+
+4.4. Tenue des permissionnaires
+Tenue civile.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Eaux usées : leur vidange se fait par refoulement bord dans un camion.
+Pour des raisons de sécurité, il est recommandé d’éviter de répliquer à d’éventuelles provocations. Afin de préserver le calme et la sûreté des villes grecques, les tribunaux appliquent généralement des peines lourdes, notamment en cas d’agression sur des mineurs.
+A l’arrivée d’un ferry en provenance d’Albanie, il est recommandé d’être très vigilant quant à d’éventuelles intrusions à bord, ou provocations en ville. A Patras, les Albanais sont en effet très mal considérés.
+
+4.7. Incendie
+La caserne, bien équipée, des pompiers est située à côté du môle Kalavrita.  : 199.
+
+4.8. Douane – Police
+La  douane  surveille les accès aux quais. Ses bureaux se trouvent  dans le même immeuble que la capitainerie du port.
+La police maritime a ses bureaux rue Agiou Andréou, derrière la police touristique.
+La  police routière a ses bureaux rue Trion Navarchon.
+Le quartier général de la police de la ville se trouve à Achaia -  : (100) 226.150 - 224.516.
+
+4.9. Autorisations diverses
+Plongée : autorisation de plonger sous coque après contact sur VHF chenal 12.
+
+5. RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+Diplomatique et consulaire
+- Ambassade de France à Athènes
+ : (00 30 210) 339 10 00 (depuis la France)
+- Consul honoraire de France : 
+Mr ZINIS (fils) - Agence consulaire de France
+2 rue Alsybliou
+26223 PATRAS
+ : (061) 27.89.97 - n° tél. portable : 094.50.62.32.
+b) Militaire
+- Colonel (air), attaché de défense à Athènes
+ : (00 30 210) 724 02 57 – n° de tél. portable AD : 093.542.602.
+c) Personnalités françaises diverses
+La  colonie française de Patras compte 30 personnes pour un total de  6 000 ressortissants français résidant en Grèce.
+
+5.2. Autorités locales
+- Gouverneur militaire
+- Général, commandant l' Armée de Terre à Patras
+- Commodore, commandant la marine en mer Ionienne (
+- Commandant du port, Capitaine de frégate KANTAS 
+- Général commandant la place de PATRAS 
+
+5.3. Visites
+Les visites sont faites aux personnalités citées ci-dessus, ainsi qu’au chef de la police), qui rendent la visite.
+
+5.4. Presse et information
+Les journaux français sont vendus dans les kiosques face à la gare et dans celui qui est situé à gauche de la place à la sortie du port.
+La chaîne francophone européenne TV 5 peut être captée.
+Mars 1998 – QM ANQUETIL - Au cours du coquetel donné à bord, deux chaînes de TV et deux journalistes indépendants sont venus à bord faire de petits reportages agrées par les autorités consulaires.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+L'unité monétaire est l’euro.
+Plusieurs banques sont installées rue Agio Andréou.
+Distributeur de billets acceptant la carte VISA, dès les premiers pas sur la droite dans la première rue à gauche partant de la place faisant face à la porte du port.
+
+6.2. Postes – Courrier
+La  poste  est située rue Mezonos, située à 5 mn à pied du port. En partant du quai, traverser la PLATIA TRION SIMAHON (face à la porte du port), remonter AV AGIOU NIKOLAOU, puis prendre la 3ème à gauche, 150 m. après la PLATIA OLGAS.
+La poste est ouverte de 8h00 à 14h00 les jours ouvrables. Le courrier arrivant le samedi peut être retiré avant 07h30 en passant par la salle de tri sur le côté  du bâtiment principal.
+Les départs et retraits de dépêches s'effectuent au premier étage dans la salle de tri.
+
+6.3. Téléphone
+Ancien port : le branchement est fait dès l'arrivée par le service de dépannage des P et T, sur l’une des 7 positions disponibles sur le quai. La ligne fournie a accès au réseau international (règlements par service Consulaire). Au môle Gounari, il n’est pas possible de disposer d’une ligne téléphonique 
+Il est très facile de téléphoner en France (00-33 + n° à 9 chiffres) du central. Il est même possible de téléphoner sur réseau international à partir des kiosques à journaux.
+Des cabines à carte sont disposées en ville :
+- indicatif d'Athènes 01 (long à obtenir),
+- indicatif de Patras 061,
+- dérangements 121,
+- informations 131 ou 132.
+Les cartes s’achètent dans certains kiosques à journaux, dans les tabacs et les magasins de souvenirs.
+Numéros de téléphone utiles
+POLICE       : 100
+POMPIERS : 199
+SERVICE DES URGENCES: 166 - 22 38 12 - 99 94 13 - 99 91 66
+HOPITAL DE PATRAS   : 227 111 - 99 91 11
+HOPITAL ST ANDRE (PATRAS) : 223.173.
+BASE MILITAIRE D’ARAXOS : (069) 35.13.34 ou 35.13.35.
+STANDARD RADIO TAXI : 426 674 / 420 193
+QUARTIER GENERAL DE LA MARINE IONIENNE : 271 944
+ARMEE DE TERRE : 278 947 / 278 903 / 278 925
+ARMEE DE L'AIR : 271 347
+GARDES COTES/AUTORITE DU PORT : 341 002
+INFORMATIONS SUR LES APPELS INTERNATIONAUX : 162, 161, 169
+
+6.4. Transports locaux
+a) Transports en commun
+- La gare de chemin de fer et les gares routières (repères 11, 14 et 15) sont à proximité immédiate du quai.
+- Plus lent et moins confortable, le train est déconseillé. Un service de cars modernes et rapides permet un départ toutes les heures vers Athènes (durée du voyage 3h30 au lieu de 4h30 en train).
+- Les taxis sont nombreux et bon marché.
+b) Location de voitures
+Plusieurs agences se trouvent à proximité directe du port (mieux vaut réserver à l'avance) :
+- HERTZ, 2 rue KAROULOU (Tél.061 220 990). 15 % de remise aux marins.
+- EUROPCAR, 7 rue AGIOU ANDREOU (15 % de remise aux marins ; tel : 061 621 360 ou
+361) ou par l'intermédiaire de l'agence MORPHY TRAVEL, 2 rue VOTSI (Tél. 279 057).
+- AVIS, sur le front de mer, face aux embarcadères.
+- EUROHIRE et THRIFTY CAR RENTAL sont situées sur l'avenue qui longe le port
+Il est déconseillé de louer des motos car leur état laisse à désirer.
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+Appellation locale
+- Mazout     : mazout
+- Gazole       : diesel oil
+- TR5          : JP5
+Il  n'y a pas de bouche de ravitaillement sur les quais et seul du gazole semble  pouvoir être délivré, soit par camions citernes (20 t), soit par  barge automotrice (500 t; débit maxi 72 m3/h) de la compagnie TEXACO.
+Mars 2000 - CMT L’AIGLE - Le ravitaillement de gazole aurait dû s’effectuer par la barge automotrice de la compagnie TEXACO. Mais les caractéristiques du gazole étaient hors limite des tolérances acceptables pour un CMT ne possédant que des filtres coalesceurs et pas de centrifugeurs. Le ravitaillement a été refusé par le bord. Il n’y a pas eu de problème de raccord.
+
+7.2. Eau
+Ancien port : A quai la délivrance de l'eau douce se fait par des bouches disposées environ tous les 80 m. Un compteur est mis en place par le service des eaux (Water Supply Service -  : 273.896).
+Alimentation 24 h/24 h, sous 4,5 bars environ, utilisation d’un raccord OTAN.
+
+Mars 2023 – CMT Lyre :
+Nouveau port : La délivrance de l’eau douce se fait par des bouches enterrées avec un raccord OTAN. Alimentation 24h/24h. 
+
+Au mouillage, le ravitaillement en eau douce ne peut se faire que par un remorqueur qui assure le transport de l'eau dans ses propres soutes. 
+Le remorqueur qui assure le transport de l'eau peut effectuer un maximum de 6 rotations dans la journée; la quantité délivrée à chaque rotation est de l'ordre de 30 t. Afin d'obtenir un bon débit, il est souhaitable d'assurer le transfert avec une pompe du bord.
+Il n'y a pas de barge d'eau dans le port de PATRAS.
+
+7.3. Electricité
+Ancien port : Mars 1998 - Le môle St Nicolas dispose vraisemblablement d’un tableau électrique pouvant délivrer les tensions suivantes (information à confirmer) : 
+- 2 boites d’alimentation de 110V DC avec disjoncteur
+- 1 boite d’alimentation de 220V DC avec disjoncteur
+
+Mars 2023 – CMT Lyre :
+Nouveau port : Le nouveau port ne dispose d’aucune installation de raccordement électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Shipchandler (vraisemblablement mandaté par le consul) :
+JOHN N.ZIKOS
+THE FOLLOWING STORES
+55 rue Agiou Andréou ;
+ : 061 273.240 - 271.616 - 271.884
+A éviter absolument. Il pratique des prix élevés (30 % supérieurs aux prix français alors que le coût de la vie est de moitié) mais livre avec ponctualité de bons produits et peut assurer la totalité des besoins d'un grand bâtiment. Vérifier les factures !!!
+Ne livre pas les bâtiments au mouillage.
+Il est beaucoup plus avantageux pour les petites unités de se ravitailler auprès des commerçants.
+
+7.5. Fournitures diverses
+Le shipchandler Zikos assure également les travaux de blanchisserie. Prix élevés.
+Nombreux magasins de souvenirs.
+
+8. REPARATIONS
+Néant.
+
+9. POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+La situation sanitaire est très bonne. Ni épidémie, ni endémie. Aucune recommandation particulière avant l'arrivée.
+L'eau du quai est salubre.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Il n'y a ni service médical ni ambulance du port.
+
+9.4. Hôpitaux et formalités d'admission
+- Assistance médicale -  : 223.812 - 223.834,
+- Premiers  secours -  : 166. - Situé à 500 m du port à l'angle  des rues Agiou Andréou et Agiou Satovriandou.
+Il n'y a pas de SAMU, le ramassage et le convoyage des blessés est fait par la police ou les pompiers, non médicalisés.
+En cas de transfusion sanguine, le sang doit être soit payé soit restitué.
+Madame le Consul conseille de diriger les extrêmes urgences vers le CHU de RION.-Hôpital général AGIOS ANDREAS (avenue Klauss) -  : 223.173
+- capacité de 200 lits,
+- nombreux médecins mais personnel soignant incomplet,
+- 1 salle de réanimation (8 lits avec respirateurs),
+- 1 scanner,
+- 1 rein artificiel en service (dialyse ambulatoire),
+- chirurgie. Salles moyennement équipées pour chirurgie générale, orthopédique  et urologie. Pas de neurochirurgie ni chirurgie thoracique, vasculaire  centrale, cardiaque. Pas de service des brûlés. Tous  ces malades sont évacués par voie aérienne vers Athènes.
+Mars 1998 - Aucune amélioration constatée par le médecin embarqué à bord du QM ANQUETIL. 
+Hôpital militaire :
+Situé au-dessus de l'hôpital général, il est très récent (ouvert fin 1986).
+Tout le personnel est militaire. Il comporte 150 lits, 3 salles d'opération dont une spécialisée en orthopédie, et une maternité.
+Les cas graves sont transférés sur l'hôpital général.
+Le "CHU" de RION :
+Situé  à  10 km de Patras, il est doté d'un héliport. Capacité 800  lits et personnel soignant en rapport. Il possède un scanner.
+
+9.5. Drogue
+Pas d’information.
+
+10. DISTRACTIONS
+
+10.1. Sport
+Match  de  football  possible contre l'équipe du  régiment  d'infanterie de Patras.
+Il y a un complexe sportif dont les installations paraissent sous-employées et libre d'accès :
+- 1 piscine couverte
+- 4 terrains de basket
+- 3 terrains de volley
+- 4 courts de tennis
+- 1 vestiaire/douches.
+Ce  complexe est situé à 3,5 km du quai en bord de mer en direction de RION par la route côtière. La piscine est recouverte d'une immense tente très visible.
+
+10.2. Clubs officiers - Foyers du marin
+Néant.
+
+10.3. Excursions
+Plages dans les alentours de PATRAS :
+- à l'Est de PATRAS, les plages sont peu agréables : galets, plages sales. 
+La ville de RIO à 6 Km de PATRAS est à signaler pour ses plages aménagées (camping, bar) et la qualité de ses prestations culinaires le soir.
+- au Sud-Ouest, les plus belles plages se trouvent de 30 à 60 km de PATRAS : KALOGRIA (bus jusqu'à LAPAS, puis taxi vers KALOGRIA : plage superbe, garrigue, hôtel-restaurant; le ‘’KALOGRIA BEACH'‘, au nord de la plage de Kalagria, offre de multiples activités sportives : tennis, piscine, jogging, volley...Un liaison par bus le relie à PATRAS (fréquence : 1h 1/2), KOUNOUPELI.
+Attention  pour  toutes les excursions, la plupart des sites ferment vers 15 heures.
+Excursions d'une journée (par ordre d'intérêt)
+- DELPHES - 120 km de Patras - Prendre le ferry entre RION ( départ tous les quart d'heure entre 7h30 et 23h00 et toutes les heures entre 23h00 et 7h30; - Route de bonne qualité.
+- CORINTHE  et ARGOLIDE - CORINTHE à 140 km de Patras puis circuit CORINTHE-EPIDAURE-NAUPLIE-MYCENES et CORINTHE (150 km).
+- OLYMPIE  120 km de Patras. Le site archéologique est décevant par rapport aux deux excursions citées ci-dessus.
+- ZAKINTHOS ISLAND : île à l'ouest de PATRAS - très touristique - location de scooters  suffisants pour faire le tour de l'île.
+- KALAVRITA : station de ski à 80 km de PATRAS. Les pistes sont ouvertes de 8h00 à 15h00. 
+Location de matériel sur place à un prix raisonnable. Grosse affluence le week-end.
+Excursions de deux jours
+- METEORES - Site extraordinaire au Nord de la Grèce à côté de KALAMBAKA (en A4) 5 h de routes de Patras. Arrêt à DELPHES au passage. Visite des monastères (VARLAAM et GRANDS METEORES) de 09h00 à 13h00 et 15h00 à 18h00.
+- ATHENES - 220 km de Patras.
+WASSILIKI : Excellent spot de funboard - thermique (20-25 nd) de 15h00 au coucher du soleil tous les jours en saison estivale. L'agence de voyage MELINA propose des excursions de 1 ou 2 jours (DELPHES, OLYMPIE),des sorties plages, des soirées locales. Excellentes prestations, guides francophones, possibilités de mettre sur pied des rencontre sportives.
+Contact : Melina: adresse Internet:   entheto@otenet.gr
+( : 0030 936 11 3301
+
+10.4. Spectacles
+Néant.
+
+10.5. Hôtels Restaurants
+Nombreux  hôtels :
+- dans Patras. Les plus proches du quai sont l'ASTIR (Cat. A : prestations intéressantes mais un peu bruyant;  : 061 276.311, l'ADONIS (proche du précédent), le MEDITERRANEE  : (061) 279.602, le MOREAS HOTEL  : 061 425 495 situé le long des quais  et le EL GRECO  : 27.29.31, 145, rue Aghios ANDREOU, plaisant et pas cher.
+- hors de  Patras, l'ACHAIA BEACH hôtel classique à 5 km vers RION, le PORTO RIO  : (061) 992.102 (bungalows ou chambres) et le RION BEACH (face à la plage, calme, prestations faibles) à RION
+Deux très bons restaurants de poissons :
+- le CALYPSON, sortie Nord de la ville en bord de mer à 1,5 km du quai,
+- O'DZITIS  (le  filet) à l'angle des rues Norman et Gambeta (B4  du plan).
+  Spécialités langoustines et poulpes.
+Tavernes :
+- CHEZ LA FRANCAISE, 98 Polytecniou GORJONA; carte assez peu fournie mais accueil chaleureux, plats copieux à des prix défiant toute concurrence .
+- TAVERNE : façade verte dans APATOY; accueil chaleureux, cuisine recherchée : 
+Bars : 
+- à l’intersection de HIFESTON et GEROCOSTOPOULOU, une rue piétonne est bordée de nombreux bars et boites de nuit fréquentés par la jeunesse de PATRAS;
+- à 10 mn de marche des quais de PATRAS se trouve le MAMOS, boite de nuit locale 
+l'intérieur est une boite de nuit et l'extérieur un bar spectacle où se produisent des danseuses.
+-"PATRAS PALACE": Bar avec danseuses.
+A RION '6 km de PATRAS: cité balnéaire (type Bandol) avec de nombreux bars animés en bordure de plage. Boites de nuit : le KU, le GAZ CLUB.
+
+10.6. Cérémonies et fêtes locales
+- 25  mars : Fête nationale - Commémoration du soulèvement contre le Turcs du 25 mars 1821 Parade dans la ville - Grand pavois.
+Mars 2023 – CMT Lyre :  La plupart des sites historiques, musées, magasins sont fermés.
+- Début mai : Pâques orthodoxes - Nombreuses fêtes.
+- 28 octobre : Congé national : l'OCHI DAY : Commémoration de la victoire contre les envahisseurs allemands et italien (28.10.43) ;
+- 30 novembre : St André : patron de PATRAS : cérémonies religieuses.
+Le 29 septembre 1995, sur demande du consul honoraire, l’ANDROMEDE a arboré le petit pavois en l’honneur de la bataille navale de Salamine.
+Le 28 septembre 1997, toujours en l’honneur de cette même bataille, les bâtiments de la Marine grecque arboraient le grand pavois. Rien n’a été demandé aux bâtiments de guerre étrangers.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Néant.
+
+11. CULTES – CIMETIERES
+a) Lieux de culte - Horaires
+Saint-André, seule église catholique, à l'intersection  de MEZONOS (n° 83) et KOLOKOTRONI. 
+Messes le dimanche à 8h00 et 10h00 d'octobre à mai, ou 7h30 et 9h30 de juin à septembre; le samedi soir à 18h00 (octobre à mars) ou à 19h00 (avril à septembre).
+Attention : les églises orthodoxe et anglicane s'appellent également "Saint-André".
+Eglise Saint André, rue Mezonos, messe en grec.
+Hiver : samedi 18h00/dimanche 08H00 et 10h00.
+Eté : samedi 19h00/dimanche 07h30 et 09h30.
+Octobre 1997 : curé père Marc VIDALIS (parle français).
+ : presbytère : 275.215. 
+
+b) Cimetière français
+Néant.
+
+ANNEXES 
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

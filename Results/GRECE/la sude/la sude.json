@@ -1,0 +1,396 @@
+{
+  "port": {
+    "nom": "la sude",
+    "pays": "Grèce",
+    "zone": "MEDOR",
+    "lat": 35.4931,
+    "lon": 24.1833
+  },
+  "quais": [
+    {
+      "nom": "Quai OTAN K 12",
+      "axe": "276°/096°",
+      "type": "plein",
+      "longueur": "142",
+      "hauteur": "1.7",
+      "bollards": "17 bollards",
+      "defenses": "Yokohama 2 m",
+      "coupee": "Coupée industrielle"
+    },
+    {
+      "nom": "Quai OTAN K 10",
+      "axe": "088° – 268°",
+      "type": "plein",
+      "longueur": "260",
+      "hauteur": "",
+      "bollards": "14 bollards espacés de 35 mètres",
+      "defenses": "13 grosses défenses de 4 m2 espacées de 21 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai OTAN K 14",
+      "axe": "301°",
+      "type": "plein",
+      "longueur": "300",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 31 Est",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 31 Ouest",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai 32 Ouest",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Saint Andreas Ouest",
+      "axe": "202°/022°",
+      "type": "plein",
+      "longueur": "180",
+      "hauteur": "",
+      "bollards": "Bollards tous les 15 m",
+      "defenses": "Très bien défendu",
+      "coupee": "Brown stair (marche pied)"
+    },
+    {
+      "nom": "Quai Adhrias",
+      "axe": "202°/022°",
+      "type": "plein",
+      "longueur": "400",
+      "hauteur": "1.5",
+      "bollards": "Simples espacés de 15m",
+      "defenses": "2 Yokohama mobiles 2,0m",
+      "coupee": ""
+    }
+  ],
+  "passages": [],
+  "photos": [
+    "photos/amarrage-corde-quai-port-sude.jpeg",
+    "photos/antenne-colline-arriere-plan-port-sudel.jpeg",
+    "photos/antennes-sommet-montagne-fond-port.jpeg",
+    "photos/attelage-fregate-fret-mouton-sudel.jpeg",
+    "photos/barge-echouee-quai-port-sudel.jpeg",
+    "photos/barge-porte-conteneurs-quai-sudel.jpeg",
+    "photos/bassin-aquaculture-cote-sud-sombre.jpeg",
+    "photos/bateau-accoste-quai-port-sude.jpeg",
+    "photos/bateau-amarre-jetee-port-sude.jpeg",
+    "photos/bateau-croisiere-quai-port-sude.jpeg",
+    "photos/bateau-isole-cote-port-sude.jpeg",
+    "photos/bateau-militaire-quai-la-sude.jpeg",
+    "photos/bateau-militaire-quai-port-sud.jpeg",
+    "photos/bateau-militaire-quai-port-sude.jpeg",
+    "photos/bateaux-et-grues-port-sude.jpeg",
+    "photos/bateaux-militaires-quai-port-montagne.jpeg",
+    "photos/bateaux-militaires-quai-port-sude.jpeg",
+    "photos/bateaux-militaires-quai-port-sudel.jpeg",
+    "photos/batiments-cotiers-port-la-sude.jpeg",
+    "photos/batiments-industriels-port-sud-eau-claire.jpeg",
+    "photos/batiments-jetee-port-sude-colline.jpeg",
+    "photos/batiments-port-sude-quai-bateaux.jpeg",
+    "photos/batiments-portuaires-et-navires-accostes.jpeg",
+    "photos/batiments-techniques-quai-port-sud.jpeg",
+    "photos/brouillard-image-vide-port-flou.png",
+    "photos/carte-approche-amers-angles-port-sude.jpeg",
+    "photos/carte-nautique-baie-de-souda.jpeg",
+    "photos/carte-nautique-port-souda-amers.jpeg",
+    "photos/colline-fort-vue-mer-sud.jpeg",
+    "photos/coucher-soleil-fort-bloque-mer.jpeg",
+    "photos/coupe-transversale-digue-port-sude.png",
+    "photos/entretien-accostage-quai-porte-sude.jpeg",
+    "photos/entretien-forme-de-radier-port.jpeg",
+    "photos/fenders-jetee-port-sude-industrie.jpeg",
+    "photos/ferry-marchand-port-la-sude.jpeg",
+    "photos/ferry-port-sud-quais-silos.jpeg",
+    "photos/flou-gris-uniformise-sans-detail.png",
+    "photos/fort-montagneux-vue-lointaine.jpeg",
+    "photos/fort-tertre-port-mediterrannee-coucher.jpeg",
+    "photos/insigne-fregate-guepratte-marine.png",
+    "photos/installations-port-sude-fenders-batiments.jpeg",
+    "photos/installations-port-sude-quai-batiments.jpeg",
+    "photos/installations-portuaires-souda-crepuscule.jpeg",
+    "photos/maintenance-navire-chantier-port-sud.jpeg",
+    "photos/maison-cotiere-colline-port-sud.jpeg",
+    "photos/maison-cotiere-falaises-port-sud.jpeg",
+    "photos/manoeuvre-amarrage-port-vent-lateral.png",
+    "photos/manoeuvre-approche-quai-port-sud1.jpeg",
+    "photos/marin-montant-bateau-port-militaire.jpeg",
+    "photos/navire-militaire-quai-port-sude-2.jpeg",
+    "photos/navire-militaire-quai-port-sude.jpeg",
+    "photos/panorama-antenne-rocher-chapelle-sude.jpeg",
+    "photos/panorama-port-de-la-seude.jpeg",
+    "photos/passerelle-endommagee-port-sude.jpeg",
+    "photos/patrouille-maritime-rapide-sudest.jpeg",
+    "photos/patrouilleur-maritime-zone-securisee-sude.jpeg",
+    "photos/paysage-cotier-crepuscule-sudest-port.jpeg",
+    "photos/paysage-cotier-port-la-seyne.jpeg",
+    "photos/paysage-cotier-port-la-sude-2.jpeg",
+    "photos/paysage-cotier-port-la-sude.jpeg",
+    "photos/paysage-cotier-port-sud-lointain.jpeg",
+    "photos/paysage-cotier-souda-paddle-isole.jpeg",
+    "photos/paysage-montagneux-cote-sud-port.jpeg",
+    "photos/paysage-montagneux-port-bastia-sud.jpeg",
+    "photos/paysage-montagneux-port-la-sude-2.jpeg",
+    "photos/paysage-montagneux-port-la-sude.jpeg",
+    "photos/personnel-port-fenders-souda-quai.jpeg",
+    "photos/pilote-port-sud-en-patrouille.jpeg",
+    "photos/pilote-port-sude-bateau-rapide.jpeg",
+    "photos/plan-amarrage-port-sude-balises.jpeg",
+    "photos/plan-approche-port-sude-amers.jpeg",
+    "photos/plan-base-navale-souda-nord.png",
+    "photos/plan-hydro-port-souda-postes-quais.jpeg",
+    "photos/plan-nautical-port-nisida-soudha.jpeg",
+    "photos/plan-navigation-amers-souda-bay.jpeg",
+    "photos/plan-navigation-bouda-bay-amers-balises.jpeg",
+    "photos/plan-navigation-port-souda-amers-balises.jpeg",
+    "photos/plan-navigation-securite-souda-bay.jpeg",
+    "photos/plan-navigation-souda-bay-amers-derive.jpeg",
+    "photos/plan-port-souda-amers-details.jpeg",
+    "photos/port-sude-cranes-montagne-arriere-plan.jpeg",
+    "photos/quai-equipe-fenders-port-sude.jpeg",
+    "photos/quai-nxpowerlite-image13.jpeg",
+    "photos/quai-nxpowerlite-image14.jpeg",
+    "photos/quai-nxpowerlite-image16.jpeg",
+    "photos/quai-nxpowerlite-image17.jpeg",
+    "photos/quai-nxpowerlite-image18.jpeg",
+    "photos/quai-nxpowerlite-image19.jpeg",
+    "photos/quai-nxpowerlite-image20.jpeg",
+    "photos/quai-nxpowerlite-image21.jpeg",
+    "photos/quai-nxpowerlite-image28.jpeg",
+    "photos/quai-nxpowerlite-image31.jpeg",
+    "photos/quai-nxpowerlite-image32.jpeg",
+    "photos/quai-nxpowerlite-image33.jpeg",
+    "photos/quai-nxpowerlite-image34.jpeg",
+    "photos/quai-nxpowerlite-image35.jpeg",
+    "photos/quai-nxpowerlite-image36.jpeg",
+    "photos/quai-nxpowerlite-image37.jpeg",
+    "photos/quai-nxpowerlite-image38.jpeg",
+    "photos/quai-nxpowerlite-image39.jpeg",
+    "photos/quai-nxpowerlite-image40.jpeg",
+    "photos/quai-nxpowerlite-image41.jpeg",
+    "photos/quai-nxpowerlite-image42.jpeg",
+    "photos/quai-nxpowerlite-image46.jpeg",
+    "photos/quai-nxpowerlite-image47.jpeg",
+    "photos/quai-nxpowerlite-image48.jpeg",
+    "photos/quai-nxpowerlite-image49.jpeg",
+    "photos/quai-nxpowerlite-image8.jpeg",
+    "photos/quai-nxpowerlite-image9.jpeg",
+    "photos/remorqueur-operation-port-la-sude.jpeg",
+    "photos/remorqueur-port-la-sude-jour.jpeg",
+    "photos/remorqueur-port-la-sude-journee.jpeg",
+    "photos/remorqueur-port-la-sude-mer-2.jpeg",
+    "photos/remorqueur-port-la-sude-mer.jpeg",
+    "photos/remorqueur-port-la-sude-navigation.jpeg",
+    "photos/remorqueur-port-la-sude.jpeg",
+    "photos/remorqueur-port-sude-operation-maritime.jpeg",
+    "photos/remorqueur-vague-arriere-port-sud.jpeg",
+    "photos/remorqueurs-sud-et-piree-types-caracteristiques.jpeg",
+    "photos/sat-nxpowerlite-image1.jpeg",
+    "photos/travailleurs-fenders-bateau-port-sudel.jpeg",
+    "photos/travaux-quai-port-la-sude.jpeg",
+    "photos/tugs-travaillant-port-sude.jpeg",
+    "photos/vue-generale-jetee-sud-port.jpeg",
+    "photos/vue-generale-port-sudest-paysages.jpeg",
+    "photos/vue-lointaine-port-sude-paysage.jpeg",
+    "photos/vue-lointaine-port-sudet-rocheuse.jpeg",
+    "photos/vue-port-sude-embarquement-soir.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "35.4931, 24.1833",
+    "port_apercu": "La Sude est une baie située au nord de la Crète, en Grèce. Elle abrite un port militaire OTAN et un port civil. La topographie est marquée par des falaises abruptes et des hauts fonds. Le climat est méditerranéen, avec des vents dominants de secteur NW.",
+    "att_carac": "La baie de La Sude est protégée par des barrages flottants anti-embarcations et des filets anti-plongeurs. Les courants sont faibles mais peuvent être renforcés par le vent. Les amers principaux incluent le Cap Drépano, le Fort en ruine, et l'île Soudha.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact initial avec le pilote"
+      ],
+      [
+        "08",
+        "156.4 MHz",
+        "Communication avec les remorqueurs"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Dégagement avec NAMFI Control"
+      ]
+    ],
+    "ep_salut": "",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF 16 (SOUDA BAY PORT CONTROL)",
+    "ep_pilotage_obs": "Les pilotes sont généralement compétents mais peuvent avoir des difficultés de coordination avec les remorqueurs. Les pilotes militaires et civils parlent anglais.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "2",
+    "ep_remor_obs": "Les remorqueurs disponibles sont de puissance variable et peuvent être équipés de propulsion classique ou Voith Schneider. Certains remorqueurs sont peu puissants et peuvent avoir des difficultés à manœuvrer.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "F76, GO, MDO",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "220V/50Hz",
+    "rav_elec_obs": "",
+    "med_ssp": "Ambulance et chambre de décompression : +30 28210 82538",
+    "med_hopitaux": "Hôpital naval : +30 28210 82414, Hôpital civil : +30 28210 22000",
+    "telephones": [
+      [
+        "HELLENIC OFFICER IN CHARGE AT MARATHI PIER COMPLEX",
+        "+30 28210 82991",
+        "+30 6948875104"
+      ],
+      [
+        "MINOAN GATE",
+        "+30 28210 82422",
+        "+30 6948875040"
+      ],
+      [
+        "SOUDA NAVAL BASE OFFICER IN CHARGE",
+        "+30 28210 82175",
+        "+30 6947159133"
+      ],
+      [
+        "NAVAL HOSPITAL",
+        "+30 28210 82414",
+        ""
+      ],
+      [
+        "AMBULANCE AND DECOMPRESSION CHAMBER",
+        "+30 28210 82538",
+        ""
+      ],
+      [
+        "CIVILIAN HOSPITAL",
+        "+30 28210 22000",
+        ""
+      ],
+      [
+        "EMERGENCY FIRST AID",
+        "+30 28210 22256",
+        "+30 28210 82368"
+      ],
+      [
+        "FIRE STATION AT FUEL DEPOT / MARATHI",
+        "+30 28210 82332",
+        ""
+      ],
+      [
+        "FIRE STATION AT NAVAL BASE",
+        "+30 28210 82199",
+        "+30 28210 82353"
+      ],
+      [
+        "PILOT HOUSE",
+        "+30 28210 82160",
+        "Channel 16"
+      ],
+      [
+        "SOUDA PORT CONTROL",
+        "+30 28210 89240",
+        "Channel 16"
+      ],
+      [
+        "SOUDA PORT POLICE",
+        "",
+        "Channel 12"
+      ],
+      [
+        "CHANIA PORT POLICE",
+        "+30 28210 98888",
+        ""
+      ],
+      [
+        "CHANIA POLICE STATION",
+        "+30 28210 25700",
+        ""
+      ],
+      [
+        "SOUDA POLICE STATION",
+        "+30 28210 89316",
+        ""
+      ],
+      [
+        "US BASE NAVY EXCHANGE",
+        "+30 28210 21500-1",
+        ""
+      ],
+      [
+        "HELLENIC NAVY/FLS SOUDA BAY",
+        "+30 28210 82964",
+        ""
+      ]
+    ],
+    "cp_autorites": "Officier en charge à la base navale de La Sude : +30 28210 82175",
+    "cp_circulation": "",
+    "cp_locales": "Respecter les zones de tir permanentes signalées par SDA. Contacter le Namfi control sur VHF 16 pour connaître les activités de la zone de tir.",
+    "cp_incendie": "Pompiers de la base navale : +30 28210 82199, Pompiers du dépôt de carburant : +30 28210 82332",
+    "cp_douane": "",
+    "cp_autorisations": "Autorisation requise pour la plongée et l'utilisation d'hélicoptères.",
+    "cultes_lieux": "Chapelle Red Roof, White Church, Chapelle Agios Loannis",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.75,
+    "champs_absents": [
+      "att_senin",
+      "ep_salut",
+      "rav_comb_obs",
+      "rav_eau_obs",
+      "rav_elec_obs",
+      "cp_circulation",
+      "cp_douane",
+      "cultes_cimetiere",
+      "quais[3].type",
+      "quais[4].type",
+      "quais[5].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.4)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      },
+      {
+        "champ": "quais[7].hauteur",
+        "severite": "info",
+        "raison": "non retrouve dans la source (Quai Adhrias: 1.5)"
+      }
+    ]
+  }
+}

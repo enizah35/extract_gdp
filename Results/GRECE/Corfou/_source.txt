@@ -1,0 +1,779 @@
+### SOURCE: Corfou.doc
+
+Guide particulier du port de  Corfou
+(Grèce)
+
+Edition : 1998                                        
+
+Dernière correction :                            
+Mars 2022 (FREMM Normandie)
+
+Derniers bâtiments ayant fait escale dans ce port :
+COURBET :				             Mai 2004
+MEUSE/DUQUESNE :			            Avril 2006
+CASSARD :				    Septembre 2007
+BEAUTEMPS BEAUPRE :		        Octobre 2007
+CDT BIROT :					Juin 2009
+GAZELLE :					Mai 2010
+ORION :					Juin 2010
+ALIZE			  		     Novembre2012
+ALIZE				                       Octobre 2013
+CAPRICORNE				         Octobre 2013
+MARNE				          Février 2015
+LYRE					       Octobre   2016
+VAR :					 	 Mai 2018	
+NORMANDIE :					Mars 2022
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERCU GENERAL
+La Grèce est le pays d'Europe où l'on entend le mieux le bruissement des siècles. En effet, plusieurs siècles d'histoire ont crée ce berceau de la civilisation. C'est en Grèce que l'idée de la valeur de l'homme est née et s'est développée. C'est de cette terre que les principes de la liberté, de l'égalité, de la démocratie se sont transmis au reste du monde. C'est de ses philosophes que les pensées et les idées les plus fondamentales ont traversé le temps pour jeter les bases de la civilisation et de la culture.
+L'Acropole, au centre de la ville d'Athènes, reste le symbole phare de la civilisation Hellénique. A Athènes comme d'ailleurs sur la totalité du territoire les vestiges historiques attirent l'admiration des visiteurs d'aujourd'hui et constituent le témoignage du passage d'une civilisation non seulement de l'antiquité, mais aussi de l'époque Romaine et Byzantine. 
+Le drapeau national : Le drapeau grec figure 5 bandes bleues horizontales et 4 blanches alternιes. Une croix blanche sur fond bleu, orne le coin supérieur gauche. Le bleu et le blanc, sont les couleurs nationales. Le bleu symbolise la justice et la loyauté et le blanc la pureté et la décence.
+Langue : la langue grecque, dont l'histoire embrasse sans éclipses trois millénaires et demi, est l'élément principal de la continuité de la conscience nationale. Le grec a beaucoup contribué à la formation de toutes les langues occidentales. A l'heure actuelle seuls les Grecs assurent une telle continuité linguistique. C'est ce qui distingue clairement le grec du latin qui, aprés avoir donné naissance à de nombreuses langues néo-latines, du roumain au portugais, s'est définitivement éteint. L'alphabet grec est différent de l'alphabet français. Il contient 24 lettres. La majorité des grecs parlent au moins une ou deux langues étrangères : l'anglais, le français ou l'allemand.
+Religion : Les grecs dans leur grande majorité (97,6%) sont chrétiens orthodoxes, 1,3% sont musulmans, 0,4% catholiques, 0,1% protestants, 0,08% juifs et 0,6% de diverses religions. L'Eglise grecque orthodoxe est autocéphale et a ses propres statuts, mais sa doctrine est indissolublement rattachée à celle du Patriarcat Œcuménique de Constantinople
+
+Les îles Ioniennes
+
+L'archipel est formé de 6 îles (Corfou, Leucade, Céphalonie, Ithaque, Zante et Cythère) qui s'égrènent le long de la côte occidentale de la Grèce. Les îles Ioniennes furent habitées dès l'époque préhistorique, et leur situation géographique au croisement des routes commerciales ou guerrières entre l' Italie, les Balkans et le Levant, les gratifia d' un héritage historique riche et varié.
+La première vague d’invasion  historique fut Mycénienne, qui laissa des traces en particulier à Thesprotia et à Céphalonie. Pendant la période Classique, la région vît prospérer plusieurs états-cité ainsi que leurs colonies dont on peut encore voir les ruines, notamment à Corfou, Thesprotia et Céphalonie. Plus tard, ces cités se joignirent à l’une ou l’autre des grandes ligues organisées par Corinthe, Athènes et Sparte avec pour conséquence la guerre du Péloponnèse qui éclata à Corfou en 431 av.J.C.
+Durant la période Hellénistique, la région fut à plusieurs reprises menacée par les invasions Macédoniennes. Le roi Pyrrhus d' Epire, après avoir combattu les Romains en Italie du sud, leur résista jusqu' à sa mort en 272 av.J.C.
+Par la suite ce fut l’occupation Romaine en 187 av.J.C.
+Quand, au 4e siècle ap.J.C, l’Empereur Constantin divisa l’Empire Romain, les îles Ioniennes firent partie de l’Empire d' Orient (Byzance). En dépit de cela, plusieurs régions tombèrent sous le contrôle de 6 puissantes dynasties baronales Franques parmi lesquelles des Normands au 11e siècle et des Angevins au 13e.Cependant au 15e siècle deux grandes puissances apparaissent et se disputent l’hégémonie de la région : l’Empire Ottoman et la République de Venise. Malgré de brèves périodes d’occupation Turque, et contrairement au reste de l’Epire, les îles fűrent soumises à Venise jusqu' à la défaite infligée à celle-ci par Napoléon en 1797.
+S’ensuit une courte période d’occupation Française des îles Ioniennes jusqu' à la création d’un protectorat Russo-Turc en 1798. La République Septinsulaire, comme elle fut appelée, dura jusqu' à ce que les îles soient cédées à la France par le traité de Tilsit en 1807.
+Les Anglais occupèrent les îles en 1809, et à la suite du Congrès de Vienne en 1815, établirent l'Union des Iles Ioniennes, sous leur protection. (Septinsulaire, Heptanese, fűrent les termes utilisés pour désigner les 7 îles Ioniennes auxquelles on inclűt Cythčre située au sud-est du Péloponnèse.)
+A la suite de la guerre d’Indépendance Grecque en 1821, largement soutenue par les Grecs des îles, et lorsque les Turcs furent repoussés vers le nord, l’Angleterre rendit les îles Ioniennes au nouvel état Grec en 1864, mais ce ne fut pas avant la fin de la première guerre des Balkans en 1913, que l’Epire put revenir à la Grèce. 
+
+
+CORFOU (KERKYRA en Grèce) ancienne CORCYRE.
+
+Située tout à fait au Nord à l'entrée de la mer Adriatique et au Nord de la mer Ionienne, Corfou est séparée de la côte albanaise par un étroit chenal de 5 km à peine. Ulysse y aurait fait escale avant de rejoindre sa femme Pénélope à Ithaque. 
+Très arrosée d'octobre à avril, la douce Corfou possède des paysages verdoyants, d'une grande beauté : montagnes couvertes de pins, oliveraies, mer cristalline, criques innombrables et belles plages. L'île constitue un peu une transition entre l'Italie et la Grèce. On y parle d'ailleurs les deux langues. L'atmosphère italienne est flagrante à Corfou, qui a longtemps été sous domination vénitienne.
+La cité ancienne a été fondée par les Corinthiens (730 av. J.C.) qui se sont emparés de l'île pour en faire une escale de ravitaillement entre Corinthe et Syracuse, leur colonie de Sicile. Mais Corfou devient une place maritime si puissante qu'elle entre ouvertement en conflit avec son conquérant. Devenue riche, couverte de monuments et d'édifices publics, elle se révolte en 413 av. J.C. et gagne son indépendance (ainsi naît la guerre du Péloponnèse).
+Un siècle après, elle passe sous la domination des fameux Philippe de MACEDOINE et Alexandre le GRAND, puis sous la domination de PYRRHUS, rois d'Epire avant d'être conquise en 229 av. J.C. par les Romains. Avec la chute de Rome, elle devient une province de Byzance.
+
+Entre le Moyen-Age et le XIXème siècle elle connaît tour à tour les conquérants normands, vénitiens, français, russes jusqu'en 1814 où se forment les îles Ioniennes, sous la souveraineté britannique. En 1864, elles sont enfin rattachées à la Grèce.
+
+De ces destins successifs est née la physionomie originale de Corfou. L'occupation vénitienne, entre autres, eut une influence prépondérante car elle réalisa un étroit contact avec l'Occident, tandis qu'elle était également le siège d'un courant oriental venu de la présence des artistes de Byzance et de Crête qui fuyaient la domination turque.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions Nautiques D 5 : Grèce, Turquie
+
+Cartes françaises  n° 7272 et 7526 (Carte en Géodésie ED 50)
+Attention la carte française 7272 ne permet pas une approche de Corfou par le chenal Nord.
+Cartes grecques anglaise n° 206 (Ile de Corfou et approches - Chenal du nord).
+Carte anglaise n° 2406. (Port de Corfou et approches - Port de Ligoumorista et approches)
+Les cartes ENC Grecques du catalogue PRIMAR permettent une navigation de précision, sauf pour la partie dans les eaux territoriales albanaises
+
+2.2. Caractéristiques particulières
+
+Approches du large
+L'accès à Corfou peut se faire aussi bien par le Nord que par le Sud du canal. 
+Pour emprunter le chenal Nord, demander l’accord auprès de MILFRANCE ATHENES (information non vérifiée) 
+Un système VTS (VESSEL TRACKING SYSTEM) est mis en place depuis janvier 2001 par la société Américaine LOCKEED-MARTIN. Il est un des quatre VTS installés en Grèce (Corfou, Patras, Le Pirée et Igouménitsa). Destiné à réguler le trafic maritime, celui de Corfou permet d’assurer une surveillance à la navigation depuis l’île d’Erikoussa au Nord jusqu’à l’île de Anti-Paxo au Sud. En plus des radars de navigation, on y trouve de nombreuses caméras qui permettent la visualisation des pistes sur l’ensemble du canal (entre la côte orientale de l’île et la côte continentale).
+Le personnel de quart (équipe de deux ou trois) arme un PC qui se trouve à la capitainerie du port de Corfou. Il s’agit de personnel appartenant au corps des Coast Guard. Le système VTS de Corfou dispose en plus de caméras infra rouge pour la détection nocturne des bâtiments. Leur disposition au Nord de l'île permet de déceler tout départ d’embarcation depuis les côtes Libanaises  et ainsi de lutter efficacement (aux dires du CF TSETOURAS, Cdt le port de Corfou) contre les trafics illicites (drogue, clandestins, autres …).
+Les caméras se contrôlent depuis le PC (site variable et possibilité de zoomer). Elles permettent d’identifier toute embarcation d’une taille supérieure à 6 mètres.
+Approches du large en venant du Sud :
+A environ 7 M au Sud de Corfou, les îles Paxo et Anti-Paxo, séparées par un passage étroit où les remous sont forts, permettent un bon atterrissage.
+La côte continentale (EPIRE), rocheuse, est séparée des îles Paxo et Anti-Paxo par un passage large d'environ 8 M, profond et sain à l’exception du banc Panayia.
+Le banc Panayia (Madonna) dont une tête assèche parfois son côté Ouest, s'étend de 2 à 2,8 M dans l'Est de l'îlot du même nom. Il est couvert par des secteurs colorés des feux de l'îlot Anti-Paxo.
+Le chenal entre le cap d'Asprokavos (Bianco), extrémité Sud-Est de Corfou, et l'île de Paxo est réduit à 5,5 nautiques de large par le banc qui s'étend jusqu'à 2,5 nautiques dans le Sud-Est du cap Asprokavos. Il est conseillé lors du passage dans ce chenal de donner au moins 3 nautiques de tour à ce cap.
+
+Canal Sud de Corfou :
+La pointe d'Asprokavos marque le côté Ouest de l'entrée du canal du Sud. Cette pointe haute de 100 m est formée de falaises blanches.
+Entre la pointe Asprokavos et la pointe Levkimmis (Lefchimo) basse et sablonneuse, marquée par la colonne d'un phare, la côte de CORFOU est malsaine jusqu'à O,5 M au large.
+Entre la pointe Levkimmis et le cap Sidéro la côte est en partie dominée par une chaîne de montagnes boisées. Il n'y a aucun danger au large de cette portion de côte.
+Le cap Sidero (39°38'N - 19°57E) est un promontoire rocheux qui porte la citadelle de CORFOU où se trouvent le phare principal et la station des signaux du port qui est désarmée.
+La ville s'étend à l'Ouest de la citadelle. Le passage entre la ville de Corfou et l'île Vido ne présente pas de difficultés de navigation, même s’il est inscrit sur la carte Française 7526 « malsain barrage submergé ». Des paquebots tirant plus de 8 mètres y passe sans danger.
+Canal Nord de Corfou (très fréquenté par les ferries)
+Le canal du Nord est sain à l’exception de la roche ‘’VRAK PSILLOS’’ à l’ouest de l’île PERISTERES. Il est indispensable de naviguer sur la carte anglaise GB 206 GB 205 pour effectuer ce  chenalage. Celui-ci ne présente pas de difficultés en SNR GPS visualisation carte papier, le feu, la cardinale Est ainsi que le découpage de la côte forment de bons amers.
+
+Les principaux amers sont
+- le feu du cap Aikaterini  et l’église qui se trouve à proximité.
+         - l’espar cardinal Est, au milieu du canal vers la côte grecque, perché sur un tripode élevé.
+- le rocher VRAK PSILOS découvrait d’environ 1m, laissant apparaître très visiblement le sillage laissé par le courant.
+- la citadelle de Corfou se voit dès la présentation au 192 sur son feu. Elle domine la baie de Corfou.
+- le feu de l’île VIDO apparaît tardivement, il émerge de la végétation à une distance de 2 nq
+
+Port de Corfou
+Le trafic commercial est principalement constitué de cars ferries et paquebots de différentes nationalités y compris russes, yougoslaves ou maltais. La majorité des navires battent pavillon grec ou italien.
+Des liaisons régulières sont effectuées avec l'Italie et la Grèce continentale. Les liaisons entre Corfou et l'Albanie sont inexistantes.
+Le trafic est très important de mai à octobre ; les ferries ne restent que très peu de temps (une demi heure). Les paquebots se limitent à quelques heures (journée). Le plus gros des mouvements des ferries et paquebots s’effectue le matin entre 07H30 et 09H00 (informations données par le pilote).. 
+
+Météo
+La saison est pluvieuse de septembre à mars et sèche en été. Il existe un vent de NW appelé Maistros (Mistral) soufflant, paraît-il 1, 3 ou 7 jours, et qui peut atteindre la force 7 où 8.
+En été, des vents de force 4 à 5 ont été constatés, se levant du Nord- Ouest une à deux heures après le lever du soleil, et tournant en faiblissant au Sud ou au Sud-Est dans la journée.
+En hiver des vents de Sud-Est à Sud-Ouest associés à un temps doux, alternant avec des vents froids de Nord ou de Nord-Est.
+
+GAZELLE (Mai 2010) :
+Gazelle escortée par une vedette des Coast Guards à l'arrivée comme au départ.
+- à l'intérieur du port, le brise-lames au milieu du port a disparu. Au dire du pilote, la zone anciennement « malsaine » a été draguée à 11 m.
+
+Mars 2022 (Normandie) : escorte par une vedette des gardes côtes, 3 nautiques avant l’entrée du port à l’arrivée, et jusqu’au Sud de l’île Vido au départ. Pas de contact VHF avec la vedette, qui vient se positionner dans le travers ou sur l’arrière du bâtiment.
+
+
+2.3. Mouillages extérieurs
+Dans la rade de Corfou le fond est de vase consistante et d'argile. La cheminée, amer remarquable (carte n° 2764) par le feu du brise-lames est un excellent alignement de mouillage. Le mouillage dans la zone comprise entre le Sud de Vido et Corfou n'est pas sûr par vent de N.W. Par vent de Nord-Est, la rade est bien protégée par l'île de Vido. Le fond serait de mauvaise tenue à O,4 M dans le N.E. de la pointe Kephalomandouko (extrémité Ouest du port).
+Décembre 1997,  le LA MOTTE PICQUET a mouillé dans le 354/feu de la nouvelle jetée/800m. 
+Le fond de vase est de bonne tenue.
+
+2.4. Heure en service
+L’heure en service est l’heure Charlie en été et Bravo en hiver. Le changement d’heure a lieu aux mêmes dates qu’en France.
+
+2.5. Veille radio
+Prendre contact sur VHF chenal 13 à l’approche de l’île ANTI PAXO. Indicatif « KERKIRA TRAFFIC ». 
+A l’approche de Corfou prendre contact sur VHF chenal 12, indicatif « KERKIRA PORT CONTROL ». La capitainerie du port est en veille permanente.
+En 2010, pour obtenir des autorisations de plongée, l’Orion a dû appeler « KERKIRA TRAFFIC » sur VHF 13, faute de contact avec la capitainerie.
+Le commandant de la Marine à Corfou (NOIC CORFOU) dispose d'une station de transmission côtière (voir MEDCOMPLAN).
+- indicatif : SXK
+- fréquences :        6336 KHz/A1A/de 05h00 à 17h00 Z
+                            3754 KHz/A11/ de 17h00 à 05h00 Z
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+Amers remarquables
+- Pylone radio
+- feu est brise lame
+- Fort neuf
+- Cheminée
+
+
+
+3.2. Pilotage
+L'embarquement d'un pilote est tout à fait recommandé pour l'accostage d'un bâtiment de taille supérieure à un aviso. Prendre contact avec « KERKIRA PORT CONTROL » sur VHF chenal 12 durant le transit dans le canal nord ou sud. Les pilotes sont en liaison sur le même chenal avec le remorqueur et les lamaneurs.
+La pilotine est normalement amarrée dans le vieux port. Le pilote embarque à moins d'un nautique du cap Sidero, à l’abri sous l'île Vido par vent de secteur Nord, et du bord sous le vent 
+Selon la saison, l’embarquement d’un pilote ne peut être obtenu avant 10h00 (fin des mouvements des ferries). Ils refusent généralement de faire des mouvements après 22h00.
+A l’intérieur du port, le trafic commercial semble prioritaire par rapport aux mouvements des bâtiments de combat. Un retard du pilote  à l’appareillage ou à l’accostage n’est pas à exclure. 
+Les moyens portuaires sont limités en nombre et en puissance (voir rubrique « accostage ») mais le pilote les utilise avec sûreté.
+L’appareillage peut se faire sans pilote. Il suffit de contacter « KERKIRA PORT CONTROL » une demi-heure avant l’heure prévue.
+Le port de Corfou est doté de deux pilotes :
+Le capitaine SPIROS ARGUROS
+Tél : 006972263350
+Le capitaine CHRISTOS SOTIROU
+Mai 2010-GAZELLE : La demande de pilote a retardé notre accostage, compte tenu du grand nombre de mouvement de ferry au matin. Prise de pilote inutile d’après le pilote au vue des caractéristiques du BSR.
+Octobre 2013, Capricorne : Le pilote a voulu faire signer le formulaire d’appareillage dès notre arrivée, le bord a cordialement refusé. Le jour de l’appareillage le pilote s’est présenté à bord avec le registre, le bord n’avait pourtant pas demandé son assistance.
+Février 2015, la Marne avait demandé le pilote au départ avec deux remorqueurs, s’est retrouvé avec un pilote non joignable par VHF 12, Le port n’a pas répondu également. « Corfou traffic », sur VHF 13, a prévenu le pilote par téléphone, il s’est présenté 5 minutes avant appareillage et n’a fait venir qu’un remorqueur au lieu de deux. Le bord s’est assuré de ne payer qu’un remorqueur pour la prestation.
+
+Mai 2018 : le BCR Var a accosté et appareillé avec le même pilote. Ce dernier n’ayant pas confiance en ses remorqueurs n’a pas passé de remorque à l’accostage rendant ainsi la manœuvre d’accostage du BCR Var délicate. A l’appareillage le pilote n’a employé qu’un remorqueur sur les deux disponibles rendant ainsi la manœuvre d’appareillage hasardeuse. Le pilote ne semblait pas maîtriser les caractéristiques manœuvrières d’un bâtiment à 2 HPOR et un safran central. Il n’a fait signer aucun document.
+
+3.3. Remorquage
+VERIFIER QUE LA SOCIETE DE REMORQUAGE EST BIEN ASSUREE, CE N’EST PAS LE CAS EN 2013. CONTENTIEUX EN COURS.
+Le port possède deux remorqueurs de 1500 CV :
+- Le DIAZ assez ancien mais très bien entretenu.
+- Le DOXA ancien, moins bien entretenu.
+Ceux-ci assistent les gros paquebots pour les manœuvres d’accostage et d’appareillage épi Nord du quai KEFALO MANDOUHA.
+Un troisième remorqueur du même type que ceux de Kerkira peut être demandé en provenance du port d’Igoumenitsa.
+Caractéristiques des remorqueurs :
+Propulsion classique / une seule ligne d’arbre
+La prise des remorques peut s’avérer longue car les remorqueurs manquent de manoeuvrabilité pour se positionner le long du bord. Il faut prendre les moyens en étant sans erre.
+Nécessité de dévirer entre 50 et 70m de remorque. Ceci permet au remorqueur de pouvoir évoluer dans suffisamment d’espace pour se positionner.
+Les moyens obéissent bien au pilote.
+
+Pilotine et remorqueurs
+
+Remorqueur Laonnis :
+
+
+Autre remorqueur :
+
+
+3.4. Conditions d'accostage
+L'entrée dans le port ne pose pas de problème particulier. Les passes Nord-Est et Nord-Ouest sont praticables de jour comme de nuit. Si l'on emprunte la passe Nord-Ouest on peut serrer l'extrémité Ouest du brise-lames qui est très accore.
+Par vent de Sud-Est la fetch s’engoufre dans le port est provoque un fort ressac sur les quais orientés Nord-Sud.
+Par vent de Nord-Ouest, les brises lames sont inefficaces dans tout le port, et le fort ressac régnant accentue les difficultés que présente l'accostage par fort vent.
+Le port de CORFOU, étroit et souvent encombré par des ferries à quai ou plus souvent "cul à quai" nécessite de manœuvrer sur place. Néanmoins cet encombrement demeure variable et connaît ses heures de pointe (06H00 et 09H00). Il est recommandé de prévoir l'accostage et appareillage après 10H00 du matin. Le port offre plus de 800 mètres de quais accessibles à des bâtiments de la Marine avec des postes numérotés de 1 à 40
+Le pilote peut demander à mouiller une des ancres afin de freiner la dérive lors de l’accostage et pour s’en aider à l’appareillage
+Février 2015, La Marne a constaté que les travaux d’agrandissement du quai avaient été effectués (voir onglet « entrée au port »). Ce quai, bien que terminé, bénéficiait encore de menus travaux et n’était pas encore utilisé. 
+
+3.5. Amarrage
+- Quai des caboteurs (postes 30 à 40 : 280 m de long, orienté au 140/320)
+Il est utilisé pour les cargos, paquebots et bâtiments de guerre grecs. Il y a une hauteur d'eau de 10 m sur toute sa longueur.
+-  Quai des transbordeurs ou quai de BRINDISI (postes 20 à 30) : 150 m de long, orienté au 095/275)
+Il offre au moins huit mètres d'eau. Il est utilisé pour les car-ferries qui s'y amarrent "cul à quai" en mouillant une ancre sur l'avant (120 m) durant leurs courts passages. Les paquebots y accostent également pour la journée. Ce quai est peu sécurisant du fait des allers et venues des car ferries manoeuvrant à de très faibles distances. 
+Ce quai offre l'avantage de pouvoir disposer d'une pointe extérieure (côté mer) sur l'extrémité Est du quai et d'éviter de faire porter l'étrave (bâtiment à bulbe) sur le quai pour la manoeuvre d'appareillage.
+Il équipé de petites défenses fonctionnelles (boudins cylindriques en caoutchouc). Elles sont cependant justes pour des bâtiments de la taille d'un aviso ou au-dessus.
+- Quai de la Douane (postes 1 à 20 : 220 m de long, orienté au 096/276)
+Il offre une hauteur d'eau d'une dizaine de mètres sur toute sa longueur. Le poste n° 1 se trouve à son extrémité Est. Son accès y est aisé en empruntant la passe Ouest pour se présenter de loin mais nécessite qu'il n'y ait pas de car-ferries amarrés "cul à quai" au quai de Brindisi.
+Ce poste est généralement attribué aux bâtiments militaires de la taille des frégates qui peuvent être accostées jusqu'à trois à couple sans gêner le trafic portuaire.
+Entre le bollard n° 8 et le bollard n° 9 du quai de la douane (en allant d’Est en Ouest), des blocs de pierre immergés ressortent d’une quarantaine de centimètres par rapport à la verticale du quai et peuvent provoquer des dommages aux hélices lors de l’accostage.
+- Quai Est (110 m de long, orienté au 065/245)
+Il offre 4 mètres d'eau sur toute sa longueur. Une margelle de 20 cm de large déborde du quai au ras de l'eau. 
+
+Quai kefalo manduha ou quai des paquebots 
+Quai en béton, bon état.
+Bollards tous les 20m.
+Protection par pneus tous les 10 à 15m environ, parfois moins. Prévoir la réservation de 2 défenses de type Yokohamas.
+10m de fond observés lors d’une plongée en 2006.
+Le clapot par fort vent de Nord est sans conséquence pour l’amarrage. 
+Branchement en eau
+Octobre 2013, Capricorne : Des travaux sont en cours dans la partie nord du quai afin de rallonger ce quai.
+
+GAZELLE (Mai 2010) :
+quai NEW JET :
+-quai en béton, bon état, défendu par des séries de 4 plaques métalliques (2 m2) enrobées de caoutchouc espacées tous les 36 m.
+- bollards tous les 25 m.
+- compte tenu du ressac provoqué par les nombreux mouvements des navires dans le port, la Gazelle a du rajouter des défenses en plus des défenses du quai.
+
+Quai poste 06 (nouveau quai - 2018) :
+
+
+Quai en béton, neuf, bien défendu pas des défenses dynamiques neuves. Défenses type Yokohama inutiles à demander pour un BCR.
+
+
+3.6. – Equipement des postes d’amarrage.
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Le commandant du port est un capitaine de frégate de la marine marchande.  La capitainerie se trouve à droite de l’entrée du port comme indiquée sur la carte Française 7526.
+
+4.2. Circulation du personnel
+Corfou est un port civil. Le nouveau port est entièrement clos ; l'accès des passagers et des véhicules se fait par la gare maritime, située au centre de ce port, et qui abrite les autorités du port et les services de la douane et de l'immigration, ainsi qu'un duty free shop bien achalandé.
+Les portes d’accès au port sont ouvertes en permanence .L’accès des véhicules et des deux-roues est libre. Les sorties et rentrées dans l'enceinte du port se font sans contrôle pour la majorité des piétons.
+En juin 2003, les abords du bâtiment étaient surveillés jour et nuit par un binôme de garde-côtes Grecs avec véhicule dont la fonction était de réguler la circulation et limiter l’accès à la partie de quai situé au delà de la place à quai, en particulier l’épi aux paquebots.
+Un barrage de plots de signalisation avait également été mis en place pour matérialiser  la zone de filtrage.
+En 2010, l’entrée des quais des paquebots et de Kefalo Mandouha est gardée par la douane en permanence. Les marins doivent posséder une copie de leur carte d’identité militaire pour rentrer dans cette zone franche, les 2 roues et voitures de location y sont interdits.
+En octobre 2016, l’entrée et la sortie en heure ouvrables peut se faire par le terminal des croisières, en HNO l’accès se fait par le portail coté quai, gardé par une personne en faction. Fournir la liste d’équipage est préconisé, la demande de la CNI ou du badge peut être demandé.
+
+4.3. Horaire des permissionnaires
+Horaires des permissionnaires à la diligence des bâtiments, découché autorisé.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Le nombre de réfugiés Albanais s’est considérablement réduit suite à une volonté politique forte.
+Aucun lieu interdit, pas de patrouille demandée.
+
+4.6. Consignes locales
+Les bâtiments transportant des liquides inflammables ou des explosifs ne peuvent accoster et doivent mouiller entre l'île du Lazaret de l'entrée du port.
+Cette information ne concerne aucun bâtiment de combat.
+Le déchargement ou l'embarquement de matières inflammables ou dangereuses et les explosifs sont interdits sans l'autorisation de la police du port.
+
+4.7. Incendie
+Il n'existe aucun moyen de lutte pour les bateaux au mouillage.
+Les pompiers de la ville peuvent être joints par téléphone
+ Urgence : 199
+
+4.8. Douane – Police
+Police du port -  : 32655 - 3O481
+Police -  : 23661.
+Numéro d’urgence -  : 100
+
+4.9. Autorisations diverses
+Plongées : les plongées sous coque sont autorisées après demande à la capitainerie sur VHF chenal 12 ou VHF 13, si la capitainerie ne répond pas.
+En octobre 2016, le port a demandé de passer par le Shipchandler pour faire une demande orale d’autorisation de plongée quotidienne pour la durée de l’escale.
+Après autorisation, il est également possible de plonger entre Akra Levkimnis au Sud et la pointe située à la latitude 39°44,5 N au Nord. Le reste de l'île était interdit.
+Octobre 2013 Capricorne : Fournir dès l'arrivée les créneaux de plongée de l'escale puis prendre contact avec la capitainerie sur VHF chenal 12 ou VHF 13, si la capitainerie ne répond pas. Aucune plongée en extérieur autorisée malgré la demande.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+ATHENES : 
+Ambassade de France
+7, rue Vassilissis Sophias - 10671 ATHENES
+ : (00 30 210) 339 10 00 depuis la France
+Attaché de Défense à ATHENES.
+CORFOU
+Consul honoraire : M. PAIPETIS
+22, rue I. POLICA
+491 00 Corfou
+ : Agence Consulaire 2661 026.312 - Domicile : 2661 037.548 - Bureau : 2661 038.591 – Fax : 2661 030.714
+ Mme PRIFTIS : Domicile 2663 022.500 – Mobile 6976 48 88 21.
+Permanence le lundi, jeudi et vendredi de 16H30 à 18H00.
+Le Consul est une personnalité très occupée et quasiment impossible à joindre de France. Sa personnalité ne fait pas l’unanimité auprès de la communauté française.
+Mme Leroux est l’ancienne secrétaire du consul. Cette française installée depuis 10 ans à Corfou, ne compte ni son temps ni son énergie pour les bâtiments en escale. Son excellente connaissance de l’île est souvent des plus utiles. Les services qu’elle a rendus, récompensées par l’O.N.M., méritent qu’elle soit systématiquement invitée à bord des bâtiments français de passage.
+b) Militaires
+Attaché de Défense
+5-7 rue Vassileos Konstantinou - 10674 ATHENES
+ : 210 724 02 57
+Fax : 210 729 77 15
+Colonel TESNIERE Vincent
+ : Port : (00 30 69) 37 05 43 08
+Secrad : PM PARNAUDEAU
+ : Port (00 30 69) 32 19 41 36
+Secrad : ADC VIGATA
+ : Port (00 30 69) 37 05 43
+E .mail : adathenes@yahoo.fr
+c) Personnalités françaises diverses
+- Directeur et professeurs de l'Institut Français.
+- Professeurs français de l'université de Corfou (histoire et linguistique)
+- Directeurs des "Clubs Méditerranée" HELIOS et IPSOS; Mmes VOULGARIS et KIRIAKIS, qui font bénéficier les bâtiments de la Marine de tarifs avantageux.
+- Les soeurs de l'institut catholique Saint Joseph.
+
+5.2. Autorités locales
+- Préfet de Corfou : M. ZARKADAS.
+- Maire de Corfou.
+- Métropolite de Corfou et Paxos : MGR NEKTARIOS.
+- Commandant  de la base navale de Corfou 
+- Commandant du port : CF KAVVADIAS
+- Officier chargé des escales de bâtiments de guerre (francophone) : CF PAPAIOANNOU.
+Tél. Base navale : 44 000
+- Capitaine du port : CF TSATOURAS VASSILIS.
+- Evêque catholique de Corfou : MGR Jean SPITERIS.
+- Secrétaire général des Iles Ioniennes (avec rang de ministre).
+- Directeur de la police de CORFOU : Monsieur GASTERATOS.
+
+5.3. Visites
+Aux Préfet de Corfou, Maire de Corfou, Commandant de la Marine, Capitaine du port, Commandant de la base navale
+Les autorités locales ne prévoient pas d'échanges de cadeaux somptueux, coupelles et médailles conviennent parfaitement.
+
+5.4. Presse et information
+Tous les grands titres de la presse française sont disponibles dans les kiosques à journaux, avec 24 heures de retard.
+Les quotidiens locaux semblent peu intéressés par les visites de bâtiments étrangers.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro
+La Carte Bleue Visa internationale est acceptée partout.
+ 
+6.2. Postes – Courrier
+Le bureau de poste situé rue Gymnastiriou est ouvert en semaine de 08H30 à 13H00, de 17H00 à 19H00, il est fermé le dimanche et le lundi.
+- L'annexe téléphone est ouverte de 06H00 à 23H00.
+- Acheminement du courrier par avion, via Athènes, au moins une fois par jour.
+- Acheminement du courrier par voie maritime en été, dans toutes les directions.
+- La procédure d'acheminement du courrier poste navale est la procédure habituelle.
+- Le bureau de poste situé à l’angle rue Alexandra et de la rue Zaphiropoulo (à 400m de la place Georgiou Théotoki) est fermé samedi  dimanche mais ouvert le lundi. Nombreux services automatiques pour les lettres et les colis
+
+6.3. Téléphone
+La mise à disposition de lignes fixes à accès international ne pose pas de problème, lignes de très bonne qualité.
+La mise à disposition de mobiles ne pose pas de difficulté.
+Des cabines téléphoniques à cartes se trouvent sur les quais. Possibilité de se procurer des cartes dans les nombreux kiosques à journaux et tabacs. Compter 5 Euros pour 01h30 de communication sur téléphone fixe avec la France. (2006)
+Pour téléphoner de France, composer le 00 30 2661 0 puis le numéro attribué.
+Numéros de téléphone utiles :
+Pompiers                         : 199
+Bureau de tourisme          : 30.520 ou 39.730
+Hôpital                           : 30.562
+Urgences                        : 39.403
+Police du port                 : 32.655
+Police                             : 38.611 ou 38.662
+Ambulance                      : 166
+Clinique générale             : 36.044 ou 22.098
+Agent local                     : 44.656 ou 37.967
+"Trafic police"               : 22.353 ou 25.532
+Base navale de Corfou      : 44000       
+
+6.4. Transports locaux
+Bus
+Des lignes régulières de cars relient les principales plages de l'île, départ le matin de CORFOU et retour le soir. Le bus numéro 7 (direction DASSIA) dessert IPSOS (club Méditerranée).
+Au départ du Club Méditerranée, un bus dessert CORFOU (départ toutes les 30 minutes).
+Taxis
+Lorsque le taxi n'est pas équipé de compteur, il est nécessaire de fixer le prix de la course au départ.
+RADIO TAXI KERKYRAS -  : 33811, 33812, 41333.
+Location de voiture et moto :
+- AVIS -  : 38 820, fournit des voitures de bonne qualité, à des prix raisonnables.
+- HERTZ -  : 38 388
+- AUTORENT -  : 39 504
+- SUNCARS -  : 28 270
+- EUROPCAR -  : 38 77 - 38497
+- BUDGET - prix intéressants et excellent état des véhicules.
+- RENT A CAR -  : 93 607 – 97081, service de mauvaise qualité.
+Il est vivement conseillé de ne louer des véhicules qu’auprès des grandes agences (AVIS, HERTZ et EUROPCAR), qui sont les seules à proposer des contrats d’assurance tous risques. Cette précaution est indispensable compte tenu de l’état des routes. Eviter les agences SUNCARS, RENT A CAR et INTER CARS CORFU.
+Avant l'arrivée en escale, il est vivement recommandé de mettre en garde très sérieusement l'équipage sur les points suivants :
+- faire établir un contrat de location en bonne et due forme, et double exemplaire dont un doit être conservé par le locataire;
+- s'assurer avant de partir que le véhicule est en bon état et ne pas hésiter à faire préciser et noter tout ce qui ne va pas ou est suspect dans le contrat lui - même, voire, si nécessaire, à refuser le véhicule;
+- dans les agences sérieuses, le contrat est écrit en plusieurs langues dont le français.
+- les conditions de location (âge du conducteur et moyen de paiement) diffèrent selon les agences.
+Les agences sont principalement regroupées autour du port. La location de cyclomoteur est une excellente solution pour que les membres de l'équipage ayant peu de moyens puissent se déplacer à travers l'île. Il faut insister pour se faire prêter un casque. Mieux vaut en posséder un à bord.
+Transport des permissionnaires pour les bâtiments au mouillage : 
+La société SOTIRAKISI fournit une vedette pour les rotations de permissionnaires des PA. La société AVRAMIDIS possède depuis peu un bateau de 550 places, qui pourrait être utilisé 
+pour une prochaine escale.
+
+RAVITAILLEMENT
+
+7.1. Combustible
+- Mazout : néant.
+- Gazole : la société TOTAL n’a pas de représentant à Corfou. SHELL fournit du gazole par
+  camion citerne. Le combustible provient du Pirée par barge.
+- Essence : délivrée par l'intermédiaire de l'Ambassade de France à Athènes
+Fournisseurs gasole :
+- Mobil Motor Oil : Manesis 310 Leof - Alexandras -  : 38 281.
+- Shell : Spiros Padovas 35, rue Georgiou Théotoki -  : 38 175 ou 38.174.
+- Esso : Pappas 86, rue Dom Dimoulitex -  : 32 361.
+- BP PYRAEUS : Petrolea Hellas S.A. - 40, Xenopliantos Stratiyon -  : 30 035 ou 30 850.
+
+7.2. Eau
+A quai : Ravitaillement en eau douce possible par le quai par manche de 45MM, raccord otan de 45 MM. Débit par bouche variable de 15 à 25 T/H.
+En 2010 l’approvisionnement en eau s’est fait par camion citerne.
+L’eau du quai n’est pas potable. L’approvisionnement en eau se fait par camion citerne.
+ Au mouillage : approvisionnement en eau possible par citerne en contactant la capitainerie du port.
+Les travaux pour alimenter en eau la nouvelle Jetée ne sont pas encore terminés (1998). Tous les bâtiments accostés à ce quai ont pu être ravitaillées par camion-citerne. Eau parfois fortement javellisée.
+
+7.3. Electricité
+En 2010, un groupe électrogène a été loué par l’Orion pour permettre d’économiser le potentiel des TAG, le DA étant indisponible.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Les bâtiments français ont l'habitude de choisir entre les fournisseurs suivants : 
+- VLACHOS - prix comparables au SAO - qualité satisfaisante - choix un peu restreint - frais de douane élevés.
+- GEORGIOS TOBROS -  : 30 632 - 32352 - produits d'excellente qualité à des prix raisonnables, mais peu de choix.
+- ARONIS – produits de bonne qualité, prix raisonnables à élevés. C’est le shipchandler qui a été choisi par les bâtiments depuis 1996.
+- AVRAMIDIS LTD -  : 24 912 – 44 656 – 30 102 – Fax : 37 967.
+
+7.5. Fournitures diverses
+Enlèvement des ordures : 
+La collecte des déchets se fait par camion
+La collecte des eaux usées se fait par camion. Les raccords des manches fournies par le camion ne sont pas compatibles avec les raccords OTAN.
+
+REPARATIONS
+Néant.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+L'eau du robinet est parfaitement saine.
+Les conditions d'hygiène sont bonnes
+Utiliser une crème solaire pour éviter les brûlures.
+
+9.2. Règlement de santé
+La déclaration maritime de santé n’est pas demandée.
+Ambulance -  : 39.403 ou 45.811.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital Général de Corfou "AGIA-IRINIE"
+Rue Polila Constanta - Corfou
+ : (0661) 45811 – 45812 – 45813 – 45814 - 45815
+Direction : 30062 - Fax : 45816
+Clinique générale de Corfou
+Route de Paleokastritsa
+ : 36044
+Clinique psychiatrique
+10 rue Dimoulitsa
+ : 38254 - 30164 - 39102.
+Service hospitaliers existants
+Urgences :  : 39403 ou 45811 (jours et nuits, jours fériés)
+- Chirurgie générale
+- Chirurgie orthopédique et traumatologique (clinique générale de Corfou)
+- Chirurgie urologique (clinique générale de Corfou
+Réanimation :  : 39403 (jour et nuit, jours fériés)
+Médecine : 
+- Générale
+- Cardiologie
+- Pneumologie
+- Neurologie/Psychiatrie (clinique psychiatrique)
+Chirurgie spéciale :
+- ORL
+- Ophtalmologie
+Divers :
+- Electroradiologie
+- Centre de transfusion
+Services hospitaliers inexistants
+- Chirurgie vasculaire
+- Chirurgie viscérale
+- Neuro – chirurgie
+- Entérologie
+- Rhumatologie
+- Allergologie
+- Dermatologie
+- Stomatologie
+- Physiothérapie/kinésithérapie
+- Biologie médicale
+- Oxygénothérapie hyperbare
+Service des urgences, soins intensifs et réanimation
+Tél : 2661 0 39 403
+Evacuation par voie aérienne :
+Aéroport le plus proche : à Corfou-ville, distance de l'hôpital : 2 km. Délai moyen de transport entre l'aéroport et l'hôpital : 5 à 1O minutes.
+Héliport le plus proche : il n'y a pas d'héliport à Corfou. On peut obtenir, soit un hélicoptère, soit un avion en cas d'urgence en demandant à  la compagnie OLYMPIC AIRWAYS.
+Aucun Caisson hyperbare sur l’île, le plus porche étant à Athènes (soit 360 nq à vol d’oiseau).
+
+9.5. Drogue
+Néant.
+
+DISTRACTIONS
+
+10.1. Sport
+Voici quelques activités sportives pouvant être pratiquées sur l'île de Corfou :
+CORFOU
+- club de tennis : près de la rue Ramanon -  : 33 021
+- club nautique : sur le port -  : 28 470
+BENITSES (sud de Corfou côte est) : club de Kart - ouvert tous les jours.
+DASSIA BEACH (nord de Corfou côte est) : club de ski nautique - ouvert de 08H00 jusqu'au coucher du soleil.
+ERMONES (côte ouest)
+- club de golf - 18 trous - l'entrée est libre. Une navette entre Corfou et le club est prévu 4 fois par jour. Il est possible de louer des clubs sur places
+- club de plongée (ODYSSEY DIVERS ERMONES BEACH HOTEL) -  : 0661 94241. Plongées d’initiation ou sur un des 20 sites des environs (grottes, épaves, ...). Prix modérés, n’accepte pas les cartes de crédit.
+ KAVOS (pointe sud de l'île) : club de ski nautique -  : 22 143
+PALEOKASTRITSA (côte est) : école de plongée avec moniteurs parlant français. Un certificat médical est nécessaire.
+
+10.2. Clubs officiers - Foyers du marin
+Il n’existe plus qu’un seul club Méditerranée, à IPSOS, le deuxième a fermé en 2001.
+Club MED d’IPSOS
+ : (30) 661 93 413 ou 661 93 272
+Le Club Med d’Ipsos,  à vocation essentiellement sportive, a toujours réservé un accueil chaleureux à la Marine. Il est possible d'y bénéficier de prix préférentiels (20% de réduction) et de profiter des installations avec l'accord du chef du village : plage, ski nautique, voile, bar, soirées dansantes tous les soirs, tennis, etc... IPSOS est ouvert de mi-mai à fin septembre. Logement en cases, club jeune.
+Ne pas oublier d'inviter au moins les chefs de village au cocktail à bord.
+
+10.3. Excursions
+Les agences d'excursions sont en général associées aux loueurs de voitures et souvent partagent le même bureau. La méfiance doit être extrême, l'expérience ayant prouvé à plusieurs reprises que le contrat était mal et même parfois pas du tout honoré.
+Le recours aux agences n'est pas nécessaire. Le meilleur moyen de découvrir l'île restant la location de 2 roues, très adapté aux routes secondaires souvent en mauvais état.
+Avril 2006 : une excursion a été organisée au profit de la « Meuse » via la société Grand Sea Services (grandsea@superfast.com). Bon rapport qualité-prix : 45 € pour effectuer le tour panoramique de l’île. Le nombre de participants minimum est de 40
+Les excursions suivantes étaient également proposées :
+Corfou et ses palais
+Soirée grecque
+Tout est à voir, principalement les sites de la côte.
+- si l'on manque de temps, aller à PALEOKASTRITSA en priorité. Un taxi pour 5 personnes doit permettre cette excursion à un prix honnête (26 km).
+- Palais de l'Achilleion à GASTOURI : lieu de repos de l’Impératrice d’Autriche Elisabeth de Wittelsbach dite Sissi. Jolis jardins. Belle bâtisse. Peu de salles à visiter. Peu de mobilier. Accès 7 Euros. Boutiques de souvenirs, restaurants et guichet automatique autour de l’enceinte.
+- le château utilisé aujourd'hui en casino de luxe, reste un monument à ne pas manquer. 
+
+CANONI (4 km) avec 2 îlots
+- du belvédère de PELEKAS (14 km) on a une vue très belle sur les deux côtes et sur la plus grande partie de l'île
+- au nord, on gravit les pentes du Mont PANTACRATOR par une chaussée déformée. Magnifique panorama à sommet dénudé (914 m). Une autre route en lacets descend jusqu'à la côte.
+- au Nord-Ouest, une route des crêtes joint KASSIOPI à PALEOKASTRITSA et offre une vue splendide sur les deux versants.
+Sur toutes les côtes de l'île on trouve de très belles plages, où l'eau est d'une transparence parfaite.
+On peut citer :
+- DASSIA - IPSOS (cette dernière étant la suite de la 1ère occupée par le Club Méditerranée - 14 km - côté N.E. - guinguettes sur la plage).
+- ERMONES - 13 km - côte W.
+- GLYFADA - 14 km - côte W.
+- PALEOKASTRITSA - 26 km - côte W. (site remarquable)
+- PERAMA            )
+- BENITSES         ) entre 7 et 2O km - côte S.E.
+- MORAITIBA     )
+Les consignes locales recommandent de ne pas trop s'éloigner du rivage en raison de la présence épisodique (?) de requins. 
+- Dans Corfou-ville : Port de Mandouki : au Nord-Ouest de la ville. Son attrait se résume aux tavernes et restaurants.
+- Vieille citadelle : Cap stratégique transformé en citadelle par les Vénitiens en 1553. Magnifique panorama sur toute la ville.
+- Esplanade : Vaste pelouse qui sépare la Vieille Citadelle de la Vieille Ville. Elle est bordée par des bâtiments à arcades abritant des terrasses et des cafés (le LISTON et le Libro da Oro di Capri, côte à côte, sont les plus réputés et les plus animés. Forte concentration d’étudiants).
+- Académie Ionienne : Ancienne université qui fut le noyau de renouveau littéraire autour des poètes Solanos et Mavilis est devenue maintenant une bibliothèque.
+ -Palais Royal : Ancienne résidence géorgienne des gouverneurs, fut occupée après 1864 par Georges 1er de Grèce. Considéré comme le plus bel édifice bâti depuis l'antiquité.
+- Vieille Ville : Très typique par ses étroites ruelles dallées, par ses nombreux passages voûtés et  ses singuliers escaliers raides. Composée principalement dans un style vénitien de hautes maisons à arcades aux volets verts. Remarquable par ses diverses églises orthodoxes. 
+- Musée archéologique : Il renferme d'intéressantes découvertes locales dont principalement :le colossal fronton du temple d'Artémis représentant une gorgone ; le féroce kion qui surmontait le tertre funéraire du consul Ménécratès.
+- Haghios Spyridon : Eglise bâtie en 1589 qui abrite le corps momifié du saint patron de l'île, Saint Spyridon, reposant actuellement dans un reliquaire d'argen
+
+10.4. Spectacles
+Fidèle à la tradition méditerranéenne, Corfou vit dans la rue six mois en été par an. Le spectacle des ruelles animées et de ses terrasses de cafés ne prend fin que tard dans la soirée. Ici plus qu'ailleurs, le spectacle est dans la rue. A noter pendant l'été, les nombreux concerts que donnent les deux fanfares de CORFOU en plein air et que la plupart des habitants suivent captivés.
+- Son et lumière : les soirs d'été, un spectacle de son et lumière retraçant l'histoire de Corfou d'Ulysse à nos jours est donné au vieux fort de Corfou. Le son et lumière n'a lieu en français que le dimanche soir à 21H30.
+- DANILIA VILLAGE by night : DANILIA est une reconstitution authentique des villages corfiotes du passé. e soir, vous pourrez assister à des spectacles de niveau international de chants et danses.
+- Cinéma : il y a sur l'île de nombreux cinémas en plein air. On y voit généralement des films européens sous-titrés en grec.
+- Les discothèques sont surtout localisées sur la route reliant le port de commerce à IPSOS, à 4 km du centre. Elles ferment à 08H00 du matin et ne sont animées qu'à partir de minuit.
+Discothèque : APOLCALYPSIS - HYPODROME - PLAY BOY (au nord du port de Mantouki) - GALAXI - CORFOU BY NIGHT - COCA CLUB. LA BOOM, KOUROU VAYA à 1 km sur la route d'IPSOS, ZODIAC.
+
+10.5. Hôtels Restaurants
+Hôtels
+A Courfou, deux hôtels de grand standing, offrant une vue magnifique.
+- CORFOU PALACE (luxe)
+- ASTIR (cat.A)
+De nombreux hôtels de luxe (HILTON …) se trouvent dans les environs de Corfou.
+L’hôtel de commandement de COMAR CORFOU, installé dans le Fort Neuf, dispose de chambres de passage qui peuvent être affectées à des couples ou à des célibataires pendant l’escale du bâtiment.
+Restaurants :
+- A Corfou : ils sont nombreux dans la vieille ville jusqu'au port : REX, CHRYSSI, CANARINIA, CHRYSSOMALLIS, ASTORIA, CAPRICE, IONIAN, PHENIX (en plein air) 
+- Aux environs : NAFTIKOW, PERDICA, VANGHELLIS, CONSTASTANOS.
+- A la campagne : VASSILIS, NOUPHARA près de CANONI
+- Pavillon touristique près de CANONI
+- CALAMAKI et CONTOCALI
+- AVRA, OASIS et AIGLI à PERAMA
+- BOURBOS à PALEOKASTRITSA (en extérieur - site remarquable)
+- CASTRO à la sortie de Corfou vers KONTOKALI
+Pizzeria « ROMA » à Sidari qui offre d’ excellents plats typiques grecs  telle la Moussaka
+
+-  Restaurants dancing PHENIX, MON REPOS, TRYPA à KUNOPIASTES (20 km dans le sud – danses folkloriques)
+Beaucoup de restaurants sont fermés hors saison.
+Le restaurant "TRIPA" à KOINOPLASTES (petit village  du centre de l'île à l'Ouest du casino de l'Achiléon) excellent restaurant typique grec dans un décor très rustique. Il propose des prestations remarquables, tant du point de vue restauration que de l’animation. Il est fréquenté par la municipalité de CORFOU et les autorités de passage.
+
+10.6. Cérémonies et fêtes locales
+Processions : 4 grandes processions par an :
+- Samedi Saint - Rameaux - 11 août - 1er dimanche de novembre  procession et St Spyridon patron de Corfou. La procession des Rameaux est suivie par tous les organismes civils et militaires - Grand pavois.
+Fêtes : 21 mai : rattachement à la Grèce (centenaire en 1964). 
+Très nombreuses kermesses avec costumes régionaux et danses folkloriques.
+Jeux sportifs et nautiques très fréquents.
+Le carnaval de la mi-mars (mi-carême) reste un carnaval très apprécié par les Corfiotes.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - horaires
+De nombreuses églises catholiques et orthodoxes, ainsi qu'une église anglaise.
+Eglise catholique : "Cathédrale de METROPOLE St Jean et St Christophe" (située derrière la mairie, donnant sur la rue Voulgareos)
+Messes : 
+- le dimanche à 8h30 - 1Oh00 et 19h00 (18h00 du 1er octobre au 30 mai) 
+- le samedi à 8h00 et 19h00
+- la semaine à 8h00
+Eglise orthodoxe : "Saint Spiridon" (dans la vieille ville)
+Service le dimanche à 9H30
+Eglise anglaise : "La Sainte Trinité (près de la poste centrale)
+Service le dimanche à 10H30.
+b) Cimetière français
+Cimetière français d'ACHILLION : 210 tombes de marins tués entre 1916 et 1918. Ne pas manquer d'y déposer une gerbe et de proposer l’aide de la Marine française pour son entretien, dans la lettre d’escale, afin que le consulat puisse organiser cette opération. Le cimetière a été complètement remis en état en 1994 et a retrouvé toute sa dignité sous l’impulsion de Mme LEROUX, aidée par M. Dimitri TRIFONAS, entrepreneur public et privé, grand francophile.
+Louer les cars et organiser la cérémonie avec l'agent consulaire. (Le cimetière est mal indiqué, une seule indication existe à proximité du château d'ACHILLION. Le cimetière se trouve à 500 mètres sur la droite).
+
+
+Annexe – I –
+Biographies
+Pas d’information
+
+Annexe – II –
+Cartes
+Pas d’information
+
+Annexe – III –
+Fiches de manœuvres
+
+### SOURCE: amers (NXPowerLite).ppt
+Eglise
+Feu jetée sud
+Cheminée
+Feu Mouragia
+Feu rouge de la jetée est
+Feu Sidero : Fl.(2) 6s 78m
+
+### SOURCE: Corfou Juin 2010 (NXPowerLite).ppt
+Port de Corfou
+Lundi 28 juin 2010
+Instructions Nautiques D 5 : Grèce, Turquie
+Livre des feux DE : Méditerranée Orientale - Mer Noire
+SH 93.2
+Cartes:
+FR 7272, GB 209 et ENC grecques
+Contacter le STM « Kerkira traffic » sur VHF 13 (nom, position, R/V, HPA)
+Prise de contact avec le pilote sur  VHF 12
+286
+270
+261
+Embarquement du pilote - PDMG
+Passage sur GA/PE
+SDS: 20m
+SDS: 3m
+Zone entièrement draguée et ne présentant plus de danger pour la navigation
+Fx de Vido
+Fx Sidero
+Fx Sidero Fl(2) 6s 78m 13M.
+Fx Mouragia Fl.r
+Feu Vert de bout de jetée Nord
+Fx rouge Jetée Est
+Lat.: 39°37.75N
+Long.: 019°54.73E
+Quai KEFALO MANDOUHA
+Axe: 174°/354°
+Quai au 354/174, défendu  par 
+des ensembles de 4 défenses actives 
+(tampons°) d’une longueur totale de 12m et distants de 35m sur les ¾ sud du quai.
+Pour la partie nord (environ 100m),
+le quai est défendu par 4 pneus de taille moyenne et de 2 autres plus grands et plus larges. 
+Ces derniers sont fixés par une chaîne passant par l’extérieur du pneu et donc en contact direct avec 
+la coque(après l’accostage des paillets Makarov ont été placés entre la coque et les pneus).
+Bollards espacés de 26m.
+
+### SOURCE: quais (NXPowerLite).ppt
+Quai new jet
+Quai Kefalo
+Amarrage avant
+Amarrage ARR

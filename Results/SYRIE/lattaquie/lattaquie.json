@@ -1,0 +1,102 @@
+{
+  "port": {
+    "nom": "lattaquie",
+    "pays": "Syrie",
+    "zone": "MEDOR",
+    "lat": 35.5239,
+    "lon": 35.7694
+  },
+  "quais": [
+    {
+      "nom": "Quai des passagers",
+      "axe": "",
+      "type": "plein",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20 m",
+      "defenses": "Tous les 5 m",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BIROT",
+      "Mai 2010"
+    ],
+    [
+      "GERMINAL",
+      "Juin 2003"
+    ]
+  ],
+  "photos": [],
+  "guide_port": {
+    "port_coords": "35.5239, 35.7694",
+    "port_apercu": "Lattaquié est le premier port syrien et le port militaire le plus important du pays. Situé sur la Méditerranée, il bénéficie d'un climat doux et tempéré. La ville, ancienne Laodicée, possède des vestiges historiques et est un centre économique et touristique.",
+    "att_carac": "La côte est bien découpée avec un excellent écho radar. Les amers remarquables incluent le phare de Ras Ibn Hâni et le silo bleu et jaune du port de commerce. L'approche du port est délicate en raison de la visibilité limitée des amers et des conditions météorologiques.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Contact avec le pilote et trafic portuaire"
+      ]
+    ],
+    "ep_salut": "21 coups de canon, fanfare sur le quai",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16",
+    "ep_pilotage_obs": "Les pilotes parlent français ou anglais. L'embarquement du pilote se fait à l'intérieur des jetées.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "4",
+    "ep_remor_obs": "Les remorqueurs sont en bon état et travaillent bien, en pousseur ou en traction. Ils sont commandés par les pilotes par voix et gestes.",
+    "rav_comb_dispo": "",
+    "rav_comb_types": "",
+    "rav_comb_obs": "",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Non potable",
+    "rav_eau_obs": "L'eau est de qualité médiocre et doit être traitée à l'eau de Javel. Les citernes à eau accostent le long du bord sans préavis.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Hôpital militaire : 32603",
+    "med_hopitaux": "Hôpital militaire : 32603, Hôpital Al Assad : 38782 - 38783, Hôpital AL WATANI : 33101",
+    "telephones": [
+      [
+        "Standard",
+        "24096",
+        ""
+      ],
+      [
+        "PC Sécurité",
+        "23900/23901",
+        "Demander le poste 512"
+      ]
+    ],
+    "cp_autorites": "Amiral Waouel Nasser, Amiral Mohamed Ibrahim al Ali, Amiral Hassan Abou Assali, Gouverneur de la ville Mouhsen ALKHAEIR, Gouverneur du gouvernorat Mounaim EL HANOUNI",
+    "cp_circulation": "Aucune restriction à la circulation du personnel sur le territoire syrien. L'accès au port est contrôlé par un poste de garde.",
+    "cp_locales": "La circulation des véhicules 'marine' embarqués est subordonnée à l'accord des autorités syriennes. Deux officiers de liaison et un interprète sont présents pendant toute l’escale.",
+    "cp_incendie": "4 camions pompes dont 3 anciens et un véhicule incendie MERCEDES récent. Numéros de téléphone utiles : Standard : 24096, PC SECURITE : 23900/23901",
+    "cp_douane": "La douane est inexistante. En cas de problème, s'adresser aux autorités françaises.",
+    "cp_autorisations": "Les autorisations de plongée sont directement prises en compte par l'officier de liaison et s’effectuent en présence de plongeurs syriens.",
+    "cultes_lieux": "Église catholique latine rue de Bagdad, Église latine du Sacré Coeur de Jésus",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.781,
+    "champs_absents": [
+      "att_senin",
+      "rav_comb_dispo",
+      "rav_comb_types",
+      "rav_comb_obs",
+      "rav_elec_spec",
+      "rav_elec_obs",
+      "cultes_cimetiere"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      }
+    ]
+  }
+}

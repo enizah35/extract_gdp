@@ -1,0 +1,1199 @@
+### SOURCE: Le Piree.doc
+
+Guide particulier du port du Pirée
+(Grèce)
+
+Edition : 1988                                                   
+
+Dernière correction :                                       
+Février 2020
+
+Derniers bâtiments ayant fait escale dans ce port :
+JEANNE D’ARC :                                                      Avril 2005
+SOMME :				              Avril 2005
+DUPLEIX:                                                              Octobre 2005
+JEAN DE VIENNE :			           Février 2006
+JEAN BART :					 Mars 2007
+CDT BOUAN                                                                           Mai 2007
+ACONIT :				         Septembre 2007
+ACONIT :				             Octobre 2008
+ARAGO :				         Novembre 2008
+GAZELLE :					  Avril 2009
+ARAGO :					    Juin 2009
+JEAN BART :			   	          Décembre 2009
+ARAGO :					    Juin 2010
+COURBET					Juillet 2012
+VAR				                     Décembre 2013
+DUPLEIX					Avril 2014
+CASSARD					Avril 2014
+LATOUCHE-TREVILLE                                                     Mars 2019
+LANGUEDOC                                                                      Avril 2019
+DIXMUDE                                                                            Février 2020
+Sommaire 
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Berceau d'une civilisation universelle, pépinière de savants et de philosophes, de Pythagore à Platon et Aristote, la cité d'Athènes s'est imposée face à sa rivale Sparte dès le VIème siècle avant J.C.
+Aujourd'hui la ville d'Athènes, capitale de la Grèce depuis 1834, regroupe près de 4 millions d'habitants avec Le Pirée, soit plus du tiers de la population grecque.
+Le Pirée, port naturel, à l'extrémité nord-est du golfe de Salonique est à 12 kilomètres d'Athènes. Il s'est développé parallèlement à la capitale et ne forme plus qu'une agglomération unique avec celle-ci.
+L'accroissement de la population de la région d'Athènes - Le Pirée est dû en grande partie, à l'installation dans cette région des réfugiés grecs d'Asie Mineure à la suite de l'échange de populations conclu entre VENIZELOS et ATATURK après la défaite grecque de 1923 et, plus récemment, à l'exode rural.
+Athènes se modernise constamment et tend à perdre de ce fait son caractère typiquement grec pour devenir une cité internationale.
+Le reste du pays a un niveau de vie nettement inférieur à celui de l'Europe occidentale et conserve son aspect traditionnel. Il est en pleine mutation, infrastructures et réseau routier connaissant de profondes modernisations.
+Le port du Pirée comprend de l'est vers l'ouest :
+- le petit port de TOURKO LIMANO (ou port MUNYCHIA) réservé aux yachts,
+- le petit port de PASSA LIMANI (ou port ZEA) également réservé aux yachts, mais dans l'avant port duquel, les bâtiments de guerre de faible ou moyen tonnage peuvent être accostés cul à quai,
+- le port du PIREE proprement dit,
+- le port PHORON réservé aux pétroliers,
+- le port HERACLEE (St Georges) réservé au déchargement des marchandises dangereuses,
+- le port KERATSINI.
+Religion : 
+La population est à 98 % orthodoxe.
+Politique contemporaine :
+La fin de la seconde guerre mondiale ouvre une période très troublée. Dès 1946, le parti communiste déclenche la lutte armée contre le pouvoir. Appuyée par les Britanniques et les Américains la monarchie finit par l'emporter en août 1949 mais le bilan sera très lourd. Jusqu'en 1967 la Grèce connaît une période de relative stabilité sous des gouvernements de droite. L'essor économique est important, le tourisme se développe, le commerce est stimulé par une flotte qui est l'une des premières du monde. Cependant ces progrès économiques ne sont accompagnés d'aucun progrès social. A la veille des élections de 1967 où la victoire des partis de gauche est attendue un coup d'état contraint le roi Constantin à s'exiler et met en place un dictateur sous l'autorité de PAPADOPOULOS. C'est la période dite des " Colonels". La crise de Chypre provoque la chute de ce régime militaire en 1974 et le retour des civils au pouvoir.
+Les élections de 1974 portent M. Caramanlis au pouvoir et la République est proclamée le 8 décembre 1974. M. Caramanlis deviendra président de la république en mai 1980. Les élections législatives de 1981 donnent la victoire aux socialistes du PASOK sous la direction de M. PAPANDREOU qui devient Premier ministre.
+Depuis le 1er janvier 1981, la Grèce est membre de la communauté économique européenne et tente de tirer profit de cette intégration.
+En 1985, M. Caramanlis démissionne de la présidence et est remplacé par M. Sartzetakis.
+En juillet de la même année, le succès électoral du PASOK aux législatives anticipées reconduit M Andreas Papandreou au pouvoir. Il instaure alors une politique d’austérité pour juguler l’inflation galopante. Cette politique et une série de scandales éclaboussent le gouvernement et mènent la victoire de la nouvelle démocratie. La période 1990 - 1993 est marquée par: 
+- la reconnaissance de l’état d'Israël par le Grèce: mai 1990,
+- la ratification du traité de Maastricht: juillet 1992,
+- l’adhésion de la Grèce à l’U.E.O.: novembre 1992,
+- les manifestations hostiles à la reconnaissance de l’état de Macédoine à ATHENES en décembre 1992.
+Le PASOK renoue avec le pouvoir le 10 octobre 1996, M. Papandreou est alors nommé Premier ministre. Il entretient des relations tendues avec la TURQUIE et entame un programme de privatisation de l’économie. 
+En septembre 1995, un accord est trouvé avec la MACEDOINE. Le 18 janvier 1996, M. Papandreou démissionne. L’année 1996 est marquée par un regain de tension dans les relations gréco-turques, le contentieux portant sur les îles de la mer Egée.
+
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+- Instructions nautiques - volume D 5
+- Livre des feux DE
+- Cartes d'atterrissage 7254
+- Cartes de détail  5700
+- Guide to port entry (informations et plans).
+- Standing port orders of PIRAEUS (SNOA).
+- ADP – ATT
+- Avril 2019- Languedoc : carte ENC GR6QQK01
+
+2.2. Caractéristiques particulières
+L'atterrissage présente peu de difficultés. Au large, de nombreuses îles (les Cyclades au sud-est par exemple) autorisent une navigation précise au radar. La présence de nombreux navires au mouillage impose de faire une approche prudente à l'issue du chenal d'accès.
+Par temps clair, l’Acropole est bien visible au-dessus de la ville d’Athènes et constitue un bon amer pour l’approche. Le matin, la brume dissimule la ville.
+Les deux feux de l'île PSYTTALEIA constituent un amer remarquable alors que le château d’eau situé au nord de l’entrée du port et le dôme arrondi de l’église SAINT BASILE se confondent longtemps avec les immeubles des alentours.
+Les feux de musoirs des jetées d’entrée sont bien visibles
+Le feu de l'île LIPSO ne se voit bien qu'assez près (4 à 5 Nq), se confondant avec l'arrière plan. Cependant, il constitue un amer sur lequel on vient dans le rail montant. De nombreux amers très visibles ne sont pas portés sur la carte n° 4816 (ex : Stade à la PA 37°56,6 N - 023°40,4 E).
+La route au relèvement constant 069, sur le côté droit de la tour isolée (noire et blanche, raies verticales) en 37° 56’ 38’’ N - 023°38’47’’E permet un chenalage précis.
+Les bâtiments rentrant dans le port doivent être alignés sur l’axe au 069 au moment où ils coupent l’alignement au 346°30’ de la grande cheminée par l’extrémité ” de la jetée.
+Par temps de brume les seuls amers visibles sont les deux cheminées blanches à bande rouges
+(130 et 155m).
+Autre amers :
+Grand batiment carré surmonté d’une horloge
+Le port du Pirée constitue un mouillage sûr pour les bâtiments de tout type et de tout tonnage. C'est le seul grand port grec et l'un des plus importants de la Méditerranée. Il regroupe à lui seul 70 % du trafic maritime grec avec 1,5 millions de passagers et 26 millions de tonnes de marchandises. Les vingt kilomètres de quai peuvent accueillir des navires dont le tirant d'eau atteint l3 mètres.
+Le passage du canal de Corinthe 
+Il doit faire l’objet d’une demande adressée à MILFRANCE ATHENES qui prévient la société du canal si la marine grecque ne prend pas cette formalité à sa charge.
+Le canal est fermé le mardi de 0600 à 1800, pour travaux d’entretien.
+Le bâtiment qui se présente doit appeler la station de pilotage (ISTHMIA PILOT) sur VHF 11, puis être en mesure de communiquer les caractéristiques du bâtiment.  Il suffit de se présenter 10 minutes avant l’heure prévue de franchissement. Les manœuvres sont très rapides.
+Le pilotage est en principe obligatoire à partir de 800t. Les pilotes sont généralement compétents et parlent un anglais clair et précis. Ils travaillent par angle de barre (uniquement 5 et 10 degrés, exceptionnellement 15). Un remorqueur prend le bâtiment en flèche à l’avant, il ne fournit pas la remorque (attelage en patte d’oie). Le fond minimum mesuré au sondeur est de 7 m.
+Le transit se fait de jour comme de nuit entre 6 et 8 Nd, les signaux d’entrée et de sortie sont très visibles de nuit, les berges sont très bien éclairées. 
+Mars 2019 : FASM « Latouche - Tréville »
+L’atterrissage se fait avant le franchissement du DST sur les phares des pointes ouest de la côte : A.Zoura et Nes Tselevinia et le trait de côte associé.
+
+Avril 2019- Languedoc :
+
+
+
+
+
+Attention à l’arrivée au niveau du port car il existe un alignement au 347° et cela pourrait faire croire qu’il s’agit de la route d’approche. En réalité, cet alignement permet de définir la limite Est à ne pas franchir pour ne pas se retrouver trop près des passes au moment de la giration. C’est pourquoi, il faut prendre un peu plus de champs vers la gauche. De plus, il existe une route en cas de besoin de régulation du trafic qui nous fait contourner la marque spéciale située au SW de l’entrée du port pour 1659m.
+Porter également une attention particulière à la dérive au moment du franchissement des passes ainsi que dans la première partie du chenal (2 à 3° de dérive droite)
+
+
+
+– Chenalage
+
+PHA Dixmude : février 2020
+Pas de difficulté particulière à l’occasion du chenalage. Le DST permet de faciliter l’anticollision à l’approche du port. A noter toutefois que de nombreux navires de fort tonnage (porte-conteneurs notamment) sortent du terminal situé au nord de l’île Psyttaleia et font ensuite route au sud en passant devant la passe du port du Pirée.
+
+2.3. Mouillages extérieurs
+Les bâtiments en attente d’un pilote peuvent mouiller provisoirement à une distance de 1000 à 2000 yards de l’entrée du port, par fonds de 45 à 50m.
+Les bâtiments de guerre peuvent mouiller dans la baie de Phalère, entre 500 et 100O yards à l'est de la digue de MUNYCHIA, entre les relèvements 090 240. La baie est exposée aux vents de sud et de sud-ouest, que l'on rencontre surtout en hiver. Par mauvais temps, les bâtiments de guerre peuvent trouver un mouillage sûr à Salamis entre Kynosoura et Perama.
+Il est interdit de mouiller à moins d'un nautique des passes. Il existe une zone de mouillage située au sud de l'île de Salamine.
+
+Mars 2019 : « FASM Latouche - Tréville »
+Deux mouillages sont préparés :
+- un dans la zone de mouillage Psytaleïa délimitée sur les cartes. Le point de mouillage est placé au nord afin de chercher la profondeur de 45m ;
+- un autre point est placé dans la baie de Phalère avec des fonds de 20m.
+
+Avril 2019- Languedoc : Une zone principale s’étend depuis Nisís Atalánti jusqu’à environ 6nq au SSW de cet îlot ; elle accueille essentiellement les grands navires en attente d’un pilote ou d’un poste à quai. 
+Attention néanmoins car cette zone est encombrée par des épaves et un fond malsain.
+
+2.4. Heure en service
+L'heure d'hiver est l'heure BRAVO, celle d'été l'heure CHARLIE. Le changement d'heure se fait le dernier dimanche de mars et le dernier dimanche d’octobre
+
+2.5. Veille radio
+Le sémaphore de S.N.0.A. est situé sur une construction ancienne près du départ du brise-lames Thémistocle, au nord-ouest de la petite baie KANELLOPOULOU - La station fonctionne 24 heures/24.
+Le commandement naval pour la mer Egée est équipé d'une station radio (Coastal Command Net) qui veille la fréquence 6336 KHz de 5HOO à l7HOO et 3754 KHz de l7HOO à 5HOO. Indicatif SXD. Le contact en graphie est aléatoire.
+Le pilote doit être contacté directement sur VHF chenal 12 en appelant " PIREUS PILOT". Dans le port, le pilote travaille sur les canaux 6 et 12. Il peut aussi utiliser le chenal 9 pour la manœuvre des remorqueurs.
+Le chenal 13 est celui de la capitainerie. Il est utilisé pour régler les mouvements d’entrée et sortie du port. 
+
+Mars 2019 : « FASM Latouche – Tréville »
+La prise de contact avec « PIRERIAS PORT CONTROL » se fait par VHF canal 13/16 avant le franchissement du DST. Un autre contact doit être fait 3 Nq avant l’arrivée à la bouée de marque spéciale de l’île Psytaleïa. Le contact avec le « PIREUS PILOT » est établi ensuite sur canal VHF 12.
+
+Avril 2019- Languedoc :  « Peiraias Port Control »VHF 13 pour  la régulation de trafic depuis le DST d’approches et « Peiraias Pilot »VHF 12 avec les pilotes du port. 
+
+PHA Dixmude : février 2020
+L’appellation de l’autorité de contrôle est bien « Piraieus VTS » sur le canal VHF 13 et permet de coordonner les arrivées et départs dans le golfe et les différents ports. Le pilotage est joignable sur le canal VHF 12 avec l’indicatif « Piraieus pilot   
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+A la terre : 21 coups de canon.
+La batterie qui rend le salut, est située à proximité du bâtiment de commandement de l'Egée du Sud, soit :  
+Phi  = 37° 55'9 Nord
+G  = 23° 37'5 Est
+
+3.2. Pilotage
+Le pilotage est obligatoire. En principe, pour les bâtiments de guerre la Marine Hellénique traite directement avec le commandant du port pour fournir les pilotes.
+Le pilote monte à bord à environ un nautique des passes (contact sur 13, dégagement 12).
+
+Avril 07 – CDT Bouan - Atterrissage et approche effectués sans encombre. Le dispositif de séparation de trafic est bien respecté par les bâtiments en sortie. On croise quelques petites embarcations de plaisance traversant ou pêchant à proximité du DST.
+« Pireus port control » est contacté sur VHF 13. « Pireus Pilot » sur VHF 12, rappel 3 nq avant l’arrivée sur l’axe d’entrée. Il nous demande de stopper à 1 nq de l’axe dans l’attente de la pilotine.
+Le trafic est chargé à l’entrée du port en raison de bâtiments de commerce avec leurs remorqueurs qui se trouvent en entrée / sortie de la partie nord du port de commerce.
+Le pilote monte à bord juste avant l’axe d’entrée.
+
+Mars 2019 : FASM « Latouche – Tréville »
+La prise des moyens portuaires est faite sur un axe au 028° sur le château d’eau (gris, bien visible à la jumelle puis à l’œil nu une fois sur l’axe). L’entrée dans le port se fait en douceur. Le pilote est calme avec ses remorqueurs et l’accostage se fait en marche avant tout de suite dans la darse à droite en entrant sur le quai longeant la jetée sud du port.
+
+Avril 2019- Languedoc : Contact pris à 07h30 pour confirmer l’embarquement du pilote à 08h30. A la prise de contact le quai du LGC a été confirmé comme libre. Le HMS ECHO, présent sur le même quai, sur l’avant du LGC n’a jamais été mentionné.
+Le pilote a embarqué par la porte de bordé. Il s’est conformé à l’idée de manœuvre du bord. En revanche les remorqueurs sont restés en voltigeurs. La solution des fléchards en remorque molle (habituellement utilisée) ne semblait pas lui convenir.
+Il a beaucoup conseillés le CDT sur la manœuvre, notamment sur les vitesses à adopter sur chaque tronçon.
+Il a eu du mal à appréhender le fonctionnement de l’ART et son efficacité. Son inquiétude était palpable mais il n’a jamais sur réagit ou impacter la manœuvre.
+
+
+PHA Dixmude : février 2020
+A l’arrivée, le pilote a embarqué à l’heure prévue au point de prise de pilote. Il s’agissait d’un pilote expérimenté, mais peu habitué aux POD. Il s’est montré très directif mais également très bon manœuvrier. Les conseils prodigués étaient précis, cohérents et adaptés aux conditions d’environnement.
+A l’appareillage, le pilote s’est montré plus discret mais également de bon conseil, malgré une certaine méconnaissance des capacités manœuvrières des bâtiments à POD.
+Le constat est ainsi que les pilotes sont compétents, mais leur méconnaissance des POD les poussent à rester sur le schéma de manœuvre des navires à propulsion classique. Habitués à manœuvrer avec beaucoup d’erre, ils font preuve d’un peu de fébrilité lorsque le PHA est à très faible allure.
+Par ailleurs, lors des 2 manœuvres, la régulation des mouvements faite par l’autorité portuaire a permis d’évoluer sans risquer de croiser d’autres navires entrants ou sortants.
+
+3.3. Remorquage
+Trois compagnies civiles principales se partagent les remorqueurs : 4 de 2000 CV, 10 de l000 CV, une soixantaine entre 200 CV et 800 CV. Tous ces remorqueurs sont à propulsion classique (2005) !
+En octobre 2005, le DUPLEIX a utilisé deux remorqueurs, efficaces et disciplinés, pour son accostage.
+Lors de l’appareillage, les remorqueurs ont manœuvré toujours très brutalement. Celui de l’arrière a rompu sa remorque (flottante) puis a mis la remorque fournie par le DUPLEIX dans l’hélice. Le pilote ne savait pas gérer ses moyens.
+
+Mars 2019 : FASM « Latouche – Tréville »
+Deux remorqueurs sur bosse courte sur BD AV et AR.
+Deux remorqueurs pris en « fléchard » AV et AR pour l’appareillage.
+
+Avril 2019- Languedoc : 2 remorqueurs étaient présents. Ils sont restés en voltigeur le pilote n’étant pas très convaincu par la solution du fléchard en remorque molle (mais qu’il aurait pu appliquer sur insistance du bord). Ils n’ont pas été utilisés.
+
+3.4. Conditions d'accostage
+A la belle saison, le port est particulièrement encombré. Les bâtiments ne sont pas forcément amarrés à couple et peuvent être séparés. L'accostage se fait fréquemment cul à quai en mouillant les 2 ancres.
+Décembre 2013 : VAR
+
+
+PHA Dixmude : février 2020
+Deux remorqueurs à propulsion classique de 30 et 16 tonnes ont été mis à disposition lors des manœuvres. Ils sont restés en accompagnement.
+
+3.4. – Conditions d’accostage.
+
+PHA Dixmude : février 2020
+Le poste attribué au Dixmude a été le quai Thémistocle situé immédiatement à droite de l’entrée du port, adossé  à la jetée sud. Ce quai de 200 m de long est théoriquement un peu court, mais les équipements situés au nord du poste permettent d’amarrer convenablement l’arrière du PHA.
+
+3.5. Amarrage
+Les points d'amarrage sont en général de très bonnes tenues. Les seuls problèmes observés par les bâtiments résident dans le mouillage des ancres : soit que le pilote fait mouiller l'ancre extérieure au sens d'évitage, soit qu'il la fait mouiller trop loin du quai. Sur demande, le port fournit les radeaux débordoirs nécessaires et la Marine Hellénique les défenses pour les sous-marins.
+Liste des quais :
+- Quais des Minerais: (charbon) baie d'Heraclée (Keratsini) utilisé pour les cargos venant de 
+   l'étranger. L = 750 m, sondes 30-33 pieds,
+- Quai du silo : pour chargement et déchargement des céréales  entre les chantiers navals et le quai 
+   HETONIAN - L = 114 m, sondes 30-33 pieds,
+- Quai HETONIAN : L = 801 m, sondes 30-33 pieds,
+- Quai du port ALON : entre l'entrée du port ALON et la jetée KARAISKAKI - L = 1170 m, sondes 
+  25 à 30 pieds,
+- Jetée KARAISKAKI : Pour petits paquebots et bâtiments en visite - L = 877 m, 20 à 25 pieds,
+- Quai municipal (" City Hall Pier" ) : 403 m, 19 à 20 Pieds,
+- Jetée VASSILEOS KONSTADINOU : môle triangulaire pour les grands paquebots et navires de
+    ligne - L = 472,40 m - 25 à 38 pieds,
+- Quai des douanes et quai AGIOS NIKOLAOS : 457 m - 30 pieds réservés aux bâtiments de guerre 
+  alliés et paquebots étrangers,
+- Quai ATKI XAVERIOU (appelé quai XILIAS): 1500 m - 30 à 33 pieds - bonnes défenses fort
+   utiles. Fort clapot dans la partie axée au 069. L'amarrage renforcé est nécessaire.
+- Quai aux bois : 650 m - 8 à 12 pieds,
+- NIODOCHI : mouillage des grues flottantes et bâtiments de servitude.
+- Digue de THEMISTOCLES : Embarcations du Commandant Naval pour la Mer Egée.
+
+Avril 07 – CDT Bouan accosté tribord à quai, dock 11 entre les bollards 249 et 253
+Quai axé au 078/258, longueur 220 m, quai plein. Quai à 1,5 m au-dessus de l’eau.
+Quai défendu sur toute la longueur par des défenses cylindriques en bon état. Nos défenses Gibraltar sont disposées à fleur d’eau mais elles sont moins épaisses.
+Les bittes d’amarrage sont espacées de 25 m environ
+
+Mars 2019 : FASM « Latouche – Tréville »
+Accostée quai Themistokleous 
+
+Ce quai plein de 195m est tout à fait adapté pour une FASM. 
+Bollards espacés de 25m. Deux défenses type « Yokohama » sont placées.
+Un léger « ressac » est cependant à noter lors du passage des grands bâtiments en entrée/sortie de port. 
+Une fois accosté, un barrage flottant est déroulé le long du bord.
+Avril 2019- Languedoc : 
+
+
+
+
+PHA Dixmude : février 2020
+Le quai permet d’accueillir des navires à passagers. Les bollards espacés de 30 m sont en bon état.
+
+3.6. Equipement des postes d'amarrage
+Eau douce et téléphone sur le quai.
+Gazole par barge.
+
+PHA Dixmude : février 2020
+Le quai large et dégagé est propice à l’éventuelle circulation de véhicules de l’armée de terre. Les défenses fixes espacées d’une quinzaine de mètres mesurent environ 1 m de diamètre et sont ainsi peu adaptées aux navires avec des dévers de coque. Toutefois, les défenses mobiles type Yokohama sont en très bon état.  
+
+3.7. Escales de SNA
+Pas d’information.
+
+3.8. Escales de TCD/BPC
+Pas d’information.
+3.7. – Escales de SNA.
+
+3.8. – Escales de TCD/BPC
+
+PHA Dixmude : février 2020
+Malgré sa longueur, le quai Thémistocle s’est révélé adapté au PHA. La période de l’année a permis de manœuvrer à l’arrivée et au départ sans aucun autre navire dans la même darse. La mise en place de Yokohama permet de déborder suffisamment le dévers de coque du quai. Sa hauteur est d’1,5 m et il manque ainsi environ 50 cm pour pouvoir poser la porte latérale. La profondeur à l’aplomb du quai permet de ballaster afin d’y parvenir. Par ailleurs, en ce qui concerne le Dixmude, il n’a pas été possible d’utiliser le planchon de coupée au pont 01 en raison de son inclinaison légèrement positive. 
+La fiche RETEX manœuvre est disponible dans le dossier PHA du site JOOMLA d’ALFAN.
+
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Autorité militaire  
+Commandant militaire du port du Pirée : un Capitaine de Vaisseau.
+adresse : AGIOS GEORGIOS, KERATSINI
+: 451-11-29.
+Autorité civile       
+Capitainerie du port :  : 45-111-29
+Direction du port : 11, rue MERARCHIAS -  : 417-41-89
+Bâtiment situé devant le poste 216.
+Officier de permanence : : 45-31-805.
+Port police :  : 45-11-311
+Avril 2019- Languedoc : Les coordonnées sont transmises par le shipchandler.
+
+4.2. Circulation du personnel
+Il est conseillé au personnel permissionnaire de se munir de sa carte d’identité militaire.
+La porte d’accès au quai des douanes était ouverte 24h / 24, aucune restriction de circulation, pas de fouilles.
+Octobre 2005 – DUPLEIX : Un factionnaire a été fourni à la porte customs house.
+Avril 2019- Languedoc : Présentation de la carte de permissionnaire pour accéder au quai. Filtrage dans le terminal passager (rayons X).
+
+4.3. Consignes locales.
+Horaire des permissionnaires
+Pas de restriction.
+
+             4.3.1. – Généralités
+
+4.3.2. – Plongée
+L’eau du port est particulièrement souillée ; la programmation des plongées ne pose pas de problèmes si on respecte les deux règles suivantes: 
+- Prévenir au début de la plongée avec un préavis d’au moins une heure(via l’officier de liaison,
+- Pas de plongée de nuit.
+
+Avril 2019- Languedoc : Les plongées ont lieu en autonomie. Prévenir avant et après sur VHF 13.
+
+PHA Dixmude : février 2020
+Les demandes d’autorisation de plongée sont conduites en temps réel par VHF canal 13 auprès de « Piraieus VTS ». Il a été possible de plonger jour et nuit à l’occasion de l’escale, sans participation de plongeur extérieur. 
+Pour la sortie de l’eau, le quai dispose d’échelles métalliques dont l’état ne permet pas l’utilisation. Il est toutefois possible d’utiliser des marches maçonnées situées à proximité du musoir tribord, sous la guérite. 
+
+4.4. Tenue des permissionnaires
+Permissionnaires en tenue civile.
+
+4.5. Douane – Police
+Douanes : Direction du Pirée - square VAS AMALIAS -  : 451-10-3l
+Police - Police du port :  452-45-01 et 453-18-01
+Service de Sécurité :  417-78-34.
+Avril 2019- Languedoc : Coordonnées fournies par le shipchandler pendant la préparation de l’escale.
+
+4.6. – Autorisations diverses.
+Attention aux susceptibilités nationales.
+
+4.7. Patrouilles - Lieux interdits
+Pas de lieux interdits.
+
+4.8 – Protection – défense - Incendie
+N° de téléphone en cas d'alarme :  199 (numéro d’urgence) - 45 12 701 (officier de garde du port)
+Brigade des Pompiers : 34, Tsamadou et Notara -  : 417-64-82 / 411-67-17
+La station de pompiers du port est située  à Niodochi -  451-73-73 ou 451-75-94.
+4 bateaux pompes :
+- le MACEDONIA - pompe de 250 t/h,
+- le COURCOULOS - pompe de 180 t/h,
+- le MENEZIS  - pompe de 180 t/h,
+- le KARAVASILIS - pompe de 180 t/h,
+l’appel se fait pour tous les bateaux pompes sur VHF canal 4.
+Autres stations de pompiers :
+34, rue SYNTAGMATOS - 417-41-61/417-76-73
+31, rue FILONOS - 417-94-12/417-77-12
+Station du port :    
+quai VASSILIADI -  461-21-48
+rue VAS - GEORGIOU IKONIO -  : 411-67-l7
+5 pompes à incendie modernes sont réparties dans les stations ci-dessus.
+
+4.9. Autorisations diverses
+Vols d'hélicoptères: autorisés avec des restrictions plus ou moins grandes suivant les escales.
+
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+Ambassade : M. Bruno DELAYE, Ambassadeur de France (octobre 2005)
+Mars 2019 : FASM « Latouche – Tréville »
+M. Christophe CHANTEPY, Ambassadeur de France 
+
+7 rue Leoforos Vassilissis Sophias - 10671 ATHENES -  : 339 1000 - 361 1664 - 361 1165
+Bureaux ouverts de 08HOO à l4H30 - Permanence de l7HOO à l9HOO
+Consulat Général de France : M. FOUQUET, Consul Général
+5,7 Vassiléos Constantiou - 10674 ATHENES -  729.01.51/6.
+Bureaux ouverts de 08HOO à l3HOO - Permanence de l7HOO à l9HOO
+
+b) Militaire
+Mars 2019 : FASM « Latouche – Tréville »
+Attaché de Défense : COLONEL Charles ABALLEA (mars 2019)
+Téléphone 00.30.210.339.12.55 Mobile : 00.30.693.705.43.08
+mdd.athenes-amba@diplomatie.gouv.fr 
+Assistant attaché de défense : ADJUDANT Rodolphe JONCHERAY (mars 2019) 
+Téléphone : 00.30.210.339.12.61 Mobile : 00.30.693.219.41.36
+
+c) Personnalités françaises diverses
+- Ecole française d'archéologie -  361.25.18
+- Lycée franco-hellénique -  659.54.20
+- Agence France-Presse -  362.45.02
+- Mademoiselle Deschamps, directrice de l'agence de voyages PROFIL VOYAGE, bien que n'étant pas une "personnalité" française, est présente pour raisons professionnelles à l'arrivée des bâtiments. Parlant couramment le grec et connue des diverses autorités locales, elle rend de grands services en réglant avec gentillesse les problèmes que la faconde et la nonchalance hellénique rendent vite agaçants.
+Avril 2019- Languedoc : Toutes les coordonnées à jour sont disponibles dans l’annuaire des MDD mis en ligne sur le site de la DGRIS.
+
+5.2. Autorités locales
+Militaires
+- Commandant pour la Mer Egée : Commodore KOUVARIS (octobre 2005)  451.27.24;
+- Commandant de l'Ecole Navale : V.A.E MARTZOUKOS (octobre 2005)   451.27.51
+- Commandant du port du Pirée : Commodore BOUSIOS (octobre 2005) 
+- Chef de la police du Pirée  : Brigadier général GOURGOULIS (octobre 2005) 
+- Service des Phares ( 451.28.34) 
+- Cour navale permanente ( 451.22.28)
+- Garde-côtes ( 451.11.29)
+Civiles : 
+- Ministre de la Marine Marchande Rue Vas Sofias et Solines Dies;  : 412.37.50
+- Préfecture du Pirée : Rue Bouboulinas et Molokotrani;  : 417.12.29
+Hôtel de Ville du Pirée : Place Korai;  : 417.68.53. 
+Monsieur le Maire : M. Christos AGRAPIDIS (octobre 2005)
+
+5.3. Visites
+Octobre 2005 – DUPLEIX : Le commandant a effectué les visites suivantes:
+- Commodore BOUSIOS, directeur du port
+- Commodore KOUVARIS, commandant de la mer Egée
+- Brigadier général GOURGOULIS, chef de la police du Pirée 
+- M. Christos AGRAPIDIS, maire du Pirée
+Un déjeuner a suivi en présence de :
+- Commodore KOUVARIS, commandant de la mer Egée
+- Brigadier général GOURGOULIS, chef de la police du Pirée 
+- CF KARAGEORGOPOULOS, représentant le directeur du port
+- CC STRATOYANNIS, commandant le sous-marin Anfitriti
+- M. MAISONNAVE, 1er conseiller de l’ambassade
+- COL MONTOCCHIO, attaché de défense
+- M. BEREYZIAT, 2ème secrétaire
+- ICETA BOURLARD, attaché d’armement 
+
+Mars 2019 – FASM « Latouche – Tréville »
+Le commandant a reçu à déjeuner le lundi 4 mars 2019 :
+- Monsieur l’attaché de défense, le colonel Charles ABALLEA ;- Monsieur l'assistant de l’attaché de Défense, l'adjudant Rodolphe JONCHERAY ; - Monsieur le directeur (par intérim) de l’ensemble des directions du hellenic navy general staff (HNGS), Captain MAGKOS ;- Monsieur le responsable des exercices et passex au HNGS, Captain TSIAFOUTIS ; - Monsieur le responsable du bureau relations internationales au HNGS, Lieutenant Commander MORAITIS.
+
+5.4. Presse et information
+On trouve la plupart des grands quotidiens français dans les grandes librairies, hôtels, agences, etc...
+Octobre 2005 : pas  de conférence de pesse
+
+Mars 2019 – FASM « Latouche – Tréville » 
+Visite du bord pour 12 journalistes de défense, suivie d'une séance de questions-réponses, le mercredi 6 mars 2019, en présence de l’ambassadeur de France  et de l'attaché de défense. Importante activité de rayonnement avec une conférence de presse de l'ambassadeur de France à bord. 
+Avril 2019- Languedoc : Conférence de presse organisée à l’initiative de la MDD.
+
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La monnaie du pays est l’Euro.
+
+6.2. Postes – Courrier
+ELTA (Postes de Grèce)
+29 rue Philinos
+Postes centrales :
+- l rue Philinos Enarvacou Bitti (Le Pirée),
+- place de la Mairie, rue Ecarlon (Athènes).
+Horaires d'ouverture : de  7h30 à 19h00 du lundi au vendredi et 07h00 à 13h00 le samedi. 
+
+6.3. Téléphone
+Une station de téléphone international ouverte jusqu'à 2OH30 se trouve près des embarcadères de départ des croisières dans les îles, à 5OO m du quai des douanes. Les communications sont bon marché et ne posent pas de problème. (faire le 0033 + puis le numéro de votre correspondant en retirant le zéro initial des dix chiffres). Il est possible de téléphoner depuis pratiquement tous les kiosques à journaux.
+Les téléphones dans les kiosques à journaux sont effectivement répandus, mais les prix sont aléatoires.
+A droite, dès la sortie de la capitainerie, il y a une poste ouverte jusqu'à 21H00 pour les communications téléphoniques et jusqu'à 20H30 pour les opérations courantes. 
+Une précision : le nombre inscrit à côté du téléphone, sur le compteur correspond à la somme due. Il existe de plus, à 500 m à gauche, un bureau OTE blanc, qui est réservé aux téléphones, il ferme souvent à 19H00.
+Il est possible d’acheter des cartes téléphoniques dans la plupart des kiosques à journaux. Il y a 3 cabines téléphoniques à carte juste derrière le bâtiment de la douane et dans le terminal passager du port.
+Octobre 2005 - DUPLEIX : mise en place de 5 lignes filaires et 4 téléphones portables.
+Avril 2019- Languedoc : En Union européenne, les téléphones personnels peuvent être utilisés sans frais supplémentaires.  Location d’un seul téléphone pour l’OG, laissé à la coupée.
+
+6.4. Transports locaux
+Métro : 
+Le Pirée (place Electrices Statnos) - Athènes (Place Omonia). Les stations THISSIO et MONASTORION desservent le quartier typique de LA PLAKA et L'ACROPOLE.
+Depuis les Jeux olympiques de 2004, le réseau de métro a été étendu et modernisé. C’est le meilleur moyen de se déplacer en ville.
+Le moyen de transport est rapide et bon marché. Le ticket peut être vendu à l'unité (0,60 euros) . La station du PIREE, terminus de la ligne traversant ATHENES.
+Le métro ferme à minuit.
+Taxis : 
+Relativement honnêtes (marchent au compteur). Plutôt bon marché. Stations du Pirée :
+- Square KORAI,
+- 3, Chatzikyriakou : 451.63.48,
+- Square du métro.
+Voitures de location : 
+attention, les voitures sont souvent louées sans essence :
+- Byron : 9 rue Enelpidou Athènes 817.458,
+- Flèche d'or : 12, 13 Fokionos Negri Athènes 8lO.949,
+- Hertz : 12, av. Syngrou Athènes 913.89l,
+- Hellas Cars : 7 rue Stadiou Athènes 222.230,
+- Avis : 48, av. Amalia Athènes 228.050,
+- Tourist Garage : 88 rue Philinos Le Pirée 470.778,
+- Batex : 43, av. Syngron 921.440 et 915.795,
+- Avis : 7l Akti Miaouli,
+- Hertz : 66 Vassilios Konstantinou,
+- AVANTI : 50 avenue SYUCRON.
+- PROFIL VOYAGE LTD : 14, VOULIS STR.
+Il est intéressant de faire jouer la concurrence entre l'agence PLANAIR (Hertz) et l'agence AVIS. Cette deuxième n'hésite pas à aligner ses prix si ceux du concurrent sont plus bas. Faire certifier par PLANAIR que les véhicules sont fournis avec le plein. Dans ce cas une caution peut être demandée.
+En cas d'infraction aux règles de stationnement, la police grecque enlève les plaques minéralogiques des véhicules qui sont restituées contre amende au commissariat "central d'Athènes. 
+Prendre obligatoirement l'assurance tous risques. La location d'engins à deux roues est vivement déconseillée. Il peut être autorisé à déclarer deux chauffeurs par véhicule. Pour couvrir les personnes transportées, faire la demande à la société de location. Dans tous les cas, se munir d'un permis de conduire et d'une carte d'identité. Pour couvrir les personnes transportées, faire la demande à la société de location.
+Lignes maritimes
+On peut aller tous les jours pour un tarif raisonnable aux îles de : SKIOS - SYROS - SANTORIN - ECINE - Départ au Pirée.
+Nota : Durant la saison estivale, se méfier des retours problématiques faute de place à bord des navires qui assurent les liaisons insulaires. 
+Octobre 2005 – DUPLEIX : Location d’une voiture auprès de l’agence « PROFIL VOYAGE » (164 € pour une Nissan Almera pendant 2 jours). Il est possible de trouver des véhicules moins chers mais le service rendu par l’agence est bon (véhicules en très bon état livrés à la coupée).
+
+Avril 2019- Languedoc : Navettes de permissionnaires mise en place toutes les heures jusqu’à 00h00 entre le bateau et la station de train (équivalent RER) la plus proche. Montant : 48€ par heure. Utile car 30min de marche entre le bord et la gare. La course de taxi entre le terminal passager et le centre ville d'Athènes coûte 25€. Dans le sens inverse : 15€. Le shipchandler (société GELASAKIS) met  gratuitement un véhicule à la disposition du commandant.
+
+
+7. RAVITAILLEMENT
+
+7.1. Combustible
+Livraison de mazout et gas oil par barges.
+Février 2002 : LBN ravitaillé par navire (GEMINI) par la société MOTOR OIL HELLA sous traitée par TOTAL. Gazole de couleur noire est due à une coloration imposée fiscalement par la Grèce. Il a une colorimétrie égale à 4, mais néanmoins inférieure à la norme de dérogation.
+Octobre 2005 : teneur en souffre élevée, livraison par barge, sans soucis (compteur en place)
+Avril 07 – CDT Bouan - Ravitaillement en combustible pendant cette escale par camions (2 camions de 25 tonnes et un camion de 15 tonnes). La société Gallon Oil S.A. disposait d'un raccord permettant la connexion NATO standard).
+Mars 2019 -  FASM « Latouche – Tréville »
+La qualité du gazole proposé par le fournisseur référencé par le SEA n'était pas acceptable - en tout cas pour les turbines à gaz - et a conduit à écourter l'escale et à aller ravitailler à La Sude. Evénement signalé au SEA, qui semble de nature à écarter, à ce stade, une escale logistique au Pirée pour un bâtiment équipé de TAG.
+Initialement le ravitaillement était prévu par camion. Plus de 300 m3 à embarquer et une prévision de 01h30 par camion. Le TCF a été calculé par le bord à 7. 
+
+Avril 2019- Languedoc : Pas de ravitaillement effectué pour la raison suivante : En Grèce les partenaires privés fournissent du gazole DMA, légèrement différent du F76. En effet il contient un colorant qui donne un aspect noir au gazole et qui permet de le différencier des autres afin de prévenir de la contrebande. 
+  L’ajout de ce colorant induit la création de petits dépôts et donc une augmentation du TCF. Néanmoins les spécifications de ce produit répondent aux normes internationales, pour lesquels le TCF n’est pas pris en compte. 
+ - La Marine Nationale a fixé un TCF < 2.24 pour assurer le fonctionnement normal des TAG. Les bâtiments équipés de TAG sont donc confrontés à ce problème au Pirée, s’ils ravitaillent en gazole DMA dans le secteur privé. 
+  Afin d’éviter des problèmes au niveau des filtres, il convient donc de ravitailler en Grèce dans des port OTAN tels que LA SUDE et SALAMIS (F76 de qualité), pour les bâtiments équipés de TAG.
+
+7.2. Eau
+ravitaillement par le quai avec compteur fourni et raccord de diamètre nominal 50 mm. L’eau est de bonne qualité et chlorée. 
+Avril 07 – CDT Bouan - Le ravitaillement en eau est effectué par raccordement permanent sur le quai. Bouche d'alimentation DN 70, raccord vissé nécessitant la mise en place d'un interface par le bord pour son raccordement (DN 45 à bord).
+Eaux noires : Pas de vidange des eaux noires pendant cette escale.
+Avril 2019- Languedoc : Eau douce sous chlorée (0.15mg/l). PH et turbidité conformes.
+
+7.3. Electricité
+L'électricité n'est fournie que dans les bassins de réparation
+
+Avril 07 – CDT Bouan (dock 11) - Pas de possibilité de raccordement électrique.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Octobre 2005 – DUPLEIX : Commandes en vivres auprès de la société VOLOS SHIP SUPPLIERS. Prix intéressants, livraison ponctuelle, bonne qualité des produits et des conditions de stockage/transport. M. PAPAGEORGIOU, managing director, parle couramment français et fait preuve d’une grande diligence.
+
+Mars 2019 – FASM « Latouche – Tréville »
+Commandes en vivres auprès du shipchandler GELASAKIS. Les produits frais sont de très bonne qualité. La coopérative a pu bénéficier de tarifs intéressants en se ravitaillant auprès du duty free. Livraison sur le quai à l’accostage.
+
+7.5. Fournitures diverses
+Ordures
+mise à disposition d’une benne pour enlèvement des ordures évacuée tous les jours.
+Eaux usées: 
+Enlèvement par camion, stationné le long du bord de 08h00 à 16h00.
+
+REPARATIONS
+Bassins d'échouage :
+- grand bassin :      
+longueur : 151,35 m
+largeur  : 26 m
+profondeur : 9,27 m
+- petit bassin :       
+longueur : 107,40 m
+largeur : 21,46 m
+profondeur : 8 m
+Nota : le long des deux bassins, on trouve 3 grues ; l'électricité est fournie, ainsi que l'eau de mer et l'eau douce. Travail jour et nuit.
+Docks :
+2 docks flottants de 35000 tw à PARAMA.
+- N1   
+Longueur HT 113,88 m
+Longueur 101,52 m
+largeur HT 27,4 m
+Profondeur   8,50 m
+- N2 
+Longueur HT 202 m
+largeur HT 40,20 m
+Profondeur 8,50 m
+N1 se vide en 2 heures et se remplit en 1h1O.
+N2 se vide en 3 heures et se remplit en 1h20.
+Chantiers :
+En baie de SKARAMANGA, non loin du Pirée, se trouvent les HELLENIC SHIPYARDS où peuvent être réparés ou passer au bassin les navires jusqu'à 72000 tonnes.
+Il y a 3 docks flottants avec des capacités de levage respectives de 30 000, 24 000 et 22 000 tonnes qui peuvent être utilisés par des bâtiments de 72 000, 60 000 et 40 000 tonnes.
+Il y a aussi deux docks permanents de longueurs respectives 335.2 et 420 mètres, de largeurs 53.6 et 74 mètres et de profondeurs 9.25 et 7.7 mètres capables de recevoir des bâtiments de plus de 500000 tonnes. A Perama, il existe de nombreuses infrastructures privées capables de réparer des bâtiments de plus petit tonnage.
+
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Pas d’information.
+
+9.2. Règlement de santé
+Conformes aux règlements internationaux.
+
+9.3. Service sanitaire du port : urgences, ambulances
+Un médecin est affecté au commandant naval pour la Mer Egée. 
+Urgence ambulance :  166.
+Urgences intra-hospitalières :  108
+Avril 2019- Languedoc : Le Direction médicale générale de la Marine Grecque est joignable au +30 210 655 1113 et peut guider les unités OTAN pour savoir qui contacter selon la localisation et les besoins médicaux en mer Egée. (Hôpital Naval d’Athènes ou Hôpital Naval de Crète).
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital Naval Akti Miaouli 721, Le Pirée (Passa Limani) -  : 451.24.66 - 110 lits - Cardio - Neuro - Physiothérapie - Radiologie - Caisson de recompression multiplaces.
+Hôpital Général de l'Etat, rue Agiou Anarcyrou et Thevou Le Pirée - 225 lits - Gynéco - Chirurgie - Yeux - Nez - Oreilles - Larynx - Radiologie - Microbiologie - Pathologie - Dentistes - Maladies vénériennes.
+Hôpital Municipal de Tzaniou - rue Zani et Afoutouli - Le Pirée - 264 lits - Pathologie - Chirurgie - Gynéco - Micro-biologie.  0030 210 4592000
+Hôpital Naval d'Athènes  : 724 53.11/15 - 721 64.51/56 - 721.64.51 - 724.13.11 rue DYNOKRATOUS (près de l'ambassade des USA - Avenue SOPHIAS). Le chef du service de chirurgie (Dr KONDYLIS) parle français. Hôpital conseillé dans tous les cas.
+C’est un des meilleurs hôpitaux d’Athènes.
+- possibilité d’examens complémentaires, de radiographie et d’hospitalisation en passant par le service des urgences. (+30 210 726 1346/347).
+- ambulances peu disponibles/délais d’obtentions longs
+Médecine interne - Cardiologie - Gastroentérologie - Chirurgie générale - Ophtalmologie - ORL - Radiologie - Laboratoire. Caisson hyperbare.
+Caisson hyperbare de l’hôpital Naval d’Athenes : diving.medicine.hellas@gmail.com ou directement par téléphone : +30 210 7261204/377. 
+Chef de service : Vasileios N. Kalentzos MD, MPH
+Caisson ouvert 24h/24, 7j/7, une infirmière de garde et astreinte médicale. Visite a priori possible en demandant à l’officier de liaison.
+
+Institut Pasteur : examens microbiologiques spécialisés.
+Hôpital EVANGELISTOS - rue Epsintou - Quartier Kolonaki. Possède un service d'urgences mais est à éviter en raison d'une infrastructure inadaptée et d'une équipe médicale insuffisante.
+Une possibilité de soin hors créneaux ouvrables existe à l'infirmerie de l'académie navale. L'officier de liaison a permis l'admission pour soin dentaire d'un matelot nécessitant une intervention d'urgence. Un médecin et un dentiste y sont présents toute la semaine. Les soins y ont été prodigués à titre gratuit. Cette infirmerie n'est cependant pas équipée pour les interventions médico-chirurgicales graves.
+
+Mars 2019 – FASM « Latouche – Tréville »
+METROPOLITAN Hospital du Pirée : Etablissement privé de qualité : consultation spécialisée organisée par le shipchandler (trajet + paiement), réalisation de radiographie / échographie / biologie médicale / avis spécialisé / urgences. 
+
+9.5. Drogue
+La présence de nombreux toxicomanes aux drogues dures (héroïne) a été observée autour de l’Acropole et dans le quartier de LA PLAKA.
+DISTRACTIONS
+
+10.1. Sport
+Les sorties cyclotouristes sont autorisées.
+Sur la route de Sounion, un grand ensemble sportif est à la disposition de tous moyennant une entrée (terrains de sports - tennis...).  La plage est à la disposition de tous. 
+
+10.2. Clubs officiers - Foyers du marin
+Le club nautique des officiers de la marine hellénique se trouve au Yacht Port du Pirée entre le port de plaisance et la rade de Phalère.
+
+10.3. Excursions
+PROFIL VOYAGES
+36, Mitropoleos STR
+ATHENS 105 63 GR
+Octobre 2005 – DUPLEIX : Mme Deschamps, directrice de l’agence Profil Voyages a proposé des excursions, des locations de voitures, et des réservations d’hôtels. Quatre excursions ont été réalisées pour Delphes (x2), Argolide et croisière dans le golfe Saronique. Bonne organisation et guides francophones compétents. Tarifs variables en fonction de l’excursion et du nombre de participants (de 52 à 78 €/personnes).
+
+Mars 2019 – FASM « Latouche – Tréville »
+Deux excursions ont été proposées au bord par le shipchandler : Athens City Tour et Cap Sounion. 
+Le tarif global était imposé. Le prix par personne dépendait donc du nombre d’inscrits.
+Pour la deuxième excursion, le voyage était de deux heures dans un bus mal climatisé, ce qui n’était pas très agréable pour le personnel.
+
+10.4. Spectacles
+"Bureau d'information de l'Office National du Tourisme Hellénique"  6, rue Karagheorgi Sequias (222 - 545).
+Les lieux de sortie sont la PLAKA (restaurants touristiques et souks locaux) au pied de l'Acropole et dans les diverses " boîtes situées le long de la baie de phalère en direction de l'aéroport. Et le quartier de PSIRI, à la sortie de la station de métro de MONASTIRAKI.
+Mettre en garde l'équipage contre les tenanciers de boîte qui poussent au "casse-assiette". Ce sport national, très entraînant est loin d'être gratuit.
+Ambiance garantie jusqu'à 02HOO du matin. Présentation de danses et de chants locaux dans les tavernes. Les Grecs ont généralement l’habitude de dîner après 22h00 et de sortir vers 01h00 du matin.
+De nombreuses discothèques au Pirée et dans les environs du port ZEA.
+GLIFADA : quartier très animé le soir, cabarets, discothèques, restaurants, magasins (près de l'aéroport).
+Tous les cinémas présentent des films en V.O. sous-titrés en grec. Ce qui permet de voir des films en français.
+Curiosités :
+Il ne faut pas manquer de visiter le cuirassé AVEROF, construit en 1902 par un chantier naval de Livourne au profit de la marine héllenique. Ce navire, en excellent état de conservation, est aujourd'hui un musée confié à la surveillance de la marine nationale.
+Le visiteur peut également voir une trirème, vaisseau de guerre de la Grèce antique à trois rangs de rameurs, exposée à proximité du cuirassé.
+L'aire d'exposition est situé dans une anse entre le Pirée et Athènes.
+Ormos Falirore - Trokantero
+ : 983 6539 - 985 2578
+Il peut être utile de s'assurer des horaires de visite auprès de l'officier de liaison.
+
+10.5. Hôtels Restaurants
+Très nombreux et très variés : attention, beaucoup de tavernes folkloriques ferment le dimanche soir.
+- KOSTOYANNIS 37 Zaimi ouvert le soir. Qualité et prix tout à fait remarquables : prisé par les Athéniens.
+- Du restaurant GALAXIAS, 46 Léoforos V. Sophias (sur le toit de HILTON) la vue sur Athènes est magnifique.
+- Le PLATANOS, 4 odos Diogenou : on y mange sous les arbres et le résiné est fait sur place.
+- TOU PRADA, 16 odos Erechteos : l'espadon y est excellent.
+- PITSIOS, 3 rue Pavlou Mela, au flanc du hynette (proche du centre).
+- Yachting Club de Grèce : situé à la pointe de MIKROCHIMANO, on peut y déjeuner et dîner en tenue de ville.
+- ASTIR PALACE HOTEL à VOUGLIAMENI. Grand standing. Possibilité de pratiquer ski nautique et parachute ascensionnel.
+- A GLIFADA :     
+- GEORGES STEAK HOUSE : rue Konstantinoupoleos; spécialités grecques.
+- Crêperie DOMI et CLAUDE : propriétaires français, accueil chaleureux.
+
+10.6. Cérémonies et fêtes locales
+Jours fériés catholiques sauf Toussaint :
+- Epiphanie : 6 janvier
+- Fête Nationale :25 mars - Proclamation de l'indépendance
+- Premier Lundi de Carême
+- Vendredi Saint et Mardi de Pâques ( la date est variable par rapport aux Pâques catholiques)
+- St Pierre et St Paul :29 juin.
+28 octobre : Victoire de l'armée Grecque (1940) sur les Italiens et sur les Grecs (tous les magasins sont fermés, défilé de la population dans les rues).
+6 décembre : Fête de St Nicolas - férié - grande fête de la Marine dans le port du Pirée, les bâtiments arborent le grand pavois. Dans les rues se déroule un défilé militaire précédant l’Icône de St Nicolas.
+A un signal donné (fusée verte tirée dans la direction du Port) tous les bâtiments font retentir leur sirènes jusqu'au signal de la fin marqué par une fusée rouge.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+a) Lieux de culte - Horaire
+La majorité des églises sont de culte orthodoxe ou évangélique. Le culte catholique se pratique :
+- Au Pirée : Eglise Saint Paul, 23 rue Filonos (à côté de la porte centrale). Les horaires de messe sont les suivants : Samedi 18H30, dimanche 10H00 (Grec.), 12H00 (Espagnol), 13H00 (Anglais).
+- A Athènes : Cathédrale St Denis, avenue Panepistimiou
+(métro Omania messe à 7h, 8h, 9h, 10h en grec - à 11h en latin - à 19h en anglais).
+b) Cimetière français
+Cimetière franco-britannique du vieux Phalère.
+Quelques tombes de soldats français morts au cours de la guerre de Crimée.
+
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+	
+Annexe – III –
+
+Fiches de manœuvres
+CDT Bouan – Accostage
+CDT Bouan - Appareillage
+
+### SOURCE: app le piree 030507.doc
+DATE / HEURE		Mercredi 03 mai 07, à 09H00 C
+				
+
+LIEU				Le Pirée
+ 
+
+TYPE DE MANŒUVRE	Appareillage tribord à quai, dock 11 entre les bollards 249 et 253
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent NNW 6 nds, pas de houle
+
+ENVIRONNEMENT
+
+Quai axé au 078/258, longueur 220 m, quai plein.
+
+Quai à 1,5 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des défenses cylindriques en bon état. Nos défenses gibraltars sont disposées à fleur d’eau mais elles sont moins épaisses.
+
+Les bittes d’amarrage sont espacées de 25 m environ. Voir schéma de positionnement. Les bittes sont numérotées.
+
+Dans le nord du quai des ferrys sont accostés cul à quai..
+
+Un espace d’environ 100 mètres nous est réservé. L’espace sur l’arrière (bollards 254 à 256) est libre.
+
+MOYENS PORTUAIRES
+1 pilote anglophone, 2 remorqueurs.
+
+IDEE DE MANŒUVRE	
+
+Accostage
+S’appuyer sur la garde AV en différenciant légèrement (Bd pas+2/+3, Td pas +1/0) pour prendre 20 ° de pointe (route au 098°). Culer Td AR 0, la barre à droite et observer la tendance.
+Si l’arrière retombe, différencier sur Bd pour prendre plus de pointe. 
+Une fois écarté du quai, faire pousser un remorqueur au niveau du roof syracuse sur Td pour amener l’arrière dans le nord tout en continuant à culer.
+Mettre l’autre pousseur sur Bd en stand by.
+Lorque le bâtiment se trouve au centre du bassin, l’arrière ayant franchit le nord, mettre de l’erre en avant en stoppant la poussée du remorqueur pour venir sur l’axe de sortie au 248°.
+
+
+ROLES 	appareillage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MT Gigon 
+MT Cadour
+LV Saint Loubert Bié
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+MANŒUVRE d’appareillage : 
+
+Le bâtiment prend 15° de pointe sans forcer sur la garde AV en différencier légèrement Bd pas+2/+3, Td pas +1/0). Lorsque le bâtiment est axé au 092°, le quai sur l’arrière est paré, on cule Td AR 0, 25° à gauche. L’arrière tend à revenir sur le quai. Des à-coups Bd AV0 sont donnés pour maintenir l’axe.
+Une fois culé de 100 yrds, on ordonne au pousseur de se présenter sur Td AR pour pousser au niveau du roof syracuse. La poussée est puissante (en route).
+
+Le bâtiment s’évite par la droite en conservant de l’erre en arrière. 
+Arrivé en cap au sud, on demande au pilote d’arrêter de faire pousser sur Td. Son ordre est exécuté avec beaucoup d’inertie, ce dernier demandant de faire pousser « lente » dans un premier temps.
+Le bâtiment reprend de l’erre en avant les 2 machines AV1 et le pousseur stoppe, l’arrière se trouvant à 50 yards des ferries sur Bd.
+
+Pilote fébrile visiblement contrarié par l’idée de manœuvre différente celle qu’il souhaitait (prise en flèche du bâtiment). Les ordres sont exécutés par les pousseurs avec beaucoup d’inertie ce qui peut être dangereux en situation de proximité.
+
+Image représentant la traçe sur fond de carte ARCS.
+
+
+15° de pointe est un maximum si l’on ne veut pas que l’étrave du batiment risque de venir en appui sur le quai.
+Le pilote est débarqué dès le franchissement des passes.
+
+OBSERVATIONS DU CDT
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: acc le piree 010507.doc
+DATE / HEURE		Lundi 01 mai 07, à 09H00 C
+				
+
+LIEU				Le Pirée
+ 
+
+TYPE DE MANŒUVRE	Accostage tribord à quai, dock 11 entre les bollards 249 et 253
+
+MISSION			Mer Noire 07
+
+METEO	
+Vent WSW 8 nds, pas de houle
+
+ENVIRONNEMENT
+
+Quai axé au 078/258, longueur 220 m, quai plein.
+
+Quai à 1,5 m au-dessus de l’eau
+
+Quai défendu sur toute la longueur par des défenses cylindriques en bon état. Nos défenses gibraltars sont disposées à fleur d’eau mais elles sont moins épaisses.
+
+Les bittes d’amarrage sont espacées de 25 m environ. Voir schéma de positionnement. Les bittes sont numérotées.
+
+Dans le nord du quai des ferrys sont accostés cul à quai..
+
+Un espace d’environ 100 mètres nous est réservé. L’espace sur l’arrière (bollards 254 à 256) est libre.
+
+MOYENS PORTUAIRES
+1 pilote parlant anglais 2 remorqueurs.
+
+IDEE DE MANŒUVRE	
+
+Accostage
+Franchir les passes en route au 068,5° puis se présenter sur le dernier tiers du quai avec 15° de pointe en ayant contourné le quai axé Nord / Sud. 
+La distance d’approche sur l’axe est faible pour estimer la dérive et la vitesse de la présentation. 
+Arrondir en final en passant une garde plage avant et un traversier plage AR et s’appuyer dessus. Coller l’arrière du bateau. Les remorqueurs nous accompagnent de chaque bord pour nous protéger d’une éventuelle retombée sur un quai.
+
+
+
+ROLES 	Accostage
+
+PERSONNEL
+MATERIEL
+
+Manœuvre
+OCDQ
+Renfort table
+CO
+CC Couble
+MT Gigon 
+MT Cadour
+LV Saint Loubert Bié
+
+Chefs de plage AV
+                       
+             MIL
+
+                       AR
+EV BLEUZE  
+
+MP Boudouard
+
+EV Haentjens
+
+
+MANŒUVRE d’accostage : 
+
+Atterrissage et approche effectués sans encombre. 
+Le dispositif de séparation de trafic est bien respecté par les bâtiments en sortie. On croise quelques petites embarcations de plaisance traversant ou pêchant à proximité du DST.
+« Pireus port control » est contacté sur VHF 13.
+« Pireus Pilot » sur VHF 12, rappel 3 nq avant l’arrivée sur l’axe d’entrée. Il nous demande de stopper à 1 nq de l’axe dans l’attente de la pilotine.
+Le trafic est chargé à l’entrée du port en raison de bâtiments de commerce avec leurs remorqueurs se trouvant en entrée / sortie de la partie nord du port de commerce.
+Le pilote monte à bord juste avant l’axe d’entrée.
+
+Présentation : 
+
+
+Le bâtiment est amené sur son axe de présentation AV0 avec un vent quasi-nul dans le port. L’erre du bâtiment est cassée à 200 yrds puis des impulsions Bd AV0 ou Td AV0 sont données pour corriger la tendance et amener le nez progressivement parallèle au quai.
+
+Une première garde AV est passéee sur le bollard 251. puis une pointe AV sur le bollard 250. La machine est passée en allure de pas en différenciant sur Bd (Td pas +2/Bd pas 0) pour ramener le bâtiment parallèle au quai, l’arrière n’ayant pas encore passé de traversier.
+Le bâtiment prend alors une légère erre en arrière et la garde AV restant tournée, le bâtiment cule en reprenant de la pointe.
+
+Une fois stabilisé, le bâtiment est avancé de 5 mètres en mollissant sur la garde AV et en reprenant sur celle de l’arrière. Le positionnement final permet au bâtiment d’être en appui sur 2 défenses.
+Les moyens n’ont pas été utilisés.
+
+Image représentant la traçe sur fond de carte ARCS.
+
+
+Attention à ne pas tourner la garde alors que le bâtiment a de l’erre en arrière. Le couple de rappel est important et peut ramener dangereusement le nez sur le quai. 
+
+Les lamaneurs sont des marins grecques, lents mais attentifs.
+
+La coupée est disposée plage AR.
+
+Amarrage final : 
+
+
+OBSERVATIONS DU CDT
+
+L’officier de manœuvre
+EV1 VUONG
+Le commandant
+CC COUBLE
+
+### SOURCE: 20220324_NP_ALS_MAN_REX_LEPIREE.docx.pdf
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+09h00A
+Date 11/03/2022 Heure
+LA SUDE
+Pays GRECE Port
+276°/096
+Quai Base OTAN – K12 axé
+Bâbord à quai, cap à l’Est
+QUAI
+1.7 m
+Quai 142 m Hauteur du quai
+Yokohama 2 m
+Bollards 17 Défenses
+Coupée Industrielle
+PILOTE
+Si besoin de discrétion dans
+l’approche par le nord-ouest de la
+Semi-rigide avec cabine (cf. photo).
+Crète, possibilité de contacter par
+Embarquement par la porte de
+téléphone le sémaphore de KITHINIA
+bordée pour l’accostage.
+Contact au +302736034218. Pilotine
+Embarquement par la coupée à
+SOUDA PORT CONTROL : +30 28210
+l’appareillage.
+82160 ou VHF 16
+PILOTE HOUSE : +30 28210 82353 et
+VHF 16 1 heure avant la prise de pilote
+Figure 1 - Pilotine
+Page 1
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+Accostage : jeune pilote militaire professionnel avec un très bon relationnel facilité par un anglais
+parfaitement clair. Parfaitement à sa place en tant que conseiller, il a su donner des recommandations
+avisées sans interférer dans la manoeuvre.
+Appareillage : jeune pilote civil qui a voulu manœuvrer lui même au début. Acceptant finalement de
+laisser le bord manoeuvrer, il est resté en retrait.
+REMORQUEURS
+Classique
+Moyens Non crochés Propulsions
+Accostage : le vent étant décollant, le pilote a déconseillé de prendre les remorqueurs en fléchard car
+ils n’auraient pas été efficaces en poussée. Ils ont donc été gardés en pousseurs, non crochés, parés
+à coller en finale, ce qui n’a pas été nécessaire. Ces moyens à propulsion classique ont l’habitude de
+travailler avec des remorques très longues. Les remorques, fournies par les remorqueurs, semblent
+flottantes. Même si les patrons des remorqueurs veillent à ne pas les laisser plonger, il est néanmoins
+nécessaire de les surveiller, surtout dans la phase de largage car elles ne sont pas reprises sur treuil
+mais le remorqueur s’éloigne directement en vitesse.
+Les lamaneurs étaient réactifs.
+Mise en place d’un barrage anti-pollution dès l’accostage.
+Appareillage : un fléchard pris à l’arrière, l’autre remorqueur en voltigeur en interposition avec les
+dangers. Les moyens n’ont pas été utilisés.
+Page 2
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+Figure 2 - Vedette d'accompagnement des garde-côtes
+Figure 3 - Remorqueurs en position d'attente devant les passes
+Coordonnées des barrage flottants :
+Point 1 : 35°29,61N / 024° 08,88 E - Point 2 : 35°29,63N/ 024°08,75E
+Point 3 : 35°29,58N/ 024°08,23 E - Point 4 : 35°29,52N/ 024°08,92E
+Point 5 : 35°29,53N/ 024°09,03 E - Point 6 : 35°29,57N/ 024°09,10E
+Page 3
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+ENVIRONNEMENT
+350 pour 11 nd, 3 à l’ouvert de la baie, 2
+Vent Dévente en présentation, Mer après Suda Island
+survente en finale
+10 nq
+Situation Jour Visibilité
+Figure 4 - Idée de manœuvre
+Figure 5 - Plan d'amarrage
+Page 4
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+MANŒUVRE REALISEE
+Prise du pilote
+Figure 5 - Impression des traces de la manoeuvre
+L’idée de manœuvre a été légèrement adaptée aux points suivants :
+- les remorqueurs pris en pousseurs non crochés (ne peuvent être utilisés en pousseur si pris en
+fléchard) : moyens non utilisés.
+- le point d’ordre a été volontairement retardé pour augmenter l’axe de présentation,
+- le vent était de 11 nœuds décollant au niveau du quai ;
+- un frégate grecque de type Kortonaer était accostée au quai K10 : venue parallèle au quai K12 une
+fois que le tableau arrière ait paré l’étrave de la Kortonaer.
+Le poste à quai s’est voulu le plus reculé possible pour faciliter le transfert de matériel avec l’Auvergne.
+Les yokohamas étaient bien placées mais il n’y avait pas de repère pour la passerelle (alignement du
+muret à l’ouest du canon incendie le plus à l’est).
+Page 5
+RETEX manœuvre FREMM-DA ALSACE 11/03/2022
+CRETE – LA SUDE – Accostage K12
+Figure 6 - A poste : repère de l'alidade
+Page 6
+RETEX manœuvre FREMM-DA ALSACE 02/02/2022
+CRETE – LA SUDE – Appareillage K12
+ENVIRONNEMENT
+Vent 000 pour 5 nd Mer 2
+Situation Jour Visibilité 10 nq
+MANŒUVRE BRIEFEE
+Etapes de la manœuvre
+1/ S’éloigner du quai pour parer le MV Ocean trader
+1.1/ A gauche toute – TD AV0 – BD STOP - ART TD 180 – 15% (20%) (ou inverse si vent plus fort)
+Surveiller que l’étrave ne tape pas le quai (ouvrir l’ART)
+1.2/ S’écarter : ART TD 140 - 40% une fois décalé, ouvrir l’ART pour avoir la pointe suffisante pour
+parer le MV et s’aligner sur la sortie de barrages flottants
+Surveiller que le cul ne revienne pas vers le MV Ocean Trader
+3 coups de sifflet brefs
+2/ Prendre de l’erre en arrière : parallèlement au MV puis arrondir le barrage flottant
+- Tribord Stop - 2 Mach AR 0 puis AR1 – moduler la barre selon la tendance de l’arrière en
+fonction de la vitesse et la pointe prise
+- ART Td 090% (en gouvernail actif : effet de seuil pour augmenter l’action de la barre )
+3/ Culer pour sortir du barrage : ART pour tenir le nez - Barre à droite pour amener le cul sur l’axe au
+235°
+4/ Sortir sur l’axe 235° : 2 bords AR1
+Larguer les moyens après les barrages
+5/ S’éviter (cul vers l’ouest) :
+2 Mach AR 1 – à gauche toute / ART Tribord 090 - 80%
+Cap au 090 :
+- 0 la barre, 2 bords stoppés – Pick-up sur ART si besoin
+- 2 bords AV1 - à droite toute ; repasser au centre
+- si besoin ART Td 090 - 50%
+Page 7
+RETEX manœuvre FREMM-DA ALSACE 02/02/2022
+CRETE – LA SUDE – Appareillage K12
+MANŒUVRE REALISEE
+Largage du remorquer
+Débarquement du pilote
+Présence du MV OCEAN TRADER (navire civil chargé de fret militaire) accosté au quai 10, d’une
+largeur de 26 m :
+Figure 7 - MV OCEAN TRADER, ex CRAGSIDE
+Manœuvre conforme au briefing modulo :
+- début de prise d’ère en arrière par l’ART en restant TD AV0 le temps de déborder l’OCEAN
+TRADER ;
+- sortie des protective fenders avec de la pointe (le nez était suffisamment écarté de l’OCEAN
+TRADER, il n’a pas été nécessaire de revenir parallèle).
+Page 8
+RETEX manœuvre FREMM-DA ALSACE 02/02/2022
+CRETE – LA SUDE – Numéros utiles de la base navale OTAN
+Telephone Numbers Mobile Numbers
+HELLENIC OFFICER IN CHARGE AT
+1 +30 28210 82991 +30 6948875104
+MARATHI PIER COMPLEX
+2 MINOAN GATE +30 28210 82422 +30 6948875040
+3 SOUDA NAVAL BASE OFFICER IN CHARGE +30 28210 82175 +30 6947159133
++30 28210 82538
+4 NAVAL HOSPITAL
++30 28210 82414
+AMBULANCE AND DECOMPRESSION +30 28210 82538
+5
+CHAMBER +30 28210 82759
+CIVILIAN HOSPITAL +30 28210 22000
+6
+EMERGENCY FIRST AID +30 28210 22256
++30 28210 82368
+7 FIRE STATION AT FUEL DEPOΤ / MARATHI
++30 28210 82332
+8 FIRE STATION AT NAVAL BASE +30 28210 82199
++30 28210 82353
+9 PILOT HOUSE
+AND CHANNEL 16
++30 28210 82160
+10 SOUDA PORT CONTROL
+AND CHANNEL 16
++30 28210 89240
+11 SOUDA PORT POLICE
+AND CHANNEL 12
+12 CHANIA PORT POLICE +30 28210 98888
+13 CHANIA POLICE STATION +30 28210 25700
+14 SOUDA POLICE STATION +30 28210 89316
+15 US BASE NAVY EXCHANGE +30 28210 21500-1
+16 HELLENIC NAVY/FLS SOUDA BAY +30 28210 82964
+HELLENIC LIAISON OFFICER
+17 LT.JG (OF-1) M.MASTROGIANNAKIS GRC +30 28210 82964 +30 6944999647
+(N)
+HELLENIC LIAISON OFFICER
+18 +30 28210 82964 +30 6947777432
+LT.JG. (OF-1) D. SIOZOS GRC (N)
+HELLENIC LIAISON OFFICER
+19 +30 28210 82964 +30 6948478818
+LT.JG. (OF-1) G. GEORGIOU GRC (N)
+Page 9
+
+### SOURCE: quai (NXPowerLite).ppt
+Défenses
+Brown stairs 
+fournie par les 
+autorités portuaires
+Attention, à la vitesse élevée des ferrys/paquebots qui  provoquent des effets de va et vient, faisant mollir l’amarrage. Gardes/pointes reprises durant l’escale
+
+### SOURCE: amers (NXPowerLite).ppt
+1
+2
+3
+Horloge
+Monument
+Passe : entrée du port
+1
+Capitainerie
+Château d’eau
+Cheminée
+Eglise
+2
+Feu de l’île PSYTTALAË
+3
+Extrémité Est du brise lame
+Feu bâbord
+Feu de la jetée
+Feu tribord
+
+### SOURCE: moyens (NXPowerLite).ppt
+Pilotine
+Remorqueur
+
+### SOURCE: Piree amers (NXPowerLite).ppt
+VUE SUIVANTE
+PORT DU PIREE
+GRECE
+PORT DU PIREE
+GRECE
+1
+3
+      Feu de l’île PSYTTALAË
+2
+Cheminée (rem.) 130m
+Passe – vue de l’avant port
+Feu de l’île PSYTTALAË
+1
+2
+3
+RETOUR CARTE

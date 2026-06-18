@@ -1,0 +1,341 @@
+{
+  "port": {
+    "nom": "almeria",
+    "pays": "Espagne",
+    "zone": "MEDOC",
+    "lat": 36.8389,
+    "lon": -2.4489
+  },
+  "quais": [
+    {
+      "nom": "Muelle de Poniente",
+      "axe": "120°",
+      "type": "plein",
+      "longueur": "600",
+      "hauteur": "12 m à 10,50 m",
+      "bollards": "Plusieurs grues sur roues",
+      "defenses": "Défenses type Gibraltar",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Ribera",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 30m",
+      "defenses": "Défenses type Gibraltar tous les 30m",
+      "coupee": ""
+    },
+    {
+      "nom": "Muelle de Levante",
+      "axe": "",
+      "type": "plein",
+      "longueur": "350",
+      "hauteur": "",
+      "bollards": "Tous les 20m",
+      "defenses": "Assemblages de pneus (type Gibraltar) tous les 20m",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai des ferrys",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "Tous les 20m",
+      "defenses": "Remarquablement défendu",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai RoRo",
+      "axe": "",
+      "type": "",
+      "longueur": "",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Assemblages de gros pneus (type Gibraltar)",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Costa",
+      "axe": "",
+      "type": "",
+      "longueur": "300",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "Défenses disposées tous les 30 mètres",
+      "coupee": ""
+    },
+    {
+      "nom": "Quai Ouest",
+      "axe": "",
+      "type": "",
+      "longueur": "300",
+      "hauteur": "",
+      "bollards": "",
+      "defenses": "",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "CDT BOUAN",
+      "Octobre 2018"
+    ],
+    [
+      "MALABAR",
+      "Septembre 2014"
+    ],
+    [
+      "L’ADROIT",
+      "Septembre 2013"
+    ],
+    [
+      "THETIS",
+      "Septembre 2010"
+    ],
+    [
+      "ARAGO",
+      "Octobre 2009"
+    ],
+    [
+      "GREBE",
+      "Mars 2009"
+    ],
+    [
+      "ACHERON",
+      "Novembre 2008"
+    ],
+    [
+      "ACHERON",
+      "Novembre 2007"
+    ],
+    [
+      "BISON",
+      "Juin 2007"
+    ],
+    [
+      "DE GRASSE",
+      "Mai 2006"
+    ],
+    [
+      "BUFFLE",
+      "Juin 2003"
+    ],
+    [
+      "ETOILE - BELLE POULE",
+      "Octobre 2001"
+    ],
+    [
+      "BOUGAINVILLE",
+      "Juin 2001"
+    ]
+  ],
+  "photos": [
+    "photos/antennes-collines-arriere-port-almeria.jpeg",
+    "photos/approche-port-tour-controle-almeria.jpeg",
+    "photos/bateau-approche-jetee-port-almeria.jpeg",
+    "photos/bateau-approche-port-almeria.jpeg",
+    "photos/bateau-pilotage-almeria-en-mer.jpeg",
+    "photos/camions-zone-portuaire-almeria-montagne.jpeg",
+    "photos/cruise-et-monument-port-almeria.jpeg",
+    "photos/jetee-moderne-port-almeria-ville.jpeg",
+    "photos/panorama-cotier-et-detail-portuaire-almeria.jpeg",
+    "photos/panorama-port-almeria-jetees-ville.jpeg",
+    "photos/panorama-port-almeria-montagne.jpeg",
+    "photos/patrouille-guardia-civil-port-almeria.jpeg",
+    "photos/phare-entree-port-almeria-montagnes.jpeg",
+    "photos/remorqueur-port-almeria-jetee.jpeg",
+    "photos/remorqueurs-assistance-port-almeria.jpeg",
+    "photos/sondeur-balayage-port-almeria.jpeg",
+    "photos/tour-controle-port-almeria-batiment.jpeg",
+    "photos/vue-cotiere-port-almeria.jpeg",
+    "photos/vue-port-chateau-alcazaba-almeria.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.8389, -2.4489",
+    "port_apercu": "Almeria est une province andalouse située au sud-est de l'Espagne, s'étendant sur 8774 km² avec une population de plus de 425 000 habitants. La côte offre un paradis écologique méditerranéen, avec des cultures variées et des paysages arides. La ville d'Almeria, avec plus de 139 000 habitants, est un mélange de quartiers anciens et modernes, dominée par l'Alcazaba, une forteresse arabe offrant des vues incomparables sur la mer.",
+    "att_carac": "L'atterrissage ne présente aucune difficulté particulière et peut se faire à partir de 12 milles nautiques. La route d'entrée dans le golfe se fait en relèvement constant au 321° sur le phare de Castillo de San Telmo, puis au 354° sur la marque latérale tribord. Les amers remarquables incluent le phare de Castillo de San Telmo, la marque latérale tribord, le bord du quai Muelle de Poniente, et la tour de contrôle de trafic sur le Muelle de Levante.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8 MHz",
+        "Station de pilotage"
+      ],
+      [
+        "74",
+        "156.725 MHz",
+        "Cabo de Gata Traffic / Almeria Traffic"
+      ],
+      [
+        "11",
+        "156.55 MHz",
+        "Almeria Traffic (canal de travail principal)"
+      ],
+      [
+        "12",
+        "156.6 MHz",
+        "Pilotes d'Almeria (Almeria Practicos)"
+      ]
+    ],
+    "ep_salut": "Aucun salut",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 11 (ALMERIA TRAFIC) et canal 12 (ALMERIA PRACTICOS)",
+    "ep_pilotage_obs": "Les pilotes sont compétents mais ont une maîtrise approximative de l'anglais. Il est conseillé de contacter ALMERIA TRAFIC deux heures avant l'arrivée et de rappeler 30 minutes avant le point de prise de pilote.",
+    "ep_remor_oblig": "Non",
+    "ep_remor_nb": "Plusieurs remorqueurs disponibles, appartenant à une société privée (SERTOSA).",
+    "ep_remor_obs": "Les remorqueurs développent entre 1100 et 2400 CV. Un remorqueur suffit pour un navire de moins de 10 000 tonnes. En cas de mauvaises conditions météorologiques, un bâtiment peut demander un ou plusieurs remorqueurs.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Plusieurs prises à gazole sur le quai de la jetée Est. Les compagnies d’hydrocarbure ne disposent pas toujours des raccords OTAN. Le ravitaillement peut se faire par camion.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "L’alimentation en eau douce se fait par l’intermédiaire de plusieurs prises d'eau sur le quai. Pression faible, débit variant de 3m3/H en juin à 30m3/H en janvier. Eau potable mais goût très prononcé.",
+    "rav_elec_dispo": "Oui",
+    "rav_elec_spec": "380V/50Hz",
+    "rav_elec_obs": "La prise spécifique est fournie par le prestataire. Le quai Levante n’a pas d’alimentation électrique, le prestataire a fourni au bord une rallonge pour être alimenté depuis le quai des ferries.",
+    "med_ssp": "Urgences - 061. Poste de secours : Alcade Munoz - 23.07.12. Secours routier : Carreta de Ronda - 22.15.88. Croix Rouge espagnole : Carretera de Ronda. Ambulances privées : 22.69.03",
+    "med_hopitaux": "Hôpital de Torre Cardenas. Calle Hernandad de Donantes de Sangre 04009 Almeria. Tel standard hôpital : 25.23.21 - 25.21.21.",
+    "telephones": [
+      [
+        "Pilots",
+        "617 393 454",
+        "VHF Channel 12"
+      ],
+      [
+        "Harbour Master",
+        "950 27 12 48",
+        "VHF Channel 15"
+      ],
+      [
+        "Port Authority",
+        "950 23 60 33",
+        ""
+      ],
+      [
+        "Port Control Tower",
+        "950 27 17 26",
+        "VHF Channel 74"
+      ],
+      [
+        "Port Guards",
+        "950 23 54 08",
+        ""
+      ],
+      [
+        "Police",
+        "091",
+        ""
+      ],
+      [
+        "Town Police",
+        "092 ou 950 62 12 05",
+        ""
+      ],
+      [
+        "Guardia Civil",
+        "062 ou 950 23 51 20",
+        ""
+      ],
+      [
+        "Fire Brigade",
+        "080 ou 950 24 00 80",
+        ""
+      ],
+      [
+        "Hospital Emergencies",
+        "061",
+        ""
+      ],
+      [
+        "Torrecardenas Hospital, Casualties",
+        "950 01 62 08",
+        ""
+      ],
+      [
+        "Torrecardenas Hospital, Information",
+        "950 01 61 03",
+        ""
+      ],
+      [
+        "Hospital Provincial",
+        "950 01 76 00",
+        ""
+      ],
+      [
+        "Cruz Roja (Red Cross)",
+        "950 22 22 22",
+        ""
+      ],
+      [
+        "Ambulance",
+        "950 26 89 94",
+        ""
+      ],
+      [
+        "Airport",
+        "950 21 37 00",
+        ""
+      ],
+      [
+        "Bus Station",
+        "950 26 20 98",
+        ""
+      ],
+      [
+        "Railway Station",
+        "902 24 02 02",
+        ""
+      ],
+      [
+        "Taxi Service",
+        "950 25 11 11 / 950 22 61 61",
+        ""
+      ]
+    ],
+    "cp_autorites": "Autorité civile : direction du port. Autorité militaire : Commandant Militaire de la Marine (23 08 65).",
+    "cp_circulation": "Aucune restriction.",
+    "cp_locales": "Le quartier de l'Alcazaba est à éviter de nuit principalement car les risques d'agression subsistent.",
+    "cp_incendie": "Pompiers - 24.00.80. Commandant militaire de la marine (téléphone 23.08.65) permanence jour et nuit.",
+    "cp_douane": "Douane : petite bâtisse blanche sur le quai Nord-Ouest du port. En cas de problème, il est recommandé pour la Marine Nationale de traiter par l'intermédiaire du Commandant de la Marine.",
+    "cp_autorisations": "Appel nécessaire pour plonger. Le port ne répond pas aux appels en anglais, préférer un échange en espagnol.",
+    "cultes_lieux": "La cathédrale (église fortifiée), Eglise SAN PEDRO, Eglise SANTIAGO et VIEJO.",
+    "cultes_cimetiere": ""
+  },
+  "fiabilite": {
+    "score_global": 0.938,
+    "champs_absents": [
+      "att_senin",
+      "cultes_cimetiere",
+      "quais[1].type",
+      "quais[3].type",
+      "quais[4].type",
+      "quais[5].type",
+      "quais[6].type"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.725)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.55)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.6)"
+      }
+    ]
+  }
+}

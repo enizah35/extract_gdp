@@ -1,0 +1,392 @@
+### SOURCE: Puerto de Soller.doc
+
+Guide particulier du port de Puerto de soller
+(Espagne)
+
+Edition : 1994                                                
+Dernière correction :                                    
+Août 2001                                                                 
+
+Derniers bâtiments ayant fait escale dans ce port :
+BUFFLE.:                                                                     Mai 1998
+GREBE :                                                                     Août 2001
+
+Sommaire
+
+1. APERCU GENERAL
+
+Généralités historiques et géographiques.
+
+2. ATTERRISSAGE
+
+2.1. – Documentation à utiliser.
+2.2. – Caractéristiques particulières.
+2.3. – Mouillages extérieurs.
+2.4. – Heure en service.
+2.5. – Veille radio.
+
+3. ENTREE AU PORT
+
+3.1. – Salut et honneurs.
+3.2. – Pilotage.
+3.3. – Remorquage.
+3.4. – Conditions d’accostage.
+3.5. – Amarrage.
+3.6. – Equipement des postes d’amarrage.
+3.7. – Escales de SNA.
+3.8. – Escales de TCD/BPC.
+
+4. CONSIGNES DU PORT
+
+4.1. – Autorités du port.
+4.2. – Circulation du personnel.
+4.3. – Horaire des permissionnaires.
+4.4. – Tenue des permissionnaires.
+4.5. – Patrouilles – Lieux interdits.
+4.6. – Consignes locales. 
+4.7. – Incendie.
+4.8. – Douane – Police.
+4.9. – Autorisations diverses.
+
+5. RELATIONS EXTERIEURES
+
+5.1. – Représentation Françaises.
+       a) Diplomatique et consulaire.
+       b) Militaire.
+       c) Personnalités françaises diverses / sociétés françaises.
+5.2. – Autorités locales.
+5.3. – Visites.
+5.4. – Presse et informations.
+
+6. RENSEIGNEMENTS PRATIQUES
+
+6.1. – Monnaie.
+6.2. – Postes – Courrier.
+6.3. – Téléphone.
+6.4. – Transports locaux.
+6.5. – Ramassage des ordures.
+
+7. RAVITAILLEMENT
+
+7.1. – Combustibles.
+7.2. – Eau.
+7.3. – Electricité.
+7.4. – Vivres – Coopérative – Coquerons – Fournisseurs.
+7.5. – Fournitures diverses (Blanchisserie, Teinturerie, Curiosités locales).
+
+8. REPARATION
+
+9. POSSIBILITES MEDICALES
+
+9.1. – Situation sanitaire de la ville et du pays : recommandations préalables.
+9.2. – Règlement de santé.
+9.3. – Service sanitaire du port: urgences, ambulances.
+9.4. – Hôpitaux et formalités d’admission.
+9.5. – Drogue.
+
+10. DISTRACTIONS
+
+10.1. – Sport
+10.2. – Clubs officiers – Foyers du Marin.
+10.3. – Excursions.
+10.4. – Spectacles.
+10.5. – Hôtels – Restaurants.
+10.6. – Cérémonies et fêtes locales.
+10.7. – Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées).
+
+11. CULTES – CIMETIERES
+
+ANNEXES
+
+– Biographies
+– Cartes, plans
+Photo
+
+Fiches de manœuvres
+
+I   -  Biographies
+II  - Cartes – Plans
+III – Fiches de manoeuvre 
+III.I. 		– PA
+III.II. 		– FAA – FLM
+III.III. 	– FASM
+III.IV. 	– TCD
+III.V. 		– BCR – PR
+III.VI. 	– FLF
+III.VII. 	– A69
+III.VIII. 	– FS
+III.IX.		– CMT
+III.X. 		– PSP – P 400
+III.XI. 	– Bâtiments hydrographiques / océanographiques
+III.XII. 	– BATRAL
+III.XIII. 	– Bâtiments plongeurs
+III.XIV. 	– EDIC – CDIC
+III.XV. 	– Remorqueurs	
+III.XVI. 	– SNA
+III.XVII.	– Autres
+APERÇU GENERAL
+
+Généralités historiques et géographiques
+Généralités
+Tour à tour , grecques, phéniciennes, carthaginoises, romaines et byzantines, les Baléares ont gardé l'empreinte de leurs possesseurs ou occupants. Art et culture  ont fait fleurir poètes, écrivains et philosophes (Raymond Lull, philosophe mystique, Fray, Juniperro Serra...), George Sand visita Majorque en 1838 et y vécut une idylle avec Chopin.
+En dépit de leur proximité, chacune des îles possède son caractère propre. Majorque est l'île la plus cosmopolite, la plus riche et la plus visitée. Minorque est plus tranquille tandis qu'Ibiza, développée plus tardivement, plus retirée des contacts est restée plus primitive, toutes jouissant d'un climat et d'un ciel privilégiés.
+Bref historique de Majorque
+En l'an 123 av. J.C, les romains se lancèrent à la conquête de l'île et en firent avec ses soeurs, une colonie de l'empire romain. Au Vème siècle, elle fut envahie, par les vandales et, au VIème siècle, elle fut rattachée à l'empire byzantin de Constantinople. Au VIIème siècle, elle tomba aux mains des arabes, et après une série de vicissitudes, fut conquise en 1229 par le roi Jacques I, qui la rattacha au royaume d'Aragon puis en fit un royaume indépendant. Rattaché à nouveau au royaume d'Aragon par Pierre IV, le cérémonieux au XIVème siècle, elle fut englobée dans la monarchie espagnole par le mariage de Ferdinand 1er d'Aragon et Isabelle de Castille, artisans de l'unité nationale.
+Aperçu géographique de Majorque
+La plus grande des îles, elle s'étend sur 3640 km2 et sa population est d'environ 720 000 habitants. De dimensions équilibrées, 50 km d'est en ouest et 76 km du nord au sud, l'île offre 300 km de côtes aux plus de 7 millions de touristes qui la visitent chaque année. Cette richesse touristique est complétée par une production agricole importante (olives, amandes, fruits).
+Côte nord-ouest
+Le seul abri sûr : Soller est à 26 milles du cap Formentor. Elle est accore sur toute la partie située au N.E de la Forada et les vents de secteur N y soulèvent rapidement une mer difficile. Le cap Formentor abrupt, rougeâtre, est surmonté d'un phare : tour blanche, dont le foyer est à 209 m de haut.
+La côte est ensuite très élevée et découpée, on remarque l'île Colomer haute de 116 m très près de terre puis un cap élevé surmonté d'un belvédère qui précède une profonde indentation, le cap de la Troneta, pointe E. d'une large ouverture : la cala San Vincente. La côte est ici plus basse : c'est l'isthme reliant le promontoire de Formentor à la terre. De loin ce promontoire peut apparaître comme une île. On aperçoit un village au fond de la baie avec une tour ancienne érigée sur une petite pointe. De la punta de Covas Blanca, extrémité W de la baie, on aperçoit la Punta Galéra très effilée et haute de 72 m. Puis c'est la punta Beca à 4,5 milles suivie à 5 milles oar la pointe Llobera et la cala Codollar dominée par le puig Roig, premier sommet dépassant 1000m. La côte est très découpée jusqu'à une pointe plus importante : Morro la Vaca formée de hautes falaises derrière lesquelles on trouve la plus belle calanque de cette côte : La Calobra.
+Dand le 170° de l'entrée on relève le puig Mayor aisément identifiable grâce à des constructions sphériques érigées à son sommet. La Mola de Tuent porte une tour et sépare la Calobra d'une autre calanque : Cala Tuent. La pointe de Morro del Forrat et la pointe Rotja séparée par la baie Sa Costera portent chacune une tour.
+Plus loin s'élève l'îlot S'Illa (68m) tout près de terre, précédant une petite baie avec une plage de sable suivie de la Punta Grossa, haute falaise de 158 m surmontée d'une tour qui marque la proximité de Puerto de Soller.
+Le cap Gros, abrupt, haut de 126m porte sur sa pente N un phare : tour grise avec maison à toit rouge ainsi qu'une station de signaux qui marque la pointe S.W de l'entrée du port de Soller. A un peu moins de 3 milles c'est la pointe Deya, falaise de 50m avec une tour, suivie peu après du promontoire de la Foradada haut de 83 m et percée d'un grand trou très remarquable. Son extrémité se recourbe vers le S.W et forme ainsi un petit abri de beau temps.
+Peu après on aperçoit au bord de l'eau le village de Puerto de Valldemosa suivi de celui de Banalbutar construit à mi-pente entouré de cultures en terrasses juste avant la punta de Corral Falls. A 3 milles et demi c'est la pointe de  Na Foradada percée près de sa base et surmontée d'une tour. Enfin c'est la pointe de la Fabiole suivie du canal de la Dragonera et de l'île du même nom surmontée au sommet d'une tour dominant une falaise à pic de 360m sur sa côte W.
+Puerto de Soller :
+L'entrée est peu visible quand on arrive du N.N.W et peut être difficile voire dangereuse par gros temps de N à W. Une fois la passe franchie on a toute la place voulue et si le port est parfois un peu agité, le mouillage reste sûr. De plus, c'est le seul abri de toute la côte.
+Distance/Palma : 25 km
+Distance/Cap de Formentera : 89 km.
+Villes et communications
+Il n'y a qu'un ''village'' près du port. La ville de Soller (10000 habitants), située à 4 km, est reliée au port par un tramway. Elle est reliée à Palma et au reste de l'île par chemin de fer et par route.
+Les principaux centres d'intérêts touristiques au voisinage de Soller sont les belvédères naturels de Torre Picade, Mirador de Ses Barques et de Sa Figuera.
+En ville, le musée archéologique appelé Casal de Cultura renferme les vestiges de l'ancienne culture locale.
+ATTERRISSAGE
+
+2.1. Documentation à utiliser
+Instructions nautiques D 1
+Livre des Feux DC
+Cartes françaises n° 7115 et 7119
+
+2.2. Caractéristiques particulières
+Puerto de Soller (39°47'7N - 002°41'5E)
+Généralités
+Port naturel situé côté nord d'une anse qui s'ouvre entre les pointes de Sa-creu et cap Gros à 0,4M à l'ouest-nord-ouest.
+Le port est coupé en deux par une base de la marine espagnole. L'entrée du port s'ouvre vers le nord-ouest. Elle est large d'environ 250m entre l'extrémité de la digue extérieure et le cap Sa-Pared, les profondeurs varient de 10 à 12m.
+Côtes
+L'anse est composée de deux parties. La partie extérieure, située à l'ouest, s'ouvre entre le cap Gros et la pointe Sa-Creu. Elle est limitée à l'est par cette dernière pointe et par le cap Sa-Pared. La partie intérieure de l'anse, à l'est de la précédente est bordée, à l'est et au sud, par une plage de forme elliptique constituée de sable et galets.
+Accès
+Faire route au 180 en relèvement constant sur le phare du cap Gros (côté ouest de l'entrée- tour et maison blanche),puis route au 126,6 sur l'alignement matérialisé par deux tours blanches de 7 m dotées de voyants blancs en forme de losange.
+
+2.3. Mouillages extérieurs
+Dans la partie extérieure de l'anse, on peut mouiller n'importe où mais le mouillage est exposé aux vents de secteurs nord. Dans la partie intérieure de l'anse, on peut mouiller par 11 à 13m d'eau, fond de bonne tenue au sud de la digue est. Il faut éviter de mouiller sur l'alignement d'entrée.
+Ce mouillage est très souvent occupé par de nombreux bateaux de plaisance.
+
+2.4. Heure en service
+L’heure en service est l’heure Bravo en été et l’heure Alfa en hiver. Le changement d’heure a lieu le dernier dimanche de mars et d’octobre.
+
+2.5. Veille radio
+Aucune veille radio n’est assurée.
+ENTREE AU PORT
+
+3.1. Salut et honneurs
+Pas de salut à la terre.
+
+3.2. Pilotage
+Il n'y a pas de station de pilotage. La base navale n’assure pas de veille radio.
+
+3.3. Remorquage
+Aucun moyen de remorquage dans le port.
+
+3.4. Conditions d'accostage
+.Août 2001 : Le GREBE a accosté à Disgue Este (digue extérieure) dans le port militaire .Il est orienté au SSE et long de 150m, son musoir porte un feu. Les installations du quai étaient en rénovation.
+
+3.5. Amarrage
+L'espacement entre les bollards est de l'ordre de 20 à 25 m. Du personnel militaire assurant la garde de la base sert d'équipe de quai.
+La face interne de la Disque Este est accostable par 8 à 9m d’eau. Les défenses sont constituées de pneus et le quai arrive au niveau de la coupée.
+
+3.6. Equipement des postes d'amarrage
+Le port ne fournit ni coupée, ni courant électrique. Seule une alimentation en eau est disponible. Le quai Disque Este sera, à l’issue des travaux, équipé en eau et électricité.
+Le consulat peut louer un groupe électrogène.
+
+3.7. Escales de SNA
+Néant.
+
+3.8. Escales de TCD/BPC
+Néant.
+CONSIGNES DU PORT
+
+4.1. Autorités du port
+Militaire : CF Miguel Boch Flexas, chef du détachement de la marine de Puerto de Soller (août 2001)
+L'officier commandant la base navale est aussi chargé de la gestion du port civil.
+
+4.2. Circulation du personnel
+Aucune restriction imposée par les autorités.
+Accès à la base : accès facile au centre ville. Une distance d'environ 400m sépare le poste d'amarrage de la porte principale.
+
+4.3. Horaire des permissionnaires
+Aucune consigne particulière, découchés autorisés.
+
+4.4. Tenue des permissionnaires
+Tenue civile dès le premier jour.
+
+4.5. Patrouilles - Lieux interdits
+Néant.
+
+4.6. Consignes locales
+Ordures : une benne à ordures sur le quai, à la disposition du bord. Enlèvement quotidien prévu.
+Urgences - consulat :  (secrétariat) : 73 03 01 ou 73 03 02
+
+4.7. Incendie
+Pas d’information.
+
+4.8. Douane – Police
+Pas d’information.
+
+4.9. Autorisations diverses
+Autorisation de plongée sans problème, sous réserve de prévenir la base navale au début de l’escale
+RELATIONS EXTERIEURES
+
+5.1. Représentation françaises
+a) Diplomatique et consulaire
+M Miguel Magnier assure les fonctions de consul honoraire.
+ (secrétariat) : 73 03 01 ou 73 03 02
+Ambassade de France en Espagne
+Calle Salustiano Olozaga n° 9 - 28001 MADRID
+ : (00 34) 91 423 89 00 (depuis la France) - Fax : 91 423 89 01
+b) Militaire
+Attaché de Défense : CV 
+ : 91 423 89 70 
+c) Personnalités françaises diverses
+Président de l'Alliance Française
+C/EUSEBIO ESTADA,67.8 - 07004 PALMA
+Directeur du collège français
+Calle Salud,4 - 07014 PALMA
+
+5.2. Autorités locales
+-Mme Isabel ALCOVER ROTGER ,maire de Puerto de Soller
+-Délégué du gouvernement de Madrid auprès de la communauté autonome Baléares : Calle constitucion, 07001 Palma
+-Président du conseil insulaire : Palan Reial, 1-07001
+-Général gouverneur militaire de Mallorca - Palan Reial, 20- 07001 Palma
+-Commandant général des Baléares : Palan Reial, 20 - 07001 Palma
+-Contre Amiral, chef du secteur naval des Baléares : Paseo Sagrera - 07012 Palma
+-Commandant militaire de la marine à Majorque : Avdua Muelle Viejo - 07001 Palma
+-Colonel, chef du secteur aérien des Baléares : Antonio Planas Franch, 9 - 07001 Palma
+
+5.3. Visites
+Août 2001 - GREBE : Visite au maire et au commandant de la base navale.
+
+5.4. Presse et information
+Journaux : les quotidiens suivants sont en vente : ''Baléares'' - ''Ultima Hora'' (journal à scandales) - ''Diaro de Mallorca'' (journal de bonne qualité) - ''Eldia''
+La presse française est disponible dans les kiosques à partir de 18h.
+RENSEIGNEMENTS PRATIQUES
+
+6.1. Monnaie
+La devise nationale est l’Euro.
+
+6.2. Postes – Courrier
+Il existe une boîte à lettre en face du kiosque à journaux.
+
+6.3. Téléphone
+Un téléphone cellulaire fourni par le consulat à l’arrivée du BUFFLE et du GREBE.
+
+6.4. Transports locaux
+Location de voitures :
+ALPHA JET S.A
+Adresse : CIFA 07021073091 - C/MESTRAL 5/N
+PUERTO DE SOLLER
+ : 63 28 00 ou 63 15 13 - Fax :63 35 05
+Location de scooters possible. Prendre une agence tous risques.
+RAVITAILLEMENT
+
+7.1. Combustible
+Août 2001 - GREBE : Ravitaillement en gazole sur le môle commercial.
+
+7.2. Eau
+Bouches à eau du quai obsolètes. Une solution de fortune a été utilisée grâce à un tuyau d'arrosage (1998 et 2001).
+
+7.3. Electricité
+Aucune alimentation électrique n'est possible. Seul du 220V est disponible sur le quai. Le consulat a loué un groupe électrogène pour la venue du BUFFLE en mai 1998.
+
+7.4. Vivres - Coopératives - Coquerons – Fournisseurs
+Tous les besoins sont sous traités par le consulat auprès de :
+Maritima del Mediterraneo, S.A.
+Paseo Maritimo 36 - 07104 Palma de Mallorca 
+ : 34 71 455026 ou 34 71 780212 - Fax : 34 71 780281
+Agence remarquablement efficace, qui s’occupe de tous les aspects des besoins (vivres, énergie, téléphone…)
+
+7.5. Fournitures diverses
+Pas d’information.
+REPARATIONS
+Il est disponible :
+- une grue manuelle de 1 tonne.
+- deux petites cales de halage.
+POSSIBILITES MEDICALES
+
+9.1. Situation sanitaire de la ville et du pays : recommandations préalables
+Cas de salmonellose : éviter les préparations à base d’œufs crus.
+
+9.2. Règlement de santé
+Néant.
+
+9.3. Service sanitaire du port : urgences, ambulances
+En cas d'accident, prévenir le gouverneur militaire -  : 46 36 54 qui contacte l'hôpital militaire pour envoyer une ambulance.
+Centre médical d'urgence : Secteur Naval à Porto Pi -  : 70.99.00
+Bureau de consultation tous les matins au détachement naval de Porto Pi – T : 70.99.00.
+
+9.4. Hôpitaux et formalités d'admission
+Hôpital militaire
+Clinique navale - Calle San Miguel
+ : 71 71 07
+Cet hôpital ne peut recevoir que des malades militaires. Toutes les spécialités sont représentées. Malgré l'aspect extérieur désuet des bâtiments et structures, le personnel mixte (médecins civils et militaires) est parfaitement compétent.
+Hôpitaux publics:
+-Hôpital SON DURETA : rue Andréa DORIA,55 -  : 17 50 00 ou 17.50.09 (seul hopital public ou les soins sont prodigués sous le régime de la sécurité sociale)
+-Hôpital général : place Misericordia -  : 17 35 01
+-Casa de socorro : place Santa Eulalia -  : 22 21 79
+-Centro medico : 18 Paséo Maritimo -  : 23 00 23
+La résidence sanitaire dispose d'une structure moderne et d'un personnel compétent, offrant les spécialités suivantes (traumatologie, ORL, ophtalmologie, chirurgie générale, rhumatologie, neurologie...)
+Les autres établissements sont beaucoup moins récents et s'apparentent plus à des dispensaires.
+Les cas très graves sont en général transférés à la Policlinica MIRAMAR ou à l'hôpital San Dureta ( : 17 50 00)
+Hôpitaux privés :
+- Clinica Rotger (anciennement Mare Nostrum) : C/Santiago Russinal,9 -  : 40 41 12
+- Policlinica Miramar : Camino Vecinal de la Vita -  : 45 02 12
+- Clinica Juaneda :  : 73 16 47
+- Clinica Rotger : Général Piera,7 -  : 71 66 00
+- Clinica Femenia : C/C Jose Cela,20 -  45 23 23
+Les deux premières sont très cotées, possèdent des équipements modernes et du personnel qualifié, mais les tarifs sont prohibitifs.
+Les deux dernières sont également très chères et font l'objet de nombreuses critiques.
+Médecin du consulat : Dr Maria Apolonia GIL PALMER -  : 71 66 23
+
+9.5. Drogue
+La drogue est quasiment en vente libre sur certaines places de Palma (Plaza Gomila, Plaza Atarazanas, Plaza Quadrado).
+Rappel : la détention et la consommation de drogue (y compris le cannabis) sont interdites en Espagne.
+DISTRACTIONS
+
+10.1. Sport
+Pas d’information.
+
+10.2. Clubs officiers - Foyers du marin
+Pas d’information.
+
+10.3. Excursions
+Pas d’information.
+
+10.4. Spectacles
+Pas d’information.
+
+10.5. Hôtels Restaurants
+Nombreux restaurants et hôtels. Cuisine de bonne qualité.
+- EL GUIA : cuisine familiale (près de la gare) -  : 63.02.27
+- BALEAR -  : 63.15.24
+
+10.6. Cérémonies et fêtes locales
+Pas d’information.
+
+10.7. Radiodiffusion (intitulé des stations de radio locales, fréquences, qualité de la réception, langues utilisées)
+Pas d’information.
+
+CULTES – CIMETIERES
+Pas d’information.
+
+Annexe – I –
+
+Biographies
+Pas d’information
+
+Annexe – II –
+
+Cartes
+Pas d’information
+
+Annexe – III –
+
+Fiches de manœuvres
+Pas d’information

@@ -1,0 +1,241 @@
+{
+  "port": {
+    "nom": "Alger",
+    "pays": "Algérie",
+    "zone": "MEDOC",
+    "lat": 36.7712,
+    "lon": 3.0667
+  },
+  "quais": [
+    {
+      "nom": "Poste 9",
+      "axe": "095/275°",
+      "type": "plein",
+      "longueur": "290",
+      "hauteur": "",
+      "bollards": "Espacés d'environ 25 mètres",
+      "defenses": "Défenses cylindriques creuses dépassant du quai de 50 cm, espacées d'environ 15 mètres",
+      "coupee": ""
+    }
+  ],
+  "passages": [
+    [
+      "ACONIT",
+      "Septembre 2017"
+    ],
+    [
+      "SURCOUF",
+      "Octobre 2013"
+    ],
+    [
+      "SURCOUF",
+      "Mai 2013"
+    ],
+    [
+      "DUPLEIX",
+      "Mai 2013"
+    ],
+    [
+      "ADROIT",
+      "Juin 2012"
+    ],
+    [
+      "ACHERON / LA FAYETTE",
+      "Avril 2011"
+    ],
+    [
+      "GERMINAL",
+      "Mars 2010"
+    ],
+    [
+      "ACONIT",
+      "Novembre 2009"
+    ],
+    [
+      "GUEPRATTE",
+      "Février\t2009"
+    ],
+    [
+      "TONNERRE",
+      "Juin\t2008"
+    ],
+    [
+      "CDT  BIROT",
+      "Janvier\t2008"
+    ],
+    [
+      "JEANNE D’ARC – GEORGES  LEYGUES",
+      "Avril\t2006"
+    ],
+    [
+      "MONTCALM – GREBE",
+      "Mai\t2005"
+    ]
+  ],
+  "photos": [
+    "photos/amers-brise-lame-port-alger.jpeg",
+    "photos/bateau-rapide-port-alger-cranes.jpeg",
+    "photos/batiment-port-alger-jetee-sud.jpeg",
+    "photos/carte-maritime-amers-approche-port-alger.jpeg",
+    "photos/carte-maritime-amers-jetee-alger.jpeg",
+    "photos/carte-nautique-port-alger-amers.jpeg",
+    "photos/crane-et-dock-port-alger.jpeg",
+    "photos/monument-skikda-brumeux-horizon.jpeg",
+    "photos/navire-amarre-port-alger-personnel.jpeg",
+    "photos/patrouilleur-maritime-port-alger.jpeg",
+    "photos/phare-entree-port-alger.jpeg",
+    "photos/phare-et-jetee-port-alger.jpeg",
+    "photos/phare-port-alger-pecheurs-navires.jpeg",
+    "photos/pilote-algier-bateau-port-assistance.jpeg",
+    "photos/plan-navigation-port-alger-amers-chenal.jpeg",
+    "photos/plan-port-alger-amers-chenal-bassins.png",
+    "photos/plan-port-alger-anchorage-area-3.jpeg",
+    "photos/plan-port-alger-repere-4.png",
+    "photos/plan-port-alger-terminaux-conteneurs.jpeg",
+    "photos/plan-quais-port-alger-numerotes.jpeg",
+    "photos/pneu-amarre-quai-port-alger.jpeg",
+    "photos/quai-entretien-navire-port-alger.jpeg",
+    "photos/quai-naval-alger-escalier-verticale.jpeg",
+    "photos/remorqueur-port-alger-centre-ville.jpeg",
+    "photos/remorqueur-port-alger-jetee-nord.jpeg",
+    "photos/remorqueur-port-alger-journee.jpeg",
+    "photos/remorqueur-port-alger-ville.jpeg",
+    "photos/robinet-eau-quai-installation-portuaire.jpeg",
+    "photos/schema-amarrage-quai-alger.jpeg",
+    "photos/tableau-affichage-qualites-port-alger.png",
+    "photos/vue-aerienne-port-alger-amers-ambassade.png",
+    "photos/vue-aerienne-port-alger-amers.png",
+    "photos/vue-lointaine-collines-alger-port.jpeg",
+    "photos/vue-lointaine-port-alger-industrie.jpeg",
+    "photos/vue-port-alger-colline-batiments.jpeg",
+    "photos/vue-port-alger-cote-urbaine.jpeg",
+    "photos/vue-port-alger-facade-maritime.jpeg",
+    "photos/vue-urbaine-port-alger-jetee.jpeg"
+  ],
+  "guide_port": {
+    "port_coords": "36.7712, 3.0667",
+    "port_apercu": "Alger, située en Méditerranée occidentale, est un port historique avec une baie large de 10 milles. La ville, marquée par un riche passé, offre une topographie variée avec des collines et une côte bien définie. Le climat est méditerranéen avec des vents dominants de NW et E.",
+    "att_carac": "La baie d'Alger est bien identifiable à l'image radar, avec des amers tels que le phare de Ras Caxine et le dôme de la Basilique Notre-Dame d'Afrique. Les dangers incluent la pointe des Consuls et le Banc de Matifou. Les courants sont généralement faibles, mais peuvent être forts autour du Banc de Matifou.",
+    "att_senin": "",
+    "veille_radio": [
+      [
+        "16",
+        "156.8",
+        "Appel général"
+      ],
+      [
+        "14",
+        "156.7",
+        "Fréquence de travail"
+      ],
+      [
+        "10",
+        "156.5",
+        "Fréquence de travail"
+      ]
+    ],
+    "ep_salut": "21 coups de canon",
+    "ep_pilotage_oblig": "Oui",
+    "ep_pilotage_contact": "VHF canal 16, puis canal 12 ou 14",
+    "ep_pilotage_obs": "Les pilotes parlent français et sont disponibles 24h/24. La prise de pilote s'effectue à 0,3 nautiques à l'ESE de l'extrémité de la jetée de Mustapha.",
+    "ep_remor_oblig": "Oui",
+    "ep_remor_nb": "5",
+    "ep_remor_obs": "Les remorqueurs sont puissants et peuvent être brutaux. Il est conseillé de demander au pilote de tirer 'minimum'.",
+    "rav_comb_dispo": "Oui",
+    "rav_comb_types": "Gazole",
+    "rav_comb_obs": "Le ravitaillement se fait par chaland autopropulsé avec un débit maximum de 250 m3/h.",
+    "rav_eau_dispo": "Oui",
+    "rav_eau_qualite": "Potable",
+    "rav_eau_obs": "Le service des eaux du port assure la mise sous pression d'une bouche munie d'un raccord Guillemin de 70. Le débit est de 30 T/h.",
+    "rav_elec_dispo": "Non",
+    "rav_elec_spec": "",
+    "rav_elec_obs": "",
+    "med_ssp": "Médecins français V.S.N. astreinte 24h/24 : Consulat général de France (74.15.40) ou Ambassade de France (60.44.88).",
+    "med_hopitaux": "Hôpital militaire AIN NADJA à KOUBA; Hôpital Mustapha Bacha (CHU de référence)",
+    "telephones": [
+      [
+        "Capitainerie",
+        "61.78.05",
+        ""
+      ],
+      [
+        "Pilotage",
+        "63.33.36",
+        ""
+      ],
+      [
+        "Direction du port",
+        "63.03.20",
+        ""
+      ],
+      [
+        "Service des eaux du port",
+        "63.76.23",
+        ""
+      ],
+      [
+        "Entreprise Portuaire d'ALGER",
+        "63.01.61 ou 71.54.40",
+        ""
+      ],
+      [
+        "Ambassade de France",
+        "(00 213) 21 69 24 88",
+        ""
+      ],
+      [
+        "Consulat général de France",
+        "(00 213) 21 64 59 93",
+        ""
+      ],
+      [
+        "Diplomate de permanence",
+        "(00 213) 21 60 84 99",
+        ""
+      ],
+      [
+        "Attaché de défense",
+        "(00 213) 21 69 42 93",
+        ""
+      ],
+      [
+        "Pompiers",
+        "71 14 14",
+        ""
+      ]
+    ],
+    "cp_autorites": "Capitainerie (quai n° 12), Pilotage, Direction du port, Service des eaux du port, Entreprise Portuaire d'ALGER.",
+    "cp_circulation": "La circulation sur le quai est restreinte aux personnels autorisés en raison des mesures de sécurité.",
+    "cp_locales": "En cas d'absence de l'Officier de liaison, traiter les problèmes avec la permanence de la DCRE.",
+    "cp_incendie": "Pompiers : 71 14 14. Un camion incendie est disponible en bout de quai durant toute l'escale.",
+    "cp_douane": "Bureau central des douanes : rue de Beziess (61 16 16), 12, Boulevard Khemisti (71 16 16).",
+    "cp_autorisations": "Les plongées sous coque peuvent être effectuées tous les jours. Le port d’Alger est particulièrement pollué.",
+    "cultes_lieux": "Cathédrale du Sacré-Coeur; Notre Dame d'Afrique",
+    "cultes_cimetiere": "Cimetière de Bologhine (ex. Saint-Eugène); Cimetière El Mouridia (ex. Le Golfe)"
+  },
+  "fiabilite": {
+    "score_global": 0.906,
+    "champs_absents": [
+      "att_senin",
+      "rav_elec_spec",
+      "rav_elec_obs"
+    ],
+    "champs_incertains": [
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.8)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.7)"
+      },
+      {
+        "champ": "veille_radio",
+        "severite": "possible_hallucination",
+        "raison": "non retrouve dans la source (freq 156.5)"
+      }
+    ]
+  }
+}
